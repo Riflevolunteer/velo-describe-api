@@ -134,6 +134,18 @@
   October 1994 instructions attest FC-MC32 but do not identify Cinelli's
   parts or prove the MC32 1993 starts. [Evidence and live links](../../../ingest-component-catalog/references/known-catalogs/shimano.md#1994-full-catalogue-reconciliation--applied-and-validated-2026-11-23).
 
+### Argento Vivo STX Special Edition and named parts — 2026-11-28
+
+Re-read the [Cinelli specification table, spread 12](https://saarf.london/wp-content/uploads/2012/08/12-cfa226db33.jpg) and [Argento Vivo photo, spread 20](https://saarf.london/wp-content/uploads/2012/08/20-8df3144fb4.jpg). The table names Shimano STX S.E. for the brakes, front derailleur and hubs and prints Shimano SPD M323 for the pedals. The printed bike catalogue gives no Shimano suffix codes for the three grouped specs. [Shimano's 1994 Special Edition listing, pp. 24 and 26](https://www.goatsurfer.com/assets/Shimano_1994.pdf) identifies the Chromica models and names PD-M323.
+
+Applied four links on bike 1188, source 378. Brakes 20156 NULL → **12310** BR-MC30-CH / BR-MC31-CH, front derailleur 20158 NULL → **12308** FD-MC31-CH, pedals 20162 NULL → **8689** PD-M323 and Hubs 20165 NULL → **12312** FH-MC30-CH. The first, second and fourth are period groupset inferences. The current Hubs spec takes the rear freehub as in the catalogue's XT mappings. Shimano also lists HB-MC30-CH / HB-MC31-CH front hubs (12313), which would be represented separately in the future hub migration. PD-M323 matches the model printed by Cinelli and supersedes the earlier year-based NULL rule for this bike. The separate review of the existing STX S.E. controls, rear derailleur and crank remains open.
+
+The guarded update affected four rows and replay affected zero. Live readback preserved original labels, values and source. The scoped generator entries resolved only these four differences across 118 catalogues, retaining the 15 unrelated Huret losses. All 14 test suites passed. To reverse, clear the four links guarded by their applied IDs and restore their earlier generator decisions.
+
+The table also confirms `3T PROCROM AHEAD` and `FIR MT 222` on stem spec 20154 and rim spec 20166. No matching component records were found under the exact spellings or model variants. Prepared two catalogue-backed records under 3ttt / Stems and FiR / Rims, using the printed titles and source 378. The working year records catalogue attestation. Manufacturing end dates, dimensions and material details are unspecified. The two proposed records and links require insert review.
+
+Read-only SQL validation and simulated catalogue matching found exactly the proposed stem and rim links across all 118 catalogues. The records use titles that match the existing CSV values through the normal generator.
+
 ## Velociraptor Alivio rear review — 2026-11-21, read-only
 
 - Existing spec **20177**, source378, `Shimano Alivio`, remains NULL. Shimano's

@@ -634,6 +634,7 @@ function normalizeForMatch(value) {
 // different parts on different bikes; the first matching range wins.
 const COMPONENT_OVERRIDES = {
   'Front Derailleurs': {
+    'shimano stx se': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 12308 }, { id: undefined }], // Shimano's 1994 Special Edition group lists FD-MC31-CH.
     'suntour gpx': [{ bike: 'Brava', from: 1989, to: 1989, id: 2634 }], // GP00 mount family; exact mount unspecified in the catalogue.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
     'campagnolo record century finish': [{ bike: 'Proto', from: 1991, to: 1991, id: 11814 }],
@@ -1596,6 +1597,7 @@ const COMPONENT_OVERRIDES = {
     'suntour xcd 6000': [{ from: 1989, to: 1989, id: 4790 }], // RD-XD00-GX (matcher took the "(1990)" row)
   },
   Hubs: {
+    'shimano stx se': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 12312 }, { id: undefined }], // FH-MC30-CH is the group's rear freehub.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
     'shimano 105 sc 32h': [{ bike: 'Alfana', from: 1991, to: 1991, id: 3527 }],
     'sansin ae 60 36h': [{ bike: 'Volpe', from: 1991, to: 1991, id: 9016 }],
@@ -1981,6 +1983,7 @@ const COMPONENT_OVERRIDES = {
     'fichtel & sachs torpedo duomatic': [{ from: 1964, to: 1973, id: 2700 }], // Torpedo Duomatic Model 102 & 101 (DA / RA 40 E)
   },
   Brakes: {
+    'shimano stx se': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 12310 }, { id: undefined }], // Shimano's 1994 Special Edition Chromica cantilevers.
     'suntour xce balance response system': [{ bike: 'Ibex', from: 1991, to: 1991, id: 8035 }],
     'suntour xc ltd': [{ bike: 'Sika', from: 1991, to: 1991, id: 8031 }], // Japanese Sika: CT-XL00.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
@@ -4393,7 +4396,7 @@ const COMPONENT_OVERRIDES = {
     'campagnolo chorus': [{ from: 1994, to: 1994, id: null }, { id: 3700 }],
     'campagnolo veloce': [{ from: 1994, to: 1994, id: 7069 }],
     'shimano spd 737': [{ from: 1994, to: 1994, id: 7666 }],
-    'shimano spd m323': [{ from: 1994, to: 1994, id: null }],
+    'shimano spd m323': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 8689 }, { from: 1994, to: 1994, id: null }], // PD-M323 appears in Shimano's 1994 catalogue.
     // 1982 Battaglin Vuelta: 3752 ends 1980; 10966 Special 300BB starts 1984, with no part code printed.
     // The final entry preserves the existing matcher result for other bikes.
     'gipiemme special': [{ bike: 'Vuelta', from: 1982, to: 1982, id: null }, { id: 3752 }],

@@ -2173,6 +2173,8 @@ gearing/configuration conflicts. P.21's SP-M560 label contrasts with p.18's
 SP-M650 and the matching 325g/360mm specification; p.38's CS-HG70-C ab
 11–19T differs from the 11–21T previously recorded on 7755 and the 1995 tables. The 1993 review subsequently recorded both dated configurations on 7755; the 1995 internal gearing conflict remains unresolved.
 
+**2026-11-28 Argento Vivo follow-up.** Linked the 1994 Special Edition brakes, front derailleur and rear freehub by group and the PD-M323 pedals by the printed code. The earlier fitment and date review still applies to the existing controls, rear derailleur and crank. [Cinelli link evidence and validation](../../../ingest-bike-specs/references/known-catalogs/cinelli.md#argento-vivo-stx-special-edition-and-named-parts--2026-11-28).
+
 #### Applied rows and restoration values
 
 Previous dates and source references for the updated rows are recorded below; restore only if the row still matches its applied values. Previous descriptions are included where changed; titles and search text were unchanged.
