@@ -42,7 +42,13 @@ The [No.14 specimen 5596](https://velobase.com/Pages/ViewComponent.aspx?ID=8866B
 
 Idéale 4 5610, Franceix 4 5583, Idéale 6 5638 and Norex 4/6 5675/5676 need specimen-level crosswalks before any enrichment or merging. No.27 5606 is described as a junior saddle on this sheet, with a listed 540 g versus the row's 907.2 g specification; its exact identity and existing 1960 dates need independent review. No.301/303 heavy-duty applications are not automatically assumed to be bicycle-only.
 
-Other source lead: a Tron & Berthet [advertisement in Ciclismo, issue 9](https://anaforas.fic.edu.uy/jspui/bitstream/123456789/37988/1/ciclismorevistadelpedal9.pdf) describes models 51/52/58/59 and distinguishes natural Record from waterproofed Professionnel leather. The archive's indexed transcription identifies the issue cover as May 1953, but the original PDF returned a service-unavailable page on 2026-11-25, so its advertisement image could not be verified. The readable 1952 maker advertisement below independently supports much of this comparison. The model guide refers to 1955 and 1963 Ron Kitching pages, but their full scanned range has not yet been located in this pass.
+The model guide refers to 1955 and 1963 Ron Kitching pages whose full scanned range remains unlocated.
+
+## Idéale racing saddle advertisement in Ciclismo — May 1953
+
+Recovered and visually checked the [original university scan](https://anaforas.fic.edu.uy/jspui/bitstream/123456789/37988/1/ciclismorevistadelpedal9.pdf?sequence=1&isAllowed=y#page=15) on 2026-11-28. The cover (PDF p. 1) prints year 2, issue 9, May 1953, Montevideo; the ad is on printed p. 11 (PDF p. 15). It names Tron & Berthet and G. Brodin as the representative for Uruguay and Argentina. The original PDF was unavailable during the November 25 check; the query-string URL returned all 33 pages (SHA-256 `e25ac43b50e5f68bae9bf5866215f402e39774db67e3abecf330813cdbb01854`).
+
+The ad confirms No.59 in duralumin at 285 × 150, No.58 in duralumin and No.51 in steel in a shared panel with 255 × 150, and steel racing No.52 at 285 × 150 with a special spring and quick removal. All four were advertised in natural tan Record leather and waterproofed black Professionnel leather. The No.51/58 panel also names stayer, cyclocross, middle-distance and touring use. This independently corroborates the model and grade offerings in the 1952 advertisement below. Live readback confirmed 5623, 5626, 5633 and 5635–5637 already carry those model-level descriptions under source 572 and have no bike links. The illustrations leave the previously held specimen identities and dates open. This evidence check made no database changes.
 
 ## Idéale racing saddle advertisement, May 1952 — review 2026-11-25
 
