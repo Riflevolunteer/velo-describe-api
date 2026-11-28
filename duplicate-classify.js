@@ -209,6 +209,7 @@ const BRAND_FAMILIES = [
 // line here to see a pair again.
 const REVIEWED_NOT_DUPLICATES = [
   [12737, 12738], // Idéale Maxi-Mousse 03: maker lists plain and quilted Skai finishes separately.
+  [5583, 5610], // Franceix and Idéale No. 4: separately badged specimens with the same loop-spring layout.
   // Sachs MTB brochure reconciliation. See known-catalogs/huret.md.
   [3512, 12440], // Rival 7000 and earlier Rival ATB front hubs have distinct maker markings.
   [12439, 12453], // Rival ATB oval rings versus Rival 7000 ATB round rings.

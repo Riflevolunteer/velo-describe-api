@@ -688,7 +688,7 @@ The [1991 printed p. 20 scan](https://www.disraeligears.co.uk/site/00_main_image
 
 Retain 1989–91 as the documented model-year range for 2634 and record the earlier specimen date separately. Live readback verified the 28.6 mm description and the single family-level link to 1989 Bianchi Brava spec 18447. The SunTour front-derailleur parenthetical-name report found zero pairs. This review made no database or mapping changes.
 
-A [second retailer listing](https://en.der-ritzler.de/collections/new-hits/Products/suntour-gxp-front-derailleur-31-8mm-clamp), stock g0004319, also claims 31.8 mm for FD-GP00-SSH. The searchable listing provides the claim but no verifiable measurement, and the product photos could not be retrieved. The clamp hold remains open.
+A second retailer, Der Ritzler, claims 31.8 mm for its FD-GP00-SSH, stock g0004319. The recovered product photos show the hinged clamp from two angles and the Maeda, Japan and VIA marks inside the cage. Neither photo shows a legible size stamp or a scale across the bore. Request a bore measurement of that specimen to verify the claim. [Retailer listing](https://en.der-ritzler.de/collections/new-hits/Products/suntour-gxp-front-derailleur-31-8mm-clamp) · [Rear cage and clamp](https://en.der-ritzler.de/cdn/shop/files/suntour-gxp-umwerfer0064.jpg?v=1737117948) · [Inside clamp](https://en.der-ritzler.de/cdn/shop/files/suntour-gxp-umwerfer0065.jpg?v=1737117949)
 
 ## SunTour GPX shifter family review — 2026-11-27
 
