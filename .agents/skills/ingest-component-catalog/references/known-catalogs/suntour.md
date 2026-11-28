@@ -1770,6 +1770,18 @@ New components, all source 509, year 1991–1991; UUIDs are source_id:
   Pro FD could link (override in generate-bike-update-sql.js starts 1984);
   4766 keeps its 1983 Bianchi link.
 
+### CB-3200 catalogue weights — 2026-11-28
+
+The previous CB-3200 description on 462 was 255 characters and listed 219 g without saying what the figure includes. [No. 59, p. 10](https://www.disraeligears.co.uk/site/suntour_catalog_no_59_-_page_10.html) and [No. 61, p. 9](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_no_61_-_page_9.html) both specify 219 g for the pair with cables and clips. [No. 62, p. 4](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_no_62_-_page_4.html) specifies a 232 g pair without cables and identifies the steel clamp. The catalogues agree on the model code and list nominal clamp sizes of 23.8 and 24.0 mm. The description retains the 1979 figure of 210 g from the catalogue review below.
+
+Applied description for 462: `Forged, drilled anodised alloy levers, die-cast alloy brackets, steel clamps and rubber hoods. Fits 23.8 or 24.0 mm bars. Pair: 210 g (1979), 219 g with cables and clips (Nos. 59/61), 232 g without cables (No. 62). Supplied in CB-3000 and CB-4000 sets.` Source 462 → 88 (No. 61). The row dates are 1979–1986 and it has no bike links.
+
+Exact live readback confirmed the 252-character description and source. The SQL replay changed zero rows, the integrity report found zero errors and the flag for 462 cleared. The generator/live comparison was identical across 24,829 specs. The SunTour brake lever duplicate report proposed no pair involving 462.
+
+Previous description for restoration with source 462: `SunTour CB-3200, Superbe Pro (brake lever, dual slot drilled), Japan. Hooded lever, die-cast alloy bracket, forged drilled lever, gum hood, 23.8-24.0mm; 210g pair (1979, filed under Superbe), 219g (No. 61), 232g w/o cable (No. 62); in CB-3000 / 4000 sets.`
+
+[No. 59, p. 16](https://www.disraeligears.co.uk/site/suntour_catalog_no_59_-_page_16.html) separately confirms LS-3300 Type III 8272 at 470 g and LS-3200 Type II 8273 at 365 g, both for the IC rear derailleur and chainwheel with 25.4 mm top-tube mounting. Their current descriptions agree with the printed specifications.
+
 ### FD-2000 / FD-2050 mounting and retained VeloBase identifier — 2026-11-15 review
 
 - Visually re-read [No. 59 printed p.9](https://www.disraeligears.co.uk/site/suntour_catalog_no_59_-_page_9.html),

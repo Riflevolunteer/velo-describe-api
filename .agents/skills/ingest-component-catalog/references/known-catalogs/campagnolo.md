@@ -1368,6 +1368,27 @@ PDF pp. 7–8 list D0D0 as Athena's standard headset and no headset substitute; 
   FD-01SRE already 1991-94; C-Record/Croce/Euclid/Olympus/Centaur MTB
   rows untouched (not in a road brochure); wheel bags.
 
+### Chorus clamp variants — 2026-11-28
+
+The [1992 Chorus RS page](https://www.disraeligears.co.uk/site/campagnolo_-_1992_road_range_scan_4.html) prints FD-01FCH as fixed 28.6 mm and FD-02FCH as adjustable 29–33 mm, both with 16T capacity. The braze-on FD-01SCH is listed separately. The [Record page](https://www.disraeligears.co.uk/site/campagnolo_-_1992_road_range_scan_2.html) and [Athena page](https://www.disraeligears.co.uk/site/campagnolo_-_1992_road_range_scan_6.html) also list the adjustable Chorus model. The [c.1988 dealer parts catalogue](https://velobase.com/CatalogScans/Campagnolo/1988CampagnoloDealerPartsCatalogue.pdf) identifies the earlier C021, C022 and C023 as braze-on, fixed clip-on and adjustable clip-on, respectively.
+
+- **2286 FD-01FCH:** 1987–1991 → 1987–1992 and source 110 → 18. The 1992 coded product listing establishes the extension. The [1994 spares list, printed p. 19](https://www.campagnolo-sirer.cz/img/cms/Katalogy_nahradnich_dilu/1994_Katalog%20nahradnich%20dilu%20Campagnolo.pdf#page=20) still covers both clip-on codes. The [1994 retail specifications](https://ebykr.com/library/campagnolo-catalog-1994/) describe Chorus mount types at group level and quote 14T capacity. The updated description ties the 16T figure to the coded 1992 listing.
+- **2287 FD-02FCH:** 1988–1994, source 18. The rewritten description adds the 1992 capacity and distinguishes the period clamp ranges, including the earlier adjustable C023.
+
+Applied descriptions:
+
+- 2286: `Chorus fixed 28.6 mm clip-on, 16T capacity in the 1992 range. Earlier Chorus catalogues list C022 fixed 28.5 mm (702/101 in the April 1988 brochure) and C021 braze-on. Recorded weight 104 g.`
+- 2287: `Chorus adjustable clip-on, 29–33 mm and 16T capacity in the 1992 range, listed with Record, Chorus and Athena. The earlier Chorus adjustable clip, C023 in the dealer parts catalogue, was listed at 28–33 mm.`
+
+Applied on user approval in the same transaction as SunTour 462. Exact readback verified the approved fields and unchanged identity fields. SQL replay affected zero rows. The generator/live report across 118 catalogues and 24,829 specs was identical before and after, including the same 15 pre-existing lost proposals. The integrity report found zero errors. The description-at-limit flags for 2287 and 462 were the only findings removed. The Campagnolo front derailleur duplicate report proposed no pair involving these rows or 7040.
+
+The 14 links to 2286 date to 1987–1991 and name Chorus without identifying the mount. The 1992 Bianchi Super Leggera spec 19647 links to FD-01SCH 7040 and also gives only the group name. Both mappings remain provisional. Row 2287 has no bike links.
+
+Previous descriptions for restoration, along with the old dates and references above:
+
+- 2286: `Campagnolo FD-01FCH, Chorus, Italy, 104 grams Chorus brochure (Apr 1988): braze-on in 265/CS and 280/CS subgroups; 702/101 clip-on 28.5 mm. DPC88: C021 braze-on, C022 clip-on 28.5 mm.`
+- 2287: `Campagnolo FD-02FCH, Chorus (Adjustable clamp), Italy Chorus brochure (Apr 1988): adjustable 28-33 mm clip described, no number given. DPC88: C023 adjustable clip 28-33 mm. 1992 Road Range: shared adjustable clip 29-33 mm across Record, Chorus and Athena.`
+
 ## Campagnolo 1993 Product Range, GB — printed 9/92 (Campyjpg1993/, 18 double-page scans)
 
 - Full-range catalogue, first with every part coded and group codes
