@@ -1162,6 +1162,12 @@ test files pass. Task-created SQL, scan downloads and comparisons removed.
   and Omega XL rims (only Strada / clincher rows), Vittoria Nuovo Pro (only the 1984-88 Nuovo Pro 260 and 1996 R.T. rows).
 - Sakae handlebar review (2026-11-28): p. 8 confirms MTB-227 on Grizzly and Peregrine and MTB-220 on Sika and Osprey. The first pair now links to 12827 and the second to 12825. [SR catalogue, fitments and validation](../../../ingest-component-catalog/references/known-catalogs/sakae-ringyo.md#1994-mtb-handlebars--catalogue-reconciliation-2026-11-28).
 
+### Peregrine shifter link — 2026-11-28
+
+The Japanese Peregrine (bike 1148) lists `Shimano Deore DX HG thumbshifters, top-pull` and a seven-speed cassette. Shimano's 1991 group chart specifies SL-MT62 as the seven-speed Deore DX thumb shifter. The US Peregrine spec 26696 already links to the same component. Bianchi gives no model code, so the Japanese fitment is inferred from the group, shifter type and gearing. [Shimano 1991 component chart](https://vintagecannondale.com/cannondale/shimano/Shimano91e.pdf).
+
+Applied on user approval: spec 19561 NULL → 6156 (`Shimano SL-MT62, Deore II`), with a generator override scoped to the Japanese wording, Peregrine and 1991. Live readback confirmed source 358 and the link, the guarded replay changed zero rows, and the comparison across 118 catalogues retained only the 15 pre-existing mismatches. All 14 test suites passed. To reverse, restore spec 19561 to NULL if it still links to 6156 and remove the scoped override.
+
 ### Aranessa brake review — 2026-11-28
 
 The Aranessa brake entry has a third line that reads `LP` beneath `DEORE XT`. The Signature immediately above it reads `U-2`. The earlier Aranessa transcription captured just the group, leaving the BR-M732 and BR-M734 candidates unresolved. [Bianchi Japan 1991, p. 8](https://2velo.com/wp-content/uploads/2014/03/1991-catalog-p0811.jpg).

@@ -3875,6 +3875,7 @@ const COMPONENT_OVERRIDES = {
     // 1991 Bianchi: Shimano Deore XT-II M732 and Deore LX M453 shifters.
     'shimano deore xt hg rapidfire': [{ bike: 'Aranessa', from: 1991, to: 1991, id: 6160 }],
     'shimano deore xt hg': [{ bike: 'Signature', from: 1991, to: 1991, id: 6160 }],
+    'shimano deore dx hg thumbshifters top pull': [{ bike: 'Peregrine', from: 1991, to: 1991, id: 6156 }], // Shimano's 1991 Deore DX chart lists SL-MT62.
     'shimano deore lx hg thumbshifters top pull': [{ bike: 'Osprey', from: 1991, to: 1991, id: 6183 }],
     // 2026-11-02 shifter pass.
     'shimano slz 408 shifter': [{ bike: '1000', from: 1985, to: 1985, id: 6195 }, { from: 1986, to: 1986, id: 6195 }], // 1986 Miyata: SL-Z408 (1980-86)
