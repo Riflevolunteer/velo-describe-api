@@ -264,6 +264,14 @@ in the [SunTour notes](../../../ingest-component-catalog/references/known-catalo
 Restore the Axis rule and spec link to NULL before removing component
 12229, then check sources 509 and 510 for remaining references.
 
+### US Proto Century fitment review — 2026-11-28
+
+Bianchi specifies Century Delta brakes, Record Century derailleurs, a braze-on front mount and a 53/42T Century crankset on the US Proto (bike 1532, source 508). Applied on approval: specs 26544 → 11813 (Delta), 26547 → 11814 (braze-on front), 26548 → 11815 (rear) and 26545 → 1481 (crankset), all from NULL. The scoped generator rules reproduce those links. The 1991 Bianchi attestation extends components 11813, 11814 and 11815 from 1990–1990 to 1990–1991 and changes their `source_ref` from 471 to 508. Branford source 471 supplies the original descriptions and remains the source for crankset 1481 (1990–1992). [Bianchi US catalogue, p. 15](https://www.bikecatalogs.com/download/2798#page=15), [Branford Century records](../../../ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#branford-complete-component-catalogue--applied-and-validated-2026-11-19).
+
+Readback confirmed the four links, date bounds and sources. The transaction updated three component records and four specs, and replay changed zero rows. The comparison across 118 catalogues matched baseline, the integrity report found zero errors and no new review flags, no near-duplicate candidates involved the four records, and all 14 tests passed. To reverse, restore the four links to NULL if they still point to the stated IDs, remove the scoped overrides, and restore the three original date bounds and source 471 after checking for subsequent dependencies.
+
+Shifter spec 26549 names Record Syncro II, Century finish, alongside an eight-speed Record cassette. Fuji's 1991 Titanium Record table independently names eight-speed Record Syncro in Century finish, and Sutherland shows a grey metallic eight-speed Syncro insert. Existing component 5971 describes 6- and 7-speed assemblies. A dated Campagnolo parts listing or marked original lever and insert can establish whether the eight-speed assembly belongs under 5971. Spec 26549 remains unlinked pending that check. [Fuji 1991 catalogue, p. 39](https://ebykr.com/library/fuji-1991-catalog/), [Sutherland's Syncro insert chart](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf).
+
 ## 1994–99 catalogue source review — 2026-11-21
 
 Downloaded the archive PDFs, counted their pages, checked the page sequences

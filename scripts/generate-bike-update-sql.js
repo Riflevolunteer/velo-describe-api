@@ -636,6 +636,7 @@ const COMPONENT_OVERRIDES = {
   'Front Derailleurs': {
     'suntour gpx': [{ bike: 'Brava', from: 1989, to: 1989, id: 2634 }], // GP00 mount family; exact mount unspecified in the catalogue.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
+    'campagnolo record century finish': [{ bike: 'Proto', from: 1991, to: 1991, id: 11814 }],
     'suntour xc pro top pull with narrow cage': [{ bike: 'Equinox', from: 1991, to: 1991, id: 2659 }, { bike: 'Grizzly', from: 1991, to: 1991, id: 2659 }],
     'suntour xc comp top pull with narrow cage': [{ bike: 'Axis', from: 1991, to: 1991, id: 11021 }],
     'shimano ultegra sis hyperglide': [{ bike: 'Virata', from: 1991, to: 1991, id: 2478 }],
@@ -1066,6 +1067,7 @@ const COMPONENT_OVERRIDES = {
   },
   'Rear Derailleurs': {
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
+    'campagnolo record century finish': [{ bike: 'Proto', from: 1991, to: 1991, id: 11815 }],
     'shimano ultegra sis hyperglide': [{ bike: 'Virata', from: 1991, to: 1991, id: 4466 }],
     'shimano 105 sc sis hyperglide': [{ bike: 'Alfana', from: 1991, to: 1991, id: 4455 }],
     'shimano exage 500ex sis hyperglide': [{ bike: 'Forza', from: 1991, to: 1991, id: 4513 }],
@@ -1969,6 +1971,7 @@ const COMPONENT_OVERRIDES = {
   Brakes: {
     'suntour xce balance response system': [{ bike: 'Ibex', from: 1991, to: 1991, id: 8035 }],
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
+    'campagnolo delta record century finish': [{ bike: 'Proto', from: 1991, to: 1991, id: 11813 }],
     'dia compe 986 titanium finish balance response system': [{ bike: 'Equinox', from: 1991, to: 1991, id: 663 }, { bike: 'Grizzly', from: 1991, to: 1991, id: 663 }],
     'suntour x 1 balance response system': [{ bike: 'Volpe', from: 1991, to: 1991, id: 8032 }],
     'shimano ultegra super shimano linear response': [{ bike: 'Virata', from: 1991, to: 1991, id: 966 }],
@@ -2686,6 +2689,7 @@ const COMPONENT_OVERRIDES = {
     'suntour xce 48 38 28t powering': [{ bike: 'Ibex', from: 1991, to: 1991, id: 2002 }],
     'suntour xct 48 38 28t powering': [{ bike: 'Nyala', from: 1991, to: 1991, id: 8004 }],
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
+    'campagnolo record 53 42t century finish': [{ bike: 'Proto', from: 1991, to: 1991, id: 1481 }],
     'suntour xc pro grease guard 46 36 24t powering ninja': [{ bike: 'Equinox', from: 1991, to: 1991, id: 1998 }, { bike: 'Grizzly', from: 1991, to: 1991, id: 1998 }],
     'suntour xc comp 46 36 24t powering ninja': [{ bike: 'Axis', from: 1991, to: 1991, id: 7999 }],
     'shimano ultegra 53 42t superglide': [{ bike: 'Virata', from: 1991, to: 1991, id: 1790 }],

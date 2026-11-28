@@ -1313,6 +1313,8 @@ PDF pp. 7–8 list D0D0 as Athena's standard headset and no headset substitute; 
   4133 Record, 4128 Olympus); 4108, 7029, 4115, 4154 skipped by the
   LENGTH guard, which behaved as intended.
 
+- The 1991 Bianchi US Proto documents Century Delta brakes and both Century derailleurs. Extended components 11813–11815 through 1991 with source 508 and verified the scoped Proto links on 2026-11-28. [Fitments, prior sources and validation](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#us-proto-century-fitment-review--2026-11-28).
+
 ## Campagnolo rims and Fluid-Dynamic wheels, GB edition — January 1991 (Campy_1991Rims.pdf, 12 pp)
 
 - Cover "1/91". Scan, no text layer. Pages: tubular rims (Sigma, Omega,
