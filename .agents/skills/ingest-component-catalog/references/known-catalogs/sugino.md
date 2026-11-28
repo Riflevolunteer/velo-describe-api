@@ -1,10 +1,43 @@
 # Sugino catalogs processed so far
 
+## Fuji catalogue fitments — 2026-11-28
+
+Visually checked the US-market Fuji catalogue scans. Classic Fuji identifies
+Edition No. 12 as 1982 and Ebykr assigns Edition No. 13 to 1983. The rows below
+record the applied latest catalogue observations. Production end dates remain
+unknown. [Edition No. 12](https://classicfuji.posthaven.com/1982-fuji-catalog-no-12-edition)
+and [Edition No. 13](https://ebykr.com/library/fuji-1983-catalog/).
+
+| Component | Previous dates and source | Applied dates and source | Fuji evidence |
+| --- | --- | --- | --- |
+| 8883 MCVS / MCVD Super Mighty Victory | 1978–1979, source 293 | 1978–1982, source 595 | The Newest lists the Super Mighty Victory with 42/52T rings and 170 mm forged alloy arms. The double matches the existing MCVD range and the full Super Mighty Victory name distinguishes it from the earlier Mighty Victory 8890. [Edition No. 12, p. 8](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1982-fuji-catalog-p08.webp). |
+| 1963 Super Mighty Competition | 1978–1981, source 227 | 1978–1982, source 595 | The Finest Mark II specifies the road Super Mighty Compe with 42/52T rings and 170 mm forged alloy arms. [Edition No. 12, p. 9](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1982-fuji-catalog-p09.webp). |
+| 1962 Super Mighty Track | 1978–1980, source 210 | 1978–1983, source 596 | The Fuji Track specifies a single 49T Super Mighty Compe with 165 mm forged alloy arms and a 1/8-inch track chain. This attests the track family. The Fuji listing gives no bolt-circle dimension. [Edition No. 13, p. 6](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1983-fuji-catalog-p06.webp). |
+
+The 1982 road evidence supersedes the prior search result below for 1963.
+Bianchi Professional spec 924 still says only “Sugino SuperMighty” and
+remains an identity and date conflict under the 1982 bound. Its link to 1963
+stays provisional pending a coded spec or identifiable original fitment.
+A live value search for Super Mighty Victory, Competition and Track wording
+returned only that generic Bianchi spec. Rows 1962 and 8883 have no bike links.
+
+Applied on user approval. The transaction registered the two US-market Fuji
+sources and changed only `year_to` and `source_ref` on the three components.
+Exact readback verified the table and the other component fields. The identical
+SQL replay affected zero rows. The generator/live comparison across 118 loaded
+catalogues and 24,829 specs is identical to the baseline, including the same
+15 pre-existing lost proposals. The whole-database report has zero integrity
+errors. Its only changed finding shows the new date bound on spec 924.
+The standard Sugino crankset duplicate report proposed no pair involving these
+rows. The earlier sources in the table still document the original specifications.
+To reverse the component changes, restore the previous `year_to` and
+`source_ref` pairs after checking the applied values.
+
 ## Bianchi Professional Super Mighty date conflict — 2026-11-20
 
-Live spec **924** on Bianchi Professional **64** links the catalogue's
-“Sugino SuperMighty” to **1963**, Super Mighty Competition, dated 1978–81
-and last changed by Bikecology 1981 source **227**. The only live bike spec
+At this review, spec **924** on Bianchi Professional **64** linked the catalogue's
+“Sugino SuperMighty” to **1963**, Super Mighty Competition, then dated 1978–81
+and cited to Bikecology 1981 source **227**. The only live bike spec
 linked to 1963 is 924. [Bianchi catalogue scan p.3](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1983-bianchi-catalog-p03.jpg)
 names SuperMighty without a model code or Competition/Custom qualifier; the
 [archive](https://ebykr.com/library/bianchi-1983-catalog/) dates the undated
@@ -16,12 +49,10 @@ attribution, not a printed date.
 distinguishes Super Mighty Compe (standard rings) from Custom (lightened rings,
 etc.); existing **9123** represents Custom and **8883** represents Victory.
 The Bianchi wording alone does not distinguish these versions, and the 1981
-catalogue establishes availability, not a 1981 discontinuation. The retained
-decision is to keep the existing link and dates. Revisit spec 924 if a readable
-original-fitment photo or coded specification surfaces, and revise 1963's dates
-only with independent dated Competition evidence. No database change made. Generic web searches
-for dated 1982–83 Competition/Custom evidence did not establish either the
-Bianchi variant or a reliable later date.
+catalogue establishes availability through 1981. This review retained the link
+and then-current dates. The Fuji evidence above now extends the component's
+latest documented fitment to 1982. Revisit spec 924 if a readable original-fitment
+photo or coded specification surfaces.
 
 ## Bikecology Maxy Type II identity — 2026-11-20, applied and validated
 
