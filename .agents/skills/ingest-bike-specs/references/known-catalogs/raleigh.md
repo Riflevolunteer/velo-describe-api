@@ -255,12 +255,15 @@ retain their GB Forged links, now dated through 1976. [Scans and live validation
   (RD-1700), Raleigh/Weinmann 610 -> 1138, Atom small flange -> 3183;
   Normandy Sport forged large flange -> 3390; Record 24 "Challenger" ->
   Huret 2388 / 4273.
-- Left unlinked: Gran Sport front (rows start 1978) and crank (3320 ends
+- At ingestion, left unlinked: Gran Sport front (rows start 1978) and crank (3320 ends
   1975, 0304 starts 1980); Compe V front (2602 vs 2603); Mk V bare
   "Campagnolo Record quick release" hubs (flange not stated); Raleigh/
   Weinmann forged centerpulls with no model; Weinmann A124 (only a 1983
   row); IRC Featherlight, SR 5RGII, SunTour bar-end / power shifters.
   All loaded catalogs regenerate unchanged.
+- The 2026-11-28 crankset review confirmed the three-pin 3320 for the 1977
+  Competition GS (4455) and corrected the 1978 and 1979 links (5854 and 8076).
+  [Catalogue photos and validation](../../../ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#raleigh-competition-gs-gran-sport-cranksets--2026-11-28).
 
 ## 1978 Raleigh — `1978_raleigh_spec.csv` (7 bikes, 140 specs, 35 linked)
 
@@ -291,9 +294,9 @@ retain their GB Forged links, now dated through 1976. [Scans and live validation
   guides' -> 1133 (the 605 variant dated 1978-80), 'raleigh weinmann
   short reach alloy center pull' -> 1138 Raleigh 610 (named as 610 on the
   1977 Super Course); Cranksets 'campagnolo nuovo record cotterless 42
-  51t' -> 1496, 'campagnolo gran sport cotterless 42 52t 170mm' -> 1472
-  0304 (as the 1979 Colnago; row dated from 1980 — 1977 left it
-  unlinked), 'shimano ffs 40 52t 165mm' -> 1777 FFS; Freewheels Perfect
+  51t' -> 1496, 'campagnolo gran sport cotterless 42 52t 170mm' -> 1476
+  3320 for the 1978–79 Competition GS after the crankset review above;
+  'shimano ffs 40 52t 165mm' -> 1777 FFS; Freewheels Perfect
   14/28 and 14-34 -> 2245 PT-5000 (as 1983 Royal); Hubs Nuovo Record /
   Gran Sport / Atom small flange Q.R. -> 3259 / 3256 / 3183; Seat Posts
   Record / Gran Sport 27.2mm -> 5749 / 5734; Rims A124 -> 7776; Pedals

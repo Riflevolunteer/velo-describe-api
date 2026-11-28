@@ -3070,7 +3070,7 @@ const COMPONENT_OVERRIDES = {
     'campagnolo nuovo record cotterless 42 51t 170mm': [{ to: 1987, id: 1496 }], // 1980 Raleigh Professional Mk V, as 1978's 42/51T
     'campagnolo strada record alloy 51 42': 1496, // 1981 Raleigh Canada Professional: 1049 Nuovo Record Strada v4
     'campagnolo gran sport set 52 42': 1472, // 1981 Raleigh Canada Competition GS: 0304 (Nuovo) Gran Sport
-    'campagnolo gran sport cotterless 42 52t 170mm': [{ from: 1978, id: 1472 }], // Competition GS: 0304 (Nuovo) Gran Sport, as the 1979 Colnago Export (row dated from 1980)
+    'campagnolo gran sport cotterless 42 52t 170mm': [{ bike: 'Competition GS', from: 1978, to: 1979, id: 1476 }, { from: 1978, id: 1472 }], // Raleigh's 1978-79 catalogue photos show the three-pin Sport crank.
     'shimano ffs 40 52t 165mm': 1777, // Record FFS/PPS: Shimano FFS (Front Freewheel System); FC-FF33 row starts 1980
     // 1985 Bianchi Japan range sheet (Piaggio Japan).
     'campagnolo gran sport 170 mm 52x42t': 1472, // Squadra: 0304 (Nuovo) Gran Sport 144 BCD

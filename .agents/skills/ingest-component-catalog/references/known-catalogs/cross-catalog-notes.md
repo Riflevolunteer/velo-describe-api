@@ -1,3 +1,22 @@
+## Raleigh Competition GS Gran Sport cranksets — 2026-11-28
+
+The 1977 US Competition GS description explicitly names a three-pin alloy cotterless crankset with an alloy disc guard. The 1978 and 1979 US specifications name a Campagnolo Gran Sport 42/52T double with 170 mm cranks. Both catalogue portraits show three spider arms and three chainring attachment points. Campagnolo No. 17a, printed pp. 10–11 and 30, illustrates the three-pin Sport double as 3320. [1977 US catalogue](https://threespeedhub.com/wp-content/uploads/2013/04/Raleigh-Rampar-1977-US.pdf), [1978 US printed p. 4](https://sheldonbrown.com/retroraleighs/catalogs/Raleigh-Catalog-1978.pdf#page=4), [1979 US catalogue](https://labibleduvelocataloguesraleigh.blogspot.com/p/raleigh-1979.html), [1979 Competition GS portrait](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQrHTcFN58RfHlVN6Q_TsGcLBk-wHvo-_JKFEAGkzPh72lW5bGoA8vF5o0L4157JbugLMakTsgWMzd0F-9PkHepaZKm1hpzZZ34Ar4y47WlKav3VKXT6Y8fw2pfHvmteYI4gYh4SNa4L7I/s1600/02_competition_touring.jpg), [Campagnolo No. 17a](https://www.campyonly.com/history/catalogs/catalog_17a.pdf).
+
+| Record | Previous → applied | Source |
+| --- | --- | --- |
+| Campagnolo 3320 Gran Sport / Sport crankset 1476 | 1970–1976 → 1970–1979, source 549 → 222 | The 1979 Raleigh US catalogue attests the fitment. The 1976 Holdsworth specifications and the older specimen weight remain in the description. [1979 specification chart](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8jtzVHyg_b1i_11Xa-glHTl72OXI7uyN7W0neYWSzgWCSMAj3wWmZTC9NqDeYRzbdU6cKpm0SoWhmhopzV2nUIH1I8TclnmLKbOnB-cHCllYnjCgqblRR2LapzIcswanSdZirooj62Gpg/s1600/09_specifications.gif). |
+| 1977 Competition GS spec 4455 | Retain 1476 | 1977 Raleigh US source 131. |
+| 1978 Competition GS spec 5854 | 1472 → 1476 | 1978 Raleigh US source 145, bike 326, Crankset label 38. |
+| 1979 Competition GS spec 8076 | 1472 → 1476 | 1979 Raleigh US source 222, bike 460, Crankset label 38. |
+
+The two relinked specs keep the original value `Campagnolo Gran Sport cotterless 42/52T 170mm` and their existing source references. The generator change scopes this value to Competition GS in 1978–1979 and preserves the existing 1472 fallback. The Colnago Export close-up shows a five-arm Gran Sport crank, supporting its 1472 link. The Export sheet is undated and indexed around 1980 by Ebykr. Its database year of 1979 is an attribution. The five-arm 0304 date range remains 1980–1985 and the Export date flag remains open. [Colnago Export scan](https://ebykr.com/wp-content/uploads/2026/10/ebykr-colnago-catalog-sheets-via-cavour-11-p02.jpg), [Colnago catalogue attribution](../../../ingest-bike-specs/references/known-catalogs/colnago.md), [Campagnolo five-arm 0304 listing](https://ebykr.com/library/campagnolo-usa-parts-sheets/).
+
+The previous 1476 description was `Italian three-pin alloy Sport crankset with 170mm arms and black axle; 1976 retailer offered riveted double-ring pairs, 42/50, 42/51, 42/52 or 42/53T. Prior record: 635g, 52/42 with bolts and cups.` The applied description is `Italian three-pin alloy Sport double, 170 mm arms and black axle. Riveted pairs in 42/50, 42/51, 42/52 or 42/53T listed in 1976. Raleigh lists 42/52T on the 1978-79 Competition GS. Prior 52/42 listing: 635 g with bolts and cups.`
+
+The approved transaction updated one crankset and two bike specs. Live readback confirmed the component dates, description and sources, the two corrected links, and the existing 1977 Raleigh and Colnago Export mappings. The quality report found zero integrity errors and confirmed that flags 4455, 5854 and 8076 cleared, lowering the total from 145 to 142. With the scoped generator patch applied, the comparison across 118 catalogues and 24,829 specs found zero gained or changed mappings and the same 15 Huret losses. Replaying the SQL affected zero rows. All 14 tests passed.
+
+To restore, verify the applied row values, restore specs 5854 and 8076 to 1472, restore the 1476 source, end year and description, and revert the scoped override.
+
 ## Bianchi, Colnago, Miyata, Raleigh, Campagnolo and Cinelli fitments — 2026-11-28
 
 | Component | Previous → applied dates and source | Evidence |
