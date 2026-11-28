@@ -1175,6 +1175,8 @@ The Japanese catalogue's first row on p. 9 prints Regina CX, 13–21T, seven spe
 
 Applied on approval: added `Regina CX-S (7 speed)` as 12881 and linked Japanese Proto spec 19371 from NULL to 12881 with a scoped generator override. Readback confirmed source 358 and the US Proto's existing Omega Strada XL Hardox rim link 26557 → 4958. The 118-catalogue comparison matched baseline, the integrity report found zero errors and no new review flags, replay changed zero rows, and all 14 tests passed. [Bianchi US catalogue, p. 15](https://www.bikecatalogs.com/download/2798#page=15), [Regina component record and restoration details](../../../ingest-component-catalog/references/known-catalogs/regina.md#seven-speed-cx-s--2026-11-28).
 
+The Japanese X-4's 13–23T seven-speed Regina CX freewheel spec 19389 also links to 12881 after the scoped follow-up. [Fitment and validation](../../../ingest-component-catalog/references/known-catalogs/regina.md#seven-speed-cx-s--2026-11-28).
+
 ### Peregrine shifter link — 2026-11-28
 
 The Japanese Peregrine (bike 1148) lists `Shimano Deore DX HG thumbshifters, top-pull` and a seven-speed cassette. Shimano's 1991 group chart specifies SL-MT62 as the seven-speed Deore DX thumb shifter. The US Peregrine spec 26696 already links to the same component. Bianchi gives no model code, so the Japanese fitment is inferred from the group, shifter type and gearing. [Shimano 1991 component chart](https://vintagecannondale.com/cannondale/shimano/Shimano91e.pdf).

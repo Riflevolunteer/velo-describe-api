@@ -4,7 +4,17 @@
 
 Added **12881 `Regina CX-S (7 speed)`**, Freewheels, UUID `494577bb-bbb7-4d29-83d9-be7335274e1f`, and source 493. The Pinarello Montello 85 SLX table names Regina CXS at seven speeds. Bianchi's Japanese Proto and X-4 specify seven-speed Regina CX in 13–21T and 13–23T, respectively. Berto's period technical guide identifies CX-S as the narrow-spaced seven-speed configuration. The record uses 1985–1991 as the documented catalogue span. [Pinarello 1985, p. 7](https://bikalog.org/api/view/Pinarello/1985/pinarello-1985.pdf#page=7), [Bianchi Japan, p. 9](https://2velo.com/wp-content/uploads/2014/03/1991-catalog-p0911.jpg), [Berto, pp. 110–111](https://notfine.com/bikes/books/Bicycling%20magazine%27s%20complete%20guide%20to%20upg%20-%20Berto%2C%20Frank%20J.pdf).
 
-The near-duplicate candidate 2169 is the six-speed CX/CX-S configuration. The sprocket count distinguishes it from 12881, and `duplicate-classify.js` records the reviewed pair. Near and parenthetical duplicate reports then returned zero pairs for Regina freewheels. The approved link covers Japanese Proto spec 19371. Live readback also found Montello 85 SLX 25988, Cinelli 860 Record Corsa 2309 and Japanese X-4 19389 unlinked. To restore, set 19371 to NULL if it still links to 12881, remove its override and the reviewed pair, and check for subsequent references before removing 12881. [Application and validation](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#proto-rear-cluster-and-us-rims--2026-11-28).
+The near-duplicate candidate 2169 is the six-speed CX/CX-S configuration. The sprocket count distinguishes it from 12881, and `duplicate-classify.js` records the reviewed pair. Near and parenthetical duplicate reports then returned zero pairs for Regina freewheels. The initial approved link covered Japanese Proto spec 19371. To reverse the initial link, set 19371 to NULL if it still links to 12881 and remove its override. Check all subsequent references and remove the reviewed pair before deleting the component. [Application and validation](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#proto-rear-cluster-and-us-rims--2026-11-28).
+
+Applied on approval: the following freewheel specs went from NULL to **12881**, with overrides scoped by catalogue wording, bike and year. The Pinarello and Cinelli catalogues give the CXS name explicitly. The Japanese Bianchi fitment follows from the CX name and seven-speed configuration.
+
+| Bike | Spec | Catalogue source | Printed fitment |
+| --- | --- | --- | --- |
+| 1985 Pinarello Montello 85 SLX | 25988 | 493 | Regina CXS 7 speed |
+| 1986 Cinelli 860 Record Corsa | 2309 | 45 | Regina CXS 7-speed |
+| 1991 Bianchi X-4 (JP) | 19389 | 358 | Regina CX 13–23T 7-speed |
+
+Live readback verified all three links and catalogue sources. The guarded update changed three rows and replay changed zero. The comparison across 118 catalogues matched baseline, the integrity report found zero errors and no new review findings, and all 14 tests passed. To reverse these three links, restore each spec to NULL if it still links to 12881 and remove the three scoped overrides.
 
 ## Holdsworthy 1967–68 transmission check — 2026-11-24, read-only
 

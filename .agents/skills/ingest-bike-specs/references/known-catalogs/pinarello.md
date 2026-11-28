@@ -170,13 +170,14 @@ Reviewed and validated links (all compatible with DB categories/dates):
   consistent with Guida1985 detail already on that row and earlier reviewed
   Nuovo Pro naming decisions. Regina CX/CXS chains →1384, CX6 freewheel
   →2169, explicit Oro6 freewheels →2194 (four).
+- Montello 85 SLX `Regina CXS 7 speed` freewheel spec 25988 links to 12881 as of 2026-11-28. [Fitment and validation](../../../ingest-component-catalog/references/known-catalogs/regina.md#seven-speed-cx-s--2026-11-28).
 
 Blocked automatic guesses: Gipiemme pedal3751 ends1982 (no modern track model
 code given); Vittoria Sport PE6901 is1987; generic Ambrosio Montreal does not
 establish Nuovo Montreal Crono9175; plain Regina Oro does not identify BX1380
 rather than standard Oro1382. Those plus bare Oro chain remain NULL. Pista
 crank/post, generic bars/Concor saddles, Campagnolo Record Strada rim, spokes,
-rim alternatives and CXS7 freewheel remain text. Clement Crit. cotton remains
+and rim alternatives remain text. Clement Crit. cotton remains
 NULL: named cotton candidate8972 ends1984; no component dates changed. These
 are recorded evidence decisions, not automatic source-hunt tasks.
 

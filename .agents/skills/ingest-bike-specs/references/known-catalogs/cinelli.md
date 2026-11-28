@@ -49,7 +49,7 @@
   cells, frame tubing.
 - Regression: all other catalogs unchanged.
 
-- 2026-10-30: 1986 860 Record Corsa "Regina CXS 7-speed" left unlinked by decision (2169 CX/CX-S is the 6-speed only).
+- 2026-11-28: 1986 860 Record Corsa `Regina CXS 7-speed` spec 2309 linked to seven-speed CX-S component 12881. The earlier hold was based on the six-speed record 2169. [Freewheel evidence and validation](../../../ingest-component-catalog/references/known-catalogs/regina.md#seven-speed-cx-s--2026-11-28).
 
 
 ## 860 Record Corsa brake link — 2026-11-07
