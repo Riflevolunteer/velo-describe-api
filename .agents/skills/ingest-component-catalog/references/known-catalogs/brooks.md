@@ -102,6 +102,8 @@
 
 ## Brooks "Saddle-Comfort" catalogue — c. 1938 (bulgier.net `1937_cy.pdf`, data_source 284)
 
+The [verified 1938 spring-seat heights](#1938-spring-seat-heights--2026-11-28) supersede the earlier hold recorded in this section.
+
 **Unverified heights removed, 2026-11-25:** With user approval, removed the unsupported 1938 height fractions from S25/NH 9812 (10¾ × 6¾ × 2⅞ to 10¾ × 6¾ inches) and S20/2 9814 (11 × 11 × 3⅜ to 11 × 11 inches). The 1937 values below do not establish the 1938 heights. Two guarded updates affected two rows; readback confirmed the descriptions, unchanged 1938 dates and source 284; rerun affected zero. To restore the former claims, verify the current descriptions before reinstating the old fractions. Seek a legible 1938 original before adding verified heights.
 
 **Sharper-scan hunt, 2026-11-25:** Rechecked the public [Ebykr List 265 second edition](https://ebykr.com/library/brooks-1938-catalog-saddle-comfort-list-no-265-2nd-edition/), archive and model guide, the [Bike Catalogs Brooks index](https://www.bikecatalogs.com/brand/brooks), and the [IceniCAM document index](https://www.icenicam.org.uk/download/infolist.pdf), plus text and image searches for the two model codes. Ebykr states it holds the missing pages but the online selection still omits the spring-seat table and individual model descriptions; its 1938 S25/NH model-guide entry has no measurements. The 1939 Claud Butler catalogue names S25/NH as a fitment but gives no measurements. IceniCAM lists Brooks 1932 and 1965 catalogues, not an online 1938 copy; the Bike Catalogs index lists 1937 but no 1938 edition, and direct retrieval of its index was unavailable to the web tool. No sharper 1938 copy or independent transcription of printed pages 27–29 was found. Live readback still records 2⅞ in for 9812 and 3⅜ in for 9814; these are unverified 1938 fractions and are not confirmed by the 1937 dimensions. No database changes were made. Reopen on a new legible scan or accessible dated original.
@@ -164,6 +166,17 @@
   extended); the sports "B18 Champion" and the four-wire "B18" are two lines in the price table, so two rows;
   5271 B18 Messenger (later model), 5282 B66 / 9789 B66L (1938 lists only the B66 Champion Ladies), 5309 B17
   Champion Lightweight (1936, not the Flyweight), 5298 Release and 5299 S22/1 left alone.
+
+### 1938 spring-seat heights — 2026-11-28
+
+Extracted the embedded images directly from the [registered Brooks catalogue](http://bulgier.net/pics/bike/Catalogs/Brooks/1937_cy.pdf#page=15), source 284, and compared enlarged crops of the summary table on printed p. 27 (PDF p. 15) and the model entries on printed p. 28 (PDF p. 16). In both places the height fractions match the ¾ glyph in the S25/NH length and width. The table repeats 3¾ for all three S20/2 finishes and defines height as the distance from the centre of the clip bolt to the seat surface. These direct 1938 readings supersede the earlier hold and the discarded 2⅞ and 3⅜ figures. The 1937 catalogue agrees on the heights and gives different weights.
+
+Applied and verified on 2026-11-28. Two guarded updates changed two descriptions. Live readback confirmed the dimensions below, 1938–1938 dates, source 284 and zero bike links on both rows. Replaying the SQL affected zero rows. The before and after mapping reports matched across 118 catalogues and 24,829 specs. The database quality reports matched with zero errors, and all 14 test suites passed. To reverse the description changes, verify the applied values before restoring the previous text.
+
+| Component | Previous text | Applied text |
+| --- | --- | --- |
+| 9812 Brooks S25/NH | `10¾ x 6¾in` | `10¾ x 6¾ x 2¾in` |
+| 9814 Brooks S20/2 | `11 x 11in` | `11 x 11 x 3¾in` |
 
 ## Brooks "The Finishing Touch for Every Bicycle" brochure, "A Sturmey Archer Product" — c. 1991-95 (seller photos, data_source 345)
 

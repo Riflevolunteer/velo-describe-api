@@ -2072,6 +2072,10 @@ unlinked front carrying generic Super Record wording identifies the braze-on
 mount. The live quality report had zero errors and removed exactly the date
 conflict on spec 2290. All 14 test files passed.
 
+### Battaglin Super Record front fitment — 2026-11-28
+
+The c. 1981 [Battaglin catalogue, p. 3](https://ebykr.com/library/battaglin-catalog-about-1981/#p3) explicitly names the Campagnolo Super Record front changer on the Mod. Campagnolo. The same model appears in the [1981–82 factory price list](https://ebykr.com/library/battaglin-price-list-1981-82/). The [p. 2 photograph](https://ebykr.com/wp-content/uploads/2026/11/ebykr-battaglin-catalog-about-1981-p02-scaled.webp) shows the fitted changer, but its pivots and mounting hardware are too indistinct to confirm the black-arm clip-on assembly. The [1981 Holdsworthy gear ensemble](https://ebykr.com/library/holdsworth-1981-aids-catalog/) instead explicitly pairs a Nuovo Record front with the Super Record rear. The Battaglin listing supports early use of the front's name. Row 2313's formal date boundary and the separate 1978 Bianchi Barcellona fitment on spec 12484 still require distinguishing evidence.
+
 ### No. 18 assembly and date follow-up — 2026-11-22
 
 Reviewed the [December 1986 No. 18 printing](https://velobase.com/CatalogScans/Campagnolo/Campy1985_catalog18.pdf)
