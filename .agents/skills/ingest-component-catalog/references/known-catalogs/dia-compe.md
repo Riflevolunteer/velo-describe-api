@@ -829,6 +829,14 @@ Readback confirmed all eight component records and both bike links; SQL replay a
 - Unresolved: 161, 164, GC200, NGC200 still have no source; they need a
   Dia-Compe catalogue between 1974 and 1986.
 
+### No. 135 touring lever description review — 2026-11-28
+
+The [1964 Dia-Weinmann lever parts page](https://cyclespeugeot.web.fc2.com/catalog/yoshigai64/1964_dia-weinmann_03l.jpg), source 216, identifies 135.1 as the lever with bracket and specifies 136.22 and 136.235 bands at 22 and 23.5 mm. [Tomoda, April 1974, p. 43](https://cyclespeugeot.web.fc2.com/catalog/diacompe/tomoda-wpl_197404_43.jpg), source 193, shows the flat-type No. 135 pair with a 130 g listing. The [1986 maker catalogue, p. 17](https://cyclespeugeot.web.fc2.com/catalog/yoshigai86/1986dc_20.jpg), gives 22.2 or 23.8 mm and 62 g for the clear-anodised 135. Its [p. 20](https://cyclespeugeot.web.fc2.com/catalog/yoshigai86/1986dc_23.jpg) shows the separate 20° and 45° bent 135MT20/135MT45 levers and lists 62 g for both. The [c.1994 guide, p. 5](https://cyclespeugeot.web.fc2.com/catalog/yoshigai94/yoshigai94_04.jpg), source 218, still illustrates No. 135.
+
+**Applied and validated.** `Flat touring lever. 1964 bands: 22/23.5 mm. Tomoda lists the set at 130 g in 1974. 1986: clear-anodised, 22.2/23.8 mm, 62 g. Bent 135MT20/MT45: 20°/45°, both listed at 62 g. Plain 135 still listed c.1994.` Live readback verified the 204-character description, 1964–1994 dates, source 218 and zero bike links. The guarded batch updated three rows and replay changed zero. The quality report cleared the three description-length flags and found zero errors.
+
+To reverse this row, verify the current description and UUID `d58dca5d-bf7d-11f1-a2df-02fea3763e8d` before restoring `Dia-Compe 135, touring lever, Japan. Touring lever, clear anodized, 22.2 or 23.8mm clamp, 62g; 135MT20 / 135MT45 bent 62g (1986). In 1964 and 1974 the #135 was a flat-type light alloy lever (130g per set), clamped like a drop-bar lever. Still 135 in 1994.`.
+
 ## 2026-10-18 re-check of the 1986 catalogue and search for other Dia-Compe sources (no rows changed)
 
 - Diffed the bmxmuseum scans (data_source 102) against the live DB: every

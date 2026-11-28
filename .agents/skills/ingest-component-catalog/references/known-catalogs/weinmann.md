@@ -349,6 +349,14 @@ Row 7922 ends at exactly 255 characters with “730 / 730 sets”. This is a com
   only dated 1981); 1981 reach figures differing ~1mm from c. 1971 not
   carried.
 
+### AG 605 rear pivot description review — 2026-11-28
+
+The [October 1981 Weinmann parts catalogue, p. 5](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhycRd6VirdeUQ-k0G7lq2stxlZAHZ3NCxuY45TBydth1WMDcA3i__ridX48RLvHHcVGvtPK1OLn6ibU1Rwp-cq3TkxZSwtgQe7_JumX4GJJEHzcGDM6pt7JXJjjIAN9QJYJ3A_ILq1CXg/s1600/WEINMANN+V%25C3%2589LOS+1981+%25284%2529.jpg), source 162, lists 4200-5 as the complete rear pivot bolt and 4300-5 as the short complete rear bolt for ESGE/Pletscher bridges. It also identifies the 46–60 mm reach, quick release 67, Delrin bushing 1485, 149-1 hand lever and 48-WX shoes. The previous description gave only the short rear bolt. Live 8642 spans 1978–1986 and has 22 bike links. Source 317 is the [Falcon fitment attestation](../../../ingest-bike-specs/references/known-catalogs/falcon.md#1986-falcon--1986_falcon_speccsv-19-bikes-402-specs-64-linked-data_source-317-gb) for the existing later date.
+
+**Applied and validated.** `Side-pull, 46–60 mm reach. Quick release 67, Delrin bush 1485, lever 149-1, 48-WX shoes. Rear pivot 4200-5, with short 4300-5 for ESGE/Pletscher bridges. Markings vary: incised (with or without cap nut), inset lettering or black labels.` Live readback verified the 236-character description, 1978–1986 dates, source 317 and the same 22 linked bike specs. Source 162 supplies the parts evidence. The guarded batch updated three rows and replay changed zero. The quality report cleared the three description-length flags and found zero errors.
+
+To reverse this row, verify the current description and UUID `6a201557-c4ef-11f1-a2df-02fea3763e8d` before restoring `Weinmann AG 605, Switzerland. Side-pull, 46-60mm reach, quick release 67, Delrin bushing 1485, rear pivot 4300-5 for ESGE / Pletscher bridges, lever 149-1, shoes 48-WX. Variants: incised lettering, with or without cap nut; inset lettering or black labels.`.
+
 ## Weinmann Sports Inc. product leaflets — c. 1987 (labibleduvelocataloguesweinmann.blogspot.com, 3 leaflets)
 
 - `data_source` 163, label "Weinmann Sports Inc. product leaflets (c.

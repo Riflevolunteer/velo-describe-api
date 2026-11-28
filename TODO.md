@@ -23,6 +23,7 @@ Keep actions here; use [existing notes](.agents/skills/ingest-component-catalog/
 
 ## Data quality
 
+- Add the dated Peugeot tariff and the Savoie and Cyclo specification pages to the citation for existing source 321. [Verified edition evidence](.agents/skills/ingest-bike-specs/references/known-catalogs/peugeot.md#1989-peugeot-fr--1989_peugeot_fr_speccsv-fr-data_source-321-23-bikes-435-specs-81-linked).
 - Continue comparing descriptions at the 255-character limit and generic bike-link identities with source evidence using `quality-report.js`.
 
 ## Waiting for distinguishing evidence
@@ -49,7 +50,7 @@ Reopen these when the specified material becomes available; existing ambiguity a
 
 - **Ambrosio California 12686 / Off Road Durex 9771:** obtain a maker crosswalk or comparably coded specimens to determine whether they overlap. [Evidence](.agents/skills/ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#ambrosio-california-coverage-triage--2026-11-25).
 
-- **Stronglight A9 3112:** obtain a dated original fitment or maker crosswalk showing the France locknut and the meaning of A9H, including the 1989 Peugeot fitments. [Evidence](.agents/skills/ingest-component-catalog/references/known-catalogs/stronglight.md#a9-3112-fitment-and-date-review--2026-11-25-applied-and-validated).
+- **Stronglight A9 3112:** verify the France-marked locknut on an original 1989 Peugeot Cyclo or Savoie fitment and establish what A9H denotes from a marked specimen or maker crosswalk. [Evidence](.agents/skills/ingest-component-catalog/references/known-catalogs/stronglight.md#a9-3112-fitment-and-date-review--2026-11-25-applied-and-validated).
 
 - Obtain a legible model code or comparable rim and hub measurements for the legacy five-spoke Gipiemme specimen. [Coded wheel comparisons](.agents/skills/ingest-component-catalog/references/known-catalogs/gipiemme.md#tecno-c946-provenance-correction--2026-11-28).
 

@@ -729,6 +729,14 @@ This supersedes historical references below to 1473 as a separate live row.
   shell" repeat, D5258F61-…); retitled 3261 → "HiLo, Record (high-low
   flange rear)" with the 1982 catalogue description, years 1980-82.
 
+### HiLo 3261 spacing and description review — 2026-11-28
+
+The [1978 Bike Warehouse catalogue, p. 5](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgeiK9y1K8i8adDsbjnaVrn6gAgx_BrT4facmmx4-r08l-Zf6hws1dtOrcYyINGFdnetfyazd_2xl9nm9verMB6W-H_0_DTgbBmrfbhrUXnaiSSmT0oB0R5lyQBJkJQZEF2JtOsNTpT_9h2/s1600/BICYCLE+CATALOG+1978+%252832%2529.jpg), source 246, lists the Special Hi-Lo flange pair among its English-thread quick-release Campagnolo hubs. Its axle-and-spacer offer is printed separately and does not identify a HiLo-specific six-speed configuration. The [1982 US maker catalogue, p. 18](https://www.campyonly.com/history/catalogs/1982_olympic_catalog.pdf#page=18), source 10, illustrates the large drive-side and small left flange on the rear and pairs it with a small-flange front. The footnote limits the catalogue configuration to English threading and five-speed spacing. The [VeloBase entry attached to 3261](https://www.velobase.com/Pages/ViewComponent.aspx?ID=D168B7D1-F98D-40E5-89E9-713E5FFEB8AE) reports 126 mm and lists both English and Italian threading in its attributes. The catalogue and specimen fields do not establish whether the pictured hub left the factory with 126 mm spacing.
+
+**Applied and validated.** `Record road quick-release rear hub with a high drive-side and low left flange. Campagnolo's 1982 US catalogue pairs it with a small-flange front and specifies English threading and five-speed spacing. VeloBase reports 126 mm rear spacing.` Live readback verified the 238-character description, 1978–1982 dates, source 246 and zero bike links. The guarded batch updated three rows and replay changed zero. The quality report cleared the three description-length flags and found zero errors.
+
+To reverse this row, verify the current description and UUID `D168B7D1-F98D-40E5-89E9-713E5FFEB8AE` before restoring `Campagnolo HiLo Record rear hub, small flange on the left and large flange on the right, quick release, English thread, 5-speed spacing only, sold with a matching small-flange front hub, Italy. Campagnolo USA catalog (1982); absent from Cat. n. 18 (1985).`.
+
 ## Campagnolo Catalogue n. 18 bis, English edition — December 1986 (Campy1986_Catalog18bis/, 54 JPGs)
 
 - Vicenza printing, back cover "12/86". Printed page = JPG number - 1
