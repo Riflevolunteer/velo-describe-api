@@ -1825,6 +1825,8 @@ const COMPONENT_OVERRIDES = {
     'shimano freehub quick release 36h': [{ from: 1990, to: 1992, id: 3528 }], // FH-HG20, 200GS (Boardwalk)
     'shimano cs hg50 36h': [{ from: 1990, to: 1993, id: 3572 }], // FH-HG50, Exage (catalogue prints the cassette code)
     'shimano hyperglide 50 36h': [{ bike: 'Forza', from: 1991, to: 1991, id: 3572 }], // Exage FH-HG50 rear freehub.
+    'suntour xc ltd 36h': [{ bike: 'Sika', from: 1991, to: 1991, id: 12274 }], // US cassette build: FH-XL00-7 rear freehub.
+    'suntour xc ltd': [{ bike: 'Sika', from: 1991, to: 1991, id: 12273 }], // Japanese 13–28T build: inferred HB-XL00-R threaded rear hub.
     'suntour xc pro 36h grease guard': [{ from: 1990, to: 1990, id: 3628 }], // XC Pro rear freewheel hub (these bikes have freewheels)
     'suntour xc pro 32h grease guard': [{ from: 1990, to: 1990, id: 3628 }], // XC Pro rear freewheel hub
     'suntour xc comp 36h': [
@@ -1970,10 +1972,12 @@ const COMPONENT_OVERRIDES = {
   },
   Brakes: {
     'suntour xce balance response system': [{ bike: 'Ibex', from: 1991, to: 1991, id: 8035 }],
+    'suntour xc ltd': [{ bike: 'Sika', from: 1991, to: 1991, id: 8031 }], // Japanese Sika: CT-XL00.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
     'campagnolo delta record century finish': [{ bike: 'Proto', from: 1991, to: 1991, id: 11813 }],
     'dia compe 986 titanium finish balance response system': [{ bike: 'Equinox', from: 1991, to: 1991, id: 663 }, { bike: 'Grizzly', from: 1991, to: 1991, id: 663 }],
     'suntour x 1 balance response system': [{ bike: 'Volpe', from: 1991, to: 1991, id: 8032 }],
+    'suntour xc ltd balance response system': [{ bike: 'Sika', from: 1991, to: 1991, id: 8031 }], // CT-XL00.
     'shimano ultegra super shimano linear response': [{ bike: 'Virata', from: 1991, to: 1991, id: 966 }],
     'shimano rx100 super shimano linear response': [{ bike: 'Eros', from: 1991, to: 1991, id: 1007 }],
     'shimano exage 400ex shimano linear response': [{ bike: 'Forza', from: 1991, to: 1991, id: 1000 }],
@@ -5104,6 +5108,7 @@ const COMPONENT_OVERRIDES = {
   Freewheels: {
     'regina cx 13 21t 7 speed': [{ bike: 'Proto', from: 1991, to: 1991, id: 12881 }], // 1991 Bianchi Japan p.9: seven-speed CX-S family.
     'regina cx 13 23t 7 speed': [{ bike: 'X-4', from: 1991, to: 1991, id: 12881 }], // 1991 Bianchi Japan p.9: same seven-speed family as Proto.
+    'suntour 13 28t 7 speed': [{ bike: 'Sika', from: 1991, to: 1991, id: 7994 }], // Japanese Sika: SunTour 1991 XC-LTD chart lists FW-AL10-K7 in this ratio.
     'regina cxs 7 speed': [
       { bike: 'Montello 85 SLX', from: 1985, to: 1985, id: 12881 },
       { bike: '860 Record Corsa', from: 1986, to: 1986, id: 12881 },
