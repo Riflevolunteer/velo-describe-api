@@ -688,6 +688,8 @@ The [1991 printed p. 20 scan](https://www.disraeligears.co.uk/site/00_main_image
 
 Retain 1989–91 as the documented model-year range for 2634 and record the earlier specimen date separately. Live readback verified the 28.6 mm description and the single family-level link to 1989 Bianchi Brava spec 18447. The SunTour front-derailleur parenthetical-name report found zero pairs. This review made no database or mapping changes.
 
+A [second retailer listing](https://en.der-ritzler.de/collections/new-hits/Products/suntour-gxp-front-derailleur-31-8mm-clamp), stock g0004319, also claims 31.8 mm for FD-GP00-SSH. The searchable listing provides the claim but no verifiable measurement, and the product photos could not be retrieved. The clamp hold remains open.
+
 ## SunTour GPX shifter family review — 2026-11-27
 
 The [1989 SunTour GPX catalogue scans](https://equusbicycle.com/bike/suntour/suntourscans.html) are source 86 for 6286 SL-GP00-B (braze-on, 80 g) and former 6287 SL-GP00-C (28.6 mm clamp-on, 100 g), AccuShift I.F.C. versions. The separate 11098 SL-GP10-B/C is sourced to the [1991 equipment catalogue](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1991.html) and described as AccuShift Plus; it carries a 1990–91 range. Different codes alone do not establish the redesign or a precise changeover, so retain that family separately pending a component-level crosswalk. Before the merge none of the three records had bike links.

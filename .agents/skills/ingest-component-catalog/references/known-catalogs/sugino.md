@@ -54,6 +54,8 @@ and then-current dates. The Fuji evidence above now extends the component's
 latest documented fitment to 1982. Revisit spec 924 if a readable original-fitment
 photo or coded specification surfaces.
 
+Photo follow-up, 2026-11-28. The [Bianchi catalogue photograph](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1983-bianchi-catalog-p03.jpg) shows a slotted spider and relieved outer ring, with no readable model stamp. [Bikecology 1981 pp. 17–19](https://ebykr.com/library/bikecology-1981-catalog/) distinguishes the Compe and Custom by the rings, cups and bolt covers and lists a shared replacement arm. An [owner's report](https://www.bikeforums.net/classic-vintage/82417-vintage-bianchi.html) gives a Mighty Competition chainring marking on a similar Bianchi missing its model decals. The bike's exact model and the ring's originality are unverified. Spec 924 remains provisional.
+
 ## Bikecology Maxy Type II identity — 2026-11-20, applied and validated
 
 Selected the existing Bikecology/Maxy II quality TODO. Re-read original
