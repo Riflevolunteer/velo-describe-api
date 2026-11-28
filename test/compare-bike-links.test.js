@@ -178,7 +178,7 @@ test('Bottecchia keeps the printed edition date and does not invent a chain from
   } finally { fs.rmSync(dir, { recursive: true }) }
 })
 
-test('Bottecchia group links stay scoped and incomplete model descriptions cannot select variants', () => {
+test('Bottecchia links stay scoped and select only reviewed variants', () => {
   const group = 'GRUPPO CAMPAGNOLO NUOVO RECORD'
   const records = [
     { component_id: 2297, category: 'Front Derailleurs', title: 'Campagnolo 1052/1 Record' },
@@ -189,7 +189,8 @@ test('Bottecchia group links stay scoped and incomplete model descriptions canno
     { component_id: 3708, category: 'Pedals', title: 'Campagnolo 1037 Record Strada' },
     { component_id: 3259, category: 'Hubs', title: 'Campagnolo Nuovo Record' },
     { component_id: 5749, category: 'Seat Posts', title: 'Campagnolo Nuovo Record' },
-    { component_id: 3233, category: 'Hubs', title: 'Campagnolo Nuovo Tipo' },
+    { component_id: 3232, category: 'Hubs', title: 'Campagnolo 1253, Nuovo Tipo (large flange, kidney bean holes, quick release axles)' },
+    { component_id: 3233, category: 'Hubs', title: 'Campagnolo 1253, Nuovo Tipo (large flange, round holes)' },
     { component_id: 4120, category: 'Rear Derailleurs', title: 'Campagnolo Gran Turismo' },
     { component_id: 4162, category: 'Rear Derailleurs', title: 'Campagnolo Valentino Extra' },
     { component_id: 99999, category: 'Front Derailleurs', title: 'Campagnolo Gran Turismo' },
@@ -203,7 +204,10 @@ test('Bottecchia group links stay scoped and incomplete model descriptions canno
   }
   assert.equal(match(group, 'Hubs', 'Professionale'), null)
   assert.equal(match(group, 'Seatpost', 'Professionale'), null)
-  assert.equal(match('CAMPAGNOLO NUOVO TIPO large flange with quick release', 'Hubs', "Giro d'Italia"), null)
+  const giroHubs = 'CAMPAGNOLO NUOVO TIPO large flange with quick release'
+  assert.equal(match(giroHubs, 'Hubs', "Giro d'Italia").component_id, 3233)
+  assert.equal(match(giroHubs, 'Hubs', "Giro d'Italia", 1973), null)
+  assert.equal(match(giroHubs, 'Hubs', 'Other model'), null)
   for (const bike of ['Gran Turismo', 'Special', 'Lady Special']) {
     assert.equal(match('CAMPAGNOLO NUOVO TIPO, large flange, quick release', 'Hubs', bike), null)
   }

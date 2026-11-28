@@ -16,3 +16,11 @@ Bike 1346 is Bottecchia, source 446. Front spec 23307 and rear spec 23308 share 
 The guarded update affected two rows and replay affected zero. Readback verified both links, the original spec text and raw labels, source 446 and the recorded component dates. The generator overrides match the exact text, bike and year. To reverse, clear the links guarded by 2297 and 4131 respectively and remove the two overrides.
 
 The comparison across 118 catalogues resolved only the two approved spec differences and retained the 15 unrelated Huret losses. The quality report had zero errors and flagged spec 23308 for the expected date review. All 14 test suites passed.
+
+### Giro d’Italia hub fitment review — 2026-11-28
+
+Spec 23315 (bike 1346, source 446) reads `CAMPAGNOLO NUOVO TIPO large flange with quick release`. The [September US catalogue, p. 3](https://web.archive.org/web/20110522004035im_/http://velo-pages.com/main.php?g2_view=core.DownloadItem&g2_itemId=28003&g2_serialNumber=2) gives the hub family and axle type. The photograph does not resolve the flange openings. Campagnolo identifies that configuration as set 1253, front 1266 and rear 1267. On user approval, linked NULL → **3233**, the standard photographed round-hole pair, as a provisional fitment. The kidney-bean pair **3232** is a distinct specimen and the bicycle catalogue supplies no evidence for that variant. The published 1972 date of the kidney-bean specimen does not identify the factory fitment. [Campagnolo No. 16, printed p. 18](https://ebykr.com/library/campagnolo-catalogue-16/) · [Photographic comparison and component reconciliation](../../../ingest-component-catalog/references/known-catalogs/campagnolo.md#bikecology-nuovo-tipo-reconciliation--2026-11-18-applied-and-validated).
+
+The guarded update affected one row and replay affected zero. Readback verified 3233, the original text, Hubs raw label and source 446. Gran Turismo, Special and Lady Special specs 23330/23345/23360 still have NULL links. The override matches the exact Giro d’Italia text and 1972 year, and the regression test checks that scope. To reverse, clear spec 23315 guarded by 3233 and restore the original NULL override.
+
+The comparison across all 118 catalogues resolved only the approved hub difference and retained the prior Huret findings. All 14 test suites passed.

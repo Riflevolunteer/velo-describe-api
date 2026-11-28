@@ -1637,7 +1637,7 @@ const COMPONENT_OVERRIDES = {
     "front and rear campagnolo 1034 record low flange": [{"bike":"Team Champion","from":1979,"to":1979,"id":3259}],
     // Bottecchia US III: gruppo gives no flange; Nuovo Tipo gives no hole shape (3232/3233).
     'gruppo campagnolo nuovo record': [{ bike: 'Professionale', from: 1972, to: 1972, id: null }],
-    'campagnolo nuovo tipo large flange with quick release': [{ bike: "Giro d'Italia", from: 1972, to: 1972, id: null }],
+    'campagnolo nuovo tipo large flange with quick release': [{ bike: "Giro d'Italia", from: 1972, to: 1972, id: 3233 }], // User selected the standard 1253 round-hole pair.
     'campagnolo nuovo tipo large flange quick release': [{ bike: 'Gran Turismo', from: 1972, to: 1972, id: null }, { bike: 'Special', from: 1972, to: 1972, id: null }, { bike: 'Lady Special', from: 1972, to: 1972, id: null }],
     'q r l f campagnolo hubs': [
       { bike: 'Eddy Merckx Competition Model 100', from: 1973, to: 1973, id: 3260 },
