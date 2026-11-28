@@ -3812,6 +3812,7 @@ const COMPONENT_OVERRIDES = {
     'shimano ultegra sis hyperglide': [{ bike: 'Virata', from: 1991, to: 1991, id: 6144 }],
     'shimano 105 sc sis hyperglide': [{ bike: 'Alfana', from: 1991, to: 1991, id: 6133 }],
     'shimano exage 500ex sis hyperglide': [{ bike: 'Forza', from: 1991, to: 1991, id: 6176 }],
+    'shimano exage 300ex sis hyperglide': [{ bike: 'Premio', from: 1991, to: 1991, id: 6175 }], // SL-A400 seven-speed SIS family.
     'accushift plus multimount thumb shifters': [{ bike: 'Grizzly', from: 1991, to: 1991, id: 6311 }, { bike: 'Sika', from: 1991, to: 1991, id: 6310 }],
     'shimano deore dx hyperglide thumb shifters': [{ bike: 'Peregrine', from: 1991, to: 1991, id: 6156 }],
     'campagnolo syncro': [{ bike: 'Tre Cime', from: 1987, to: 1987, id: null }], // c.1987 Pinarello: first Syncro / C-Record / Syncro II not distinguished
@@ -5035,6 +5036,7 @@ const COMPONENT_OVERRIDES = {
       { bike: 'Virata', from: 1991, to: 1991, id: 1202 },
       { bike: 'Alfana', from: 1991, to: 1991, id: 7567 },
       { bike: 'Forza', from: 1991, to: 1991, id: 1195 }, // CS-HG50, inferred from the Exage 500EX shift equipment and gearing.
+      { bike: 'Premio', from: 1991, to: 1991, id: 1195 }, // CS-HG50, inferred from Exage 300EX and the 13–23T gearing.
     ],
     'shimano hyperglide 12 28t 7 speed cassette': [
       { bike: 'Peregrine', from: 1991, to: 1991, id: 7567 },
