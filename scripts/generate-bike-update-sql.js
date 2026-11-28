@@ -692,6 +692,7 @@ const COMPONENT_OVERRIDES = {
     "shimano altus st rs": [{"bike":"Nomade Sprint","from":1979,"to":1979,"id":null}],
     // Bottecchia US III, September 1972: grouped Nuovo Record equipment on pp.2–3.
     'gruppo campagnolo nuovo record': [{ bike: 'Professionale', from: 1972, to: 1972, id: 2297 }],
+    'campagnolo record with derailleur 10 speed': [{ bike: "Giro d'Italia", from: 1972, to: 1972, id: 2297 }], // Record 1052/1, second body.
     // These rear-mech names do not identify the accompanying front derailleur.
     'campagnolo gran turismo with derailleur 10 speed': [{ bike: 'Gran Turismo', from: 1972, to: 1972, id: null }],
     'campagnolo valentino extra with derailleur 10 speed': [{ bike: 'Special', from: 1972, to: 1972, id: null }, { bike: 'Lady Special', from: 1972, to: 1972, id: null }],
@@ -1119,6 +1120,7 @@ const COMPONENT_OVERRIDES = {
     'suntour vgt wide ratio (table); huret lux wide ratio (portrait)': [{ bike: 'Grand Touring', from: 1973, to: 1973, id: null }],
     // Bottecchia US III, September 1972, pp.2–7; keep the named rear equipment distinct.
     'gruppo campagnolo nuovo record': [{ bike: 'Professionale', from: 1972, to: 1972, id: 4125 }],
+    'campagnolo record with derailleur 10 speed': [{ bike: "Giro d'Italia", from: 1972, to: 1972, id: 4131 }], // User selected steel Record 1020 despite the stored 1970 end year.
     'campagnolo gran turismo with derailleur 10 speed': [{ bike: 'Gran Turismo', from: 1972, to: 1972, id: 4120 }],
     'campagnolo valentino extra with derailleur 10 speed': [{ bike: 'Special', from: 1972, to: 1972, id: 4162 }, { bike: 'Lady Special', from: 1972, to: 1972, id: 4162 }],
     // 1978 Motobecane US tables and model captions; reviewed crosswalks in motobecane.md.
