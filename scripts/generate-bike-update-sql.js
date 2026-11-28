@@ -5664,6 +5664,7 @@ const COMPONENT_OVERRIDES = {
     'nisi pista special': [{ from: 1982, to: 1988, id: 9225 }],
     // 1987 Bianchi: Ambrosio Super Elite (1985-88), which the other 1987 Bianchis print in full.
     'ambrosio elite': [{ from: 1985, to: 1988, id: 4909 }],
+    'ambrosio elite anodised': [{ bike: 'Trofeo', from: 1991, to: 1991, id: 4909 }], // Inferred from the 1987 Trofeo and 1990 Cromor/Quattro catalogue specs.
     // 1987 Bianchi Pista: Nuovo Montreal Crono (1985-88) by date. The 1990 "Montreal black" is a different
     // key and past the row, so it stays unlinked.
     'ambrosio montreal': [{ bike: 'Treviso Victory', from: 1985, to: 1985, id: null }, { from: 1985, to: 1988, id: 9175 }],
