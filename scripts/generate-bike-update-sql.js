@@ -4252,6 +4252,7 @@ const COMPONENT_OVERRIDES = {
     // 1986 Cinelli groupset fan-out.
     'campagnolo super record': [{ from: 1974, to: 1988, id: 231 }], // 4062 family; hood logo alone does not distinguish the levers
     'campagnolo super record brake levers': [{ bike: 'Campione del Mondo', from: 1983, to: 1983, id: 231 }],
+    'campagnolo super record engraved brake levers': [{ bike: 'Super Leggera', from: 1983, to: 1983, id: 231 }], // 1983 Bianchi p. 8 and Campagnolo No. 17 identify the 4062 family.
     'campagnolo victory': 235, // Victory levers (1984-87)
     'campagnolo record corsa': 212, // 0118065, C-Record first generation (1984-87)
     // 1985 Raleigh lever halves (split out of the Brakes cells). 161 / 164 /
