@@ -1818,6 +1818,7 @@ const COMPONENT_OVERRIDES = {
     'shimano deore lx 36h': [{ from: 1990, to: 1992, id: 3544 }], // FH-M550
     'shimano freehub quick release 36h': [{ from: 1990, to: 1992, id: 3528 }], // FH-HG20, 200GS (Boardwalk)
     'shimano cs hg50 36h': [{ from: 1990, to: 1993, id: 3572 }], // FH-HG50, Exage (catalogue prints the cassette code)
+    'shimano hyperglide 50 36h': [{ bike: 'Forza', from: 1991, to: 1991, id: 3572 }], // Exage FH-HG50 rear freehub.
     'suntour xc pro 36h grease guard': [{ from: 1990, to: 1990, id: 3628 }], // XC Pro rear freewheel hub (these bikes have freewheels)
     'suntour xc pro 32h grease guard': [{ from: 1990, to: 1990, id: 3628 }], // XC Pro rear freewheel hub
     'suntour xc comp 36h': [
@@ -5023,7 +5024,11 @@ const COMPONENT_OVERRIDES = {
   Cassettes: {
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
     'suntour accushift plus 12 28t 7 speed cassette': [{ bike: 'Axis', from: 1991, to: 1991, id: 1216 }],
-    'shimano hyperglide 13 23t 7 speed cassette': [{ bike: 'Virata', from: 1991, to: 1991, id: 1202 }, { bike: 'Alfana', from: 1991, to: 1991, id: 7567 }],
+    'shimano hyperglide 13 23t 7 speed cassette': [
+      { bike: 'Virata', from: 1991, to: 1991, id: 1202 },
+      { bike: 'Alfana', from: 1991, to: 1991, id: 7567 },
+      { bike: 'Forza', from: 1991, to: 1991, id: 1195 }, // CS-HG50, inferred from the Exage 500EX shift equipment and gearing.
+    ],
     'shimano hyperglide 12 28t 7 speed cassette': [
       { bike: 'Peregrine', from: 1991, to: 1991, id: 7567 },
       { bike: 'Osprey', from: 1991, to: 1991, id: 7567 }, // User-approved inference from the Deore LX group and gearing.

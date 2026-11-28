@@ -144,7 +144,9 @@ original scan citation. The Japanese edition uses source 358.
 
 ### Forza Hyperglide cassette and hubs — 2026-11-28
 
-Live US Forza bike 1536, source 508, has NULL links for cassette 26638 and hubs 26636. [Bianchi US, PDF p. 16](https://www.bikecatalogs.com/download/2798#page=16) lists Exage 500EX shifting, a 13–23T seven-speed Hyperglide cassette and `Shimano Hyperglide 50 36H` hubs. [Shimano service sheet T-17](https://si.shimano.com/en/pdfs/si/T-17/SI-T-17-000-00-ENG.pdf) lists CS-HG50 and FH-HG50 for SL-A500 among its compatible parts. The leading inferred links are CS-HG50 (1195) for the cassette and FH-HG50 (3572) for the rear freehub. HB-RM50-F (7573) is a plausible front partner, but the combined Bianchi hub spec gives no separate front model. The existing hub candidate 3572 represents the rear only.
+[Bianchi US, PDF p. 16](https://www.bikecatalogs.com/download/2798#page=16) lists Exage 500EX shifting, a 13–23T seven-speed Hyperglide cassette and `Shimano Hyperglide 50 36H` hubs. [Shimano service sheet T-17](https://si.shimano.com/en/pdfs/si/T-17/SI-T-17-000-00-ENG.pdf) lists CS-HG50 and FH-HG50 for SL-A500 among its compatible parts. The user approved these inferred fits for bike 1536. Cassette 26638 was linked from NULL to CS-HG50 (1195), and the combined hubs spec 26636 was linked from NULL to FH-HG50 (3572), the rear freehub. HB-RM50-F (7573) is a plausible front partner. The Bianchi hub spec gives no separate front model.
+
+The Forza/year-scoped overrides use the exact catalogue wording. Readback confirmed both IDs and source 508. The guarded update affected two rows and replay affected zero. Across 118 loaded catalogues the generator proposed exactly these two links before application and agreed with them after application, with the 15 pre-existing Huret losses. The integrity report found zero errors and no flags on these specs. All 14 tests passed. To reverse a link, restore the spec to NULL guarded by its applied component ID and remove the corresponding Forza override.
 
 ### Eros Shimano drivetrain link review — 2026-11-28
 
