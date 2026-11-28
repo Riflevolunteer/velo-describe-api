@@ -2091,7 +2091,11 @@ const COMPONENT_OVERRIDES = {
     'shimano dura ace side pull': [{ bike: '1200', from: 1979, to: 1979, id: 989 }], // 1979 Miyata: printed component; see catalogue review notes.
     // c. 1994 Cinelli: named table components; null blocks ambiguous or wrong-era matches.
     'campagnolo stratos': [{ from: 1994, to: 1994, id: 581 }],
-    'shimano deore xt': [{ bike: 'Europe Express', from: 1989, to: 1989, id: null }, { from: 1994, to: 1994, id: 986 }], // Unnumbered 1989 front: BR-M730 / M732 generation unresolved.
+    'shimano deore xt': [
+      { bike: 'Europe Express', from: 1989, to: 1989, id: null }, // BR-M730 / M732 generation unresolved.
+      { bike: 'Aranessa', from: 1991, to: 1991, id: 985 }, // Bianchi JP p. 8 reads LP, the BR-M734 low-profile option.
+      { from: 1994, to: 1994, id: 986 },
+    ],
     // 1991 Colnago group defaults; unnumbered/ambiguous controls stay unlinked.
     'shimano dura ace 8v': [{ from: 1991, to: 1991, id: 993 }],
     'shimano dura ace 8v sti': [{ from: 1991, to: 1991, id: 993 }],

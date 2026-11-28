@@ -1122,10 +1122,18 @@ test files pass. Task-created SQL, scan downloads and comparisons removed.
   FD 2658 / RD 4784 / shifters 6310; Sakae MTP-126 -> 9755; CS-HG70 7567, CS-M732 7641, CN-HG70 7568; Vittoria Super Criterium
   -> 6884; Trofeo "Ofmega Quattro" crank -> 1705 Ofmega Vantage (Bianchi Quattro version, 1980-90). Ranges widened: Chorus Synchro 2
   shifters 7027 to 1989-91, Campagnolo Athena hubs 3237 for 1991-92 (3236 D300 stays 1989).
-- Left unlinked: Aranessa "Shimano Deore XT" brakes (BR-M732 1989-91 or BR-M734 1991-93), 105SC SIS shifters (SL-1055 BCAI / FCAI),
+- Left unlinked at import: 105SC SIS shifters (SL-1055 BCAI / FCAI),
   Deore DX crank (no FC-M650 row), Deore XT "Competition" pedals, SunTour Quattro FD / RD, Modolo Quattro brakes, Campagnolo Sigma
   and Omega XL rims (only Strada / clincher rows), Vittoria Nuovo Pro (only the 1984-88 Nuovo Pro 260 and 1996 R.T. rows).
 - Sakae handlebar review (2026-11-28): p. 8 confirms MTB-227 on Grizzly and Peregrine and MTB-220 on Sika and Osprey. The first pair now links to 12827 and the second to 12825. [SR catalogue, fitments and validation](../../../ingest-component-catalog/references/known-catalogs/sakae-ringyo.md#1994-mtb-handlebars--catalogue-reconciliation-2026-11-28).
+
+### Aranessa brake review — 2026-11-28
+
+The Aranessa brake entry has a third line that reads `LP` beneath `DEORE XT`. The Signature immediately above it reads `U-2`. The earlier Aranessa transcription captured just the group, leaving the BR-M732 and BR-M734 candidates unresolved. [Bianchi Japan 1991, p. 8](https://2velo.com/wp-content/uploads/2014/03/1991-catalog-p0811.jpg).
+
+Shimano describes BR-M734 as the `Super Low Profile Design` cantilever and lists BR-M732 as the conventional SLR cantilever. Bianchi also specifies Rapidfire on p. 9, consistent with the ST-M092 control Shimano specifies for BR-M734. Bianchi's low-profile wording supports the BR-M734 inference and leaves the exact model number and shoe variant unspecified. [Shimano 1991 dealer manual, p. 52](https://www.disraeligears.co.uk/site/shimano_bicycle_system_component_-_91_page_52.html), [Bianchi Japan 1991, p. 9](https://2velo.com/wp-content/uploads/2014/03/1991-catalog-p0911.jpg).
+
+Applied brake spec 19521 (bike 1146, source 358) from NULL to 985, Shimano BR-M734 / BR-M734-M, Deore XT. The scoped generator mapping uses the stored wording `Shimano Deore XT`. Live readback verified 985 and Signature's U-II link to 984. SQL replay changed zero rows. The 118-catalogue comparison found no gains or changes after application and the same 15 existing Huret losses. The quality report found zero errors and all 14 tests passed. To reverse, restore 19521 to NULL guarded by 985 and remove its scoped override.
 
 ### Grizzly hub review — 2026-11-17, correction applied
 
