@@ -1060,6 +1060,8 @@ Held for identity review: MH-2101 may overlap bare 3x7 hubs 2698 and 3507; the N
 
 ### CS-50 3x7 gearing follow-up — 2026-11-28
 
+The subsequent [14–32T readback and description update](#cs-50-1432t-and-sachs-geared-hub-categories--2026-11-28) superseded this review's provisional tooth range and the earlier hold on specifying a range.
+
 Retrieved the original [1994 English catalogue](https://sscycleworks.com/galleries/bike-museum/Sachs-1994-catalog.pdf#page=16) and visually checked printed pp. 14–15 (PDF pp. 15–16). Page 14 explicitly describes a seven-cog 3x7 system and a 423% overall range. Page 15 names CS-50, shows the brown finish and lists the MH-2101 hub's low and high ratios (1:1.362 and 1:0.734). The catalogue's advertised range implies a cassette ratio of approximately 2.28. The German price list's 11–28T CS-50-7128 would instead give approximately 472% with that hub. The gearing evidence excludes 11–28T for the pictured 423% setup.
 
 The blurred tooth line on p. 15 appears to end in 32T, but its first number remains uncertain. A 14–32T cassette gives about 424% with the printed hub ratios, consistent with the advertised range and with the [1995 Sachs 3x7 programme](https://www.velopedia.online/Document/Show/1289) and the gearing measured in the [contemporary Pro Velo test](https://provelo.fahrradzukunft.de/pdf/pro-velo-38.pdf). The indexed transcription of the English scan reads 12–32T and misreads other lines in the same block, so retain the distinction between the inferred 14–32T setup and a verified 1994 cassette specification. The exact 1994 suffix, tooth counts and listed weight still need a sharp page or a coded parts list. Live readback confirmed 12497 is still dated 1994, source 552, with zero bike links. No database changes were made.
@@ -1081,6 +1083,24 @@ The original photographs behind 3507 show [the Torpedo shell marking](https://ve
 **Applied and validated on user approval.** Updated 3507's title and search text to `Sachs Torpedo 3x7`, category to Geared Hubs (10), and description to `Sachs Torpedo rear hub for the 3x7 system, combining three internal ratios with a seven-speed cassette. The photographed hub has a ribbed shell and a shift indicator chain.` Readback confirmed these fields, its existing specimen UUID and source 1, unknown dates and zero bike links. The guarded replay changed zero rows. To reverse, verify the applied values before restoring title and search text `Sachs Topredo 3x7`, description `Sachs Topredo 3x7, Germany`, and category Hubs (13). The [2698 photo with the cassette fitted](https://velobase.com/CompImages/Hubs/65A6F56E-B9D2-4613-B676-31F369170269.jpeg) shows the similar shell and 3×7 marking with different visible axle hardware. Exact equivalence and the MH-2101 crosswalk remain open.
 
 The Sachs near-duplicate check found zero pairs. The [batch mapping comparison](../../../ingest-bike-specs/references/known-catalogs/cross-catalog-notes.md#aero-miyata-cassette-configuration--applied-2026-11-28) showed no changes from the hub correction.
+
+### CS-50 14–32T and Sachs geared hub categories — 2026-11-28
+
+Re-rendered the cassette panel on the [1994 English Sachs catalogue, printed p. 15 (PDF p. 16)](https://sscycleworks.com/galleries/bike-museum/Sachs-1994-catalog.pdf#page=16) at four times the scan's nominal resolution. The tooth line reads **14–32T**, consistent with the 423% system range on p. 14 and the internal ratios on p. 15. The surviving digits on the weight line remain ambiguous. [*Pro Velo* 38, Q3 1994, p. 23](https://provelo.fahrradzukunft.de/pdf/pro-velo-38.pdf#page=23) records 14/16/18/21/24/28/32T on the reviewed Torpedo 3x7 and reports a transition from Shimano Hyperglide to Sachs PowerGlide. It gives no CS-50 code, so its intermediate sprocket sizes cannot be attributed directly to the brown ARIS cassette. The 1995 maker programme's indexed 14/32 listing applies to the later Power Glide offering. The 11–28T CS-50-7128 remains a separate configuration attested by the January 1994 price list.
+
+Applied and verified on 2026-11-28. Row 12497 (`Sachs CS-50, ARIS cassette`, 1994/1994, source 552) now reads `Brown seven-speed ARIS cassette, 14-32T, listed for the 1994 Sachs 3x7 system.` Its fuller order suffix, intermediate sprocket sizes and catalogue weight remain unverified. To reverse the description edit after checking the current value, restore `Brown seven-speed ARIS cassette listed for the 1994 Sachs 3x7 system. Exact sprocket counts and listed weight are unclear in the surviving scan.`
+
+The same review found five Sachs rear hubs in Hubs (13) whose existing source-357 descriptions explicitly name internal gearing. The 1996 [*Recumbent Cyclist News* test, p. 23](https://rcnpdf.com/RCN_34-junjul1996.pdf#page=23) independently identifies Quarz as a 3x7 with a forged and machined body and a disc-brake option. It distinguishes the steel Trax 3x7 and the Torpedo 3x7. The five rows below moved to Geared Hubs (10) on 2026-11-28, following the earlier move of 3507. To reverse the category edits, verify the listed IDs, titles, source 357 and current category 10, then restore category 13.
+
+| ID | Live title | Internal gearing recorded |
+| --- | --- | --- |
+| 3506 | Sachs Quarz | 3 internal ratios and a 7-speed cassette |
+| 10792 | Sachs Torpedo 3V | 3 internal ratios and a single sprocket |
+| 10793 | Sachs Traxx 3x7 | 3 internal ratios and a 7-speed cassette |
+| 10794 | Sachs Pentasport | 5 internal ratios and a single sprocket |
+| 10795 | Sachs Super 7 | 7 internal ratios and a single sprocket |
+
+Live readback confirmed the cassette description, all five category assignments and zero bike links on the six rows. Replaying the SQL affected zero rows. The before and after mapping reports matched across 118 catalogues and 24,829 specs, including 15 existing Huret findings. The whole-database quality report was identical with zero errors. Sachs near and parenthetical duplicate checks returned zero candidates. All 14 test suites passed. The MH-2101 specimen crosswalk and the relation between 2698 and 3507 still need distinguishing evidence.
 
 ## New Success shifter six/seven-speed compatibility — 2026-11-16 review
 
