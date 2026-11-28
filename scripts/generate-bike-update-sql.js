@@ -1638,8 +1638,9 @@ const COMPONENT_OVERRIDES = {
     // 1979 Motobecane US, tables pp.13-14; scoped decisions in brand notes.
     "front and rear campagnolo gran sport low flange with quick release": [{"bike":"Le Champion","from":1979,"to":1979,"id":9212}],
     "front and rear campagnolo 1034 record low flange": [{"bike":"Team Champion","from":1979,"to":1979,"id":3259}],
-    // Bottecchia US III: gruppo gives no flange; Nuovo Tipo gives no hole shape (3232/3233).
-    'gruppo campagnolo nuovo record': [{ bike: 'Professionale', from: 1972, to: 1972, id: null }],
+    // Bottecchia US III names the group; the February 1972 photo supports high flanges.
+    'gruppo campagnolo nuovo record': [{ bike: 'Professionale', from: 1972, to: 1972, id: 3260 }],
+    // Nuovo Tipo wording leaves the flange cutouts unspecified (3232/3233).
     'campagnolo nuovo tipo large flange with quick release': [{ bike: "Giro d'Italia", from: 1972, to: 1972, id: 3233 }], // User selected the standard 1253 round-hole pair.
     'campagnolo nuovo tipo large flange quick release': [
       { bike: 'Gran Turismo', from: 1972, to: 1972, id: 3233 }, // User selected the standard 1253 round-hole pair.
@@ -4687,7 +4688,7 @@ const COMPONENT_OVERRIDES = {
     "sr ctp6 alloy built in carrier with recessed bolt": [{"bike":"Grand Touring","from":1979,"to":1979,"id":5861}],
     "sr ctp6 alloy 262x150 built in carrier": [{"bike":"Grand Sprint","from":1979,"to":1979,"id":5861}],
     "campagnolo 4051 super record 255x180 built in carrier with recessed bolt": [{"bike":"Team Champion","from":1979,"to":1979,"id":5759}],
-    'gruppo campagnolo nuovo record': [{ bike: 'Professionale', from: 1972, to: 1972, id: null }], // Bottecchia US III: no post variant specified.
+    'gruppo campagnolo nuovo record': [{ bike: 'Professionale', from: 1972, to: 1972, id: 5749 }], // User selected the standard Record 1044.
     // 1978 Motobecane US tables and model captions; reviewed crosswalks in motobecane.md.
     'campagnolo alloy seat post': [{ from: 1978, to: 1978, id: null }], // No code to distinguish Record 1044 from Super Record 4051.
     // 1984 Motobecane UK distributor catalogue, PDF p.10; decisions in motobecane.md.

@@ -44,3 +44,13 @@ On user approval, linked front 23353 from NULL to **2316**, Campagnolo Valentino
 The guarded update affected two rows and replay affected zero. Readback confirmed both links, original values and raw labels, and source 446. The scoped regression test verifies the matching Lady Special overrides and the NULL Special front and hub links. To reverse, clear specs 23353 and 23360 guarded by 2316 and 3233, respectively, and restore their NULL overrides.
 
 The comparison across all 118 catalogues resolved only the two approved Lady Special differences. All 14 test suites passed.
+
+### Professionale hub and seatpost fitment review — 2026-11-28
+
+On user approval, linked bike 1345 (source 446) hub spec 23299 from NULL to **3260**, the Campagnolo Record 1035 high-flange quick-release pair. The [September US edition, p. 2](https://web.archive.org/web/20110522004035im_/http://velo-pages.com/main.php?g2_view=core.DownloadItem&g2_itemId=28003&g2_serialNumber=2) includes both hubs and seatpost in `GRUPPO CAMPAGNOLO NUOVO RECORD` without separate codes. The [February US edition, p. 2](https://www.bikecatalogs.com/document/2837) uses the same group wording and shows a large-flange front hub, supporting the standard pair Campagnolo lists. Small-flange 1034 (3259) is a period alternative. [Campagnolo No. 16, printed pp. 4–5](https://ebykr.com/library/campagnolo-catalogue-16/).
+
+Linked seatpost spec 23298 from NULL to **5749**, the standard Campagnolo Record 1044 seat pin listed with the road group. The choice is provisional. The 1045 narrow-cradle option and the 1044/a and 1045/a Superlight posts were available in period. Bottecchia calls the saddle a professional Unica racing model and gives no clamp-width, post-length or Superlight specification. The photo cannot distinguish the variants. [Campagnolo No. 16, printed p. 5](https://ebykr.com/library/campagnolo-catalogue-16/) · [November 1971 supplement](https://ebykr.com/library/campagnolo-catalogue-16-supplement-1971/).
+
+The guarded update affected two rows and replay affected zero. Readback confirmed both links, the original values and raw labels, and source 446. Generator overrides are scoped to the exact group wording on the 1972 Professionale. To reverse, clear the links guarded by 5749 and 3260 respectively and restore their NULL overrides.
+
+The comparison across all 118 catalogues resolved only the approved Professionale differences. All 14 test suites passed.

@@ -188,8 +188,10 @@ test('Bottecchia links stay scoped and select only reviewed variants', () => {
     { component_id: 2963, category: 'Headsets', title: 'Campagnolo 1039 Record Strada' },
     { component_id: 30, category: 'Bottom Brackets', title: 'Campagnolo 1046/a Nuovo Record Strada' },
     { component_id: 3708, category: 'Pedals', title: 'Campagnolo 1037 Record Strada' },
-    { component_id: 3259, category: 'Hubs', title: 'Campagnolo Nuovo Record' },
-    { component_id: 5749, category: 'Seat Posts', title: 'Campagnolo Nuovo Record' },
+    { component_id: 3259, category: 'Hubs', title: 'Campagnolo 1034, Record (Low Flange)' },
+    { component_id: 3260, category: 'Hubs', title: 'Campagnolo 1035, Record (high flange)' },
+    { component_id: 5748, category: 'Seat Posts', title: 'Campagnolo 1044, Nuovo Record (Superleggero)' },
+    { component_id: 5749, category: 'Seat Posts', title: 'Campagnolo 1044, Record' },
     { component_id: 3232, category: 'Hubs', title: 'Campagnolo 1253, Nuovo Tipo (large flange, kidney bean holes, quick release axles)' },
     { component_id: 3233, category: 'Hubs', title: 'Campagnolo 1253, Nuovo Tipo (large flange, round holes)' },
     { component_id: 4120, category: 'Rear Derailleurs', title: 'Campagnolo Gran Turismo' },
@@ -198,13 +200,11 @@ test('Bottecchia links stay scoped and select only reviewed variants', () => {
   ]
   const match = (value, label, bike, year = 1972) => generator.matchComponent(value, records, null, label, year, bike)
   for (const [label, id] of Object.entries({ 'Front Derailleur': 2297, 'Rear Derailleur': 4125,
-    Crankset: 1496, Headset: 2963, 'Bottom Bracket': 30, Pedals: 3708 })) {
+    Crankset: 1496, Headset: 2963, 'Bottom Bracket': 30, Pedals: 3708, Hubs: 3260, Seatpost: 5749 })) {
     assert.equal(match(group, label, 'Professionale').component_id, id)
     assert.equal(match(group, label, 'Other model'), null)
     assert.equal(match(group, label, 'Professionale', 1973), null)
   }
-  assert.equal(match(group, 'Hubs', 'Professionale'), null)
-  assert.equal(match(group, 'Seatpost', 'Professionale'), null)
   const giroHubs = 'CAMPAGNOLO NUOVO TIPO large flange with quick release'
   assert.equal(match(giroHubs, 'Hubs', "Giro d'Italia").component_id, 3233)
   assert.equal(match(giroHubs, 'Hubs', "Giro d'Italia", 1973), null)
