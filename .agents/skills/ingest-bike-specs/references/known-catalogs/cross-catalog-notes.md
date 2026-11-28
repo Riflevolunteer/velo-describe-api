@@ -373,6 +373,16 @@ One identity warrants a separate review: the [1982 Miyata specification table](h
 
 **Applied and validated, 2026-11-23, user approved:** spec 20825, bike 1222, label 36, source 403, changed 1210 → NULL with exact old-value guards; restore 1210 only deliberately under the same identity guards. The matching Freewheels override is NULL for Aero Miyata / 1982. Printed value, label and source remain unchanged; hub spec 20833 remains on 3567 and the other five links to 1210 remain unchanged. One row changed and the identical SQL rerun changed zero. Across 118 catalogues / 24,829 specs, the only proposed change before application was 20825; afterward the generator/live comparison exactly matched the original 15 pre-existing findings. The seven-speed identity remains unresolved pending coded original fitment or a maker crosswalk.
 
+#### Aero Miyata cassette configuration — applied 2026-11-28
+
+The [1982 Miyata technical specifications, PDF p. 13](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1982%20Miyata%20Catalog.pdf#page=13), source 403, list Shimano Dura-Ace EX UG gold with **13/14/15/16/17/18/20T** under Aero Miyata and a Dura-Ace AX Freehub in the hub row. The adjacent Team Miyata column lists six sprockets. The 1982 source defines a distinct seven-speed cassette configuration even though it gives no Shimano order code. Live Shimano cassette and freewheel searches by Dura-Ace/EX, hub model and tooth sequence found no compatible record. The six-speed specimen 1210 retains its five live links.
+
+**Applied and validated on user approval.** Inserted **12880**, `Shimano Dura-Ace EX Uniglide (7-speed 13–20T)` (UUID `d3b2bdb3-aaef-4f0b-9673-799dc9d6849c`), Shimano brand 51, Cassettes category 4, Dura-Ace EX group 55 and source 403. The 1982–1982 bounds are the catalogue attestation. The description records the gold finish, the seven sprockets and the advertised AX Freehub pairing. Updated spec **20825** from NULL to 12880 and made the same change to its Aero Miyata/1982 generator override. Readback confirmed the sole link to 12880, the spec's original wording, source and `Freewheel` label, and hub spec 20833 → 3567. The [1983 Aero Miyata catalogue](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2083.pdf) gives 13–20T endpoints without the intermediate tooth counts, so spec 21776 retains its existing 1210 link. The new record supersedes the provisional NULL mapping from November 23.
+
+The guarded SQL replay changed zero rows. To reverse, restore spec 20825 and its scoped override to NULL, then check references before removing 12880 by ID and UUID.
+
+Before applying the link, the comparison across 118 catalogues and 24,829 specs proposed only 20825 → 12880. After applying it, the report matched the baseline with the same 15 pre-existing discrepancies. The database quality report returned zero errors and one additional broad `Freewheel` label review because the historical label now links to a cassette. The Shimano cassette near-duplicate check found zero pairs. All 14 test suites passed.
+
 ## 2026-10-08 link-gap pass via /linkCoverage (no new CSV)
 
 - `/linkCoverage` (index.js) now reports link rates overall, per spec
