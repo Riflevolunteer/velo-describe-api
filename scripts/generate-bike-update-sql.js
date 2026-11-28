@@ -643,6 +643,10 @@ const COMPONENT_OVERRIDES = {
     'shimano exage 500ex sis hyperglide': [{ bike: 'Forza', from: 1991, to: 1991, id: 7570 }],
     'shimano exage 300ex sis hyperglide': [{ bike: 'Premio', from: 1991, to: 1991, id: 2520 }],
     'suntour xc ltd top pull with narrow cage': [{ bike: 'Sika', from: 1991, to: 1991, id: 2658 }],
+    'shimano deore dx top pull': [
+      { bike: 'Peregrine', from: 1991, to: 1991, id: 2489 }, // FD-M651 is documented in Shimano's June 1991 service instructions.
+      { id: undefined }, // Preserve normal matching outside this bike and year.
+    ],
     // c.1991 MBK Course: explicit table identities; no date expansion.
     "shimano 1055 sis": [{ bike: "C387 Mirage Pro", from: 1991, to: 1991, id: 2467 }],
     "shimano 300 ex sis": [{ bike: "C207 Trainer", from: 1991, to: 1991, id: 2520 }, { bike: "C207D Trainer", from: 1991, to: 1991, id: 2520 }],
