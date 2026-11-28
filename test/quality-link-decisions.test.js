@@ -17,10 +17,12 @@ test('Bianchi Aero II saddle fitments use the named component', () => {
   }
 })
 
-test('1989 Peugeot Cosmic names the CLB GL family without selecting a specimen', () => {
+test('1989 Peugeot Cosmic and Mont Blanc link to the CLB GL family', () => {
   const records = [{ component_id: 612, title: 'CLB GL', category: 'Brakes' }, { component_id: 614, title: 'CLB GL 47-60 (alloy quick release)', category: 'Brakes' }]
   assert.equal(matchComponent('CLB / GL 47-60', records, null, 'Brakes', 1989, 'Cosmic').component_id, 612)
-  assert.equal(matchComponent('CLB 47-60, white', records, null, 'Brakes', 1989, 'Mont Blanc'), null)
+  assert.equal(matchComponent('CLB 47-60, white', records, null, 'Brakes', 1989, 'Mont Blanc').component_id, 612)
+  assert.equal(matchComponent('CLB 47-60, white', records, null, 'Brakes', 1989, 'Cosmic'), null)
+  assert.equal(matchComponent('CLB 47-60, white', records, null, 'Brakes', 1988, 'Mont Blanc'), null)
 })
 
 test('Dia-Compe 500N and 630N reach variants share the DC-N family', () => {

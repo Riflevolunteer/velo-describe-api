@@ -25,6 +25,12 @@ Keep 9007 and 12793 as distinct configurations. The [1993 SR SunTour catalogue, 
 
 Live readback found the same five named hub specs on 9007, including Brava 18456, and zero links on 12793. The Sansin hub near-duplicate report found zero pairs. This review made no database or mapping changes.
 
+#### HB-CE60 wheelbuilding measurements — applied 2026-11-28
+
+The [front](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=254) and [rear](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=262) Sutherland's tables name the HB-CE60 directly, so the wheelbuilding measurements can be recorded independently of the OEM question. The rear dimensions apply to the listed 135 mm seven-speed version. Live **12793** currently records 32/36 holes and the 100 mm front and 130/135 mm rear spacings from source 583, with zero bike links.
+
+**Applied and validated on user approval.** Updated the description to `Front and threaded rear hubs, 32/36H. Front 100 mm, rear 130/135 mm. Sutherland: front 39 mm spoke-hole circle, 33 mm centre-to-flange. 135 mm 7-speed rear: 45 mm circle, 31 mm left and 23 mm right centre-to-flange. Also listed with XR100 and SX100.` Readback verified the 249-character description, 1994 dates, source 583 and zero links. Separate Sansin 9007 retains its five links. To reverse, verify the applied fields before restoring `Front and threaded rear hubs, 32/36H. Front 100mm, rear 130/135mm; also listed with XR100 and SX100.` The [batch validation](clb.md#mont-blanc-gl-family-link--applied-2026-11-28) covers the database replay and bike-link comparison.
+
 ## Cadence PE-30AW / PE-30AWS description-limit review — 2026-11-27
 
 The quality report flags hub 8996 because its description occupies all 255 characters. Its final phrase is `635g, 280g front, 355g rear`; those front and rear figures add to the stated total and the phrase is grammatically complete, though it lacks a final full stop. The length alone does not establish lost text. Live readback shows 1987–87, catalogue source 234 and no bike links. The original [1987 catalogue scan](http://cyclotourist.web.fc2.com/catarogue/part108/index.html), recorded below, was unavailable during this review, so its weights and any omitted detail were not independently rechecked. No database change was made.

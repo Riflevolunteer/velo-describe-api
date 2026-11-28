@@ -2400,6 +2400,14 @@ until the edition is established. No DB or generator changes were made.
 
 Representation decision pending that evidence: retain **3534** as the combined FH-6400-6/7 and front hub set for its seven existing generic hub-set links, and **9712** as the separately catalogued front hub. Do not merge or transfer the set links to a front-only component. If common identity is established, reconcile the duplicated front description and date coverage while preserving the set's rear identity; first inspect mappings and present any DB/generator changes for review. Live readback confirmed all seven values remain generic, including the separately unresolved 1987 Puymorens edition conflict, and 9712 has no linked specs. No DB or generator changes.
 
+#### HB-6400 front-hub coverage — applied 2026-11-28
+
+Shimano's [600 Ultegra brochure, scan 4](https://www.disraeligears.co.uk/site/00_main_images/shimano_600_ultegra_-_brochure_scan_4_main_image.jpg) explicitly names the HB-6400-F as the front hub and lists 100 mm over locknuts, 28/32/36 holes and 212 g. Its [back cover, scan 8](https://www.disraeligears.co.uk/site/00_main_images/shimano_600_ultegra_-_brochure_scan_8_main_image.jpg) prints `1087` and copyright 1987. The [August 1988 full-line catalogue](https://ebykr.com/library/shimano-complete-line-catalog-1988/) repeats the code and those dimensions. Later catalogues shorten the front code to HB-6400. Sutherland's sixth edition also uses HB-6400 and gives a 38 mm spoke-hole pitch circle and 36 mm from hub centre to flange. Together these support model-level coverage before 9712's current 1993 start.
+
+**Applied and validated on user approval.** Extended front-only **9712** from 1993–1997 to **1988–1997** using the early 600 Ultegra model year. The October 1987 publication date is recorded separately. Updated the description to `Forged anodized front hub, 100 mm over locknuts, 108 mm axle, 28/32/36H, 38 mm spoke-hole circle, 212 g with QR. Listed as HB-6400-F in the October 1987 brochure and August 1988 catalogue.` Readback verified source 84, the 188-character description and zero bike links. Combined set **3534** retains all seven links. Bearing-parts interchangeability and the French Peugeot edition date remain open.
+
+To reverse, verify the applied fields before restoring the 1993 start and prior description `Front hub, 100mm over locknut, 108mm axle, 36 / 32 / 28H, 38mm spoke hole circle, forged aluminium, anodized, 212g with QR.` The [batch validation](clb.md#mont-blanc-gl-family-link--applied-2026-11-28) covers the database replay and bike-link comparison.
+
 ## Shimano 1988 Bicycle System Components Dealer Catalog — January 1988 (Downloads/Shimano 88.pdf, 146 pages, scan, no text layer)
 
 - Colophon "(c) Jan. 1988 by Shimano Industrial Co., Ltd." printed West
