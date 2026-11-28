@@ -10,6 +10,8 @@ The [Scribd copy titled 1985](https://www.scribd.com/document/1071009686/1985-Ro
 
 **Original-image availability, 2026-11-28.** The Helsinki PDF and Doczz download still returned 403, and the Doczz viewer's cover asset returned 404. The [public OCR](https://doczz.net/doc/7066010/untitled) remains accessible. Live readback confirmed 11771 and 11779 still have unknown dates and source 469. Reopen on a newly accessible original wheel page and imprint or a dated independent listing.
 
+**Cover verified, 2026-11-28.** The public [original cover image](https://imgv2-2-f.scribdassets.com/img/document/1071009686/original/be712f024e/1?v=1) prints `Kilpapyöräilijä -85` and the Tunturi / Tunturipalvelu marks. This establishes the 1985 edition from the publication itself. The [transcription in the same copy](https://www.scribd.com/document/1071009686/1985-Rossin-Catalog-Tunturi) places 600/CB, 300/CBG and 101/CB on printed p. 14. The wheel-page image is still needed to verify the listing layout, rim details and hub specifications. Live readback confirmed 11771/11779 have unknown years and cite source 469. No database changes were made.
+
 ## Bikecology steel-axle hubs — applied and validated 2026-11-20
 
 The [1980 catalogue](https://labibleduvelodivers.blogspot.com/p/revue-1980.html),
