@@ -23,6 +23,7 @@ Keep actions here; use [existing notes](.agents/skills/ingest-component-catalog/
 
 ## Data quality
 
+- Review and apply scoped links to Regina CX-S seven-speed component 12881 for 1985 Pinarello Montello 85 SLX spec 25988, 1986 Cinelli 860 Record Corsa spec 2309 and 1991 Bianchi X-4 (JP) spec 19389. [Fitment evidence](.agents/skills/ingest-component-catalog/references/known-catalogs/regina.md#seven-speed-cx-s--2026-11-28).
 - Standardise hub records across the database to one component per hub model and separate Front Hub and Rear Hub bike links. Audit existing paired records and links, retain the original catalogue wording, and represent documented hubsets by grouping their front and rear components. Backfill each position where fitment evidence supports it, and validate the migration and catalogue regeneration. [Existing hub overlap review](.agents/skills/ingest-component-catalog/references/known-catalogs/shimano.md#1995-full-range-reconciliation--applied-and-validated-2026-11-22).
 - Continue comparing descriptions at the 255-character limit and generic bike-link identities with source evidence using `quality-report.js`.
 

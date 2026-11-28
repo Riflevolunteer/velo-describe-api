@@ -794,8 +794,7 @@ Shimano 600 candidates include 3539 FH-6208 rear/HB-6207 front and 7551 conventi
   unlinked — the 763 row ends 1985 and there is no later Campagnolo cog row.
 - Left unlinked, no DB row: "ITM Mondial" / "Mondial Pista", "Modolo Flyer"
   (1987); "Ambrosio Elite" / "Montreal" (1987; five Elite and six Montreal
-  variants); "Regina CXS 7-speed" is a 1986 Cinelli value, the only CX-S row
-  is 6-speed; 1993 Araya AP21 / VX300 / PX-35 / PX-45 / RM-18T / VP20, Ukai
+  variants); 1993 Araya AP21 / VX300 / PX-35 / PX-45 / RM-18T / VP20, Ukai
   EX-17, FIR Tour / Pulsar, Vittoria Open Tubular Flash M19, Panaracer
   Smoke / Dart, Ritchey, Maxxis, Bianchi-branded tyres.
 
@@ -1169,6 +1168,12 @@ test files pass. Task-created SQL, scan downloads and comparisons removed.
   Deore DX crank (no FC-M650 row), Deore XT "Competition" pedals, SunTour Quattro FD / RD, Modolo Quattro brakes, Campagnolo Sigma
   and Omega XL rims (only Strada / clincher rows), Vittoria Nuovo Pro (only the 1984-88 Nuovo Pro 260 and 1996 R.T. rows).
 - Sakae handlebar review (2026-11-28): p. 8 confirms MTB-227 on Grizzly and Peregrine and MTB-220 on Sika and Osprey. The first pair now links to 12827 and the second to 12825. [SR catalogue, fitments and validation](../../../ingest-component-catalog/references/known-catalogs/sakae-ringyo.md#1994-mtb-handlebars--catalogue-reconciliation-2026-11-28).
+
+### Proto rear cluster and US rims — 2026-11-28
+
+The Japanese catalogue's first row on p. 9 prints Regina CX, 13–21T, seven speeds (Proto spec 19371, source 358). The 1985 Pinarello Montello 85 SLX catalogue explicitly lists Regina CXS at seven speeds, and Berto identifies the narrow-spaced seven-speed CX-family configuration as CX-S. Records 2168 and 2169 describe six-speed configurations. A photographed 13–21T seven-speed specimen advertised as CX shows `REGINA EXTRA` on its face, without a readable CX-S model marking. The link uses the catalogue and period technical evidence for the CX-S family identification. [Bianchi Japan, p. 9](https://2velo.com/wp-content/uploads/2014/03/1991-catalog-p0911.jpg), [Pinarello 1985, p. 7](https://bikalog.org/api/view/Pinarello/1985/pinarello-1985.pdf#page=7), [Berto, pp. 110–111](https://notfine.com/bikes/books/Bicycling%20magazine%27s%20complete%20guide%20to%20upg%20-%20Berto%2C%20Frank%20J.pdf), [13–21T specimen](https://www.velosaloon.com/products/new-regina-cx-7-speed-freewheel-with-13-21-teeth-from-1992-nos).
+
+Applied on approval: added `Regina CX-S (7 speed)` as 12881 and linked Japanese Proto spec 19371 from NULL to 12881 with a scoped generator override. Readback confirmed source 358 and the US Proto's existing Omega Strada XL Hardox rim link 26557 → 4958. The 118-catalogue comparison matched baseline, the integrity report found zero errors and no new review flags, replay changed zero rows, and all 14 tests passed. [Bianchi US catalogue, p. 15](https://www.bikecatalogs.com/download/2798#page=15), [Regina component record and restoration details](../../../ingest-component-catalog/references/known-catalogs/regina.md#seven-speed-cx-s--2026-11-28).
 
 ### Peregrine shifter link — 2026-11-28
 

@@ -5098,6 +5098,7 @@ const COMPONENT_OVERRIDES = {
     'shimano silver 13 23t 7 speed': [{ bike: 'Limited', from: 1989, to: 1989, id: 1199 }], // CS-6400-7, Ultegra bike
   },
   Freewheels: {
+    'regina cx 13 21t 7 speed': [{ bike: 'Proto', from: 1991, to: 1991, id: 12881 }], // 1991 Bianchi Japan p.9: seven-speed CX-S family.
     'suntour accushift plus 13 30t 7 speed': [{ bike: 'Ocelot', from: 1991, to: 1991, id: 7994 }, { bike: 'Nyala', from: 1991, to: 1991, id: 7994 }, { bike: 'Ibex', from: 1991, to: 1991, id: 7994 }], // Group inferences; Bianchi does not specify mechanism or finish.
     'maillard 700 sh 7 speeds 13 23': [{ from: 1988, to: 1988, id: 8133 }], // MBK 1988 (FR) catalogue, spec table photo 9; see known-catalogs/motobecane.md. Pro Racer: 700 SH 7-speed compact (Helicomatic).
     "maillard helicomatic 700sh 6 cogs 13 14 16 18 20 22": [{"bike":"Jubilee Sport","from":1983,"to":1983,"id":8132}], // 1983 Motobecane US Volume2, pp.14-15; brand notes.
