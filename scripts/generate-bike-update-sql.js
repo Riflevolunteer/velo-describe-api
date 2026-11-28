@@ -4765,6 +4765,7 @@ const COMPONENT_OVERRIDES = {
     'suntour xc pro': [{ from: 1990, to: 1992, id: 8046 }], // SP-XP00 (row dated 1992)
     'ritchey force directional': [{ from: 1990, to: 1993, id: 8407 }], // Force Directional Seatpost (Mountain)
     'nitto crystal': [{ from: 1989, to: 1990, id: 5827 }], // Nitto S65, Crystal Pillar
+    'nitto crystal 65 micro adjust': [{ bike: 'Equinox', from: 1991, to: 1991, id: 5827 }], // 1991 Bianchi US, PDF p. 14.
     // 1993 Bianchi Super Grizzly: Ritchey's Force Directional (FD) butted
     // post, mountain length (Ritchey 1992 catalogue).
     'ritchey fd': 8407, // Ritchey Force Directional Seatpost (Mountain)

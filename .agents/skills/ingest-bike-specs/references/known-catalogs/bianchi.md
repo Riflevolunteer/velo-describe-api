@@ -142,6 +142,12 @@ original scan citation. The Japanese edition uses source 358.
   inferences. Nyala's top-pull XCM front 26775 remains NULL. [Model evidence,
   old links and validation](../../../ingest-component-catalog/references/known-catalogs/suntour.md#full-range-follow-up--applied-and-validated-2026-11-22).
 
+### Equinox Crystal 65 seatpost — applied 2026-11-28
+
+The [US catalogue, PDF p. 14](https://www.bikecatalogs.com/download/2798#page=14) names `Nitto Crystal 65 micro-adjust`. The name and model number match the S65 Crystal Pillar in [Nitto catalogue No. 11](../../../ingest-component-catalog/references/known-catalogs/nitto.md#nitto-handle-works-catalogue-no-11-1989--cyclespeugeotwebfc2com-data_source-id-159). The Bianchi text identifies the model family and gives no length or diameter. The component's stored bounds are both 1989, the year of the Nitto source. The Bianchi fitment attests availability in 1991 and the quality report flags the difference for review.
+
+Applied the approved link for US Equinox bike 1529, spec 26490, from NULL to 5827. The generator override uses the exact wording and model/year scope. Readback confirmed 5827 and source 508. The update affected one row and replay affected zero. Across 118 loaded catalogues the generator proposed only this link before application and agreed with the stored link after application. The 15 pre-existing Huret losses remained. The integrity report found zero errors and all 14 tests passed. To reverse, restore spec 26490 to NULL guarded by 5827 and remove the scoped override.
+
 ### Axis Command shifter review — 2026-11-28
 
 The US Axis (bike 1530, source 508) lists `Accushift Plus Command lever` with a 12–28T seven-speed cassette. Shifter spec 26509 stores `SunTour Accushift Plus Command lever`. Equinox 26488 and Volpe 26530 also list the Command lever and seven speeds on the same page. The Japanese Axis is outside the imported scope. [Bianchi US 1991, PDF p. 14](https://www.bikecatalogs.com/download/2798?download=1#page=14).
