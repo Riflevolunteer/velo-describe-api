@@ -210,22 +210,21 @@ test('Bottecchia links stay scoped and select only reviewed variants', () => {
   assert.equal(match(giroHubs, 'Hubs', "Giro d'Italia", 1973), null)
   assert.equal(match(giroHubs, 'Hubs', 'Other model'), null)
   const largeFlangeHubs = 'CAMPAGNOLO NUOVO TIPO, large flange, quick release'
-  for (const bike of ['Gran Turismo', 'Lady Special']) {
+  for (const bike of ['Gran Turismo', 'Special', 'Lady Special']) {
     assert.equal(match(largeFlangeHubs, 'Hubs', bike).component_id, 3233)
     assert.equal(match(largeFlangeHubs, 'Hubs', bike, 1973), null)
   }
-  for (const bike of ['Special', 'Other model']) {
-    assert.equal(match(largeFlangeHubs, 'Hubs', bike), null)
-  }
+  assert.equal(match(largeFlangeHubs, 'Hubs', 'Other model'), null)
   const turismo = 'CAMPAGNOLO GRAN TURISMO with derailleur - 10 speed'
   assert.equal(match(turismo, 'Rear Derailleur', 'Gran Turismo').component_id, 4120)
   assert.equal(match(turismo, 'Front Derailleur', 'Gran Turismo'), null)
   const valentinoExtra = 'CAMPAGNOLO VALENTINO EXTRA with derailleur - 10 speed'
-  assert.equal(match(valentinoExtra, 'Rear Derailleur', 'Lady Special').component_id, 4162)
-  assert.equal(match(valentinoExtra, 'Rear Derailleur', 'Special').component_id, 4162)
-  assert.equal(match(valentinoExtra, 'Front Derailleur', 'Lady Special').component_id, 2316)
-  assert.equal(match(valentinoExtra, 'Front Derailleur', 'Lady Special', 1973), null)
-  assert.equal(match(valentinoExtra, 'Front Derailleur', 'Special'), null)
+  for (const bike of ['Special', 'Lady Special']) {
+    assert.equal(match(valentinoExtra, 'Rear Derailleur', bike).component_id, 4162)
+    assert.equal(match(valentinoExtra, 'Front Derailleur', bike).component_id, 2316)
+    assert.equal(match(valentinoExtra, 'Front Derailleur', bike, 1973), null)
+  }
+  assert.equal(match(valentinoExtra, 'Front Derailleur', 'Other model'), null)
 })
 
 test('snapshot is read-only and rolls back on failed queries', async () => {

@@ -696,7 +696,7 @@ const COMPONENT_OVERRIDES = {
     // These rear-mech names do not identify the accompanying front derailleur.
     'campagnolo gran turismo with derailleur 10 speed': [{ bike: 'Gran Turismo', from: 1972, to: 1972, id: null }],
     'campagnolo valentino extra with derailleur 10 speed': [
-      { bike: 'Special', from: 1972, to: 1972, id: null },
+      { bike: 'Special', from: 1972, to: 1972, id: 2316 },
       { bike: 'Lady Special', from: 1972, to: 1972, id: 2316 }, // Campagnolo No. 16 pairs the Valentino 2050 front with Valentino Extra 2170.
     ],
     // 1978 Motobecane US tables and model captions; reviewed crosswalks in motobecane.md.
@@ -1644,7 +1644,7 @@ const COMPONENT_OVERRIDES = {
     'campagnolo nuovo tipo large flange with quick release': [{ bike: "Giro d'Italia", from: 1972, to: 1972, id: 3233 }], // User selected the standard 1253 round-hole pair.
     'campagnolo nuovo tipo large flange quick release': [
       { bike: 'Gran Turismo', from: 1972, to: 1972, id: 3233 }, // User selected the standard 1253 round-hole pair.
-      { bike: 'Special', from: 1972, to: 1972, id: null },
+      { bike: 'Special', from: 1972, to: 1972, id: 3233 },
       { bike: 'Lady Special', from: 1972, to: 1972, id: 3233 }, // Standard Nuovo Tipo 1253 round-hole pair.
     ],
     'q r l f campagnolo hubs': [
