@@ -1086,9 +1086,19 @@ The BEAST 1990 BT-CW00 (1978) and 1991 CW-BT00 have similar specifications but
 different stock numbers; retain them as an unresolved crosswalk, not a new row.
 The 1991 SL/Radius hub codes and XP Microlite codes need comparison with
 uncoded or later specimens. BA-FT50-N/S may already be represented by 11090.
-Suffix differences on SL-CD00, SL-BC00, FH-GP00, FW-AL10-K6 and SL-FT50 are
+Suffix differences on SL-BC00, FH-GP00, FW-AL10-K6 and SL-FT50 are
 not assumed to be distinct without a maker crosswalk. These holds are not
 assertions that the catalogue-coded products are identical to the existing rows.
+
+SL-CD00 crosswalk verified 2026-11-28. The seven-speed right lever is `SL-CD00-R7U` in 1990 p. 26 and `SL-CD00-R7` in 1991 p. 24. Both give stock code 32209571, pair it with left lever `SL-CD00-L` (32209701), and specify a 23.8–24.2 mm clamp and 185 g per pair. This attests the seven-speed option in component 6268 through 1991. The distinct six-speed `SL-CD00-R6R` (32209561) is shown on 1990 p. 26. [1990 maker scan](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1990_-_page_26.html), [1991 maker scan](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1991_-_page_24.html).
+
+Applied and verified on 2026-11-28. Component 6268 now spans 1990–1991 and records `SL-CD00-R7` in its title, description and search text. Component source 385 still covers the original six- and seven-speed entries. The separate SL-CD01 pair (6269) is listed for 1992. Replay changed zero rows and the SunTour shifter near-duplicate report found zero candidates before and after. [Axis fitment and validation](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#axis-command-shifter-review--2026-11-28).
+
+To reverse the component update, guard on the applied title, description, search text, dates and source. Restore `year_to` to 1990 and the prior text fields below. Restore the linked Axis spec to NULL before shortening the date.
+
+- Title `SunTour SL-CD00-R7U / SL-CD00-R6R / SL-CD00-L, Command (6 & 7-speed)`.
+- Description `Handlebar-mounted Command shifters, right SL-CD00-R7U 7-speed or -R6R 6-speed index, left SL-CD00-L Power Ratchet; AccuShift Plus, 23.8-24.2mm clamp, 185g pair.`
+- Search text `SunTour SL-CD00-R7U SL-CD00-R6R SL-CD00-L Command`.
 
 #### Applied rows and restoration values
 

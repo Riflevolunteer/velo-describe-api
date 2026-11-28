@@ -134,14 +134,21 @@ original scan citation. The Japanese edition uses source 358.
 - Equinox and Axis 287 levers were linked NULL → 8951 after the 1994 Dia-Compe grouped lever record was separated on 2026-11-27; specs 26483/26504 retain source 508, and exact scoped overrides reproduce the links. The
   uncertain Accushift Plus 12–28T / 13–30T clusters other than Ocelot, Nyala and Ibex and Pista's explicit
   16T fixed sprocket (26822) stay unlinked. The Grizzly and other
-  same-name builds retain their edition-specific text. Names such as
-  Command and generic grip, housing and frame specifications keep their
-  catalogue wording where the version or component identity is unclear.
+  same-name builds retain their edition-specific text. Generic grip,
+  housing and frame specifications retain their catalogue wording.
 - The user approved group-and-year SunTour matches for Ibex XCE brakes and
   crank (26752/26753), Nyala XCT brakes and crank (26772/26773), and the Nyala
   XCM rear (26776). The catalogue prints no component codes; these links are
   inferences. Nyala's top-pull XCM front 26775 remains NULL. [Model evidence,
   old links and validation](../../../ingest-component-catalog/references/known-catalogs/suntour.md#full-range-follow-up--applied-and-validated-2026-11-22).
+
+### Axis Command shifter review — 2026-11-28
+
+The US Axis (bike 1530, source 508) lists `Accushift Plus Command lever` with a 12–28T seven-speed cassette. Shifter spec 26509 stores `SunTour Accushift Plus Command lever`. Equinox 26488 and Volpe 26530 also list the Command lever and seven speeds on the same page, and both have NULL links. The Japanese Axis is outside the imported scope. [Bianchi US 1991, PDF p. 14](https://www.bikecatalogs.com/download/2798?download=1#page=14).
+
+SunTour 1991 p. 24 lists the seven-speed SL-CD00-R7 right/index and SL-CD00-L left/Power Ratchet. The 1990 catalogue uses `-R7U` for the same right-hand stock code 32209571 and gives the same left code 32209701. The pair is represented by component 6268. The existing generator rule covers the wording `SunTour Accushift Plus Command shifter` for 1990 only. [SunTour 1991, p. 24](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1991_-_page_24.html), [SunTour 1990, p. 26](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1990_-_page_26.html).
+
+Applied 26509 from NULL to 6268 using the printed name and seven-speed gearing. The 1991 Axis override uses its exact stored wording. Live readback confirmed the link, source 508 and the component's updated alias and date. Guarded SQL replay changed zero rows. The 118-catalogue generator comparison found no gains or changes after application and the same 15 existing Huret losses. The integrity report found zero errors and all 14 tests passed. To reverse, restore 26509 to NULL guarded by 6268 and remove the override. [Component crosswalk and restoration values](../../../ingest-component-catalog/references/known-catalogs/suntour.md#1991-bicycle-equipment-catalog--targeted-reconciliation).
 
 Applied on user approval on 2026-11-21. Added source **508** (US),
 bikes **1529–1545** and **350** specs with **129** component links. All
