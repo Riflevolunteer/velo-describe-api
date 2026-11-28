@@ -902,6 +902,7 @@ const COMPONENT_OVERRIDES = {
     'shimano deore dx': [{ from: 1990, to: 1993, id: 2487 }], // FD-M650
     'shimano deore lx top pull': [{ bike: 'Osprey', from: 1991, to: 1991, id: 2491 }], // FD-M550 includes the pull-top option in the 1991 Shimano catalogue.
     'shimano deore lx': [{ from: 1990, to: 1992, id: 2491 }], // FD-M550
+    'shimano deore lx sis hyperglide': [{ bike: 'Eros', from: 1991, to: 1991, id: 2491 }], // 1991 Bianchi US: FD-M550, inferred from the Shimano group table.
     'shimano m200gs': [{ from: 1990, to: 1991, id: 7595 }], // FD-M200, 200GS
     'shimano exage 500ex': [{ from: 1990, to: 1992, id: 7570 }], // FD-A500
     'suntour xc pro top pull': [{ from: 1990, to: 1992, id: 2659 }], // FD-XP00 / XP01, XC-Pro (no 1990 Top-Pull row; TP10 is 1992)
@@ -1373,6 +1374,7 @@ const COMPONENT_OVERRIDES = {
     'shimano ultegra': [{ from: 1988, to: 1991, id: 4466 }], // RD-6400, 600 Ultegra (1989-90 Bianchi); matcher took 1997 RD-6500
     'shimano deore dx': [{ from: 1990, to: 1993, id: 4480 }], // RD-M650-SGS (13-30 triple)
     'shimano deore lx': [{ from: 1990, to: 1992, id: 4484 }], // RD-M550-SGS
+    'shimano deore lx sis hyperglide': [{ bike: 'Eros', from: 1991, to: 1991, id: 4483 }], // 1991 Bianchi US: user-selected RD-M550-GS.
     'shimano m200gs': [{ from: 1990, to: 1992, id: 7594 }], // RD-M200, 200GS
     'shimano exage 500ex': [{ from: 1990, to: 1994, id: 4513 }], // RD-A500
     'suntour xc pro': [{ from: 1990, to: 1992, id: 4786 }], // RD-XP00-GXB (GX cage, 12-30)
@@ -5022,7 +5024,11 @@ const COMPONENT_OVERRIDES = {
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
     'suntour accushift plus 12 28t 7 speed cassette': [{ bike: 'Axis', from: 1991, to: 1991, id: 1216 }],
     'shimano hyperglide 13 23t 7 speed cassette': [{ bike: 'Virata', from: 1991, to: 1991, id: 1202 }, { bike: 'Alfana', from: 1991, to: 1991, id: 7567 }],
-    'shimano hyperglide 12 28t 7 speed cassette': [{ bike: 'Peregrine', from: 1991, to: 1991, id: 7567 }, { bike: 'Osprey', from: 1991, to: 1991, id: 7567 }], // Osprey: user-approved Deore LX and gearing inference; US specification does not name the model.
+    'shimano hyperglide 12 28t 7 speed cassette': [
+      { bike: 'Peregrine', from: 1991, to: 1991, id: 7567 },
+      { bike: 'Osprey', from: 1991, to: 1991, id: 7567 }, // User-approved inference from the Deore LX group and gearing.
+      { bike: 'Eros', from: 1991, to: 1991, id: 7567 }, // CS-HG70, inferred from the Deore LX group and gearing.
+    ],
     // The 1989 Club Fuji names CS-1000-7 (12237) with this gearing. Bianchi omits the cassette code.
     'shimano silver 13 24t 7 speed': [{ bike: 'Sport SX', from: 1989, to: 1989, id: null }],
     "shimano 105 new cassette 6 speed 14 15 17 19 21 24t": [{ bike: "C153S Jubilé Sport", from: 1986, to: 1986, id: null }], // 1050 family known; cassette text does not identify a separate loaded cassette model. German 1986 p.13.
