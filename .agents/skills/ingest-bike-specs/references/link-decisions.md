@@ -257,12 +257,13 @@ see the Raleigh catalogue notes for the decision and source.
   generator override keeps the freewheel text unlinked until an original
   fitment resolves the discrepancy. [Catalogue evidence](known-catalogs/peugeot.md#cosmic-helicomatic-specification--2026-11-22).
 
-- **1991 Bianchi US**, source **508**: Equinox 12–28T and
-  Volpe 13–30T, are Accushift Plus seven-speed
-  offerings with the mechanism unspecified. Keep them as catalogue text.
+- **1991 Bianchi US**, source **508**: Equinox 12–28T is an Accushift Plus
+  seven-speed offering with an unspecified mechanism. Keep it as catalogue text.
+  Volpe spec 26535 links to 7994 on user approval. Its Sansin AE-60 hub supports a
+  threaded freewheel, with 7994 favoured by the X-1 group and 13–30T gearing.
+  [Volpe fitment review](known-catalogs/bianchi.md#volpe-shifters-crankset-and-freewheel-fitment-review--2026-11-28).
   Ocelot spec 26802, Nyala spec 26782 and Ibex spec 26762 link to **7994** by user-approved
-  XCU/XCM/X-1 group inferences; their mechanism and finish are likewise unspecified,
-  so these are not coded fitments.
+  XCU/XCM/X-1 group inferences. Bianchi omits the mechanism, finish and model code for those builds.
   Grizzly spec 26680 links to **1222** using SunTour's documented XC-Pro
   12–28T cassette option. Its broad Freewheel label preserves the original
   heading. [Grizzly fitment evidence](known-catalogs/bianchi.md#grizzly-cassette-stock-number-and-hub-review--2026-11-22).

@@ -2696,6 +2696,7 @@ const COMPONENT_OVERRIDES = {
     'campagnolo record 53 42t century finish': [{ bike: 'Proto', from: 1991, to: 1991, id: 1481 }],
     'suntour xc pro grease guard 46 36 24t powering ninja': [{ bike: 'Equinox', from: 1991, to: 1991, id: 1998 }, { bike: 'Grizzly', from: 1991, to: 1991, id: 1998 }],
     'suntour xc comp 46 36 24t powering ninja': [{ bike: 'Axis', from: 1991, to: 1991, id: 7999 }],
+    'suntour x 1 48 38 28t powering': [{ bike: 'Volpe', from: 1991, to: 1991, id: 8000 }], // SunTour 1991 p. 12: CW-X101.
     'shimano ultegra 53 42t superglide': [{ bike: 'Virata', from: 1991, to: 1991, id: 1790 }],
     'shimano 105 sc 52 42t superglide': [{ bike: 'Alfana', from: 1991, to: 1991, id: 1782 }],
     'shimano deore lx 48 38 28t superglide': [{ bike: 'Eros', from: 1991, to: 1991, id: 1807 }],
@@ -3970,6 +3971,7 @@ const COMPONENT_OVERRIDES = {
     'suntour accushift plus command lever': [
       { bike: 'Axis', from: 1991, to: 1991, id: 6268 },
       { bike: 'Equinox', from: 1991, to: 1991, id: 6268 },
+      { bike: 'Volpe', from: 1991, to: 1991, id: 6268 },
     ],
     // 1990 X-Press by group (SunTour 1990 catalogue, 2026-11-14, user approved): Project 7 /
     // Grizzly (XC-Pro) -> 6316 SL-PP10, the p.10 XC-Pro X-Press (stock 33119571, as p.12);
@@ -5113,7 +5115,12 @@ const COMPONENT_OVERRIDES = {
       { bike: 'Montello 85 SLX', from: 1985, to: 1985, id: 12881 },
       { bike: '860 Record Corsa', from: 1986, to: 1986, id: 12881 },
     ],
-    'suntour accushift plus 13 30t 7 speed': [{ bike: 'Ocelot', from: 1991, to: 1991, id: 7994 }, { bike: 'Nyala', from: 1991, to: 1991, id: 7994 }, { bike: 'Ibex', from: 1991, to: 1991, id: 7994 }], // Group inferences; Bianchi does not specify mechanism or finish.
+    'suntour accushift plus 13 30t 7 speed': [
+      { bike: 'Ocelot', from: 1991, to: 1991, id: 7994 },
+      { bike: 'Nyala', from: 1991, to: 1991, id: 7994 },
+      { bike: 'Ibex', from: 1991, to: 1991, id: 7994 },
+      { bike: 'Volpe', from: 1991, to: 1991, id: 7994 }, // X-1 and a threaded Sansin AE-60 rear hub.
+    ],
     'maillard 700 sh 7 speeds 13 23': [{ from: 1988, to: 1988, id: 8133 }], // MBK 1988 (FR) catalogue, spec table photo 9; see known-catalogs/motobecane.md. Pro Racer: 700 SH 7-speed compact (Helicomatic).
     "maillard helicomatic 700sh 6 cogs 13 14 16 18 20 22": [{"bike":"Jubilee Sport","from":1983,"to":1983,"id":8132}], // 1983 Motobecane US Volume2, pp.14-15; brand notes.
     "suntour perfect 5 cogs 14 17 22 27 32": [{"bike":"Interclub","from":1983,"to":1983,"id":2245},{"bike":"Interclub","from":1982,"to":1982,"id":2245}], // 1982 Motobecane US, pp.14-15; brand notes.

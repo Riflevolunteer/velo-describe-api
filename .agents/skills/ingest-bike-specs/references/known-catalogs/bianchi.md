@@ -84,7 +84,7 @@ Correction: the original [1991 SunTour catalogue](https://sscycleworks.com/galle
 
 **Nyala shifter follow-up:** 1991 Nyala spec 26777 also reads Accushift Plus Express and specifies a seven-speed cluster. The [1991 SunTour catalogue](https://sscycleworks.com/galleries/bike-museum/SunTour-91-catalog-compressed.pdf), printed p.14, lists the seven-speed SL-XM10-R7 / SL-XM10-L X-Press pair for XCM. User approved NULL → 7972 as a group-and-gearing inference; Bianchi does not give the code. Applied with scoped generator mapping; readback confirmed Nyala and Ocelot both link 7972 with source 508 preserved. Guarded SQL replay changed zero rows; comparison of 118 catalogues retained the 15 unrelated Huret losses with no gains or changes, and link-decision test passed. Restore Nyala to NULL guarded by 7972 and remove its scoped override if superseded.
 
-**Accushift cluster follow-up:** User approved Ocelot spec 26802, Nyala spec 26782 and Ibex spec 26762 NULL → 7994 FW-AL10-K7, black seven-speed 13–30T, based on their XCU/XCM/X-1 groups, year and gearing. The Bianchi catalogue does not specify mechanism, finish or part code; 11019 is a silver threaded seven-speed alternative, so these are inferences. Scoped generator mappings cover only these 1991 bikes. Readback confirmed the links and unchanged source 508; Volpe remains NULL. Guarded SQL replays changed zero rows; 118-catalogue generator comparison retained the 15 pre-existing Huret losses and no gains or changes; link-decision test passed. To restore, set the relevant spec to NULL guarded by 7994 and remove its scoped override.
+**Accushift cluster follow-up:** User approved Ocelot spec 26802, Nyala spec 26782 and Ibex spec 26762 NULL → 7994 FW-AL10-K7, black seven-speed 13–30T, based on their XCU/XCM/X-1 groups, year and gearing. The Bianchi catalogue omits the mechanism, finish and part code. Component 11019 is a silver threaded seven-speed alternative. Live readback confirmed the three scoped links and source 508. Guarded SQL replays changed zero rows, the 118-catalogue comparison retained the 15 pre-existing Huret losses, and the link-decision test passed. To restore, set the relevant spec to NULL if it still points to 7994 and remove its scoped override. [Later Volpe follow-up](#volpe-shifters-crankset-and-freewheel-fitment-review--2026-11-28).
 
 **Ibex X-Press follow-up:** User approved spec 26757 NULL → 7970, SL-XL10-R7 / SL-XL10-L, as an X-1 seven-speed X-Press group inference. Bianchi does not provide the model code; the [SunTour catalogue](https://ebykr.com/library/suntour-catalog-1992/) lists XL10 for X-1 and the component is dated 1991–93. The two Ibex updates each affected one row; readback confirmed both and source 508, guarded replay changed zero, all 118 catalogue comparisons retained the same 15 unrelated Huret losses with no gains or changes, and the link-decision test passed. Restore 26757 to NULL guarded by 7970 and remove its scoped override if superseded.
 
@@ -142,7 +142,7 @@ original scan citation. The Japanese edition uses source 358.
   US Virata's printed Dynamic-II stem and mapped spec 26563 to Nitto
   Dynamic-2 6614. The bike import preserves existing component dates.
 - Equinox and Axis 287 levers were linked NULL → 8951 after the 1994 Dia-Compe grouped lever record was separated on 2026-11-27; specs 26483/26504 retain source 508, and exact scoped overrides reproduce the links. The
-  uncertain Accushift Plus 12–28T / 13–30T clusters other than Grizzly, Ocelot, Nyala and Ibex and Pista's explicit
+  uncertain Accushift Plus 12–28T / 13–30T clusters other than Grizzly, Ocelot, Nyala, Ibex and Volpe and Pista's explicit
   16T fixed sprocket (26822) stay unlinked. The Grizzly and other
   same-name builds retain their edition-specific text. Generic grip,
   housing and frame specifications retain their catalogue wording.
@@ -151,6 +151,14 @@ original scan citation. The Japanese edition uses source 358.
   XCM rear (26776). The catalogue prints no component codes; these links are
   inferences. Nyala's top-pull XCM front 26775 remains NULL. [Model evidence,
   old links and validation](../../../ingest-component-catalog/references/known-catalogs/suntour.md#full-range-follow-up--applied-and-validated-2026-11-22).
+
+### Volpe shifters, crankset and freewheel fitment review — 2026-11-28
+
+Bianchi prints `SunTour Accushift Plus Command lever` with seven speeds for US bike 1531 (source 508), the same wording and speed as the linked Axis and Equinox shifters. SunTour lists the 1991 Command pair as SL-CD00-R7 right and SL-CD00-L left (6268). Bianchi's X-1 48/38/28T PoweRing triple matches SunTour's 1991 CW-X101 (8000). The 1990 X-1 CW-X100 (11044) shares the gearing, so the crank code is inferred from the model year and group. [Bianchi US, PDF p. 14](https://www.bikecatalogs.com/download/2798#page=14), [SunTour 1991, p. 24](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1991_-_page_24.html), [SunTour 1991, p. 12](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1991_-_page_12_main_image.jpg).
+
+Bianchi's 36H Sansin AE-60 hubset supports a threaded freewheel. Sansin specifies a BSC 1.37 × 24 TPI shell for both AE-60 and AE-60S. SunTour's X-1 page distinguishes its 13–30T cassette cogs from the 13–30T threaded FW-AL10-K7 (7994), which matches the Sansin thread and uses the CH-AP20 chain Bianchi lists. The X-1 group and gearing favour 7994. Bianchi gives no freewheel code or finish, and 11019 is a silver threaded alternative in the same ratio. [Sansin Catalogue No. 11, p. 8](https://cyclotourist.web.fc2.com/catarogue/part108/images/08.jpg), [SunTour 1991, p. 12](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1991_-_page_12_main_image.jpg).
+
+On approval, linked shifters 26530 → 6268, crankset 26526 → 8000 and freewheel 26535 → 7994, all from NULL. The overrides use the live wording and are scoped to Volpe and 1991. Live readback confirmed all links, source 508 and the original values. The guarded update affected three rows and replay affected zero. The 118-catalogue comparison retained the 15 pre-existing mismatches, the integrity check found zero errors and the same review findings, and all 14 tests passed. To reverse a link, restore the spec to NULL if it still points to the listed component and remove its scoped override.
 
 ### Sika brake, hub and rear cluster fitment review — 2026-11-28
 
