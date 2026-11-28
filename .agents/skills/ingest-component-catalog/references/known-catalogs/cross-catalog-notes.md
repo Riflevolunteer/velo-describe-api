@@ -1,3 +1,24 @@
+## Raleigh, Peugeot and MBK fitment date review — 2026-11-28
+
+Original catalogue tables support these availability bounds. The older legacy bounds are retained where this review adds only a later observation.
+
+| Component | Previous → applied dates and source | Original evidence |
+| --- | --- | --- |
+| Sugino GS/DGS crankset 1934 | 1980–1982 → 1980–1984, 291 → 148 | [1984 Raleigh UK printed p. 12](https://ebykr.com/wp-content/uploads/2026/08/ebykr-1984-raleigh-catalog-p12-scaled.webp) prints the 52/42T GS Long Arm on the Record Ace 12 (6336). The second 1984 Raleigh link, 6108, has the same name and gearing. Sugino Vols. 55 and 56 establish the GS/DGS identity. The 1986 Miyata GS-LP spec 18830 carries a different suffix and remains outside the supported range. |
+| Sugino GT/DGT crankset 1937 | 1970–1982 → 1970–1984, 212 → 148 | [1984 Raleigh printed p. 9](https://ebykr.com/wp-content/uploads/2026/08/ebykr-1984-raleigh-catalog-p09-scaled.webp) lists DGT with 52/42T steel rings on the Quasar 12 (6202). Printed p. 12 lists DGT in 50/36T on the Royal 10 (6360) and Clubman 12 (6383). The [Sugino Vol. 56 review](sugino.md#bike-spec-links-made-from-vol-56-2026-10-30) distinguishes DGT from the TGT triple. |
+| Maillard 600 CX hubs 3392 | 1980–1980 → 1980–1989, 1 → 323 | [1989 Raleigh printed p. 15](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1989-raleigh-lightweight-catalog-p14.webp) specifies sealed quick-release Maillard 600CX hubs on the Randonneur (18249). The earlier Randonneur link 18055 already uses the same name, seal and quick-release wording. Exact internal construction remains outside the available specifications. |
+| Shimano PD-T100 pedals 3952 | 1986–1988 → 1986–1989, 73 → 323 | 1989 Raleigh [printed p. 14](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1989-raleigh-lightweight-catalog-p13.webp) specifies the pedals on the Quadra II (18119), and printed p. 15 has the same name on the Randonneur (18259). The dated catalogue prints `PDT-100` and identifies the alloy dual-format pedal. The [1987 Raleigh catalogue](https://ebykr.com/library/raleigh-1987-handbuilt-lightweights-catalog/) spells it PD-T100 and describes its removable insert. |
+| Selle Italia Turbo Special saddle 5519 | 1990–1990 → 1988–1990, 1 → 322 | The [1988 Raleigh Record Ace Moderne spread](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1988-raleigh-lightweights-catalog-p02-2100px.webp) identifies a Lycra-covered Turbo Special (17886). The 1989 table on printed p. 14 confirms Selle Italia, the full model name and the Lycra cover (18084). |
+| ATAX CFC stem 8512 | 1982–1982 → 1982–1984, 157 → 258 | The [1984 Peugeot UK detailed specification](https://www.bikeboompeugeot.com/Brochures%20UK/Peugeot%201984%20UK%20Brochure/Peugeot%201984%20UK%20Brochure%20Specifications.jpg) lists the ATAX CFC alloy stem on the PX 10 DU '979' (12298). The same named fitment appears on the French PX 10 DU (11947). Neither fitment supplies an extension or an engraved CFCG code. |
+| Nervar 3023 triple crankset 10983 | 1985–1985 → 1985–1988, 381 → 482 | [MBK catalogue photos 9 and 2](https://www.ebay.fr/itm/188879659886), also held locally as `ebay1988-9.webp` and `ebay1988-2.webp`, show 3023 30/40/50T for Mirage 18 C234/C234 D (25578/25596) and the Edition 01/88 imprint. The earlier [Motobécane parts plate](motobecane.md) supplies the drilled-ring evidence. |
+
+**Applied and validated with user approval.** The guarded SQL updated seven rows and replay affected zero. Readback confirmed the dates, source references, descriptions and all 23 existing bike links. The live integrity report returned zero errors and linked-date flags fell from 187 to 172. The live generator comparison across 118 catalogues and 24,829 specs returned zero gained or changed mappings and the same 15 pre-existing Huret losses.
+
+- **3392 description:** `Maillard 600 CX, France` → `Raleigh specifies sealed quick-release 600 CX hubs on the 1989 Randonneur.`
+- **5519 description:** `Selle Italia Turbo Special, Italy` → `Lycra-covered Turbo Special saddle specified on the 1988 and 1989 Raleigh Record Ace Moderne.`
+
+To restore, verify the applied dates, source references and descriptions before reinstating the previous values above.
+
 ## Bianchi and Peugeot component date review — 2026-11-28
 
 The original bike specification tables support four later catalogue availability bounds. The review covers only the named component or family and does not set production end dates.
