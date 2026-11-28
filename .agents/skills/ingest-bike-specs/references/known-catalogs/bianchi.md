@@ -142,6 +142,12 @@ original scan citation. The Japanese edition uses source 358.
   inferences. Nyala's top-pull XCM front 26775 remains NULL. [Model evidence,
   old links and validation](../../../ingest-component-catalog/references/known-catalogs/suntour.md#full-range-follow-up--applied-and-validated-2026-11-22).
 
+### Eros Shimano drivetrain link review — 2026-11-28
+
+Live US Eros bike 1535, source 508, has NULL links for shifter 26612, front 26610, rear 26611 and cassette 26617. The [Bianchi spec and photo, PDF p. 16](https://www.bikecatalogs.com/download/2798#page=16) give the combined Deore LX SIS Hyperglide wording, 48/38/28T crankset, RX100 brakes and hubs, and 12–28T seven-speed Hyperglide cassette. The photo shows downtube levers but their model marking is unreadable. RX100 SL-A550 (6189) is a plausible shifter family, with insufficient original-fitment evidence to select it.
+
+The [1991 Shimano group table](https://vintagecannondale.com/cannondale/shimano/Shimano91e.pdf) supports FD-M550 (2491) and CS-HG70 (7567) as group-based candidates. It identifies the RD-M550 rear family, while the [Shimano dealer manual, p. 64](https://www.disraeligears.co.uk/site/shimano_bicycle_system_component_-_91_page_64.html) lists GS and SGS. The 36T capacity required by the gearing can fit either 4483 GS or 4484 SGS using the 1990 and 1992 manual figures. The scan does not establish the cage variant. A legible original shifter marking and a rear cage marking or pulley spacing would distinguish the unresolved models. Review only, with no link changes applied.
+
 ### Equinox Crystal 65 seatpost — applied 2026-11-28
 
 The [US catalogue, PDF p. 14](https://www.bikecatalogs.com/download/2798#page=14) names `Nitto Crystal 65 micro-adjust`. The name and model number match the S65 Crystal Pillar in [Nitto catalogue No. 11](../../../ingest-component-catalog/references/known-catalogs/nitto.md#nitto-handle-works-catalogue-no-11-1989--cyclespeugeotwebfc2com-data_source-id-159). The Bianchi text identifies the model family and gives no length or diameter. The component's stored bounds are both 1989, the year of the Nitto source. The Bianchi fitment attests availability in 1991 and the quality report flags the difference for review.
