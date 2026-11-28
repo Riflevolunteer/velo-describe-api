@@ -208,8 +208,11 @@ test('Bottecchia links stay scoped and select only reviewed variants', () => {
   assert.equal(match(giroHubs, 'Hubs', "Giro d'Italia").component_id, 3233)
   assert.equal(match(giroHubs, 'Hubs', "Giro d'Italia", 1973), null)
   assert.equal(match(giroHubs, 'Hubs', 'Other model'), null)
-  for (const bike of ['Gran Turismo', 'Special', 'Lady Special']) {
-    assert.equal(match('CAMPAGNOLO NUOVO TIPO, large flange, quick release', 'Hubs', bike), null)
+  const granTurismoHubs = 'CAMPAGNOLO NUOVO TIPO, large flange, quick release'
+  assert.equal(match(granTurismoHubs, 'Hubs', 'Gran Turismo').component_id, 3233)
+  assert.equal(match(granTurismoHubs, 'Hubs', 'Gran Turismo', 1973), null)
+  for (const bike of ['Special', 'Lady Special', 'Other model']) {
+    assert.equal(match(granTurismoHubs, 'Hubs', bike), null)
   }
   const turismo = 'CAMPAGNOLO GRAN TURISMO with derailleur - 10 speed'
   assert.equal(match(turismo, 'Rear Derailleur', 'Gran Turismo').component_id, 4120)
