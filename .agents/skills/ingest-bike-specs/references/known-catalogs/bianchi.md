@@ -142,6 +142,10 @@ original scan citation. The Japanese edition uses source 358.
   inferences. Nyala's top-pull XCM front 26775 remains NULL. [Model evidence,
   old links and validation](../../../ingest-component-catalog/references/known-catalogs/suntour.md#full-range-follow-up--applied-and-validated-2026-11-22).
 
+### Forza Hyperglide cassette and hubs — 2026-11-28
+
+Live US Forza bike 1536, source 508, has NULL links for cassette 26638 and hubs 26636. [Bianchi US, PDF p. 16](https://www.bikecatalogs.com/download/2798#page=16) lists Exage 500EX shifting, a 13–23T seven-speed Hyperglide cassette and `Shimano Hyperglide 50 36H` hubs. [Shimano service sheet T-17](https://si.shimano.com/en/pdfs/si/T-17/SI-T-17-000-00-ENG.pdf) lists CS-HG50 and FH-HG50 for SL-A500 among its compatible parts. The leading inferred links are CS-HG50 (1195) for the cassette and FH-HG50 (3572) for the rear freehub. HB-RM50-F (7573) is a plausible front partner, but the combined Bianchi hub spec gives no separate front model. The existing hub candidate 3572 represents the rear only.
+
 ### Eros Shimano drivetrain link review — 2026-11-28
 
 The initial review found NULL links on US Eros bike 1535, source 508, for shifter 26612, front 26610, rear 26611 and cassette 26617. The [Bianchi spec and photo, PDF p. 16](https://www.bikecatalogs.com/download/2798#page=16) give the combined Deore LX SIS Hyperglide wording, 48/38/28T crankset, RX100 brakes and hubs, and 12–28T seven-speed Hyperglide cassette. The photo shows downtube levers but their model marking is unreadable. RX100 SL-A550 (6189) is a plausible shifter family. Spec 26612 remains NULL pending a legible marking or coded original-fitment specification.
