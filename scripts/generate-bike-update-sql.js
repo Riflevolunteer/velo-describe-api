@@ -4097,6 +4097,7 @@ const COMPONENT_OVERRIDES = {
     'shimano exage 400ex aero levers': [{ bike: 'Forza', from: 1991, to: 1991, id: 441 }],
     'shimano exage 300ex aero levers': [{ bike: 'Premio', from: 1991, to: 1991, id: 442 }],
     'xc pro 2 finger lever balance response system': [{ bike: 'Grizzly', from: 1991, to: 1991, id: 469 }],
+    'shimano deore dx 2 finger lever shimano linear response': [{ bike: 'Peregrine', from: 1991, to: 1991, id: 425 }], // BL-MT63 with separate thumb shifters.
     'shimano 105 sis': [{ bike: 'Prologo', from: 1987, to: 1987, id: 406 }, { bike: 'Dolomite', from: 1987, to: 1987, id: 406 }, { bike: 'Piccolo', from: 1987, to: 1987, id: 406 }], // c.1987 Pinarello: 1050-series group; existing period row
     // 1985 Pinarello: printed 4000F group; Montello offers two alternative groups.
     'campagnolo super record 4000f pantograph': [{ bike: 'Super Record Special', from: 1985, to: 1985, id: 231 }],
