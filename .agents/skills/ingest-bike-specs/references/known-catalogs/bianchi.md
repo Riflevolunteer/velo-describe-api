@@ -493,6 +493,12 @@ API listing, PDF and two page renders removed after documenting these findings.
   rows were retitled Monthlery -> Montlhéry in that catalogue pass, so the
   bare value no longer even substring-matches.
 
+### Super Leggera brake-lever label review — 2026-11-28
+
+[Catalogue p. 8](https://ebykr.com/library/bianchi-1983-catalog/) describes the Super Record brakeset with engraved levers and gives no gear-shifter model or lever part number. The CSV had put `Campagnolo brake levers` in `Shifters/Levers`, which imports as Shifters. On user approval, moved live spec 986 (bike 69) from Shifters (46) to Brake Levers (50), with the value `Campagnolo Super Record engraved brake levers`. Moved the same value in the CSV and retained the original live raw label, source 42 and NULL component. The fuller wording avoids an automatic match to the later component 10507. The 4062 family is a possible identification, but the brochure supplies no lever code.
+
+The guarded update affected one row and replay affected zero. Live readback and a local `/bikedetail?id=69` request verified the corrected lever entry and the existing caliper link on spec 987. All 118 catalogue specs match the revised CSV. The wider comparison across 118 catalogues matched the baseline, including the 15 unrelated Huret losses, and all 14 test suites passed. To reverse, restore label 46 and `Campagnolo brake levers` on spec 986, guarded by the new label and value, and move the cell back to `Shifters/Levers`.
+
 ## 1984 Bianchi — `1984_bianchi_spec.csv` (6 bikes, 77 specs, 24 linked)
 
 - **TTT stem correction, 2026-11-27:** [the c.1984 catalogue](https://ebykr.com/library/bianchi-1984-catalog/) names Bianchi-engraved TTT stems without a model on Tipo Corsa and Super Leggera. Cleared specs 1054/1067 from 6404, preserving `TTT` and source 43, and added scoped NULL overrides. Readback and SQL replay confirmed both links and zero further changes; all 77 scoped specs matched, and the 118-catalogue comparison retained only the 15 pre-existing unrelated Huret losses. Link-decision tests passed. To reverse, restore 1054/1067 to 6404 and remove the scoped NULL overrides.

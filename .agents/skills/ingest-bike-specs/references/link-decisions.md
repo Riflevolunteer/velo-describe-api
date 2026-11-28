@@ -469,6 +469,8 @@ see the Raleigh catalogue notes for the decision and source.
 
 ## Brake Levers
 
+- The 1983 Bianchi Super Leggera spec 986 retains a NULL component after its label correction. The source describes Super Record engraved levers without a code. The 4062 family (231) is plausible, and the later non-Ergopower record (10507) is an unsuitable match. [Catalogue review](known-catalogs/bianchi.md#super-leggera-brake-lever-label-review--2026-11-28).
+
 - Applied on user approval, 2026-11-17: 1989 Bianchi Axis spec **18697**
   `Dia-Compe 250S aero` -> **275 AC250S/BRS300**; Volpe **18718**
   `Dia-Compe BL-08 aero` -> **11536 BL08/BL08C**. Printed March 1989 maker
