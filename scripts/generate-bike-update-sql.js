@@ -3948,7 +3948,11 @@ const COMPONENT_OVERRIDES = {
     "campagnolo croce d'aune": [{ from: 1988, to: 1988, id: 5970 }], // 1988 Colnago Masterpiù Croce d'Aune: Doppler 0271
     'campagnolo athena synchro': [{ from: 1989, to: 1989, id: 5971 }], // 1989 Peugeot (FR) Dolomites down-tube Synchro levers
     'suntour accushift plus command shifter': [{ from: 1990, to: 1990, id: 6268 }], // SunTour Command (6 & 7 speed)
-    'suntour accushift plus command lever': [{ bike: 'Axis', from: 1991, to: 1991, id: 6268 }], // SunTour 1991 p. 24, seven-speed SL-CD00.
+    // SunTour 1991 p. 24, seven-speed SL-CD00.
+    'suntour accushift plus command lever': [
+      { bike: 'Axis', from: 1991, to: 1991, id: 6268 },
+      { bike: 'Equinox', from: 1991, to: 1991, id: 6268 },
+    ],
     // 1990 X-Press by group (SunTour 1990 catalogue, 2026-11-14, user approved): Project 7 /
     // Grizzly (XC-Pro) -> 6316 SL-PP10, the p.10 XC-Pro X-Press (stock 33119571, as p.12);
     // the earlier matcher link was 6312 SL-XP10, a 1992 code. Nyala (XCT) / Osprey (X-1) ->
