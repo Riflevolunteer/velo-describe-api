@@ -695,7 +695,10 @@ const COMPONENT_OVERRIDES = {
     'campagnolo record with derailleur 10 speed': [{ bike: "Giro d'Italia", from: 1972, to: 1972, id: 2297 }], // Record 1052/1, second body.
     // These rear-mech names do not identify the accompanying front derailleur.
     'campagnolo gran turismo with derailleur 10 speed': [{ bike: 'Gran Turismo', from: 1972, to: 1972, id: null }],
-    'campagnolo valentino extra with derailleur 10 speed': [{ bike: 'Special', from: 1972, to: 1972, id: null }, { bike: 'Lady Special', from: 1972, to: 1972, id: null }],
+    'campagnolo valentino extra with derailleur 10 speed': [
+      { bike: 'Special', from: 1972, to: 1972, id: null },
+      { bike: 'Lady Special', from: 1972, to: 1972, id: 2316 }, // Campagnolo No. 16 pairs the Valentino 2050 front with Valentino Extra 2170.
+    ],
     // 1978 Motobecane US tables and model captions; reviewed crosswalks in motobecane.md.
     'sun tour compe v': [{ from: 1978, to: 1978, id: 2603 }],
     'sun tour sl': [{ from: 1978, to: 1978, id: 2616 }],
@@ -1641,7 +1644,7 @@ const COMPONENT_OVERRIDES = {
     'campagnolo nuovo tipo large flange quick release': [
       { bike: 'Gran Turismo', from: 1972, to: 1972, id: 3233 }, // User selected the standard 1253 round-hole pair.
       { bike: 'Special', from: 1972, to: 1972, id: null },
-      { bike: 'Lady Special', from: 1972, to: 1972, id: null },
+      { bike: 'Lady Special', from: 1972, to: 1972, id: 3233 }, // Standard Nuovo Tipo 1253 round-hole pair.
     ],
     'q r l f campagnolo hubs': [
       { bike: 'Eddy Merckx Competition Model 100', from: 1973, to: 1973, id: 3260 },

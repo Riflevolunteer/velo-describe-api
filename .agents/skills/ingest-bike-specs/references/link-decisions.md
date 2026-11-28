@@ -165,10 +165,11 @@ code or photo identifying the post.
 
 ## Bottecchia US September 1972
 
-- Professionale’s grouped Nuovo Record hubs/seatpost lack flange/post variant. Special and Lady Special leave the flange cutouts unspecified in their large-flange quick-release Nuovo Tipo hub specs. Gran Turismo/Valentino Extra identify only the rear mechanism. Keep these unresolved links NULL, along with generic Simplex/Unica and unnamed equipment. [Source and applied mappings](known-catalogs/bottecchia.md).
+- Professionale’s grouped Nuovo Record hubs/seatpost lack flange/post variant. Special's front changer and Nuovo Tipo flange cutouts are unspecified. Keep those unresolved links NULL, along with generic Simplex/Unica and unnamed equipment. [Source and applied mappings](known-catalogs/bottecchia.md).
 - On user selection, linked Giro d’Italia front 23307 to Record 1052/1 (2297) and rear 23308 to plain steel Record 1020 (4131). The rear is provisional because its recorded end year is 1970 and the bike catalogue was printed in 1972. Campagnolo's Record group also used the Nuovo Record 1020/A (4125). [Fitment review](known-catalogs/bottecchia.md#giro-ditalia-derailleur-fitment-review--2026-11-28).
 - On user approval, linked Giro d’Italia hub spec 23315 to the maker's standard Nuovo Tipo 1253 round-hole pair (3233) as a provisional fitment. Bottecchia names large-flange quick-release Nuovo Tipo, and the photo does not distinguish it from the kidney-bean 1253 specimen (3232). [Hub fitment review](known-catalogs/bottecchia.md#giro-ditalia-hub-fitment-review--2026-11-28).
 - On user approval, linked Gran Turismo hub spec 23330 to the standard Nuovo Tipo 1253 round-hole pair (3233) as a provisional fitment. Front spec 23323 is NULL. Valentino 2050 (2316) is a plausible front companion to the named Gran Turismo rear. [Gran Turismo fitment review](known-catalogs/bottecchia.md#gran-turismo-front-derailleur-and-hub-fitment-review--2026-11-28).
+- On user approval, linked Lady Special front spec 23353 to the maker's Valentino Extra front companion 2050 (2316) and hubs 23360 to the standard Nuovo Tipo 1253 round-hole pair (3233). Both links infer fitment from the maker listings. [Lady Special fitment review](known-catalogs/bottecchia.md#lady-special-front-derailleur-and-hub-fitment-review--2026-11-28).
 
 ## Ariake frame-dependent saddles (reviewed 2026-11-17)
 

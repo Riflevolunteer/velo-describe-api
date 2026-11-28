@@ -411,7 +411,7 @@ all other catalogue configurations.
   prepared/applied SQL and before/after comparison scratch files were removed
   after successful readback, zero-change rerun and mapping comparison.
 
-**2026-11-28 Bottecchia follow-up:** The user approved the standard 1253 round-hole pair (3233) as a provisional fitment for Giro d’Italia spec 23315 and then Gran Turismo spec 23330. Those links supersede their earlier NULL decisions. Special and Lady Special hub specs 23345/23360 remain unresolved. [Giro d’Italia fitment](../../../ingest-bike-specs/references/known-catalogs/bottecchia.md#giro-ditalia-hub-fitment-review--2026-11-28) · [Gran Turismo fitment](../../../ingest-bike-specs/references/known-catalogs/bottecchia.md#gran-turismo-front-derailleur-and-hub-fitment-review--2026-11-28).
+**2026-11-28 Bottecchia follow-up:** The user approved the standard 1253 round-hole pair (3233) as a provisional fitment for Giro d’Italia spec 23315, Gran Turismo spec 23330 and Lady Special spec 23360. Those links supersede their earlier NULL decisions. Special hub spec 23345 remains unresolved. [Giro d’Italia fitment](../../../ingest-bike-specs/references/known-catalogs/bottecchia.md#giro-ditalia-hub-fitment-review--2026-11-28) · [Gran Turismo fitment](../../../ingest-bike-specs/references/known-catalogs/bottecchia.md#gran-turismo-front-derailleur-and-hub-fitment-review--2026-11-28) · [Lady Special fitment](../../../ingest-bike-specs/references/known-catalogs/bottecchia.md#lady-special-front-derailleur-and-hub-fitment-review--2026-11-28).
 
 ## Gran Sport Bianchi-marked crank consolidation — 2026-11-17
 

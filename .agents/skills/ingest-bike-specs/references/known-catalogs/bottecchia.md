@@ -31,6 +31,16 @@ The user approved only the hub link for bike 1347 (source 446). Front spec 23323
 
 Both Bottecchia editions specify large-flange quick-release Nuovo Tipo. Campagnolo identifies set 1253 as front 1266 and rear 1267. Linked hub spec 23330 NULL → **3233**, the standard round-hole pair, as a provisional fitment. The February front hub appears round-holed, while the September photo is too small to distinguish the cutouts from kidney-bean specimen 3232. The editions differ in other equipment, so the February photo alone cannot settle the September build. [Campagnolo No. 16, printed p. 18](https://ebykr.com/library/campagnolo-catalogue-16/).
 
-The guarded update affected one row and replay affected zero. Readback confirmed 3233 and the original text, raw label and source 446. The regression test checks the scoped generator override, including the unlinked Special and Lady Special hub specs and Gran Turismo front derailleur. To reverse, clear spec 23330 guarded by 3233 and restore its NULL override.
+The guarded update affected one row and replay affected zero. Readback confirmed 3233 and the original text, raw label and source 446. The regression test checked the scoped generator override and the NULL links for the Special and Lady Special hubs and the Gran Turismo front derailleur at that point. To reverse, clear spec 23330 guarded by 3233 and restore its NULL override.
 
 The comparison across all 118 catalogues resolved only the Gran Turismo hub difference. All 14 test suites passed.
+
+### Lady Special front derailleur and hub fitment review — 2026-11-28
+
+Bike 1349 (source 446) has front spec 23353 and hub spec 23360. The [September US catalogue, p. 6](https://web.archive.org/web/20110522004035im_/http://velo-pages.com/main.php?g2_view=core.DownloadItem&g2_itemId=28009&g2_serialNumber=2) lists Valentino Extra ten-speed gearing and Nuovo Tipo large-flange quick-release hubs. Its photo leaves the front changer model and flange cutouts indistinct.
+
+On user approval, linked front 23353 from NULL to **2316**, Campagnolo Valentino 2050. Campagnolo lists it with the 2170 Valentino Extra rear already linked as 4162 on spec 23354. This is a maker-group inference within the recorded 2050 date range. Linked hubs 23360 from NULL to **3233**, Nuovo Tipo 1253 with round holes, 1266 front and 1267 rear. The family and axle type match Bottecchia's wording. Round openings are a provisional selection from the standard maker listing. [Campagnolo No. 16, printed pp. 10 and 18](https://ebykr.com/library/campagnolo-catalogue-16/).
+
+The guarded update affected two rows and replay affected zero. Readback confirmed both links, original values and raw labels, and source 446. The scoped regression test verifies the matching Lady Special overrides and the NULL Special front and hub links. To reverse, clear specs 23353 and 23360 guarded by 2316 and 3233, respectively, and restore their NULL overrides.
+
+The comparison across all 118 catalogues resolved only the two approved Lady Special differences. All 14 test suites passed.
