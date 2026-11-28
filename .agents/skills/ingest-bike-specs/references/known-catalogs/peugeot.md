@@ -941,6 +941,7 @@ or spares source for the later 600 SH variants.
   Pédalier | Roues | Transmission | Guidon | Freins | Pédales | Selle | Accessoires / Poids. Transcribed by two Sonnet
   subagents (verbatim French + English CSV); spec1-3 re-read at full size. Country FR through the `_fr` filename token
   (the Dutch edition is the plain `1989_peugeot_spec.csv`).
+- Edition evidence, 2026-11-28. Peugeot's [tariff No. 003, first sheet](https://www.peugeotshow.com/1989fr/1989fr_tarif1.jpg) prints 3 July 1989 and lists C 531 HB Z Savoie. The [second sheet](https://www.peugeotshow.com/1989fr/1989fr_tarif2.jpg) lists CY 80 B Z Cyclo, whose [technical table](https://www.peugeotshow.com/1989fr/1989fr_spec2.jpg) also dates its frame-size change to March/April 1989. These corroborate the existing 1989 dating of source 321. The tariff identifies the bikes, and the technical tables supply the headset names.
 - Loaded: spec1 Course Homme C 653 MAB Z Racing Team (Mavic group), C SLX CB Z Dolomites (Athena), C 531 SB Z Galibier
   (6400 Ultegra), C 531 HB Z Savoie (New Success), P SIS B Z Aspin (Sport LX A 450), P 513 B Z Vanoise, P 501 B Z Ventoux,
   PHE 20 Z Mont-Blanc, PE 13 D Z Saint-Bernard; spec3 PE 10 D Z Aubisque, P 10 S Z Avoriaz, P 10 SA Z Lautaret and Course
