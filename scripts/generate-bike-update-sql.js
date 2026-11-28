@@ -5163,6 +5163,7 @@ const COMPONENT_OVERRIDES = {
     'cassette 7 speed 13 24t': [{ bike: 'Record Ace Moderne', from: 1989, to: 1989, id: 7562 }], // 1989 Raleigh, Santé RD-5001: CS-5000; the 105 (Quadra II, Delta) and Sport LX (Elix) bikes have no cassette row
     'regina 13 23t 7 speed': [{ from: 1991, to: 1991, id: 2205 }], // 1991 Bianchi Giro / Super Leggera / Mondiale: Regina Synchro 90-S, as the same models' "RL.SY90" in 1989-90
     'suntour 12 28t 7 speed': [{ bike: 'Grizzly', from: 1991, to: 1991, id: 1222 }], // 1991 Bianchi Grizzly, XC-Pro: CS-AP00-S7U, as the 1990 Grizzly (1222 year_to 1990 -> 1991; judgement call)
+    'suntour accushift plus 12 28t 7 speed': [{ bike: 'Grizzly', from: 1991, to: 1991, id: 1222 }], // US Grizzly: XC-Pro 12–28T CS-AP00-S7, SunTour 1991 p. 6.
     // 2026-11-02 freewheel pass.
     'shimano new 600 ex 6 speed 13 24 teeth': [{ from: 1986, to: 1986, id: 2217 }], // 1986 Miyata: MF-6207-6, 600EX (New 600 EX = 6207, as below)
     'shimano new 600 ex 6 speed 13 24 teeth sealed': [{ bike: '912', from: 1985, to: 1985, id: 2217 }, { from: 1986, to: 1986, id: 2217 }],

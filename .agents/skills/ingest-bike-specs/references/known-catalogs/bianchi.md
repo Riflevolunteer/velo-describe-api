@@ -123,16 +123,16 @@ original scan citation. The Japanese edition uses source 358.
   [component follow-up](#1991-us-component-follow-up--applied-and-validated)
   linked hub spec 26512 to FH-XC00-7 (12229).
 - The 1991 maker catalogue also lists XC-Pro CW-XP01, the two-finger
-  BL-XP00-S and the Grease Guard HS-XP01 on printed pp. 6–7. Its parallel
-  threaded and freehub options leave Equinox and Grizzly without a safe
-  hub or cluster link. This US Grizzly's 32H specification does not settle
-  the separately sourced Japanese specs 19546/19547.
+  BL-XP00-S and the Grease Guard HS-XP01 on printed pp. 6–7. Equinox and
+  Grizzly hub links need evidence that distinguishes the parallel threaded
+  and cassette options and model generations. The [Grizzly follow-up](#grizzly-cassette-stock-number-and-hub-review--2026-11-22)
+  records the specific cluster link based on the 12T top sprocket.
 - The [1991 Shimano dealer catalogue](https://vintagecannondale.com/cannondale/shimano/Shimano91e.pdf)
   supports the Ultegra, 105SC, Deore DX and LX group matches. Kept the
   US Virata's printed Dynamic-II stem and mapped spec 26563 to Nitto
   Dynamic-2 6614. The bike import preserves existing component dates.
 - Equinox and Axis 287 levers were linked NULL → 8951 after the 1994 Dia-Compe grouped lever record was separated on 2026-11-27; specs 26483/26504 retain source 508, and exact scoped overrides reproduce the links. The
-  uncertain Accushift Plus 12–28T / 13–30T clusters other than Ocelot, Nyala and Ibex and Pista's explicit
+  uncertain Accushift Plus 12–28T / 13–30T clusters other than Grizzly, Ocelot, Nyala and Ibex and Pista's explicit
   16T fixed sprocket (26822) stay unlinked. The Grizzly and other
   same-name builds retain their edition-specific text. Generic grip,
   housing and frame specifications retain their catalogue wording.
@@ -1233,8 +1233,9 @@ Grease Guard 32H` and is also unlinked. SunTour 1991 p. 6 lists the 32H
 **HB-XP01-F** front (3627), **FH-XP01-7** cassette freehub (12272) and
 **HB-XP01-R** threaded rear (12271). The US spec's 12T top sprocket favours
 the freehub, while the compatible 1990 FH-XP00-7U (11016) leaves the exact
-generation open. The 2026-11-28 readback confirmed both hub specs were NULL,
-the Japanese cluster retained 1222 and the US cluster 26680 was NULL.
+generation open.
+
+**US cluster follow-up, applied 2026-11-28:** The user approved spec 26680 from NULL to 1222 for the documented XC-Pro 12–28T option. SunTour lists it as CS-AP00-S7 in 1991 and CS-AP00-S7U in 1990, with stock number 47179802 in both years. Readback confirmed the link, original `Freewheel` label and value, and source 508. The generator override uses the exact wording and Grizzly/year scope. The guarded update affected one row and replay affected zero. The 118-catalogue comparison proposed only this link before application and agreed with it after application, with the 15 pre-existing Huret losses. All 14 tests passed. The integrity report found zero errors and the expected broad Freewheel label review flag. To reverse, restore spec 26680 to NULL guarded by 1222 and remove the US wording override.
 
 ## 1992 Bianchi (JP) — `1992_bianchi_spec.csv` (8 bikes, 96 specs, 30 linked)
 
