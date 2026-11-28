@@ -2108,6 +2108,7 @@ const COMPONENT_OVERRIDES = {
     'weinmann symmetric': [{ from: 1974, to: 1976, id: 8339 }],
     'shimano 600 ultegra 8 speed': 966, // 1992 Bianchi Virata: BR-6400 (user call 2026-11-04, as the 1990-91 Viratas; BR-6403 967 also fits)
     'shimano 105sc': [{ from: 1990, to: 1992, id: 960 }], // BR-1055 49/57 family; 1992 Bianchi Alfana.
+    'shimano 105 sc super shimano linear response': [{ bike: 'Alfana', from: 1991, to: 1991, id: 960 }], // US Bianchi Alfana, same BR-1055 family as JP.
     'shimano rx100': [{ from: 1989, to: 1993, id: 1007 }], // BR-A550-49 / -57; conflicting BR-A551 catalogue designation merged into this row (2026-11-12)
     // 1991 / 1992 Bianchi (JP) catalogues
     'campagnolo c record aero levers': 560, // Delta C-Record
