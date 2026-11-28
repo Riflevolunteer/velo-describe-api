@@ -44,7 +44,7 @@ Reopen these when the specified material becomes available; existing ambiguity a
 
 - **c.1936 Idéale catalogue:** obtain marked specimen or maker crosswalks for Nortex/Norex 38, Elaedy/Idéale 14, Franceix/Elaedy/Nortex 41 and Idéale 44/51/52/57 variants; obtain cycle-fitment evidence for the heavy-duty entries. [Catalogue evidence](.agents/skills/ingest-component-catalog/references/known-catalogs/ideale.md#c1936-maker-catalogue--source-assessment-2026-11-25).
 - **H. Julien 1927–1929 Idéale 60/61:** obtain a model and variant crosswalk to distinguish the shared racing listing from later No.60 records. [Evidence](.agents/skills/ingest-component-catalog/references/known-catalogs/ideale.md#h-julien-catalogue-général-no-10-19271929--review-2026-11-25).
-- **Idéale GEFFAC range:** obtain specimen or maker crosswalks for leather Idéale/Franceix/Norex 4 and leather Idéale/Norex 6, and identify the No.27 specimen 5606 against the junior model and its conflicting listed weight. [Evidence](.agents/skills/ingest-component-catalog/references/known-catalogs/ideale.md#undated-tron--berthet--geffac-range-sheet--review-2026-11-25).
+- Obtain a clear underside view of Franceix 4 specimen 5583 or a maker frame crosswalk to compare its spring construction with Idéale 4 specimen 5610. [GEFFAC and specimen comparison](.agents/skills/ingest-component-catalog/references/known-catalogs/ideale.md#geffac-no-27-no-4-and-no-6-specimen-follow-up--2026-11-28).
 
 - **Ambrosio California 12686 / Off Road Durex 9771:** obtain a maker crosswalk or comparably coded specimens to determine whether they overlap. [Evidence](.agents/skills/ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#ambrosio-california-coverage-triage--2026-11-25).
 
