@@ -2706,6 +2706,7 @@ const COMPONENT_OVERRIDES = {
     'shimano exage 300ex 52 42t': [{ bike: 'Premio', from: 1991, to: 1991, id: 1830 }],
     'shimano deore dx 46 36 24t superglide': [{ bike: 'Peregrine', from: 1991, to: 1991, id: 1809 }],
     'suntour xc ltd 46 36 24t powering ninja': [{ bike: 'Sika', from: 1991, to: 1991, id: 1997 }],
+    'sugino mighty 46 36 26t': [{ bike: 'Grizzly', from: 1993, to: 1993, id: 8912 }], // Mighty XP family inferred from period catalogue evidence.
     // Approved and applied, 2026-11-21: Peugeot 1988 p.20 names a 99 on TM 9 G.
     // Stronglight no.27 (Aug 1982), p.7, supplies the separate Serie Tandem 99
     // configuration (pedal threading / relay rings), not the ordinary 99 1906.

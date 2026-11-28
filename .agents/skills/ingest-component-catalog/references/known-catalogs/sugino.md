@@ -300,6 +300,12 @@ component identity gaps remain separately listed in TODO.
   Cycloid, AC110, Qualete (1997), VP (1969, 3 bike links).
 - Deleted: none. Bike links on 1957 (1 spec) are unaffected (only the years extend).
 
+### Mighty XP date follow-up — 2026-11-28
+
+The 1993 Kona Explosif table lists the cold-forged Sugino XP Mighty. On approval, extended component 8912's start from 1995 to 1993 and appended `The 1993 Kona Explosif catalogue names the XP.` to its description. The earlier attestation is for XP. The 1995 Sugino page supplies the TR evidence and remains the component's source (214). [Kona 1993, PDF p. 15](https://bikerebuilds.com/catalogs/kona/1993-kona-catalog.pdf#page=15), [Sugino 1995, p. 6](https://cyclespeugeot.web.fc2.com/catalog/sugino1995/sugino95_06.jpg), [Grizzly fitment and validation](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#1993-us-grizzly-sugino-mighty-crankset-review--2026-11-28).
+
+To restore, check spec 1649 and any subsequent references. Restore start year 1995 on 8912 if it still matches the applied date and description. The prior description was `Sugino MIGHTY XP / TR (Team Pro), Japan. MTB top model, forged super duralumin, Super Shifter Team-Pro rings 46-36-26T, PCD 110 / 74mm, 650g; XP 17,000 yen`.
+
 ## Sugino Aero Dynamics Catalog Vol. 53 (4-page A4 leaflet, c. 1980, VeloBase archive) — data_source id 290, 2026-10-29
 
 - Source: velobase.com CatalogScans `Sugino_Aero_Dynamics_vol53.pdf` (cover, Aero Mighty / Aero Maxy

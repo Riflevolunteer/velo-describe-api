@@ -1408,6 +1408,14 @@ generation open.
   one component date/provenance update and one spec link. Read-back passed;
   rerun affected zero rows. Live brake coverage 625 -> 626 of 1013.
 
+## 1993 US Grizzly Sugino Mighty crankset review — 2026-11-28
+
+The 1993 US catalogue lists Sugino Mighty 46/36/26T with SG-X chainrings. The product photo shows a silver triple with no legible crank-arm model marking. Spec 1649 on bike 107 (source 47) stores `Sugino Mighty 46/36/26T`. [Bianchi US 1993, PDF p. 25](https://www.bikecatalogs.com/download/2800#page=25).
+
+Sugino's 1995 catalogue lists both Mighty XP and TR (Team Pro) with a 110/74 mm bolt circle and a 46/36/26T option. The XP illustration shows Mighty branding, while the TR illustration shows a Ritchey Logic arm. Both maker offerings use Sugino Super Shifter Team Pro rings, and Bianchi specifies SG-X rings. Kona's 1993 Explosif table explicitly names the cold-forged Sugino XP Mighty, attesting the XP member of component 8912 in 1993. [Sugino 1995, p. 6](https://cyclespeugeot.web.fc2.com/catalog/sugino1995/sugino95_06.jpg), [Kona 1993, PDF p. 15](https://bikerebuilds.com/catalogs/kona/1993-kona-catalog.pdf#page=15).
+
+On approval, linked spec 1649 from NULL to 8912 as an inferred crank family fitment and extended the component start from 1995 to 1993 on XP evidence. The generator override matches the stored wording and is scoped to Grizzly and 1993. The guarded update affected two rows and replay affected zero. Live readback confirmed the link, original spec value and source 47, and the component's dates, source 214 and XP evidence. The comparison across 118 catalogues retained the 15 pre-existing mismatches, the integrity report returned zero errors and the same review findings, the Sugino crank near-duplicate check found zero pairs, and all 14 tests passed. To reverse, restore spec 1649 to NULL if it still points to 8912 and remove its scoped override. [Component evidence and restoration details](../../../ingest-component-catalog/references/known-catalogs/sugino.md#mighty-xp-date-follow-up--2026-11-28).
+
 ## 1993 US Europa brake fitment review — 2026-11-28
 
 The 1993 US catalogue lists Shimano EX300 aero levers and SLR under Brakeset. Bianchi's 1992 US Europa specifies EX300-57, which supports identifying the 1993 calipers as the Exage 300EX BR-A250 side-pull family. The 1993 wording leaves the reach and lever model unspecified. Component 1001 covers both BR-A250 reach variants. [Bianchi US 1993, PDF p. 22](https://www.bikecatalogs.com/download/2800#page=22), [Bianchi US 1992, PDF p. 19](https://www.bikecatalogs.com/download/2799#page=19), [Shimano R-38 service instructions](https://si.shimano.com/en/pdfs/si/R-38/SI-R-38-000-00-ENG.pdf).

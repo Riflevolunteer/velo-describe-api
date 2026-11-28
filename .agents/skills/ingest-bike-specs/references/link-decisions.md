@@ -527,7 +527,8 @@ see the Raleigh catalogue notes for the decision and source.
   [Bianchi evidence](known-catalogs/bianchi.md#1987-crank-generation-links--2026-11-17-applied-and-validated).
 
 - Most unlinked Peugeot values are material / tooth text ("Dural square taper, 42 x 52T", "Steel, 46T") or the Solida / Nervar source gap (priority list item 2); most Raleigh values are the house "Exclusive Alloy Cotterless" and "Raleigh/SR alloy 5 pin" sets: leave.
-- Leave unlinked: 1990 Bianchi "SR alloy XCT/GXC 48/38/28T" (8004 CW-XT01 XCT is 1992 and "GXC" is unexplained; not applied 2026-11-02); Motobecane "T.A. PROFESSIONAL" x2 (TA 1690 / 1693 / Professional 3-arm); 1986 Peugeot "Thun Coronado" (1444 / 1445 / 1446); 1987 Peugeot "Mavic anodised" (630 or 635); 1993 Bianchi "Sugino Mighty" (MTB Mighty rows are 1995).
+- Leave unlinked: 1990 Bianchi "SR alloy XCT/GXC 48/38/28T" (8004 CW-XT01 XCT is 1992 and "GXC" is unexplained; not applied 2026-11-02); Motobecane "T.A. PROFESSIONAL" x2 (TA 1690 / 1693 / Professional 3-arm); 1986 Peugeot "Thun Coronado" (1444 / 1445 / 1446); 1987 Peugeot "Mavic anodised" (630 or 635).
+- The 1993 US Grizzly's Sugino Mighty crank spec 1649 links to 8912 on approval. The earlier hold relied on the 1995-only dates of the MTB Mighty rows. Kona's 1993 Explosif catalogue attests the XP member of 8912, and Sugino lists XP in Bianchi's gearing. The fitment is inferred at the crank family level. [Fitment review](known-catalogs/bianchi.md#1993-us-grizzly-sugino-mighty-crankset-review--2026-11-28).
 
 ## Brakes
 
