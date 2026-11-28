@@ -1924,6 +1924,7 @@ const COMPONENT_OVERRIDES = {
     'campagnolo veloce': 3279, // Campagnolo HB-00VL / HF-00VL, Veloce
     'shimano ultegra': [{ to: 1991, id: 3534 }, { from: 1992, id: 3535 }], // FH-6400-6/7 / FH-6402-HG 8-speed, 600 Ultegra
     'shimano rx100': 3579, // Shimano FH-A550 / HB-A550-F, RX100
+    'shimano rx100 32h': [{ bike: 'Eros', from: 1991, to: 1991, id: 3579 }], // RX100 hubset for the seven-speed Hyperglide build.
     'shimano xtr': 3581, // Shimano FH-M900, XTR M900
     'shimano dx': 3542, // Shimano FH-M650 / HB-M650-F, Deore DX
     'shimano xt': [{ to: 1992, id: 3552 }, { from: 1993, id: 3551 }], // 1993 Bianchi era fix: FH-M732 / HB-M730; M737 hubs start 1994 (was 3552 for every year)
