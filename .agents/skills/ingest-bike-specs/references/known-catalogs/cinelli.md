@@ -142,9 +142,7 @@ Applied four links on bike 1188, source 378. Brakes 20156 NULL → **12310** BR-
 
 The guarded update affected four rows and replay affected zero. Live readback preserved original labels, values and source. The scoped generator entries resolved only these four differences across 118 catalogues, retaining the 15 unrelated Huret losses. All 14 test suites passed. To reverse, clear the four links guarded by their applied IDs and restore their earlier generator decisions.
 
-The table also confirms `3T PROCROM AHEAD` and `FIR MT 222` on stem spec 20154 and rim spec 20166. No matching component records were found under the exact spellings or model variants. Prepared two catalogue-backed records under 3ttt / Stems and FiR / Rims, using the printed titles and source 378. The working year records catalogue attestation. Manufacturing end dates, dimensions and material details are unspecified. The two proposed records and links require insert review.
-
-Read-only SQL validation and simulated catalogue matching found exactly the proposed stem and rim links across all 118 catalogues. The records use titles that match the existing CSV values through the normal generator.
+The table also confirms `3T PROCROM AHEAD` and `FIR MT 222` on stem spec 20154 and rim spec 20166. No matching component records were found under the exact spellings or model variants. Read-only validation of a proposed pair of records under 3ttt / Stems and FiR / Rims, using the printed titles and source 378, found exactly the two expected simulated links. The user limited this pass to the four Shimano links, so the stem and rim proposal was closed. Live readback confirmed the four links and the NULL stem and rim specs. The pending insert SQL was removed.
 
 ## Velociraptor Alivio rear review — 2026-11-21, read-only
 
