@@ -45,10 +45,10 @@ Live preflight found only the eight 1992 Japanese bikes, all on source
 359, and verified that the 23 used spec labels already exist at their
 current sort positions. The reviewed SQL references one new US catalogue
 source with the scan citation, 19 bikes and 398 unique specs, with 191
-supported component links. Preparation is complete and the SQL is ready
-for import review at
-`/private/tmp/velo-backlog-20261122/1992-bianchi-us-reviewed.sql`.
-The live database has no import from this edition.
+supported component links. The 2026-11-28 live recheck found only the
+Japanese edition. The original reviewed SQL is unavailable in this
+workspace. Rebuild it from the staged CSV and reconcile the edition-level
+decisions before importing.
 
 - Bianchi pp. 16–17 and the [Shimano '92 dealer manual](https://www.bikecatalogs.com/download/4273),
   printed pp. 49–53, support FH-6402-HG, CS-HG90-8 and the 6401
@@ -71,8 +71,14 @@ The live database has no import from this edition.
   R20 GelFlex are later fitment attestations than the current ends on
   rows 6614, 8296, 5250 and 5249. The review preserved component dates.
   The SQL uses reviewed edition-level matches without a matcher change.
-  Use the reviewed SQL for this edition. A fresh default generation
-  requires reconciling the reviewed decisions before its output is applied.
+  Reconcile these decisions when regenerating the SQL for this edition.
+
+**Europa brake review, 2026-11-28.** Bianchi prints Shimano EX300-57,
+aero levers and Shimano Linear Response. The calipers match Shimano
+Exage 300EX BR-A250-57, the 47–57 mm side-pull variant covered by
+component 1001. The catalogue gives the lever type without a model code.
+The live Europa brake spec 1563 belongs to the 1993 US edition and gives
+EX300 without the 57 designation. [Bianchi US 1992, PDF p. 19](https://www.bikecatalogs.com/download/2799#page=19), [Shimano service instructions R-38](https://si.shimano.com/en/pdfs/si/R-38/SI-R-38-000-00-ENG.pdf).
 
 ### 1991 Ocelot XCU links — applied 2026-11-26
 
@@ -1401,6 +1407,12 @@ generation open.
 - Applied `/tmp/bianchi-1992-mondiale-brake-link.sql` in a transaction:
   one component date/provenance update and one spec link. Read-back passed;
   rerun affected zero rows. Live brake coverage 625 -> 626 of 1013.
+
+## 1993 US Europa brake fitment review — 2026-11-28
+
+The 1993 US catalogue lists Shimano EX300 aero levers and SLR under Brakeset. Bianchi's 1992 US Europa specifies EX300-57, which supports identifying the 1993 calipers as the Exage 300EX BR-A250 side-pull family. The 1993 wording leaves the reach and lever model unspecified. Component 1001 covers both BR-A250 reach variants. [Bianchi US 1993, PDF p. 22](https://www.bikecatalogs.com/download/2800#page=22), [Bianchi US 1992, PDF p. 19](https://www.bikecatalogs.com/download/2799#page=19), [Shimano R-38 service instructions](https://si.shimano.com/en/pdfs/si/R-38/SI-R-38-000-00-ENG.pdf).
+
+On approval, linked brake spec 1563 on bike 102 from NULL to 1001. The generator override is scoped to Europa and 1993 and uses the stored wording `Shimano EX300 aero levers`. Live readback confirmed the link, original value and source 47. The guarded update affected one row and replay affected zero. The 118-catalogue comparison retained the 15 pre-existing mismatches, the integrity report found zero errors and the same review findings, and all 14 tests passed. To reverse, restore spec 1563 to NULL if it still points to 1001 and remove the scoped override.
 
 ## 1993 Europa / Nyala cassette links — 2026-11-09, user approved
 

@@ -1984,6 +1984,7 @@ const COMPONENT_OVERRIDES = {
     'shimano exage 300ex shimano linear response': [{ bike: 'Premio', from: 1991, to: 1991, id: 1001 }],
     'shimano deore dx low profile shimano linear response': [{ bike: 'Peregrine', from: 1991, to: 1991, id: 7660 }],
     'shimano deore lx low profile': [{ bike: 'Osprey', from: 1991, to: 1991, id: 7582 }],
+    'shimano ex300 aero levers': [{ bike: 'Europa', from: 1993, to: 1993, id: 1001 }], // Exage 300EX BR-A250 caliper family.
     // c.1991 MBK Course: explicit table identities; no date expansion.
     "300 ex alloy side pull": [{ bike: "C207 Trainer", from: 1991, to: 1991, id: 1001 }, { bike: "C207D Trainer", from: 1991, to: 1991, id: 1001 }],
     "rx 100 alloy side pull": [{ bike: "C227 Mirage", from: 1991, to: 1991, id: 1007 }],
