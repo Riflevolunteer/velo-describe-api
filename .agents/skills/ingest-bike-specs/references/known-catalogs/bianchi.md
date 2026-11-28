@@ -1212,10 +1212,12 @@ FH-XP00-7U. [SunTour 1991 p. 6](https://www.disraeligears.co.uk/site/00_main_ima
 lists the same stock number under **CS-AP00-S7** for the 12T top cog and
 gives the standard XC-Pro ratio **12×14×16×18×21×24×28T**. The page lists
 the 13T-top cassette under stock **47179803**. Its threaded FW-AL10-S7
-offerings begin at 13T. The [1991 US Bianchi catalogue](https://www.bikecatalogs.com/document/2798)
-independently calls the same-year Grizzly's XC-Pro 12–28T seven-speed
-cluster a cassette. Together these sources support retaining **19547 → 1222**
-as a documented fitment inference for the 12–28T Japanese specification.
+offerings begin at 13T. The [1991 US Bianchi catalogue, PDF p. 17](https://www.bikecatalogs.com/download/2798#page=17)
+gives the same 12–28T seven-speed gearing. A scan recheck on 2026-11-28
+corrected the earlier claim of an explicit Bianchi cassette designation.
+The US entry gives gearing and speed under Freewheel/Chain. SunTour's
+12T cassette listing supports retaining **19547 → 1222** as a documented
+fitment inference for the Japanese specification.
 
 The part numbers distinguish the hub generations even though the cassette
 stock number carries over. The 1991 XC-Pro freehub is **FH-XP01-7**, offered
@@ -1225,6 +1227,14 @@ gives only the hub group. Live **19546** remains NULL until an original
 hub identification distinguishes the generations. The cassette link and
 its source **358** were verified in live readback. No DB changes were needed
 to resolve the cassette question.
+
+The US hub spec **26678** on bike 1538, source 508, records `SunTour XC-PRO
+Grease Guard 32H` and is also unlinked. SunTour 1991 p. 6 lists the 32H
+**HB-XP01-F** front (3627), **FH-XP01-7** cassette freehub (12272) and
+**HB-XP01-R** threaded rear (12271). The US spec's 12T top sprocket favours
+the freehub, while the compatible 1990 FH-XP00-7U (11016) leaves the exact
+generation open. The 2026-11-28 readback confirmed both hub specs were NULL,
+the Japanese cluster retained 1222 and the US cluster 26680 was NULL.
 
 ## 1992 Bianchi (JP) — `1992_bianchi_spec.csv` (8 bikes, 96 specs, 30 linked)
 
