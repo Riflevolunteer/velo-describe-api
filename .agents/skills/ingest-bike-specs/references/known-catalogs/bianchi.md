@@ -98,6 +98,8 @@ The generator matches the US wording on the 1991 Alfana. Live readback confirmed
 
 **Osprey cassette follow-up:** US bike 1541 spec 26742 says Shimano Hyperglide 12–28T seven-speed cassette; Japanese Osprey spec 19601 explicitly names CS-HG70 12–28T and links 7567. [Shimano's 1991 group table](https://vintagecannondale.com/cannondale/shimano/Shimano91e.pdf) lists CS-HG70 for Deore LX. User approved NULL → 7567 as a group-and-gearing inference, since the US catalogue does not give the code and the Japanese edition is a separate build. Applied with scoped generator mapping; readback confirmed 7567 and source 508, guarded replay changed zero rows, the 118-catalogue comparison retained the 15 unrelated Huret losses with no gains or changes, and link-decision test passed. Restore to NULL guarded by 7567 and remove mapping if superseded.
 
+**Osprey brake lever review (2026-11-28).** US bike 1541 spec 26732, `Shimano Linear Response 2 finger lever`, has no component link. The Bianchi table lists separate thumb shifters and gives no lever model code. Shimano identifies both BL-MT63 (component 425) and BL-M733 (component 430, shared with BL-M732) as two-finger SLR levers. A legible model marking on an original Osprey lever or a period parts list naming the fitment would establish the link. [Bianchi US catalogue, p. 18](https://www.bikecatalogs.com/download/2798#page=18), [Shimano catalogue](https://www.goatsurfer.com/assets/Shimano_1989.pdf).
+
 Source CSV `bike_specs/1991_bianchi_us_spec.csv` preserves the printed
 sizes, weights, finish and equipment by build. The generator creates a
 separate `1991 Bianchi (US) catalogue` source with market US and the
