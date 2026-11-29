@@ -5089,7 +5089,10 @@ const COMPONENT_OVERRIDES = {
       { bike: 'Unica', from: 1994, to: 1994, id: 12885 }, // Veloce uses the same CS-8VL combination.
     ],
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
-    'suntour accushift plus 12 28t 7 speed cassette': [{ bike: 'Axis', from: 1991, to: 1991, id: 1216 }],
+    'suntour accushift plus 12 28t 7 speed cassette': [
+      { bike: 'Axis', from: 1991, to: 1991, id: 1222 }, // Silver CS-AP00-S7, SunTour 1991 p. 9.
+      { bike: 'Sika', from: 1991, to: 1991, id: 12888 }, // Black CS-AP00-K7, SunTour 1991 pp. 10 and 12.
+    ],
     'shimano hyperglide 13 23t 7 speed cassette': [
       { bike: 'Virata', from: 1991, to: 1991, id: 1202 },
       { bike: 'Alfana', from: 1991, to: 1991, id: 7567 },
@@ -5116,7 +5119,10 @@ const COMPONENT_OVERRIDES = {
     'shimano cs m732 12 28t 7 speed hg': 7641,
     'shimano cs m732 13 30t 7 speed hg': 7641,
     // 1990 Bianchi US catalogue: SunTour AccuShift Plus 7-speed cassettes.
-    'suntour accushift plus black 12 30t 7 speed': [{ from: 1990, to: 1992, id: 1216 }], // CS-AP00-S7 / K7, 7-speed
+    'suntour accushift plus black 12 30t 7 speed': [
+      { bike: 'Osprey', from: 1990, to: 1990, id: 1224 }, // Black CS-AP00-K7U with X-1, SunTour 1990 p. 15.
+      { from: 1990, to: 1992, id: 1216 }, // CS-AP00-S7 / K7, 7-speed.
+    ],
     'suntour accushift plus black 13 23t 7 speed': [{ from: 1990, to: 1992, id: 1216 }],
     'suntour accushift plus black 14 28t 7 speed': [{ from: 1990, to: 1992, id: 1216 }],
     // 1990 Bianchi US catalogue (retrobike archive 1676).

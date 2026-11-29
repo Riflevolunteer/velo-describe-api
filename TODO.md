@@ -23,7 +23,6 @@ Keep actions here; use [existing notes](.agents/skills/ingest-component-catalog/
 
 ## Data quality
 
-- **1991 Bianchi Sika (US) cassette spec 26721** needs a component record for the 12–28T CS-AP00-K7. Reconcile the shared stock number 47179702 and the different finishes printed in SunTour's 1990 and 1991 catalogues against component records 1224 and 1216 before linking. [Cassette evidence](.agents/skills/ingest-bike-specs/references/known-catalogs/bianchi.md#sika-brake-hub-and-rear-cluster-fitment-review--2026-11-28).
 - Standardise hub records across the database to one component per hub model and separate Front Hub and Rear Hub bike links. Audit existing paired records and links, retain the original catalogue wording, and represent documented hubsets by grouping their front and rear components. Backfill each position where fitment evidence supports it, and validate the migration and catalogue regeneration. [Existing hub overlap review](.agents/skills/ingest-component-catalog/references/known-catalogs/shimano.md#1995-full-range-reconciliation--applied-and-validated-2026-11-22).
 - Continue comparing descriptions at the 255-character limit and generic bike-link identities with source evidence using `quality-report.js`.
 
@@ -31,6 +30,7 @@ Keep actions here; use [existing notes](.agents/skills/ingest-component-catalog/
 
 Reopen these when the specified material becomes available; existing ambiguity alone is not another search task.
 
+- Obtain an OEM parts list or marked original cluster and rear hub for 1990 Bianchi Nyala cassette spec 7022 and Eros spec 7208 before narrowing cassette record 1216. [Cassette fitment review](.agents/skills/ingest-bike-specs/references/known-catalogs/bianchi.md#s7--k7-cassette-record-1216-fitment-review--2026-11-29).
 - **Bianchi Professional crank spec 924:** obtain a factory build sheet or a dated original fitment showing the bottom-bracket cups and crank bolt covers to distinguish Super Mighty Competition 1963 from Custom 9123. [Fitment evidence](.agents/skills/ingest-component-catalog/references/known-catalogs/sugino.md#bianchi-professional-super-mighty-date-conflict--2026-11-20).
 - **1991 Bianchi Proto (US) shifter spec 26549:** obtain a dated Campagnolo parts listing or a marked original lever and insert to verify whether Syncro II component 5971 covers the eight-speed Century assembly. [Fitment evidence](.agents/skills/ingest-bike-specs/references/known-catalogs/bianchi.md#us-proto-century-fitment-review--2026-11-28).
 - **3ttt ACRT, CBMX and CBIKE:** obtain readable manufacturer sheets or marked contemporary examples to compare ACRT with stem 6425, assess a CBMX entry and distinguish CBIKE from Airone bar 8308. [Catalogue and scan review](.agents/skills/ingest-component-catalog/references/known-catalogs/3ttt.md#cca-catalogue-crosswalk--2026-11-28).

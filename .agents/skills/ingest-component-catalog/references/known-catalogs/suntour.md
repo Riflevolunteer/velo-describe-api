@@ -995,6 +995,8 @@ Applied and validated 2026-11-21, `data_source` 509. Reviewed the XC-Pro
 headset, XC-Comp equipment and CH-AP50 as a follow-up to the 1991 US
 Bianchi import. Page numbers below are printed. [Maker scan](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1991.html)
 
+- Pp. 10 and 12 added **12888**, black CS-AP00-K7 AccuShift Plus 12–28T, stock 47179702, documented in 1991 for both XC-LTD and X-1. Source 509 covers the 12/14/16/18/21/24/28T sequence and 309 g listed weight. The catalogue groups share the configuration. The earlier silver K7U listing is recorded on 1224, and 1216 covers the broader S7/K7 family. [Bianchi Sika fitment and validation](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#us-sika-cassette-reconciliation--2026-11-29).
+- Pp. 6 and 9 document the silver CS-AP00-S7 for XC-Pro and XC-Comp, with stock 47179802 on the 12–28T option. The 1990 catalogue pp. 10 and 12 lists the silver S7U under the same stock number. Updated **1222** for both codes and groups and relinked the US Axis. The same review updated **1224** with the 1990 X-1 and XCE black K7U stock 47179702 listings on pp. 15–16 alongside the p. 14 silver XCD listing. The Osprey now links to 1224 at model level. [Bianchi fitment and validation](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#s7--k7-cassette-record-1216-fitment-review--2026-11-29).
 - P. 9 added **12229** FH-XC00-7, XC-Comp seven-speed freehub,
   1991–1991, UUID `730c3f93-2111-4a76-97b2-41efd33f6b4d`.
   32H or 36H, 130 or 135 mm over locknuts, QR, 473 g for 36H/130 mm.
