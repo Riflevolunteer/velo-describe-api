@@ -1460,6 +1460,10 @@ Previous descriptions for restoration, along with the old dates and references a
   and Avanti rows untouched; tools none; Icarus SP-IC 5747 kept to 1994
   since the same post serves Record O.R.
 
+### Record parts-book reconciliation for the Genius Strada — 2026-11-29
+
+Registered the 1993, 1994 and 1995 parts books as sources 601–603. The 1993 book p. 17 supports FC-01RE 7036 through 1993. The 1994 book p. 8 supports the separately coded FC-11RE assembly 12882 and c. 1994 Cinelli fitment. The 1995 book p. 7 shows the later FC-21RE with different arms. The 1994 book p. 26 gives BR-04RE for Cam-Plus 7076. The 1995 book p. 40 gives its successor BR-14RE 578 with revised arm references and the Record marking. [Applied bike changes, source links and restoration details](../../../ingest-bike-specs/references/known-catalogs/cinelli.md#hub-crank-brake-and-missing-component-reconciliation--2026-11-29).
+
 ## Campagnolo 1995 range catalogue, GB (Campyjpg1995/, 20 double-page scans + thumbnails)
 
 - Prose group pages plus a Technical Specifications table; NO part codes.

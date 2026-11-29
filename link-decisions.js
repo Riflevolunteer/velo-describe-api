@@ -71,7 +71,6 @@ const REVIEWED_UNLINKED = [
   { label: 'Handlebars', value: 'Sakae MTB-220', ...y(1991), reason: 'only MTB-226SB (1993)', ref: at('handlebars') },
   { label: 'Handlebars', value: 'Sakae MTB-227', ...y(1991), reason: 'only MTB-226SB (1993)', ref: at('handlebars') },
   { label: 'Handlebars', value: '3T Pro Light', ...y(1994), reason: 'no row', ref: at('handlebars') },
-  { label: 'Handlebars', value: 'Cinelli Eubios 26', ...y(1994), reason: 'no row', ref: at('handlebars') },
   { label: 'Handlebars', value: 'T.T.T. Rekord', ...y(1981), reason: 'bend not printed', ref: at('handlebars') },
   { label: 'Handlebars', value: 'T.T.T. Record Competizione', ...y(1978), reason: 'DB splits it by bend; none printed', ref: at('handlebars') },
   // Tyres

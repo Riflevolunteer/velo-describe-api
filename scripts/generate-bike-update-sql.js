@@ -1922,7 +1922,12 @@ const COMPONENT_OVERRIDES = {
     // c.1976 Motobecane names the family without identifying the gold/red-label variant.
     'normandy luxe competition': [{ bike: 'Grand Record', from: 1976, to: 1976, id: null }, { to: 1979, id: 3388 }, { from: 1980, id: 3389 }],
     'normandy sport with quick release': 3390,
-    'campagnolo record': [{ bike: 'Team Miyata-SL', from: 1984, to: 1984, id: null }, { to: 1987, id: 3260 }, { from: 1990, id: 3265 }], // 1035 high flange (to 1987, covers 1986 Cinelli) / Record 8sp
+    'campagnolo record': [
+      { bike: 'Team Miyata-SL', from: 1984, to: 1984, id: null },
+      { bike: 'Genius Strada', from: 1994, to: 1994, id: null }, // Shamal wheelset includes its own 16-spoke hubs.
+      { to: 1987, id: 3260 }, // 1035 high flange, including 1986 Cinelli.
+      { from: 1990, id: 3265 }, // Record 8sp hubset.
+    ],
     // Same text on a track bike (1974 Raleigh Professional Track, no Q/R ->
     // 1036 Record Pista) and a road bike (1975 Motobecane -> 1035). The only two
     // catalogs using it, so the year split is exact.
@@ -3163,7 +3168,11 @@ const COMPONENT_OVERRIDES = {
     'shimano exage lt 46 36 26t': 7718, // Shimano FC-M320, Exage LT
     'shimano exage es 46 36 26t': 1834, // Shimano FC-M520, Exage ES
     // 1974 Motobecane.
-    'campagnolo record': [{ from: 1994, to: 1994, id: 7036 }, { id: 1496 }], // Campagnolo 1049, (Nuovo) Record Strada v4 (BCD 144)
+    'campagnolo record': [
+      { bike: 'Genius Strada', from: 1994, to: 1994, id: 12882 }, // FC-11RE, 1994 Record.
+      { from: 1994, to: 1994, id: null },
+      { id: 1496 }, // Campagnolo 1049, (Nuovo) Record Strada v4 (BCD 144).
+    ],
     'stronglight 49 cotterless 42 52 alloy': 1895, // Stronglight 49D (Depose)
     // 1975 Motobecane.
     'campagnolo record 42 53': 1496,
@@ -3248,6 +3257,7 @@ const COMPONENT_OVERRIDES = {
     'suntour xc 9000 48 38 28t': [{ from: 1989, to: 1989, id: 1996 }], // CW-XC00
   },
   Saddles: {
+    'san marco rolls tit': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 12884 }],
     'selle italia aero ii': [{ bike: 'Professional', from: 1983, to: 1983, id: 12753 }, { bike: 'Speciale-II', from: 1985, to: 1985, id: 12753 }, { bike: 'Rekord 26', from: 1985, to: 1985, id: 12753 }], // Bianchi catalogues explicitly name Aero II.
     // c.1979 Pinarello Prestige / Super Record: no maker printed; not Iscaselle.
     'super leggera': null,
@@ -3426,6 +3436,7 @@ const COMPONENT_OVERRIDES = {
     'course': null, // generic; hit Selle San Marco Mercier Course
   },
   Handlebars: {
+    'cinelli eubios 26': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 12883 }],
     // Exact fitments from the 1990 Bianchi US and 1991 Bianchi Japan tables.
     'sr mtb 224 power bulge': [{ from: 1990, to: 1990, id: 12826 }],
     'sakae mtb 227': [{ from: 1991, to: 1991, id: 12827 }],
