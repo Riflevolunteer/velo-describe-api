@@ -446,6 +446,53 @@ Restore saddle 12895's `year_to` to 1986 and its original description,
 - New ranged overrides: Santé FD-5000 2533, FC-5000 1841, BR-5000 1008, SL-5000 6190; Croce d'Aune FD 2288, RD short cage 4112, crank 1489, Delta brakes 567, levers 223, pedals 3703 B620-A, seatpost 5742 C0R2; Deore XT SIS FD-M730 2499, RD-M730 4491 (matcher hit the bare undated 4496), FC-M730 1810, BL-M730 429, SL-M730 6159; Ofmega Super Competizione crank 1703; Chorus shifters 7027 A281; Regal saddle 5561. Other catalogues unchanged.
 - Left unlinked: C-Record brakes (existing null; Delta vs Cobalto in 1988), Santé RD (5000 / 5001) and levers (BL-5001 / 5002), Deore XT brakes (BR-M730 / M731), pedals (PD-M730 / M731) and seatpost (SP-M730 dated from 1989), Shimano AL 11 SIS, bare Gipiemme, Gommitalia, Concor and ITM. Ambrosio California was subsequently linked to 12686; see [rim reconciliation](../../../ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#ambrosio-california-coverage-triage--2026-11-25). Possible duplicate rows: Everest freewheels 9145 "Cromo Nova" (hit by "Everest Cromo") and 2060 "Nova" (hit by "Everest Nova Cromo").
 
+### 1988 Master Mountainbike AL 11 SIS component link review — 2026-11-29
+
+Bike **742**, source **264**. Live readback found one linked spec out of 13.
+The generator agreed with all 271 live mappings for the 1988 catalogue.
+Scan 27 repeats Shimano AL 11 SIS across all four languages without component
+codes. The eight Shimano values in the database come from this single group
+statement. Colnago gives the frame tubing, rim model, spoke maker and gauge,
+tyre maker and saddle name separately. [Colnago 1988, pp. 27–28](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf#page=27).
+
+| Spec | Proposed link or decision |
+| --- | --- |
+| Saddle **12828** | Link **12895 Selle San Marco Concor Mountain-Pro** at model level and extend documented fitment to **1986–88**. The AL 11 SIS and adjacent Deore XT SIS pages both print Mountain-Pro, continuing the full Concor Mountain-Pro name used in the 1986 and 1987 Colnago MTB catalogues. The p. 27 photo shows a black saddle, while p. 28 shows red. The text gives no rail or cover material. This proposal covers 12828. [1986 catalogue](https://ebykr.com/library/colnago-1986-catalogo-generale/). |
+| Crankset **12820** | Provisionally link **1776 Shimano FC-B124 Biopace Touring Triple** from the catalogue photo. The broad recessed drive-side arm, polished raised edges, exposed centre hex, windowed silver triple rings and yellow decal match the FC-B124 plate and the crank pictured on the 1987 Super. The 1988 FC-MT60 also uses a yellow decal and similar rings, so the crank arm profile carries the comparison. Ring counts and crank length are unverified. This is evidence for the pictured crank and does not identify the other components sold under the group wording. [Shimano FC-B124 illustration](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1987_scan_19_main_image.jpg) · [Shimano FC-MT60 illustration](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1988_scan_28_main_image.jpg). |
+| Rear derailleur **12819** and shifters **12817** | **4523 RD-M531-GS** is a leading period candidate. The pictured rear mech has a long silver cage and a dark circular outer pivot resembling Shimano's MS-series illustration. The model markings are unreadable, and the photograph does not settle the distinction from other Light Action or Deore long-cage parts. Shimano explicitly pairs RD-M531 with SL-MS40 **6126** and also lists it with SL-MS55 **6127**. The photo does not identify the shifter. Keep both links open. The earlier AL-11 shifter **7164 SL-MT50** is documented as friction and its live record ends in 1987. [Shimano MS series and Deore, December 1986, scan 24](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1987_scan_24_main_image.jpg) · [Shimano 1984 dealer catalogue, p. 59](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1984_page_59_main_image.jpg). |
+| Front derailleur **12818** | The printed group and photo do not establish **2458 FD-AL11** or a later front mech. Earlier FD-AL11 and **4446 RD-AL11** records end in 1987. Keep component dates and links open until there is coded evidence. |
+| Brakes **12822**, levers **12823**, pedals **12824**, seatpost **12821** | The catalogue image shows seatstay and fork cantilevers, flat-bar levers, silver platform pedals and a silver post. It does not show legible part codes. AT50 and Deore hardware are period comparison points, without a crosswalk from Colnago's group statement. Keep the specs as text. |
+| Rims **12825**, tyres **12827**, spokes **12826**, frame **12816** | Keep the explicit **12686 Ambrosio California** rim link. Gommitalia is printed without a tyre model, Formula Inox gives maker and gauge, and Columbus Gilco specifies frame tubing. |
+
+The Shimano 1988 model-year catalogue documents SIS parts under their own
+groups and codes. No Shimano source reviewed establishes a separate indexed
+AL-11 group or equates the Colnago wording with a complete MS or Deore set.
+A coded original Colnago build sheet or close-ups of an original rear mech
+and thumb shifter could distinguish the remaining fitment candidates.
+[Shimano December 1987 catalogue](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_december_1987.html).
+
+#### Applied saddle and crankset links — 2026-11-29
+
+On user approval, linked saddle **12828** to **12895** and crankset **12820**
+provisionally to **1776**. Both were previously NULL. Bike 742 now has three
+links across 13 specs. The generator overrides cover the 1988 AL 11 SIS
+build. The existing Ambrosio California link, stored spec wording, earlier
+saddle links and the adjacent Deore XT SIS saddle spec were preserved.
+
+Extended saddle 12895's documented fitment from 1986–87 to **1986–88** and
+updated its description to record the shorter name on the 1988 catalogue
+page. The record retains its original source 142, with the 1988 evidence
+from source 264 recorded above. The transaction updated one component and
+two specs and changed zero persistent rows on replay. The comparison across
+118 catalogues and 24,825 specs reproduced the same 15 pre-existing generator
+differences. The integrity report found zero structural errors and the same
+review findings. All 14 test suites passed.
+
+To restore the prior state, clear both links, set their `updated_at` to
+`2026-10-24 15:10:49` UTC and revert the two generator overrides. Restore
+saddle 12895's `year_to` to 1987 and description to
+`Mountain-bike saddle named in Colnago catalogues for 1986 and 1987. The 1986 Master and Super specifications list the MODA grid finish.`
+
 ## 1997 Colnago — not loaded (user decision, 2026-10-24)
 
 - 2velo 1997 group (61 pages): a frame catalogue. Nine framesets with tubing, sizes and Art Decor '97 paint codes (C-40, Ovaltitan, Monotitan, Master, Tecnos, Dream, Crystal, Altain, C-35); complete bikes are photo plates only. Dated by the 1997 champions spread (Museeuw world champion, Mapei-GB national champions) and Van Lierde's 1997 Ironman. Seven languages, no market. Drafted (22 specs, 0 links) but left out: frame-only rows from outside the 1970-1993 range. Draft CSV kept outside bike_specs/ so a batch run can't load it.
@@ -468,7 +515,8 @@ Restore saddle 12895's `year_to` to 1986 and its original description,
   shifter. Other AL11-labelled crank, brake, lever, pedal and post lines
   do not establish exact models. The later [1986 Super Mountain Bike review](#1986-super-mountain-bike-component-link-review--2026-11-29) linked its crankset based on the photo.
 - 1988 Master Mountainbike AL 11 SIS (742): all eight group-derived lines
-  remain unlinked. Original Colnago p27 explicitly says "AL 11 SIS" in
+  were unlinked at this review. The [later photo review](#1988-master-mountainbike-al-11-sis-component-link-review--2026-11-29)
+  linked the crankset provisionally. Original Colnago p27 explicitly says "AL 11 SIS" in
   multiple languages, but gives no individual model codes. Known AL11
   derailleur rows end in 1987; SL-MT50 ends in 1986. A later indexed AL11
   version has not been established. Neither the SIS suffix nor the catalogue

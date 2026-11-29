@@ -2732,6 +2732,10 @@ const COMPONENT_OVERRIDES = {
       { bike: 'Super Mountain Bike', from: 1987, to: 1987, id: 1776 }, // Colnago photo: provisional FC-B124 Biopace triple.
       { id: undefined },
     ],
+    'shimano al 11 sis': [
+      { bike: 'Master Mountainbike AL 11 SIS', from: 1988, to: 1988, id: 1776 }, // Colnago p. 27 photo: provisional FC-B124.
+      { id: undefined },
+    ],
     'suntour xcu 48 38 28t powering': [{ bike: 'Ocelot', from: 1991, to: 1991, id: 8005 }], // 1991 Bianchi: CW-XU00 inferred from group and gearing.
     'suntour xce 48 38 28t powering': [{ bike: 'Ibex', from: 1991, to: 1991, id: 2002 }],
     'suntour xct 48 38 28t powering': [{ bike: 'Nyala', from: 1991, to: 1991, id: 8004 }],
@@ -3295,7 +3299,7 @@ const COMPONENT_OVERRIDES = {
       { id: undefined },
     ],
     'mountain pro': [
-      { bike: 'Master Mountainbike AL 11 SIS', from: 1988, to: 1988, id: null },
+      { bike: 'Master Mountainbike AL 11 SIS', from: 1988, to: 1988, id: 12895 }, // Colnago p. 27: Mountain-Pro saddle.
       { bike: 'Master Mountainbike Deore XT SIS', from: 1988, to: 1988, id: null },
       { id: undefined },
     ],
