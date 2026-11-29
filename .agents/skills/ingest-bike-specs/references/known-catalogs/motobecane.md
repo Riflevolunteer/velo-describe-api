@@ -811,6 +811,103 @@ brand-decision steps and task scratch after validation. Maintained CSV,
 original source photographs, retrieval manifest and these notes preserve the
 evidence and restoration values.
 
+## MBK 1986/87 catalogue-wide component link review — 2026-11-29
+
+Read-only review of source **477**, MBK Course et Loisir 1986/87 (partial).
+Compared all **30 stored specs across five bikes** with the maintained
+`bike_specs/1986_mbk_spec_1986_87_partial.csv`, the two catalogue spreads and
+the current component records. The scoped generator comparison returned 30
+unchanged, with zero missing or ambiguous rows. The five existing links are
+supported by the printed names: Pro Race Michelin BIB TS 23 (6831), C662CA
+Mavic MA 40 (5077) and nickel-plated Sedisport (8765), and C662CA and JO392
+Michelin Hi-Lite Competition (6835). No DB, CSV or generator change was made.
+[Dated cover](https://www.rennrad-news.de/forum/attachments/20201010_212912-jpg.846470/),
+[spread 1](https://www.rennrad-news.de/forum/attachments/1986-87-s1-jpg.867796/),
+[spread 2](https://www.rennrad-news.de/forum/attachments/1986-87-s2-jpg.867797/).
+
+### Supported proposals
+
+- **Pro Race 1457, spec 25383.** Reclassify the stored Groupset / Components
+  entry as Rear Derailleur and link **4655**, Simplex SLJ6600 T/SP. The prose
+  names 6 600 Aéro and the portrait shows the short cage and silver body of
+  the T/SP. Simplex lists both cage lengths. Keep the printed name in the
+  spec and record the position as identified from the photograph. The older
+  Spécial Pro table uses the name 6600 Aéro for both positions, so the phrase
+  alone cannot establish either position or an additional front link.
+  [Simplex 1984 catalogue, p.14](https://www.disraeligears.co.uk/site/simplex_-_loisirs_detente_1984_page_14.html),
+  [earlier Course-Training brochure, p.10](https://ebykr.com/library/mbk-motobecane-catalog-course-training/).
+- **C662CA 1458, saddle pictured.** Add a Saddle entry for **5508**, Selle
+  Italia Turbo, explicitly citing the portrait. The word Turbo is readable
+  on the dark saddle. German C662E p.11 independently names a Turbo saddle,
+  and the earlier French Spécial Pro table explicitly names Italia Turbo.
+  The MBK C662CA prose does not list a saddle. [MBK portrait](https://www.rennrad-news.de/forum/attachments/1986-87-s2-jpg.867797/),
+  [German source 465, record 1352, pp.10–11](https://velopedia.online/veloTable),
+  [earlier French brochure, p.10](https://ebykr.com/library/mbk-motobecane-catalog-course-training/).
+- **C662CA frame 25388.** Supplement the existing semi-handbuilt/derived
+  wording with eight Columbus tubes, chrome fork and forged dropouts without
+  eyelets, attributing the additions to *Le Cycle*, October 1985, printed
+  p.12 (scan p.5). The article reproduces the same bicycle portrait and names
+  the Super-Record MBK in the text. It gives size bounds of 50–64 cm, which
+  can supplement the brochure's seven heights without deriving the individual
+  sizes. The article leaves the exact Columbus grade unspecified. It has no
+  matching live source record for this issue. [Period article](https://img1.wsimg.com/blobby/go/008b0b29-a35a-400f-b4a0-6bc53e2d3076/downloads/nouveaut%C3%A9s%20v%C3%A9lo%20course%20Le%20Cycle%2010-85.pdf?ver=1698322479952#page=5).
+
+### Provisional links and source attribution
+
+| Bike and spec | Proposed link | Basis and limits |
+| --- | --- | --- |
+| Pro Race 25381, headset | **3112** Stronglight A9 | Earlier French Spécial Pro names A9 and the portrait is consistent with it. The France/Spidel locknut text is unreadable on the MBK portrait. |
+| Pro Race 25382, brakes | **1168** Weinmann Carrera 400 | Earlier Spécial Pro names Super Carrera 400, consistent with the pictured racing side-pull. The print and photo do not resolve the 400/600 model or reach. |
+| Pro Race 25384, crankset | **1883** Stronglight 107 road double | Earlier Spécial Pro names 107 SP and shares the eight-tube Columbus SL, Simplex and Weinmann combination. The pictured crank is consistent with the maker's 107 road double. The two bicycle builds are separately named in the period press. |
+| C662CA 25389, 25390, 25392–25395 | **585** Triomphe 915/000 brakes, **2314** Triomphe front, **1515** 0365 crankset, **3719** 905/000 pedals, **5764** Victory/Triomphe seatpost, **3277** 922/000 hubs | German C662E names Triomphe on the brakes, crankset, pedals and hubs. The matching drilled-pattern double and the visually small-flange hub support the comparison. Campagnolo Cat. 18 bis gives the front derailleur and seatpost crosswalk for that group. MBK C662CA lists the makers only. The front bracket version and seatpost dimensions are unconfirmed. |
+| C662CA 25398, freewheel | **2114** Maillard 700 Course 6-speed | German C662E explicitly pairs Maillard 700 and six sprockets, 13/14/16/18/20/22, with its Triomphe hubs. The earlier French Spécial Pro names 700 Course. Neither establishes the MBK C662CA's ratio or rules out all other 700 versions, so keep the bare value. |
+| JO392 25403, crankset | **11312** standard Stronglight 200 (ST200D) | The September 1986 maker catalogue distinguishes it from 200 LX (1889). MBK prints plain 200 and the portrait has a double, but the finish and Luxe marking are unresolved. The German C502 is a contemporary example, and the 1986 US Peugeot Triathlon shows why a bare 200 should remain provisional. |
+| Tri-Delta 1456, rear derailleur pictured | **4655** Simplex SLJ6600 T/SP | The catalogue photo shows the short cage, cutout and external cable loop also visible on the Pro Race and consistent with the Simplex illustration. The Tri-Delta text names no derailleur and the stamp is unreadable. |
+
+[Earlier French Course-Training brochure, p.10](https://ebykr.com/library/mbk-motobecane-catalog-course-training/),
+[Weinmann parts catalogue, 400 and 600](https://labibleduvelocataloguesweinmann.blogspot.com/p/weinmann-1981.html),
+[Stronglight road 107 brochure](https://velobase.com/CatalogScans/Stronglight/Stronglight_1980s.pdf),
+[Campagnolo 18 bis, printed pp.14–15 and 18](https://ebykr.com/library/campagnolo-catalogue-18-bis/),
+[Stronglight September 1986, scan 8](https://labibleduvelocataloguesstronlight.blogspot.com/p/stronlight-1986.html).
+
+- **Source 477 market.** Propose **FR** with attribution stated as inferred
+  in the source citation and generator. The October 1985 *Le Cycle* report
+  specifically describes MBK bicycle branding for France and Motobécane for
+  exports, and prints the same C662 photograph. The recovered catalogue's
+  dealer/distribution imprint remains unavailable. Keep the two catalogue
+  years **1986–87**, as printed on the cover. [Period article, p.12](https://img1.wsimg.com/blobby/go/008b0b29-a35a-400f-b4a0-6bc53e2d3076/downloads/nouveaut%C3%A9s%20v%C3%A9lo%20course%20Le%20Cycle%2010-85.pdf?ver=1698322479952#page=5).
+
+### Retain literal specs where the part remains unresolved
+
+- **Pro Race 25385.** The Mavic rim model is unprinted and the inset does
+  not resolve it. The earlier Spécial Pro's SSC is a tubular rim. The 1984
+  US Motobécane brochure documents Module E with folding BIB TS 20 on other
+  bikes, which makes it a lead only. [Mavic trade catalogue 1986–87](https://www.disraeligears.co.uk/site/mavic_-_trade_catalogue_1986-1987.html),
+  [1984 Motobécane catalogue](https://ebykr.com/library/motobecane-1984-catalog/).
+- **C662CA 25391.** The rear appears to be a short-cage Campagnolo. The
+  reproduction does not distinguish first-style Triomphe corsa 4155 and
+  Triomphe S3 4157. Hold the component ID. [Campagnolo 18 bis, printed pp.18 and 22](https://ebykr.com/library/campagnolo-catalogue-18-bis/),
+  [German C662E rear comparison](#1986-german-105-and-triomphe-link-corrections--applied-2026-11-19).
+- **JO392 25404 and 25407.** The sealed Hélico Sport family is explicit
+  and fits catalogue-period availability. German C502 p.12 confirms a six-speed
+  QR Hélico Sport in 1986 on a different build. Neither source confirms the
+  36-hole configuration or identifies the front hub. Existing 3387 is a
+  specific rear hub (1980–85), so retain the paired spec and that row's dates
+  pending model evidence. The spare freewheel is an extra without a model or
+  tooth count. [MBK spread 2](https://www.rennrad-news.de/forum/attachments/1986-87-s2-jpg.867797/),
+  [German source 465, record 1352, p.12](https://velopedia.online/veloTable).
+- **Tri-Delta 25378–79 and C352 25401.** Retain frame, use and construction
+  as descriptive specs. The Tri-Delta portrait supports an optional text-only
+  entry for the pictured Stronglight solid outer chainring. Its 107 hour-record
+  road double is a lead, and the photograph does not resolve the crank or ring
+  reference. The C352 prose gives three Columbus Cr-Mo tubes and Inexternal
+  welding only. The separate German C352E and adjacent JO392 equipment panels
+  do not establish C352 fitment. [MBK spreads 1](https://www.rennrad-news.de/forum/attachments/1986-87-s1-jpg.867796/)
+  [and 2](https://www.rennrad-news.de/forum/attachments/1986-87-s2-jpg.867797/).
+- Frame prose, spokes, kit option and inflator remain descriptive on all
+  builds. Keep the five original component links. No new component identity,
+  duplicate merge or variant-level date correction is proposed.
+
 ## 1970–1990 gap source leads — 2026-11-18
 
 - [User-supplied c.1973 US scan](https://www.bikecatalogs.com/download/3780) is now loaded; see the validated entry above. No printed year established; the [Ebykr index](https://ebykr.com/library/motobecane-catalog-about-1973/) corroborates *about* 1973, not an imprint date. The Michigan dealer stamp supports US distribution.
