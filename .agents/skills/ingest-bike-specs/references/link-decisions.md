@@ -820,7 +820,14 @@ See [validated catalogue evidence](known-catalogs/pinarello.md#circa-1990-catalo
 
 ### MBK Course c.1991 ingestion — applied 2026-11-20
 
-3tttCriterium stems6425 end1980: scoped NULLs for C387/C477/C977. Sachs2500
+The [applied catalogue-wide review of 2026-11-29](known-catalogs/motobecane.md#mbk-course-c1991-catalogue-wide-link-review--2026-11-29)
+links the later-loaded RT00 derailleurs and the 300EX pedals, and records
+the applied provisional links and the corrected 190 BE transcription.
+The user declined new New Carrera, Rush and SHC 500 component records.
+Their fourteen specs remain unlinked.
+
+Original ingest decisions follow. The 2026-11-29 review supersedes the
+holds for the approved targets. 3tttCriterium stems6425 end1980: scoped NULLs for C387/C477/C977. Sachs2500
 front/rear and genericTourney lack exact fitment codes; rear4405 has unspecified
 dates/configuration and is not assumed to cover double/triple alike. SunTourRT
 loaded generation is1992-only; no date expansion from an attributedc.1991 source.

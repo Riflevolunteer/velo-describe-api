@@ -60,7 +60,8 @@ Loaded 12 bikes, 16 existing labels, 192 specs and 37 validated links. Supported
 RX100 FD2531/RD4532/crank1838/brakes1007/hubs3579/pedals3977;
 Athena FD2281/RD4092/crank1479/brakes558/headset2952/hubs3236/pedals3690/post5736;
 Croce FD2288/RD4112/crank1489/brakes567/headset7028/hubs3251/post5742;
-Mavic190BF→5049 (190FB spelling), Open4CD→5097. Conventional1055 pedals selected
+Mavic transcribed as 190 BF→5049 (190FB maker code), Open4CD→5097. The later
+review below reads the printed code as 190 BE. Conventional1055 pedals selected
 from explicit toe clips; no SPD inference. Seven-speed Athena freewheel build
 uses D3003236, not eight-speed cassette hub3237. No component/date changes performed.
 Other holds are in link-decisions.md, notably Criterium stems6425 end1980.
@@ -79,6 +80,149 @@ dangling links or linked date conflicts. All192 generator/live mappings
 unchanged with zero missing/ambiguous identities. All479 SQL statements reran
 with zero rows affected. Existing brand14/all16 labels reused with no order
 changes. Applied SQL and validation output removed after verification.
+
+## MBK Course c.1991 catalogue-wide link review — 2026-11-29
+
+**Approved, applied and validated 2026-11-29.** Compared all 192 specs on 12 bikes
+from source **498** with the back-cover table and the model portraits.
+The 22 approved links bring the catalogue from 38 to 60 linked specs.
+All bikes and specs retain source 498. The user declined the three
+proposed component additions.
+The edition remains attributed c.1991. Use the table's explicit model
+codes on the reversed Mirage/Mirage Pro text layout.
+[Back-cover table](https://i.servimg.com/u/f19/16/02/76/63/catalo21.png),
+[catalogue scans](https://www.velovintageagogo.com/t11952-catalogue-mbk-gamme-course-1991).
+
+### Six supported links applied
+
+| Bikes and specs | Target | Evidence |
+| --- | --- | --- |
+| C127 and C127D Super Sprint, front **26315/26331**, rear **26316/26332** | **12293** SunTour FD-RT00-SSH and **12292** RD-RT00-SSB/SSZ | Both portrait captions specify 12 indexed speeds and the MBK table says SunTour RT. SunTour 1991 p.23 pictures the six-speed RT build and prints these two derailleurs. The later 1992 RT01 package is seven-speed. The existing rear row covers both bracket options. |
+| C207 and C207D Trainer, pedals **26388/26404** | **3977** Shimano PD-A550 | MBK names 300 EX with toe clips, and the Trainer page identifies the complete transmission. Shimano's European 1991 manual p.44 specifies PD-A550 with toe clips in the 300EX group, the same pedal model as RX100. |
+
+[MBK Super Sprint portraits](https://i.servimg.com/u/f19/16/02/76/63/catalo19.png),
+[SunTour 1991, printed p.23](https://sscycleworks.com/galleries/bike-museum/SunTour-91-catalog-compressed.pdf#page=25),
+[SunTour 1992, RT](https://ebykr.com/library/suntour-catalog-1992/),
+[Shimano 1991, p.44](https://www.disraeligears.co.uk/site/shimano_bicycle_system_component_-_91_page_44.html).
+
+### Sixteen provisional links applied
+
+| Bikes and specs | Candidate | Evidence and limits |
+| --- | --- | --- |
+| C117 Sprint **26299/26300/26293** | **7608** FD-TY20, **7606** RD-TY20 family and **7209** MF-Z012 | MBK specifies Tourney, a double and six-speed 14–24T. The c.1991 Tourney manual p.76 pairs FD-TY20 and RD-TY20 and lists exactly that six-speed MF-Z012 range. The short rear cage and dark circular end pivots in the portrait are consistent. The model stamps and freewheel body are unreadable. |
+| C127/C127D **26307/26323** | **8011** SunTour/SR CW-RT00 | MBK lists 42–52T alloy 170 mm cranks. Both portraits have a silver five-arm crank with dark rings consistent with SunTour's p.23 RT group photograph, which specifies that combination. The MBK table omits the maker and model. |
+| C147D Super Leader rear **26380** | **4405** Sachs ARIS Classic 2500 long cage | MBK specifies a Sachs 2500 21-speed build. The visibly long cage, silver body and dark lower knuckle match the Sachs Classic 2500 ATB illustration and reference specimen. C137's cage looks more compact and no equally clear C147 fitment is shown. Keep those two rear specs open. |
+| C207/C207D and C227 headsets **26383/26399/26415** | **7569** Shimano HP-R500 | MBK names Shimano and gives 300EX or RX100 equipment. Shimano lists HP-R500 for both groups on pp.40/44. Thread and shell dimensions remain open. |
+| C207/C207D clusters **26389/26405** | **1195** Shimano CS-HG50, group I | MBK specifies seven-speed 13–23T and Shimano alloy QR hubs. The 300EX chart lists this exact range for CS-HG50 and pairs it with FH-HG50. The MBK chart gives only the range and does not establish individual sprockets. |
+| C227/C387 clusters **26421/26437** | **7567** Shimano CS-HG70, group I | Both use seven-speed 13–23T with the corresponding Shimano RX100 or 1055 QR hub and SIS group. Shimano lists the same CS-HG70 I cluster for both. The live hub records accept UG/HG, so the catalogue group is the basis for a provisional cassette identification. |
+| C477 Super Record Turbo saddle **26457** | **5508** Selle Italia Turbo | MBK prints Turbo and the portrait shows a Turbo-shaped black saddle with MBK branding. The model family fits. The scan does not establish cover material or a suffix. |
+| C977 Record Max pedal **26468** | **3703** Campagnolo Croce d'Aune B620 pedal family | Table names Croce d'Aune with toe clips. The photo shows the matching aero platform/clip outline. Campagnolo prints B620-L alloy, B620-A steel and B620-R Multi-Size clip options. Updated the existing record to identify the family, retaining the B620-A reference specimen. The clip material is unresolved. |
+| C977 saddle **26473** | **5514** Selle Italia Turbo Gel family | The portrait shows Turbo and Gel marks and a conspicuous recessed yellow shell that matches the reference Turbo Gel specimen's construction. The MBK entry prints Astral, and the reference specimen has different trim. Keep the full MBK wording and the component's existing dates. |
+
+The four provisional Shimano cassette links use the existing Cassette
+label **48** and the printed `Roue libre` raw label. The old label was
+**36**, Freewheel, with raw label `Freewheel`. Unassigned clusters retain
+their Freewheel entries. The two
+Trainer hub leads are FH-HG50 **3572** rear and HB-RM50-F **7573** front
+from p.44. MBK stores a single Hubs spec. Revisit under the existing
+position-specific hub work instead of assigning the rear-only ID to both.
+[Shimano 1991, pp.37](https://www.disraeligears.co.uk/site/shimano_bicycle_system_component_-_91_page_37.html),
+[40](https://www.disraeligears.co.uk/site/shimano_bicycle_system_component_-_91_page_40.html),
+[44](https://www.disraeligears.co.uk/site/shimano_bicycle_system_component_-_91_page_44.html)
+and [76](https://www.disraeligears.co.uk/site/shimano_bicycle_system_component_-_91_page_76.html),
+[Sachs ATB brochure, PDF p.11](https://www.mtb-kataloge.de/sonstiges/Sachs.pdf#page=11),
+[Classic 2500 specimen](https://velobase.com/CompImages/RDerailleur/83A53198-8556-415C-9D0C-152635B6A277.jpeg),
+[MBK C147D and C207](https://i.servimg.com/u/f19/16/02/76/63/catalo18.png),
+[C477 portrait](https://i.servimg.com/u/f19/16/02/76/63/catalo13.png),
+[C977 portrait](https://i.servimg.com/u/f19/16/02/76/63/catalo15.png),
+[Campagnolo Croce d’Aune parts](https://ebykr.com/library/campagnolo-croce-daune-brochure-1988/),
+[Turbo Gel shell](https://velobase.com/CompImages/Saddles/15FE0ABC-ACF7-409A-90BF-B872DEF99247.jpeg).
+
+### Three model records declined
+
+On approval the user excluded these additions. The fourteen catalogue
+specs remain unlinked, with their original text.
+
+| Proposed component | Specs | Evidence |
+| --- | --- | --- |
+| MBK New Carrera saddle | **26297/26313/26329/26345/26361/26377/26393/26409/26425/26441** | The table names it on ten models, and MBK saddle graphics are visible on several corresponding portraits. Owner documentation attributes an MBK-logo example to Selle Italia. Record the catalogue-backed MBK branding, with maker unverified until a maker mark or parts listing corroborates it. MBK has a bike-brand row, but no component-brand row. |
+| Rigida Rush 700C rim | **26391/26407/26423** | MBK names alloy, anodised, eyeletted Rush rims on both Trainers and the Mirage. Sutherland's 700C spoke table independently names the Rigida alloy Rush 13-622 with single eyelets. The French `tubulaires` describes the hollow section, consistent with clincher tyres in the MBK table. Do not copy data from the 630 mm Rush there. |
+| Rigida SHC 500 tubular rim | **26471** | C977 table prints SHC 500, the portrait shows Rigida branding, and the build explicitly specifies tubular tyres. The existing specimen **5164** is physically labelled **SHC 5 Cera+**. The SHC 500 reference specimen carries the full 500 designation. Keep the records separate and leave MBK's spoke count and other dimensions open. |
+
+[Sutherland's sixth edition, 700C spoke table](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf),
+[SHC 5 Cera+ specimen](https://velobase.com/CompImages/Rims/FA038F5B-6450-4E1E-AF35-9EC298B30858.jpeg),
+[SHC 500 specimen photos](https://www.velosaloon.com/products/nos-rigida-shc-500-tubular-rims-700c-622-mm-with-32-holes-from-the-1980s),
+[New Carrera owner photo and attribution](https://www.velovintageagogo.com/t11909-mbk-hpf-1990-couleurs-team-chazal).
+
+### Existing links and remaining specs
+
+- **C387 Mirage Pro rim 26439.** An enlarged reading of the table shows
+  `190 BE`. Corrected the stored `190 BF` transcription in the live row
+  and the maintained CSV. Kept 5049
+  as a provisional crosswalk to Mavic's independently documented 190FB
+  (700C, bright anodised and eyeletted). The VeloBase title is corroborated
+  by Mavic's 90/91 trade catalogue. The MBK portrait decal is too small to
+  settle the printed BE identification independently.
+- **C207/C207D cranks 26387/26403.** MBK clearly shows 40/52T Biopace.
+  The current 1830 represents FC-A300-BP, shown as 42/52T in its maker
+  description. Shimano's 1991 EU 300EX table instead names FC-A400-BP,
+  also 42/52T. Keep the existing mapping provisional until a coded MBK
+  crank or signed OEM list resolves the two models and the chainring pair.
+- **C117 and both Super Sprints.** Polygon side-pull gives no AF-500
+  code. The Sakae Sprint crank has several 42/52T candidates. SunTour
+  p.23 lists a black six-speed FW-AL10-K6 for RT, but MBK supplies no
+  maker code and existing K6R record 11040 lists different combinations.
+  Leave both Super Sprint clusters open along with the generic brakes,
+  cockpit, hubs, tyre and pedal entries.
+- **C137 and both C147s.** Preserve the double/triple and 14–28/12–28
+  distinctions. The shared Sachs 2500/1500 ATB front **12449** is a
+  triple; its clamp and cage details are unresolved on C147/C147D and
+  it cannot identify C137's double fitment. The other Sachs rears,
+  clusters and cranks need a coded assembly or clearer portrait.
+- **C207/C207D, C227, C387 and C477.** The remaining generic cockpit and
+  tyre cells do not name exact models. The 700×20 U-profile description
+  fits a later Hutchinson listing, but its maker is absent from MBK and
+  the older HP22 is a different size. The 700×20 Kevlar wording is
+  also broad. The three Criterium stems stay open: the label matches
+  6425, but the portrait cannot establish its exact clamp or ACRT
+  code. Do not use a stem name to identify the separate anatomic bars.
+- **C477 and C977.** Preserve the supported Campagnolo links, including
+  the C977 Delta and its earlier short-cage seven-speed drivetrain.
+  Campagnolo's 1991 catalogue lists both standard and cassette
+  configurations, and MBK gives no maker or code for the 13–21T
+  blocks. Keep those and the generic Hutchinson tubulars unlinked.
+  Leave frame, fork and other purely descriptive values as catalogue text.
+
+[Mavic 90/91 catalogue evidence](../../../ingest-component-catalog/references/known-catalogs/mavic.md#mavic-trade-catalogue-9091-1990--disraeligearscouk-data_source-id-121),
+[3ttt Criterium evidence](../../../ingest-component-catalog/references/known-catalogs/3ttt.md#cca-catalogue-crosswalk--2026-11-28),
+[Campagnolo 1991 catalogue](https://ebykr.com/library/campagnolo-catalog-1991/).
+
+### Application and validation
+
+- The 58-statement transaction updated exactly 23 spec rows in place,
+  including the 22 previously NULL links and rim text correction. The
+  four cassette classifications are among those 22. The same transaction
+  updated title, description and search text on component 3703. It added
+  zero database records. The generator scopes the mappings to the MBK
+  bikes and classifies the four OEM clusters as cassettes for this CSV.
+- Exact readback verified all 192 specs, including their original IDs and
+  provenance, and 60 component links. Both the transaction and the
+  504-statement standard regeneration changed zero permanent rows on
+  replay. Comparison across 118 catalogues and 24,865 specs retained
+  the same 15 unrelated findings. All 14 test files passed.
+- Integrity checks found zero errors and one expected date review on
+  **26473 → 5514**. The provisional Turbo Gel link falls outside the
+  component's recorded 1980–1990 range, which was preserved.
+- Component **3703** was `Campagnolo B620-A, Croce d' Aune`, search text
+  `Campagnolo B620-A Croce d' Aune`. The prior description was
+  `Campagnolo B620-A, Croce d' Aune, Italy Croce brochure (Mar 1988):
+  B620-L alloy clips standard, B620-A steel clips, B620-R Multi-Size
+  clips. DPC88: B620-LM (B625-LM/B626-LM).`. Its replacement identifies
+  the B620 family and keeps the clip variants and reference specimen.
+  All component dates and provenance fields remain as recorded. To
+  restore the prior data, guard on the new values, clear the 22
+  links, restore four old labels and raw headings, restore rim text in
+  the row and CSV, and restore 3703's prior fields and generator mappings.
 
 ## 1989 Programm ’89 Mirage 8 sheet — applied and validated, 2026-11-20
 

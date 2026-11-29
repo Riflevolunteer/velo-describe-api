@@ -664,8 +664,21 @@ function mbk1988Links(bikes, id) {
 
 const mbkNew600ExBikes = ['C656 Super Record II', 'C456 Team Champion'];
 
+function mbk1991Links(bikes, id) {
+  return bikes.map(bike => ({ bike, from: 1991, to: 1991, id }));
+}
+
+const mbk1991SuperSprints = ['C127 Super Sprint', 'C127D Super Sprint'];
+const mbk1991Trainers = ['C207 Trainer', 'C207D Trainer'];
+const mbk1991Cassettes = [
+  ...mbk1991Links(mbk1991Trainers, 1195), // Exage 300EX, CS-HG50 group I
+  ...mbk1991Links(['C227 Mirage', 'C387 Mirage Pro'], 7567), // RX100 / 105SC, CS-HG70 group I
+];
+
 const COMPONENT_OVERRIDES = {
   'Front Derailleurs': {
+    'shimano tourney': [...mbk1991Links(['C117 Sprint'], 7608), { id: undefined }],
+    'suntour rt': [...mbk1991Links(mbk1991SuperSprints, 12293), { id: undefined }],
     // The 1973 dealer advert and Falcon's companion range name Model 76's Nuovo Record build.
     'campagnolo': [
       { bike: 'C662CA Super Record', from: 1986, to: 1987, id: 2314 }, // Provisional Triomphe, German C662E and Campagnolo 18 bis.
@@ -1122,6 +1135,8 @@ const COMPONENT_OVERRIDES = {
     'suntour xcd 6000': [{ from: 1989, to: 1989, id: 2661 }], // FD-XD00-GX (matcher took the "(1990)" row)
   },
   'Rear Derailleurs': {
+    'suntour rt': [...mbk1991Links(mbk1991SuperSprints, 12292), { id: undefined }],
+    'sachs 2500': [...mbk1991Links(['C147D Super Leader'], 4405), { id: undefined }], // Portrait shows the long cage
     'aris new success': [...mbk1988Links(['C659 Super Record'], 4412), { id: undefined }], // Catalogue portrait and six-speed indexed road double
     'simplex 6 600 aéro (pictured)': [
       { bike: 'Pro Race', from: 1986, to: 1987, id: 4655 }, // Printed 6600 Aéro and pictured short cage.
@@ -1562,7 +1577,7 @@ const COMPONENT_OVERRIDES = {
     // 1987 Bianchi Strada: friction Tourney TY10 (7607), whose start is
     // 1986 per Shimano's official Tourney history (previously dated 1990).
     // TY20 SIS launched in 1990; the earlier DB-series is a different era.
-    'shimano tourney': [{ from: 1987, to: 1987, bike: 'Strada', id: 7607 }],
+    'shimano tourney': [{ from: 1987, to: 1987, bike: 'Strada', id: 7607 }, ...mbk1991Links(['C117 Sprint'], 7606)],
     'simplex prestige': [{ bike: 'Mirage', from: 1973, to: 1973, id: null }, { from: 1900, to: 1979, id: 4583 }, { from: 1980, to: 1987, id: 4647 }], // Simplex Prestige (variant of AR637P/NI), 1971-1974; 1982 Peugeot (NL) PL 8 M: S001 T Prestige (1975-89)
     // 1973-76 Raleigh Gran Sport DL 160 "Simplex Maxi": the AR 642 Maxi-Prestige,
     // Simplex's only Maxi rear (long cage, wide range; 14-28 freewheel on the bike).
@@ -2692,6 +2707,7 @@ const COMPONENT_OVERRIDES = {
     'suntour xc 9010': [{ bike: 'Tangent', from: 1989, to: 1989, id: null }],
   },
   Headsets: {
+    shimano: [...mbk1991Links([...mbk1991Trainers, 'C227 Mirage'], 7569), { id: undefined }], // Shimano 1991 300EX and RX100 fitment tables
     'shimano new 600 ex': [...mbk1988Links(mbkNew600ExBikes, 3090), { id: undefined }], // HP-6207 shared by the friction and SIS builds
     stronglight: [{ bike: 'Pro Race', from: 1986, to: 1987, id: 3112 }, { id: undefined }], // Provisional A9, earlier Spécial Pro.
     'shimano 600 ax': [{ bike: 'Professional 10 S', from: 1981, to: 1981, id: 3089 }, { id: undefined }], // HP-6200 with AX fairing, Shimano SI L-79.
@@ -2862,6 +2878,7 @@ const COMPONENT_OVERRIDES = {
     'shimano 600 ax': [{ from: 1981, to: 1984, id: 126 }], // Shimano GB-210 / BB-6200, 600EX
   },
   Cranksets: {
+    'alloy 42 52t 170 mm cranks': [...mbk1991Links(mbk1991SuperSprints, 8011), { id: undefined }], // SunTour RT catalogue and MBK portraits
     // MBK 1988 portrait and specification table; see known-catalogs/motobecane.md.
     'shimano new 600 ex biopace 42 52': [...mbk1988Links(['C656 Super Record II'], 1799), { id: undefined }],
     'aris new success 42 52': [...mbk1988Links(['C659 Super Record'], 12434), { id: undefined }],
@@ -3462,6 +3479,7 @@ const COMPONENT_OVERRIDES = {
     'suntour xc 9000 48 38 28t': [{ from: 1989, to: 1989, id: 1996 }], // CW-XC00
   },
   Saddles: {
+    'turbogel astral': [...mbk1991Links(['C977 Record Max'], 5514), { id: undefined }],
     'viscount terra anatomic': [
       { bike: 'MB 1 Urban Express', from: 1984, to: 1984, id: null },
       { bike: 'MB 2 Canyon Express', from: 1984, to: 1984, id: null },
@@ -3577,7 +3595,7 @@ const COMPONENT_OVERRIDES = {
     'italia turbo white leather': 5508, // 1987 Peugeot (FR) table: Selle Italia Turbo
     // 1988 Colnago (Colnago Concept catalogue): Santé, Croce d'Aune, Deore XT SIS and Ofmega groups.
     'regal': [{ from: 1970, to: 2000, id: 5561 }], // Selle San Marco Regal
-    'turbo': [{ from: 1980, to: 1990, id: 5508 }], // 1984 Peugeot PRO 10 / PY 10: bare "Turbo" is the Selle Italia Turbo
+    'turbo': [{ from: 1980, to: 1990, id: 5508 }, ...mbk1991Links(['C477 Super Record'], 5508)], // Peugeot catalogue and MBK portrait
     'sella italia turbo': [{ from: 1980, to: 1990, id: 5508 }], // 1985 Peugeot PY 10 FC (p. 3 caption)
     'selle italia turbo (pictured)': [{ bike: 'C662CA Super Record', from: 1986, to: 1987, id: 5508 }, { id: undefined }],
     'selle royal': [
@@ -4594,6 +4612,8 @@ const COMPONENT_OVERRIDES = {
     'suntour blaze aero': [{ from: 1989, to: 1989, id: 453 }], // BL-BE34
   },
   Pedals: {
+    '300 ex with toe clips': [...mbk1991Links(mbk1991Trainers, 3977), { id: undefined }],
+    "campagnolo croce d'aune with toe clips": [...mbk1991Links(['C977 Record Max'], 3703), { id: undefined }],
     'maillard ra 500': [...mbk1988Links(['MGT41 Grand Touring'], 10985), { id: undefined }],
     suntour: [
       { bike: 'Amateur 06 S', from: 1981, to: 1981, id: 4014 },
@@ -5421,6 +5441,7 @@ const COMPONENT_OVERRIDES = {
     'suntour gpx silver': [{ from: 1989, to: 1989, id: 7783 }], // CH-GP00
   },
   Cassettes: {
+    '7 speed 13 23t': [...mbk1991Cassettes, { id: undefined }],
     'shimano 600 ax cassette six speed 14 21t': [{ bike: 'Professional 10 S', from: 1981, to: 1981, id: 1197 }, { id: undefined }], // 600 AX family. Only the endpoints and sprocket count are printed.
     'dura ace ex cassette six speed 14 21t': null, // Existing Dura-Ace EX specimen is 13–23T.
     'shimano 11 28 7 speed': [{ bike: 'Velociraptor', from: 1994, to: 1994, id: 8714 }, { id: undefined }], // SI-R110B specifies CS-HG50-C for Alivio.
@@ -5504,6 +5525,7 @@ const COMPONENT_OVERRIDES = {
     'shimano silver 13 23t 7 speed': [{ bike: 'Limited', from: 1989, to: 1989, id: 1199 }], // CS-6400-7, Ultegra bike
   },
   Freewheels: {
+    '6 speed 14 24t': [...mbk1991Links(['C117 Sprint'], 7209), { id: undefined }], // Tourney chart lists MF-Z012 at these endpoints
     'atom 13 21 six speed silver': [
       { bike: 'Strada 12', from: 1986, to: 1986, id: 2051 },
       { bike: 'Triathlon Competitor 12', from: 1986, to: 1986, id: 2051 },
@@ -6000,7 +6022,7 @@ const COMPONENT_OVERRIDES = {
       { id: undefined },
     ], // Tubular rim named on Kalkhoff p. 3 and marked on AVA specimens.
     // c.1991 MBK Course: explicit table identities; no date expansion.
-    "700 mavic 190 bf anodised eyelets": [{ bike: "C387 Mirage Pro", from: 1991, to: 1991, id: 5049 }],
+    '700 mavic 190 be anodised eyelets': mbk1991Links(['C387 Mirage Pro'], 5049), // Printed 190 BE, provisional maker crosswalk to 190FB
     "700 mavic open 4cd anodised eyelets": [{ bike: "C477 Super Record", from: 1991, to: 1991, id: 5097 }],
     'mavic monthlery pro': [{ bike: 'Pista Amatore', from: 1985, to: 1985, id: 5092 }],
     'campagnolo omega strada hardox anodised': [{ from: 1988, to: 1988, id: 4957 }], // MBK 1988 (FR) catalogue, spec table photo 9; see known-catalogs/motobecane.md. Kevlight: Omega 20 / Omega Strada Hardox.
@@ -6500,6 +6522,12 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
               }
             }
             const spec = { label, rawLabel: labels[i], valueText: part.valueText };
+            if (filename === '1991_mbk_spec.csv' && label === 'Freewheel' &&
+              normalizeForMatch(part.valueText) === '7 speed 13 23t' &&
+              mbk1991Cassettes.some(({ bike }) => bike === title)) {
+              spec.label = 'Cassette';
+              spec.rawLabel = 'Roue libre';
+            }
             if (catalogue === '1970 Falcon catalogue' && title === 'San Remo Model 76' &&
               label === 'Headset' && part.valueText === 'Campagnolo Head Fittings') {
               // The frameset equipment is documented in the parts catalogue, p. 12.
