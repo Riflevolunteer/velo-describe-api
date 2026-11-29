@@ -667,7 +667,7 @@ see the Raleigh catalogue notes for the decision and source.
 - Other SunTour: 2618 Vany, 2619 a-4050 undated (0 links); 2652 / 8268 Superbe Pro mounting (open item below).
 - Huret: the 1986-88 plain "Huret Rival" fronts on 8488 Rival 1086-00 (1982-87; six 1988 links outside its dates) belong to the open 8961 / 8488 Rival question below, not a date widening; 1984 Raleigh "Huret ECO-S" fronts -> 8489 Club AS (the Eco S set's front, recorded); 2386 / 2377 undated VeloBase rows (0 links).
 - Simplex: 2583 Prestige Criterium AV 223 unranged override (user decision 2026-10-28, simplex.md); Simplex Foret front (2, no row), "Simplex SJA" x3, "SLJA 22", SX 432 (recorded above).
-- Campagnolo: 6 bare "Campagnolo" (1973-78 Falcon); 1974 Raleigh SNR and 1984 Peugeot 1052/1 (above); 1991 Colnago Topazio "Centaur 8V" (20048; only the Century grey row 2285 exists, standard-finish second-generation Centaur front is a source gap).
+- Campagnolo: the 1973 Falcon Model 76 now links to Record 1052/1 from its model-specific Nuovo Record evidence. Other bare "Campagnolo" Falcon values still lack that identification. The 1974 Raleigh SNR and 1984 Peugeot 1052/1 remain open as above. For the 1991 Colnago Topazio "Centaur 8V" (20048), only the Century grey row 2285 exists and the standard-finish second-generation Centaur front is a source gap. [Falcon review](known-catalogs/falcon.md#1973-catalogue-component-link-review--2026-11-29).
 
 ## Bottom Brackets
 

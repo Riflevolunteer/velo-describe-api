@@ -653,6 +653,8 @@ function colnago1991Links(bikes, id) {
 
 const COMPONENT_OVERRIDES = {
   'Front Derailleurs': {
+    // The 1973 dealer advert and Falcon's companion range name Model 76's Nuovo Record build.
+    'campagnolo': [{ bike: 'San Remo Model 76', from: 1973, to: 1973, id: 2297 }, { id: undefined }],
     'shimano stx se': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 12308 }, { id: undefined }], // Shimano's 1994 Special Edition group lists FD-MC31-CH.
     'suntour gpx': [{ bike: 'Brava', from: 1989, to: 1989, id: 2634 }], // GP00 mount family; exact mount unspecified in the catalogue.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
@@ -1093,6 +1095,9 @@ const COMPONENT_OVERRIDES = {
     'suntour xcd 6000': [{ from: 1989, to: 1989, id: 2661 }], // FD-XD00-GX (matcher took the "(1990)" row)
   },
   'Rear Derailleurs': {
+    'campagnolo': [{ bike: 'San Remo Model 76', from: 1973, to: 1973, id: 4125 }, { id: undefined }],
+    // Falcon reused the 1970 E.C.74 photograph, which identifies its five-speed Valentino.
+    'campagnolo valentino rear (as illustrated)': [{ bike: 'Model E.C.74', from: 1973, to: 1973, id: 4162 }, { id: undefined }],
     'campagnolo stratos': [{ bike: 'Proxima', from: 1994, to: 1994, id: 7070 }], // RD-01ST in the 1994 parts book.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
     'campagnolo record century finish': [{ bike: 'Proto', from: 1991, to: 1991, id: 11815 }],
@@ -2227,7 +2232,7 @@ const COMPONENT_OVERRIDES = {
     'shimano z 720': [{ from: 1986, to: 1986, id: 959 }], // BR-Z720 Z-Series row
     'shimano br z570 with qr and tire guides': [{ from: 1986, to: 1986, id: 959 }], // BR-Z570 Z-Series row
     // Type only: the matcher found it inside 'Huret 343 centre-pull' (Peugeot / Bianchi / Falcon 1973-84).
-    'centre pull': null,
+    'centre pull': [{ bike: 'San Remo Model 94', from: 1973, to: 1973, id: 7929 }, { id: null }], // Falcon's companion range names Weinmann on the same Model 94 photo.
     // 1989 Raleigh (UK Lightweights catalogue, issue Jan 89): Santé 5000, 600 Ultegra 6400, 105 = 1050 / 1051 (7-speed) parts, Sport LX A452, Exage Action A350,
     // Deore XT II M732, Deore II MT62, Mountain LX M452, Exage Trail M350, Deore MT60.
     'shimano santé aero levers with q r': 1008, // Record Ace Moderne: BR-5000-49
@@ -2561,7 +2566,11 @@ const COMPONENT_OVERRIDES = {
     // 18 bis supplies Record Corsa with Super Record-family brakes while
     // 315/101 is unavailable. User-approved inference, as the early C-Record mappings.
     'campagnolo record corsa': [{ from: 1986, to: 1986, bike: '860 Record Corsa', id: 583 }],
-    'campagnolo': null, // brand alone does not identify a brake model
+    'campagnolo': [
+      { bike: 'San Remo Model 76', from: 1973, to: 1973, id: 573 },
+      { bike: 'Eddy Merckx Super Competition Model 102', from: 1973, to: 1973, id: 573 },
+      { id: null },
+    ], // Falcon's Campagnolo-equipped road builds use the period Record caliper family.
     // 1979 Peugeot (French catalogue).
     'side pull': null, // generic; matcher hit Phillips Side-Pull
     'spidel competition centre pull': 1029, // Spidel (made by Mafac); the Mafac Competition rebadged
@@ -3048,7 +3057,12 @@ const COMPONENT_OVERRIDES = {
     'shimano fc m730 bio space 28x38x48t shimano sealed bb set with cro moly spindle': 1810, // 1987 Peugeot (US) Cannon Ball Express: FC-M730, Deore XT
     // 1973 Falcon San Remo 76 / 94: bare "Cotterless" (unbranded, left unlinked at load); the 1974 SR Silver Cotterless
     // row 9528 added later would otherwise catch it by substring (drift check 2026-10-28).
-    cotterless: null,
+    cotterless: [{ bike: 'San Remo Model 76', from: 1973, to: 1973, id: 1496 }, { id: null }], // Model 76 Nuovo Record build and companion photo.
+    'cotterless single type': [
+      { bike: 'San Remo Model 96', from: 1973, to: 1973, id: 1505 },
+      { bike: 'San Remo Model 98', from: 1973, to: 1973, id: 1505 },
+      { id: undefined },
+    ], // The Model 98 photo matches Record Pista 1051 and the 96 shares its equipment.
     'shimano 600 ex alloy 42 x 52t': 1798, // 1985 Peugeot PX 10 SH: FC-6207, 600EX
     'shimano 600 ex 42 x 52 dural': 1798, // 1986 Peugeot (FR) table PG / PX 10 SH: FC-6207
     'mavic 630 42 x 53': 1641, // 1986 Peugeot (US) table PX: Mavic 630 (narrow font, 1984-89)
@@ -4345,6 +4359,7 @@ const COMPONENT_OVERRIDES = {
     "campagnolo croce d'aune aero": [{ from: 1987, to: 1991, id: 223 }], // 1989 Bianchi Mondiale
     'shimano deore xt sis': [{ from: 1987, to: 1990, id: 429 }], // BL-M730
     'weinmann 144 1': 7769, // 1982 Peugeot: Weinmann AG No. 144 / 144-1 Professional
+    'weinmann 144': [{ bike: 'Olympic Model 78', from: 1973, to: 1973, id: 7769 }, { id: undefined }],
     'weinmann carrera 400': 493, // 1982 Peugeot PX 10 DU: Weinmann No. 185 (Carrera) levers, 1980-83
     'mafac dural promotion drilled': 347, // 1980 Peugeot (NL) PFN 10: "geperforeerde" Promotion = Perfo
     'mafac dural promotion': 355, // 1980 / 1982 Peugeot (NL) PBN 10: undrilled alloy lever on the promotion bracket = lever code 13x, Course 130 (the only one in the 1980 and c. 1982 catalogues)
@@ -4776,7 +4791,12 @@ const COMPONENT_OVERRIDES = {
     'campagnolo sl': 3716, // 4021 Super Record Strada (Superleggeri)
     // 1986 Cinelli groupset fan-out.
     'campagnolo record corsa': 3693, // 305/501, C-Record
-    'campagnolo': null, // brand alone does not identify a pedal model
+    'campagnolo': [
+      { bike: 'San Remo Model 76', from: 1973, to: 1973, id: 3708 },
+      { bike: 'Eddy Merckx Competition Model 100', from: 1973, to: 1973, id: 3708 },
+      { bike: 'Eddy Merckx Super Competition Model 102', from: 1973, to: 1973, id: 3708 },
+      { id: null },
+    ], // Campagnolo No. 17 lists 1037 as the standard Record road fitment.
     'campagnolo track pattern': 3711, // 1038 Record Pista (silver finish, 1971-85)
     // 1979 Peugeot (French catalogue).
     'lyotard dural course with toe clips and straps': null, // 1979 Peugeot: material and use do not identify a Lyotard model
@@ -6264,6 +6284,9 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
               label === 'Headset' && part.valueText === 'Campagnolo Head Fittings') {
               // The frameset equipment is documented in the parts catalogue, p. 12.
               spec.sourceCatalogue = '1970 Falcon parts catalogue';
+            } else if (catalogue === '1973 Falcon catalogue' && title === 'Model E.C.74' &&
+              label === 'Rear Derailleur' && part.valueText === 'Campagnolo Valentino rear (as illustrated)') {
+              spec.sourceCatalogue = '1970 Falcon catalogue';
             }
             rowSpecs.push(spec);
           }
