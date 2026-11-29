@@ -446,6 +446,48 @@ Restore saddle 12895's `year_to` to 1986 and its original description,
 - New ranged overrides: Santé FD-5000 2533, FC-5000 1841, BR-5000 1008, SL-5000 6190; Croce d'Aune FD 2288, RD short cage 4112, crank 1489, Delta brakes 567, levers 223, pedals 3703 B620-A, seatpost 5742 C0R2; Deore XT SIS FD-M730 2499, RD-M730 4491 (matcher hit the bare undated 4496), FC-M730 1810, BL-M730 429, SL-M730 6159; Ofmega Super Competizione crank 1703; Chorus shifters 7027 A281; Regal saddle 5561. Other catalogues unchanged.
 - Left unlinked: C-Record brakes (existing null; Delta vs Cobalto in 1988), Santé RD (5000 / 5001) and levers (BL-5001 / 5002), Deore XT brakes (BR-M730 / M731), pedals (PD-M730 / M731) and seatpost (SP-M730 dated from 1989), Shimano AL 11 SIS, bare Gipiemme, Gommitalia, Concor and ITM. Ambrosio California was subsequently linked to 12686; see [rim reconciliation](../../../ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#ambrosio-california-coverage-triage--2026-11-25). Possible duplicate rows: Everest freewheels 9145 "Cromo Nova" (hit by "Everest Cromo") and 2060 "Nova" (hit by "Everest Nova Cromo").
 
+### 1988 Masterpiù Santé component link review — 2026-11-29
+
+Bike **732**, source **264**. Live readback found seven links across 17 specs.
+The generator agreed with all 271 live mappings for the 1988 catalogue. Colnago
+uses one page and one photo for Shimano Santé, Campagnolo Chorus and
+Croce d'Aune. The pictured polished, windowed crank differs from Shimano's
+pearl-white FC-5000 with a dark Biopace outer ring. The photo therefore gives
+no direct evidence for the individual Shimano parts on the Santé build. [Colnago
+catalogue, p. 21](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf#page=21)
+· [Shimano Santé, December 1987, scan 14](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1988_scan_14_main_image.jpg).
+
+| Spec | Proposed link or decision |
+| --- | --- |
+| Rear derailleur **12643** | Provisionally link **4535 Shimano RD-5001 / RD-5001-LS** as the 1988 Santé group default. Shimano's December 1987 catalogue for model year 1988 calls this generation new and shows it alongside the SL-5000 shifters and FC-5000 crank. The dealer sales manual and August 1988 guide also list it. The 1987-launch **RD-5000 4534** remains plausible as carryover. Colnago gives no model code, sprocket range or cage length. This is a group-based proposal for bike 732 and does not establish the exact rear derailleur on a delivered bicycle. [Shimano original launch brochure](https://www.disraeligears.co.uk/site/shimano_sante_-_brochure.html) · [Shimano dealer manual](https://equusbicycle.com/bike/shimanosante/index.html) · [August 1988 Shimano catalogue](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_august_1988_-_scan_14.html). |
+| Shifters **12641**, front derailleur **12642**, crankset **12644**, brakes **12646**, levers **12647** | Keep **6190 SL-5000**, **2533 FD-5000-B/F**, **1841 FC-5000**, **1008 BR-5000-49** and **447 BL-5001**. These are period group mappings. BL-5001 is already linked as the standard 97.5 mm reach option. BL-5002 is the short 87.5 mm option, and Colnago provides no reach measurement. [Shimano 1988 model-year components, scans 14–15](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_december_1987.html). |
+| Stem **12650**, rims **12651** | Keep **8296 3ttt AR84N** from the black Mod. 84 specification and **4899 Ambrosio Metamorphosis** from the printed rim name. The bike's spec preserves the black Servizio Corse wording. |
+| Seatpost **12645**, pedals **12648** | Keep both links open. These values were derived from the printed group name. Shimano's 1988 Santé pages and its dealer sales manual name no dedicated Santé post or pedal. The shared Colnago photo supplies no Shimano fitment code. |
+| Handlebar **12649**, saddle **12654**, tyres **12653**, spokes **12652**, frame **12639**, fork **12640**, extras **12655** | Keep the catalogue wording. Mod. 84 identifies the stem, and the taped 3ttt bar has no readable bend code. Colnago names the Concor family without specifying the exact yellow saddle variant, and the Gommitalia tubulars and Formula Inox spokes lack model references. Frame, chrome details and the separate track option are descriptive. |
+
+Colnago does not specify a headset, hub, chain or rear cluster separately
+for the Santé road build.
+Shimano offers both the MF-5000 threaded freewheel and FH-5000 / CS-5000
+freehub and cassette, so the rear derailleur proposal supplies no basis
+to add drivetrain rows.
+
+#### Applied provisional rear derailleur link — 2026-11-29
+
+On user approval, linked rear derailleur **12643** from NULL to Shimano
+**4535 RD-5001 / RD-5001-LS**, based on Shimano's 1988 Santé documentation.
+Bike 732 now has eight links across 17 specs. The override covers only this
+bike title and model year. Super Krono spec 12592 and Raleigh spec 17882
+remain open. Stored wording and source 264 were preserved.
+
+The guarded transaction updated one spec and changed zero persistent rows
+on replay. Live readback and the generator comparison across 118 catalogues
+and 24,825 specs found the approved mapping and the same 15 pre-existing
+differences. The integrity report found zero structural errors and the same
+review findings. All 14 test suites passed.
+
+To restore the previous state, clear the link on 12643, restore its
+`updated_at` to `2026-10-24 15:10:48` UTC and remove the scoped override.
+
 ### 1988 Master Mountainbike AL 11 SIS component link review — 2026-11-29
 
 Bike **742**, source **264**. Live readback found one linked spec out of 13.

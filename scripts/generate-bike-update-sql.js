@@ -1236,6 +1236,10 @@ const COMPONENT_OVERRIDES = {
     // 1989 Raleigh (UK Lightweights catalogue, issue Jan 89): Santé 5000, 600 Ultegra 6400, 105 = 1050 / 1051 (7-speed) parts, Sport LX A452, Exage Action A350,
     // Deore XT II M732, Deore II MT62, Mountain LX M452, Exage Trail M350, Deore MT60.
     'shimano santé sis indexed': [{ from: 1989, to: 1989, id: 4535 }], // 1989 Record Ace Moderne: RD-5001 (RD-5000 ends 1988; 1988 left unlinked, both rows cover it)
+    'shimano santé': [
+      { bike: 'Masterpiù Santé', from: 1988, to: 1988, id: 4535 }, // Shimano's 1988 Santé group uses RD-5001. Colnago does not give a part code.
+      { id: undefined },
+    ],
     'shimano 105 sis indexed colour': [{ from: 1989, to: 1989, id: 4450 }], // Delta (7-speed): RD-1051
     'shimano ultegra sis': [{ from: 1988, to: 1991, id: 4466 }], // Road Ace Select: RD-6400
     'shimano a452 sis indexed': 4536, // Elix: RD-A452, Sport LX
