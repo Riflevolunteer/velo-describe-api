@@ -1097,7 +1097,11 @@ const COMPONENT_OVERRIDES = {
     'suntour xcd 6000': [{ from: 1989, to: 1989, id: 2661 }], // FD-XD00-GX (matcher took the "(1990)" row)
   },
   'Rear Derailleurs': {
-    'campagnolo': [{ bike: 'San Remo Model 76', from: 1973, to: 1973, id: 4125 }, { id: undefined }],
+    'campagnolo': [
+      { bike: 'San Remo Model 76', from: 1973, to: 1973, id: 4125 },
+      { bike: 'San Remo Equipe Model 76', from: 1978, to: 1978, id: 4125 },
+      { id: undefined },
+    ], // Falcon Model 76 Record equipment and period 1020/A.
     // Falcon reused the 1970 E.C.74 photograph, which identifies its five-speed Valentino.
     'campagnolo valentino rear (as illustrated)': [{ bike: 'Model E.C.74', from: 1973, to: 1973, id: 4162 }, { id: undefined }],
     'campagnolo stratos': [{ bike: 'Proxima', from: 1994, to: 1994, id: 7070 }], // RD-01ST in the 1994 parts book.
@@ -2030,6 +2034,18 @@ const COMPONENT_OVERRIDES = {
     'fichtel & sachs torpedo duomatic': [{ from: 1964, to: 1973, id: 2700 }], // Torpedo Duomatic Model 102 & 101 (DA / RA 40 E)
   },
   Brakes: {
+    // 1978 Falcon: Black Diamond fitment is corroborated by dated calipers.
+    // The Olympic shares the hooded quick-release description and is provisional.
+    'alloy centre pull with dual safety levers': [
+      { bike: 'Black Diamond Model 70', from: 1978, to: 1978, id: 7929 },
+      { bike: 'Black Diamond Model 71', from: 1978, to: 1978, id: 7929 },
+      { id: undefined },
+    ],
+    'centre pull with q r lever and rubber hoods': [
+      { bike: 'Olympic Model 78', from: 1978, to: 1978, id: 7929 },
+      { bike: 'Olympic Model 79', from: 1978, to: 1978, id: 7929 },
+      { id: undefined },
+    ],
     // 1970 Falcon Model 76 photo and period 999 quick-release listing identify the brake family.
     'weinmann q r': [{ bike: 'San Remo Model 76', from: 1970, to: 1970, id: 7929 }, { id: undefined }],
     'universal': [{ bike: 'Raid', from: 1986, to: 1986, id: 1065 }, { id: undefined }], // Colnago Raid: AER front caliper by photo.
@@ -2980,7 +2996,10 @@ const COMPONENT_OVERRIDES = {
     'suntour xc ltd 46 36 24t powerring': 1997, // CW-XL00
     'suntour xc pro 46 36 24t powerring': 1998, // CW-XP01
     'ofmega quattro 52 42t 170 mm': 1705, // Ofmega Vantage, Bianchi Quattro version
-    'campagnolo': null, // brand alone does not identify a crank model
+    'campagnolo': [
+      { bike: 'San Remo Equipe Model 76', from: 1978, to: 1978, id: 1496 },
+      { id: null },
+    ], // The matching c. 1979 Falcon Model 76 identifies Record.
     'steel cottered': null, // 1978 Falcon Black Arrow 74: generic; matcher hit the Raleigh-made Triumph crank (2007)
     // 1986 Miyata (US catalogue): New Dura-Ace = 7400, New 600 EX = 6207, Deore XT = M700, Z-series / Light Action L-52x, New Cyclone = 1985 RD-6000 / FD-3300.
     'shimano new dura ace 53x42 teeth sealed': [{ from: 1986, to: 1986, id: 1819 }], // FC-7400
@@ -4797,6 +4816,7 @@ const COMPONENT_OVERRIDES = {
       { bike: 'San Remo Model 76', from: 1973, to: 1974, id: 3708 },
       { bike: 'Eddy Merckx Competition Model 100', from: 1973, to: 1973, id: 3708 },
       { bike: 'Eddy Merckx Super Competition Model 102', from: 1973, to: 1973, id: 3708 },
+      { bike: 'San Remo Equipe Model 76', from: 1978, to: 1978, id: 3708 }, // Provisional standard road cage.
       { id: null },
     ], // Campagnolo No. 17 lists 1037 as the standard Record road fitment.
     'campagnolo track pattern': 3711, // 1038 Record Pista (silver finish, 1971-85)
@@ -5009,6 +5029,10 @@ const COMPONENT_OVERRIDES = {
     'campagnolo nuovo record': [{ to: 1985, id: 5749 }], // Campagnolo 1044, Record
     'campagnolo gran sport': 5734, // Campagnolo 3800, Gran Sport
     'campagnolo': null, // brand alone does not identify a seatpost model
+    'campagnolo seat pillar': [
+      { bike: 'San Remo Equipe Model 76', from: 1978, to: 1978, id: 5749 },
+      { id: undefined },
+    ], // Provisional standard 1044 for the Record road build.
     'campagnolo seat post': [{ bike: 'Le Champion', from: 1977, to: 1977, id: null }, { bike: 'Team Champion', from: 1977, to: 1977, id: null }, { to: 1985, id: 5749 }], // c.1977 does not distinguish Record / Super Record; retain earlier catalogue decisions.
     'campagnolo alloy': [{ to: 1985, id: 5749 }], // 1974 Raleigh: Campagnolo 1044, Record
     'campagnolo super nuovo record': [{ from: 1974, to: 1980, id: 5759 }], // 1974 Raleigh Team Professional: Campagnolo 4051, Super Record

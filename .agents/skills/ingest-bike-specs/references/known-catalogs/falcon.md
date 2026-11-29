@@ -58,7 +58,7 @@ After user approval, linked previously NULL spec 16365 `SR MTB-204` to component
 - Regression: no other CSV carries the new keys except 1984 Peugeot (unchanged).
 
 
-## 1978 Falcon — `1978_falcon_spec.csv` (12 bikes, 135 specs, 4 linked; data_source 351, GB)
+## 1978 Falcon — `1978_falcon_spec.csv` (data_source 351, GB)
 
 - Source: falconrestorebike.wordpress.com/catalogues/1978-falcon-catalogue/,
   `1978-1.jpg` .. `1978-4.jpg` (4 pp, A3 folded to A4, photographed ~1870 px,
@@ -83,11 +83,101 @@ After user approval, linked previously NULL spec 16365 `SR MTB-204` to component
   Null: Cranksets 'steel cottered' (hit Raleigh-made Triumph 2007), Rims
   'endrick' (hit Van Schothorst Endrick 9339; Endrick is a section, not a
   maker). Existing key: Campagnolo pedals 3708.
-- Left unlinked: bare Campagnolo brakes (1978 has pre- and post-CPSC 2040 and
-  Super Record 4061 in range) and derailleurs (Nuovo or Super Record); S.R.
-  bar / stem, Mavic / Mavic Sprint rims (no rows); generic alloy centre / side
-  pulls, unnamed hubs, cotterless cranks.
+- Initially left unlinked: bare Campagnolo brakes and derailleurs, S.R.
+  bar and stem, Mavic rims, alloy centre- and side-pulls, unnamed hubs and
+  cotterless cranks. See the [applied fitment review](#1978-component-link-review--applied).
 - Regression: all 78 other CSVs unchanged.
+
+### 1978 component link review — applied
+
+Reviewed all four pages of the undated range leaflet archived as 1978, plus
+every spec on the 12 loaded road bikes (source 351, bikes 1125–1136). All 135
+pre-update specs carried source 351, with no duplicate bike/label/value
+combinations. The two existing links were **19227 → 3260** (Campagnolo Record
+1035 high-flange Q/R hubs) and **19235 → 5326** (Cinelli Unicanitor Mod. 50).
+The saddle is a family identification in Falcon's text. The photo
+does not show the top well enough to confirm an unperforated Mod. 50 versus
+Mod. 55 or a covered model. The existing saddle link remains provisional.
+The three previously excluded utility/junior bikes were checked on pp. 3–4
+and supply no additional model-coded evidence.
+[Falcon range](https://falconrestorebike.wordpress.com/catalogues/1978-falcon-catalogue/)
+· [Holdsworthy 1976, p. 72](https://ebykr.com/library/holdsworth-1976-aids-catalog/).
+
+The user approved the recommended and provisional matches. Seven existing
+specs moved from NULL to the component IDs below. The Seatpost spec uses the
+existing label and source 351. The maintained CSV and the model/year-scoped
+generator mappings reproduce the live data.
+
+| Bike and spec | Linked component | Catalogue basis |
+| --- | --- | --- |
+| San Remo Equipe 76 crankset **19232** | **1496**, Campagnolo Record Strada 1049 road double | Falcon p. 4 names Campagnolo and shows a five-arm double. The c. 1979 range repeats the model, blue/red finish and 12 speeds and names Record. Campagnolo 17a pp. 4–5 gives 1049 for the Nuovo Record road group. Ring sizes and the transitional crank/axle detail remain unknown. |
+| San Remo Equipe 76 rear derailleur **19230** | **4125**, Campagnolo Nuovo Record 1020/A v3 | Campagnolo 17a pp. 4–5 gives 1020/A; the 1978 side view is consistent with the silver Nuovo Record body. Earlier Falcon brochures name Nuovo Record on 76 and c. 1979 names Record on the matching 12-speed build. The photograph does not resolve a PATENT stamp. |
+| Black Diamond 70/71 brakes **19283 / 19294** | **7929**, Weinmann Vainqueur 999 family | Falcon c. 1978 p. 1 shares one alloy centre-pull/dual-safety-lever spec across both models. The 1974 and c. 1982 Falcon books name Weinmann centre-pulls on both. A matching late-1970s Black Diamond reported by its original owner retains 610 front and 750 rear calipers dated September 1977, corroborating the family. Keep the lever model unspecified. |
+| Olympic 78/79 brakes **19264 / 19274** | **7929**, Weinmann Vainqueur 999 family, provisional | Falcon's 1974 78 explicitly names 999. The c. 1978 78/79 panel shares the hooded quick-release centre-pull brake specification. Holdsworthy p. 31 sells the 999 with those controls, and Falcon c. 1982 still names Weinmann centre-pulls on both, with different levers. The 1978 caliper stamps are unreadable. |
+| San Remo Equipe 76 pedals **19236** | **3708**, Campagnolo Record Strada 1037, provisional | Standard road pedal on Campagnolo 17a p. 5 and consistent with Falcon's earlier Model 76. The 1978 copy names Campagnolo and Christophe clips/straps; neither that nor the photo selects the standard cage over the 1037/a lightweight variant (3709). |
+| San Remo Equipe 76 Seatpost **26849** | **5749**, Campagnolo Record 1044, provisional | The seat pillar is explicitly printed on p. 4. Campagnolo 17a pp. 5 and 39–40 lists standard 1044, alternate narrow-cradle 1045 and superlight versions. The photo shows a smooth post without resolving the clamp or weight variant. Extras **19237** retains its original text. |
+
+[1978 Falcon p. 4](https://falconrestorebike.wordpress.com/wp-content/uploads/2022/02/1978-4.jpg)
+· [c. 1979 Falcon p. 4](https://ebykr.com/library/falcon-coventry-eagle-catalog-1979/)
+· [Campagnolo 17a](https://www.campyonly.com/history/catalogs/catalog_17a.pdf)
+· [1974 Falcon](https://ebykr.com/library/falcon-catalog/)
+· [c. 1982 Falcon pp. 4–5 and 8–9](https://ebykr.com/library/falcon-catalog-1982/)
+· [Black Diamond original-owner inventory](https://falconrestorebike.wordpress.com/the-bike/bike-specs-before/)
+· [Holdsworthy 1976 pp. 31–33](https://ebykr.com/library/holdsworth-1976-aids-catalog/).
+
+- **Model 76 remaining equipment.** The front Record candidates 2295
+  (four-hole) and 2299 (three-hole narrow band) both cover 1978. The
+  figure does not resolve the cage. The likely Record 2040/2040/1 brake
+  family spans DB records 573 and 572 in this catalogue year, and the photo
+  cannot resolve the caliper release style. S.R. means Sakae Ringyo here;
+  multiple contemporary bars and stems fit, and stem 6665 describes one
+  specimen. The Mavic rim lacks a model. The Cinelli crown and Christophe
+  accessories lack linkable categories. Do not infer a headset from the
+  full group listing. [Falcon p. 4](https://falconrestorebike.wordpress.com/wp-content/uploads/2022/02/1978-4.jpg)
+  · [Sakae period parts books](https://velobase.com/Pages/Resources/CatalogScans.aspx?Brand=d0c17aff-fa45-4738-8635-f608b2c7f6de).
+- **Professional 86 and Super Route 92 (pp. 2–3).** Both show side-pull brakes.
+  The earlier Model 92 used Weinmann centre-pulls. The caliper and
+  lever markings are indistinct. Short-reach Weinmann and Dia-Compe models
+  both fit the general description. Large-flange Q/R hubs, engraved bars,
+  Allen-key alloy stems, cotterless double cranks and tubulars give no maker
+  or model. On 92, “Mavic Sprint” identifies Mavic tubular rims but leaves
+  the variant open (e.g. Montlhéry Pro 5092, Légère 5091, Spéciale Sport
+  5109). On 86, retain the 700C high-pressure or Mavic sprint alternatives.
+  The c. 1979 Super Pro 286 has a separately specified Gran Sport build.
+  [Falcon p. 2](https://falconrestorebike.wordpress.com/wp-content/uploads/2022/02/1978-2.jpg)
+  · [Falcon p. 3](https://falconrestorebike.wordpress.com/wp-content/uploads/2022/02/1978-3.jpg)
+  · [Mavic c. 1979 leaflet](https://www.disraeligears.co.uk/site/mavic_-_leaflet_1979.html).
+- **Olympic 78/79 and Black Diamond 70/71 wheels and other parts.** Olympic
+  alloy rims and Q/R hubs are generic in this edition. For Black Diamond the
+  original-owner specimen's front Normandy/Rigida wheel is a lead only. Its
+  rear wheel is a replacement and its five-speed setup differs from the
+  pictured catalogue men's ten-speed. This does not support linking the
+  hubset, crank, bars, stem or tyres from that bike to the catalogue.
+- **Panther 62/63, Tempo 60/61 and Black Arrow 74.** Endrick is a rim profile.
+  The trade catalogue lists a Van Schothorst example (9339), but Falcon
+  names no maker. The 1978 photos and description give no brake models.
+  The c. 1979 brochure specifies side-pulls on the ladies' Panther and
+  Tempo, whereas the 1978 panels give shared centre-pull wording. Keep the
+  1978 wording and links NULL for all five. Generic hubs, tyres, cranks and
+  cockpit parts remain text. [Falcon p. 1](https://falconrestorebike.wordpress.com/wp-content/uploads/2022/02/1978-1.jpg)
+  · [Falcon p. 4](https://falconrestorebike.wordpress.com/wp-content/uploads/2022/02/1978-4.jpg)
+  · [Holdsworthy 1976 p. 70](https://ebykr.com/library/holdsworth-1976-aids-catalog/).
+- **Transcription correction.** Updated `Special 51 tubing` to `Special ST
+  tubing` on Models 60/61/62/63/70/71/74 (specs **19325, 19337, 19301,
+  19313, 19279, 19290, 19349**). The badge's stylized T was previously
+  entered as '1'. The c. 1982 brochure spells out the same badge. Retain
+  Reynolds 531 butted and plain-gauge as frame specifications on the Equipe
+  and Olympics respectively. Frame material, forks, lugs, gearing, fenders
+  and generic extras have no direct component mapping.
+  [Falcon p. 1](https://falconrestorebike.wordpress.com/wp-content/uploads/2022/02/1978-1.jpg)
+  · [c. 1982 Falcon p. 12](https://ebykr.com/library/falcon-catalog-1982/).
+
+Exact readback confirmed 12 bikes, 136 distinct specs and 10 links. Only
+the seven link updates, seven text corrections and Seatpost insert above
+changed. The SQL rerun affected zero rows. The generator/live comparison
+matched all Falcon specs and retained the same 15 pre-existing differences
+across 24,840 comparisons. Whole-database integrity findings stayed the
+same, with zero errors. All 14 repository test files passed.
 
 ## 1970 Falcon — `1970_falcon_spec.csv` (12 bikes, 96 specs, 26 linked; data_source 350, GB)
 
