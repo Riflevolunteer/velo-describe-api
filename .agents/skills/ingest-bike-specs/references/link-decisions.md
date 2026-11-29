@@ -6,6 +6,14 @@ Leave-unlinked calls and reviewed-but-not-linked cases for `bike_spec.component_
 
 General rule: brand-only, size/material-only, either/or and house-part specs can correctly remain unlinked. Do not infer a model from bare `Campagnolo`.
 
+## 1988 Colnago Super Sprint International — read-only review, 2026-11-29
+
+Keep the group-derived shifters, derailleurs, seatpost, brakes and levers
+unlinked on bike 741. The same photograph appears on the adjacent Super Sprint
+page, which specifies a different group. Keep the signed cockpit and San Marco
+saddle unlinked pending model-level fitment evidence. The black 3ttt AR84N is a
+stem candidate and the pictured saddle reads Concor. [Fitment review](known-catalogs/colnago.md#1988-super-sprint-international-component-link-review--2026-11-29).
+
 ## Pinarello 1985 GITA — applied catalogue review
 
 Preserve Montello's Super Record4000F-or-Record group alternative as NULL in

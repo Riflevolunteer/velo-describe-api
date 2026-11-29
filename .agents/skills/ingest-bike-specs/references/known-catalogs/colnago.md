@@ -446,6 +446,30 @@ Restore saddle 12895's `year_to` to 1986 and its original description,
 - New ranged overrides: Santé FD-5000 2533, FC-5000 1841, BR-5000 1008, SL-5000 6190; Croce d'Aune FD 2288, RD short cage 4112, crank 1489, Delta brakes 567, levers 223, pedals 3703 B620-A, seatpost 5742 C0R2; Deore XT SIS FD-M730 2499, RD-M730 4491 (matcher hit the bare undated 4496), FC-M730 1810, BL-M730 429, SL-M730 6159; Ofmega Super Competizione crank 1703; Chorus shifters 7027 A281; Regal saddle 5561. Other catalogues unchanged.
 - Left unlinked: C-Record brakes (existing null; Delta vs Cobalto in 1988), Santé RD (5000 / 5001) and levers (BL-5001 / 5002), Deore XT brakes (BR-M730 / M731), pedals (PD-M730 / M731) and seatpost (SP-M730 dated from 1989), Shimano AL 11 SIS, bare Gipiemme, Gommitalia, Concor and ITM. Ambrosio California was subsequently linked to 12686; see [rim reconciliation](../../../ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#ambrosio-california-coverage-triage--2026-11-25). Possible duplicate rows: Everest freewheels 9145 "Cromo Nova" (hit by "Everest Cromo") and 2060 "Nova" (hit by "Everest Nova Cromo").
 
+### 1988 Super Sprint International component link review — 2026-11-29
+
+Bike **741**, source **264**. The live bike has two links across 19 specs.
+The generator agreed with the live mappings across all 271 specs checked in
+`1988_colnago_spec.csv`. The International page specifies an Ofmega Super
+Competizione group and Colnago-signed bar and stem. The adjacent Super Sprint
+page gives a GPM group, a Campagnolo 980 rear derailleur, Modolo Mach-3 brakes
+and an ITM bar and stem. Both pages use the same bicycle photograph, down to
+the pedal positions, cable loops and saddle. The photograph therefore cannot
+establish which parts belong to the International build. The period material
+reviewed did not supply a separate coded build sheet. [Super Sprint, p. 25](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf#page=25)
+· [Super Sprint International, p. 26](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf#page=26).
+
+| Spec | Review |
+| --- | --- |
+| Crankset **12802**, pedals **12806** | Retain **1703 Ofmega Super Competizione (road, 2nd version)** and **3884 Ofmega Super Competizione**. The 1988 Italian parts guide documents both component names in its respective categories. The links represent the printed group and period parts evidence. The shared photograph cannot verify the pictured crank revision or pedal model. [Cranksets, scan 21](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1988_february_-_i_componenti_da_corsa_scan_21_main_image.jpg) · [Pedals, scan 31](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1988_february_-_i_componenti_da_corsa_scan_31_main_image.jpg). |
+| Shifters **12799**, front derailleur **12800**, rear derailleur **12801**, seatpost **12803**, brakes **12804**, brake levers **12805** | Leave open. These entries come from expanding the printed group name. The period guide names Ofmega Premier, Master, Linea, Vantage and Alpine shifting parts separately and supplies no Super Competizione cross-reference. The Campagnolo 980 **4087** and Modolo Mach-3 **878** are named for bike **740** on p. 25. The 1986–87 International pages name Premier, so that earlier fitment cannot establish these parts for 1988. [Rear derailleurs, scan 05](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1988_february_-_i_componenti_da_corsa_scan_05_main_image.jpg) · [Shifters, scan 24](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1988_february_-_i_componenti_da_corsa_scan_24_main_image.jpg). |
+| Handlebar **12807**, stem **12808** | The black 3ttt AR84N **8296** is the leading stem candidate. The shared photo shows a black Colnago-script quill with a profile similar to the black 3ttt Mod. 84 specified elsewhere by Colnago. The adjacent ITM specification and lack of a readable maker mark leave the stem open pending a stamped original or a coded build sheet. The Colnago signature alone supplies no bar model. [1986 Colnago Mod. 84 specification](https://2velo.com/wp-content/uploads/2016/03/colnago-19860003.jpg) · [Period AR84 guide, scan 02](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1985_november_-_i_componenti_da_corsa_scan_02_main_image.jpg). |
+| Saddle **12814** | The print says San Marco and the blue saddle in the photo reads Concor. This supports a photo annotation at family level. The photo cannot distinguish a Concor variant or verify it as International fitment. |
+| Chain **12809**, freewheel **12810**, rims **12811**, spokes **12812**, tyres **12813** | The catalogue gives Fossati, Everest, Ambrosio, Formula Inox and Gommitalia tubulars. These identify makers or construction without the model detail needed for a link. The longer Everest names from earlier Colnago catalogues do not identify these components. |
+| Frame **12797**, fork **12798**, extras **12815** | Retain the catalogue text. The catalogue provides no separate headset, hub or bottom-bracket specification for the International. |
+
+No component rows, spec values or links were edited in this review.
+
 ### 1988 Masterpiù Santé component link review — 2026-11-29
 
 Bike **732**, source **264**. Live readback found seven links across 17 specs.
