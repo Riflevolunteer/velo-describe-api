@@ -655,6 +655,8 @@ const COMPONENT_OVERRIDES = {
   'Front Derailleurs': {
     // The 1973 dealer advert and Falcon's companion range name Model 76's Nuovo Record build.
     'campagnolo': [{ bike: 'San Remo Model 76', from: 1973, to: 1973, id: 2297 }, { id: undefined }],
+    // Campagnolo's November 1971 supplement pairs the Valentino 2050 front with the Velox 2250 rear.
+    'campagnolo velox': [{ bike: 'Model 84', from: 1974, to: 1974, id: 2316 }, { id: undefined }],
     'shimano stx se': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 12308 }, { id: undefined }], // Shimano's 1994 Special Edition group lists FD-MC31-CH.
     'suntour gpx': [{ bike: 'Brava', from: 1989, to: 1989, id: 2634 }], // GP00 mount family; exact mount unspecified in the catalogue.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
@@ -2567,7 +2569,7 @@ const COMPONENT_OVERRIDES = {
     // 315/101 is unavailable. User-approved inference, as the early C-Record mappings.
     'campagnolo record corsa': [{ from: 1986, to: 1986, bike: '860 Record Corsa', id: 583 }],
     'campagnolo': [
-      { bike: 'San Remo Model 76', from: 1973, to: 1973, id: 573 },
+      { bike: 'San Remo Model 76', from: 1973, to: 1974, id: 573 },
       { bike: 'Eddy Merckx Super Competition Model 102', from: 1973, to: 1973, id: 573 },
       { id: null },
     ], // Falcon's Campagnolo-equipped road builds use the period Record caliper family.
@@ -3059,8 +3061,8 @@ const COMPONENT_OVERRIDES = {
     // row 9528 added later would otherwise catch it by substring (drift check 2026-10-28).
     cotterless: [{ bike: 'San Remo Model 76', from: 1973, to: 1973, id: 1496 }, { id: null }], // Model 76 Nuovo Record build and companion photo.
     'cotterless single type': [
-      { bike: 'San Remo Model 96', from: 1973, to: 1973, id: 1505 },
-      { bike: 'San Remo Model 98', from: 1973, to: 1973, id: 1505 },
+      { bike: 'San Remo Model 96', from: 1973, to: 1974, id: 1505 },
+      { bike: 'San Remo Model 98', from: 1973, to: 1974, id: 1505 },
       { id: undefined },
     ], // The Model 98 photo matches Record Pista 1051 and the 96 shares its equipment.
     'shimano 600 ex alloy 42 x 52t': 1798, // 1985 Peugeot PX 10 SH: FC-6207, 600EX
@@ -4792,7 +4794,7 @@ const COMPONENT_OVERRIDES = {
     // 1986 Cinelli groupset fan-out.
     'campagnolo record corsa': 3693, // 305/501, C-Record
     'campagnolo': [
-      { bike: 'San Remo Model 76', from: 1973, to: 1973, id: 3708 },
+      { bike: 'San Remo Model 76', from: 1973, to: 1974, id: 3708 },
       { bike: 'Eddy Merckx Competition Model 100', from: 1973, to: 1973, id: 3708 },
       { bike: 'Eddy Merckx Super Competition Model 102', from: 1973, to: 1973, id: 3708 },
       { id: null },

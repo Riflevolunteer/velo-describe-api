@@ -148,7 +148,7 @@ Linked four existing specs on San Remo Equipe Model 76 (bike 1113) after user ap
 
 Live readback verified seven formerly NULL links and one new linked spec, with all original spec wording preserved. The change-set rerun and all 283 statements in the regenerated catalogue made zero further changes. Across 118 loaded catalogues, the comparison of 24,837 specs reproduced the same 15 pre-existing differences outside this catalogue. The live integrity report found zero errors and no findings for the affected rows. All 14 test files passed.
 
-## 1974 Falcon — `1974_falcon_spec.csv` (18 bikes, 203 specs, 25 linked; loaded as 1975 until 2026-10-08)
+## 1974 Falcon — `1974_falcon_spec.csv` (13 live bikes, 158 specs, 31 linked, source 38)
 
 - Source: Falcon Cycles (Barton-upon-Humber) "range of lightweight
   cycles" brochure, 16 catalogue pages plus a 4-page typed Model 76 press
@@ -176,20 +176,33 @@ Live readback verified seven formerly NULL links and one new linked spec, with a
 - Generic values suppressed with null overrides: Rims "Sprint" /
   "Lightweight sprint" (matcher hit Fiamme Sprint), Saddles "Mattress"
   (hit a Brooks mattress row).
-- Picks: Brakes bare "Campagnolo" -> 573 2040 pre-CPSC (ranged to
-  1977); Pedals "Campagnolo" -> 3708 1037 (to 1985), "track pattern" ->
-  3711 1038; Hubs "quick release" -> 3260 1035 (to 1985), "single sided
-  track" -> 3270 1036; Cranksets "Sport" / "Sport cotterless" -> 1476
-  3320, "cotterless" -> 1496 1049 NR (to 1977); Velox rear -> 4167 2250;
-  Renolds -> 1393 Renold. NR front/rear and Cinelli 64 via existing
-  ranges; Brooks Professional via existing override.
-- Left unlinked: bare "Campagnolo 10-speed" derailleurs on 94/78/80
-  (Valentino or Nuovo Gran Sport, undeterminable); all Weinmann brakes
-  (Vainqueur 999 variants, per the 1973 Raleigh decision; Tourist and
-  centre-pull unnamed); Velox front (no row); Bluemels (no row); Cinelli
-  bare bars/stem; generic Maes, quill, steel parts; Clement tubular.
-- Regression: all other catalogs unchanged.
+- Existing links include Campagnolo Record track pedals **3711** (1038),
+  road hubs **3260** (1035), track hubs **3270** (1036), Sport crankset
+  **1476** (3320), Record crankset **1496** (1049), Velox rear **4167**
+  (2250), Nuovo Record derailleurs, Cinelli 64 bars and Brooks Professional.
+  See the review below for the updated Record and Velox links, Weinmann
+  999 family assignments and the chain, gearing and generic values left open.
 
+
+### 1974 catalogue component link review — 2026-11-29
+
+Source **38** is the sole live Falcon source for 1974. Reviewed all **158** specs on its **13** bikes, including the **26** links present before this review. The 18 CSV rows include the excluded junior Model 58 and utility Models 82/83/88/89. The red/blue range brochure prints no year and keeps the existing attribution. Both archived Model 76 press-sheet pages discuss manufacture, distribution and the team without identifying individual components. [Falcon range brochure](https://ebykr.com/library/falcon-catalog/) · [Falcon Model 76 press sheet archive, album 27335](https://web.archive.org/web/20130426172007/http://www.velo-pages.com/main.php?g2_itemId=27335).
+
+Added five approved links to existing specs.
+
+| Bike | Spec | Component | Basis |
+| --- | --- | --- | --- |
+| Model 84 | **2465** Front Derailleur, `Campagnolo Velox` | **2316** Campagnolo Valentino 2050 | Falcon names the ten-speed Velox system. Campagnolo's November 1971 supplement p. 3 explicitly pairs its **2050** front changer with Velox rear **2250**, already linked as **4167** on spec **2466**. Preserve Falcon's group wording. [Falcon p. 10](https://ebykr.com/wp-content/uploads/2026/11/ebykr-falcon-catalog-p10-scaled.webp) · [Campagnolo supplement, p. 3](https://ebykr.com/wp-content/uploads/2026/10/ebykr-campagnolo-catalogue-16-supplement-p03-scaled.webp). |
+| San Remo 76 | **2347** Brakes, `Campagnolo` | **573** Record 2040/2040-1 pre-CPSC family | The named Nuovo Record build and reused 1973 Model 76 photograph support the same Record brake-family match. Campagnolo No. 17 pp. 42–43 documents both reaches. The photo gives no separate lever marking or measurable reach. [Falcon p. 2](https://ebykr.com/wp-content/uploads/2026/11/ebykr-falcon-catalog-p02-scaled.webp) · [Campagnolo No. 17, pp. 42–43](https://velobase.com/CatalogScans/Campagnolo/Campy1974_catalog17.pdf#page=49). |
+| San Remo 76 | **2356** Pedals, `Campagnolo` | **3708** Record Strada 1037 | Standard road-group inference. Campagnolo No. 17 pp. 31 and 37 names the standard model and the alternative **1037/A** Superlight. Holdsworth April 1974 lists the standard road pedal and black alloy pedal separately. The Falcon photo leaves the cage finish open. [Falcon p. 2](https://ebykr.com/wp-content/uploads/2026/11/ebykr-falcon-catalog-p02-scaled.webp) · [Campagnolo pedal plate](https://velobase.com/CatalogScans/Campagnolo/Campy1974_catalog17.pdf#page=44) · [Holdsworth April 1974, p. 8](https://ebykr.com/library/holdsworth-1974-mail-order-price-list/). |
+| San Remo 98 and 96 | **2368**, **2383** Crankset, `Cotterless single type` | **1505** Record Pista 1051 | Photo-based fitment as in 1973. The same Model 98 photograph has a fluted crank, five-arm spider and single slotted ring matching No. 17's 1051 and 760 plate. The 1036 hubs and 1038 pedals support the identification, and the catalogue copies the Model 98 build for the enamelled 96. The crank stamp is illegible. [Falcon p. 3](https://ebykr.com/wp-content/uploads/2026/11/ebykr-falcon-catalog-p03-scaled.webp) · [Campagnolo No. 17, track chainset](https://velobase.com/CatalogScans/Campagnolo/Campy1974_catalog17.pdf#page=55). |
+
+- **Fork correction.** Corrected San Remo 76 spec **2342** in the CSV and live database from `Oval, 1.25 in rake, forged fork crown` to `Oval, 1 7/8 in rake, forged fork crown` to match p. 2. The two track models print **1 1/4 in**. The red Model 94 panel's small fraction is too soft to justify changing spec **2389**. [Falcon p. 2](https://ebykr.com/wp-content/uploads/2026/11/ebykr-falcon-catalog-p02-scaled.webp) · [p. 3](https://ebykr.com/wp-content/uploads/2026/11/ebykr-falcon-catalog-p03-scaled.webp) · [p. 4](https://ebykr.com/wp-content/uploads/2026/11/ebykr-falcon-catalog-p04-scaled.webp).
+- **Retain existing links.** Models 92 and 78 name the 999 and corroborate the existing Weinmann family assignments under **7929** on Models 94, 70/71, 80, 84 and E.C.72. On Model 94, the written specification explicitly names Campagnolo Sport (**2397 → 1476**), as does the Model 80 panel (**2455 → 1476**). The reused Model 94 photo shows a five-arm crank and conflicts with the written three-arm Sport family. The link represents the written 1974 specification. The earlier edition's unnamed Model 94 crank stays open. [Falcon range, pp. 4–10 and 14](https://ebykr.com/library/falcon-catalog/) · [Campagnolo Catalogue 17a, Gran Sport](https://ebykr.com/library/campagnolo-catalog-17a/).
+- **Other gearing.** `Campagnolo 10-speed` on Models 94, 78 and 80 leaves both changers open. Campagnolo's 2240 Gran Sport lists 2050 and 3500 and allows 1052/1 in 17a. Its presence in the maker book and Falcon's named Sport crank on 94/80 are insufficient to choose the whole group. The Model 84 group's standard twin control is **1014/1a** (**6997**, shared with the single-lever entry), but Falcon gives no shifter code and the photographed control is indistinct. The changed 1974 Olympic has a different illustrated build and lacks the 1973 No. 144 lever specification. [Campagnolo Catalogue 17a](https://ebykr.com/library/campagnolo-catalog-17a/) · [Velox supplement](https://ebykr.com/wp-content/uploads/2026/10/ebykr-campagnolo-catalogue-16-supplement-p03-scaled.webp) · [Falcon range](https://ebykr.com/library/falcon-catalog/).
+- **Other unlinked specs.** Holdsworth's 1974 list shows multiple high-flange quick-release hubs and racing pedals. Flange, drilling and alloy/steel descriptors do not identify those Falcon fitments. Generic Maes bars, alloy stems, Endrick and Sprint rims, 40/52 steel cranks, brown-wall tyres, the E.C.72's hooded levers and Models 68/69's alloy side-pulls stay open. The range's Clément page lists several models without bike assignments. Model 80's Brooks leather saddle could fit several Brooks models. Renolds chain specs **2352** and **2398** stay text: the period trade listing gives 3/32 in without a model and former database catch-all **1393** was retired. The remaining Elite record does not establish a fitment. The c. 1970 Model 76 numbered parts list is edition-specific. [Falcon range, including p. 15](https://ebykr.com/library/falcon-catalog/) · [Holdsworth April 1974, pp. 4 and 8–9](https://ebykr.com/library/holdsworth-1974-mail-order-price-list/) · [1970 Falcon parts catalogue](https://falconrestorebike.wordpress.com/wp-content/uploads/2023/07/1970-falcon-parts-catalogue.pdf).
+
+Live readback verified five new links and the fork correction in place. Both the five-statement update and the 412-statement normal load reran with zero changes. The comparison of 24,839 specs across 118 loaded catalogues reproduced the same 15 pre-existing differences. The live quality report found zero errors and no findings on the six affected specs. All 14 test files passed.
 
 ## 1973 Falcon — `1973_falcon_spec.csv` (12 live bikes, 116 specs, 26 linked, source 139)
 

@@ -33,6 +33,11 @@ The first review cleared Gold Delta **579** from spec **19752**. The
 catalogue-wide review identified the side-pull on the covers and linked
 Cobalto Gold **12899** provisionally after approval. [First fitment review](known-catalogs/colnago.md#1991-c35-collection-c-record-gold-component-link-review--2026-11-29) · [Catalogue-wide fitment evidence](known-catalogs/colnago.md#1991-catalogue-wide-component-link-review--2026-11-29).
 
+## 1974 Falcon catalogue — applied review, 2026-11-29
+
+- The `Campagnolo 10-speed` changers on Models 94, 78 and 80 stay unlinked. The named Sport crank on Models 94 and 80 leaves several period changer combinations open. Model 84's photographed control is too indistinct to assign the catalogue-standard 1014/1a shifter.
+- Renolds chain specs **2352** and **2398** stay unlinked. The trade listing gives a 3/32 in width, and the surviving Renold Elite row does not establish fitment. The range leaves the generic and uncoded equipment open as documented in the review. [Falcon catalogue review](known-catalogs/falcon.md#1974-catalogue-component-link-review--2026-11-29).
+
 ## 1988 Colnago Super Sprint International — read-only review, 2026-11-29
 
 Keep the group-derived shifters, derailleurs, seatpost, brakes and levers
