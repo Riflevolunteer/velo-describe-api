@@ -32,7 +32,7 @@ test('unlinked shifter gives nothing', () => {
   assert.strictEqual(integratedBrakeLeverLink('shimano 105 sti', 'shimano 105 sti', null, SBL), null)
 })
 
-test('Genius Strada and Proxima store their Ergopower controls under one combined label each', () => {
+test('1994 Cinelli Genius Strada, Proxima and Supercorsa each store one Ergopower spec', () => {
   const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'genius-strada-'))
   try {
     const csv = path.join(directory, '1994_cinelli_spec.csv')
@@ -40,6 +40,7 @@ test('Genius Strada and Proxima store their Ergopower controls under one combine
       'Model,Shifters,Brake Levers,Brakes',
       'Genius Strada,Campagnolo Record Ergopower,Campagnolo Record,Campagnolo Record',
       'Proxima,Campagnolo Stratos Ergopower,Campagnolo Stratos,Campagnolo Stratos',
+      'Supercorsa,Campagnolo Chorus Ergopower,Campagnolo Chorus,Campagnolo Chorus',
       'Another Model,Campagnolo Record Ergopower,Campagnolo Record,Campagnolo Record',
     ].join('\n'))
 
@@ -53,6 +54,11 @@ test('Genius Strada and Proxima store their Ergopower controls under one combine
     assert.deepStrictEqual(proximaSpecs.map(spec => [spec.label, spec.rawLabel, spec.matched?.component_id]), [
       ['Shifting Brake Levers', 'Shifters', 7072],
       ['Brakes', 'Brakes', 581],
+    ])
+    const supercorsaSpecs = plan.specs.filter(spec => spec.bikeTitle === 'Supercorsa')
+    assert.deepStrictEqual(supercorsaSpecs.map(spec => [spec.label, spec.rawLabel, spec.matched?.component_id]), [
+      ['Shifting Brake Levers', 'Shifters', 12889],
+      ['Brakes', 'Brakes', 7077],
     ])
     assert.deepStrictEqual(plan.specs.filter(spec => spec.bikeTitle === 'Another Model').map(spec => spec.label), [
       'Shifters', 'Brake Levers', 'Brakes',

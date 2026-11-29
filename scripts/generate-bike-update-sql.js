@@ -556,6 +556,7 @@ const SHARED_LABEL_POSITIONS = new Map([
 const CINELLI_1994_ERGOPOWER_GROUPS = new Map([
   ['Genius Strada', 'campagnolo record'],
   ['Proxima', 'campagnolo stratos'],
+  ['Supercorsa', 'campagnolo chorus'],
 ]);
 
 // CSV columns that are about the source document, not the bike — dropped
@@ -1412,7 +1413,12 @@ const COMPONENT_OVERRIDES = {
     'suntour x 1': [{ from: 1990, to: 1992, id: 4776 }], // RD-X101-GXB; matcher took the 1989 X-1 Chroma
     'suntour radius': [{ from: 1990, to: 1992, id: 4753 }], // RD-RA00-SSB
     // 1988 Bianchi US catalogue (saarf.london, dated 1986 there; Chorus / 600 Ultegra / Victory S3 date it 1988).
-    'campagnolo chorus': [{ from: 1994, to: 1994, id: 7055 }, { to: 1991, id: 4108 }, { from: 1992, to: 1992, id: 4109 }], // Chorus (short cage), 1988-91 / RD-01CH (1992 Bianchi JP)
+    'campagnolo chorus': [
+      { bike: 'Supercorsa', from: 1994, to: 1994, id: 12890 }, // RD-21CH in the 1994 parts book.
+      { from: 1994, to: 1994, id: 7055 },
+      { to: 1991, id: 4108 }, // Chorus (short cage), 1988-91.
+      { from: 1992, to: 1992, id: 4109 }, // RD-01CH (1992 Bianchi JP).
+    ],
     'shimano 600 ultegra': 4466, // Shimano RD-6400, 600 Ultegra
     // 1982 Bianchi US racing brochure (saarf.london).
     'shimano 600 gs': 7110, // Shimano DC-210 / RD-6101, 600 GS (1975-82)
@@ -2905,7 +2911,11 @@ const COMPONENT_OVERRIDES = {
     'gipiemme special': [{ from: 1982, to: 1983, id: 1595 }], // 1982 Battaglin Giro d'Italia: Special 600100 (Strada)
     'gipiemme triple': [{ from: 1982, to: 1983, id: 1598 }], // 1982 Bianchi Nuovo Touring: Special 600100/3 triple (judgement call: the only Gipiemme triple on sale in 1982-83)
     'gipiemme corsa 42 52 bianchi complete': [{ from: 1981, to: 1981, id: 1595 }], // 1981 Bianchi Rekord 748: 600100 comes with 42/52 rings (weakest of the three; "Corsa" is not a Gipiemme name)
-    'campagnolo chorus': [{ to: 1991, id: 1487 }, { from: 1992, to: 1996, id: 1488 }], // Chorus (1988-91) / FC-01CH;/ 1992 Bianchi (JP): 1992-range row
+    'campagnolo chorus': [
+      { bike: 'Supercorsa', from: 1994, to: 1994, id: 12891 }, // FC-11CH in the 1994 parts book.
+      { to: 1991, id: 1487 }, // Chorus (1988-91).
+      { from: 1992, to: 1996, id: 1488 }, // FC-01CH, including 1992 Bianchi (JP).
+    ],
     'shimano 600 ultegra 8 speed': 1790, // 1992 Bianchi Virata: FC-6400 (1988-99)
     'shimano 105sc': [{ from: 1990, to: 1992, id: 1782 }, { from: 1993, id: 1783 }], // FC-1055-SG to 1992, FC-1056 from 1993
     'shimano rx100': [{ from: 1989, to: 1993, id: 1838 }], // FC-A550-SG / -BP; FC-A551 (8751) only from 1994
@@ -3268,6 +3278,7 @@ const COMPONENT_OVERRIDES = {
       { bike: 'Proxima', from: 1994, to: 1994, id: 12886 },
       { bike: 'Unica', from: 1994, to: 1994, id: 12886 },
     ],
+    'san marco rolls': [{ bike: 'Supercorsa', from: 1994, to: 1994, id: 5563 }],
     'san marco rolls tit': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 12884 }],
     'selle italia aero ii': [{ bike: 'Professional', from: 1983, to: 1983, id: 12753 }, { bike: 'Speciale-II', from: 1985, to: 1985, id: 12753 }, { bike: 'Rekord 26', from: 1985, to: 1985, id: 12753 }], // Bianchi catalogues explicitly name Aero II.
     // c.1979 Pinarello Prestige / Super Record: no maker printed; not Iscaselle.
@@ -3743,6 +3754,7 @@ const COMPONENT_OVERRIDES = {
     'cinelli 1 r': [{ from: 1973, to: 1979, id: 6492 }, { from: 1980, to: 1985, id: 6491 }], // 1973 Cinelli catalogue attests the early 1/Record
     // c. 1994 Cinelli model table: Proxima PIANTONE is 1/E, the existing 1E stem.
     'cinelli 1 e': [{ bike: 'Proxima', from: 1994, to: 1994, id: 6490 }],
+    'cinelli oyster': [{ bike: 'Supercorsa', from: 1994, to: 1994, id: 6499 }],
     // 1990 Bianchi US catalogue (retrobike archive 1676).
     'ritchey force': [{ from: 1988, to: 1992, id: 8400 }], // Force Directional (Mountain)
     'ritchey force comp': [{ bike: 'Grizzly', from: 1991, to: 1991, id: 8399 }], // 1991 Bianchi Grizzly (MTB): Force Comp (Mountain); bike-keyed so a road bike's bare "Force Comp" doesn't take the Mountain row (8401 is Road)
@@ -4116,7 +4128,10 @@ const COMPONENT_OVERRIDES = {
   'Shifting Brake Levers': {
     // c. 1994 Cinelli: named table components; null blocks ambiguous or wrong-era matches.
     'campagnolo record ergopower': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 6346 }, { from: 1994, to: 1994, id: null }],
-    'campagnolo chorus ergopower': [{ from: 1994, to: 1994, id: 6345 }],
+    'campagnolo chorus ergopower': [
+      { bike: 'Supercorsa', from: 1994, to: 1994, id: 12889 }, // EC-02CH in the 1994 parts book.
+      { from: 1994, to: 1994, id: 6345 },
+    ],
     'campagnolo veloce ergopower': [{ from: 1994, to: 1994, id: 6349 }],
     'campagnolo stratos ergopower': [{ bike: 'Proxima', from: 1994, to: 1994, id: 7072 }], // EC-02ST.
     'shimano stx se': [{ from: 1994, to: 1994, id: 6369 }],
@@ -5084,7 +5099,8 @@ const COMPONENT_OVERRIDES = {
   },
   Cassettes: {
     'campagnolo 13 23 8 speed': [
-      { bike: 'Genius Strada', from: 1994, to: 1994, id: 1186 }, // Record Exa-Drive family.
+      { bike: 'Genius Strada', from: 1994, to: 1994, id: 1186 }, // CS-18RE, Record / Chorus / Athena Exa-Drive.
+      { bike: 'Supercorsa', from: 1994, to: 1994, id: 1186 },
       { bike: 'Proxima', from: 1994, to: 1994, id: 12885 }, // CS-8VL, Veloce / Stratos, 13–23T.
       { bike: 'Unica', from: 1994, to: 1994, id: 12885 }, // Veloce uses the same CS-8VL combination.
     ],
@@ -5567,7 +5583,10 @@ const COMPONENT_OVERRIDES = {
     // 1982 Battaglin: Cronometro CS (1980-88; Pista CS starts 1983) and Corsa CX Servizio Corse (1980-83).
     'vittoria cs satinato': [{ from: 1980, to: 1988, id: 6885 }],
     'vittoria cx': [{ from: 1980, to: 1983, id: 6880 }],
-    'vittoria cx tubular': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 6880 }],
+    'vittoria cx tubular': [
+      { bike: 'Genius Strada', from: 1994, to: 1994, id: 6880 },
+      { bike: 'Supercorsa', from: 1994, to: 1994, id: 6880 },
+    ],
     'clement strada 66 lightweight cotton tubular': 6775, // 1974 Raleigh International: Clement Strada 66 (red label)
     'clement criterium silk tubular': 6748, // Clement Criterium Seta (seta = silk)
     // 1975 Motobecane "Wheel Rims & Tires" cells, split by splitCellValue
