@@ -351,6 +351,52 @@ To restore the prior state, relink 5590 and 5608 to 4890, set their `updated_at`
   "Shimano AL 11" (Super Mountain Bike 1986-87, Master Mountainbike AL 11 SIS 1988) has no DB rows.
 - Colour pages (standard, MODA grid, bicolour codes 01-25) not transcribed.
 
+### 1987 Classic International component link review — 2026-11-29
+
+Bike **762**, source **285**. Live readback found six links across 16 specs,
+and the generator agreed with all 240 stored mappings for the 1987 catalogue.
+The complete-bike page specifies Columbus SL Cromor, Colnago-signed Ofmega
+Premier and Universal AER, engraved black 3ttt Mod. 84 cockpit, Everest Special
+Cromo chain and freewheel, black Ambrosio Metamorphosis Servizio Corse rims,
+Formula Inox spokes, Colnago Gommitalia tubulars, and a Concor saddle. The
+complete bike is offered in MODA red or blue. [Colnago catalogue, scan 11](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgkKUPBKv4DI2RD1tXwn7rkJ1Gs7CI0BgaziIFwbMVQ_79MygrvFLPAHEOkgTMHPgE7qGfbad5fDrfB9MGHakLEocfDd6pVrd5b2r28IeTU99RVsOv-J9V8BEPSg3omwteicVYExNkoc2xO/s1600/11.png).
+
+| Spec | Link recommendation |
+| --- | --- |
+| Brake levers **12993** | Link provisionally to **474 Universal LR1**. The catalogue photo shows exposed housings leaving the tops of black lever bodies and hooked blades, matching the LR1 specimen. LR2 476 routes its cable under the tape. The text names the AER brakeset and gives no lever code. The 1986 International brochure shows the same lever shape and cable routing. [1986 International page](https://2velo.com/wp-content/uploads/2016/03/colnago-19860003.jpg) · [LR1 specimen and LR2 comparison](https://velobase.com/Pages/ViewComponent.aspx?AbsPos=0&Enum=118&ID=EA385494-F849-42AD-9162-75D65756A464) · [Colnago-marked LR1 specimen](https://bikerecyclery.com/nos-colnago-universal-lr1-aer-brake-levers-non-aero-black-plastic/). |
+| Freewheel **12998** | Propose a catalogue-sourced **Everest Special Cromo** freewheel record at the printed-name level. Scan 11 expressly applies the name to both the chain and the freewheel. The Esamexico page calls its freewheel **Nova Cromo**, and the 1986 catalogue uses both names as well. The live search found Cromo Nova 9145, Nova 2060 and Special Oro 2064/2065, with no direct Special Cromo match. Record 1986–87 as years of documented fitment. Leave tooth count, sprocket count, threading and equivalence to other Everest models unspecified. The four matching 1986 freewheel specs are 5379, 5395, 5589 and 5607. [1987 Esamexico page, scan 12](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjiWBTvzM9QcMK1WaKdPClSjgbofqYmjXB60pB4lWN8f6B5IzGU9MhmjUCdZ3iQ9bvZyz_qjY2WT4hy8i3x1cXrGbt4zgSXqKIi09CzcWGxVewjPCxabRERJgk4yfVSF5iFvBfIG0HPzlNR/s1600/12.png) · [1986 Colnago catalogue](https://ebykr.com/library/colnago-1986-catalogo-generale/) · [1988 freewheel guide, scan 38](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1988_february_-_i_componenti_da_corsa_scan_38_main_image.jpg). |
+| Crankset **12990**, seatpost **12991**, pedals **12994** | Leave these group-derived values open. The photo shows a five-arm double, a silver post and a quill-style pedal. The 1985 Premier test documents the shifting set, and the 1988 guide lists Ofmega's Mistral, Super Competizione, Master and Mundial cranks under their own names. An earlier International specimen shows a signed Ofmega crankset and post, with no base-model code for this fitment. It is evidence for the signed finish, with no secure crosswalk to the 1987 build or to an existing crank, post or pedal row. [1985 Premier test](https://www.disraeligears.co.uk/site/bicisport_1985_april_-_il_nuovo_gruppo_ofmega.html) · [1988 crankset guide, scan 21](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1988_february_-_i_componenti_da_corsa_scan_21_main_image.jpg) · [Signed International specimen](https://classiccycleus.com/1985-colnago-international/). |
+| Handlebar **12995**, saddle **13002**, tyres **13001**, spokes **13000**, frame material **12987** | Keep the text. The 3ttt bar's bend code is unreadable and Mod. 84 identifies the stem. Concor is the saddle family and the MODA grid visible in the photo does not distinguish the shell or rails. The tyre name gives the OEM branding and construction without a Gommitalia model, the spoke name gives Formula Inox without a model or gauge, and the frame line specifies tubing. |
+
+Retain **2419/4359** for the Ofmega Premier derailleurs at model level,
+**1065** for Universal AER calipers, **8296** for the black AR84N stem,
+**1364** for the Everest Special chain and **4899** for the Ambrosio
+Metamorphosis rim family. The exact Servizio Corse finish stays in the
+specification text. The six existing links were within their recorded
+dates. The catalogue group wording and photo give no individual shifter,
+headset or hub code.
+
+#### Applied brake lever and freewheel links — 2026-11-29
+
+On user approval, linked brake lever spec **12993** to Universal LR1 **474**
+and freewheel spec **12998** to the new Everest Special Cromo **12896**.
+Both specs previously had NULL links. Source **285** documents the named
+freewheel. Its 1986–87 bounds record the dated Colnago fitments. Its UUID
+is `2371b9ee-986b-44bd-a618-33b0744b5d12`. The generator overrides cover
+the 1987 Classic International. Readback found eight links across 16 specs
+and confirmed the four matching 1986 freewheel specs still have NULL links.
+
+The transaction inserted one component and updated two specs. Replay changed
+zero persistent rows. The comparison across 118 catalogues and 24,825 specs
+reproduced the same 15 unrelated pre-existing generator differences. The
+integrity report found zero structural errors and the same review findings.
+Everest duplicate scans found no exact, near or parenthetical pairs. All 14
+test suites passed.
+
+To restore the previous state, clear the two links, restore both
+`updated_at` values to `2026-10-27 19:29:11` UTC, revert the two overrides and
+check all references before deleting the new freewheel.
+
 ## 1988 Colnago — `1988_colnago_spec.csv` (28 bikes, 306 specs, 126 linked)
 
 - Source: 2velo 1988 group (01-2 .. 22.jpg, 30 pages, `?w=1400`), cover "1988 Colnago Concept" (Ferrari Engineering); intro says Colnago went to Ferrari "in late 1986" and "a year of design and testing" followed. Four-language prose per model; transcribed by hand from the Italian / English blocks. data_source 264, country IT (as 1986).

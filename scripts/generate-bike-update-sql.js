@@ -4183,6 +4183,7 @@ const COMPONENT_OVERRIDES = {
   },
   'Brake Levers': {
     'universal': [{ bike: 'Raid', from: 1986, to: 1986, id: 474 }, { id: undefined }], // Colnago Raid: LR1 blade and exposed cable by photo.
+    'universal aer colnago signed': [{ bike: 'Classic International', from: 1987, to: 1987, id: 474 }, { id: undefined }], // The catalogue photo shows the LR1 blade and exposed cable.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
     'dia compe 287 aero levers': [{ bike: 'Equinox', from: 1991, to: 1991, id: 8951 }],
     'dia compe 287 levers': [{ bike: 'Axis', from: 1991, to: 1991, id: 8951 }],
@@ -5203,6 +5204,7 @@ const COMPONENT_OVERRIDES = {
     'shimano silver 13 23t 7 speed': [{ bike: 'Limited', from: 1989, to: 1989, id: 1199 }], // CS-6400-7, Ultegra bike
   },
   Freewheels: {
+    'everest special cromo': [{ bike: 'Classic International', from: 1987, to: 1987, id: 12896 }], // Colnago names this freewheel separately from Nova Cromo.
     'regina cx 13 21t 7 speed': [{ bike: 'Proto', from: 1991, to: 1991, id: 12881 }], // 1991 Bianchi Japan p.9: seven-speed CX-S family.
     'regina cx 13 23t 7 speed': [{ bike: 'X-4', from: 1991, to: 1991, id: 12881 }], // 1991 Bianchi Japan p.9: same seven-speed family as Proto.
     'suntour 13 28t 7 speed': [{ bike: 'Sika', from: 1991, to: 1991, id: 7994 }], // Japanese Sika: SunTour 1991 XC-LTD chart lists FW-AL10-K7 in this ratio.
