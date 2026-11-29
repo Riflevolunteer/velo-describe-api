@@ -173,10 +173,36 @@ full catalogue, loaded 2026-10-24 (below). New bike brand created on load
 - Left unlinked: Shimano "AL 11" / "FD. AL 11" group (unidentified), bare
   Shimano chain/freewheel, Universal (bare) and Universal AER levers,
   Ambrosio California (subsequently linked to 12686; see [rim reconciliation](../../../ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#ambrosio-california-coverage-triage--2026-11-25)), Gommitalia tubulars (no generic row), bare Concor and
-  the MODA / Mountain-Pro Concors, ITM MTB bars and stems, ACI spokes.
+  the MODA / Mountain-Pro Concors at initial load, ITM MTB bars and stems, ACI spokes.
+  The 1986 Master Mountain Bike saddle was later linked in the [fitment review below](#1986-master-mountain-bike-component-link-review--2026-11-29).
 - Regression at load: all 20 loaded catalogues unchanged except 1982
   Raleigh "Campagnolo Gran Sport" brakes, which the new Brakes range links
   to 554 (regenerated and back-filled in the same session, 29 -> 30).
+
+### 1986 Master Mountain Bike component link review — 2026-11-29
+
+Bike 308, source 142. Before the review, the live bike had one component link across 16 specs. The generator agreed with all 294 live mappings in the 1986 Colnago catalogue. The four-language model page explicitly gives the frame tubing, Shimano Deore group, ITM bar and stem, Shimano chain and freewheel, Ambrosio Aero rims, ACI 2 mm stainless spokes and the Concor Mountain-Pro saddle in the MODA grid finish. The component-by-component Deore values in the CSV were derived from the group statement. [Original Colnago model page, p. 14](https://2velo.com/wp-content/uploads/2016/03/colnago-19860014.jpg).
+
+| Spec | Link recommendation |
+| --- | --- |
+| Saddle 5645 | Add **Selle San Marco Concor Mountain-Pro** using Colnago source 142 and link the exact catalogue spec. The named model had no matching DB row at review. Record 5547 is Concor Supercorsa. Treat MODA as Colnago's specified finish and leave the installed rails, covering and weight unspecified. The 1987 Colnago catalogue also prints Concor Mountain-Pro. A later specimen carrying the Mountain Pro name supports the San Marco attribution and supplies no specifications for the 1986 version. |
+| Crankset 5633 | Link **1797 Shimano FC-6206, 600EX Biopace triple** as a photo-based identification. Colnago's photo shows the five-arm silver spider, outer-ring windows beyond the bolts, dark triangular badge beside one chainring bolt and Shimano arm markings. These details match the August 1986 Shimano FC-6206 illustration, and the period off-road spread shows this pattern on Shimano's Deore XT build. The June 1984 dealer catalogue pp. 16–17 also specifies FC-6206 for Deore XT. Preserve the printed group wording. Ring sizes and crank length are unverified. |
+| Rims 5642 | Keep **4892 Ambrosio Aero** at the printed-name level. The linked record gives no dimensions. Ambrosio California 12686 appears on the adjacent 1986 Super Mountain Bike and the 1987 Master, and the source gives no crosswalk from Aero to Off Road Durex 9771 or the Aerodynamic tubular 9481. Treat the original rim size and cross-section as unknown. |
+| Rear derailleur 5632 | **4488 RD-M700 Deore XT** is the leading candidate from the rounded lower cage opening and the shape of the parallelogram and pivot cap. The August 1986 Shimano catalogue shows M700 and M700-SP 4489. The Colnago image does not give a readable logo, a definitive Superplate check or a discriminator for DB row 4490, the second-style M700. Earlier touring DE20 4479 shares some cage details. Leave the rear link open for stronger fitment evidence. |
+| Front derailleur 5631, brakes 5635 and brake levers 5636 | **FD-M700 2497, BR-MC70 980 and BL-M700 428** are the period XT candidates if independent details confirm the M700 build. The photo shows a front mech, cantilevers and separate lever/shifter hardware without readable codes. Retain the existing unlinked specs. Shimano's dated 1986 material also establishes that the Deore MT60 series already existed in late 1986. The 1987 model page's explicit Deore SIS specification does not identify the 1986 parts. |
+| Pedals 5637 and seatpost 5634 | The silver platforms suggest **PD-MX15 3966**, with PD-GX10 7557 also illustrated in Shimano's August 1986 off-road catalogue. The Colnago photo does not settle the code. The seatpost carries no readable model and Shimano Deore was transcribed from the group statement only. |
+| Bar 5638 and stem 5639 | ITM is the manufacturer. The photo shows a flat bar with a separate stem and a front brake cable hanger, with no model markings. The 1988 ITM 500 ATB 9471 and Pioneer 9472 do not establish the 1986 identities. |
+| Chain 5640, freewheel 5641, spokes 5643 and tyres 5644 | Shimano is explicit for the chain and threaded freewheel, without their part codes, speed or ratio. The ACI stainless 2 mm spoke value and generic knobbly tyre spec are descriptive under the current catalogue categories. |
+
+The Colnago photo supports the crank model as an inference and the catalogue text identifies the saddle. [Shimano off-road build](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1986_scan_18_main_image.jpg) · [Shimano Deore XT parts](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1986_scan_19_main_image.jpg) · [Shimano FC-6206 illustration](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1986_scan_20_main_image.jpg) · [Shimano FD-MT60 instructions, August 1986](https://si.shimano.com/en/pdfs/si/P-43/SI-P-43-000-00-ENG.pdf) · [Shimano RD-MT60 drawing 8610-U793](https://www.disraeligears.co.uk/site/shimano_deore_mt60_sgs_exploded_view_-_u793_october_1986.html) · [Selle San Marco Mountain Pro specimen](https://www.velosaloon.com/products/black-selle-san-marco-mountain-pro-mtb-saddle-from-the-1990s).
+
+#### Applied saddle and crankset links — 2026-11-29
+
+On user approval, added Selle San Marco Concor Mountain-Pro **12895** with source 142 and bounds set to the 1986 fitment. Linked Saddle 5645 → 12895 and Crankset 5633 → existing Shimano FC-6206 **1797**. Both links were previously NULL. The live bike has three links across 16 specs, including the existing Ambrosio Aero 5642 → 4892. The original spec values and provenance carry through from the source CSV. The model/year overrides preserve the approval scope. Explicit NULLs preserve the existing decisions for related saddle specs on the 1987 Super and Master and the two 1988 Master variants pending separate review.
+
+The guarded transaction inserted one component and updated two specs, with zero changes on replay. The catalogue comparison across 118 sources reproduced the 15 pre-existing differences. Integrity reported zero errors and identical review findings, the saddle duplicate report returned no near pair for 12895, and all 14 test suites passed.
+
+To restore, clear the two applied links, restore their `updated_at` to `2026-10-08 21:15:18`, revert the generator overrides, and remove 12895 after checking for other references.
 
 ## Other copies seen, not loaded (2026-10-10)
 

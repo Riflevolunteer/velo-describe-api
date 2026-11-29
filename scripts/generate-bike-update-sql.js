@@ -3006,6 +3006,7 @@ const COMPONENT_OVERRIDES = {
     'shimano 6400 biopace 42x52': 1789, // 1987 Peugeot (FR) Puymorens: FC-6400-BP
     'shimano fc 5000 biopace 42x52': 1841, // 1987 Peugeot (FR) Santé: FC-5000
     'shimano deore biopace triple chainring 28x38x48': 1809, // 1987 Peugeot (FR) Normandie: FC-MT60, Deore
+    'shimano deore': [{ bike: 'Master Mountain Bike', from: 1986, to: 1986, id: 1797 }, { id: undefined }], // FC-6206 from the Colnago catalogue photo.
     'shimano deore sis': [{ from: 1987, to: 1989, id: 1809 }], // 1987 Colnago Master Mountain Bike: FC-MT60 (row dated 1988; the Normandie shows it in 1987)
     'campagnolo triomphe 42x52': 1515, // 1987 Peugeot (FR) Dolomites: 0365 Triomphe
     'shimano fc m730 bio space 28x38x48t shimano sealed bb set with cro moly spindle': 1810, // 1987 Peugeot (US) Cannon Ball Express: FC-M730, Deore XT
@@ -3276,6 +3277,18 @@ const COMPONENT_OVERRIDES = {
     'suntour xc 9000 48 38 28t': [{ from: 1989, to: 1989, id: 1996 }], // CW-XC00
   },
   Saddles: {
+    // The reviewed Colnago Mountain-Pro fitment covers the 1986 model in MODA finish.
+    'concor mountain pro in moda grid colours': [{ bike: 'Master Mountain Bike', from: 1986, to: 1986, id: 12895 }, { id: undefined }],
+    'concor mountain pro': [
+      { bike: 'Super Mountain Bike', from: 1987, to: 1987, id: null },
+      { bike: 'Master Mountain Bike', from: 1987, to: 1987, id: null },
+      { id: undefined },
+    ],
+    'mountain pro': [
+      { bike: 'Master Mountainbike AL 11 SIS', from: 1988, to: 1988, id: null },
+      { bike: 'Master Mountainbike Deore XT SIS', from: 1988, to: 1988, id: null },
+      { id: undefined },
+    ],
     // Cinelli c. 1994 model table names Tuono for both bikes.
     'san marco tuono': [
       { bike: 'Proxima', from: 1994, to: 1994, id: 12886 },
