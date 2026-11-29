@@ -6,14 +6,24 @@ Leave-unlinked calls and reviewed-but-not-linked cases for `bike_spec.component_
 
 General rule: brand-only, size/material-only, either/or and house-part specs can correctly remain unlinked. Do not infer a model from bare `Campagnolo`.
 
+## 1991 Colnago catalogue — applied review, 2026-11-29
+
+The C35 Gold shifters remain open because the gold group wording supplies
+no sprocket count. The Krono Concor-or-Rolls alternatives, unnumbered
+cockpits, bare road rim/tyre makers and uncoded MTB saddles and tyres stay
+open at model level. Keep Olympus pedals and Topazio front derailleur and
+pedals open pending part evidence. Competition Gold brake spec **19784**
+was cleared from **579** because the group wording gives no model and the
+photo shows the Shimano build. [Catalogue-wide review](known-catalogs/colnago.md#1991-catalogue-wide-component-link-review--2026-11-29).
+
 ## 1991 Colnago C35 Collection C-Record Gold — applied review, 2026-11-29
 
 Keep shifters **19747**, handlebars **19755** and stem **19756** unlinked.
 The catalogue gives no Syncro insert or 3ttt model code. The earlier
 museum C35 identifies the handlebar family and shows Gold Cobalto brakes.
-On approval, cleared Gold Delta **579** from spec **19752** and added a
-bike-scoped NULL override. Gold Cobalto remains a candidate pending clearer
-1991 evidence. [Fitment review](known-catalogs/colnago.md#1991-c35-collection-c-record-gold-component-link-review--2026-11-29).
+The first review cleared Gold Delta **579** from spec **19752**. The
+catalogue-wide review identified the side-pull on the covers and linked
+Cobalto Gold **12899** provisionally after approval. [First fitment review](known-catalogs/colnago.md#1991-c35-collection-c-record-gold-component-link-review--2026-11-29) · [Catalogue-wide fitment evidence](known-catalogs/colnago.md#1991-catalogue-wide-component-link-review--2026-11-29).
 
 ## 1988 Colnago Super Sprint International — read-only review, 2026-11-29
 
@@ -326,7 +336,8 @@ see the Raleigh catalogue notes for the decision and source.
 - Leave unlinked (several rows fit): Miyata "ARAYA 16-B" (four 16B rows); 1989 Bianchi "Campagnolo Omega Super hard anodized" (4957 / 4961 / 4958 all cover 1989); 1989 Bianchi Campione d'Italia "Ambrosio Elite anodized" (Extra Elite / Super Elite / Aero Elite); "Araya RM alloy" (RM series); 1989 Peugeot "Mavic 190 NE" (DB has 190FB and 195NE); 1988 Peugeot "Mavic 400" x2 (model not identified); 1989 Bianchi "Crono 700 and Hypothesis 26" (two rims in one cell); Raleigh 1989 "Alesa alloy / hollow section" (12) and "Nisi Sprint / High Pressure" (maker, no model).
 - The 1991 Japanese Bianchi Trofeo's `Ambrosio Elite, anodised` spec 19499 links to Super Elite 4909 on user approval. The choice is inferred from related Bianchi catalogue builds. [Fitment evidence and validation](known-catalogs/bianchi.md#trofeo-freewheel-and-rims-fitment-review--2026-11-28).
 - Leave the 1986 Colnago Raid's `Ambrosio Elite Aero, black anodized` spec 5573 and the Gentleman Sport and Lady Sport's `Ambrosio Elite Aero, white` specs 5590 and 5608 unlinked. Colnago specifies tubulars for all three, and component 4890 is a grey clincher. [Raid fitment review](known-catalogs/colnago.md#1986-raid-component-link-review--2026-11-29) · [Gentleman Sport and Lady Sport fitment review](known-catalogs/colnago.md#1986-gentleman-sport-and-lady-sport-rim-review--2026-11-29).
-- Also several rows fit: 1991-92 Bianchi Proto / X-4 "Campagnolo Sigma" (4; tubulars 4970 Sigma Strada, 7032 Sigma 20 Strada, 7031 Sigma Pave, 4969 Sigma Crono all cover 1991), 1994 Cinelli Supercorsa "Campagnolo Omega" (4955 / 4957 / 4961), 1991 Colnago Krono "Ambrosio Aero (spoked-wheel option)" (4; 4892 Aero, 9481 Aerodynamic, 9482 Aero Elite). Either/or and two-rim cells stay unlinked: "Campagnolo Victory or Ambrosio Metamorphosis" (Victory Strada vs Crono also open), "Mavic Monthlery / Sport or Pellet", "Martano Strada (tubular) / Araya 20A smoked", "FIR Tour or Ambrosio Giro d'Italia". Still no row: Araya RM-18T, Ukai LA-14 / EX-17 / 22A / 7Z, Weinmann 716E / 425 X / Aero, Sumo 7X / 14F, Rigida Jade / Saphir / CTX 10, Wolber Alpine, Velotech, FiR Mase Lega / MT 222. The Velociraptor MT 240 is now linked to 12893. [Cinelli fitment evidence](known-catalogs/cinelli.md#velociraptor-specification-and-link-review--2026-11-29).
+- Also several rows fit: 1991-92 Bianchi Proto / X-4 "Campagnolo Sigma" (4; tubulars 4970 Sigma Strada, 7032 Sigma 20 Strada, 7031 Sigma Pave, 4969 Sigma Crono all cover 1991), 1994 Cinelli Supercorsa "Campagnolo Omega" (4955 / 4957 / 4961). Either/or and two-rim cells stay unlinked: "Campagnolo Victory or Ambrosio Metamorphosis" (Victory Strada vs Crono also open), "Mavic Monthlery / Sport or Pellet", "Martano Strada (tubular) / Araya 20A smoked", "FIR Tour or Ambrosio Giro d'Italia". Still no row: Araya RM-18T, Ukai LA-14 / EX-17 / 22A / 7Z, Weinmann 716E / 425 X / Aero, Sumo 7X / 14F, Rigida Jade / Saphir / CTX 10, Wolber Alpine, Velotech, FiR Mase Lega / MT 222. The Velociraptor MT 240 is now linked to 12893. [Cinelli fitment evidence](known-catalogs/cinelli.md#velociraptor-specification-and-link-review--2026-11-29).
+- The four 1991 Colnago Krono spoked Ambrosio Aero specs now link provisionally to Aerodynamic tubular **9481**. The catalogue's front and rear wheel sizes resolve the earlier hold among **4892 / 9481 / 9482**. [Colnago fitment evidence](known-catalogs/colnago.md#1991-catalogue-wide-component-link-review--2026-11-29).
 
 ## Hubs
 
@@ -371,7 +382,8 @@ see the Raleigh catalogue notes for the decision and source.
   sole substring candidate; it does not choose one of the alternatives.
 
 - Leave unlinked: the Colnago Concor family (decided 2026-10-30); 1987 Peugeot Galaxie "Mondial silver" (Mundialita or an Iscaselle Mondial); the 1993 Bianchi house saddles (9200 supersoft, Hi-density, Gelfoam); 1982 Peugeot "Ideale 'Donna'" (no Donna row); "Viscount mtn / MTB anatomic" (5, maker only).
-- Left by user's call: 1994 Cinelli Genius Machine / Soft Machine "Bontrager Titanio" (5540 Selle San Marco Bontrager Ti is dated 1990 only) and "San Marco Rolls" on the 1991 Colnago x4. The c. 1994 Cinelli Supercorsa Rolls hold was superseded by the approved link to 5563. [Supercorsa fitment evidence](known-catalogs/cinelli.md#supercorsa-component-link-review--2026-11-29). Either/or cases include "Selle Italia Super Turbo or Turbo", "Brooks Professional or Ideale 90" and "Ideale 2002 or treated leather". No row: Bontrager E 40, Isca Record Lycra / Competition / Nabuk, Raleigh G.T. Mk IV / Mk V, Selle Royal Racing / Leather Racing.
+- Left by user's call: 1994 Cinelli Genius Machine / Soft Machine "Bontrager Titanio" (5540 Selle San Marco Bontrager Ti is dated 1990 only). Either/or cases include "Selle Italia Super Turbo or Turbo", "Brooks Professional or Ideale 90" and "Ideale 2002 or treated leather". No row: Bontrager E 40, Isca Record Lycra / Competition / Nabuk, Raleigh G.T. Mk IV / Mk V, Selle Royal Racing / Leather Racing.
+- The approved links to Selle San Marco Rolls **5563** supersede the holds on the four 1991 Colnago Conic SLX builds and the c. 1994 Cinelli Supercorsa. The Krono Concor-or-Rolls wording still leaves the choice open. [Colnago fitment evidence](known-catalogs/colnago.md#1991-catalogue-wide-component-link-review--2026-11-29) · [Supercorsa fitment evidence](known-catalogs/cinelli.md#supercorsa-component-link-review--2026-11-29).
 - Decided 2026-10-30, leave unlinked: Brooks B-15 / B15, 1970-72 Raleigh Super Course / Gran Sport [7819 9403 8958 8977] (every B15 row is 1950s-dated; needs a 1970s Brooks catalogue); bare "Concor" (16), "Concor Moda" (4) and "Concor in MODA grid colours" (3), 1986-88 Colnago: Concor is a family by 1985 (Supercorsa, Profil, Max, Bufalo, Confort, SL versions), not one model.
 - Decided 2026-10-30, leave unlinked: San Marco Gilux race, 1978 Peugeot PS / PSN 10 [9987 9968] (5555 GI-LUX 311 undated, 5556 GI-LUX 312 from 1980); Selle Italia CX / Sella Italia CX, 1982 / 1984 Peugeot [11116 12301] (no Selle Italia CX row; 5524 Selle Royal CX only if the maker is misprinted).
 

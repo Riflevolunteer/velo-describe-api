@@ -554,6 +554,10 @@ const SHARED_LABEL_POSITIONS = new Map([
   ['Wheelset', 'Rims'],
 ]);
 const C35_COLLECTION_GOLD = 'C35 Collection C-Record Gold';
+const C35_COLLECTION_DURA_ACE = 'C35 Collection Dura-Ace 8V';
+const C35_COMPETITION_GOLD = 'C35 Competition C-Record Gold';
+const C35_COMPETITION_DURA_ACE = 'C35 Competition Dura-Ace 8V';
+const C35_COLLECTIONS = [C35_COLLECTION_GOLD, C35_COLLECTION_DURA_ACE];
 const CINELLI_1994_INTEGRATED_CONTROLS = new Map([
   ['Genius Strada', { shifters: 'campagnolo record ergopower', brakeLevers: 'campagnolo record' }],
   ['Proxima', { shifters: 'campagnolo stratos ergopower', brakeLevers: 'campagnolo stratos' }],
@@ -643,6 +647,10 @@ function normalizeForMatch(value) {
 // matching range means no link rather than a wrong-era one. A range may also
 // carry `bike` (exact bike title) for one catalog's value that means
 // different parts on different bikes; the first matching range wins.
+function colnago1991Links(bikes, id) {
+  return bikes.map(bike => ({ bike, from: 1991, to: 1991, id }));
+}
+
 const COMPONENT_OVERRIDES = {
   'Front Derailleurs': {
     'shimano stx se': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 12308 }, { id: undefined }], // Shimano's 1994 Special Edition group lists FD-MC31-CH.
@@ -743,7 +751,10 @@ const COMPONENT_OVERRIDES = {
     'shimano dura ace 8v sti': [{ from: 1991, to: 1991, id: 2511 }],
     'campagnolo c record 8v syncro': [{ from: 1991, to: 1991, id: 2283 }],
     'campagnolo c record syncro gold plated': [{ from: 1991, to: 1991, id: 2283 }],
-    'campagnolo chorus 8v syncro': [{ from: 1991, to: 1991, id: 2286 }],
+    'campagnolo chorus 8v syncro': [
+      { bike: 'Conic SLX 91 Chorus 8V', from: 1991, to: 1991, id: 12901 }, // The catalogue specifies a braze-on fitting.
+      { from: 1991, to: 1991, id: 2286 },
+    ],
     'campagnolo olympus 8v': [{ from: 1991, to: 1991, id: 2302 }],
     'campagnolo centaur 8v': [{ from: 1991, to: 1991, id: null }],
     'shimano deore dx sti': [{ from: 1991, to: 1991, id: 2487 }],
@@ -2159,7 +2170,8 @@ const COMPONENT_OVERRIDES = {
     'shimano dura ace 8v sti': [{ from: 1991, to: 1991, id: 993 }],
     'campagnolo c record 8v syncro': [{ from: 1991, to: 1991, id: 560 }],
     'campagnolo c record syncro gold plated': [
-      { bike: C35_COLLECTION_GOLD, from: 1991, to: 1991, id: null }, // Gold Cobalto is plausible; the catalogue gives only the group.
+      { bike: C35_COLLECTION_GOLD, from: 1991, to: 1991, id: 12899 }, // Gold Cobalto from the covers and the museum comparison.
+      { bike: C35_COMPETITION_GOLD, from: 1991, to: 1991, id: null }, // The adjacent photo illustrates the Shimano build.
       { from: 1991, to: 1991, id: 579 },
     ],
     'campagnolo chorus 8v syncro': [{ from: 1991, to: 1991, id: 565 }],
@@ -3316,6 +3328,10 @@ const COMPONENT_OVERRIDES = {
       { bike: 'Proxima', from: 1994, to: 1994, id: 12886 },
       { bike: 'Unica', from: 1994, to: 1994, id: 12886 },
     ],
+    rolls: [
+      ...colnago1991Links(['Conic SLX 91 Ultegra', 'Conic SLX 91 Dura-Ace 8V STI', 'Conic SLX 91 Chorus 8V', 'Conic SLX 91 C-Record 8V'], 5563),
+      { id: undefined },
+    ],
     'san marco rolls': [{ bike: 'Supercorsa', from: 1994, to: 1994, id: 5563 }],
     'san marco rolls tit': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 12884 }],
     'selle italia aero ii': [{ bike: 'Professional', from: 1983, to: 1983, id: 12753 }, { bike: 'Speciale-II', from: 1985, to: 1985, id: 12753 }, { bike: 'Rekord 26', from: 1985, to: 1985, id: 12753 }], // Bianchi catalogues explicitly name Aero II.
@@ -3967,12 +3983,18 @@ const COMPONENT_OVERRIDES = {
     'sun tour pdl s': [{ bike: '1000', from: 1981, to: 1981, id: 8055 }, { bike: '1000', from: 1980, to: 1980, id: 8055 }, { bike: '1000', from: 1979, to: 1979, id: 8055 }], // 1979 Miyata: printed component; see catalogue review notes.
     'shimano ultegra': [{ bike: 'Superpiù Ultegra', from: 1991, to: 1991, id: 6144 }, { bike: 'Conic SLX 91 Ultegra', from: 1991, to: 1991, id: 6144 }],
     // 1991 Colnago group defaults; unnumbered/ambiguous controls stay unlinked.
-    'shimano dura ace 8v': [{ from: 1991, to: 1991, id: 6166 }],
-    'campagnolo c record 8v syncro': [{ from: 1991, to: 1991, id: null }],
+    'shimano dura ace 8v': [
+      { bike: C35_COMPETITION_DURA_ACE, from: 1991, to: 1991, id: 6365 }, // The photo shows STI controls.
+      { from: 1991, to: 1991, id: 6166 },
+    ],
+    'campagnolo c record 8v syncro': colnago1991Links([
+      'Master Krono 26"-28" C-Record 8V', 'Carbitubo 91 Krono 26"-28" Decor C-Record 8V',
+      'Carbitubo 91 Decor C-Record 8V', 'Conic SLX 91 C-Record 8V',
+    ], 12900),
     'campagnolo c record syncro gold plated': [{ from: 1991, to: 1991, id: null }],
-    'campagnolo chorus 8v syncro': [{ from: 1991, to: 1991, id: null }],
-    'campagnolo olympus 8v': [{ from: 1991, to: 1991, id: null }],
-    'campagnolo centaur 8v': [{ from: 1991, to: 1991, id: null }],
+    'campagnolo chorus 8v syncro': colnago1991Links(['Superpiù Chorus 8V', 'Conic SLX 91 Chorus 8V'], 12900),
+    'campagnolo olympus 8v': [{ bike: 'Olympus 91', from: 1991, to: 1991, id: 12902 }],
+    'campagnolo centaur 8v': [{ bike: 'Master Ibex Topazio 91', from: 1991, to: 1991, id: 12902 }],
     'shimano 105sc (1055) sis': 6133, // 1991 Bianchi Alfana: SL-1055 105SC (6134 BCAI merged into 6133 2026-11-06), as the 1990 'shimano 105 sis'
     // 1991 / 1992 Bianchi (JP) catalogues
     'suntour xc ltd accushift plus top pull multimount': 6310, // SL-XL00 thumb
@@ -4263,13 +4285,16 @@ const COMPONENT_OVERRIDES = {
     'campagnolo veloce': [{ from: 1994, to: 1994, id: null }],
     'shimano ultegra': [{ bike: 'Superpiù Ultegra', from: 1991, to: 1991, id: 418 }, { bike: 'Conic SLX 91 Ultegra', from: 1991, to: 1991, id: 418 }],
     // 1991 Colnago group defaults; unnumbered/ambiguous controls stay unlinked.
-    'shimano dura ace 8v': [{ from: 1991, to: 1991, id: 436 }],
+    'shimano dura ace 8v': [
+      { bike: C35_COMPETITION_DURA_ACE, from: 1991, to: 1991, id: null }, // Reuse the ST-7400 shifter link.
+      { from: 1991, to: 1991, id: 436 },
+    ],
     'shimano dura ace 8v sti': [{ from: 1991, to: 1991, id: null }],
     'campagnolo c record 8v syncro': [{ from: 1991, to: 1991, id: 214 }],
     'campagnolo c record syncro gold plated': [{ from: 1991, to: 1991, id: 214 }],
     'campagnolo chorus 8v syncro': [{ from: 1991, to: 1991, id: 220 }],
     'campagnolo olympus 8v': [{ from: 1991, to: 1991, id: 227 }],
-    'campagnolo centaur 8v': [{ from: 1991, to: 1991, id: null }],
+    'campagnolo centaur 8v': [{ bike: 'Master Ibex Topazio 91', from: 1991, to: 1991, id: 219 }],
     'shimano deore dx sti': [{ from: 1991, to: 1991, id: null }],
     'shimano deore xt sti': [{ from: 1991, to: 1991, id: null }],
     // 1992 Colnago STI controls are represented by the integrated Shifters
@@ -4486,6 +4511,14 @@ const COMPONENT_OVERRIDES = {
     // 1991 Colnago group defaults; unnumbered/ambiguous controls stay unlinked.
     'shimano dura ace 8v': [{ from: 1991, to: 1991, id: 3971 }],
     'shimano dura ace 8v sti': [{ from: 1991, to: 1991, id: 3971 }],
+    'look type quick release pedals': [
+      ...colnago1991Links([
+        C35_COLLECTION_DURA_ACE, C35_COMPETITION_DURA_ACE, 'Master Krono 26"-28" Dura-Ace 8V STI',
+        'Carbitubo 91 Krono 26"-28" Decor Dura-Ace 8V STI', 'Carbitubo 91 Decor Dura-Ace 8V STI', 'Conic SLX 91 Dura-Ace 8V STI',
+      ], 3971),
+      ...colnago1991Links(['Superpiù Ultegra', 'Conic SLX 91 Ultegra'], 3959),
+      { id: undefined },
+    ],
     'campagnolo c record 8v syncro': [{ from: 1991, to: 1991, id: 3693 }],
     'campagnolo c record syncro gold plated': [
       { bike: C35_COLLECTION_GOLD, from: 1991, to: 1991, id: 3694 }, // Pictured SGR-1 clipless pedal, provisionally identified.
@@ -5621,7 +5654,7 @@ const COMPONENT_OVERRIDES = {
     // 1987 Peugeot (FR) PX CA W 'Dolomites': maker not printed; Neo Pro is Wolber's model (the 1987 US PX / PX 10 print "Wolber Neo Pro"). Judgement call 2026-11-02.
     'tubulars 700 neo pro': [{ from: 1978, to: 1990, id: 6923 }], // Wolber Neo Pro
     'clement tubulars mod colnago': 6743, // Clement Colnago (1979 Colnago Mexico / Mexico Oro)
-    'coloured gommaitalia tubulars special for colnago': [{ bike: C35_COLLECTION_GOLD, from: 1991, to: 1991, id: 12898 }],
+    'coloured gommaitalia tubulars special for colnago': colnago1991Links([...C35_COLLECTIONS, C35_COMPETITION_GOLD, C35_COMPETITION_DURA_ACE], 12898),
     // 1979 Colnago Super / Saronni / International / Roger de Vlaeminck / Export: no maker printed, read
     // as the Clement Colnago the Mexico sheet names.
     'colnago super corsa tubulars': [{ from: 1979, to: 1979, id: 6743 }],
@@ -5676,7 +5709,7 @@ const COMPONENT_OVERRIDES = {
   },
   'Wheel(sets)': {
     'campagnolo shamal': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 6962 }], // Tubular tyres in the same spec table.
-    'five spoke carbon fibre wheels': [{ bike: C35_COLLECTION_GOLD, from: 1991, to: 1991, id: 12897 }],
+    'five spoke carbon fibre wheels': colnago1991Links(C35_COLLECTIONS, 12897),
   },
   Rims: {
     // c.1991 MBK Course: explicit table identities; no date expansion.
@@ -5749,9 +5782,18 @@ const COMPONENT_OVERRIDES = {
     // c. 1994 Cinelli: named table components; null blocks ambiguous or wrong-era matches.
     'campagnolo shamal': [{ from: 1994, to: 1994, id: null }],
     'mavic ceramic': [{ from: 1994, to: 1994, id: null }],
-    // 1991 Colnago Krono: the catalogue names Aero, but the exact Aero row
-    // ends in 1988; do not substitute Aerodynamic / Aero Elite by name alone.
-    'ambrosio aero (spoked wheel option)': [{ from: 1991, to: 1991, id: null }],
+    // The Krono spoked option specifies tubulars in 26 and 28 inches.
+    'ambrosio aero (spoked wheel option)': colnago1991Links([
+      'Master Krono 26"-28" Dura-Ace 8V STI', 'Master Krono 26"-28" C-Record 8V',
+      'Carbitubo 91 Krono 26"-28" Decor C-Record 8V', 'Carbitubo 91 Krono 26"-28" Decor Dura-Ace 8V STI',
+    ], 9481),
+    'ambrosio colnago': [
+      ...colnago1991Links([
+        'Olympus 91', 'Master Ibex Zaffiro 91', 'Master Ibex Smeraldo 91', 'Master Ibex Topazio 91',
+        'Fantastic 91 Oversize', 'Superlativ 91 Oversize',
+      ], 12903),
+      { id: undefined },
+    ],
     // 2026-11-06: Ukai 1980 catalogue rows (source 354), year_to 1980 -> 1986 from the 1986 Raleigh / Miyata catalogues.
     'ukai 20a 700c': [{ from: 1986, to: 1986, id: 5192 }], // 1986 Raleigh Competition / Supercourse / Grand Prix: Ukai Model 20A (No. 4094, 700x25C)
     'ukai model 20 a 700c hard anodized': [{ from: 1986, to: 1986, id: 5192 }], // 1986 Miyata 912
@@ -6142,7 +6184,7 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
             if (label === 'Rims') {
               const rimValue = normalizeForMatch(part.valueText);
               if ((isGeniusStrada(catalogue, title) && rimValue === 'campagnolo shamal') ||
-                (catalogue === '1991 Colnago catalogue' && title === C35_COLLECTION_GOLD && rimValue === 'five spoke carbon fibre wheels')) {
+                (catalogue === '1991 Colnago catalogue' && C35_COLLECTIONS.includes(title) && rimValue === 'five spoke carbon fibre wheels')) {
                 // These catalogue entries describe complete wheelsets.
                 label = 'Wheelset';
               }

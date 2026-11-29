@@ -598,17 +598,14 @@ saddle 12895's `year_to` to 1987 and description to
   https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf
 
 
-## 1991 Colnago — located and inspected 2026-11-12; not yet ingested
+## 1991 Colnago — source survey, 2026-11-12
 
 - Confirmed original manufacturer brochure, front cover explicitly "1991".
   Source: https://labibleduvelocataloguescolnago1.blogspot.com/p/colnago-1991.html?m=0
   Eleven images named `Colnago catalog 1991 (1).png` through `(11).png`:
   front cover, nine double-page spreads, rear cover = 20 pages.
-  Inspected all eleven scans. Local images and source HTML:
-  `/tmp/colnago-1991-search/`; original image URLs saved in `scan-urls.txt`.
-  Images served by blogger.googleusercontent.com; web text extraction failed,
-  but ordinary HTML download exposed the scan URLs. Small type needs close
-  inspection/cross-checking when transcribing.
+  The album HTML links to the original images. The later catalogue-wide
+  review below links directly to the complete-build spreads and covers.
 - Page map (scan numbers, not printed pagination):
   01 front cover; 02 C35 Collection / Competition;
   03 Master Krono 26-28 / Carbitubo 91 Krono 26-28 Decor;
@@ -633,10 +630,8 @@ saddle 12895's `year_to` to 1987 and description to
 
 ## 1991 Colnago — loaded 2026-11-12 (source 377)
 
-- CSV: `bike_specs/1991_colnago_spec.csv`; scratch copy and reproducible
-  builder `/tmp/colnago-1991-search/1991_colnago_spec.csv` / `build-csv.js`.
-  Reviewed SQL `/tmp/colnago-1991-search/1991-colnago-review.sql`;
-  summary `review-summary.txt`. No 1991 Colnago bikes were present at review.
+- CSV: `bike_specs/1991_colnago_spec.csv`. No 1991 Colnago bikes were present
+  at the initial load review.
 - 22 complete build variants, 351 specs, 148 links, 17 existing labels:
   16 road/time-trial builds and six MTB builds. C35 Collection / Competition
   each C-Record Gold or Dura-Ace 8V; Master Krono and Carbitubo Krono each
@@ -657,11 +652,12 @@ saddle 12895's `year_to` to 1987 and description to
   A possible fifth Conic "Super Record 8V" build in the English body conflicts
   with the four-option heading and is not securely corroborated elsewhere:
   retained in raw transcription uncertainty notes, excluded from CSV.
-- Group fan-out follows the established Colnago approach. Links are period
-  family defaults, not independently printed part codes. The original import
-  used Delta Gold 579 for Gold C-Record; the later Collection review below
-  supersedes that choice for bike 1163. Other family links preserve the brochure's
-  stated gold finish/exceptions in Extras. C-Record FD 2283 / RD 4133 / crank 1482 /
+- Group fan-out follows the established Colnago approach. Links based on
+  group wording are period defaults. The original import
+  used Delta Gold 579 for Gold C-Record. The catalogue-wide review below links
+  Cobalto Gold on the Collection and clears the Delta link on the Competition.
+  Extras preserves the brochure's gold finish and exceptions.
+  C-Record FD 2283 / RD 4133 / crank 1482 /
   brakes 560 / lever 214 / pedals 3693 / post 5737; Chorus FD 2286 / RD 4108 /
   crank 1487 / brake 565 / lever 220 / pedals 3700 / post 5742.
 - Dura-Ace FD 2511 / RD 4505 / crank 1820 / brake 993 / post 5893;
@@ -672,8 +668,8 @@ saddle 12895's `year_to` to 1987 and description to
 - DX FD 2487 / RD 4480 / crank 1809 / brake 7660 / pedals 3964 / STI 6359;
   XT FD 2501 / RD 4493 / crank 7578 / brake 985 / pedals 3968 / STI 7577 /
   post 5892 where the text does not separately describe a Colnago-painted post.
-  Oversize models' painted posts stay descriptive. Cantilever wording supports
-  cantilever defaults over U-II options.
+  The later review corrects the two oversize models' seatpost descriptions.
+  The printed cantilever wording supports cantilever defaults.
 - Olympus FD 2302 / standard LG RD 4128 / crank 1499 / post 5750 / brake 577 /
   lever 227. Centaur RD 4104 / crank 1486 / post 5740 / brake 564;
   FD/lever/pedal variants unresolved. Eight-speed Campagnolo shifters withheld
@@ -681,8 +677,9 @@ saddle 12895's `year_to` to 1987 and description to
   DX post unresolved. Unnumbered Look-type pedals retained without a model link.
 - Remaining plain text: bars/stems, Ambrosio or Ambrosio-Colnago rims, Alpina /
   Formula spokes, Gommitalia tyres, San Marco/Concor saddles and alternatives.
-  Standard Rolls and Ambrosio Aero rows end before 1991: no wrong-era link or
-  guessed Aero Elite/Aerodynamic substitution. Regal -> 5561.
+  The original import held Rolls and the spoked Krono rims. The later review
+  links Rolls to 5563 and identifies the Krono rim as the Aerodynamic tubular
+  9481. Regal links to 5561.
 - Full regeneration: all 82 prior catalogue outputs (43,958 SQL statements)
   byte-identical after removing the newly added 1991 statements. 83 files
   including this CSV. All 54 distinct proposed component IDs have compatible
@@ -729,3 +726,96 @@ the brake model. Readback confirmed the approved scope and both new rows.
 Replaying the transaction affected zero rows. The 118-catalogue comparison
 returned the same 15 unrelated pre-existing findings with zero gains or
 changes. The integrity report found zero errors, and all 14 test files passed.
+The catalogue-wide review below supersedes the brake and Extras decisions.
+
+### 1991 catalogue-wide component link review — 2026-11-29
+
+Source **377**, bikes **1163–1184**. Live baseline was 157 links across 351
+specs. The generator agreed with every row. All eleven scans were checked.
+Six spreads contain the 22 complete builds. The colour, Master construction,
+Masterpiù and Super 91 pages supply no additional complete build. The Conic
+frameset page supplies its fork and derailleur mount.
+
+| Complete builds reviewed | Original evidence |
+| --- | --- |
+| C35 Collection and Competition in Gold and Dura-Ace, **1163–1166** | [Scan 02](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpxgd5cvQeJ3HdYUIKPg9DoUh05YlxhggHwejNITGqe6OX_c2BxiKvql133c6uxBCnhQLdgwDzRG7Ip8rlJYb2AquCldpNfeFAjFOsCsH5Rj2TGSp13p7MHpJZWugRgOXBsrRw_a_7OjbJ/s1600/Colnago+catalog+1991+%25282%2529.png) and [front](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5V9KnfhWRPj3kO_eikPvzhaNIeuaVZEgkip-QmuAMlVhxyxgoBoN2KcypMbV6ysjz8RaxxD2zqcz-uCRHa1SCMCCP161OkAqDZRtDs1nEFPdF7q2Lt4Z7qQxc2Hc0S55JdkrnlTMFGqVe/s1600/Colnago+catalog+1991+%25281%2529.png) and [rear covers](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhjgq0vMQ8fmHRmph5_4_H3uLe_1C07WyFBVQ0taY1UzmHlArlYF5Hc7Se8y2DjcPNqr4i-1ZZmm5LrcOMU7ciGZm2ghuepcb3cAqs-VFc5uYzIYpmlsTmp1pL0YgXE_eltscOhLGDNI_Rn/s1600/Colnago+catalog+1991+%252811%2529.png) |
+| Master Krono and Carbitubo Krono in Record and Dura-Ace, **1167–1170** | [Scan 03](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhurQjpusQmzHY-1Yyzs60KbS7aYkCMp5Ml5lOZs-aO22KT4lpUhK0rQ-ivUNLrNxQa4rgfP_iAJvC_5Gv11NTf6L5C4X01xAczvjMFlw-M_muUfFCII6-_p2DXBTkreudjRlVOFIi1DrDb/s1600/Colnago+catalog+1991+%25283%2529.png) |
+| Carbitubo Decor Record and Dura-Ace, **1171–1172** | [Scan 04](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhx_ynvJmg63tozusKe2lRpAgc5Nnhg07nlb5RVvSWXrlPlaOYJln5FKIMW_iCo08pZMLT7isghlMeDe-feg1zqRkWMxiOBgQ89mYDgq7P4oKfE0ZqS3qV3DTbMeBs1jWBqZJU61mcVwYpl/s1600/Colnago+catalog+1991+%25284%2529.png) |
+| Superpiù Ultegra and Chorus, Conic SLX Ultegra, Dura-Ace, Chorus and Record, **1173–1178** | [Scan 05](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhqMHI6WGf_alHJFc8Dy8_0MilTo0ITpzT8KHuZ66OqHJnU6tFdk6ox8hci4ZkNX_zJAQPkQj2mACFa1ell07RCMPCoH4mammC0hyphenhyphentdhk64dSQXSQlpREXSo6bYhXLh_qIA2KzbXv75BV_u/s1600/Colnago+catalog+1991+%25285%2529.png) and [Conic frameset, scan 07](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjuRy77S5MTcxyyMcVjtI08WuRtKAjH11fL0PBY68l2YLMirLm0EyBouK8v4zP7C1NpeDf-BIsxmY6xG1JI4sQNiTCJJEqd3DZfj0-1UFD4iqtYm9mPE1NsomJeCg1SgGxYjpjS_A8MXs-b/s1600/Colnago+catalog+1991+%25287%2529.png) |
+| Olympus, Ibex Zaffiro DX, Smeraldo XT and Topazio Centaur, **1179–1182** | [Scan 09](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjAsvR1UH6URZFnVdd9GUqctT1yN7YCXLguqr6-EA50GPySgkcd8MKQoBu3GfqYG13Nu8G2-LS2w2P5v3E5STa_DIpNsvj1Jjf5kctJHFB_sZq2Gc-arCmZ-ipAZI6DqWckoghatPvIQkU/s1600/Colnago+catalog+1991+%25289%2529.png) |
+| Fantastic DX and Superlativ XT Oversize, **1183–1184** | [Scan 10](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUQFnnlQjuACTw2OJoJyctergJRHkywQMcwnCLvzEzmjQj8wAO6PASkxwC4BWGa55EMY2RuRu42BRjCA3nuw8sEp9YPveFItZV1CykVMbm1-OJDO4fndww6xTD2O73Vn839tx7lrfGswEB/s1600/Colnago+catalog+1991+%252810%2529.png) |
+
+#### Approved links and evidence
+
+| Spec and scope | Proposal and evidence |
+| --- | --- |
+| C35 Collection Dura-Ace wheel **19773** | Move Rims to Wheelset and link **12897**. Both Collection builds share the five-spoke carbon wheel specification. The identity is at wheelset family level. Hub spacing, freehub code and rear-wheel variant are unspecified. |
+| C35 tyres **19774 / 19791 / 19808** | Link **12898**, Gommitalia Colnago Servizio Corse tubular. All four C35 builds carry the same OEM wording as the previously linked **19758**. Ordinary and narrow Gommitalia entries give less detail. [Powerhouse C35 tyre markings](https://imagedelivery.net/znDGKaxxskgDbNUpqPVRFg/ph-collection-media/images/1930580.jpg/w=1600,q=80,metadata=keep). |
+| C35 Gold brakes **19752 / 19784** | Create **Campagnolo Cobalto Gold, Colnago C35** with 1989–91 fitment evidence and provisionally link Collection **19752**. The covers show gold side-pull arms, exposed hardware and side cable routing. The museum front view shows the same caliper form with a blue centre bolt. This adds cover evidence to the earlier hold. Clear **579** on Competition **19784**. The group-only text gives no Delta identification and the photograph shows the silver build. Competition Gold brakes and pedals remain unverified. The Collection SGR-1 **3694** stands. [Powerhouse front view](https://imagedelivery.net/znDGKaxxskgDbNUpqPVRFg/ph-collection-media/images/1930580.jpg/w=1600,q=80,metadata=keep). |
+| C35 Competition Dura-Ace controls **19796 / 19802** | Provisionally replace **6166 / 436** with **6365 ST-7400** on both specs. The silver bike has the bulky hood and side-exit shift housing running to a down-tube stop. Its group text says Dura-Ace 8V and omits STI. The Collection Shimano variant has no corresponding photo and its separate controls remain period defaults. [Shimano 1991 dealer manual](https://www.disraeligears.co.uk/site/shimano_bicycle_system_component_-_91.html). |
+| Master and Carbitubo Krono spoked rims **19822 / 19838 / 19853 / 19868** | Provisionally link **9481 Ambrosio Aerodynamic**. Both pages name 26-inch front and 28-inch rear Ambrosio Aero rims with tubular tyres. 9481 is the documented Aerodynamic tubular in both sizes. The marked specimen underlying **4892 Ambrosio Aero** is a clincher. The **9482 Aero Elite** listing covers 28 inches only. Keep the alternative carbon discs in Extras. The Carbitubo photo shows an Ambrosio–Colnago marked rear disc and gives no exact model code. Seven earlier Colnago Krono specs linked to 4892 use similar wording. [Ambrosio importer catalogue, p. 15](https://ebykr.com/library/ten-speed-drive-imports-catalog-1983/) · [Specimen underlying 4892](https://velobase.com/Pages/ViewComponent.aspx?AbsPos=15&Enum=107&ID=CF43E8DF-5E3B-4230-A470-4E6219C548E7). |
+| C-Record and Chorus 8V Syncro **19828 / 19843 / 19874 / 19980 / 19919 / 19965** | Create a catalogue-level **Campagnolo Syncro 8-speed road down-tube shifters** record for 1990–91 and link six specs at family level. Both tables specify eight-speed braze-on Syncro as standard, with clip-on optional. Exact insert and assembly codes are unresolved. Earlier **5971 / 7027** describe six/seven-speed configurations and **5998** is the later index-only control. Keep C35 Gold **19747 / 19779** open because Colnago omits a Campagnolo speed count. [Campagnolo June 1990](https://ebykr.com/library/campagnolo-catalog-1990/) · [Campagnolo January 1991, pp. 4 and 6](https://ebykr.com/library/campagnolo-catalog-1991/). |
+| Shimano road clipless pedals | Provisionally link **3971 PD-7401** to Dura-Ace **19770 / 19803 / 19819 / 19865 / 19897 / 19957** and **3959 PD-6401** to Ultegra **19912 / 19942**. Shimano gives these Look-compatible clipless options for the named groups. Colnago specifies quick-release pedals for these Shimano builds and gives no model code. Carbitubo Decor C-Record **19881** is a separate transcription correction. [Shimano 1991 comparison table](https://vintagecannondale.com/cannondale/shimano/Shimano91e.pdf). |
+| Conic SLX saddles **19948 / 19963 / 19978 / 19993** | Link **5563 Selle San Marco Rolls**. Colnago explicitly prints Rolls and the white illustrated saddle shows the characteristic gold trim. Current 5563 dates are 1980–94. This approval supersedes the earlier hold. Krono's Concor-or-Rolls alternatives remain open. [1991 San Marco catalogue](https://www.scribd.com/document/596880019/Selle-San-Marco-Katalog-1991). |
+| Conic Chorus front derailleur **19966** | Replace clamp-on **2286** with a period **Campagnolo C021 Chorus braze-on** record. Colnago scan 07 describes the braze-on fitting, Campagnolo's 1991 Chorus table names braze-on as standard, and the earlier dealer parts book identifies C021. Retain later **7040 FD-01SCH** separately pending a code crosswalk. Superpiù **19920** lacks the equivalent frame mounting evidence. [Dealer parts catalogue, p. 30](https://ebykr.com/library/campagnolo-dealer-parts-catalog-1988/#page-30) · [Campagnolo January 1991, p. 4](https://ebykr.com/library/campagnolo-catalog-1991/#page-4). |
+| Olympus and Topazio shifters **19996 / 20047** | Create **Campagnolo Bullet ATB 8-speed twist shifters** as a 1990–91 catalogue family and provisionally link both. Bullet is standard in Campagnolo's January 1991 Olympus and Centaur tables, with Syncro ATB optional. Colnago gives 8V, and Fuji explicitly names eight-speed Bullet on its 1991 Centaur bike. The Colnago photos do not resolve the controls and the Ibex versions share an illustration. Keep 1992 Icarus-coded **5986** separate pending a code crosswalk. [Campagnolo January 1991, pp. 9–10](https://ebykr.com/library/campagnolo-catalog-1991/) · [Fuji 1991, p. 36](https://ebykr.com/library/fuji-1991-catalog/#page-36). |
+| Topazio brake levers **20053** | Provisionally link **219**, Q500 standard Centaur levers, alongside Q500 brakes **564**. The maker brochure specifies the matching subgroup and offers Compact and Biofitting versions. Colnago gives cantilevers and leaves the lever variant unspecified. [Campagnolo Centaur brochure](https://velobase.com/CatalogScans/Campagnolo/centaur89.pdf). |
+| MTB rims **20006 / 20023 / 20040 / 20057 / 20074 / 20091** | Create one **Ambrosio–Colnago MTB rim** OEM record at the printed designation and link the six specs at that level. Colnago consistently prints the joint name here and in its separate C35 MTB brochure. Use the 1991 attestation and leave trade model, construction and dimensions unspecified. Earlier **12686 California** is separately named. [Colnago C35 MTB brochure](https://a.storyblok.com/f/263970/x/1133aa2f7b/c35-mtb-catalog.pdf). |
+
+#### Catalogue text and remaining fitments
+
+- Replace “Gold-plated group except wear surfaces; derailleurs, chainrings
+  and hub interiors excluded” in C35 Gold Extras **19760 / 19793** with
+  “Gold-plated group except the headset, chainrings and hub quick releases”.
+  The English and Italian text agree and the rear cover shows a gold
+  derailleur body.
+- Remove the stand-alone Look-type pedal value on Carbitubo Decor C-Record
+  **19881**. The left of scan 04 names C-Record Syncro with an eight-speed
+  cluster. The Shimano page names quick-release pedals. The Campagnolo
+  photo leaves the pedal model unresolved.
+- Add **straight Colnago Precisa fork** as source text on the four Conic
+  builds **1175–1178**, explicitly documented on scan 07.
+- On Fantastic and Superlativ, update **20068 / 20085** from “Colnago
+  painted seatpost” to “Colnago oversize seatpost” and **20073 / 20090**
+  from “ITM” to “ITM oversize stem”. In Extras **20078 / 20095**, replace
+  “Colnago painted headset” with “Colnago oversize headset”. Scan 10
+  supplies these descriptions and gives no part code or dimensions.
+- Retain the six printed Regal links to **5561**. Model detail remains
+  unresolved for Superpiù Concor, the MTB San Marco saddles, the alternative
+  3ttt/ITM cockpits, the reinforced ITM MTB bars, bare Ambrosio road rims,
+  Formula Inox, Alpina, ordinary and narrow Gommitalia and generic MTB tyres.
+- Retain the other Shimano Dura-Ace 7400, Ultegra 6400, DX M650 and XT M735
+  drivetrain and brake mappings as period defaults. Shimano sold BR-6400
+  and BR-6403 side by side in 1991. Colnago's evidence leaves those calipers
+  unresolved across both Ultegra variants. Zaffiro's seatpost stays open
+  because SP-M650 is in the 1992 range and no 1991 post is identified.
+- Retain the other period Campagnolo group defaults. Olympus pedal
+  **20003** lacks a distinguishing code. Topazio front derailleur **20048**
+  lacks an identified standard-finish record for the improved 1991 version
+  and the maker offers three mounts. Topazio pedal **20054** remains open
+  because the plate leaves the updated pedal unresolved against Q600/Q640.
+  Group wording leaves post lengths, derailleur cages and component finish
+  details provisional.
+
+#### Applied and validated — 2026-11-29
+
+Added Cobalto Gold **12899** (1989–91, source 377), road Syncro 8-speed
+**12900** (1990–91, source 113), Chorus C021 **12901** (1988–91, source 110),
+Bullet ATB 8-speed **12902** (1990–91, source 113) and Ambrosio–Colnago MTB
+rim **12903** (1991, source 377). The scope was 36 new links, three
+replacements and one cleared link. Competition Gold pedals **19786** retain
+**3693** as the group default pending original-fitment evidence.
+
+Spec **19773** moved from Rims label 30 to Wheelset label 53 and retained
+its raw label and value. Updated eight source-text rows, removed the
+unlinked Look-type pedal spec **19881** and inserted unlinked Precisa Fork
+specs **26827–26830** on bikes **1175–1178**, respectively. The local,
+gitignored CSV carries the eight wording corrections, the deletion and the
+four fork additions. The generator reproduces the scoped links and the two
+C35 Collection Wheelset labels.
+
+Readback matched all 354 specs on the 22 bikes, including 192 linked specs,
+and all five new components. Replaying the guarded SQL affected zero rows.
+The 118-file comparison matched the 1991 catalogue and reproduced the same
+15 pre-existing findings from other catalogues. The integrity report found
+zero errors and all 14 test files passed.

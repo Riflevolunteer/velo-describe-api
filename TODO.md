@@ -23,6 +23,7 @@ Keep actions here; use [existing notes](.agents/skills/ingest-component-catalog/
 
 ## Data quality
 
+- Reconcile the 1986–88 Colnago Krono Ambrosio Aero rim links to 4892 against period tubular models and separate spoked and disc options where the source supports it. [Rim comparison](.agents/skills/ingest-bike-specs/references/known-catalogs/colnago.md#1991-catalogue-wide-component-link-review--2026-11-29).
 - Standardise hub records across the database to one component per hub model and separate Front Hub and Rear Hub bike links. Audit existing paired records and links, retain the original catalogue wording, and represent documented hubsets by grouping their front and rear components. Backfill each position where fitment evidence supports it, and validate the migration and catalogue regeneration. [Existing hub overlap review](.agents/skills/ingest-component-catalog/references/known-catalogs/shimano.md#1995-full-range-reconciliation--applied-and-validated-2026-11-22).
 - Continue comparing descriptions at the 255-character limit and generic bike-link identities with source evidence using `quality-report.js`.
 
@@ -30,7 +31,7 @@ Keep actions here; use [existing notes](.agents/skills/ingest-component-catalog/
 
 Reopen these when the specified material becomes available; existing ambiguity alone is not another search task.
 
-- Obtain a coded build sheet or marked original fitment for the 1991 Colnago C35 Collection C-Record Gold (1163) to identify the Syncro insert, verify the Gold Cobalto brake candidate and identify the engraved 3ttt cockpit. [Fitment evidence](.agents/skills/ingest-bike-specs/references/known-catalogs/colnago.md#1991-c35-collection-c-record-gold-component-link-review--2026-11-29).
+- Obtain a coded build sheet or marked original fitment to identify the 1991 C35 Gold Syncro insert and engraved 3ttt cockpit and confirm the Competition's brake and pedal models. [Fitment evidence](.agents/skills/ingest-bike-specs/references/known-catalogs/colnago.md#1991-catalogue-wide-component-link-review--2026-11-29).
 - Obtain a coded build sheet or marked original fitment for the 1988 Colnago Super Sprint International (741) to verify the stem maker and identify the derailleur and brake models. [Fitment evidence](.agents/skills/ingest-bike-specs/references/known-catalogs/colnago.md#1988-super-sprint-international-component-link-review--2026-11-29).
 - Obtain a sharper c. 1994 Cinelli table or an original Supercorsa cockpit with legible marks to verify the Giro d’Italia suffix and clamp before revising spec 20208. Seek a rim decal or a coded build sheet for the conflicting Omega/Gamma evidence on 20221. [Supercorsa fitment review](.agents/skills/ingest-bike-specs/references/known-catalogs/cinelli.md#supercorsa-component-link-review--2026-11-29).
 - Obtain an OEM parts list or marked original cluster and rear hub for 1990 Bianchi Nyala cassette spec 7022 and Eros spec 7208 before narrowing cassette record 1216. [Cassette fitment review](.agents/skills/ingest-bike-specs/references/known-catalogs/bianchi.md#s7--k7-cassette-record-1216-fitment-review--2026-11-29).
