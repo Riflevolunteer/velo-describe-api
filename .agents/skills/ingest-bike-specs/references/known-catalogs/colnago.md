@@ -1,5 +1,59 @@
 # Colnago catalogs processed so far
 
+### Open Colnago component specs — catalogue review, 2026-11-29
+
+The read-only database snapshot had 1,335 Colnago specs, with 747 component links. The local coverage classifier returned 102 open model-like rows after excluding previously reviewed and other non-actionable entries. Ten were generic mountain-bike tyre descriptions (5628, 5644, 13209, 13225, 20008, 20025, 20042, 20059, 20076, 20093), leaving 92 for the requested review. The 1992 catalogue contributed no rows to this scope. Counts below are live spec rows, including repeated wording across builds.
+
+| Loaded catalogue | Reviewed | Proposed link or split | Keep as catalogue text |
+| --- | ---: | ---: | ---: |
+| 1979 | 14 | 14 | 0 |
+| 1986 | 21 | 5 | 16 |
+| 1987 | 10 | 0 | 10 |
+| 1988 | 25 | 1 | 24 |
+| 1991 | 22 | 4 | 18 |
+| **Total** | **92** | **24** | **68** |
+
+#### Proposed links
+
+| Catalogue and specs | Recommendation and evidence |
+| --- | --- |
+| 1979 handlebars **5229, 5248, 5266, 5285, 5304, 5322, 5341** and stems **5230, 5249, 5267, 5286, 5305, 5323, 5342** | Add two 3ttt records under Handlebars and Stems for the Colnago special OEM designation, sourced to **141**. The English text on all seven sheets specifies both parts. The International detail shows a Colnago-marked quill, and the Saronni shows model-specific engraving. Keep bend, dimensions, finish and base model open. Record 1979 as the assigned catalogue date for the undated sheets. The period Record Strada **6416** and Mod. 78 **8849** are plausible bases, and the 3ttt Competizione range includes several bends. [Colnago model sheets, pp. 2–8](https://ebykr.com/library/colnago-catalog-sheets-export-saronni-mexico-international/) · [3ttt stem plates](https://bulgier.net/pics/bike/Catalogs/3T/3TTT%20Catalog%201975.pdf). |
+| 1986 International, Victory, Gentleman Sport and Lady Sport freewheels **5379, 5395, 5589, 5607** | Link existing **12896 Everest Special Cromo**. Colnago applies that name to the chain and freewheel on pp. 3, 4, 11 and 12. The 1987 Classic International already links to 12896. Colnago names Nova Cromo separately on other builds. Gearing and threading remain unspecified. [1986 catalogue](https://ebykr.com/library/colnago-1986-catalogo-generale/). |
+| 1986 International brake levers **5374** | Provisionally link **474 Universal LR1**. Colnago names the signed AER brakes. The photo shows black hoods, hooked blades and exposed cables leaving the hood tops, matching LR1 and the approved 1987 Classic International link **12993**. The exact lever code is unreadable. [1986 International, p. 3](https://2velo.com/wp-content/uploads/2016/03/colnago-19860003.jpg) · [Marked LR1 and LR2 specimens](https://velobase.com/Pages/ViewComponent.aspx?AbsPos=0&Enum=118&ID=EA385494-F849-42AD-9162-75D65756A464). |
+| 1988 Master Mountainbike Deore XT SIS brakes **12835** | Provisionally replace the group-derived Brakes row with Front Brake **981 BR-M730** and Rear Brake **982 BR-M731**, retaining the printed group wording and source **264**. The fork has a silver cantilever with exposed straddle cable. The rear shows a black brake beneath the chainstays and no seatstay brake. Shimano's 1988-model-year M730 plate documents both layouts and identifies BR-M731 as the chainstay U-brake. The photo does not resolve a suffix or establish how every delivered example was built. [Colnago p. 28](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf#page=28) · [Shimano parts plate, scan 27](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1988_scan_27_main_image.jpg). |
+| 1991 Fantastic and Superlativ Oversize seatposts **20068, 20085** and stems **20073, 20090** | Add two 1991 OEM records at the printed designations **Colnago oversize seatpost** and **ITM oversize stem for Colnago**, sourced to **377**, with two links each. Scan 10 repeats the wording and shows matching stem profiles in different colours. Leave diameters, model suffixes and interchangeability open. Existing **5770** gives no Oversize crosswalk. **6560** is recorded as a threadless Big One and **10149** is the later Big One Open. [Colnago scan 10](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUQFnnlQjuACTw2OJoJyctergJRHkywQMcwnCLvzEzmjQj8wAO6PASkxwC4BWGa55EMY2RuRu42BRjCA3nuw8sEp9YPveFItZV1CykVMbm1-OJDO4fndww6xTD2O73Vn839tx7lrfGswEB/s1600/Colnago+catalog+1991+%252810%2529.png). |
+
+#### Specs to keep as catalogue text
+
+| Specs | Catalogue comparison |
+| --- | --- |
+| International / Classic International Ofmega Premier cranks **5371, 12990**, seatposts **5372, 12991**, pedals **5375, 12994** | The English blocks name the signed Premier group, and the photos show similar five-arm doubles, silver posts and clipped quill pedals. The earlier surviving International shows signed cranks and a signed post. The Premier period test identifies the shifting set. The offered crank, seatpost and pedal models remain open, including the distinction between an OEM finish and a separately named Ofmega part. [1986 p. 3](https://2velo.com/wp-content/uploads/2016/03/colnago-19860003.jpg) · [1987 Classic International review](#1987-classic-international-component-link-review--2026-11-29) · [Premier period test](https://www.disraeligears.co.uk/site/bicisport_1985_april_-_il_nuovo_gruppo_ofmega.html). |
+| 1986 Raid crank **5564**, post **5565**, pedals **5568** | The drivetrain is Shimano FD. AL 11 by group. The photo narrows the crank to the FC-6206 **1797** / FC-B124 **1776** comparison and leaves the post and pedal models open. [Raid review](#1986-raid-component-link-review--2026-11-29). |
+| 1986 Super Mountain Bike post **5618**, brakes **5619**, levers **5620**, pedals **5621** | The separate AL 11 part values come from the group statement. The cantilevers and flat-bar levers support comparing AT50 **1003/448** with MC70/M700 **980/428**. Discriminating marks, including for the pedals and post, are unavailable. [1986 Super review](#1986-super-mountain-bike-component-link-review--2026-11-29). |
+| 1986 Master Mountain Bike post **5634**, brakes **5635**, levers **5636**, pedals **5637** | Printed Deore, with a photographed build consistent with several early Deore/XT parts. BR-MC70 **980**, BL-M700 **428** and PD-MX15 **3966** are period leads. The photo leaves codes and seatpost model open. [1986 Master review](#1986-master-mountain-bike-component-link-review--2026-11-29). |
+| 1987 Super Mountain Bike post **13199**, brakes **13200**, levers **13201**, pedals **13202** and Master Mountain Bike post **13215** | AT50 **1003/448** and MT60 **978/427** are period brake/lever candidates for the Super, with PD-MX15 **3966** / PD-MT60 or MT61 **3965** pedal leads. Colnago uses nearly identical photos for the AL 11 Super and the Deore SIS Master. Shimano's period Deore plate gives no matching post code. **5892 SP-M730** is documented for XT. [1987 Super and Master scans](#1987-super-mountain-bike-component-link-review--2026-11-29) · [Shimano XT seat pillar listing, p. 13](https://ebykr.com/library/shimano-complete-line-catalog-1988/#page-13). |
+| 1988 Santé posts **12594, 12645** and pedals **12597, 12648** | Shimano's Santé plates offer no dedicated post or pedal. Colnago shares a photograph across different group builds on both model pages. The Super Krono image shows a polished double and a clipped pedal, with no code to infer for the separate Santé variant. [Colnago pp. 18 and 21](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf#page=18) · [Shimano Santé, scans 14–15](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_december_1987.html). |
+| 1988 Super Sprint and Super Sprint International chains **12790, 12809** | Fossati identifies the maker. Colnago spells out Fossati Racing Cromo on other pages of the same brochure, so **1361** is a comparison candidate. The two Sprint pages give no model, and other Everest/Fossati chains were available. [Colnago pp. 25–26](https://ebykr.com/library/colnago-1988-catalog-concept-ferrari/#page-25). |
+| 1988 Super Sprint International shifters **12799**, derailleurs **12800, 12801**, post **12803**, brakes **12804**, levers **12805**, stem **12808** | Super Competizione identifies the signed group. The period guide lists shifting models under other names and supplies no code crosswalk. The same photo appears on the ITM-equipped Super Sprint sheet, leaving the black 3ttt AR84N **8296** stem candidate unresolved. The explicit Campagnolo 980 and Modolo Mach-3 fitment belongs to the neighbouring Super Sprint. [Colnago pp. 25–26](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf#page=25) · [Period candidate comparison](#1988-super-sprint-international-component-link-review--2026-11-29). |
+| 1988 Master Mountainbike AL 11 SIS shifters **12817**, rear derailleur **12819**, post **12821**, brakes **12822**, levers **12823**, pedals **12824** | Shimano lists **4523 RD-M531-GS** with **6126 SL-MS40** or **6127 SL-MS55**. The rear photo gives a long-cage lead, while AL 11 SIS gives no Shimano parts key and the flat-bar hardware has no readable markings. **7164 SL-MT50** is a friction model. [Model photo and period comparison](#1988-master-mountainbike-al-11-sis-component-link-review--2026-11-29). |
+| 1986–91 Krono narrow tubulars **5543, 5559, 13143, 13160, 12602, 12618, 12636, 19824, 19840, 19855, 19870** | The Italian 1988 Super and Master texts and corresponding 1986, 1987 and 1991 pages specify Gommitalia narrow tubulars. The 26/28-inch wheel combination narrows the search, but the photographed decals supply no usable model. **6808 Freccia** is documented in 26-inch size and lacks a matching 28-inch listing in its source. **12898** is the separately documented C35 coloured OEM tubular. [1986 p. 9](https://ebykr.com/library/colnago-1986-catalogo-generale/#page-9) · [1987 scans 15–16](https://labibleduvelocataloguescolnago1.blogspot.com/p/colnago-1987.html?m=1) · [1988 pp. 18–19](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf#page=18) · [1991 scan 03](#1991-catalogue-wide-component-link-review--2026-11-29). |
+| 1988 Master Mountainbike tyres **12827, 12840** | Both versions name Gommitalia and special tyres and tubes, with visibly knobbly tread. No named casing, tread or size code is legible. [Colnago pp. 27–28](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf#page=27). |
+| 1991 Master and Carbitubo Krono bars **19820, 19836, 19851, 19866** | Scan 03 shows taped bullhorns and gives a shape description. **2746** 3ttt Record Dell'Ora / Moser Low Profile is a period lead. Earlier Krono sheets explicitly attribute their bars to 3ttt in some languages. The 1991 sheet names 3ttt or ITM in the cockpit wording, with no bar marking to establish the earlier model for all four variants. [1991 scan 03](#1991-catalogue-wide-component-link-review--2026-11-29) · [1988 pp. 18–19](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf#page=18) · [3T history](https://3t.bike/pages/history). |
+| 1991 Carbitubo Decor, Superpiù and Conic SLX tubulars **19886, 19902, 19917, 19931, 19947, 19962, 19977, 19992** | Scans 04 and 05 name Gommitalia without a model and show different sidewall finishes. The C35-specific wording and tyre markings support a narrower link to **12898** on the C35 only. [1991 scans 04–05 and C35 comparison](#1991-catalogue-wide-component-link-review--2026-11-29). |
+| 1991 Superpiù saddles **19918, 19932** | Scan 05 names Concor and shares one photo across groups. The saddle silhouette leaves the cover, rail and exact Concor variant open. Several Concor rows remain plausible, including the period Concor Light **5542**. [1991 scan 05](#1991-catalogue-wide-component-link-review--2026-11-29). |
+
+#### Two catalogue matches outside the 92
+
+The previous overrides intentionally held back **13226** (1987 Master Mountain Bike) and **12841** (1988 Master Mountainbike Deore XT SIS) pending review of those individual bikes. The 1987 scan explicitly prints Concor Mountain-Pro and the 1988 p. 28 prints Mountain-Pro, the same model wording as the linked AL 11 build on p. 27. Link both to **12895 Selle San Marco Concor Mountain-Pro** at model level. Current documented fitment already covers 1986–88. Replace the two bike-specific null overrides on approval. [1987 scan 19](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpdfemEMSj6WU6F1hTmF2-ALrAGfISTiWOTatJqu7_qoUthKW9EuhB9YPgg9pz_CKe0lerZq99hKSBQu4KFjzIr-HtzsXmbT38E84WjIiTnwOHZ_1X_Lhpefn7XPlzxTPg0dOMs1R5h4Ay/s1600/19.png) · [1988 p. 28](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf#page=28).
+
+#### Applied freewheel, brake and saddle links — 2026-11-29
+
+On user approval, back-filled **5379 / 5395 / 5589 / 5607 → 12896** and **5374 → 474** in 1986, and **13226 / 12841 → 12895** on the 1987 Master and 1988 Deore XT Master. All eight original rows had NULL component links. The Universal link follows the catalogue photo. On bike **743**, repurposed Brakes spec **12835** as Front Brake **981** and inserted Rear Brake spec **26837 → 982**. The split follows the catalogue photo and Shimano parts plate. Both rows retain raw label `Brakes`, value `Shimano Deore XT SIS` and source **264**. The four proposed OEM component records remain pending review.
+
+The generator reproduces the seven direct links and the split from the existing CSVs. The transaction updated eight rows and inserted one, with zero changes on replay. The comparison across 118 catalogues and 24,831 specs reproduced the 15 pre-existing differences. The integrity report found zero errors and the same review findings. All 14 test suites passed. A local `/bikedetail?id=743` check returned Front Brake, Rear Brake and Saddle with the expected links in display order.
+
+To restore the prior state, clear the seven direct links, delete rear spec **26837**, and return **12835** to label **18** and NULL component. Restore timestamps to **2026-10-08 19:15:16 UTC** for **5374 / 5379 / 5395**, **2026-10-08 19:15:18 UTC** for **5589 / 5607**, **2026-10-24 15:10:50 UTC** for **12835 / 12841**, and **2026-10-27 19:29:13 UTC** for **13226**. Revert the associated generator changes.
+
 ## 1992 Colnago — loaded (2026-11-09, source 375)
 
 - CSV: `bike_specs/1992_colnago_spec.csv`; reviewed SQL:
@@ -385,8 +439,8 @@ and freewheel spec **12998** to the new Everest Special Cromo **12896**.
 Both specs previously had NULL links. Source **285** documents the named
 freewheel. Its 1986–87 bounds record the dated Colnago fitments. Its UUID
 is `2371b9ee-986b-44bd-a618-33b0744b5d12`. The generator overrides cover
-the 1987 Classic International. Readback found eight links across 16 specs
-and confirmed the four matching 1986 freewheel specs still have NULL links.
+the 1987 Classic International. Readback found eight links across 16 specs.
+The four matching 1986 freewheel specs were linked in a [later approved pass](#applied-freewheel-brake-and-saddle-links--2026-11-29).
 
 The transaction inserted one component and updated two specs. Replay changed
 zero persistent rows. The comparison across 118 catalogues and 24,825 specs
@@ -423,8 +477,8 @@ On user approval, linked saddle spec **13210** to **12895** and crankset spec
 **13198** provisionally to **1776**. Both links were previously NULL. Bike 775
 now has five links across 16 specs. The generator overrides apply to the 1987
 Super Mountain Bike and preserve the original spec values. The adjacent 1987
-Master also names the saddle, and its separate spec remains outside this
-linking action.
+Master also names the saddle, and its separate spec was linked in a [later
+approved pass](#applied-freewheel-brake-and-saddle-links--2026-11-29).
 
 Extended the saddle's documented fitment from 1986 to **1986–87** and updated
 its description to record both catalogue years. Source 142 and the two 1986
@@ -545,7 +599,8 @@ On user approval, linked saddle **12828** to **12895** and crankset **12820**
 provisionally to **1776**. Both were previously NULL. Bike 742 now has three
 links across 13 specs. The generator overrides cover the 1988 AL 11 SIS
 build. The existing Ambrosio California link, stored spec wording, earlier
-saddle links and the adjacent Deore XT SIS saddle spec were preserved.
+saddle links and the adjacent Deore XT SIS saddle spec were preserved. The
+Deore XT SIS saddle was linked in a [later approved pass](#applied-freewheel-brake-and-saddle-links--2026-11-29).
 
 Extended saddle 12895's documented fitment from 1986–87 to **1986–88** and
 updated its description to record the shorter name on the 1988 catalogue

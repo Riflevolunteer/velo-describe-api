@@ -3315,12 +3315,12 @@ const COMPONENT_OVERRIDES = {
     ],
     'concor mountain pro': [
       { bike: 'Super Mountain Bike', from: 1987, to: 1987, id: 12895 }, // Colnago names the saddle on catalogue scan 18.
-      { bike: 'Master Mountain Bike', from: 1987, to: 1987, id: null },
+      { bike: 'Master Mountain Bike', from: 1987, to: 1987, id: 12895 }, // Colnago scan 19: Concor Mountain-Pro.
       { id: undefined },
     ],
     'mountain pro': [
       { bike: 'Master Mountainbike AL 11 SIS', from: 1988, to: 1988, id: 12895 }, // Colnago p. 27: Mountain-Pro saddle.
-      { bike: 'Master Mountainbike Deore XT SIS', from: 1988, to: 1988, id: null },
+      { bike: 'Master Mountainbike Deore XT SIS', from: 1988, to: 1988, id: 12895 }, // Colnago p. 28: Mountain-Pro saddle.
       { id: undefined },
     ],
     // Cinelli c. 1994 model table names Tuono for both bikes.
@@ -4221,7 +4221,11 @@ const COMPONENT_OVERRIDES = {
   },
   'Brake Levers': {
     'universal': [{ bike: 'Raid', from: 1986, to: 1986, id: 474 }, { id: undefined }], // Colnago Raid: LR1 blade and exposed cable by photo.
-    'universal aer colnago signed': [{ bike: 'Classic International', from: 1987, to: 1987, id: 474 }, { id: undefined }], // The catalogue photo shows the LR1 blade and exposed cable.
+    'universal aer colnago signed': [
+      { bike: 'International', from: 1986, to: 1986, id: 474 },
+      { bike: 'Classic International', from: 1987, to: 1987, id: 474 },
+      { id: undefined },
+    ], // Both catalogue photos show the LR1 blade profile and exposed cable.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
     'dia compe 287 aero levers': [{ bike: 'Equinox', from: 1991, to: 1991, id: 8951 }],
     'dia compe 287 levers': [{ bike: 'Axis', from: 1991, to: 1991, id: 8951 }],
@@ -5256,7 +5260,13 @@ const COMPONENT_OVERRIDES = {
     'shimano silver 13 23t 7 speed': [{ bike: 'Limited', from: 1989, to: 1989, id: 1199 }], // CS-6400-7, Ultegra bike
   },
   Freewheels: {
-    'everest special cromo': [{ bike: 'Classic International', from: 1987, to: 1987, id: 12896 }], // Colnago names this freewheel separately from Nova Cromo.
+    'everest special cromo': [
+      { bike: 'International', from: 1986, to: 1986, id: 12896 },
+      { bike: 'Victory', from: 1986, to: 1986, id: 12896 },
+      { bike: 'Gentleman Sport', from: 1986, to: 1986, id: 12896 },
+      { bike: 'Lady Sport', from: 1986, to: 1986, id: 12896 },
+      { bike: 'Classic International', from: 1987, to: 1987, id: 12896 },
+    ], // Colnago names this freewheel separately from Nova Cromo.
     'regina cx 13 21t 7 speed': [{ bike: 'Proto', from: 1991, to: 1991, id: 12881 }], // 1991 Bianchi Japan p.9: seven-speed CX-S family.
     'regina cx 13 23t 7 speed': [{ bike: 'X-4', from: 1991, to: 1991, id: 12881 }], // 1991 Bianchi Japan p.9: same seven-speed family as Proto.
     'suntour 13 28t 7 speed': [{ bike: 'Sika', from: 1991, to: 1991, id: 7994 }], // Japanese Sika: SunTour 1991 XC-LTD chart lists FW-AL10-K7 in this ratio.
@@ -6193,6 +6203,17 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
         } else {
           for (const part of splitCellValue(expandLabel(labels[i]), valueText)) {
             let label = part.label;
+            if (catalogue === '1988 Colnago catalogue' && title === 'Master Mountainbike Deore XT SIS' &&
+              label === 'Brakes' && normalizeForMatch(part.valueText) === 'shimano deore xt sis') {
+              // Colnago p. 28 shows a fork cantilever and a chainstay U-brake.
+              // Keep the printed group wording and original label for both.
+              const source = { rawLabel: labels[i], valueText: part.valueText };
+              rowSpecs.push(
+                { ...source, label: 'Front Brake', matched: { component_id: 981 } },
+                { ...source, label: 'Rear Brake', matched: { component_id: 982 } }
+              );
+              continue;
+            }
             if (label === 'Rims') {
               const rimValue = normalizeForMatch(part.valueText);
               if ((isGeniusStrada(catalogue, title) && rimValue === 'campagnolo shamal') ||
@@ -6226,9 +6247,9 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
       bikes.push({ brand, title, year, ...(edition?.yearTo && { yearTo: edition.yearTo }), catalogue, searchText: buildSearchText(title, brand), ...bikeFields });
       bikeCount++;
 
-      for (const { label, rawLabel, valueText } of rowSpecs) {
-        if (!labelSortOrder.has(label)) labelSortOrder.set(label, labelSortOrder.size);
-        specs.push({ brand, bikeTitle: title, year, catalogue, label, rawLabel, valueText });
+      for (const spec of rowSpecs) {
+        if (!labelSortOrder.has(spec.label)) labelSortOrder.set(spec.label, labelSortOrder.size);
+        specs.push({ ...spec, brand, bikeTitle: title, year, catalogue });
         specCount++;
       }
     }
@@ -6241,7 +6262,7 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
   const specBikeKey = (spec) => `${spec.catalogue}|${spec.brand}|${spec.bikeTitle}|${spec.year}`;
   const isLabel = (spec, names) => names.includes(spec.label.trim().toLowerCase());
   for (const spec of specs) {
-    spec.matched = matchComponent(spec.valueText, componentRecords, spec.brand, spec.label, spec.year, spec.bikeTitle, brandNames);
+    spec.matched ??= matchComponent(spec.valueText, componentRecords, spec.brand, spec.label, spec.year, spec.bikeTitle, brandNames);
   }
   const shiftersByBike = new Map();
   for (const spec of specs) {

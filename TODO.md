@@ -23,6 +23,7 @@ Keep actions here; use [existing notes](.agents/skills/ingest-component-catalog/
 
 ## Data quality
 
+- Decide whether to add the proposed 1979 Colnago 3ttt bar and stem and 1991 Fantastic/Superlativ Oversize stem and seatpost records at the printed OEM designations. [Catalogue evidence and spec IDs](.agents/skills/ingest-bike-specs/references/known-catalogs/colnago.md#open-colnago-component-specs--catalogue-review-2026-11-29).
 - Standardise hub records across the database to one component per hub model and separate Front Hub and Rear Hub bike links. Audit existing paired records and links, retain the original catalogue wording, and represent documented hubsets by grouping their front and rear components. Backfill each position where fitment evidence supports it, and validate the migration and catalogue regeneration. [Existing hub overlap review](.agents/skills/ingest-component-catalog/references/known-catalogs/shimano.md#1995-full-range-reconciliation--applied-and-validated-2026-11-22).
 - Continue comparing descriptions at the 255-character limit and generic bike-link identities with source evidence using `quality-report.js`.
 
