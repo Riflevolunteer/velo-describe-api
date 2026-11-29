@@ -206,6 +206,29 @@ The guarded transaction inserted one component and updated two specs, with zero 
 
 To restore, clear the two applied links, restore their `updated_at` to `2026-10-08 21:15:18`, revert the generator overrides, and remove 12895 after checking for other references.
 
+### 1986 Super Mountain Bike component link review — 2026-11-29
+
+Bike 307, source 142. Before the update, the bike had three links across 16 specs and the generator agreed with all 294 live mappings for the 1986 Colnago catalogue. Page 13 gives nickel-chrome Columbus Super Mountain tubing, the Shimano AL 11 group, ITM bars and stem, Shimano chain and freewheel, Ambrosio California rims, ACI 2 mm stainless spokes, special tyres and tubes, and a Concor Mountain-Pro saddle in the MODA grid finish. The individual AL 11 values in the CSV were derived from the group statement. [Colnago Super Mountain Bike, p. 13](https://2velo.com/wp-content/uploads/2016/03/colnago-19860013.jpg).
+
+| Spec | Proposed link or decision |
+| --- | --- |
+| Front derailleur 5615, rear derailleur 5616 and rims 5626 | Keep **2458 Shimano FD-AL11**, **4446 Shimano RD-AL11** and **12686 Ambrosio California**. The existing rim record is sourced to this catalogue. The catalogue gives no rim dimensions. |
+| Saddle 5629 | Link to **12895 Selle San Marco Concor Mountain-Pro**. The Super and Master pages explicitly name the same saddle model and MODA grid finish. The photographed Super has the gold grid cover. Use the existing record sourced to the same catalogue. [Colnago Master Mountain Bike, p. 14](https://2velo.com/wp-content/uploads/2016/03/colnago-19860014.jpg). |
+| Crankset 5617 | Provisionally link to **1797 Shimano FC-6206, 600EX Biopace triple**. The photo shows a silver five-arm spider and lettered crank arm with dark, windowed triple rings. These details agree with Shimano's FC-6206 illustration and its gun-metal chainring option. **1776 FC-B124** shares the Biopace triple layout and was documented by Shimano in February 1986. The photo lacks a readable code, so the model remains a photo-based identification. [Shimano 1986 crankset guide](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1986_scan_20_main_image.jpg) · [Shimano FC-B124 drawing](https://si.shimano.com/en/pdfs/ev/FC-B124-0720/EV-FC-B124-0720A.pdf). |
+| Brakes 5619 and brake levers 5620 | The photo shows cantilevers and separate flat-bar levers. **1003 BR-AT50** and **448 BL-AT50** are period candidates. Shimano's 1986 catalogue also shows **980 BR-MC70** and **428 BL-M700**. The photo does not resolve the arm, clamp or pivot markings. Leave both links open. [Shimano 1986 off-road components](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1986_scan_19_main_image.jpg). |
+| Shifters | The bike has no dedicated Shifters spec. **7164 Shimano SL-MT50** is explicitly an AL-11 finger shifter on Shimano's 1984 p. 59, and the current DB dates extend through 1987. The photo shows bar-mounted controls without enough detail to distinguish SL-MT50 from other period friction shifters such as **7192 SL-AT50**. Leave it as a candidate with no new spec row. [Shimano June 1984 dealer catalogue, p. 59](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1984_page_59_main_image.jpg). |
+| Pedals 5621 and seatpost 5618 | Black platform pedals are visible. **3966 PD-MX15** and **7557 PD-GX10** both have period evidence and the photo does not settle the model. The post has no readable model marking. |
+| Handlebar 5622 and stem 5623 | The catalogue names ITM and the photo shows a braced Bullmoose-style cockpit. It gives no ITM model code. Existing ITM 500 ATB 9471 and Pioneer 9472 records document other stem forms from 1988. |
+| Frame 5614, chain 5624, freewheel 5625, spokes 5627 and tyres 5628 | The source wording describes the tubing, Shimano drivetrain parts, ACI stainless spokes and tyres. No additional exact component models can be identified from those details. |
+
+#### Applied saddle and crankset links — 2026-11-29
+
+On approval, linked Crankset 5617 to Shimano FC-6206 **1797** from the photo evidence and Saddle 5629 to Selle San Marco Concor Mountain-Pro **12895** from the printed specification. Both links were previously NULL. The live bike has five links across 16 specs. The generator overrides cover the 1986 Super Mountain Bike and retain the original spec values and source 142. The guarded transaction updated two rows and affected zero rows on replay.
+
+The generator comparison across 118 catalogues and 24,825 specs reproduced the 15 pre-existing differences. Integrity reported zero errors and identical review findings. All 14 test suites passed.
+
+To restore the prior state, clear the two links, set both `updated_at` values to `2026-10-08 21:15:18` and revert the Super-specific generator overrides.
+
 ### 1986 Raid component link review — 2026-11-29
 
 Bike 304, source 142. Before the update, the Raid had four links across 17 specs and the generator agreed with all 294 live mappings for the 1986 Colnago catalogue. The Raid's model page prints Shimano FD. AL 11 as a group, Universal brakes, a black engraved 3ttt Mod. 84 cockpit, Shimano chain and freewheel, black anodized Ambrosio Elite Aero rims, Gommitalia tubulars and a Concor saddle in MODA grid colours. The separate component lines derived from the groups should be checked against the illustration. [Colnago Raid catalogue page, p. 10](https://2velo.com/wp-content/uploads/2016/03/colnago-19860010.jpg).
@@ -356,7 +379,7 @@ To restore the prior state, relink 5590 and 5608 to 4890, set their `updated_at`
   bikes have no Shifters spec line naming this component. Do not create one
   by treating the derailleur/group wording as an individually specified
   shifter. Other AL11-labelled crank, brake, lever, pedal and post lines
-  do not establish exact models; kept unlinked.
+  do not establish exact models. The later [1986 Super Mountain Bike review](#1986-super-mountain-bike-component-link-review--2026-11-29) linked its crankset based on the photo.
 - 1988 Master Mountainbike AL 11 SIS (742): all eight group-derived lines
   remain unlinked. Original Colnago p27 explicitly says "AL 11 SIS" in
   multiple languages, but gives no individual model codes. Known AL11

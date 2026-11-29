@@ -2727,6 +2727,7 @@ const COMPONENT_OVERRIDES = {
     'shimano 600 ax': [{ from: 1981, to: 1984, id: 126 }], // Shimano GB-210 / BB-6200, 600EX
   },
   Cranksets: {
+    'shimano al 11': [{ bike: 'Super Mountain Bike', from: 1986, to: 1986, id: 1797 }, { id: undefined }], // Colnago: FC-6206 Biopace triple by photo.
     'suntour xcu 48 38 28t powering': [{ bike: 'Ocelot', from: 1991, to: 1991, id: 8005 }], // 1991 Bianchi: CW-XU00 inferred from group and gearing.
     'suntour xce 48 38 28t powering': [{ bike: 'Ibex', from: 1991, to: 1991, id: 2002 }],
     'suntour xct 48 38 28t powering': [{ bike: 'Nyala', from: 1991, to: 1991, id: 8004 }],
@@ -3278,8 +3279,12 @@ const COMPONENT_OVERRIDES = {
     'suntour xc 9000 48 38 28t': [{ from: 1989, to: 1989, id: 1996 }], // CW-XC00
   },
   Saddles: {
-    // The reviewed Colnago Mountain-Pro fitment covers the 1986 model in MODA finish.
-    'concor mountain pro in moda grid colours': [{ bike: 'Master Mountain Bike', from: 1986, to: 1986, id: 12895 }, { id: undefined }],
+    // The 1986 Colnago Master and Super pages name the same saddle in MODA finish.
+    'concor mountain pro in moda grid colours': [
+      { bike: 'Master Mountain Bike', from: 1986, to: 1986, id: 12895 },
+      { bike: 'Super Mountain Bike', from: 1986, to: 1986, id: 12895 },
+      { id: undefined },
+    ],
     'concor mountain pro': [
       { bike: 'Super Mountain Bike', from: 1987, to: 1987, id: null },
       { bike: 'Master Mountain Bike', from: 1987, to: 1987, id: null },
