@@ -658,9 +658,10 @@ saddle 12895's `year_to` to 1987 and description to
   with the four-option heading and is not securely corroborated elsewhere:
   retained in raw transcription uncertainty notes, excluded from CSV.
 - Group fan-out follows the established Colnago approach. Links are period
-  family defaults, not independently printed part codes. Gold C-Record uses
-  specific Delta Gold 579; other family links preserve the brochure's stated
-  gold finish/exceptions in Extras. C-Record FD 2283 / RD 4133 / crank 1482 /
+  family defaults, not independently printed part codes. The original import
+  used Delta Gold 579 for Gold C-Record; the later Collection review below
+  supersedes that choice for bike 1163. Other family links preserve the brochure's
+  stated gold finish/exceptions in Extras. C-Record FD 2283 / RD 4133 / crank 1482 /
   brakes 560 / lever 214 / pedals 3693 / post 5737; Chorus FD 2286 / RD 4108 /
   crank 1487 / brake 565 / lever 220 / pedals 3700 / post 5742.
 - Dura-Ace FD 2511 / RD 4505 / crank 1820 / brake 993 / post 5893;
@@ -692,3 +693,39 @@ saddle 12895's `year_to` to 1987 and description to
   every new bike/spec points at source 377, country NULL. Re-ran all 930 SQL
   statements: every INSERT/UPDATE affected zero rows. Colnago totals now
   82 bikes / 1330 specs / 684 links across 1979, 1986-88, 1991 and 1992.
+
+### 1991 C35 Collection C-Record Gold component link review — 2026-11-29
+
+Bike **1163**, source **377**. Live readback found eight links across 16
+specs. The generator and live DB agreed on all 351 specs in the 1991
+catalogue. The Collection uses five-spoke carbon wheels. The Competition
+on the facing page uses Ambrosio rims and Formula Inox spokes. The
+Collection prose gives the gold-plated C-Record Syncro and Dura-Ace 8V
+as separate choices. The photograph shows the gold build. [1991 Colnago
+catalogue, scan 02](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpxgd5cvQeJ3HdYUIKPg9DoUh05YlxhggHwejNITGqe6OX_c2BxiKvql133c6uxBCnhQLdgwDzRG7Ip8rlJYb2AquCldpNfeFAjFOsCsH5Rj2TGSp13p7MHpJZWugRgOXBsrRw_a_7OjbJ/s1600/Colnago+catalog+1991+%25282%2529.png).
+
+| Spec | Proposed decision |
+| --- | --- |
+| Rims **19757** | Add **Colnago C35 five-spoke carbon tubular wheelset** under Colnago, in **Wheel(sets)**, and move the existing spec to the **Wheelset** label, preserving the value and raw label. Colnago's 1989 brochure shows the signed wheelset, the 1991 text specifies it on the Collection, and p. 7 of the 1992 catalogue lists the five-spoke monocoque wheels as equipment. Colnago's name is on the wheels. The sources give no supplier code, diameter or hub format for this spec. **6968** is an alloy clincher and **10612** is the separately identified Aerospoke design. Record 1989–92 as the bounds of the period catalogue evidence reviewed. [1989 brochure, p. 3](https://bikalog.org/api/view/Colnago/1989/colnago-1989-c35.pdf#page=3) · [1992 equipment page](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1992-colnago-catalog-p07.jpg) · [Powerhouse C35](https://collection.powerhouse.com.au/object/154655). |
+| Tyres **19758** | Add and link **Gommitalia Colnago Servizio Corse tubular** at OEM model level. The 1991 catalogue calls the coloured Gommitalia tubulars special for Colnago. The museum bike's yellow front tubular is visibly marked Gommitalia, Colnago and Servizio Corse, and the early brochure shows the same yellow tyre with the paired black labels. Use 1989–91 as documented fitment bounds and leave width, casing and colour options unspecified. The Gommitalia brand exists and has no matching OEM row. [Powerhouse front view](https://imagedelivery.net/znDGKaxxskgDbNUpqPVRFg/ph-collection-media/images/1930580.jpg/w=1600,q=80,metadata=keep) · [1989 brochure, p. 3](https://bikalog.org/api/view/Colnago/1989/colnago-1989-c35.pdf#page=3). |
+| Pedals **19754** | Provisionally replace **3693** (305/501 toe-clip pedal) with **3694**, Campagnolo **SGR-1 / A610**. The 1991 photograph shows a compact gold-and-dark pedal with no external toe cage. The clearer 1989 brochure and the museum example show the matching enclosed clipless body. Campagnolo's dealer parts illustration identifies that body as A610. The 1991 brochure gives no pedal code for the Gold build and the DB link would describe the base model. [Campagnolo dealer parts catalogue, p. 84](https://ebykr.com/library/campagnolo-dealer-parts-catalog-1988/#page-84) · [Powerhouse C35](https://collection.powerhouse.com.au/object/154655). |
+| Brakes **19752** | Propose removing the existing **579 Delta C-Record Gold** default and leaving the model open for this spec. The 1991 catalogue names the group only, and the caliper appears more like the compact side-pull in the 1989 and 1992 C35 images than a Delta with its triangular cover. The 1989 museum C35 clearly has a gold side-pull with a blue Cobalto centre bolt. That makes **Gold Cobalto** the leading candidate. The 1991 photo leaves the centre bolt unresolved. Standard silver Cobalto **561** ends in 1988 and there is no exact gold Cobalto row. A front-on photo of the 1991 catalogue build or a documented matching specimen would justify a scoped replacement. [Powerhouse front view](https://imagedelivery.net/znDGKaxxskgDbNUpqPVRFg/ph-collection-media/images/1930580.jpg/w=1600,q=80,metadata=keep) · [1992 C35, p. 2](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1992-colnago-catalog-p02.jpg) · [Campagnolo Record, January 1991, p. 6](https://ebykr.com/library/campagnolo-catalog-1991/#page-6). |
+| Shifters **19747** | Leave open. Colnago specifies Syncro but gives no Campagnolo sprocket count or insert code. The 8V in the heading identifies the Shimano alternative. Campagnolo's January 1991 table documents eight-speed Syncro on Record, but a 1994 road test of a Gold C35 loaned by Colnago documents 14 gears. Earlier Syncro II **5971** covers 6/7-speed assemblies and later **5998** starts in 1992. An original lever and insert or a coded build sheet would distinguish them and an uncoded 1991 eight-speed version. [Campagnolo Record, January 1991, p. 6](https://ebykr.com/library/campagnolo-catalog-1991/#page-6) · [1994 C35 road test](https://www.independent.co.uk/life-style/motoring/motoring-the-day-i-fell-off-my-ferrari-it-was-bright-and-brash-it-was-like-a-bat-out-of-hell-stephen-wood-on-and-off-the-new-colnagoferrari-1427245.html). |
+| Handlebars **19755**, stem **19756** | Leave open. The 1991 catalogue identifies engraved 3ttt parts. The museum example's bar reads Competizione, which supports a family lead. Its bend code is unavailable and the catalogue image gives no model marking for either part. The gold-coloured quill in the image alone cannot establish AR, AR84 or another 3ttt model. [Powerhouse front view](https://imagedelivery.net/znDGKaxxskgDbNUpqPVRFg/ph-collection-media/images/1930580.jpg/w=1600,q=80,metadata=keep). |
+| Front derailleur **19748**, rear derailleur **19749**, crankset **19750**, seatpost **19751**, brake levers **19753**, saddle **19759** | Retain C-Record FD **2283**, R010 **4133**, C-Record crank **1482**, aero C-Record post **5737**, Power Grade levers **214** and explicitly named Regal **5561**. Treat the Campagnolo IDs as period group defaults. The photograph and group text do not establish exact mounting details, gearing, post length (both lengths in Campagnolo's catalogue) or which version of a finished part shipped. |
+| Frame **19745**, fork **19746**, extras **19760** | Retain the printed carbon-fibre frame, Precisa fork and finish notes as source text. |
+
+#### Applied and validated — 2026-11-29
+
+On approval, added wheelset **12897** (1989–92) and tubular **12898**
+(1989–91), both sourced to 377. Added Colnago to the Wheel(sets) brand index.
+Spec **19757** moved from Rims label 30 to Wheelset label 53 and linked to
+12897. Tyres **19758** linked to 12898. Pedals **19754** moved from 3693 to
+**3694** and brakes **19752** moved from 579 to NULL. The source wording,
+raw labels and spec IDs were preserved. The six other links on bike 1163
+were retained, for nine links across 16 specs. The catalogue generator
+captures the four decisions for this build, including an explicit NULL for
+the brake model. Readback confirmed the approved scope and both new rows.
+Replaying the transaction affected zero rows. The 118-catalogue comparison
+returned the same 15 unrelated pre-existing findings with zero gains or
+changes. The integrity report found zero errors, and all 14 test files passed.

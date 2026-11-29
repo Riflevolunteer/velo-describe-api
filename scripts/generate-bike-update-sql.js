@@ -553,6 +553,7 @@ const SHARED_LABEL_POSITIONS = new Map([
   ['Shifting Brake Levers', 'Shifters'],
   ['Wheelset', 'Rims'],
 ]);
+const C35_COLLECTION_GOLD = 'C35 Collection C-Record Gold';
 const CINELLI_1994_INTEGRATED_CONTROLS = new Map([
   ['Genius Strada', { shifters: 'campagnolo record ergopower', brakeLevers: 'campagnolo record' }],
   ['Proxima', { shifters: 'campagnolo stratos ergopower', brakeLevers: 'campagnolo stratos' }],
@@ -2157,7 +2158,10 @@ const COMPONENT_OVERRIDES = {
     'shimano dura ace 8v': [{ from: 1991, to: 1991, id: 993 }],
     'shimano dura ace 8v sti': [{ from: 1991, to: 1991, id: 993 }],
     'campagnolo c record 8v syncro': [{ from: 1991, to: 1991, id: 560 }],
-    'campagnolo c record syncro gold plated': [{ from: 1991, to: 1991, id: 579 }],
+    'campagnolo c record syncro gold plated': [
+      { bike: C35_COLLECTION_GOLD, from: 1991, to: 1991, id: null }, // Gold Cobalto is plausible; the catalogue gives only the group.
+      { from: 1991, to: 1991, id: 579 },
+    ],
     'campagnolo chorus 8v syncro': [{ from: 1991, to: 1991, id: 565 }],
     'campagnolo olympus 8v': [{ from: 1991, to: 1991, id: 577 }],
     'campagnolo centaur 8v': [{ from: 1991, to: 1991, id: 564 }],
@@ -4483,7 +4487,10 @@ const COMPONENT_OVERRIDES = {
     'shimano dura ace 8v': [{ from: 1991, to: 1991, id: 3971 }],
     'shimano dura ace 8v sti': [{ from: 1991, to: 1991, id: 3971 }],
     'campagnolo c record 8v syncro': [{ from: 1991, to: 1991, id: 3693 }],
-    'campagnolo c record syncro gold plated': [{ from: 1991, to: 1991, id: 3693 }],
+    'campagnolo c record syncro gold plated': [
+      { bike: C35_COLLECTION_GOLD, from: 1991, to: 1991, id: 3694 }, // Pictured SGR-1 clipless pedal, provisionally identified.
+      { from: 1991, to: 1991, id: 3693 },
+    ],
     'campagnolo chorus 8v syncro': [{ from: 1991, to: 1991, id: 3700 }],
     'campagnolo olympus 8v': [{ from: 1991, to: 1991, id: null }],
     'campagnolo centaur 8v': [{ from: 1991, to: 1991, id: null }],
@@ -5614,6 +5621,7 @@ const COMPONENT_OVERRIDES = {
     // 1987 Peugeot (FR) PX CA W 'Dolomites': maker not printed; Neo Pro is Wolber's model (the 1987 US PX / PX 10 print "Wolber Neo Pro"). Judgement call 2026-11-02.
     'tubulars 700 neo pro': [{ from: 1978, to: 1990, id: 6923 }], // Wolber Neo Pro
     'clement tubulars mod colnago': 6743, // Clement Colnago (1979 Colnago Mexico / Mexico Oro)
+    'coloured gommaitalia tubulars special for colnago': [{ bike: C35_COLLECTION_GOLD, from: 1991, to: 1991, id: 12898 }],
     // 1979 Colnago Super / Saronni / International / Roger de Vlaeminck / Export: no maker printed, read
     // as the Clement Colnago the Mexico sheet names.
     'colnago super corsa tubulars': [{ from: 1979, to: 1979, id: 6743 }],
@@ -5668,6 +5676,7 @@ const COMPONENT_OVERRIDES = {
   },
   'Wheel(sets)': {
     'campagnolo shamal': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 6962 }], // Tubular tyres in the same spec table.
+    'five spoke carbon fibre wheels': [{ bike: C35_COLLECTION_GOLD, from: 1991, to: 1991, id: 12897 }],
   },
   Rims: {
     // c.1991 MBK Course: explicit table identities; no date expansion.
@@ -6130,9 +6139,13 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
         } else {
           for (const part of splitCellValue(expandLabel(labels[i]), valueText)) {
             let label = part.label;
-            if (isGeniusStrada(catalogue, title) && label === 'Rims' && normalizeForMatch(part.valueText) === 'campagnolo shamal') {
-              // Cinelli used the rims column for the complete Shamal wheelset.
-              label = 'Wheelset';
+            if (label === 'Rims') {
+              const rimValue = normalizeForMatch(part.valueText);
+              if ((isGeniusStrada(catalogue, title) && rimValue === 'campagnolo shamal') ||
+                (catalogue === '1991 Colnago catalogue' && title === C35_COLLECTION_GOLD && rimValue === 'five spoke carbon fibre wheels')) {
+                // These catalogue entries describe complete wheelsets.
+                label = 'Wheelset';
+              }
             }
             rowSpecs.push({ label, rawLabel: labels[i], valueText: part.valueText });
           }

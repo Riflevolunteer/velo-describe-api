@@ -6,6 +6,15 @@ Leave-unlinked calls and reviewed-but-not-linked cases for `bike_spec.component_
 
 General rule: brand-only, size/material-only, either/or and house-part specs can correctly remain unlinked. Do not infer a model from bare `Campagnolo`.
 
+## 1991 Colnago C35 Collection C-Record Gold — applied review, 2026-11-29
+
+Keep shifters **19747**, handlebars **19755** and stem **19756** unlinked.
+The catalogue gives no Syncro insert or 3ttt model code. The earlier
+museum C35 identifies the handlebar family and shows Gold Cobalto brakes.
+On approval, cleared Gold Delta **579** from spec **19752** and added a
+bike-scoped NULL override. Gold Cobalto remains a candidate pending clearer
+1991 evidence. [Fitment review](known-catalogs/colnago.md#1991-c35-collection-c-record-gold-component-link-review--2026-11-29).
+
 ## 1988 Colnago Super Sprint International — read-only review, 2026-11-29
 
 Keep the group-derived shifters, derailleurs, seatpost, brakes and levers
