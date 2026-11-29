@@ -673,6 +673,7 @@ const mbk1991Trainers = ['C207 Trainer', 'C207D Trainer'];
 const MIYATA_FREEHUB_CLUSTERS = {
   '1979_miyata_spec.csv': '6 speed for shimano 600ex freehub 13 28 teeth',
   '1980_miyata_spec.csv': 'shimano 6 speed for 600ex freehub 13 28 teeth',
+  '1981_miyata_spec.csv': 'shimano 600 ex freehub silver 13 15 17 19 21 24 teeth',
 };
 
 const mbk1991Cassettes = [
@@ -2136,6 +2137,7 @@ const COMPONENT_OVERRIDES = {
     'fichtel & sachs torpedo duomatic': [{ from: 1964, to: 1973, id: 2700 }], // Torpedo Duomatic Model 102 & 101 (DA / RA 40 E)
   },
   Brakes: {
+    'shimano new 600 ex': [{ bike: '912', from: 1984, to: 1985, id: 970 }, { id: undefined }], // Miyata 912: BR-6207, provisional for 1985.
     'dia compe #610 center pull': [
       { bike: '610', from: 1980, to: 1980, id: 656 },
       { bike: '210', from: 1980, to: 1980, id: 656 },
@@ -2901,6 +2903,10 @@ const COMPONENT_OVERRIDES = {
     'shimano 600 ax': [{ from: 1981, to: 1984, id: 126 }], // Shimano GB-210 / BB-6200, 600EX
   },
   Cranksets: {
+    // Miyata 912: Shimano lists FC-6200 as LD with both 39T and 42T inner rings.
+    'shimano 600exld 52x42 teeth 170mm alloy cranks': [{ bike: '912', from: 1979, to: 1979, id: 1793 }, { id: undefined }],
+    'shimano 600 ex ld type alloy 52 x 42 teeth 170mm cranks': [{ bike: '912', from: 1982, to: 1982, id: 1793 }, { id: undefined }],
+    'shimano 600ex ld 52 x 42 teeth': [{ bike: '912', from: 1983, to: 1983, id: 1793 }, { id: undefined }],
     'shimano 600exld 52x42 teeth 170mm cranks alloy': [{ bike: '912', from: 1980, to: 1980, id: 1793 }, { id: undefined }], // 1980 Miyata: FC-6200 LD.
     'sakae silstar 5dxc 52x40 teeth 165mm cranks (for 19 1 2" 21") 170mm cranks (for 23" 25")': [{ bike: '110', from: 1980, to: 1980, id: 12920 }, { id: undefined }], // 1980 Miyata and Sakae P-5: SNS-5DXC.
     'sakae silstar 5dxc 52x40 teeth 165mm cranks': [{ bike: '110L', from: 1980, to: 1980, id: 12920 }, { id: undefined }],
@@ -3098,7 +3104,7 @@ const COMPONENT_OVERRIDES = {
     'sr si 5drg ah 165mm (19 1 2" 21" frames) & 170mm (23" 25") alloy cranks': [{ bike: '310', from: 1981, to: 1981, id: 7876 }], // 1981 Miyata: printed component; see known-catalogs/miyata.md.
     'sr custom 5rg alloy 52 x 47 x 36 teeth 165mm (19 1 2" 21" frames) & 170mm (23" 25") alloy crank': [{ bike: '610', from: 1981, to: 1981, id: 8251 }], // 1981 Miyata: printed component; see known-catalogs/miyata.md.
     'sr custom 5rg alloy 52 x 39 teeth 165mm (19 1 2" 21" frames) & 170mm (23" 25") alloy cranks': [{ bike: '710', from: 1981, to: 1981, id: 8251 }], // 1981 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano 600 ex ld type alloy 52 x 39 teeth 170mm cranks': [{ bike: '912', from: 1981, to: 1981, id: 7498 }], // 1981 Miyata: printed component; see known-catalogs/miyata.md.
+    'shimano 600 ex ld type alloy 52 x 39 teeth 170mm cranks': [{ bike: '912', from: 1981, to: 1981, id: 1793 }], // 1981 Miyata: FC-6200 LD.
     'shimano 600 ax (dd) 53 x 42 teeth 170mm cranks': [{ bike: 'Pro Miyata', from: 1981, to: 1981, id: 1787 }], // 1981 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano dura ace ax (dd) anodized alloy 53 x 42 teeth with 170mm cranks': [{ bike: 'Team Miyata', from: 1981, to: 1981, id: 1826 }], // 1981 Miyata: printed component; see known-catalogs/miyata.md.
     'sakae silstar 5sd ii ah 52x40 teeth with alloy chain guard 165mm cranks (for 19 1 2" 21") 170mm cranks (for 23" 25" 27")': [{ bike: '400', from: 1979, to: 1979, id: 7878 }], // 1979 Miyata: printed component; see catalogue review notes.
@@ -3957,6 +3963,8 @@ const COMPONENT_OVERRIDES = {
     'course steel bend': 2901, // 1980 Peugeot PH 10: Franco Belge 354, as the 1979 'steel course'
   },
   Stems: {
+    'sr royal km forged alloy extension: 70mm (500mm frame) 80mm (550mm) 100mm (570mm 600mm) 120mm (630mm)': [{ bike: '912', from: 1982, to: 1982, id: 12919 }, { id: undefined }],
+    'sr aerox anodized': [{ bike: '912', from: 1986, to: 1986, id: 12923 }, { id: undefined }], // Sakae P-7 names the Aerox stem AE.
     'sakae ry km forged alloy': [{ bike: '912', from: 1980, to: 1980, id: 12919 }, { id: undefined }], // 1980 Miyata: Royal KM.
     // 1989 De Rosa p. 5 shows the 2002 marking on the signed stem.
     '3ttt pantographed': [{ bike: '35° Anniversario', from: 1989, to: 1989, id: 8309 }, { id: undefined }],
@@ -4518,7 +4526,7 @@ const COMPONENT_OVERRIDES = {
     'shimano bl z325 dual levers': [{ bike: '100', from: 1987, to: 1987, id: 7225 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano bl z325bq': [{ bike: '112', from: 1987, to: 1987, id: 7225 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano bl z325b': [{ bike: '312', from: 1987, to: 1987, id: 7225 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano new 600ex aero levers': [{ bike: 'Carbon Tech 1000', from: 1987, to: 1987, id: 421 }, { bike: '912', from: 1987, to: 1987, id: 421 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
+    'shimano new 600ex aero levers': [{ bike: 'Carbon Tech 1000', from: 1987, to: 1987, id: 421 }, { bike: '912', from: 1987, to: 1987, id: 422 }], // 1987 Miyata 912: BL-6209, Shimano P-23A.
     'shimano new dura ace aero levers': [{ bike: 'Carbon Tech 5000', from: 1987, to: 1987, id: 434 }, { bike: 'Carbon Tech 3000', from: 1987, to: 1987, id: 434 }, { bike: 'Aero Miyata', from: 1987, to: 1987, id: 434 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'dia compe 164 hooded lever': [{ bike: '90', from: 1983, to: 1983, id: 8873 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'dia compe agc250 levers': [{ bike: 'Pro Miyata', from: 1983, to: 1983, id: 279 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
@@ -5043,6 +5051,8 @@ const COMPONENT_OVERRIDES = {
     'shimano pd 731': [{ from: 1989, to: 1989, id: 7198 }], // PD-M731
   },
   'Seat Posts': {
+    'sr ct p5 pillar': [{ bike: '912', from: 1983, to: 1983, id: 5857 }, { id: undefined }],
+    'sr custom p5': [{ bike: '912', from: 1984, to: 1984, id: 5857 }, { id: undefined }],
     'alloy sre 105': [...mbk1988Links(['MGT41 Grand Touring'], 11343), { id: undefined }],
     // Explicit NS-3 fitments: Miyata 1987 and Bianchi 1990/91/92.
     // NS-1, NS-3C and unnamed Strong posts have no established alias here.
@@ -5481,6 +5491,7 @@ const COMPONENT_OVERRIDES = {
     '7 speed 13 23t': [...mbk1991Cassettes, { id: undefined }],
     '6 speed for shimano 600ex freehub 13 28 teeth': [{ bike: '912', from: 1979, to: 1979, id: 1200 }, { id: undefined }],
     'shimano 6 speed for 600ex freehub 13 28 teeth': [{ bike: '912', from: 1980, to: 1980, id: 1200 }, { id: undefined }],
+    'shimano 600 ex freehub silver 13 15 17 19 21 24 teeth': [{ bike: '912', from: 1981, to: 1981, id: 1200 }, { id: undefined }],
     'shimano 600 ax cassette six speed 14 21t': [{ bike: 'Professional 10 S', from: 1981, to: 1981, id: 1197 }, { id: undefined }], // 600 AX family. Only the endpoints and sprocket count are printed.
     'dura ace ex cassette six speed 14 21t': null, // Existing Dura-Ace EX specimen is 13–23T.
     'shimano 11 28 7 speed': [{ bike: 'Velociraptor', from: 1994, to: 1994, id: 8714 }, { id: undefined }], // SI-R110B specifies CS-HG50-C for Alivio.
@@ -5644,7 +5655,6 @@ const COMPONENT_OVERRIDES = {
     'shimano 600 ug silver 13 15 17 19 21 24 teeth': [{ bike: '912', from: 1982, to: 1982, id: 1200 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano dura ace ex ug freehub gold 13 14 16 18 20 22 teeth': [{ bike: 'Team Miyata', from: 1982, to: 1982, id: 1210 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano dura ace ex ug gold 13 14 15 16 17 18 20 teeth': [{ bike: 'Aero Miyata', from: 1982, to: 1982, id: 12880 }], // The 1982 Miyata catalogue lists all seven sprockets and the AX Freehub pairing.
-    'shimano 600 ex freehub silver 13 15 17 19 21 24 teeth': [{ bike: '912', from: 1981, to: 1981, id: 1200 }], // 1981 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano 600 ex freehub silver 13 14 16 18 20 22 teeth': [{ bike: 'Pro Miyata', from: 1981, to: 1981, id: 1200 }], // 1981 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano dura ace ex freehub gold 13 14 16 18 20 22 teeth': [{ bike: 'Team Miyata', from: 1981, to: 1981, id: 1210 }], // 1981 Miyata: printed component; see known-catalogs/miyata.md.
     'sun tour pro compe 14 28 teeth gold': [{ bike: '1000', from: 1979, to: 1980, id: 2242 }], // Miyata 1000: five-speed rear cluster in both model pages.
@@ -6046,6 +6056,11 @@ const COMPONENT_OVERRIDES = {
     'five spoke carbon fibre wheels': colnago1991Links(C35_COLLECTIONS, 12897),
   },
   Rims: {
+    'wolber alpina 700c sha urethane rim tape': [
+      { bike: '912', from: 1987, to: 1987, id: 12924 },
+      { from: 1987, to: 1987, id: null }, // The 1987 review covered only the 912.
+      { id: undefined },
+    ],
     '700c model 20a alloy': [{ bike: '912', from: 1980, to: 1980, id: 4922 }, { id: undefined }], // 1980 Miyata p. 3 names Araya and shows its decal.
     'weinmann 913 polished double eyeletted': [...mbk1988Links(['C757 Prolight'], 4879), { id: undefined }],
     mavic: [{ bike: 'Pro Race', from: 1986, to: 1987, id: null }, { id: undefined }], // MBK shows a folding tyre and names no rim model.

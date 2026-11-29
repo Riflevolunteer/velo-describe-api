@@ -23,7 +23,6 @@ Keep actions here; use [existing notes](.agents/skills/ingest-component-catalog/
 
 ## Data quality
 
-- Approve and apply the Miyata 912 link corrections for the LD cranks, Royal KM stem, CT-P5 seatposts, 1984 calipers and 1987 aero levers, plus the 1981 cassette label. Decide on the provisional 1985 calipers and the optional Sakae AE and Wolber Alpina records. [Catalogue evidence and exact spec IDs](.agents/skills/ingest-bike-specs/references/known-catalogs/miyata.md#912-component-link-review--2026-11-30).
 - Standardise hub records across the database to one component per hub model and separate Front Hub and Rear Hub bike links. Audit existing paired records and links, retain the original catalogue wording, and represent documented hubsets by grouping their front and rear components. Backfill each position where fitment evidence supports it, and validate the migration and catalogue regeneration. [Existing hub overlap review](.agents/skills/ingest-component-catalog/references/known-catalogs/shimano.md#1995-full-range-reconciliation--applied-and-validated-2026-11-22).
 - Continue comparing descriptions at the 255-character limit and generic bike-link identities with source evidence using `quality-report.js`.
 

@@ -3,11 +3,12 @@
 ## 912 component link review — 2026-11-30
 
 Reviewed the nine loaded Miyata 912s, model years 1979–87, across sources
-386, 401, 402, 403, 406, 404, 405, 349 and 407. The live database has
-189 specs and 116 links. The read-only comparison of the nine maintained
+386, 401, 402, 403, 406, 404, 405, 349 and 407. The baseline had 189
+specs and 116 links. The read-only comparison of the nine maintained
 CSV files with the database agreed on all 2,706 specs across the catalogues.
-The 1988 catalogue corroborates a rim identity below. Proposals cover the
-912s already loaded. Database and generator changes are pending approval.
+The 1988 catalogue corroborates a rim identity below. The approved changes
+were applied to the loaded 912s, including the provisional caliper link and
+both new records.
 
 ### Supported changes using existing records
 
@@ -20,15 +21,15 @@ The 1988 catalogue corroborates a rim identity below. Proposals cover the
 | 1984 | Calipers 21147 → Shimano BR-6207 **970**. | The Canadian scan is dated Nov. 1983 and lists New 600-EX. Shimano's Aug. 1983 instructions name BR-6207. Row 970 covers both 49 and 57 reach variants. [Miyata p. 24](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2084.pdf#page=24), [Shimano N-27](https://si.shimano.com/en/pdfs/si/N-27/SI-N-27-000-00-ENG.pdf) |
 | 1987 | Aero brake levers 22185: BL-6208 **421** → BL-6209 **422**. | The chart explicitly specifies aero levers on the 912. Shimano routes BL-6209's cable along the handlebar. Its BL-6208 sheet shows external routing. [Miyata p. 26](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2087.pdf#page=26), [Shimano P-23A](https://si.shimano.com/en/pdfs/si/P-23A/SI-P-23A-000-00-ENG.pdf), [Shimano N-91](https://si.shimano.com/en/pdfs/si/N-91/SI-N-91-000-00-ENG.pdf) |
 
-### Provisional link and optional new records
+### Provisional link and new records
 
-- **1985 calipers 21483:** BR-6207 **970** is the preferred provisional link.
+- **1985 calipers 21483:** linked provisionally to BR-6207 **970**.
   The 912 still has the earlier New 600 EX group and the photograph shows
   external lever cables. Shimano's 1985 New 600EX advertisement specifies
   BR-6207 for that group. BR-6208 appears in Shimano instructions dated
   Sept. 1985. The Miyata chart gives the group alone, and the photograph
   cannot identify the caliper number. [Miyata pp. 6 and 17](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2085.pdf), [1985 Shimano advertisement](https://magenta.net.au/Documents/Freewheeling32-SCREEN.pdf), [Shimano N-91](https://si.shimano.com/en/pdfs/si/N-91/SI-N-91-000-00-ENG.pdf)
-- **1986 stem 18818:** a new **Sakae AE, Aerox** stem record, attested
+- **1986 stem 18818:** linked to new **Sakae AE, Aerox (12923)**, attested
   1982–86, with Sakae source 122 for the maker specification and Miyata
   source 349 for the 912 fitment. P-7 p. 7 gives forged, anodized Super
   Duralumin, a 22.2 mm quill, 135 mm length and 85/95/105/115 mm
@@ -36,10 +37,10 @@ The 1988 catalogue corroborates a rim identity below. Proposals cover the
   extension unspecified. The closest legacy stem, 6657 Aero, is a 337 g
   specimen marked Custom and R. P-7 p. 8 distinguishes Custom-R from AE.
   [Sakae P-7 pp. 7–8](https://www.bikecatalogs.com/download/2236#page=7), [Miyata p. 22](https://sscycleworks.com/galleries/bike-museum/1986-miyata-catalog-compressed.pdf#page=22)
-- **1987 rims 22183:** a new **Wolber Alpina 700C S.H.A.** fitment record,
+- **1987 rims 22183:** linked to new **Wolber Alpina 700C S.H.A. (12924)**,
   attested 1987–88, sourced to 407 for the loaded 912. The 1987 chart
   names the rim and specifies urethane rim tape for the bike. The 1988
-  912 repeats the rim model. The Wolber rim inventory has no exact row.
+  912 repeats the rim model. The pre-change Wolber inventory had no exact row.
   Keep the catalogue designation and omit unstated rim measurements.
   [Miyata 1987 p. 26](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2087.pdf#page=26), [Miyata 1988 specifications](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2088.pdf)
 
@@ -76,6 +77,35 @@ The 1988 catalogue corroborates a rim identity below. Proposals cover the
   the Pro Miyata's Levin Alloy. The 1985 Kusuki Sigma and 1986 Miyata
   Signature handlebar still lack a reliable crosswalk. Leave generic
   fitments and unprinted separate lever specs as recorded.
+
+### 912 application — 2026-11-30
+
+Applied 10 links to previously unlinked specs, replaced two existing
+links and reclassified 1981 spec 20678 in place as Cassette 48 with raw
+label `Cluster`. Readback verified 189 stable spec IDs and **126 links**.
+Existing component records and data sources kept their original fields.
+The generator retains the 1981 label on re-ingestion and uses the reviewed
+fitments for the 912. The Wolber override limits the 1987 match to the 912,
+preserving the prior generated links for the other models in that chart.
+
+| New component | Attested years | Source and load key |
+| --- | --- | --- |
+| 12923 Sakae/Ringyo (SR) AE, Aerox | 1982–86 | Source 122, `6f2fa96d-f0cd-4f74-a3df-f26c5c1dc821` |
+| 12924 Wolber Alpina 700C S.H.A. | 1987–88 | Source 407, `e0d3e5ed-8de5-428f-af96-f7ec498d13a0` |
+
+The guarded transaction rerun and the normal re-ingestion rehearsal for
+all nine Miyata catalogues each affected zero permanent rows. The
+comparison across 118 catalogues and 24,866 specs retained the same 15
+pre-existing differences. The integrity report found zero errors, removed the broad
+Freewheel label flag on 20678 and added no flags. The stem and rim checks
+found no exact, near or parenthetical duplicate candidates involving the
+new records. All 14 test files passed.
+
+To restore the baseline, check the current rows before restoring 20680 to
+7498, 22185 to 421, 20678 to Freewheel 36 with raw label `Freewheel`, and
+clearing the ten links to previously unlinked specs listed above. Check
+references before removing 12923/12924. Revert the scoped generator rules
+with those changes.
 
 ## Koga-Miyata 1980–82 source assessment — 2026-11-20
 
@@ -275,7 +305,8 @@ links. Source 386 p. 9 is the 1979 fitment evidence.
   1978/79 supplement pp. 9–10 fits 52/42T and 170 mm in GC-400 (1793), while
   GC-410 (7498) has a 34–37T inner and 48–49T outer in that edition. The prose
   One Key detail applies to the series. The [1980 review](#1980-catalogue-wide-component-link-review--2026-11-30)
-  resolves the apparent LD conflict and records the proposed 20324 follow-up.
+  resolves the apparent LD conflict. The [912 review application](#912-application--2026-11-30)
+  subsequently linked 20324 to FC-6200.
 - The 1000/800 Cyclone fronts 20296/20339 reach the FD-1300 family in SunTour
   p. 15. Its cable-stop and bare-cable versions share the model number. The
   photos do not resolve the routing, and 2624/2626/2627/2628 overlap. Leave the
@@ -684,12 +715,9 @@ links, with zero current component date conflicts in this edition.
   GC-400 to 52/42T and 170 mm and GC-410 to the smaller touring ring
   ranges. IDs, source references and dates were preserved. The three
   Motobecane Grand Record 40×52 links to 1793
-  match its published gearing. The read-only 1980 review also identifies
-  a separate cross-edition follow-up for the 1979, 1982 and 1983 Miyata 912
-  cranks 20324/20911/21853 (currently NULL) and 1981 912 crank 20680
-  (currently 7498, 52/39T and 170 mm, which fit 1793). This supersedes the
-  earlier review's apparent LD gearing conflict. Keep the 1980 approval
-  and any changes to other years explicit.
+  match its published gearing. The [approved 912 review](#912-component-link-review--2026-11-30)
+  later linked the 1979, 1981, 1982 and 1983 cranks 20324/20680/20911/21853
+  to 1793, superseding the earlier apparent LD gearing conflict.
 - Retain the 710 chart's 100 lb tyre value as chart-derived. The model prose
   says 90 lb, and the reconstructed size glyph does not establish a revised
   dimension. No manufacturer model link follows from either reading.
@@ -739,7 +767,8 @@ The approved transaction applied seven supported links, two provisional links
 and three links to the new Sakae records. With the gearing entry, coverage
 is **74/169** across eight bikes. The generator preserves the model-scoped
 links and cassette label, with the gearing value in the maintained CSV.
-The 912 crank link corrections for other years remain separate.
+The [approved cross-edition review](#912-component-link-review--2026-11-30)
+records the later 912 crank link corrections for the other years.
 
 | ID | Component | Attested years | Source and load key |
 | --- | --- | --- | --- |
@@ -812,6 +841,8 @@ clear the 1000's Gearing value in the source CSV.
   BR-Z570 on 312 / 112 / 100 -> 959 (linked 2026-11-16, after the Aug 1986
   Shimano Complete Line confirmed BR-Z570 for the 1987 model year; 959 now
   runs 1983-1987; one Shimano entry covering four reaches, as for the 1984-86 links).
+  The [912 review](#912-component-link-review--2026-11-30) corrected its
+  aero levers to BL-6209 and recorded the unresolved rear assembly.
   Forced null: Aero's split disc / ADX-4 rim cell, XC-Sport IC
   shifter (integrated lever), DC-983D, SunTour "RD 2000".
 - Left unlinked at ingestion: Alpha 3000 SS / GX (see the Triton review below), TY 60,
