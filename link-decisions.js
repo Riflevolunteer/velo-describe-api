@@ -24,7 +24,14 @@ const NOTES = '.agents/skills/ingest-bike-specs/references/link-decisions.md'
 const at = (anchor) => `${NOTES}#${anchor}`
 const y = (year) => ({ from: year, to: year })
 const MBK88 = 'mbk-catalogue-1988-fr--applied-link-review-2026-11-20'
+const colnagoOem = { reason: 'User declined a catalogue-specific Colnago component record', ref: at('colnago-specific-oem-specs') }
 const REVIEWED_UNLINKED = [
+  { label: 'Handlebars', value: '3ttt special mod. Colnago', ...y(1979), ...colnagoOem },
+  { label: 'Stem', value: '3ttt special mod. Colnago', ...y(1979), ...colnagoOem },
+  ...['Fantastic 91 Oversize', 'Superlativ 91 Oversize'].flatMap(bike => [
+    { label: 'Stem', value: 'ITM oversize stem', bike, ...y(1991), ...colnagoOem },
+    { label: 'Seatpost', value: 'Colnago oversize seatpost', bike, ...y(1991), ...colnagoOem },
+  ]),
   // Mixed calls (2026-10-30)
   { label: 'Headset', value: 'Lightrace Luxe', ...y(1982), reason: 'only 3032 Lightrace Grand Luxe (undated) and 3033 Super (1984)', ref: at('mixed-calls-2026-10-30') },
   { label: 'Front Derailleur', value: 'Simplex SJA', ...y(1981), reason: 'SJ A102/A103/A222/A223; neighbour years disagree', ref: at('mixed-calls-2026-10-30') },

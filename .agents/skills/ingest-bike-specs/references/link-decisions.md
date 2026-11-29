@@ -6,6 +6,14 @@ Leave-unlinked calls and reviewed-but-not-linked cases for `bike_spec.component_
 
 General rule: brand-only, size/material-only, either/or and house-part specs can correctly remain unlinked. Do not infer a model from bare `Campagnolo`.
 
+## Colnago-specific OEM specs
+
+The user declined catalogue-specific component records for the 1979 3ttt
+Colnago special bars and stems and the 1991 Fantastic and Superlativ
+Oversize stems and seatposts. Keep the 18 specs as catalogue text. The
+catalogues give OEM designations and leave the underlying part models open.
+[Spec IDs and catalogue evidence](known-catalogs/colnago.md#original-proposals).
+
 ## 1991 Colnago catalogue — applied review, 2026-11-29
 
 The C35 Gold shifters remain open because the gold group wording supplies

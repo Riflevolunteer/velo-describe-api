@@ -13,7 +13,7 @@ The read-only database snapshot had 1,335 Colnago specs, with 747 component link
 | 1991 | 22 | 4 | 18 |
 | **Total** | **92** | **24** | **68** |
 
-#### Proposed links
+#### Original proposals
 
 | Catalogue and specs | Recommendation and evidence |
 | --- | --- |
@@ -48,11 +48,15 @@ The previous overrides intentionally held back **13226** (1987 Master Mountain B
 
 #### Applied freewheel, brake and saddle links — 2026-11-29
 
-On user approval, back-filled **5379 / 5395 / 5589 / 5607 → 12896** and **5374 → 474** in 1986, and **13226 / 12841 → 12895** on the 1987 Master and 1988 Deore XT Master. All eight original rows had NULL component links. The Universal link follows the catalogue photo. On bike **743**, repurposed Brakes spec **12835** as Front Brake **981** and inserted Rear Brake spec **26837 → 982**. The split follows the catalogue photo and Shimano parts plate. Both rows retain raw label `Brakes`, value `Shimano Deore XT SIS` and source **264**. The four proposed OEM component records remain pending review.
+On user approval, back-filled **5379 / 5395 / 5589 / 5607 → 12896** and **5374 → 474** in 1986, and **13226 / 12841 → 12895** on the 1987 Master and 1988 Deore XT Master. All eight original rows had NULL component links. The Universal link follows the catalogue photo. On bike **743**, repurposed Brakes spec **12835** as Front Brake **981** and inserted Rear Brake spec **26837 → 982**. The split follows the catalogue photo and Shimano parts plate. Both rows retain raw label `Brakes`, value `Shimano Deore XT SIS` and source **264**.
 
 The generator reproduces the seven direct links and the split from the existing CSVs. The transaction updated eight rows and inserted one, with zero changes on replay. The comparison across 118 catalogues and 24,831 specs reproduced the 15 pre-existing differences. The integrity report found zero errors and the same review findings. All 14 test suites passed. A local `/bikedetail?id=743` check returned Front Brake, Rear Brake and Saddle with the expected links in display order.
 
 To restore the prior state, clear the seven direct links, delete rear spec **26837**, and return **12835** to label **18** and NULL component. Restore timestamps to **2026-10-08 19:15:16 UTC** for **5374 / 5379 / 5395**, **2026-10-08 19:15:18 UTC** for **5589 / 5607**, **2026-10-24 15:10:50 UTC** for **12835 / 12841**, and **2026-10-27 19:29:13 UTC** for **13226**. Revert the associated generator changes.
+
+#### Colnago-specific OEM decision — 2026-11-29
+
+The user declined the four proposed OEM component records for the 1979 3ttt bars and stems and the 1991 Fantastic and Superlativ Oversize stems and seatposts. Keep the 18 affected specs as catalogue text. [Link decision](../link-decisions.md#colnago-specific-oem-specs).
 
 ## 1992 Colnago — loaded (2026-11-09, source 375)
 
