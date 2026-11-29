@@ -176,6 +176,14 @@ These are completed review decisions, not pending generic rematching tasks.
 The Sugino GT/TGT duplicate correction was subsequently applied and validated:
 [11336 consolidated into 1967](known-catalogs/panasonic.md#sugino-gttgt-consolidation--applied-and-validated-2026-11-18).
 
+## 1979 US Miyata catalogue review
+
+The [applied fitment review](known-catalogs/miyata.md#1979-catalogue-wide-component-link-review--2026-11-30)
+records the ten links to existing components and the 912 cassette
+reclassification. The user left the HKK Blue Sky Pierced chain 20280,
+Panaracer Tubular 230 tyre 20283, YFC saddle 20288, Dia-Compe 500 brake 20432,
+and MKS QR-K1 pedals 20387 as unlinked catalogue text.
+
 ## 1986 Peugeot Orient Express Rocky II stem
 
 Spec **14964**, `Rocky II, alloy`, remains unlinked: its bike catalogue cell
