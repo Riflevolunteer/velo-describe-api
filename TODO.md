@@ -23,7 +23,7 @@ Keep actions here; use [existing notes](.agents/skills/ingest-component-catalog/
 
 ## Data quality
 
-- Review and approve the cross-edition correction to Miyata 912 LD crank links 20324/20680/20911/21853 using Shimano's FC-6200 identification for component 1793. [Shimano and Miyata evidence](.agents/skills/ingest-bike-specs/references/known-catalogs/miyata.md#source-backed-data-corrections-and-cross-edition-finding).
+- Approve and apply the Miyata 912 link corrections for the LD cranks, Royal KM stem, CT-P5 seatposts, 1984 calipers and 1987 aero levers, plus the 1981 cassette label. Decide on the provisional 1985 calipers and the optional Sakae AE and Wolber Alpina records. [Catalogue evidence and exact spec IDs](.agents/skills/ingest-bike-specs/references/known-catalogs/miyata.md#912-component-link-review--2026-11-30).
 - Standardise hub records across the database to one component per hub model and separate Front Hub and Rear Hub bike links. Audit existing paired records and links, retain the original catalogue wording, and represent documented hubsets by grouping their front and rear components. Backfill each position where fitment evidence supports it, and validate the migration and catalogue regeneration. [Existing hub overlap review](.agents/skills/ingest-component-catalog/references/known-catalogs/shimano.md#1995-full-range-reconciliation--applied-and-validated-2026-11-22).
 - Continue comparing descriptions at the 255-character limit and generic bike-link identities with source evidence using `quality-report.js`.
 
@@ -31,6 +31,7 @@ Keep actions here; use [existing notes](.agents/skills/ingest-component-catalog/
 
 Reopen these when the specified material becomes available; existing ambiguity alone is not another search task.
 
+- Obtain drive-side photos of the original Miyata 912 hub and sprocket mounts for the 1982/83 and 1987 rear assemblies. Obtain stamped original parts or a coded build sheet for 1986 912 specs 18803/18804/18812. [Candidates and catalogue limits](.agents/skills/ingest-bike-specs/references/known-catalogs/miyata.md#fitments-to-hold).
 - Obtain a coded build sheet or marked original fitment to identify the 1991 C35 Gold Syncro insert and engraved 3ttt cockpit and confirm the Competition's brake and pedal models. [Fitment evidence](.agents/skills/ingest-bike-specs/references/known-catalogs/colnago.md#1991-catalogue-wide-component-link-review--2026-11-29).
 - Obtain a coded build sheet or marked original fitment for the 1988 Colnago Super Sprint International (741) to verify the stem maker and identify the derailleur and brake models. [Fitment evidence](.agents/skills/ingest-bike-specs/references/known-catalogs/colnago.md#1988-super-sprint-international-component-link-review--2026-11-29).
 - Obtain a sharper c. 1994 Cinelli table or an original Supercorsa cockpit with legible marks to verify the Giro d’Italia suffix and clamp before revising spec 20208. Seek a rim decal or a coded build sheet for the conflicting Omega/Gamma evidence on 20221. [Supercorsa fitment review](.agents/skills/ingest-bike-specs/references/known-catalogs/cinelli.md#supercorsa-component-link-review--2026-11-29).

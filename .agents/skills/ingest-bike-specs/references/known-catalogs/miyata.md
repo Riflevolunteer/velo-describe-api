@@ -1,5 +1,82 @@
 # Miyata catalogs processed so far
 
+## 912 component link review — 2026-11-30
+
+Reviewed the nine loaded Miyata 912s, model years 1979–87, across sources
+386, 401, 402, 403, 406, 404, 405, 349 and 407. The live database has
+189 specs and 116 links. The read-only comparison of the nine maintained
+CSV files with the database agreed on all 2,706 specs across the catalogues.
+The 1988 catalogue corroborates a rim identity below. Proposals cover the
+912s already loaded. Database and generator changes are pending approval.
+
+### Supported changes using existing records
+
+| Year | Spec and proposed change | Catalogue evidence |
+| --- | --- | --- |
+| 1979, 1981–83 | LD crankset specs 20324, 20680, 20911 and 21853 → Shimano GC-400 / FC-6200 **1793**. Replace the 1981 link to FC-6210 **7498**. | The four Miyata entries name LD. The 1981 52/39T at 170 mm is valid for FC-6200, as are the other listings' 52/42T. The 1980 912 is already linked to 1793. [Shimano 1981, printed p. 25](https://www.goatsurfer.com/assets/Shimano_1981.pdf) and [FC-6200 parts sheet](https://si.shimano.com/en/pdfs/ev/FC-6200-0329/EV-FC-6200-0329G.pdf) |
+| 1981 | Spec 20678: relabel `Freewheel` to `Cassette` in place. Preserve the value and component 1200. Set the raw label to `Cluster`. | The original `CLUSTER` cell names the Shimano 600 EX Freehub, silver, with 13/15/17/19/21/24T. The `HUBS` cell also says Freehub. [Miyata p. 10](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1981%20Miyata%20Catalog.pdf#page=10) |
+| 1982 | Stem 20922 → Sakae RY-KM Royal KM **12919**. | Exact maker and model, forged alloy, 70/80/100/120 mm by frame size. This catalogue is already cited in 12919's description. [Miyata p. 14](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1982%20Miyata%20Catalog.pdf#page=14) |
+| 1983–84 | Seatposts 21861 and 21151 → Sakae CT-P5 Custom-P5 **5857**. | `CT-P5` and `Custom P5` are the maker's code and name. The early row 5858 ends in 1982. The 1983 strip also explicitly uses CT-P5A for another model, and the Canadian 1984 table separately labels P5B. [Sakae P-7 p. 11](https://www.bikecatalogs.com/download/2236#page=11), [Miyata 1983 p. 9](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2083.pdf#page=9), [Miyata 1984 p. 24](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2084.pdf#page=24) |
+| 1984 | Calipers 21147 → Shimano BR-6207 **970**. | The Canadian scan is dated Nov. 1983 and lists New 600-EX. Shimano's Aug. 1983 instructions name BR-6207. Row 970 covers both 49 and 57 reach variants. [Miyata p. 24](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2084.pdf#page=24), [Shimano N-27](https://si.shimano.com/en/pdfs/si/N-27/SI-N-27-000-00-ENG.pdf) |
+| 1987 | Aero brake levers 22185: BL-6208 **421** → BL-6209 **422**. | The chart explicitly specifies aero levers on the 912. Shimano routes BL-6209's cable along the handlebar. Its BL-6208 sheet shows external routing. [Miyata p. 26](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2087.pdf#page=26), [Shimano P-23A](https://si.shimano.com/en/pdfs/si/P-23A/SI-P-23A-000-00-ENG.pdf), [Shimano N-91](https://si.shimano.com/en/pdfs/si/N-91/SI-N-91-000-00-ENG.pdf) |
+
+### Provisional link and optional new records
+
+- **1985 calipers 21483:** BR-6207 **970** is the preferred provisional link.
+  The 912 still has the earlier New 600 EX group and the photograph shows
+  external lever cables. Shimano's 1985 New 600EX advertisement specifies
+  BR-6207 for that group. BR-6208 appears in Shimano instructions dated
+  Sept. 1985. The Miyata chart gives the group alone, and the photograph
+  cannot identify the caliper number. [Miyata pp. 6 and 17](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2085.pdf), [1985 Shimano advertisement](https://magenta.net.au/Documents/Freewheeling32-SCREEN.pdf), [Shimano N-91](https://si.shimano.com/en/pdfs/si/N-91/SI-N-91-000-00-ENG.pdf)
+- **1986 stem 18818:** a new **Sakae AE, Aerox** stem record, attested
+  1982–86, with Sakae source 122 for the maker specification and Miyata
+  source 349 for the 912 fitment. P-7 p. 7 gives forged, anodized Super
+  Duralumin, a 22.2 mm quill, 135 mm length and 85/95/105/115 mm
+  extensions. Miyata gives `SR AEROX Anodized` and leaves the fitted
+  extension unspecified. The closest legacy stem, 6657 Aero, is a 337 g
+  specimen marked Custom and R. P-7 p. 8 distinguishes Custom-R from AE.
+  [Sakae P-7 pp. 7–8](https://www.bikecatalogs.com/download/2236#page=7), [Miyata p. 22](https://sscycleworks.com/galleries/bike-museum/1986-miyata-catalog-compressed.pdf#page=22)
+- **1987 rims 22183:** a new **Wolber Alpina 700C S.H.A.** fitment record,
+  attested 1987–88, sourced to 407 for the loaded 912. The 1987 chart
+  names the rim and specifies urethane rim tape for the bike. The 1988
+  912 repeats the rim model. The Wolber rim inventory has no exact row.
+  Keep the catalogue designation and omit unstated rim measurements.
+  [Miyata 1987 p. 26](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2087.pdf#page=26), [Miyata 1988 specifications](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2088.pdf)
+
+### Fitments to hold
+
+- The 1982/83 catalogue photos do not show the sprocket mount. The 1982
+  table gives `600 UG` and small-flange Shimano 600 hubs. The 1983 strip
+  gives `600UG` and `600-EX` hubs. Shimano sold both Uniglide cassette
+  sprockets (1200) and a silver six-speed threaded Uniglide freewheel
+  (7474). Treat the existing 1200/3540 pairs as tentative and wait for
+  original hub markings or the bare mount before relabelling 20909 or
+  21851. The 1979–81 Miyata wording explicitly identifies the Freehub.
+  [Miyata 1982 pp. 6 and 14](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1982%20Miyata%20Catalog.pdf), [Miyata 1983 p. 9](https://ebykr.com/library/miyata-catalog-1983/), [Shimano 1982 component catalogue](https://ebykr.com/library/shimano-catalog-1982/)
+- The **1987 rear assembly links are incompatible as a pair**. 22178
+  links to screw-on MF-6208-6 (2218), and 22186 links to cassette-type
+  FH-6208 (3539). The 1987 chart confirms SIS indexing, six speeds and
+  13–24T. Shimano's SIS instructions allow either MF-6208 or FH-6208.
+  Obtain an original drive-side hub or sprocket-mount view to resolve
+  the pair together. The 1987 indexing links to RD-6208 and SL-6208
+  are supported independently of the rear wheel architecture.
+  [Miyata p. 26](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2087.pdf#page=26), [Shimano P-2A](https://si.shimano.com/en/pdfs/si/P-2A/SI-P-2A-000-00-ENG_FRA_GER.pdf), [Shimano N-92](https://si.shimano.com/en/pdfs/si/N-92/SI-N-92-000-00-ENG.pdf)
+- The 1986 p. 22 table calls the shifter `GMG side mount` on the 912
+  and also uses `GMG` for the 310's shifter and rims. The model photo
+  and the group-only brake and derailleur text do not distinguish the
+  overlapping 6207/6208 parts. Keep 18803/18804/18812 open pending stamped
+  original parts or a coded build sheet. The 1987 912 chart specifies SIS.
+  [Miyata pp. 7 and 22](https://sscycleworks.com/galleries/bike-museum/1986-miyata-catalog-compressed.pdf), [Shimano December 1986 catalogue](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_december_1986.html)
+- Custom-P5 specs 20500/20689/20920 lack the details to distinguish
+  the two 1980–82 database rows. The published 1982 length and diameter
+  fit both. Keep 21487 `SR CR-E` separate from CRE-100 until a maker
+  code or marked specimen ties them together. The 1987 B-105F bar 22190
+  follows the [prior Nitto decision](../../../ingest-component-catalog/references/known-catalogs/nitto.md#miyata-mod-55-linking-follow-through--2026-11-20-applied-and-validated).
+  The 1985 table distinguishes the 912's Tange Alloy Black headset from
+  the Pro Miyata's Levin Alloy. The 1985 Kusuki Sigma and 1986 Miyata
+  Signature handlebar still lack a reliable crosswalk. Leave generic
+  fitments and unprinted separate lever specs as recorded.
+
 ## Koga-Miyata 1980–82 source assessment — 2026-11-20
 
 - Koga-Miyata is the brand printed in these brochures; Miyata built the frames.

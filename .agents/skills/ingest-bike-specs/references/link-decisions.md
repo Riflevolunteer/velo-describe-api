@@ -184,6 +184,14 @@ reclassification. The user left the HKK Blue Sky Pierced chain 20280,
 Panaracer Tubular 230 tyre 20283, YFC saddle 20288, Dia-Compe 500 brake 20432,
 and MKS QR-K1 pedals 20387 as unlinked catalogue text.
 
+## Miyata 912 cross-edition review — 2026-11-30
+
+Retain the holds on the 1986 GMG shifter, rear derailleur and caliper
+generation (18804/18803/18812), and the early CT-P5 variants
+(20500/20689/20920). Require rear hub or sprocket-mount evidence before
+changing the 1982/83 cluster labels or choosing the 1987 assembly.
+[Catalogue and maker evidence](known-catalogs/miyata.md#fitments-to-hold).
+
 ## 1986 Peugeot Orient Express Rocky II stem
 
 Spec **14964**, `Rocky II, alloy`, remains unlinked: its bike catalogue cell
