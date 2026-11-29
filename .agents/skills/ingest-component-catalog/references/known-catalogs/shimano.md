@@ -701,8 +701,8 @@ Before-images for restoration. Record 997 was `Shimano BA-200 / BR-7200, Dura-Ac
   BR-TS40, 7459 BB-120 / BR-TC30, 1010 BB-100 / BR-TC10, 1014 BB-250 /
   BR-TS30 / BR-MX10, 7134 MB-110 / BL-D500, 7133 MB-100 / BL-HD30, 7485
   MS-100 / BL-LM10, 7131 MD-100 / BL-PL10. Titles only (years already
-  later): 6153 adds SL-AT23, 1793 "(MD type)" (historical title, see the
-  [1980 Miyata LD/MD correction proposal](../../../ingest-bike-specs/references/known-catalogs/miyata.md#source-backed-data-corrections-and-cross-edition-finding)),
+  later): 6153 adds SL-AT23, 1793 "(MD type)" (historical title, superseded by
+  the [applied 1980 Miyata LD/MD correction](../../../ingest-bike-specs/references/known-catalogs/miyata.md#source-backed-data-corrections-and-cross-edition-finding)),
   7170 FH-Q610 / FH-Q510,
   7171 FH-K610 / K510 / N610 / N510, 3521 HF-600 / HF-610 (FH-6A10 /
   FH-5A10). Also 2509 "FD-7100, Dura-Ace 7100" -> "FD-7100, Dura-Ace"

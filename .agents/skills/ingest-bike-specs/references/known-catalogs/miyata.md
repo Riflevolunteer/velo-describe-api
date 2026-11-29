@@ -558,7 +558,7 @@ labels on 20322, and revert the corresponding generator changes.
 
 ## 1980 catalogue-wide component link review — 2026-11-30
 
-Read-only review of **168 specs, 62 linked, eight complete bikes** in US
+Review baseline **168 specs, 62 linked, eight complete bikes** in US
 source 401. The [January 1980 Miyata scan](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1980%20Miyata%20Catalog.pdf)
 has model descriptions and photos on PDF pp. 2–6, framesets on p. 7,
 the dated US distributor page on p. 8 and the OCR-reconstructed chart on p. 9.
@@ -568,7 +568,7 @@ links, with zero current component date conflicts in this edition.
 
 ### Supported links to existing components
 
-| Bike and spec | Suggested component | Evidence |
+| Bike and spec | Applied component | Evidence |
 | --- | --- | --- |
 | 1000 cluster 20468 | 2242 SunTour PC-5000, Pro-Compe five-speed | Miyata p. 2 specifies a five-speed cluster and 15 total gears. Page 9 gives gold Pro-Compe 14–28T. [SunTour April 1979, printed p. 31](https://ebykr.com/library/suntour-1979-catalog/) lists that ratio and finish for PC-5000. |
 | 912 rims 20494 | 4922 Araya 20A | Miyata p. 3 names the maker and model and shows the Araya decal. Page 9 gives 700C alloy. [Araya maker catalogue review](../../../ingest-component-catalog/references/known-catalogs/araya.md#araya-rim-catalogue-4-images-1978-reminiscence-part-31--data_source-id-215) confirms 700C in the early line. The Miyata photo distinguishes the rim from Ukai 20A 5192. |
@@ -594,17 +594,19 @@ links, with zero current component date conflicts in this edition.
 
 ### Source-backed data corrections and cross-edition finding
 
-- **912 cluster 20489** already links to 1200. Use existing **Cassette**
-  label and preserve `Cluster` as raw heading, per p. 9's six-speed 600EX
-  Freehub spec. Reclassify in place, following the 1979 correction.
-- **1000 gearing** is absent from the 168 loaded specs. Add a source-401
-  Gearing value of `15-speed` if approved, based on the explicit p. 2 prose.
-- The live component titles currently assign **MD** to GC-400 / FC-6200
-  **1793** and **LD** to GC-410 / FC-6210 **7498**. Shimano's 1981
-  catalogue labels are the reverse. The 1978/79 supplement matches GC-400
-  to 52/42T and 170 mm and GC-410 to the smaller touring ring ranges.
-  Recommend correcting both existing titles and search text, keeping IDs,
-  dates and roles. The three Motobecane Grand Record 40×52 links to 1793
+- **912 cluster 20489** now uses existing **Cassette** label 48 and raw
+  heading `Cluster`, per p. 9's six-speed 600EX Freehub spec. The old
+  label was Freewheel 36 with raw heading `Freewheel`. The stored value
+  and component link 1200 were preserved.
+- **1000 gearing 26881** is the source-401 `15-speed` claim from explicit
+  p. 2 prose, carried in the maintained 1980 Miyata CSV's Gearing column.
+- Updated **1793** GC-400 / FC-6200 **MD → LD** and **7498** GC-410 /
+  FC-6210 **LD → MD** in the existing titles and descriptions, and
+  appended the correct type to each search string. Shimano's 1981
+  catalogue confirms the corrected labels. The 1978/79 supplement matches
+  GC-400 to 52/42T and 170 mm and GC-410 to the smaller touring ring
+  ranges. IDs, source references and dates were preserved. The three
+  Motobecane Grand Record 40×52 links to 1793
   match its published gearing. The read-only 1980 review also identifies
   a separate cross-edition follow-up for the 1979, 1982 and 1983 Miyata 912
   cranks 20324/20911/21853 (currently NULL) and 1981 912 crank 20680
@@ -617,11 +619,11 @@ links, with zero current component date conflicts in this edition.
 
 ### Named component gaps and held links
 
-- Two optional catalogue-backed component records could resolve three
-  fitments. **912 stem 20502**, Sakae RY-KM forged alloy, is independently
+- Two approved catalogue-backed records resolved three fitments.
+  **912 stem 20502 → 12919**, Sakae RY-KM forged alloy, is independently
   printed as SR Royal KM forged alloy with the 912 in the
   [1982 Miyata chart, p. 14](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1982%20Miyata%20Catalog.pdf).
-  **110 and 110L cranks 20596 / 20617**, Silstar 5DXC 52/40T, match
+  **110 and 110L cranks 20596 / 20617 → 12920**, Silstar 5DXC 52/40T, match
   Sakae's dual-ring **SNS-5DXC** in [August 1980 P-5, p. 4](https://www.bikecatalogs.com/download/2235),
   with a riveted double and maker-supported 165 or 170 mm arms. The later
   Custom DX CTC-5DXC2 8205 and Custom A CAC-5DXC3 8206 have different
@@ -654,10 +656,34 @@ links, with zero current component date conflicts in this edition.
   Existing 912 600EX chain, derailleur, brake and freehub links agree with
   the catalogue. The existing Ariake saddle fitments remain supported.
 
-Seven supported links would take coverage to **69/168**, or **71/168**
-with the two provisional links. The cassette correction keeps the existing
-link. Adding the separately proposed gearing entry would raise the spec total
-by one. No live data, CSV or generator changes were made.
+### Application — 2026-11-30
+
+The approved transaction applied seven supported links, two provisional links
+and three links to the new Sakae records. With the gearing entry, coverage
+is **74/169** across eight bikes. The generator preserves the model-scoped
+links and cassette label, with the gearing value in the maintained CSV.
+The 912 crank link corrections for other years remain separate.
+
+| ID | Component | Attested years | Source and load key |
+| --- | --- | --- | --- |
+| 12919 | Sakae/Ringyo (SR) RY-KM, Royal KM | 1980–82 | Source 401, `50893b60-76f8-4a13-b602-7ef32d12ebdf` |
+| 12920 | Sakae/Ringyo (SR) SNS-5DXC, Silstar-5DXC | 1980 | Source 123, `27249047-ccfe-43a8-9dd6-ba6b93e96758` |
+
+Full readback verified 168 stable spec IDs, exactly one new spec, the
+two new components and the two Shimano field corrections. Both the guarded
+update and the 477-statement normal generation rerun made zero further
+permanent changes. The comparison across 118 catalogues and 24,866 specs
+retained the same 15 pre-existing findings. Quality checks found zero
+integrity errors, cleared the cassette label flag on 20489 and added no
+review flags. The Sakae duplicate, near and parenthetical checks found no
+candidates involving the new records. All 14 test files passed.
+
+To restore the prior state, verify each target before clearing the twelve
+component IDs above, remove gearing 26881, and restore the previous
+label and raw heading on 20489. Restore the two Shimano type strings and
+their search text without the appended type. Remove 12919/12920 after
+checking for other references. Revert the scoped generator changes and
+clear the 1000's Gearing value in the source CSV.
 
 ## 1987 Miyata — loaded (2026-11-15, source 407, country NULL; partial 512 and 1000 kept by user call)
 
