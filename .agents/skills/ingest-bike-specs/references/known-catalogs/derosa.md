@@ -227,9 +227,8 @@ generator overrides.
 ## c. 1991 advertisements — `1991_derosa_spec.csv` (loaded 2026-11-12)
 
 - Source: https://labibleduvelocataloguesderosa.blogspot.com/p/de-rosa-1991.html,
-  two original De Rosa ads, archived as 1991. Local scans:
-  `/tmp/derosa-1991-scan0.jpg` and `/tmp/derosa-1991-scan1.jpg`;
-  transcription `/tmp/derosa-1991-transcription.json`.
+  two original De Rosa ads, archived as 1991. See the later fitment review
+  below for the larger Extra-Light TIG photo.
 - Neither ad visibly prints a publication year or an official model name.
   Keep 1991 as the archive-attributed year, not a confirmed printed date.
   The headings "SLX C-Record" and "Extra-Light TIG" are descriptive variant
@@ -255,9 +254,72 @@ generator overrides.
 - Generator and overrides unchanged; no cross-catalog regression required.
   Generated and reviewed every link with `summarize-bike-sql.js`; CSV has
   two rows, unique titles and consistent columns, no overlength cells.
-- User-approved load: `/tmp/derosa-1991-review.sql`; readable summary
-  `/tmp/derosa-1991-summary.txt`. Inserted one data_source, two bikes and
+- User-approved load inserted one data_source, two bikes and
   13 specs; six component links confirmed. Second execution affected zero
   rows throughout. Read-back: 1984 = 3 bikes / 48 specs / 23 links;
   1989 = 1 bike / 19 specs / 10 links; 1991 = 2 bikes / 13 specs / 6 links.
   No existing bikes or component records changed.
+
+### c. 1991 advertisement component link review — 2026-11-29
+
+Reviewed both ads, source 379, and all 13 original live specs. SLX
+C-Record (1194) had ten specs and six links. Extra-Light TIG (1195)
+had three specs and zero links. The generator and database agreed on
+all 13 rows. The [original SLX ad](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgY_4qgfLPYihZ3gDyXndDCFqFjRxPlN6OWXIxvWDHg8PiA4EZeJgOdCvxsWAndHFyY9mzt0rZOACpuZTKVmS0DH7enovv5zhbrKgLQDzVMp2p1F4FiD2oKjTAEfXnaer6PSAufoHqsZMs/s16000/De-Rosa-adv-1991-01.jpg)
+names C/Record. The [larger Extra-Light TIG ad scan](https://ebykr.com/wp-content/uploads/2019/11/ebykr-1991-de-rosa-ad.png)
+supplies visible Record fitment evidence for the pictured bike. Its
+text identifies Campagnolo at maker level. Ebykr archives it as
+[undated](https://ebykr.com/library/de-rosa-advertisement-da-sempre-la-bici-del-cuore/).
+Keep the archive-attributed c. 1991 date and descriptive bike titles.
+
+Retain the six SLX links. The photo and [January 1991 Campagnolo brochure,
+Record plate p. 6](https://ebykr.com/library/campagnolo-catalog-1991/)
+support the Record brake (20266 → 560), front derailleur (20263 → 2283)
+and crankset (20265 → 1482) families. The exposed rear pivots and cable
+adjuster are consistent with the existing R010 link (20264 → 4133).
+Retain the Power Grade lever family (20267 → 214) and A0D0/304/104
+headset (20268 → 2954) as group-based matches. The ad does not identify
+a lever variant, headset internals or gearing count. Keep 20260/20261
+and 20269 as construction text and 20262 as the named groupset.
+
+Added the five approved pictured fitments to Extra-Light TIG. The printed
+maker-only group value 20271 and the frame values 20270/20272 are preserved.
+
+| New spec | Existing component | Photo and maker evidence |
+| --- | --- | --- |
+| Brakes | 560, Campagnolo C-Record Delta | Triangular cover, enclosed centre-pull linkage and return bellows match the standard Record p. 6 calipers. The external side linkage of the [Croce d'Aune brake](https://ebykr.com/library/campagnolo-croce-daune-brochure-1988-usa/) is absent. |
+| Crankset | 1482, Campagnolo C-Record (A040 family) | Four visible outer chainring fasteners and one hidden behind the drive arm, with the distinctive extractor and spider, match the Record plate and dealer book scan 78. No length or tooth count proposed. |
+| Rear Derailleur | 4133, Campagnolo R010 C-Record | Two exposed outer pivots, relieved pulley cage and external cable adjuster match the Record p. 6 illustration. The bright finish and adjuster support the standard R010-era fitment. |
+| Front Derailleur | 2283, Campagnolo C-Record, braze-on family | The braze-on attachment and body match the front changer shown with the Record set. [Dealer book scan 72](https://ebykr.com/library/campagnolo-dealer-parts-catalog-1988/) distinguishes the A021 braze-on assembly. |
+| Pedals | 3694, Campagnolo Record SGR-1 (A610) | The clipless body's stepped top, silver side with Campagnolo script and two small side ports match the [Campagnolo SGR parts plate, scan 84](https://ebykr.com/wp-content/uploads/2026/11/ebykr-campagnolo-dealer-parts-catalog-1988-p84-738x1024.webp) and the [side of a marked specimen](https://bicyclecollective.org/cdn/shop/files/IMG_7259.jpg?v=1774566027&width=1500). The SLX photo shows toe clips and straps, so the SGR proposal applies to TIG only. |
+
+Both photos show an aero-shaped post. Campagnolo's 1991 p. 6 lists A0R2
+180 mm (5738) as standard and 130 mm as optional. The photos leave the
+inserted post length concealed, so the seatposts remain unspecified.
+Keep shifter mechanism, hub version, freewheel or cassette, cockpit, rim, tyre and
+saddle models open. The 1991 Record table's default eight-speed cassette
+and Syncro go beyond the evidence for either ad. Keep the SLX quill-pedal
+model open because the cropped cage does not distinguish A600 from A620.
+
+**Applied and validated.** The five new rows use source 379 and the
+existing labels. In the gitignored `bike_specs/1991_derosa_spec.csv`,
+added a Pedals column and entered these values in the Extra-Light TIG
+row. The SLX Pedals cell is blank.
+
+| Spec ID | CSV label | Stored value | Linked component ID |
+| --- | --- | --- | --- |
+| 26838 | Brakes | Campagnolo C-Record Delta | 560 |
+| 26839 | Front Derailleur | Campagnolo C-Record | 2283 |
+| 26840 | Rear Derailleur | Campagnolo R010, (C) Record Corsa | 4133 |
+| 26841 | Crankset | Campagnolo C-Record | 1482 |
+| 26842 | Pedals | Campagnolo SGR-1, Record | 3694 |
+
+The existing generator resolved all five values without new overrides.
+The guarded insert affected five rows and replay affected zero. Exact
+readback verified the 13 original specs and all five additions, including
+the target categories and component years. The two ads now have 11 links
+across 18 specs. The comparison across 118 catalogues verified that all
+18 live De Rosa rows match the generator and found no new discrepancies.
+The database integrity report returned zero errors, and all 14 test
+suites passed. To reverse, clear these five TIG CSV cells and remove
+only the listed live spec IDs if their bike, source and values still match.
