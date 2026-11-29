@@ -45,3 +45,164 @@ pick; text/raw label/source remain unchanged. The generator guard prevents
 reassignment, pending distinguishing original fitment evidence. See the
 [component review](../../../ingest-component-catalog/references/known-catalogs/campagnolo.md#super-record-and-early-campagnolo-specimen-review--2026-11-17)
 for source photographs, the full correction set and successful live validation.
+
+## 1981 catalogue-wide component link review — proposal
+
+Reviewed the six columns of the original specification table, the eight bike
+photos and captions, and every live spec for bikes **55–62**. Page references
+below are PDF pages, several of them two-page spreads. The nine-page brochure
+has no visible publication date. The archive's 1981 attribution, the 600 AX
+equipment and the German road-lighting notice support the working date and DE
+market. The sizes, weights and four colours agree with the live bikes.
+All 136 specs carry source **41**. The scoped generator comparison matched
+all 136. Current links by bike are 11, 12, 10, 1, 5, 5, 1, 1, for a total of
+46. The earlier 43-link note is historical. The whole database integrity report
+had zero errors. [Kalkhoff brochure, table on PDF p. 3](https://velobase.com/CatalogScans/kalhoff_prospekt_81.pdf#page=3).
+
+### Recommended links and corrections
+
+| Bike and spec | Proposal and evidence |
+| --- | --- |
+| Professional 11 S BB **801** | **136 → 134**, Shimano **BB-7500**. Kalkhoff p. 4 names Dyna-Drive and shows the oversize pedals. Shimano's 1981 p. 23 and 1982 p. 21 explicitly pair FC-7200 with BB-7500 and PD-7200. The old BB-7200 is the standard FC-7110 pairing. Row 134's description already lists EX and AX, so extend its Track-only display title to cover those applications. Crank **802 → 1828** and pedals **794 → 3974** can stay. Distinguish the early GA-300 and later Dyna-Drive FC-7200 in row 1828's description if that family is retained. [Shimano 1981 p. 23](https://www.goatsurfer.com/assets/Shimano_1981.pdf#page=24) · [Shimano 1982 p. 21](https://ebykr.com/library/shimano-catalog-1982/). |
+| Professional 10 S headset **817** | **3089**, Shimano **HP-6200**. Shimano's AX service sheet gives that code and 150 g for the 600 AX headset and documents its aerodynamic fairing. The existing HP-6200 row can describe the AX application while preserving the 600 EX attestation. The 10 S's FC-6300 **819 → 1787** and shared BB-6200 **818 → 126** are supported by the maker exploded view. [Headset service sheet](https://si.shimano.com/en/pdfs/si/L-79/SI-L-79-AX-000-00-ENG.pdf) · [Crank and bottom bracket parts sheet](https://si.shimano.com/en/pdfs/ev/FC-6300_BB-6200-0431/EV-FC-6300_BB-6200-0431D.pdf). |
+| Professional 10 S chain **808** | **7451**, Shimano gold **CN-6110** Uniglide. The p. 4 inset and full bike show gold outer plates and dark inner plates. Shimano 1981 p. 32 gives that finish for CN-6110 and satin nickel for CN-6120. The 600 EX CN-6200 also uses satin nickel. [Shimano 1981 p. 32](https://www.goatsurfer.com/assets/Shimano_1981.pdf#page=33). |
+| Professional 13/11 S rims **772/789** | **4939**, existing **AVA Saphir**. Keep Kalkhoff's printed `Rigida Saphir` and document the AVA/Rigida connection on the component. Rigida's owner took over AVA's maker in 1965 and the AVA name disappeared from Rigida advertising around 1981. The two names support a single model entry. [Kalkhoff p. 3](https://velobase.com/CatalogScans/kalhoff_prospekt_81.pdf#page=3) · [Industrial archive study, p. 94 and n. 28](https://bcpl.msh-lse.fr/bcpl.msh-lse.fr/1999/Industrialisation_Territoires/-1999_3_4_87/index.pdf). |
+| Professional 10 S and Amateur 06/56 S rims **806/840/857** | Add one **Rigida / AVA Jade tubular rim** model and link all three. The Kalkhoff table repeatedly names Rigida Jade. Page 5 explicitly calls the 06 S a tubular racing bike and says the 56 shares its equipment. A photographed AVA Jade specimen independently confirms the model name and tubular construction. The Kalkhoff spec does not give drilling, finish or weight. [Kalkhoff pp. 3–5](https://velobase.com/CatalogScans/kalhoff_prospekt_81.pdf#page=3) · [AVA Jade specimen](https://www.velosaloon.com/products/nos-ava-jade-tubular-rim-set-in-28-622mm-700c-with-28-holes). |
+| Professional 13 S controls | Add **4062 brake levers → 231** and **1013/5 + 1013/6 Record braze-on down-tube levers → 5989**. The Reynolds frame description on p. 2 specifies braze-ons for paired gear levers, the p. 3 photo shows separate down-tube controls and the table names Super Record brakes and shifting. Campagnolo lists 4062 with 4061 and 4061/1 and gives the Record braze-on pair separately. [Campagnolo 17a p. 40](https://ebykr.com/library/campagnolo-catalog-17a/) · [Campagnolo Olympic catalogue, printed pp. 38–39](https://www.campyonly.com/history/catalogs/1982_olympic_catalog.pdf). |
+| Professional 11/10 S brake levers | Add **BL-7200 → 439** and **BL-6300 → 415**. The p. 4 photographs show the conventional hooded EX lever and the inset of the aero 600 AX lever. The maker lists both codes with the relevant brake families. [Shimano 1981 p. 24](https://www.goatsurfer.com/assets/Shimano_1981.pdf#page=25) · [Shimano 1982, printed p. 19](https://ebykr.com/library/shimano-catalog-1982/). |
+| Touring 05/55 S brakes **873/890** | Clear **7764** on the two `CLB/Weinmann 506` lines and preserve the wording. The slash leaves the maker or assembly allocation unresolved. The p. 6 inset establishes integrated brake levers, with no code visible. Amateur 05 S **822 → 7764** is an explicit Weinmann 506. [Kalkhoff pp. 3 and 6](https://velobase.com/CatalogScans/kalhoff_prospekt_81.pdf#page=3) · [Weinmann May 1983 catalogue](https://leblogduvelovintage.art.blog/wp-content/uploads/2022/09/catalogue-weinmann.pdf). |
+
+### Provisional links
+
+- **Amateur 05 S and Touring 05/55 S derailleurs** **832/883/900 → 7435**
+  (FD-6100) and **833/884/901 → 4462** (RD-6100). Shimano's 1981 pp. 25
+  and 31 separately name plain 600 and 600 EX. Kalkhoff consistently prints
+  plain 600 on these three and 600 AX on the 10 S. The rear photos on pp. 6–7
+  show a short cage consistent with the 24T large sprocket and 10–12T front
+  difference. The scan does not resolve the face lettering, so 600 EX
+  FD-6200/RD-6200 (**2480/4468**) remains possible. Scope any override to the
+  three bikes. [Shimano 1981 pp. 25 and 31](https://www.goatsurfer.com/assets/Shimano_1981.pdf#page=26).
+- **Touring 05/55 S saddles 881/898 → 5529**, Selle Royal Sprint. The p. 6
+  photos clearly show the Sprint mark and p. 3 names Selle Royal. The
+  catalogue establishes the family. The v2 suede row is the closer period
+  choice and the scan does not show the shell features needed to exclude
+  **5528** v1. [Kalkhoff p. 6](https://velobase.com/CatalogScans/kalhoff_prospekt_81.pdf#page=6).
+- **Amateur 05 S saddle 830 → 5553**, Selle San Marco Corsaire 313, for the
+  pictured build. The p. 7 photo shows `corsaire` in gold while p. 3 names
+  Selle Royal. Preserve both claims in the spec or its fitment note and
+  treat the pictured San Marco as a possible supplied variant. The 06/56 S
+  photos show a different mark with no model clearly readable. [Kalkhoff
+  p. 7](https://velobase.com/CatalogScans/kalhoff_prospekt_81.pdf#page=7)
+  · [Corsaire specimen](https://www.velosaloon.com/products/selle-san-marco-corsaire-313-suede-leather-saddle-from-the-1980s).
+- **Amateur 06/56 S hubs 844/861 → 8264** and **pedals 845/862 → 4014**.
+  Kalkhoff names SunTour on both lines, specifies VX shifting, and the photos
+  show low-flange Q/R front hubs and alloy quill pedals. SunTour's Road VX
+  catalogue pairs RH-1500 and PL-1500. The maker also sold Superbe fittings
+  with those broad traits. Record 3621 is an uncoded RH-1500 duplicate
+  candidate with the same 595 g and 100/120 mm figures. Prefer the coded 8264
+  record for these links. [SunTour 1979 Road VX pages](https://ebykr.com/library/suntour-1979-catalog/).
+- **Amateur 05 S and Touring 05/55 S hubs 827/878/895 → 3391**. The p. 6–7
+  pictures show high flanges with oblong cut-outs, and p. 3 names Maillard.
+  R. J. Chicken p. 12 illustrates standard Normandy of that construction.
+  A clear label or hub-shell view would separate it from Luxe Competition
+  variants such as **3384**. [Maillard trade catalogue pp. 12–13](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf).
+- **Professional 13 S hubs 776 → 3259** is a provisional change from the
+  high-flange **3260**. The pictured front looks low-flange. The rear profile
+  is obscured and the table says only Record. Campagnolo sold both profiles.
+  Keep the pair inference explicit, or suppress the exact hubset link until
+  rear evidence is available. [Kalkhoff p. 3](https://velobase.com/CatalogScans/kalhoff_prospekt_81.pdf#page=3)
+  · [Campagnolo Olympic catalogue](https://www.campyonly.com/history/catalogs/1982_olympic_catalog.pdf).
+- **Professional 10 S cassette → 1197** as a family-only link on a new
+  `Shimano 600 AX cassette, six-speed 14–21T` line. The table establishes
+  endpoint/count and Shimano made the corresponding FH-6361 system. A later
+  Raleigh AX cassette has a different ratio. On the 11 S add Dura-Ace EX
+  cassette, six-speed 14–21T as text. The p. 4 inset establishes cassette and
+  six gears. The only existing EX six-speed cassette row **1210** describes
+  a 13–23T specimen, and the intermediate sprockets are not printed by
+  Kalkhoff. Existing 11 S hub **793 → 3571** is plausible from its new
+  Dyna-Drive build and Shimano's FH-7261 pairing in the 1981 catalogue.
+  The earlier FH-7260 **3569** was also a gold six-speed, so treat 3571 as
+  provisional and correct its `HF-7261` description typo if editing it.
+  [Shimano 1981, printed pp. 21–24](https://www.goatsurfer.com/assets/Shimano_1981.pdf#page=22).
+
+### Other source repairs
+
+- Restore the p. 3 `Zahnkranz` row on all eight bikes under Gearing. The
+  three Professionals are 12-speed, **42/53T with six-speed 14–21T**. The
+  three Amateurs are 12-speed, **42/52T with six-speed 14–24T**. Both
+  Touring bikes are 10-speed, **40/52T with five-speed 14–24T**. Store the
+  printed counts and range, with no assumed intermediate cogs. Restore
+  `42/53` on Professional 13/10 S crank specs **785/819**. Use separate
+  crank and BB fields in the Kalkhoff CSV and retain group-level BB wording
+  for the Professionals. Remove the five synthetic Sakae BB lines
+  **835/852/869/886/903** once the original combined wording is documented.
+  Their tooth counts describe the crank. Page 2 lists a Nikko frame shell
+  on the Columbus frames and gives no spindle or cup model.
+- Keep `Haken` as Toe Clips and add the distinct `Riemen` row as Christophe
+  toe straps in Extras on all six Professional and Amateur bikes. The two
+  Touring models have no clips or straps. Their Extras should list the
+  Soubitez lighting and ESGE mudguards and rack from the p. 3 footnote.
+  Page 6 also documents stem-mounted dual gear levers and integrated brake
+  levers on the Touring pair. These can be recorded as unlinked text.
+- Fill the empty bike category fields using the existing Road Racing and
+  Touring labels, six and two respectively. Amateur 05 S is Kalkhoff's
+  training racing bike, Amateur 06/56 are tubular racing bikes, and the
+  Touring 55 is the mixte member of the Touring family. The p. 2 frame-only
+  presentation is outside the eight complete-bike listings. Keep the
+  Columbus Zeta vs Zeta-Aero distinction from p. 3, and resolve the bare
+  asterisk by recording the p. 2 frame details in the source notes.
+- **Amateur 56 S brake 856** has a catalogue conflict. Its shared table
+  column says Weinmann 405, and the model-specific p. 5 rear-brake inset
+  is captioned centre-pull. Weinmann 405 **1117** is a side-pull. Recommend
+  clearing the whole-bike link and preserving both source statements in
+  the bike spec, pending identifiable front and rear hardware. Keep
+  Amateur 06 S **839 → 1117**. Its gum-hooded levers are consistent with
+  **491**, but the photo does not establish the exact lever model.
+  [Kalkhoff p. 5](https://velobase.com/CatalogScans/kalhoff_prospekt_81.pdf#page=5)
+  · [Raleigh 1983 405 specification](https://www.jordan-maynard.org/wp-content/uploads/2019/09/Raleigh-catalogue-1983-Racers-V-CC-Library.pdf).
+
+### Fitment limits
+
+- **Professional 13 S:** Keep the other eight existing Campagnolo and
+  Cinelli part links and the CX and Sedis Gold links, subject to the
+  hub change above. The 4051/1 seatpost and second-gen 4031 are period
+  catalogue choices. The p. 3 derailleur inset confirms Super Record but
+  the lettering and spring mounting cannot be read, so **782** stays NULL
+  between **4149/4151**. The period Campagnolo 4001 parts drawings include
+  evolving cage shapes. No bar decal distinguishes Cinelli 64/65/66 on
+  any Professional. [Campagnolo Olympic catalogue](https://www.campyonly.com/history/catalogs/1982_olympic_catalog.pdf).
+- **Professional 11/10 S:** Keep the existing Shimano group links with
+  the BB-7500 correction above. The EX brake link **997** is already the
+  merged reach family. The EX down-tube controls are pictured on braze-ons,
+  with no proof of SL-7210 versus SL-7220. The aero 10 S photo also gives no
+  unique shifter base code. Its FD-6300 clamp is visible. Its existing
+  SP-6300 **5886** is a period group choice and the side view does not
+  distinguish SP-6310 or SP-6322 geometry. [Shimano 1981 p. 23](https://www.goatsurfer.com/assets/Shimano_1981.pdf#page=24)
+  · [Shimano AX catalogue](https://www.disraeligears.co.uk/site/shimano_aero_dynamics.html).
+- **Tyres:** Keep all eight model links open. Brügelmann 1981 p. 40 lists
+  Sonderklasse 220 **11141** at about 265 g. Page 42 gives 200/220 g for
+  the track Sonderklasse 175 **11140**. Neither identifies the road 13 S
+  `Conti 220 g` as a particular model. Pirelli Corsa 300 and Leggerissimo
+  are leads from the 1970/1974 trade lists for the 300 g and 240 g tubulars.
+  The former shares tread with Gran Premio and the latter is listed at
+  about 250 g, with no 1981 Kalkhoff sidewall model visible. The 1985–88
+  Gran Corsa and International records both list 300 g. Amateur 05 S's
+  Hutchinson is high-pressure clincher per p. 7. Its model and those of
+  the two touring Hutchinson tyres remain open. [Brügelmann 1981 pp. 40–44](https://s01335cf0ecfff54f.jimcontent.com/download/version/1451656901/module/6124978262/name/Bru%CC%88gelmann%2B1981.pdf#page=40)
+  · [Evian–Simplex/Pirelli trade catalogue pp. 89–90](https://ebykr.com/library/simplex-1970-catalog-evian-simplex-catalogue-no-70/).
+- **Other Amateur/Touring equipment:** Keep the two Tange NL → LV-11, SR
+  AX; AH → AX-AH, and SunTour VX derailleur pairs. The earlier Kalkhoff
+  brochure's Amateur KA 09 names Tange Falcon, SR AH and AX-5LA-SL, but
+  describes a different Reynolds and Shimano-hub build. The 1981 bare
+  Tange, SR stems, SR alloy/Sakae seatposts, Sakae bars and Belleri touring
+  bends remain open. The five photographed Sakae cranks are five-arm
+  doubles, with visible guards on the 05 S and Touring pair. Sakae's
+  Apex/Silstar families share the pictured traits and offer both ring
+  combinations. Keep their crank models open until a code, guard type or
+  ring material can distinguish them. Union chain and pedals, plain Sedis,
+  and width/model-less Rigida and Weinmann 700 C rims stay unlinked. Brügelmann
+  1981 p. 12 lists multiple Rigida clincher profiles in 622. The remaining
+  cog ranges alone do not identify a freewheel. The toe clips, straps and
+  frame materials remain catalogue text. [Earlier Kalkhoff brochure](https://velopedia.online/Document/Show/709)
+  · [Sakae No. 18 pp. 7–24](https://ebykr.com/library/sakae-bicycle-parts-catalog-no-18/)
+  · [Brügelmann 1981 p. 12](https://s01335cf0ecfff54f.jimcontent.com/download/version/1451656901/module/6124978262/name/Bru%CC%88gelmann%2B1981.pdf#page=12).
