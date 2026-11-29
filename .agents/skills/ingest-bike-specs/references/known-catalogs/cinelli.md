@@ -265,3 +265,95 @@ For restoration, FC-01RE 7036 moved from 1992–1996 to 1992–1993 and source 3
 
 The transaction inserted three sources and three components, updated three components and four bike specs, and affected zero rows on replay. Live readback confirmed 12 links across 17 specs, unchanged catalogue values and no new integrity findings. The generator comparison across 118 catalogues returned exactly the 15 pre-existing differences. All 14 test suites passed.
 
+## Proxima component link proposal — 2026-11-29
+
+Live bike 1193, source 378, c. 1994. The bike has 10 links across 18 specs. The original model description explicitly identifies Stratos Ergopower. The spec table independently names the drivetrain and other components. [Cinelli spec table, spread 12](https://saarf.london/wp-content/uploads/2012/08/12-cfa226db33.jpg) · [Proxima model prose, spread 13](https://saarf.london/wp-content/uploads/2012/08/13-0af7bdded2.jpg) · [Model photo, spread 16](https://saarf.london/wp-content/uploads/2012/08/16-d124513913.jpg).
+
+| Spec | Proposed action and evidence |
+| --- | --- |
+| Cassette 20252 | Add and link Campagnolo CS-8VL, Veloce / Stratos, 8-speed 13–23T. The 1994 parts book p. 53 gives the shared code and lists 13/14/15/16/17/19/21/23T. The 1994 product range places this group outside the Exa-Drive columns. Existing rows 1186 and 10510 describe Exa-Drive. The same evidence supports reviewing Unica 20234, which uses Veloce; the Genius Strada's Record fitment is a different case. |
+| Saddle 20254 | Add and link Selle San Marco Tuono using Cinelli source 378. The table names it on Proxima and Unica (20236). It is more specific than the Proxima prose's general description of Cinelli equipment. The table gives no variant suffix, cover or rail specification. |
+| Shifters 20246 and Brake Levers 20248 | Both currently link to 7072. Combine under Shifting Brake Levers if approved, keeping the separate Brakes link 20247 → 581. Campagnolo's parts book p. 25 names EC-02ST, which can be added to 7072. It also codes rear derailleur 7070 as RD-01ST (p. 16) and crank 7073 as FC-01ST (p. 11), with 52/53T outers and 39/42T inners listed on the drawing. Front 7071 supports family-level codes FD-01SST and FD-01FST / FD-02FST (p. 20). The model table does not select a mounting variant. The BR-02ST brake link and period QR pedal 7074 are supported. |
+| Hubs 20256 | Record 3274 is a Stratos front hub specimen. Carry that link to Front Hub when the existing hub-position work supports the split. The range specifies a Stratos 8-speed, 130 mm rear hub, but the parts book's QR-ST 001 code identifies a skewer and the visible hub diagrams do not give a Stratos rear shell code. The catalogue text does not establish FH-00VL for the Proxima. |
+| Handlebars 20244 | The Curva and Piantone cells each print Cinelli 1/E. Keep 6490 on the stem 20245. The 1991 Cannondale and 1992 Serotta catalogues identify 1/E as a stem and list bars separately, so the Proxima table's repeated label does not establish a specific bar model. |
+| Seatpost 20255 | The table prints Miche Record for both Proxima and Unica (20237). Period-compatible Miche Competition 1601 (9168) and the fluted Record-style 5821 are separate candidates. No marked post or period crosswalk establishes the same identity. |
+| Tyres 20258 | The scan prints Clément and `copertoncini` (clincher), with a small model number tentatively transcribed as 88. The word Competition in the current spec is unsupported. Obtain a sharper scan or marked tyre to establish the number before adding a record. Unica 20240 repeats the same wording. The existing Gamma Strada link 20257 → 4950 agrees with the clincher fitment. |
+
+[Campagnolo 1994 parts book](https://ebykr.com/library/campagnolo-spare-parts-catalog-1994/) · [Campagnolo 1994 product range](https://ebykr.com/library/campagnolo-catalog-1994/) · [1991 Cannondale catalogue](https://sscycleworks.com/galleries/bike-museum/Cannondale-1991-catalog.pdf) · [1992 Serotta catalogue](https://www.mtb-kataloge.de/Bikekataloge/PDF/Serotta/1992.pdf).
+
+Columbus Cromor frame and fork and Cork Ribbon tape can stay as text under the current spec taxonomy. No database, CSV or generator changes were made in this review.
+
+The Cinelli handlebar lookup also surfaced Genius Strada Eubios 26 component 12883 (c. 1994 fitment) and the pre-existing accented Eúbios 26.0 component 10707 (1996 guide, source 357). The earlier unaccented lookup missed 10707. Compare the two editions for continuity before merging or transferring the 1996 construction details. This candidate does not identify the Proxima's bar.
+
+### Proxima cassette and saddle links applied — 2026-11-29
+
+On user approval, added the shared 13–23T CS-8VL cassette 12885 (source 602, printed p. 53) and Selle San Marco Tuono 12886 (source 378, spread 12). Both are recorded for the c. 1994 fitment. The cassette spans Veloce and Stratos, so its group field is NULL. Proxima 20252 and 20254 moved from NULL to 12885 and 12886. The initial generator overrides were scoped to the Proxima and retained the Genius Strada's separate Record choice. Live readback confirmed the catalogue wording and provenance on both specs. The Unica links and Proxima Ergopower and Stratos updates were applied in the passes below.
+
+The transaction inserted two components and updated two bike specs. The replay affected zero rows. To reverse, clear only the applied IDs on 20252 and 20254, restore their previous `updated_at` value `2026-11-12 14:17:33` if needed, revert the generator overrides, and remove the component records only after checking for other links.
+
+Proxima now has 12 linked specs out of 18. The generator comparison across 118 catalogues returned the same 15 pre-existing differences. The quality report returned zero errors and the previous review totals. All 14 test suites passed.
+
+### Tuono saddle fitment review — 2026-11-29
+
+Reread the saddle row in spread 12. Unica and Proxima both print `SAN MARCO TUONO`. The adjacent Supercorsa and Genius Strada cells read Rolls and Rolls Tit. respectively. The live DB contains only two Tuono bike specs, both from source 378. Proxima 20254 already linked to 12886. Unica 20236 was NULL because the approved Proxima batch and its generator override were model-scoped. The only Tuono component row is 12886, already sourced to the same catalogue and described as fitment on both bikes. [Original specification table](https://saarf.london/wp-content/uploads/2012/08/12-cfa226db33.jpg).
+
+On user approval, linked Unica 20236 → 12886 and added the exact 1994 Unica override alongside Proxima. Cinelli provides only the name Tuono, so the model title and c. 1994 attestation are retained. The table supplies no Line or Light Racing Pro suffix, construction, or rail specification.
+
+The guarded update affected one row. Replay affected zero. Live readback confirmed both saddle links with their original wording and source. To reverse, clear 12886 only on 20236 and remove the Unica override. Its previous link was NULL and its previous `updated_at` was `2026-11-12 14:17:32`.
+
+All 14 test suites passed. The catalogue comparison across 118 sources returned the same 15 pre-existing differences.
+
+### Unica CS-8VL cassette review — 2026-11-29
+
+The c. 1994 Unica (bike 1192, source 378) lists Campagnolo 13/23 8-speed on cassette spec 20234, previously NULL. The same column identifies Veloce Ergopower, derailleurs, crank and hubs. The parts book p. 53 prints CS-8VL for Veloce and Stratos and specifies 13/14/15/16/17/19/21/23T with the CS-301 lockring and CS-002 spacers. This is the assembly already recorded as 12885 and linked on Proxima 20252. The 1994 range distinguishes these sprockets from Exa-Drive. [Cinelli specification table](https://saarf.london/wp-content/uploads/2012/08/12-cfa226db33.jpg) · [Campagnolo 1994 parts book](https://ebykr.com/library/campagnolo-spare-parts-catalog-1994/) · [Campagnolo 1994 range](https://ebykr.com/library/campagnolo-catalog-1994/).
+
+On user approval, linked Unica 20234 → 12885 and added the Unica/year override alongside Proxima. The selection is a period groupset inference because Cinelli prints maker, speed and ratio without the cassette code. The 1996 Veloce Exa-Drive 10510 and 1994 Record Exa-Drive 1186 have different sprocket profiles. Supercorsa uses Chorus and needs its own choice despite the identical cassette wording.
+
+The guarded update affected one row and the replay affected zero. Live readback verified the Unica link and preserved the original value and source. To reverse, clear 12885 only on 20234 and revert the Unica override. Its previous link was NULL and its previous `updated_at` was `2026-11-12 14:17:32`.
+
+All 14 test suites passed. Catalogue regeneration across 118 sources returned the same 15 pre-existing differences.
+
+### Proxima Shifting Brake Levers review — 2026-11-29
+
+The Proxima's Shifters 20246 and Brake Levers 20248 are the only live links to Stratos Ergopower 7072. Both have catalogue source 378. Cinelli's model description names the Stratos Ergopower group and the Campagnolo parts book p. 25 confirms its integrated control is EC-02ST. BR-02ST is the separate caliper assembly on Brakes 20247 → 581. The database already has Shifting Brake Levers label 54 at the Shifters sort position. [Cinelli model description](https://saarf.london/wp-content/uploads/2012/08/13-0af7bdded2.jpg) · [Campagnolo 1994 parts book](https://ebykr.com/library/campagnolo-spare-parts-catalog-1994/).
+
+On user approval, retained row 20246 and its link to 7072 under label 54, removed redundant row 20248, and scoped the generator consolidation to the exact Proxima source pair. Both original cells remain in the CSV. The caliper row still links to 581. Retitled 7072 to Campagnolo EC-02ST, Stratos Ergopower and updated its description and search text. Parts-book source 602 attests the code. The 1994 bounds remain. No separate EC-02ST component row was found.
+
+Before the merge, both control rows belonged to bike 1193, component 7072 and source 378.
+
+| Spec ID | Label ID and raw label | Value | Previous updated_at |
+| --- | --- | --- | --- |
+| 20246 | 46 Shifters | Campagnolo Stratos Ergopower | 2026-11-12 14:17:33 |
+| 20248 | 50 Brake Levers | Campagnolo Stratos | 2026-11-13 08:56:09 |
+
+The previous component title was `Campagnolo Stratos Ergopower (1994)`, search text `Campagnolo Stratos Ergopower` and source 21. The previous description was `Campagnolo Stratos Ergopower (1994), Italy. 8-speed Ergopower controls, the only control offered for the group; techno-plastic body. Uncoded in the 1994 range catalogue.` To reverse, restore those fields, restore 20246 to label 46 with its previous timestamp, reinsert 20248 with the recorded fields, and revert the Proxima generator rules.
+
+The guarded transaction relabelled one spec, removed one redundant spec and updated one component. Replay affected zero rows. Live readback confirmed the combined controls and separate calipers. Proxima now has 11 links across 17 specs. The database quality report returned zero errors.
+
+All 14 test suites passed, including the combined control regression. The generator comparison across 118 catalogues reported the same 15 pre-existing differences.
+
+### Proxima Stratos derailleur review — 2026-11-29
+
+Both Proxima specs print Campagnolo Stratos. Rear 20250 links to 7070 and front 20249 to 7071. They are the only live links to those rows. Neither a separate RD-01ST row nor any of the three coded Stratos front rows appeared in the database lookup. Both components are dated 1994 and previously used the range catalogue source 21.
+
+- Rear 7070: retitle to Campagnolo RD-01ST, Stratos and use the matching search text and parts-book source 602. The printed p. 16 drawing gives RD-01ST and calls out Stratos-specific RD-ST001/002/003 parts in a diagram shared with Athena and Veloce. The range confirms eight speeds, 28T maximum and 26T capacity. Preserve the existing component ID and link, with a scoped generator override to keep matching the printed groupset after retitling.
+- Front 7071: retain the family title and fitment link. Add the three codes to the description from source 602. Printed p. 20 lists FD-01SST and FD-01/02FST, with a braze-on body and two band clamp options. The 1994 range lists braze-on, fixed 28.6 mm clamp and adjustable 29–33 mm clamp, with 14T capacity and 56T maximum ring. Cinelli's photo does not resolve the mounting hardware, so avoid assigning a single code to its fitment.
+
+[Campagnolo rear drawing, p. 16](https://www.campagnolo-sirer.cz/img/cms/Katalogy_nahradnich_dilu/1994_Katalog%20nahradnich%20dilu%20Campagnolo.pdf#page=17) · [Front drawing, p. 20](https://www.campagnolo-sirer.cz/img/cms/Katalogy_nahradnich_dilu/1994_Katalog%20nahradnich%20dilu%20Campagnolo.pdf#page=21) · [1994 technical specifications](https://ebykr.com/library/campagnolo-catalog-1994/) · [Cinelli Proxima photo](https://saarf.london/wp-content/uploads/2012/08/16-d124513913.jpg).
+
+On user approval, applied both metadata changes with source 602 and added the scoped rear mapping in the generator. The transaction affected two component rows, replay affected zero, and live readback verified both original bike links and 1994 date bounds.
+
+All 14 test suites passed. The generator comparison across 118 catalogues returned the same 15 pre-existing differences.
+
+For restoration, both old source references were 21. The old title and search text of 7070 were both `Campagnolo Stratos rear derailleur`. Its previous description was `Campagnolo Stratos rear derailleur, Italy. 8-speed, max sprocket 28, capacity 26; operating principles and new narrow rollers from the higher groups, self-lubricating bushes. OEM group, uncoded in the 1994 range catalogue.` The previous description of 7071 was `Campagnolo Stratos front derailleur, Italy. Clip-on 28.6 mm or adjustable 29-33 mm, capacity 14, max ring 56. Uncoded in the 1994 range catalogue.` Restore those fields and revert the rear generator override to reverse.
+
+### Proxima Stratos crankset review — 2026-11-29
+
+Proxima crankset spec 20251 prints Campagnolo Stratos and links to 7073, the only live link to that row. Before this update, row 7073 was titled Campagnolo Stratos crankset (1994), with 1994–1994 bounds and source 21. No separate FC-01ST row was found. The adjacent Veloce record 7062 represents FC-01VL.
+
+The parts book p. 11 assigns FC-01ST to Stratos and gives distinct FC-ST170/172 and FC-ST270/272 arms in 170 and 172.5 mm lengths. The Veloce arms have FC-VL codes. The shared ring table lists 39/42T inners (FC-VL039/042) and 52/53T outers (FC-VL052/053). The product range lists 52/39T and 52/42T as Stratos catalogue pairs and cartridge bottom brackets. The 53T is documented as a shared spare. The 135 mm bolt circle already on 7073 is consistent with the shared Veloce rings and is not explicitly dimensioned in the cited tables. Cinelli gives no original ring pair, crank length or exact bottom bracket on this bike. [Campagnolo parts drawing, p. 11](https://www.campagnolo-sirer.cz/img/cms/Katalogy_nahradnich_dilu/1994_Katalog%20nahradnich%20dilu%20Campagnolo.pdf#page=12) · [Campagnolo range technical table](https://ebykr.com/library/campagnolo-catalog-1994/) · [Cinelli specification table](https://saarf.london/wp-content/uploads/2012/08/12-cfa226db33.jpg).
+
+On approval, retitled 7073 to Campagnolo FC-01ST, Stratos, set search text to `Campagnolo FC-01ST Stratos`, and changed the component source to parts-book source 602. The new description records the catalogue pairs and the shared 53T spare. Live readback verified the 1994 bounds, Cranksets category and Stratos group, and the original Proxima link 20251 → 7073 with bike source 378. The generator has a 1994 Proxima crankset override for the printed value. The guarded update affected one row and replay affected zero. The comparison across 118 loaded catalogues returned the same 15 pre-existing differences, and all 14 test suites passed.
+
+To restore, set the component title to `Campagnolo Stratos crankset (1994)`, search text to `Campagnolo Stratos crankset`, source to 21 and description to `Campagnolo Stratos crankset (1994), Italy. 170-172.5 mm, 39 x 52, 135 BCD, cartridge bottom bracket only. Uncoded in the 1994 range catalogue.` Revert the Proxima crankset override.
+

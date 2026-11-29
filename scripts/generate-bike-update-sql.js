@@ -553,6 +553,10 @@ const SHARED_LABEL_POSITIONS = new Map([
   ['Shifting Brake Levers', 'Shifters'],
   ['Wheelset', 'Rims'],
 ]);
+const CINELLI_1994_ERGOPOWER_GROUPS = new Map([
+  ['Genius Strada', 'campagnolo record'],
+  ['Proxima', 'campagnolo stratos'],
+]);
 
 // CSV columns that are about the source document, not the bike — dropped
 // entirely (no bike column, no bike_spec row). Keyed on the lowercased header.
@@ -1075,6 +1079,7 @@ const COMPONENT_OVERRIDES = {
     'suntour xcd 6000': [{ from: 1989, to: 1989, id: 2661 }], // FD-XD00-GX (matcher took the "(1990)" row)
   },
   'Rear Derailleurs': {
+    'campagnolo stratos': [{ bike: 'Proxima', from: 1994, to: 1994, id: 7070 }], // RD-01ST in the 1994 parts book.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
     'campagnolo record century finish': [{ bike: 'Proto', from: 1991, to: 1991, id: 11815 }],
     'shimano ultegra sis hyperglide': [{ bike: 'Virata', from: 1991, to: 1991, id: 4466 }],
@@ -2875,6 +2880,7 @@ const COMPONENT_OVERRIDES = {
     'sakae apex 5rg ii 52x40 teeth 165mm cranks (for 19 1 2" 21") 170mm cranks (for 23" 25")': [{ bike: '800', from: 1979, to: 1979, id: 7874 }], // 1979 Miyata: printed component; see catalogue review notes.
     'sakae super apex 5tg 52x47x34 teeth with 170mm forged alloy cranks': [{ bike: '1000', from: 1980, to: 1980, id: 1757 }, { bike: '1000', from: 1979, to: 1979, id: 1757 }], // 1979 Miyata: printed component; see catalogue review notes.
     // c. 1994 Cinelli: named table components; null blocks ambiguous or wrong-era matches.
+    'campagnolo stratos': [{ bike: 'Proxima', from: 1994, to: 1994, id: 7073 }], // FC-01ST in the 1994 parts book.
     'campagnolo veloce': [{ from: 1994, to: 1994, id: 7062 }],
     'shimano deore xt': [{ from: 1994, to: 1994, id: 8669 }],
     'shimano stx se': [{ from: 1994, to: 1994, id: 1843 }],
@@ -3257,6 +3263,11 @@ const COMPONENT_OVERRIDES = {
     'suntour xc 9000 48 38 28t': [{ from: 1989, to: 1989, id: 1996 }], // CW-XC00
   },
   Saddles: {
+    // Cinelli c. 1994 model table names Tuono for both bikes.
+    'san marco tuono': [
+      { bike: 'Proxima', from: 1994, to: 1994, id: 12886 },
+      { bike: 'Unica', from: 1994, to: 1994, id: 12886 },
+    ],
     'san marco rolls tit': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 12884 }],
     'selle italia aero ii': [{ bike: 'Professional', from: 1983, to: 1983, id: 12753 }, { bike: 'Speciale-II', from: 1985, to: 1985, id: 12753 }, { bike: 'Rekord 26', from: 1985, to: 1985, id: 12753 }], // Bianchi catalogues explicitly name Aero II.
     // c.1979 Pinarello Prestige / Super Record: no maker printed; not Iscaselle.
@@ -4107,6 +4118,7 @@ const COMPONENT_OVERRIDES = {
     'campagnolo record ergopower': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 6346 }, { from: 1994, to: 1994, id: null }],
     'campagnolo chorus ergopower': [{ from: 1994, to: 1994, id: 6345 }],
     'campagnolo veloce ergopower': [{ from: 1994, to: 1994, id: 6349 }],
+    'campagnolo stratos ergopower': [{ bike: 'Proxima', from: 1994, to: 1994, id: 7072 }], // EC-02ST.
     'shimano stx se': [{ from: 1994, to: 1994, id: 6369 }],
     // 1991 Colnago group defaults; unnumbered/ambiguous controls stay unlinked.
     'shimano dura ace 8v sti': [{ from: 1991, to: 1991, id: 6365 }],
@@ -5071,7 +5083,11 @@ const COMPONENT_OVERRIDES = {
     'suntour gpx silver': [{ from: 1989, to: 1989, id: 7783 }], // CH-GP00
   },
   Cassettes: {
-    'campagnolo 13 23 8 speed': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 1186 }], // 13–23T Record Exa-Drive family.
+    'campagnolo 13 23 8 speed': [
+      { bike: 'Genius Strada', from: 1994, to: 1994, id: 1186 }, // Record Exa-Drive family.
+      { bike: 'Proxima', from: 1994, to: 1994, id: 12885 }, // CS-8VL, Veloce / Stratos, 13–23T.
+      { bike: 'Unica', from: 1994, to: 1994, id: 12885 }, // Veloce uses the same CS-8VL combination.
+    ],
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
     'suntour accushift plus 12 28t 7 speed cassette': [{ bike: 'Axis', from: 1991, to: 1991, id: 1216 }],
     'shimano hyperglide 13 23t 7 speed cassette': [
@@ -6054,13 +6070,16 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
         }
       }
 
-      if (isGeniusStrada(catalogue, title)) {
-        // The recorded Record brake levers and Ergopower shifters are one unit.
+      const integratedGroup = catalogue === '1994 Cinelli catalogue'
+        ? CINELLI_1994_ERGOPOWER_GROUPS.get(title)
+        : undefined;
+      if (integratedGroup) {
+        // These approved catalogue entries describe the same Ergopower unit.
         const shifters = rowSpecs.find(spec =>
-          spec.label === 'Shifters' && normalizeForMatch(spec.valueText) === 'campagnolo record ergopower'
+          spec.label === 'Shifters' && normalizeForMatch(spec.valueText) === `${integratedGroup} ergopower`
         );
         const brakeLevers = rowSpecs.findIndex(spec =>
-          spec.label === 'Brake Levers' && normalizeForMatch(spec.valueText) === 'campagnolo record'
+          spec.label === 'Brake Levers' && normalizeForMatch(spec.valueText) === integratedGroup
         );
         if (shifters && brakeLevers >= 0) {
           shifters.label = 'Shifting Brake Levers';

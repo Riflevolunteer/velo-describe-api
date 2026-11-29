@@ -353,7 +353,7 @@ see the Raleigh catalogue notes for the decision and source.
   sole substring candidate; it does not choose one of the alternatives.
 
 - Leave unlinked: the Colnago Concor family (decided 2026-10-30); 1987 Peugeot Galaxie "Mondial silver" (Mundialita or an Iscaselle Mondial); the 1993 Bianchi house saddles (9200 supersoft, Hi-density, Gelfoam); 1982 Peugeot "Ideale 'Donna'" (no Donna row); "Viscount mtn / MTB anatomic" (5, maker only).
-- Left by user's call: 1994 Cinelli Genius Machine / Soft Machine "Bontrager Titanio" (5540 Selle San Marco Bontrager Ti is dated 1990 only) and "San Marco Rolls" on the 1994 Cinelli Supercorsa and 1991 Colnago x4 (5563 Rolls ends 1990). Either/or: "Selle Italia Super Turbo or Turbo", "Brooks Professional or Ideale 90", "Ideale 2002 or treated leather". No row: San Marco Tuono (1994 Cinelli), Bontrager E 40, Isca Record Lycra / Competition / Nabuk, Raleigh G.T. Mk IV / Mk V, Selle Royal Racing / Leather Racing.
+- Left by user's call: 1994 Cinelli Genius Machine / Soft Machine "Bontrager Titanio" (5540 Selle San Marco Bontrager Ti is dated 1990 only) and "San Marco Rolls" on the 1994 Cinelli Supercorsa and 1991 Colnago x4 (5563 Rolls ends 1990). Either/or: "Selle Italia Super Turbo or Turbo", "Brooks Professional or Ideale 90", "Ideale 2002 or treated leather". No row: Bontrager E 40, Isca Record Lycra / Competition / Nabuk, Raleigh G.T. Mk IV / Mk V, Selle Royal Racing / Leather Racing.
 - Decided 2026-10-30, leave unlinked: Brooks B-15 / B15, 1970-72 Raleigh Super Course / Gran Sport [7819 9403 8958 8977] (every B15 row is 1950s-dated; needs a 1970s Brooks catalogue); bare "Concor" (16), "Concor Moda" (4) and "Concor in MODA grid colours" (3), 1986-88 Colnago: Concor is a family by 1985 (Supercorsa, Profil, Max, Bufalo, Confort, SL versions), not one model.
 - Decided 2026-10-30, leave unlinked: San Marco Gilux race, 1978 Peugeot PS / PSN 10 [9987 9968] (5555 GI-LUX 311 undated, 5556 GI-LUX 312 from 1980); Selle Italia CX / Sella Italia CX, 1982 / 1984 Peugeot [11116 12301] (no Selle Italia CX row; 5524 Selle Royal CX only if the maker is misprinted).
 
@@ -370,6 +370,8 @@ see the Raleigh catalogue notes for the decision and source.
 - Decided 2026-10-30, leave unlinked: Sakae RY / RY 70 mm / RY 80-90 mm, 1985 Bianchi Randonneur 700 / Rekord 26 / Speciale-II [5779 5796 5746] (only 1974 RY-70 / 90 / 110 and 1982 RY2 rows); TTT Grand Prix, 1970-71 Raleigh Professional Mk II / III [7753 9356] (only 1960 / 1964 / undated Gran Prix *Special* rows).
 
 ## Handlebars
+
+- Proxima (c. 1994) handlebar 20244 prints the same Cinelli 1/E designation as stem 20245. Other period catalogues identify 1/E as a stem and list the bar separately. Leave the bar unlinked. [Proxima fitment review](known-catalogs/cinelli.md#proxima-component-link-proposal--2026-11-29).
 
 - 1983 Bianchi Eco Pista `TTT` handlebars 1004 stay unlinked by user decision; the catalogue names the maker without a model. Campione del Mondo has no handlebar spec in the source or database. [Catalogue evidence and validation](known-catalogs/bianchi.md#1983-bianchi--1983_bianchi_speccsv-9-bikes-118-specs-51-linked).
 
@@ -480,6 +482,7 @@ see the Raleigh catalogue notes for the decision and source.
 ## Brake Levers
 
 - Genius Strada (c. 1994) brake lever spec 20194 was combined with shifter spec 20192 under Shifting Brake Levers. The combined row links to the Record Ergopower assembly 6346. [Cinelli fitment review](known-catalogs/cinelli.md#integrated-record-controls--2026-11-29).
+- Proxima (c. 1994) brake lever spec 20248 was combined with shifter spec 20246 under Shifting Brake Levers. The combined row links to the EC-02ST Stratos Ergopower assembly 7072. [Cinelli fitment review](known-catalogs/cinelli.md#proxima-shifting-brake-levers-review--2026-11-29).
 
 - Linked 1983 Bianchi Super Leggera spec 986 to the Campagnolo Super Record 4062 family (231) on user approval. Bianchi names engraved levers with the Super Record brakeset, and Campagnolo identifies 4062 as the matching control. The later non-Ergopower record (10507) is an unsuitable match. [Catalogue review](known-catalogs/bianchi.md#super-leggera-brake-lever-label-review--2026-11-28).
 
