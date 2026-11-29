@@ -88,7 +88,7 @@ After user approval, linked previously NULL spec 16365 `SR MTB-204` to component
   pulls, unnamed hubs, cotterless cranks.
 - Regression: all 78 other CSVs unchanged.
 
-## 1970 Falcon — `1970_falcon_spec.csv` (12 bikes, 95 specs, 18 linked; data_source 350, GB)
+## 1970 Falcon — `1970_falcon_spec.csv` (12 bikes, 96 specs, 26 linked; data_source 350, GB)
 
 - Source: falconrestorebike.wordpress.com/catalogues/1970-falcon-brochure/,
   `1970-falcon-brochure1.pdf` (2 pp, both sides of a fold-out, no text
@@ -120,12 +120,32 @@ After user approval, linked previously NULL spec 16365 `SR MTB-204` to component
   front 2297 / rear 4125 v3, Campagnolo cotterless 1496, Cinelli 64 2801,
   Campagnolo quick release hubs 3260, G.B. forged stem 6533, Weinmann centre
   pull 7929.
-- Left unlinked: bare Regina chain (20+ variants); Lyotard pedals; Weinmann
-  side pull / Q/R / with hooded levers; Endrick, Sprint, Weinmann Sprints
-  rims; Clement tubulars; W.P.B. and butt leather saddles; generic hubs.
+- Left unlinked after review: bare Regina chain and Lyotard pedals, Weinmann
+  side-pulls and hooded levers, Endrick and Weinmann Sprint rims, Model 92
+  Clément tubulars and generic hubs.
 - Regression: only change elsewhere is the 1983 Peugeot UO 9 "Weinmann
   centre-pull, quick release" -> 7929 (in range, 1966-83), picked up on that
   catalogue's next reload.
+
+### Component link review — 2026-11-29
+
+Reviewed all 95 original specs on the 12 live bikes from source 350 against the fold-out, Falcon's numbered spares catalogue (source 352) and period trade listings. The catalogue generator reproduced all original spec values and component links. The review retained the 18 existing matches. Falcon's parts catalogue supports the existing Model 76 Cinelli bar and Campagnolo equipment, and its five-speed Valentino listing confirms E.C.74 rear derailleur 2170. The centre-pull links on Models 92, 80, 70/71, 60/61, 78 and 66 identify the 999 family. The range names that family on Models 92 and 80 and describes the Paragons as similar to the Black Diamonds with different wheels. [Falcon range brochure](https://falconrestorebike.wordpress.com/wp-content/uploads/2021/09/1970-falcon-brochure1.pdf) · [Falcon parts catalogue](https://falconrestorebike.wordpress.com/wp-content/uploads/2023/07/1970-falcon-parts-catalogue.pdf).
+
+Linked four existing specs on San Remo Equipe Model 76 (bike 1113) after user approval.
+
+| Spec | Original wording | Component | Evidence |
+| --- | --- | --- | --- |
+| 19141 Stem | Cinelli | 6488, Cinelli 1A (early) | Falcon pairs reference CS.1/A with the CB.64 Giro d'Italia bar on printed p.10. Model 76 has that bar, and the p.2 photo is consistent with the stem. [Falcon parts catalogue](https://falconrestorebike.wordpress.com/wp-content/uploads/2023/07/1970-falcon-parts-catalogue.pdf). |
+| 19133 Tyres | Clement tubular | 8972, Clément Criterium Cotone Tipo 12 bis | Falcon names Criterium No. 12 bis on the Model 76 list on p.2. The p.8–9 spread identifies the cotton version. [Falcon parts catalogue](https://falconrestorebike.wordpress.com/wp-content/uploads/2023/07/1970-falcon-parts-catalogue.pdf). |
+| 19143 Pedals | Quill pattern | 3708, Campagnolo 1037 Record Strada | Falcon names Campagnolo on the Model 76 list on p.2 and distinguishes the 1037 road pedal from the 1038 track pedal on p.7. [Falcon parts catalogue](https://falconrestorebike.wordpress.com/wp-content/uploads/2023/07/1970-falcon-parts-catalogue.pdf). |
+| 19134 Brakes | Weinmann Q/R | 7929, Weinmann Vainqueur 999 family | The Model 76 photos show centre-pull straddle hardware. Holdsworthy p.33 lists the Vainqueur 999 with quick-release levers, and Falcon names the 999 on Models 80 and 92. This supports a family link. Caliper reaches and lever model are unspecified. [Falcon range brochure](https://falconrestorebike.wordpress.com/wp-content/uploads/2021/09/1970-falcon-brochure1.pdf) · [Holdsworthy 1969–70](https://ebykr.com/library/holdsworth-1969-70-aids-catalog/). |
+
+- **W.P.B. saddle assembly.** Added Saddles component **12904**, `W.P.B. S.57 saddle and quick-release pillar`, from source **352**. Falcon calls the Model 76 saddle W.P.B. on p.2 and lists the butt-leather saddle and quick-release pillar under stock code **S.57** on p.11. Models 92 and 80 name the same assembly in the range brochure. No matching saddle or seat-post record was found. Linked specs **19142, 19153 and 19168**, all previously NULL. The required brand field uses **Falcon Lightweight Cycles (779)** as catalogue supplier. The manufacturer remains unspecified. The date fields record catalogue availability in 1970. [Falcon parts catalogue, pp. 2 and 11](https://falconrestorebike.wordpress.com/wp-content/uploads/2023/07/1970-falcon-parts-catalogue.pdf) · [Falcon range brochure](https://falconrestorebike.wordpress.com/wp-content/uploads/2021/09/1970-falcon-brochure1.pdf).
+- **Model 76 headset.** Added Headset spec **26845**, `Campagnolo Head Fittings`, linked to **2963** (1039 Record Strada). The p.12 Model 76 frameset list specifies Campagnolo head fittings, and p.7 identifies road 1039 and track 1040. Added the new Headset column to the maintained CSV, with this single non-empty cell. The generator sources the spec from **352** on bike **1113** from the range brochure **350**. [Falcon parts catalogue, pp. 7 and 12](https://falconrestorebike.wordpress.com/wp-content/uploads/2023/07/1970-falcon-parts-catalogue.pdf).
+- **Weinmann Sprints 19131 and 19146.** Falcon p.15 lists R.23 in 32/40 drilling and R.14 in 36/36. Holdsworthy p.74 lists Weinmann 294 Hollow Sprint (7926) in both drillings and 293 Ferruled Sprint (7938) in 36/36. R.23 points to 294. R.14 is compatible with either. The Model 76 and 92 panels give neither drilling nor ferrule details, so retain the text on both. Model 92 tyre 19148 also lacks the Tipo identification printed for Model 76. [Falcon parts catalogue](https://falconrestorebike.wordpress.com/wp-content/uploads/2023/07/1970-falcon-parts-catalogue.pdf) · [Holdsworthy 1969–70](https://ebykr.com/library/holdsworth-1969-70-aids-catalog/).
+- **Other unlinked equipment.** The parts book lists a large-flange Normandy wheel and several small-flange hubs, but the range's flange and barrel descriptions do not identify a supplier or hub model. Endrick and high-pressure rim descriptions identify profile or size. The Model 80 three-pin crank may correspond to spares code C.39, but its bike panel gives no code or tooth count. Bare Lyotard pedals, G.B. bars, alloy cockpits and the Model 76 Regina chain lack distinguishing detail. The Majorca 64 specifies side-pulls without a model. E.C.74 and E.C.72 name Weinmann hooded levers without a caliper or lever model. Retain those catalogue values as text. [Falcon range brochure](https://falconrestorebike.wordpress.com/wp-content/uploads/2021/09/1970-falcon-brochure1.pdf) · [Falcon parts catalogue](https://falconrestorebike.wordpress.com/wp-content/uploads/2023/07/1970-falcon-parts-catalogue.pdf).
+
+Live readback verified seven formerly NULL links and one new linked spec, with all original spec wording preserved. The change-set rerun and all 283 statements in the regenerated catalogue made zero further changes. Across 118 loaded catalogues, the comparison of 24,837 specs reproduced the same 15 pre-existing differences outside this catalogue. The live integrity report found zero errors and no findings for the affected rows. All 14 test files passed.
 
 ## 1974 Falcon — `1974_falcon_spec.csv` (18 bikes, 203 specs, 25 linked; loaded as 1975 until 2026-10-08)
 

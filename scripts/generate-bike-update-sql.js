@@ -2023,6 +2023,8 @@ const COMPONENT_OVERRIDES = {
     'fichtel & sachs torpedo duomatic': [{ from: 1964, to: 1973, id: 2700 }], // Torpedo Duomatic Model 102 & 101 (DA / RA 40 E)
   },
   Brakes: {
+    // 1970 Falcon Model 76 photo and period 999 quick-release listing identify the brake family.
+    'weinmann q r': [{ bike: 'San Remo Model 76', from: 1970, to: 1970, id: 7929 }, { id: undefined }],
     'universal': [{ bike: 'Raid', from: 1986, to: 1986, id: 1065 }, { id: undefined }], // Colnago Raid: AER front caliper by photo.
     'shimano stx se': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 12310 }, { id: undefined }], // Shimano's 1994 Special Edition Chromica cantilevers.
     'shimano alivio': [{ bike: 'Velociraptor', from: 1994, to: 1994, id: 12327 }, { id: undefined }], // 1994 Alivio cantilever family.
@@ -2585,6 +2587,8 @@ const COMPONENT_OVERRIDES = {
     'suntour xc 9010': [{ bike: 'Tangent', from: 1989, to: 1989, id: null }],
   },
   Headsets: {
+    // Falcon parts catalogue pp. 7 and 12 identify the road headset.
+    'campagnolo head fittings': [{ bike: 'San Remo Model 76', from: 1970, to: 1970, id: 2963 }, { id: undefined }],
     // Printed as TH-305 sealed in the 1989 Bianchi US specifications, pp. 24–25.
     'th 305 sealed': [
       { bike: 'Grizzly', from: 1989, to: 1989, id: 12230 },
@@ -3309,6 +3313,10 @@ const COMPONENT_OVERRIDES = {
     'suntour xc 9000 48 38 28t': [{ from: 1989, to: 1989, id: 1996 }], // CW-XC00
   },
   Saddles: {
+    // Falcon parts catalogue pp. 2 and 11 identify the W.P.B. S.57 saddle and pillar assembly.
+    'butt leather on qr seat pillar': [{ bike: 'San Remo Model 76', from: 1970, to: 1970, id: 12904 }, { id: undefined }],
+    'wpb on qr seat post': [{ bike: 'San Remo Model 92', from: 1970, to: 1970, id: 12904 }, { id: undefined }],
+    'wpb on qr seat pin': [{ bike: 'San Remo Model 80', from: 1970, to: 1970, id: 12904 }, { id: undefined }],
     // The 1986 Colnago Master and Super pages name the same saddle in MODA finish.
     'concor mountain pro in moda grid colours': [
       { bike: 'Master Mountain Bike', from: 1986, to: 1986, id: 12895 },
@@ -3826,6 +3834,7 @@ const COMPONENT_OVERRIDES = {
     // 1973-74 Falcon San Remo: bare "Cinelli" stem, the 1A of the Cinelli Milano logo era (1972-78). Ranged
     // so the 1984 Peugeot PZ 10's bare "Cinelli" stays unlinked.
     cinelli: [
+      { bike: 'San Remo Model 76', from: 1970, to: 1970, id: 6488 }, // Falcon parts p. 10 pairs the early 1A with the Giro d'Italia bar.
       { bike: 'Eddy Merckx Competition Model 100', from: 1973, to: 1973, id: null },
       { bike: 'Eddy Merckx Super Competition Model 102', from: 1973, to: 1973, id: null },
       { bike: "Eddy Merckx Giro D'Italia Model 104", from: 1973, to: 1973, id: null },
@@ -4406,6 +4415,8 @@ const COMPONENT_OVERRIDES = {
     'suntour blaze aero': [{ from: 1989, to: 1989, id: 453 }], // BL-BE34
   },
   Pedals: {
+    // Falcon parts catalogue pp. 2 and 7 specify Campagnolo road pedals (1037).
+    'quill pattern': [{ bike: 'San Remo Model 76', from: 1970, to: 1970, id: 3708 }, { id: undefined }],
     'spidel 700 ra': [
       { bike: 'PRO 10', from: 1982, to: 1982, id: 12238 },
       { bike: 'PY 10 S', from: 1982, to: 1982, id: 12238 },
@@ -5576,6 +5587,8 @@ const COMPONENT_OVERRIDES = {
     'regina rlsy90 silver 13 21t 7 speed': [{ from: 1989, to: 1989, id: 2205 }], // Synchro 90-S (as the 13-23T)
   },
   Tyres: {
+    // Falcon parts catalogue pp. 2 and 8–9 identify the Model 76 Criterium cotton tubular.
+    'clement tubular': [{ bike: 'San Remo Model 76', from: 1970, to: 1970, id: 8972 }, { id: undefined }],
     // 1989 De Rosa p. 5 shows the Vittoria Corsa CX Squadre Prof lettering.
     'vittoria': [{ bike: '35° Anniversario', from: 1989, to: 1989, id: 6881 }, { id: undefined }],
     'vittoria sport': [{ bike: 'Catena Lusso', from: 1985, to: 1985, id: null }, { bike: 'Triathalon Victory', from: 1985, to: 1985, id: null }],
@@ -6246,7 +6259,13 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
                 label = 'Wheelset';
               }
             }
-            rowSpecs.push({ label, rawLabel: labels[i], valueText: part.valueText });
+            const spec = { label, rawLabel: labels[i], valueText: part.valueText };
+            if (catalogue === '1970 Falcon catalogue' && title === 'San Remo Model 76' &&
+              label === 'Headset' && part.valueText === 'Campagnolo Head Fittings') {
+              // The frameset equipment is documented in the parts catalogue, p. 12.
+              spec.sourceCatalogue = '1970 Falcon parts catalogue';
+            }
+            rowSpecs.push(spec);
           }
         }
       }
@@ -6388,16 +6407,16 @@ function renderCatalogueSql(plan) {
     const brandIdSelect = lookupSubquery('bike_brand', 'brand_id', spec.brand);
     const bikeTitle = sqlString(spec.bikeTitle);
     const yearFrom = sqlString(spec.year);
-    const specSourceRef = dataSourceSubquery(spec.catalogue);
+    const bikeSourceRef = dataSourceSubquery(spec.catalogue);
     const bikeIdSelect =
-      `(SELECT bike_id FROM bike WHERE brand_id = ${brandIdSelect} AND title = ${bikeTitle} AND year_from = ${yearFrom} ${bikeSourceCond(specSourceRef)})`;
+      `(SELECT bike_id FROM bike WHERE brand_id = ${brandIdSelect} AND title = ${bikeTitle} AND year_from = ${yearFrom} ${bikeSourceCond(bikeSourceRef)})`;
     const labelIdSelect = lookupSubquery('bike_spec_label', 'label_id', spec.label);
     const valueText = sqlString(spec.valueText);
     const rawLabel = sqlString(spec.rawLabel);
 
     const matched = spec.matched;
     const componentIdSelect = matched ? String(matched.component_id) : 'NULL';
-    const sourceRefSelect = dataSourceSubquery(spec.catalogue);
+    const sourceRefSelect = spec.sourceCatalogue ? dataSourceSubquery(spec.sourceCatalogue) : bikeSourceRef;
 
     lines.push(
       `INSERT INTO bike_spec (bike_id, label_id, raw_label, value_text, component_id, source_ref)\n` +

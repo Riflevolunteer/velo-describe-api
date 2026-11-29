@@ -5496,8 +5496,12 @@ that work has its own current action. No Mavic DB change followed this review.
   10073 Iscaselle 18/PL, Racing ("a new type saddle from Italy") 2bd95020-d6c1-11f1-a2df-02fea3763e8d.
 - No deletes, no retitles, no bike_spec / COMPONENT_OVERRIDES changes (the 8972 override
   range 1975-83 stays inside the new years).
-- Unresolved: W.P.B. S.57 butt-leather saddle with QR pillar ("used in Warsaw-Berlin-Prague";
-  no such brand in DB, maker unknown); Weinmann and San Remo 27" sprint rims (32/40, 36/36,
+- W.P.B. S.57 was added after the bike fitment review as saddle assembly **12904**,
+  UUID `055f2086-dbb4-428c-9653-75119b21a96a`, source **352**, with 1970 catalogue
+  availability. Falcon Lightweight Cycles **779** represents the supplier and
+  the manufacturer is unspecified. Linked to 1970 San Remo Models 76, 92 and 80.
+  [Fitment evidence and validation](../../../ingest-bike-specs/references/known-catalogs/falcon.md#component-link-review--2026-11-29).
+- Unresolved: Weinmann and San Remo 27" sprint rims (32/40, 36/36,
   no model names); Clément Tipo 9 (cotton track, black smooth) and Tipo 10 (cotton track, black
   file) clash with DB 6735 "Seta 9" and 9259 "N. 10" (1980s road), not touched; Clément
   clinchers 27 x 1 1/4 HP and 12 / 14 x 1 3/4 Junior (no names); Falcon-branded "Falcon/Clement"
