@@ -213,7 +213,7 @@ Reviewed bike 1190 (source 378, c. 1994). Live readback found 18 specs and six c
 [Campagnolo 1994 parts book](https://ebykr.com/library/campagnolo-spare-parts-catalog-1994/), [Campagnolo 1994 range catalogue](https://ebykr.com/library/campagnolo-catalog-1994/).
 
 - Pedals 20199 still need evidence distinguishing the Record PD-22REQR clipless (7068) from PD-02RE TBS quill (3696). The 1994 book lists both on pp. 49–50. Cinelli's photo shows the pedal edge-on and the table prints only the group.
-- Cinelli Eubios 26 (20190) and San Marco Rolls Tit. (20200) are named products with no matching component records. Propose separate records using Cinelli's table and prose as fitment evidence. Keep the Eubios designation as printed and the saddle's titanium variant distinct from the other Rolls models.
+- The initial lookup missed the accented Eúbios entry for Cinelli Eubios 26 (20190) and found no San Marco Rolls Tit. (20200) row. The first pass proposed records from Cinelli's table and prose. The later Eubios duplicate review documents the merge.
 - Cork Ribbon (20205), Columbus Genius frame material (20188) and Columbus Genius fork (20189) can stay as text under the current category mappings.
 - Existing crank link 20197 → 7036 is titled FC-01RE. The 1994 parts book p. 8 lists FC-11RE, for which no separate DB row was found. Compare the underlying assemblies and continuity before revising the record or the bike link.
 - Existing brake link 20193 → 7076 matches the period Cam-Plus dual-pivot design. The 1994 parts book p. 26 gives BR-04RE for that design, a code to reconcile with the existing component record.
@@ -265,6 +265,20 @@ For restoration, FC-01RE 7036 moved from 1992–1996 to 1992–1993 and source 3
 
 The transaction inserted three sources and three components, updated three components and four bike specs, and affected zero rows on replay. Live readback confirmed 12 links across 17 specs, unchanged catalogue values and no new integrity findings. The generator comparison across 118 catalogues returned exactly the 15 pre-existing differences. All 14 test suites passed.
 
+### Genius Strada Eubios 26 duplicate review — 2026-11-29
+
+Source 378, Cinelli’s c. 1994 table, prints `Cinelli Eubios 26` under Curva and names a Titanio Grammo stem. The cockpit photo shows the bar installed and taped, with no readable diameter marking. Before the merge, 20190 was the only bike link to 12883, which recorded the c. 1994 fitment. No bike specs linked to 10707. Both rows are Cinelli Handlebars records without component images. The Cinelli-only comparison agreed with all 143 live spec mappings. [Cinelli specification table, spread 12](https://saarf.london/wp-content/uploads/2012/08/12-cfa226db33.jpg) · [Genius Strada cockpit, spread 15](https://saarf.london/wp-content/uploads/2012/08/15-bd4f5a0ba1.jpg).
+
+Source 357, the March 1996 Guida ’96 p. 128, lists the unsuffixed Eúbios (10706), Eúbios 26.0 (10707), Eúbios 25 (10708) and Diet Eúbios (10253) separately. It gives 10707 an explicit 26.0 mm reinforced centre sleeve, anatomic 7075-T6 alloy bar, double cable groove, black or silver anodising, 40/42/44 cm options and 265 g at 42 cm. It explicitly expands the 25 suffix to a 25.4 mm centre. Specimen listings give both 26.0 and 26.4 mm Eubios clamp diameters. The catalogue bike is documented by the printed model name. The paired Grammo name also occurs on stems with different clamp diameters. [Guida ’96, p. 128](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_96_-_componenti_scan_25_main_image.jpg) · [26.0 mm Eubios specimen](https://art-bikes.com/parts/cinelli-eubios-handlebar/m236-ma3) · [26.4 mm Eubios specimen](https://www.velosaloon.com/products/cinelli-eubios-single-grooved-ergonomic-handlebar-in-size-42cm-c-c-and-26-4mm-clamp-size-from-the-1990s) · [Grammo specimens](https://velobase.com/Pages/ViewComponent.aspx?Enum=102&ID=6c629b81-b186-49c2-96d6-55dd4940ea15), [26.4 mm Grammo](https://www.sscycleworks.com/components/stem-cinelli-Grammo.html).
+
+The two period model names support treating `Eubios 26` as shorthand for `Eúbios 26.0`. This is a catalogue identity inference. The c. 1994 source leaves the original bar’s width, finish and groove count unspecified.
+
+On user approval, merged 12883 into 10707 and repointed 20190 and its bike/year-scoped generator override. The spec retains its exact printed value and source 378. The surviving component keeps source 357 and its 1996 technical specifications. Its documented year bounds are now 1994–1996, with the Genius Strada fitment recorded in the description. Live readback verified the surviving and adjacent records.
+
+The guarded transaction updated one component, repointed one spec and retired one component. Replay affected zero rows. The integrity report found zero errors, all 14 test suites passed, and the generator comparison across 118 catalogues reproduced the same 15 existing differences.
+
+For restoration, retired component 12883 had source ID `cdcb678f-deba-4fba-a7e2-8857bb64f7ee`, source 378, brand 227, category 11, title and search text `Cinelli Eubios 26`, 1994–1994 bounds, and description `Road drop handlebar listed as Eubios 26 on the Genius Strada.` Its group and image were NULL. Restore that row, repoint 20190 and the scoped override, and restore the spec timestamp `2026-11-29 10:49:49` if needed. On 10707, restore the start year to 1996 and remove the appended Genius Strada fitment sentence.
+
 ## Proxima component link proposal — 2026-11-29
 
 Live bike 1193, source 378, c. 1994. The bike has 10 links across 18 specs. The original model description explicitly identifies Stratos Ergopower. The spec table independently names the drivetrain and other components. [Cinelli spec table, spread 12](https://saarf.london/wp-content/uploads/2012/08/12-cfa226db33.jpg) · [Proxima model prose, spread 13](https://saarf.london/wp-content/uploads/2012/08/13-0af7bdded2.jpg) · [Model photo, spread 16](https://saarf.london/wp-content/uploads/2012/08/16-d124513913.jpg).
@@ -283,7 +297,7 @@ Live bike 1193, source 378, c. 1994. The bike has 10 links across 18 specs. The 
 
 Columbus Cromor frame and fork and Cork Ribbon tape can stay as text under the current spec taxonomy. No database, CSV or generator changes were made in this review.
 
-The Cinelli handlebar lookup also surfaced Genius Strada Eubios 26 component 12883 (c. 1994 fitment) and the pre-existing accented Eúbios 26.0 component 10707 (1996 guide, source 357). The earlier unaccented lookup missed 10707. Compare the two editions for continuity before merging or transferring the 1996 construction details. This candidate does not identify the Proxima's bar.
+The Cinelli handlebar lookup also surfaced a potential duplicate of the Genius Strada Eubios 26. The [Eubios duplicate review](#genius-strada-eubios-26-duplicate-review--2026-11-29) records the comparison. The Proxima’s printed bar remains Cinelli 1/E.
 
 ### Proxima cassette and saddle links applied — 2026-11-29
 

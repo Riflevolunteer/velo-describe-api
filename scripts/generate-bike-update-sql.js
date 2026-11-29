@@ -3447,7 +3447,7 @@ const COMPONENT_OVERRIDES = {
     'course': null, // generic; hit Selle San Marco Mercier Course
   },
   Handlebars: {
-    'cinelli eubios 26': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 12883 }],
+    'cinelli eubios 26': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 10707 }], // Eúbios 26.0 in Guida '96, p. 128.
     // Exact fitments from the 1990 Bianchi US and 1991 Bianchi Japan tables.
     'sr mtb 224 power bulge': [{ from: 1990, to: 1990, id: 12826 }],
     'sakae mtb 227': [{ from: 1991, to: 1991, id: 12827 }],

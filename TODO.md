@@ -23,7 +23,6 @@ Keep actions here; use [existing notes](.agents/skills/ingest-component-catalog/
 
 ## Data quality
 
-- Compare Genius Strada Eubios 26 record 12883 with Eúbios 26.0 record 10707 against the maker's bar specifications or marked specimens before merging. [Cinelli review](.agents/skills/ingest-bike-specs/references/known-catalogs/cinelli.md#proxima-component-link-proposal--2026-11-29).
 - **1991 Bianchi Sika (US) cassette spec 26721** needs a component record for the 12–28T CS-AP00-K7. Reconcile the shared stock number 47179702 and the different finishes printed in SunTour's 1990 and 1991 catalogues against component records 1224 and 1216 before linking. [Cassette evidence](.agents/skills/ingest-bike-specs/references/known-catalogs/bianchi.md#sika-brake-hub-and-rear-cluster-fitment-review--2026-11-28).
 - Standardise hub records across the database to one component per hub model and separate Front Hub and Rear Hub bike links. Audit existing paired records and links, retain the original catalogue wording, and represent documented hubsets by grouping their front and rear components. Backfill each position where fitment evidence supports it, and validate the migration and catalogue regeneration. [Existing hub overlap review](.agents/skills/ingest-component-catalog/references/known-catalogs/shimano.md#1995-full-range-reconciliation--applied-and-validated-2026-11-22).
 - Continue comparing descriptions at the 255-character limit and generic bike-link identities with source evidence using `quality-report.js`.
