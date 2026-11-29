@@ -94,9 +94,7 @@ Temporary SQL, scans, snapshots and review scripts were removed after validation
 
 ## 1979 Miyata — loaded (2026-11-13, source 386)
 
-- CSV: `bike_specs/1979_miyata_spec.csv`; approved SQL:
-  `/tmp/miyata-1979-review/1979_miyata.sql`; readable review:
-  `/tmp/miyata-1979-review/review.md`. User approved and loaded 9 bikes,
+- CSV: `bike_specs/1979_miyata_spec.csv`. User approved and loaded 9 bikes,
   189 specs and 72 links; all 11 component date corrections applied.
   Source 386, `1979 Miyata catalogue`, country US. Readback confirmed
   totals and no specs without provenance. Full SQL rerun affected zero rows.
@@ -145,6 +143,89 @@ Temporary SQL, scans, snapshots and review scripts were removed after validation
   statements; precisely 470 new statements, all for 1979 Miyata. Total links
   6446 -> 6518, exactly the 72 new links. Post-load Miyata totals:
   1979 9 bikes / 189 specs / 72 links; 1986 18 / 395 / 156.
+
+## 1979 catalogue-wide component link review — 2026-11-30
+
+Read-only review of all **189 specs, 79 linked, nine complete bikes** in US
+source 386. The seven links since ingestion are the six Ariake links (three to
+each code) and the 1000 New Falcon family link 20295 → 12168. All spec and bike
+sources are 386. No current link falls outside a recorded year bound. Current
+CSV and generator agree with the live DB on all 189 identities and links.
+[Miyata chart p. 9 and model copy/photos pp. 2–7](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1979%20MIyata%20Catalogue.pdf).
+
+### Supported links and label correction
+
+| Bike and spec | Proposed change | Evidence |
+| --- | --- | --- |
+| 912 chain 20323 | 7451 Shimano QA-400 / CN-6110, 600 UG | Page 9 specifies Shimano UG 1/2 × 3/32 in, gold/black. Shimano's QA-400 has gold pin-link plates and black roller-link plates. QA-410 and QA-500 have satin-nickel pin-link plates. [Shimano February 1977](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_february_1977.html) |
+| 800 shifters 20341 | 6265 SunTour LD-1900 VX | Page 9 names VX. Page 4 close-up shows the band wrapped around the down tube. SunTour p. 17 shows LD-1900 with a band and LD-1950 with direct mounting. [SunTour April 1979](https://ebykr.com/library/suntour-1979-catalog/) |
+| 912 cluster 20322 | Change Freewheel to Cassette in place and keep 1200. Use the printed heading `Cluster` as raw label. | Page 9 gives 6-speed 13–28T for a 600EX Freehub. Page 4 explicitly describes the Uni-Balance cassette Freehub. [Shimano 1978/79 supplement](https://www.goatsurfer.com/assets/Shimano_1978.pdf) |
+
+### Provisional links to existing rows
+
+| Bikes and specs | Candidate | Why and what is uncertain |
+| --- | --- | --- |
+| 1200 crank 20281 | 7466 Shimano GA-210 Dura-Ace B type | The photographed lightened ring, 52/42T, 165/170 mm and the word Extra fit the May 1978 B type with Extra Super Duralumin rings. GA-200 1816 offered Extra Super Duralumin as an option, and the later GA-300 1828 also fits these dimensions. The photo gives no code. [Shimano May 1978](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_may_1978.html), [Shimano December 1975](https://ebykr.com/library/shimano-catalog-1975/) |
+| 1200 cluster 20279 | 2219 Shimano FA-100 five-speed gold family | The cluster is gold and the pictured build uses a conventional Dura-Ace hub. The 14–18T range favors five cogs over the FA-110 six-speed, whose closest standard set starts at 13T. Shimano does not show this exact FA-100 stack in the checked table, and Miyata prints endpoints only. [Shimano December 1975, p. 6](https://ebykr.com/library/shimano-catalog-1975/) |
+| 310 and 200 rear derailleurs 20424 / 20445 | 4756 SunTour RD-1900 Seven | Maeda names RD-1900 as plain Seven in April 1979, distinct from RD-2000 Seven GT. Both Miyata photos show the same Seven configuration, and the published 14–28T clusters and 10/12T front differences fit within its capacities. The earlier 2320 record 4755 overlaps 1979 in the DB; no date stamp is legible. [SunTour April 1979, printed p. 24](https://ebykr.com/library/suntour-1979-catalog/) |
+| 800 and 710 hubs 20350 / 20371 | 3602 Sunshine/Sansin low flange | Both specify alloy, low flanges and quick releases at both ends. Holdsworth's period Sunshine listing fits this broad record. Miyata names Gyro-Master separately on the 1000, and there is no model code or drilling on these two. [Sansin evidence](../../../ingest-component-catalog/references/known-catalogs/sansin.md) |
+| 310 and 200 handlebars 20438 / 20459 | 7893 Sakae SC, Special | The printed Special name and drop profile fit Sakae's named steel bend. The 200 cell applies to the men's offering. Neither Miyata cell gives a bend code or dimensions. Keep the current 1980–82 component range for review if linked provisionally, with two expected date flags. [Sakae No. 18, printed pp. 17–18](https://ebykr.com/library/sakae-bicycle-parts-catalog-no-18/) |
+
+### Named fitments for new-record review
+
+The chart supports the following limited descriptions. Source 386 p. 9 is the
+1979 fitment evidence. The listed year is an attestation.
+
+| Bike and spec | Proposed title and category | Evidence and identity limits |
+| --- | --- | --- |
+| 1200 chain 20280 | HKK Blue Sky Pierced (gold/blue), Chains | Pierced, dual-finish chain named on p. 9 and pictured on p. 2. Bike Warehouse 1978 lists Blue Sky Gold 9091 as all gold and Oro 9090 as black and satin gold, with no pierced identification. Keep the Miyata wording and record the unresolved relationship to Oro. |
+| 1200 tyre 20283 | National Panaracer Tubular 230, Tyres | The chart names it and lists a 700C tubular rim. Keep 230 as printed. The chart supplies no unit or bridge to the known 270 g Record. |
+| 1200 saddle 20288 | YFC Professional Super Soft, Saddles | Printed name and p. 2 photo. The live YFC Seamless 9355 is a different named offering with calf leather. Miyata does not specify cover material. |
+| 310 brake 20432 | Dia-Compe 500 side-pull, Brakes | Miyata specifies plain 500 here and prints 500G on the 800 and 710. Its [1982 chart](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1982%20Miyata%20Catalog.pdf) also separates 500 and 500G. Keep the row at family level without importing GC500, 500G/730G, 500-Q or GX construction, reach or suffix. |
+| 600 pedals 20387 | MKS 3003, QR-K1, Pedals. Optional scope expansion. | [1980 Miyata](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1980%20Miyata%20Catalog.pdf) also fits QR-K1 on the 710. Maker Edition 11 p. 4 explicitly identifies No. 3003, light-alloy plates, screwed dust cap, amber reflectors, 82 mm and 500 g. This model was previously excluded by user scope. Only propose it if that decision is revisited for sporting-bike fitments. [MKS Edition 11 review](../../../ingest-component-catalog/references/known-catalogs/mks.md#mks-pedal-catalogue-edition-11-8-pages-undated-c-1985--data_source-340) |
+
+### Other values reviewed
+
+- The 1200's pictured braze-on levers do not establish a Shimano order code or
+  mount subtype. LA-100 is sold as a clamp lever and Shimano also offered
+  LA-110 with brazed fittings. The existing Dura-Ace derailleur, brake, headset
+  and hub selections remain period-family judgments because the photos and
+  chart leave their variant codes open. The named Karasawa TL pump belongs to
+  a combined Extras cell with no pump link target.
+- The 912's `600EXLD, 52×42` on p. 9 is repeated by 1980/82 Miyata. Shimano's
+  1978/79 supplement pp. 9–10 fits 52/42T and 170 mm in GC-400 (1793), while
+  GC-410 (7498) has a 34–37T inner and 48–49T outer in that edition. The prose
+  One Key detail applies to the series. Keep 20324 unresolved on this conflict.
+- The 1000/800 Cyclone fronts 20296/20339 reach the FD-1300 family in SunTour
+  p. 15. Its cable-stop and bare-cable versions share the model number. The
+  photos do not resolve the routing, and 2624/2626/2627/2628 overlap. Leave the
+  two exact-row links open. The existing Cyclone GT rear family links fit.
+- For Pro-Compe 20342/20363/20384/20405 and Perfect 20426/20447, tooth endpoints
+  alone allow five- and six-speed offerings in SunTour pp. 30–31 and the
+  cluster photos do not reliably establish counts. The 1000's existing 2242
+  is supported by the explicit five-speed rear cluster in Miyata p. 3.
+- The 1000/800 gold HKK chains 20301/20343 have no model name. Gold sides in
+  the photos fit more than one finish and cannot establish 9090 or 9091.
+  Leave those and the five KEC chain specs unlinked.
+- The 600/400/200 centre-pulls, standalone hooded and safety levers, and
+  remaining Sunshine hub positions lack distinguishing codes. The 200 photo
+  verifies centre-pull and safety levers, and 310 p. 6 verifies the front QR;
+  neither image gives a readable model. Keep 1000 #960 as the cantilever
+  matching the p. 3 close-up and the existing 800/710 #500G family links.
+- Model 200 crank 20449 lacks AH. Sakae No. 18 p. 11 offers AH/7878 and
+  E/7879 with 52/40T and an alloy guard option. The 400 explicitly prints AH.
+  Keep the 200 unlinked until its ring material or model can be verified.
+- The 400 `MKS-33` is the name-level candidate for 10831. The 1979 photo
+  shows a reflector but no stamped number or distinctive detail to resolve
+  the earlier four-year gap decision. The two RT-E1s 20429/20450 remain under
+  the [existing KKT follow-up](../../../ingest-component-catalog/references/known-catalogs/kkt.md#rt-e1-source-follow-up--2026-11-25-read-only).
+- Generic rims, MYT tyres, unmodelled Nitto and Miyata posts, spokes, frame
+  and fork descriptions, gearing counts and generic Extras stay as source text.
+
+The two supported and eight provisional existing-record links would take coverage
+to 89/189. Four standard new records would bring it to 93/189, or 94/189 if the
+QR-K1 scope is revisited. No live rows, CSV values, matcher rules or component
+dates were changed in this review.
 
 ## 1985 Miyata — loaded (2026-11-15, source 405, country NULL)
 
