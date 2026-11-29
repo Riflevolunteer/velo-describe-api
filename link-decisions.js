@@ -140,12 +140,13 @@ const REVIEWED_UNLINKED = [
   { label: 'Bottom Bracket', value: 'Zeus Ciclo-Cross', ...y(1973), reason: '188 Ref.33 or 190 Ref.34', ref: at('bottom-brackets') },
   // MBK Catalogue 1988 (FR)
   ...[
-    ['Headset', 'Shimano New 600 EX'], ['Brakes', 'Shimano New 600 EX'], ['Front Derailleur', 'Shimano New 600 EX'],
-    ['Rear Derailleur', 'Shimano New 600 EX'], ['Pedals', 'Shimano New 600 EX'], ['Chain', 'Shimano New 600 EX'],
-    ['Crankset', 'Shimano New 600 EX, 42-52'], ['Crankset', 'Shimano New 600 EX Biopace, 42-52'],
-    ['Freewheel', 'Shimano New 600 EX, 6 speeds, 13-23'],
-  ].map(([label, value]) => ({ label, value, ...y(1988), reason: '6207, 6208 SIS or 6400 generation not printed', ref: at(MBK88) })),
-  { label: 'Brakes', value: 'Shimano New 105', ...y(1988), reason: 'BR-1050-49 or -57 reach', ref: at(MBK88) },
+    ['Brakes', 'Shimano New 600 EX', 'BR-6207 or BR-6208 hardware unverified'],
+    ['Chain', 'Shimano New 600 EX', 'Exact Uniglide chain model unverified'],
+    ['Freewheel', 'Shimano New 600 EX, 6 speeds, 13-23', 'Threaded or splined cluster unresolved'],
+  ].flatMap(([label, value, reason]) => ['C656 Super Record II', 'C456 Team Champion'].map(bike =>
+    ({ label, value, bike, ...y(1988), reason, ref: at(MBK88) }))),
+  { label: 'Rear Derailleur', value: 'Shimano New 600 EX', bike: 'C456 Team Champion', ...y(1988), reason: 'C456 lacks explicit indexing evidence', ref: at(MBK88) },
+  { label: 'Crankset', value: 'Shimano New 600 EX, 42-52', bike: 'C456 Team Champion', ...y(1988), reason: 'C456 does not give the chainring shape', ref: at(MBK88) },
   { label: 'Front Derailleur', value: 'Huret Rival', ...y(1988), reason: 'Rival 1086-00 / AV 62.1 D / ARIS Rival unresolved', ref: at(MBK88) },
   { label: 'Rear Derailleur', value: 'Huret Rival', ...y(1988), reason: 'Rival 2850-00 / AR 41.1 D / ARIS Rival unresolved', ref: at(MBK88) },
   { label: 'Crankset', value: 'Stronglight 100, 30-40-50', ...y(1988), reason: '11311 ST100T or 1875 100 LX', ref: at(MBK88) },

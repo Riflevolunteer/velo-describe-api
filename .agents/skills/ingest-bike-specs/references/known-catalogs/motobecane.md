@@ -705,6 +705,187 @@ No component row was changed. Leave-unlinked calls are in
 Scratch SQL was deleted after validation. Regenerate it from the maintained
 CSV and generator edition entry if needed.
 
+## MBK 1988 catalogue-wide component link review — 2026-11-29
+
+**Approved, applied and validated 2026-11-29.** Source **482** is the
+French **Edition 01/88**. Reviewed the full loaded edition against road
+table photo 9, MTB table photo 2, road portraits 3–7 and the sharper
+C910/C757 and C658/C656/C659 spreads. The table takes precedence when
+the prose disagrees, per the original ingest decision. The edition now
+has **22 bikes, 390 specs and 130 component links**, up from 104 links.
+All 26 affected specs previously had NULL component IDs. Spec values,
+labels, IDs and source 482 were preserved. [Road table](https://i.ebayimg.com/images/g/reMAAeSwZpxpenNE/s-l1600.webp),
+[MTB table](https://i.ebayimg.com/images/g/rTwAAeSwx5lpenNG/s-l1600.webp),
+[C910/C757](https://www.rennrad-news.de/forum/attachments/1988-s1-jpg.867798/),
+[C658/C656/C659](https://www.rennrad-news.de/forum/attachments/1988-s2-jpg.867799/),
+[C456/C455/C355T](https://i.ebayimg.com/images/g/tWgAAeSwOI5penNI/s-l1600.webp).
+
+### Eight supported links applied
+
+| Bikes and specs | Target | Evidence and limits |
+| --- | --- | --- |
+| C455 Le Champion **25521**, C355T Triathlon **25539** | **953** Shimano BR-1050 brakes | MBK names New 105, and its descriptions identify the complete group. Shimano's August 1986 catalogue lists both BR-1050 reaches for New 105. The subsequent database merge represents the two reaches in one row, so these specs can now link without selecting reach. |
+| C757 Prolight **25431**, C658 Pro Racer **25449**, C659 Super Record **25485** | **1101** Weinmann AG Prestige brakes | The road table prints Weinmann 570 Prestige in all three. Source 164 places Prestige in the 570 line and distinguishes it from plain 570 (1129, used on C354) and 570 TOP (1130). The explicit MBK entries attest Prestige fitment in 1988, beyond the row's recorded 1985 end. |
+| C757 Prolight rim **25439** | **4879** Alesa / Weinmann 913, at model level | The portrait text names polished, double-eyelet 913. Source 164 ties the 913 to Weinmann and lists polished and anodised finishes. The 1987 Mongoose and 1988 Centurion catalogues also name 700C Weinmann 913 rims. The revised description makes the row's family scope explicit and identifies the reference specimen as 913-630. The hard-anodised 4880 is a separate finish. |
+| MGT41 Grand Touring seatpost **25712** | **11343** Sakae/Ringyo SRE-105 | MBK prints Dural SRE 105. The 1987 and 1988 Miyata tables spell it SR SRE-105, also listed by Nashbar in 1988. MBK gives no length. |
+| MGT41 Grand Touring pedals **25705** | **10985** Maillard Atom 500RA | MBK prints Maillard RA 500. The May 1985 Motobécane dealer spares book p.16 uses the same wording, cross-referenced to Peugeot's Atom 500 RA. The MBK listing supplies a 1988 fitment beyond the row's 1985 end. |
+
+[Shimano European maker catalogue, printed August 1986](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_august_1986.html),
+[Weinmann source 164](https://labibleduvelocataloguesweinmann.blogspot.com/p/weinman-1985.html),
+[1987 Mongoose](https://www.vintagemongoose.com/pdfs/mongoose_cat87.pdf),
+[1988 Centurion, specification table](https://vintagecenturion.com/literature/catalogs/1988_Centurion_Catalog.pdf),
+[913 specimen stamp](https://velobase.com/Pages/ViewComponent.aspx?Enum=107&ID=c5214053-98b0-4926-9c28-e0387862e8b4),
+[1988 Miyata table](https://sscycleworks.com/galleries/bike-museum/1988-Miyata-catalog.pdf),
+[1985 Motobécane dealer spares, source 381](../../../ingest-component-catalog/references/known-catalogs/motobecane.md).
+
+### Twelve provisional links applied
+
+| Bikes and specs | Candidate | Basis and limits |
+| --- | --- | --- |
+| C656 Super Record II **25469**, **25470** | **4471** RD-6208 SIS, **1799** FC-6207-BP Biopace double | MBK's portrait text says complete New 600 EX, indexed shifting, Biopace and 12 speeds. The table supplies 42–52T and six rear sprockets. Shimano's early New 600 EX SIS line matches both parts. The two component rows currently end in 1987. |
+| C656 / C456 Team Champion **25464 / 25500**, **25468 / 25504**, **25471 / 25507** | **3090** HP-6207, **2481** FD-6207, **3961** PD-6207 | The complete New 600 EX build supports the parts shared by the friction and SIS groups. These are group-based inferences with rows ending 1987. C456's portrait omits an explicit indexing statement. |
+| C659 Super Record **25487**, **25488** | **4412** AR 47.2 D rear, **12434** early New Success ARIS double | MBK names the new ARIS group, disengageable indexing and a 42–52T double with a 13–24T six-speed block. The portrait shows a compact rear cage. Sachs technical sheet 501.1 and its period advertising support the short ARIS rear, and the trilingual brochure's 42/52 option supports the crank. The bike photo does not show a legible stamp. |
+| C757 Prolight **25434** | **1731** Sachs Huret Rival Sport double | MBK names the Rival ARIS 42–52T double and interchangeable BB cartridge. Sachs source 538 shows a matching road double with 42T and 52T options. The pictured crank and supplied gearing support the inference. MBK omits the Sport suffix and the parts table does not establish the cartridge version. |
+| MT40 Ranger Hi-Tech **25738** | **8803** Stronglight Bio Strong 400 LXT | MBK specifies Bio-Strong 28–38–48T. Stronglight source 194 lists ST 400 LXT BIO with the same oval triple combination. A Ranger museum example corroborates the crank family. The installed crank's exact stamp and date remain unverified, and the component is currently recorded as 1985 only. |
+
+[Shimano January 1986 maker catalogue](https://www.disraeligears.co.uk/site/complete_line_of_shimano_system_components_january_1986.html),
+[Shimano SL-6208 / RD-6208 instructions](https://si.shimano.com/en/pdfs/si/P-2A/SI-P-2A-000-00-ENG_FRA_GER.pdf),
+[Sachs April 1988 ARIS advertisement, PDF p.4](https://provelo.fahrradzukunft.de/pdf/pro-velo-15.pdf#page=4),
+[Sachs source 538, scans 6, 10 and 11](../../../ingest-component-catalog/references/known-catalogs/huret.md#trilingual-aris-brochure--applied-and-validated-2026-11-23),
+[Stronglight source 194](../../../ingest-component-catalog/references/known-catalogs/stronglight.md#stronglight-les-voies-de-la-performance--the-road-to-performance-brochure-12-pages-c-1985-89-velobase-archive),
+[Ranger museum example](https://mountainbikemuseum.nl/en/mountainbikes/mbk-ranger-hi-tech-448).
+
+### Four coded crank models added
+
+Source 482 supports four catalogue model records and six links. The records
+use 1988 as the attested year and retain the printed codes, material where
+stated and tooth counts. The general Solida specimen records lack these
+codes. Nervar prints 3020 separately in the spares book. The 1988 source
+establishes fitment and leaves the bolt circle and production endpoints open.
+
+| Bike and spec | Printed identity | Component ID |
+| --- | --- | --- |
+| C354 Super Mirage **25560**, C224 Mirage **25614** | Nervar **3070**, 42–52T double | **12915** |
+| C154 Trainer **25632**, C154 D Trainer **25650** | Solida **75 D**, alloy 42–52T double | **12916** |
+| C124 Super Sprint **25668** | Solida **55 D**, alloy 42–52T double | **12917** |
+| C114 Sprint **25686** | Solida **32 D**, steel 42–48T double. The portrait text confirms square taper. | **12918** |
+
+[Road table](https://i.ebayimg.com/images/g/reMAAeSwZpxpenNE/s-l1600.webp),
+[Sprint portrait](https://i.ebayimg.com/images/g/wuIAAeSwGQlpenNA/s-l1600.webp),
+[Solida 5171/5271 and uncoded specimens](../../../ingest-component-catalog/references/known-catalogs/solida.md).
+
+### Application and validation
+
+- The transaction updated 26 existing specs and inserted four cranksets.
+  The supported links and provisional group matches use bike/year-scoped
+  generator mappings. The four coded crank models match through the normal
+  name matcher. Preflight predicted exactly these 26 gains.
+- Exact readback verified every spec ID and both catalogue provenance fields.
+  The guarded transaction and the separate 993-statement standard
+  regeneration each affected zero permanent rows on replay. The comparison
+  across 118 catalogues and 24,865 specs retained the same 15 unrelated
+  existing findings. All 14 test files passed.
+- The database quality report found zero errors and 14 new date review flags
+  from the approved links. These are the eight New 600 EX links, three
+  Weinmann Prestige links, the 913 rim, Maillard 500RA pedal and Bio Strong
+  crank. Existing component dates were preserved. Neither the exact nor
+  near duplicate report returned a pair involving any of the four new IDs.
+- Component **4879** retains its title, source and dates. Previous
+  description: `Alesa 913, Belgium, sold as Weinmann 913: narrow-tyre rim with
+  honeycomb tubular-like profile, very rigid, 13mm internal, for 20-28mm
+  tyres; polished, silver or black anodized, or hard anodized. 476 grams`.
+  Its revised description records the 1988 polished double-eyelet
+  attestation and the reference specimen's 913-630 mark and weight.
+  To restore the prior state, clear only the 26 spec links still pointing
+  at these IDs, remove the scoped mappings, restore that description under
+  guard and check references before deleting the four new components.
+
+### Catalogue-wide disposition
+
+- **C910 Kevlight.** Keep existing Chorus links. The dealer parts catalogue
+  confirms the styled post family. Separately record the explicitly named
+  Syncro kit as a Shifters value if desired, with the exact lever and insert
+  unresolved. Two rings and 14 speeds imply seven rear sprockets on the MBK
+  configuration. The bare Maillard 700 Course entry cannot select a documented
+  six-speed Course or a seven-speed Course Super variant. Retain Clément
+  tubulars and Bio-Turbo Special as printed evidence. The tyre qualifier
+  remains unclear and saddle trim is unconfirmed. The four road bikes'
+  3TTT Grand Prix markings do not distinguish CGP, the second Grand Prix or
+  the later dual-groove specimen. Their stem model names remain unreadable.
+- **C757, C658 and C659.** Keep the Prolight's **25432 → 2440** and
+  **25433 → 4417** as provisional where they are. The dated MBK page attests
+  Rival ARIS one year before both DB starts, at family level. It does not
+  identify the pictured specimens' precise codes or justify mapping to
+  Rival Sport rows. Prolight and C659 shifter candidates are **6113** and
+  **6110**, respectively, subject to confirming the mounting and adding
+  a Shifters entry. Their 13–24T ARIS blocks, chains and the Prolight hub
+  lack exact crosswalks. C659's current **3509** covers the rear only.
+  C658's Maillard 700 SH 7-speed system supports a Helicomatic rear
+  configuration, but the bare Maillard 700 hub value does not identify
+  the front or a complete assembly. Corsa 80 (**6911**) remains a plausible
+  C658 tyre candidate. MBK omits 80 and the portrait prose instead names
+  Clément. The table's Maillard CX 700 D pedals retain **10989** despite
+  the portrait naming Mavic. C757's Tioga headset and Bio-Lycra saddle
+  lack a distinguishing model.
+- **C656 and C456.** Leave brakes, chain, cluster and hubs open. BR-6207
+  and BR-6208 are both possible without visible hardware. A six-speed
+  13–23T cluster can be threaded or splined. The later Shimano August 1988
+  catalogue also lists six-speed 6400, so sprocket count alone is not a
+  generation test. MBK's explicit New 600 EX name and C656's indexed
+  Biopace spec favour the earlier SIS group. C456's table does not specify
+  crank ring shape. Keep its crank and rear provisional candidates out of
+  the link set until clearer evidence.
+- **C455 and C355T.** Keep the New 105 links at the documented 1050 group.
+  Shimano's charts distinguish FH-1050 / CS-1000 from conventional
+  HB-1050, already linked on both bikes via **3524**. MBK calls the cluster
+  Roue libre, which is also the generic row heading for known Helicomatic
+  and other systems. Preserve existing hubs and leave clusters and chain
+  open pending a hub/cluster crosswalk.
+- **C354, both C234 Mirage 18s and C224.** Hold the four plain Huret Rival
+  rear links. Different cages and body generations fit the text. Keep the
+  C354 double Rider front clear of the triple 8962. C354 Helicosport is a
+  named rear-hub lead for 3387, but 36 holes and exact configuration are
+  unverified and the Hubs value has no separate front. C234 and C224 tyre
+  and linked groups retain the observed fitments. Keep the C354 plain
+  570 in 1129 and the two C234 triple cranks in 10983.
+- **Both C154 Trainers, C124 and C114.** Keep the three Eco front
+  links **25630/25648/25666 → 8796** provisional pending the exact front
+  construction. The 1988 MBK table explicitly names the Eco pair, beyond
+  that front row's 1987 end. The Eco rear 4399 fits the recorded years.
+  Maker-only Shimano front/rear on the C114, and its generic running
+  gear, lack model-level evidence.
+- **MGT41.** Leave Stronglight 100 30–40–50 between ST100T and 100 LXT and
+  Duopar Eco between 4276 and 4400. Hélico Compact 6-speed 15–32T does
+  not establish 600 SH vs 700 SH. The separate Atom front and Helico
+  rear can be handled under the open position-specific hub work once the
+  models are known. The MBK–Tange headset, saddle, bars and brakes do
+  not give exact models.
+- **MT50 Tracker.** Retain the existing M730 front/rear derailleurs, crank
+  and pedals. The six-speed M730 group points to HB-M730 **3550** front
+  and FH-M730 **3549** rear as candidates for the position-specific hub
+  review. It does not justify using the later M732 paired row 3551.
+  Shimano offers both front cantilever BR-M730 and rear U-brake BR-M731
+  configurations. The MBK table gives only the group, and the modern
+  display bike was rebuilt with later equipment. The Shimano 600
+  headset and Sakae cockpit remain broad. The seatpost text may refer
+  to a quick-release binder rather than a Shimano-branded tube.
+- **MT40 Ranger, both MT30 Aventures and MT10 Baroudeur.** Keep Rider
+  triple links on both MT30s. Biorhythm **1665** has no chainring spec
+  and is dated 1980 only, so confirm the 28–38–48T triple before reusing
+  that row. The Ranger's 5-speed Helicomatic makes 600 SH **8130** worth
+  checking, and the Aventures' six-speed blocks leave **8131** and
+  **8132** as candidates. The table gives no series codes. Diabolo alloy
+  Helicomatic hubs, City Country saddles and Sedis VTT remain source
+  leads. The Ranger's plain Rival does not establish a particular
+  generation. MT10 has maker-only Shimano derailleurs and otherwise
+  generic running gear. Retain descriptive frame, fork, tyre sizes,
+  unnamed house parts and other generic cells as text across the range.
+
+[Campagnolo parts catalogue 1988](https://velobase.com/CatalogScans/Campagnolo/1988CampagnoloDealerPartsCatalogue.pdf),
+[Campagnolo February 1988 Syncro](https://www.disraeligears.co.uk/site/campagnolo_-_syncro_february_1988_version.html),
+[Shimano August 1988 SIS chart](https://ebykr.com/library/shimano-complete-line-catalog-1988/),
+[Tracker display bike equipment history](https://generationmountainbike.com/project/1988-mbk-trackerhightech/).
+
 ## MBK 1986/87 partial road ingest — applied 2026-11-19
 
 User approved the reviewed partial ingest with “apply”. **Applied and validated.** Maintained

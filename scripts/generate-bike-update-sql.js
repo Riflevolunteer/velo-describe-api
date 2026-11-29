@@ -658,6 +658,12 @@ function colnago1991Links(bikes, id) {
   return bikes.map(bike => ({ bike, from: 1991, to: 1991, id }));
 }
 
+function mbk1988Links(bikes, id) {
+  return bikes.map(bike => ({ bike, from: 1988, to: 1988, id }));
+}
+
+const mbkNew600ExBikes = ['C656 Super Record II', 'C456 Team Champion'];
+
 const COMPONENT_OVERRIDES = {
   'Front Derailleurs': {
     // The 1973 dealer advert and Falcon's companion range name Model 76's Nuovo Record build.
@@ -797,7 +803,10 @@ const COMPONENT_OVERRIDES = {
     'alfa junior': [{ from: 1973, to: 1973, id: 2682 }], // 1973 Zeus Z 41: the Alfa front, as "Alfa 72" (judgement call)
     // 1986 Miyata (US catalogue): New Dura-Ace = 7400, New 600 EX = 6207, Deore XT = M700, Z-series / Light Action L-52x, New Cyclone = 1985 RD-6000 / FD-3300.
     'shimano new dura ace': [{ bike: 'Team Miyata', from: 1985, to: 1985, id: 2510 }, { bike: '1200', from: 1979, to: 1979, id: 7434 }, { from: 1986, to: 1986, id: 2510 }], // FD-7400
-    'shimano new 600 ex': [{ bike: '912', from: 1985, to: 1985, id: 2481 }, { bike: '912', from: 1984, to: 1984, id: 2481 }, { from: 1986, to: 1986, id: 2481 }], // FD-6207 (the only 600EX front, 1984-87)
+    'shimano new 600 ex': [
+      ...mbk1988Links(mbkNew600ExBikes, 2481), // FD-6207 shared by the friction and SIS builds
+      { bike: '912', from: 1984, to: 1985, id: 2481 }, { from: 1986, to: 1986, id: 2481 },
+    ],
     'shimano deore xt gs': [{ from: 1986, to: 1986, id: 2497 }], // FD-M700 (printed "Deore XT-GS")
     'shimano z 202': [{ bike: '112', from: 1987, to: 1987, id: 2542 }, { bike: '100', from: 1987, to: 1987, id: 2542 }, { bike: '90', from: 1985, to: 1985, id: 2542 }, { bike: 'Street Runner', from: 1985, to: 1985, id: 2542 }, { from: 1986, to: 1986, id: 2542 }], // FD-Z202-HS
     'shimano z 204': [{ bike: '312', from: 1987, to: 1987, id: 2543 }, { bike: '110', from: 1985, to: 1985, id: 2543 }, { from: 1986, to: 1986, id: 2543 }], // FD-Z204-HS
@@ -1113,6 +1122,7 @@ const COMPONENT_OVERRIDES = {
     'suntour xcd 6000': [{ from: 1989, to: 1989, id: 2661 }], // FD-XD00-GX (matcher took the "(1990)" row)
   },
   'Rear Derailleurs': {
+    'aris new success': [...mbk1988Links(['C659 Super Record'], 4412), { id: undefined }], // Catalogue portrait and six-speed indexed road double
     'simplex 6 600 aéro (pictured)': [
       { bike: 'Pro Race', from: 1986, to: 1987, id: 4655 }, // Printed 6600 Aéro and pictured short cage.
       { bike: 'Tri-Delta', from: 1986, to: 1987, id: 4655 }, // Provisional, pictured short cage only.
@@ -1218,7 +1228,10 @@ const COMPONENT_OVERRIDES = {
     'suntour arx gt': [{ bike: '210', from: 1983, to: 1983, id: 4729 }, { bike: '210', from: 1984, to: 1984, id: 4729 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour mountech gtl': [{ bike: '610', from: 1984, to: 1984, id: 4711 }, { bike: 'Ridge Runner', from: 1984, to: 1984, id: 4711 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano deore xt ex': [{ bike: '1000', from: 1984, to: 1984, id: 4488 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano new 600 ex': [{ bike: '912', from: 1985, to: 1985, id: 4470 }, { bike: '912', from: 1984, to: 1984, id: 4470 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
+    'shimano new 600 ex': [
+      ...mbk1988Links(['C656 Super Record II'], 4471), // MBK portrait explicitly describes indexed shifting
+      { bike: '912', from: 1984, to: 1985, id: 4470 }, // Miyata friction derailleur
+    ],
     'sun tour 7': [{ bike: '110', from: 1982, to: 1982, id: 4756 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
     'sun tour bl gt': [{ bike: '710', from: 1982, to: 1982, id: 4731 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
     'sun tour cyclone mark 2 gt': [{ bike: '1000', from: 1982, to: 1982, id: 4743 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
@@ -1880,7 +1893,7 @@ const COMPONENT_OVERRIDES = {
     'sun tour superbe small flange qr 36 hole': 8262, // 1980 Raleigh: SunTour RH-1000, Superbe (small flange)
     'shimano 6400': [{ from: 1987, to: 1991, id: 3534 }], // 1987 Peugeot (FR) Puymorens: FH-6400 / HB-6400-F, 600 Ultegra
     'shimano 5000': 3580, // 1987 Peugeot (FR) Santé: FH-5000 / HB-5000
-    'shimano new 600 ex': [{ bike: 'C656 Super Record II', from: 1988, to: 1988, id: null }, { bike: 'C456 Team Champion', from: 1988, to: 1988, id: null }, { id: 7551 }], // MBK 1988: New 600 EX generation (6207 / 6208 / 6400) unresolved. // 1986 Peugeot (FR) table PG 10 SH: HB-6207F / HB-6207R (freewheel hubs; Helicomatic block)
+    'shimano new 600 ex': [...mbk1988Links(mbkNew600ExBikes, null), { id: 7551 }], // MBK hub interface unresolved; 1986 Peugeot PG 10 SH retains HB-6207F/R
     'shimano new 600 ex; quick release': 7551, // 1986 Peugeot (FR) table PX 10 SH
     // 1982 Battaglin: Gipiemme Pista Special hub = Special Pista (1985 row; the 1982 sheet is earlier).
     'gipiemme pista special': [{ from: 1982, to: 1988, id: 3351 }],
@@ -2090,6 +2103,8 @@ const COMPONENT_OVERRIDES = {
     'fichtel & sachs torpedo duomatic': [{ from: 1964, to: 1973, id: 2700 }], // Torpedo Duomatic Model 102 & 101 (DA / RA 40 E)
   },
   Brakes: {
+    'shimano new 105': [...mbk1988Links(['C455 Le Champion', 'C355T Triathlon'], 953), { id: undefined }], // BR-1050 family covers both reaches
+    'weinmann 570 prestige': [...mbk1988Links(['C757 Prolight', 'C658 Pro Racer', 'C659 Super Record'], 1101), { id: undefined }],
     // 1978 Falcon: Black Diamond fitment is corroborated by dated calipers.
     // The Olympic shares the hooded quick-release description and is provisional.
     'alloy centre pull with dual safety levers': [
@@ -2677,6 +2692,7 @@ const COMPONENT_OVERRIDES = {
     'suntour xc 9010': [{ bike: 'Tangent', from: 1989, to: 1989, id: null }],
   },
   Headsets: {
+    'shimano new 600 ex': [...mbk1988Links(mbkNew600ExBikes, 3090), { id: undefined }], // HP-6207 shared by the friction and SIS builds
     stronglight: [{ bike: 'Pro Race', from: 1986, to: 1987, id: 3112 }, { id: undefined }], // Provisional A9, earlier Spécial Pro.
     'shimano 600 ax': [{ bike: 'Professional 10 S', from: 1981, to: 1981, id: 3089 }, { id: undefined }], // HP-6200 with AX fairing, Shimano SI L-79.
     // Falcon parts catalogue pp. 7 and 12 identify the road headset.
@@ -2846,6 +2862,11 @@ const COMPONENT_OVERRIDES = {
     'shimano 600 ax': [{ from: 1981, to: 1984, id: 126 }], // Shimano GB-210 / BB-6200, 600EX
   },
   Cranksets: {
+    // MBK 1988 portrait and specification table; see known-catalogs/motobecane.md.
+    'shimano new 600 ex biopace 42 52': [...mbk1988Links(['C656 Super Record II'], 1799), { id: undefined }],
+    'aris new success 42 52': [...mbk1988Links(['C659 Super Record'], 12434), { id: undefined }],
+    'aris rival 42 52 interchangeable bottom bracket cartridge': [...mbk1988Links(['C757 Prolight'], 1731), { id: undefined }],
+    'bio strong 28 38 48': [...mbk1988Links(['MT40 Ranger Hi-Tech'], 8803), { id: undefined }],
     // 1986 Falcon models. Keep the wording from the bike catalogue.
     'sr sac 100 42 52t x 170 alloy cotterless': [
       { bike: 'Triathlon Competitor 12', from: 1986, to: 1986, id: 12905 },
@@ -4573,6 +4594,7 @@ const COMPONENT_OVERRIDES = {
     'suntour blaze aero': [{ from: 1989, to: 1989, id: 453 }], // BL-BE34
   },
   Pedals: {
+    'maillard ra 500': [...mbk1988Links(['MGT41 Grand Touring'], 10985), { id: undefined }],
     suntour: [
       { bike: 'Amateur 06 S', from: 1981, to: 1981, id: 4014 },
       { bike: 'Amateur 56 S', from: 1981, to: 1981, id: 4014 },
@@ -4674,7 +4696,7 @@ const COMPONENT_OVERRIDES = {
     'suntour xc ii mountain oval cr mo spindle': [{ bike: 'Ridge Runner', from: 1985, to: 1985, id: 4015 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
     'sr sp 155': [{ bike: '610', from: 1985, to: 1985, id: 3928 }, { bike: '210', from: 1985, to: 1985, id: 3928 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
     'mks esquartz 107': [{ bike: '1000', from: 1985, to: 1985, id: 3860 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano new 600 ex': [{ bike: '912', from: 1985, to: 1985, id: 3961 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
+    'shimano new 600 ex': [...mbk1988Links(mbkNew600ExBikes, 3961), { bike: '912', from: 1985, to: 1985, id: 3961 }],
     'mks unique custom track w cr mo axle': [{ bike: 'Team Pista', from: 1985, to: 1985, id: 10042 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour superbe pro pl 2000': [{ bike: 'Pro Miyata', from: 1985, to: 1985, id: 4010 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new dura ace': [{ bike: 'Team Miyata', from: 1985, to: 1985, id: 3970 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
@@ -4965,6 +4987,7 @@ const COMPONENT_OVERRIDES = {
     'shimano pd 731': [{ from: 1989, to: 1989, id: 7198 }], // PD-M731
   },
   'Seat Posts': {
+    'alloy sre 105': [...mbk1988Links(['MGT41 Grand Touring'], 11343), { id: undefined }],
     // Explicit NS-3 fitments: Miyata 1987 and Bianchi 1990/91/92.
     // NS-1, NS-3C and unnamed Strong posts have no established alias here.
     'strong ns 3': [
@@ -5963,6 +5986,7 @@ const COMPONENT_OVERRIDES = {
     'five spoke carbon fibre wheels': colnago1991Links(C35_COLLECTIONS, 12897),
   },
   Rims: {
+    'weinmann 913 polished double eyeletted': [...mbk1988Links(['C757 Prolight'], 4879), { id: undefined }],
     mavic: [{ bike: 'Pro Race', from: 1986, to: 1987, id: null }, { id: undefined }], // MBK shows a folding tyre and names no rim model.
     'rigida saphir': [
       { bike: 'Professional 13 S', from: 1981, to: 1981, id: 4939 },

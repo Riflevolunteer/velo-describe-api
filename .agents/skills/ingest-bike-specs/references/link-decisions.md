@@ -74,15 +74,20 @@ above. The rear, crank and other holds remain; see [photo evidence and validatio
 
 ## MBK Catalogue 1988 (FR) — applied link review, 2026-11-20
 
+The [applied 2026-11-29 catalogue-wide review](known-catalogs/motobecane.md#mbk-1988-catalogue-wide-component-link-review--2026-11-29)
+supersedes the original 105 brake and New 600 EX holds where component
+identity is supported. The two New 105 brake specs now link to merged
+BR-1050 row 953. It also records the applied 570 Prestige and 913 crosswalks,
+the provisional links and the evidence needed for the remaining holds.
+
 Scope `1988_mbk_spec.csv`, source 482 (applied; held values read back NULL); registry entries in `link-decisions.js`, scoped NULL
 overrides in the generator. Reviewed and deliberately left unlinked:
 
-- **Shimano New 600 EX** (Super Record II C656, Team Champion C456): the printed
-  name does not settle 6207, SIS 6208 or 1988 6400 600 Ultegra (the 1988 Peugeot
-  FR "New 600" without EX is 6400). Applies to headset, brakes, derailleurs,
-  crank, pedals, freewheel, chain and hubs. The 7551 hub override is nulled for
-  these bikes.
-- **Shimano New 105 brakes**: reach is not printed. The later BR-1050 family merge supersedes the previous reach-based hold; C153S spec 25210 now links to 953.
+- **Shimano New 600 EX** (Super Record II C656, Team Champion C456): brakes,
+  freewheel, chain and hubs remain NULL on both bikes. C456's rear
+  derailleur and crank also lack distinguishing evidence. The six-speed
+  indexed Biopace portrait supports the provisional C656 rear and crank,
+  and both builds link to the shared 6207 headset, front and pedal.
 - **Huret Rival** front/rear (Super Mirage, Mirage 18, Mirage, Ranger MT40): this
   is the open Rival 1086-00 / AV 62.1 D / AR 41.1 D / ARIS Rival identity question
   in TODO. Super Mirage's **Huret Rider** front is a 42-52 double, and 8962 is
