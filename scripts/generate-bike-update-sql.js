@@ -101,6 +101,12 @@ function dataSourceSubquery(label) {
   return `(SELECT source_id FROM data_source WHERE source_type = 'catalogue' AND label = '${sqlEscape(label)}')`;
 }
 
+const LE_CYCLE_1985_MBK = {
+  label: 'Le Cycle, October 1985, p. 12 (MBK road range)',
+  citation: 'MBK C662 frame and size range, French-market distribution, printed p. 12. https://img1.wsimg.com/blobby/go/008b0b29-a35a-400f-b4a0-6bc53e2d3076/downloads/nouveaut%C3%A9s%20v%C3%A9lo%20course%20Le%20Cycle%2010-85.pdf?ver=1698322479952#page=5',
+  country: 'FR',
+};
+
 // A country token in the filename makes a distinct source ("1976 Raleigh (GB)
 // catalogue"); files without one keep the original label so loaded rows still match.
 // Separate same-year brochures without inventing another bike brand or market.
@@ -127,8 +133,8 @@ const CATALOGUE_EDITIONS = new Map([
   }],
   ['1986_mbk_spec_1986_87_partial.csv', {
     label: 'MBK Course et Loisir (1986/87, partial)',
-    citation: '1986_mbk_spec_1986_87_partial.csv; https://www.rennrad-news.de/forum/threads/les-aventures-de-motob%C3%89cane.119041/page-54 post1064; spreads867796/867797; cover846470 prints1986/87; 5 bikes, prose only; market unconfirmed.',
-    country: null,
+    citation: '1986_mbk_spec_1986_87_partial.csv; https://www.rennrad-news.de/forum/threads/les-aventures-de-motob%C3%89cane.119041/page-54 post1064; spreads867796/867797; cover846470 prints1986/87. FR inferred from Le Cycle Oct 1985 p.12 (C662 supplement).',
+    country: 'FR',
     yearTo: '1987', // Printed two-year edition; preserve both years on new bike rows.
   }],
   ['1988_mbk_spec.csv', {
@@ -551,6 +557,7 @@ const LABEL_ORDER = [
 ];
 const SHARED_LABEL_POSITIONS = new Map([
   ['Shifting Brake Levers', 'Shifters'],
+  ['Chainring', 'Crankset'],
   ['Wheelset', 'Rims'],
 ]);
 const C35_COLLECTION_GOLD = 'C35 Collection C-Record Gold';
@@ -654,7 +661,11 @@ function colnago1991Links(bikes, id) {
 const COMPONENT_OVERRIDES = {
   'Front Derailleurs': {
     // The 1973 dealer advert and Falcon's companion range name Model 76's Nuovo Record build.
-    'campagnolo': [{ bike: 'San Remo Model 76', from: 1973, to: 1973, id: 2297 }, { id: undefined }],
+    'campagnolo': [
+      { bike: 'C662CA Super Record', from: 1986, to: 1987, id: 2314 }, // Provisional Triomphe, German C662E and Campagnolo 18 bis.
+      { bike: 'San Remo Model 76', from: 1973, to: 1973, id: 2297 },
+      { id: undefined },
+    ],
     // Campagnolo's November 1971 supplement pairs the Valentino 2050 front with the Velox 2250 rear.
     'campagnolo velox': [{ bike: 'Model 84', from: 1974, to: 1974, id: 2316 }, { id: undefined }],
     'shimano stx se': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 12308 }, { id: undefined }], // Shimano's 1994 Special Edition group lists FD-MC31-CH.
@@ -1102,7 +1113,13 @@ const COMPONENT_OVERRIDES = {
     'suntour xcd 6000': [{ from: 1989, to: 1989, id: 2661 }], // FD-XD00-GX (matcher took the "(1990)" row)
   },
   'Rear Derailleurs': {
+    'simplex 6 600 aéro (pictured)': [
+      { bike: 'Pro Race', from: 1986, to: 1987, id: 4655 }, // Printed 6600 Aéro and pictured short cage.
+      { bike: 'Tri-Delta', from: 1986, to: 1987, id: 4655 }, // Provisional, pictured short cage only.
+      { id: undefined },
+    ],
     'campagnolo': [
+      { bike: 'C662CA Super Record', from: 1986, to: 1987, id: null }, // First-style Triomphe or S3.
       { bike: 'San Remo Model 76', from: 1973, to: 1973, id: 4125 },
       { bike: 'San Remo Equipe Model 76', from: 1978, to: 1978, id: 4125 },
       { id: undefined },
@@ -1835,7 +1852,10 @@ const COMPONENT_OVERRIDES = {
     'shimano exage sport': [{ from: 1988, to: 1989, id: 3575 }], // 1989 Peugeot (NL) Aspin / Chamonix: HB-A450-R / F, Exage Sport
     'shimano deore xt quick release': [{ from: 1987, to: 1989, id: 3550 }], // 1989 Peugeot (NL) Europe Express: HB-M730, Deore XT M730
     'helicomatic quick release': [{ from: 1980, to: 1989, id: 3387 }], // 1989 Peugeot (NL) Anjou: Maillard Helicomatic
-    'campagnolo': null, // brand alone does not identify a hub model
+    'campagnolo': [
+      { bike: 'C662CA Super Record', from: 1986, to: 1987, id: 3277 }, // Provisional, German C662E and pictured low flange.
+      { id: null },
+    ],
     'shimano new 600': [{ from: 1988, to: 1991, id: 3534 }], // 1988 Peugeot (FR) PX SIS: FH-6400 / HB-6400-F, 600 Ultegra
     'atom alloy small flange': 3183, // 1986 Falcon: Atom (low flange aluminum), as the Raleigh Atom small-flange keys
     'atom alloy small flange quick release': [
@@ -2625,7 +2645,9 @@ const COMPONENT_OVERRIDES = {
     // 18 bis supplies Record Corsa with Super Record-family brakes while
     // 315/101 is unavailable. User-approved inference, as the early C-Record mappings.
     'campagnolo record corsa': [{ from: 1986, to: 1986, bike: '860 Record Corsa', id: 583 }],
+    weinmann: [{ bike: 'Pro Race', from: 1986, to: 1987, id: 1168 }, { id: undefined }], // Provisional, earlier Spécial Pro.
     'campagnolo': [
+      { bike: 'C662CA Super Record', from: 1986, to: 1987, id: 585 }, // Provisional Triomphe, German C662E.
       { bike: 'San Remo Model 76', from: 1973, to: 1974, id: 573 },
       { bike: 'Eddy Merckx Super Competition Model 102', from: 1973, to: 1973, id: 573 },
       { id: null },
@@ -2655,6 +2677,7 @@ const COMPONENT_OVERRIDES = {
     'suntour xc 9010': [{ bike: 'Tangent', from: 1989, to: 1989, id: null }],
   },
   Headsets: {
+    stronglight: [{ bike: 'Pro Race', from: 1986, to: 1987, id: 3112 }, { id: undefined }], // Provisional A9, earlier Spécial Pro.
     'shimano 600 ax': [{ bike: 'Professional 10 S', from: 1981, to: 1981, id: 3089 }, { id: undefined }], // HP-6200 with AX fairing, Shimano SI L-79.
     // Falcon parts catalogue pp. 7 and 12 identify the road headset.
     'campagnolo head fittings': [{ bike: 'San Remo Model 76', from: 1970, to: 1970, id: 2963 }, { id: undefined }],
@@ -2915,7 +2938,11 @@ const COMPONENT_OVERRIDES = {
     "shimano 105 new double 42 x 52t": [{ bike: "C153S Jubilé Sport", from: 1986, to: 1986, id: 1778 }], // German 1986 p.13 New 105; Shimano Aug 1986 scan 17: FC-1050, 42/52T option.
     // German Motobecane 1986, printed panels pp.3-15; reviewed identities in brand notes.
     "campagnolo triumph": [{"bike":"C662E Super Record","from":1986,"to":1986,"id":1515}],
-    "stronglight 200": [{"bike":"C502 Le Champion","from":1986,"to":1986,"id":11312},{ bike: 'JO392 Triathlon Olympique', from: 1986, to: 1987, id: null }], // MBK's unqualified 200 does not distinguish standard ST200D from 200 LX.
+    'stronglight 200': [
+      { bike: 'C502 Le Champion', from: 1986, to: 1986, id: 11312 },
+      { bike: 'JO392 Triathlon Olympique', from: 1986, to: 1987, id: 11312 }, // Provisional standard ST200D, based on the plain 200 wording.
+    ],
+    stronglight: [{ bike: 'Pro Race', from: 1986, to: 1987, id: 1883 }, { id: undefined }], // Provisional 107, earlier Spécial Pro.
     "stronglight 100; lm 3 fach kettenblatt 30 40 50 zähne": [{"bike":"EGT40 Grand Touring","from":1986,"to":1986,"id":11311}],
     "stronglight 100; alloy triple chainrings 30 40 50t": [{"bike":"EGT40 Grand Touring","from":1986,"to":1986,"id":11311}], // English translation of the same reviewed fitment.
     "nervar 2010 chromed double 40 x 52t": [{"bike":"BC121 Nomade","from":1986,"to":1986,"id":10984}],
@@ -3061,6 +3088,7 @@ const COMPONENT_OVERRIDES = {
     'suntour xc pro 46 36 24t powerring': 1998, // CW-XP01
     'ofmega quattro 52 42t 170 mm': 1705, // Ofmega Vantage, Bianchi Quattro version
     'campagnolo': [
+      { bike: 'C662CA Super Record', from: 1986, to: 1987, id: 1515 }, // Provisional Triomphe, German C662E and matching crank shape.
       { bike: 'San Remo Equipe Model 76', from: 1978, to: 1978, id: 1496 },
       { id: null },
     ], // The matching c. 1979 Falcon Model 76 identifies Record.
@@ -3530,6 +3558,7 @@ const COMPONENT_OVERRIDES = {
     'regal': [{ from: 1970, to: 2000, id: 5561 }], // Selle San Marco Regal
     'turbo': [{ from: 1980, to: 1990, id: 5508 }], // 1984 Peugeot PRO 10 / PY 10: bare "Turbo" is the Selle Italia Turbo
     'sella italia turbo': [{ from: 1980, to: 1990, id: 5508 }], // 1985 Peugeot PY 10 FC (p. 3 caption)
+    'selle italia turbo (pictured)': [{ bike: 'C662CA Super Record', from: 1986, to: 1987, id: 5508 }, { id: undefined }],
     'selle royal': [
       { bike: 'Amateur 05 S', from: 1981, to: 1981, id: 5553 }, // Pictured Corsaire conflicts with the table's brand.
       { bike: 'Touring 05 S', from: 1981, to: 1981, id: 5529 },
@@ -4919,6 +4948,7 @@ const COMPONENT_OVERRIDES = {
     // 1986 Cinelli groupset fan-out.
     'campagnolo record corsa': 3693, // 305/501, C-Record
     'campagnolo': [
+      { bike: 'C662CA Super Record', from: 1986, to: 1987, id: 3719 }, // Provisional Triomphe, German C662E.
       { bike: 'San Remo Model 76', from: 1973, to: 1974, id: 3708 },
       { bike: 'Eddy Merckx Competition Model 100', from: 1973, to: 1973, id: 3708 },
       { bike: 'Eddy Merckx Super Competition Model 102', from: 1973, to: 1973, id: 3708 },
@@ -5134,7 +5164,10 @@ const COMPONENT_OVERRIDES = {
     // 1982 Raleigh (UK "Racing Formula" lightweights).
     'campagnolo nuovo record': [{ to: 1985, id: 5749 }], // Campagnolo 1044, Record
     'campagnolo gran sport': 5734, // Campagnolo 3800, Gran Sport
-    'campagnolo': null, // brand alone does not identify a seatpost model
+    'campagnolo': [
+      { bike: 'C662CA Super Record', from: 1986, to: 1987, id: 5764 }, // Provisional, Triomphe group specification in 18 bis.
+      { id: null },
+    ],
     'campagnolo seat pillar': [
       { bike: 'San Remo Equipe Model 76', from: 1978, to: 1978, id: 5749 },
       { id: undefined },
@@ -5474,6 +5507,7 @@ const COMPONENT_OVERRIDES = {
       { bike: 'Ibex', from: 1991, to: 1991, id: 7994 },
       { bike: 'Volpe', from: 1991, to: 1991, id: 7994 }, // X-1 and a threaded Sansin AE-60 rear hub.
     ],
+    'maillard 700': [{ bike: 'C662CA Super Record', from: 1986, to: 1987, id: 2114 }, { id: undefined }], // Provisional 6-speed Course, German C662E and earlier French catalogue.
     'maillard 700 sh 7 speeds 13 23': [{ from: 1988, to: 1988, id: 8133 }], // MBK 1988 (FR) catalogue, spec table photo 9; see known-catalogs/motobecane.md. Pro Racer: 700 SH 7-speed compact (Helicomatic).
     "maillard helicomatic 700sh 6 cogs 13 14 16 18 20 22": [{"bike":"Jubilee Sport","from":1983,"to":1983,"id":8132}], // 1983 Motobecane US Volume2, pp.14-15; brand notes.
     "suntour perfect 5 cogs 14 17 22 27 32": [{"bike":"Interclub","from":1983,"to":1983,"id":2245},{"bike":"Interclub","from":1982,"to":1982,"id":2245}], // 1982 Motobecane US, pp.14-15; brand notes.
@@ -5929,6 +5963,7 @@ const COMPONENT_OVERRIDES = {
     'five spoke carbon fibre wheels': colnago1991Links(C35_COLLECTIONS, 12897),
   },
   Rims: {
+    mavic: [{ bike: 'Pro Race', from: 1986, to: 1987, id: null }, { id: undefined }], // MBK shows a folding tyre and names no rim model.
     'rigida saphir': [
       { bike: 'Professional 13 S', from: 1981, to: 1981, id: 4939 },
       { bike: 'Professional 11 S', from: 1981, to: 1981, id: 4939 },
@@ -6448,6 +6483,10 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
             } else if (catalogue === '1973 Falcon catalogue' && title === 'Model E.C.74' &&
               label === 'Rear Derailleur' && part.valueText === 'Campagnolo Valentino rear (as illustrated)') {
               spec.sourceCatalogue = '1970 Falcon catalogue';
+            } else if (filename === '1986_mbk_spec_1986_87_partial.csv' && title === 'C662CA Super Record' &&
+              label === 'Frame Material' && part.valueText.includes('eight Columbus tubes')) {
+              catalogSources.set(LE_CYCLE_1985_MBK.label, LE_CYCLE_1985_MBK);
+              spec.sourceCatalogue = LE_CYCLE_1985_MBK.label;
             }
             rowSpecs.push(spec);
           }

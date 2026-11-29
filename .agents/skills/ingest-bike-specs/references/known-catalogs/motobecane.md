@@ -774,6 +774,8 @@ standard11312 from200LX1889; sealed HélicoSport does not establish3387's
 QR/36-hole/5–6-speed version. The Simplex6600Aéro wording is stored under
 Groupset/Components with its unspecified position, not invented front/rear
 assignments. No generic hunt tasks are created for these decisions.
+The [2026-11-29 applied review](#mbk-198687-catalogue-wide-component-link-review--2026-11-29)
+supersedes the original market, Pro Race position, and selected component holds.
 
 **Implementation and validation:** scoped Competition tyre rules replace the automatic
 wrong1996HiLite10530 choice with6835; nickel-plated Sedisport selects8765
@@ -813,7 +815,47 @@ evidence and restoration values.
 
 ## MBK 1986/87 catalogue-wide component link review — 2026-11-29
 
-Read-only review of source **477**, MBK Course et Loisir 1986/87 (partial).
+**Approved, applied and validated 2026-11-29.** The five bikes now have
+**33 specs and 19 component links**, including **14 new links**, of which
+12 are provisional. Original bike and spec IDs were retained. The maintained
+CSV and generator reproduce the approved values and evidence.
+
+- The Pro Race's spec 25383 moved from Groupset / Components to Rear
+  Derailleur, with the value `Simplex 6 600 Aéro (pictured)` and component
+  4655. The original value was `Simplex 6 600 Aero derailleur; position
+  unspecified`. The original label is 45 and the revised label is 17.
+- The Tri-Delta gained rear derailleur **26878 → 4655** and the text-only
+  **26879** `Stronglight solid outer chainring (pictured)`. New label
+  **55**, Chainring, shares the existing Crankset display position. The
+  C662CA gained Saddle **26880 → 5508**. All three cite brochure source 477.
+- Four Pro Race specs (including 25383), seven C662CA specs and the JO392
+  crank previously had NULL component IDs. The five original
+  tyre, rim and chain links are documented below.
+- C662CA bike 1458 sizes changed from `7 frame heights offered` to
+  `7 frame heights offered, 50–64 cm`. Frame spec 25388 preserves `Semi-handbuilt;
+  directly derived from Pro Race` and appends `eight Columbus tubes, chrome
+  fork and forged dropouts without eyelets`. Its source moved from brochure
+  477 to **604**, `Le Cycle, October 1985, p. 12 (MBK road range)`, registered
+  as supplemental evidence. The article's range does not resolve the seven
+  individual heights.
+- Brochure source **477** now records `FR`, described as inferred in its
+  242-character citation. Its previous country was NULL and the previous
+  224-character citation is in the pre-application generator. The five bikes
+  retain the printed 1986–87 interval and brochure provenance. No component
+  record, availability date or existing component identity changed.
+- The exact readback checked all five bikes, 33 specs, every label and both
+  source rows. The approved transaction and separate 134-statement standard
+  regeneration each affected zero permanent rows on replay. Comparison across
+  118 catalogues and 24,865 specs retained only the 15 pre-existing unrelated
+  findings. All 14 test files passed.
+- The integrity report found zero errors. Two approved provisional links
+  have date review flags because their records end in 1986, the first year
+  of this 1986–87 edition. They are C662CA front derailleur **25390 → 2314**
+  and JO392 crankset **25403 → 11312**. The edition and comparative evidence
+  support keeping the links provisional. A combined edition does not establish
+  that these exact variants continued in 1987.
+
+The pre-application review covered source **477**, MBK Course et Loisir 1986/87 (partial).
 Compared all **30 stored specs across five bikes** with the maintained
 `bike_specs/1986_mbk_spec_1986_87_partial.csv`, the two catalogue spreads and
 the current component records. The scoped generator comparison returned 30
@@ -825,7 +867,7 @@ Michelin Hi-Lite Competition (6835). No DB, CSV or generator change was made.
 [spread 1](https://www.rennrad-news.de/forum/attachments/1986-87-s1-jpg.867796/),
 [spread 2](https://www.rennrad-news.de/forum/attachments/1986-87-s2-jpg.867797/).
 
-### Supported proposals
+### Supported changes and evidence
 
 - **Pro Race 1457, spec 25383.** Reclassify the stored Groupset / Components
   entry as Rear Derailleur and link **4655**, Simplex SLJ6600 T/SP. The prose
@@ -852,9 +894,9 @@ Michelin Hi-Lite Competition (6835). No DB, CSV or generator change was made.
   sizes. The article leaves the exact Columbus grade unspecified. It has no
   matching live source record for this issue. [Period article](https://img1.wsimg.com/blobby/go/008b0b29-a35a-400f-b4a0-6bc53e2d3076/downloads/nouveaut%C3%A9s%20v%C3%A9lo%20course%20Le%20Cycle%2010-85.pdf?ver=1698322479952#page=5).
 
-### Provisional links and source attribution
+### Provisional links and source evidence
 
-| Bike and spec | Proposed link | Basis and limits |
+| Bike and spec | Component link | Basis and limits |
 | --- | --- | --- |
 | Pro Race 25381, headset | **3112** Stronglight A9 | Earlier French Spécial Pro names A9 and the portrait is consistent with it. The France/Spidel locknut text is unreadable on the MBK portrait. |
 | Pro Race 25382, brakes | **1168** Weinmann Carrera 400 | Earlier Spécial Pro names Super Carrera 400, consistent with the pictured racing side-pull. The print and photo do not resolve the 400/600 model or reach. |
@@ -870,14 +912,14 @@ Michelin Hi-Lite Competition (6835). No DB, CSV or generator change was made.
 [Campagnolo 18 bis, printed pp.14–15 and 18](https://ebykr.com/library/campagnolo-catalogue-18-bis/),
 [Stronglight September 1986, scan 8](https://labibleduvelocataloguesstronlight.blogspot.com/p/stronlight-1986.html).
 
-- **Source 477 market.** Propose **FR** with attribution stated as inferred
+- **Source 477 market.** **FR** is recorded with attribution stated as inferred
   in the source citation and generator. The October 1985 *Le Cycle* report
   specifically describes MBK bicycle branding for France and Motobécane for
   exports, and prints the same C662 photograph. The recovered catalogue's
   dealer/distribution imprint remains unavailable. Keep the two catalogue
   years **1986–87**, as printed on the cover. [Period article, p.12](https://img1.wsimg.com/blobby/go/008b0b29-a35a-400f-b4a0-6bc53e2d3076/downloads/nouveaut%C3%A9s%20v%C3%A9lo%20course%20Le%20Cycle%2010-85.pdf?ver=1698322479952#page=5).
 
-### Retain literal specs where the part remains unresolved
+### Specs retained as literal text
 
 - **Pro Race 25385.** The Mavic rim model is unprinted and the inset does
   not resolve it. The earlier Spécial Pro's SSC is a tubular rim. The 1984
@@ -897,8 +939,8 @@ Michelin Hi-Lite Competition (6835). No DB, CSV or generator change was made.
   tooth count. [MBK spread 2](https://www.rennrad-news.de/forum/attachments/1986-87-s2-jpg.867797/),
   [German source 465, record 1352, p.12](https://velopedia.online/veloTable).
 - **Tri-Delta 25378–79 and C352 25401.** Retain frame, use and construction
-  as descriptive specs. The Tri-Delta portrait supports an optional text-only
-  entry for the pictured Stronglight solid outer chainring. Its 107 hour-record
+  as descriptive specs. The Tri-Delta portrait supports the text-only entry
+  for the pictured Stronglight solid outer chainring. Its 107 hour-record
   road double is a lead, and the photograph does not resolve the crank or ring
   reference. The C352 prose gives three Columbus Cr-Mo tubes and Inexternal
   welding only. The separate German C352E and adjacent JO392 equipment panels

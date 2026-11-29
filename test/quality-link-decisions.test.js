@@ -80,12 +80,28 @@ test('MBK 1986/87 named tyres and Sedisport retain their reviewed identities', (
       assert.equal(match('Michelin Hi-Lite Competition', 'Tyres', bike, year).component_id, 6835)
     }
     assert.equal(match('Nickel-plated Sedisport', 'Chain', 'C662CA Super Record', year).component_id, 8765)
+    assert.equal(match('Stronglight 200', 'Crankset', 'JO392 Triathlon Olympique', year).component_id, 11312)
   }
-  assert.equal(match('Stronglight 200', 'Crankset', 'JO392 Triathlon Olympique'), null)
+  assert.equal(match('Stronglight 200', 'Crankset', 'JO392 Triathlon Olympique', 1988), null)
   assert.equal(match('Sealed Helico Sport', 'Hubs', 'JO392 Triathlon Olympique'), null)
   assert.equal(match('Michelin Hi-Lite Competition', 'Tyres', 'Other'), null)
   assert.equal(match('Nickel-plated Sedisport', 'Chain', 'Other'), null)
   assert.equal(match('Stronglight 200', 'Crankset', 'C502 Le Champion').component_id, 11312)
+})
+
+test('MBK pictured rear derailleurs and maker-only links stay on the approved models', () => {
+  const records = [{ component_id: 4155, title: 'Campagnolo Triomphe', category: 'Rear Derailleurs' }]
+  const match = (value, label, bike, year = 1986) => matchComponent(value, records, null, label, year, bike)
+  for (const bike of ['Tri-Delta', 'Pro Race']) {
+    assert.equal(match('Simplex 6 600 Aéro (pictured)', 'Rear Derailleur', bike).component_id, 4655)
+    assert.equal(match('Simplex 6 600 Aéro (pictured)', 'Rear Derailleur', bike, 1988), null)
+  }
+  assert.equal(match('Simplex 6 600 Aéro (pictured)', 'Rear Derailleur', 'Other'), null)
+  assert.equal(match('Stronglight', 'Headset', 'Pro Race').component_id, 3112)
+  assert.equal(match('Stronglight', 'Headset', 'Other'), null)
+  assert.equal(match('Campagnolo', 'Front Derailleur', 'C662CA Super Record').component_id, 2314)
+  assert.equal(match('Campagnolo', 'Rear Derailleur', 'C662CA Super Record'), null)
+  assert.equal(match('Campagnolo', 'Rear Derailleur', 'Other').component_id, 4155)
 })
 
 test('1986 Motobecane New 105 resolves both derailleurs without changing later or unrelated bikes', () => {

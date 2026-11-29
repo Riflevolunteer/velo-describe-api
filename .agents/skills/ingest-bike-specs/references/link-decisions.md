@@ -114,9 +114,11 @@ overrides in the generator. Reviewed and deliberately left unlinked:
 
 Applied as reviewed, source477; all held values read backNULL.
 [Source, supported links and completed validation](known-catalogs/motobecane.md#mbk-198687-partial-road-ingest--applied-2026-11-19).
-The [2026-11-29 catalogue-wide review](known-catalogs/motobecane.md#mbk-198687-catalogue-wide-component-link-review--2026-11-29)
-records pending proposals based on the portraits and comparative sources. The
-exact C662CA rear, Pro Race rim and JO392 hub holds still apply.
+The [applied 2026-11-29 catalogue-wide review](known-catalogs/motobecane.md#mbk-198687-catalogue-wide-component-link-review--2026-11-29)
+supersedes the original Pro Race label and uses scoped links supported by the
+portraits and comparative sources. The exact C662CA rear, Pro Race rim and
+JO392 hub remain open, with their original text retained. The Tri-Delta's
+pictured outer chainring is descriptive because the part code is unresolved.
 
 ## German Motobecane 1986 — prepared link review, 2026-11-19
 
