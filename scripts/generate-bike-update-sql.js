@@ -1818,8 +1818,23 @@ const COMPONENT_OVERRIDES = {
     'campagnolo': null, // brand alone does not identify a hub model
     'shimano new 600': [{ from: 1988, to: 1991, id: 3534 }], // 1988 Peugeot (FR) PX SIS: FH-6400 / HB-6400-F, 600 Ultegra
     'atom alloy small flange': 3183, // 1986 Falcon: Atom (low flange aluminum), as the Raleigh Atom small-flange keys
-    'atom alloy small flange quick release': 3183, // 1986 Falcon Challenger / Strada
-    'atom alloy small flange qr': 3183, // 1986 Falcon Cotswold
+    'atom alloy small flange quick release': [
+      { bike: 'Challenger 12', from: 1986, to: 1986, id: 7243 },
+      { bike: 'Strada 12', from: 1986, to: 1986, id: 7243 },
+      { id: 3183 },
+    ], // Maillard Atom Sport for the explicitly Q/R Falcon hubs.
+    'atom alloy small flange qr': [
+      { bike: 'Cotswold', from: 1986, to: 1986, id: 7243 },
+      { id: 3183 },
+    ],
+    'maillard 600 alloy small flange quick release': [
+      { bike: 'Triathlon Competitor 12', from: 1986, to: 1986, id: 3392 },
+      { id: undefined },
+    ], // Provisional 600 CX fitment.
+    'th 300 sd small flange alloy cr mo sealed': [
+      { bike: 'K2', from: 1986, to: 1986, id: 12910 },
+      { id: undefined },
+    ], // Schwinn prints the full MTH-300SD code.
     'campagnolo triomphe small flange quick release': 3277, // 1986 Falcon Triomphe 12: 922/000, Triomphe (low flange; 921/000 is the high flange)
     'sun tour road vx large flange qr 36 hole': 8263, // 1980 Raleigh: SunTour RH-2500, VX (large flange) (SunTour linking pass 2026-10-30)
     'sun tour superbe small flange qr 36 hole': 8262, // 1980 Raleigh: SunTour RH-1000, Superbe (small flange)
@@ -2780,6 +2795,27 @@ const COMPONENT_OVERRIDES = {
     'shimano 600 ax': [{ from: 1981, to: 1984, id: 126 }], // Shimano GB-210 / BB-6200, 600EX
   },
   Cranksets: {
+    // 1986 Falcon models. Keep the wording from the bike catalogue.
+    'sr sac 100 42 52t x 170 alloy cotterless': [
+      { bike: 'Triathlon Competitor 12', from: 1986, to: 1986, id: 12905 },
+      { id: undefined },
+    ],
+    'sr sac t310 30 40 50t x 170 triple alloy': [
+      { bike: 'Cotswold', from: 1986, to: 1986, id: 12906 },
+      { id: undefined },
+    ],
+    'sr fx t310 28 38 48t x 170 triple': [
+      { bike: 'K2', from: 1986, to: 1986, id: 12907 },
+      { id: undefined },
+    ],
+    'sugino al wb 40 50t x 170 alloy cotterless': [
+      { bike: 'Oxford', from: 1986, to: 1986, id: 12908 },
+      { id: undefined },
+    ],
+    'sugino tvp 28 38 48t x 170 triple': [
+      { bike: 'Everest', from: 1986, to: 1986, id: 1970 },
+      { id: undefined },
+    ], // Provisional VP triple identification.
     'shimano al 11': [
       { bike: 'Super Mountain Bike', from: 1986, to: 1986, id: 1797 }, // Colnago photo: FC-6206 Biopace triple.
       { bike: 'Super Mountain Bike', from: 1987, to: 1987, id: 1776 }, // Colnago photo: provisional FC-B124 Biopace triple.
@@ -3348,6 +3384,17 @@ const COMPONENT_OVERRIDES = {
     'suntour xc 9000 48 38 28t': [{ from: 1989, to: 1989, id: 1996 }], // CW-XC00
   },
   Saddles: {
+    'viscount terra anatomic': [
+      { bike: 'MB 1 Urban Express', from: 1984, to: 1984, id: null },
+      { bike: 'MB 2 Canyon Express', from: 1984, to: 1984, id: null },
+      { id: undefined },
+    ], // Preserve the Peugeot mappings pending review of the earlier fitment.
+    'isca aero airline': [
+      { bike: 'Team Equipe', from: 1986, to: 1986, id: 12912 },
+      { bike: 'Challenger 12', from: 1986, to: 1986, id: 12912 },
+      { bike: 'Strada 12', from: 1986, to: 1986, id: 12912 },
+      { id: undefined },
+    ], // 1986 Falcon p. 18.
     // Falcon parts catalogue pp. 2 and 11 identify the W.P.B. S.57 saddle and pillar assembly.
     'butt leather on qr seat pillar': [{ bike: 'San Remo Model 76', from: 1970, to: 1970, id: 12904 }, { id: undefined }],
     'wpb on qr seat post': [{ bike: 'San Remo Model 92', from: 1970, to: 1970, id: 12904 }, { id: undefined }],
@@ -3971,6 +4018,10 @@ const COMPONENT_OVERRIDES = {
     'itm 200 laser etched': [{ from: 1989, to: 1989, id: 9202 }], // ITM Mod. 200
   },
   Shifters: {
+    'campagnolo triomphe 0118042 0118043': [
+      { bike: 'Triomphe 12', from: 1986, to: 1986, id: 6002 },
+      { id: undefined },
+    ], // Individually mounted braze-on levers pictured on Falcon p. 3.
     'accushift plus express': [{ bike: 'Ocelot', from: 1991, to: 1991, id: 7972 }, { bike: 'Nyala', from: 1991, to: 1991, id: 7972 }, { bike: 'Ibex', from: 1991, to: 1991, id: 7970 }], // Seven-speed X-Press pairs; user-approved group and gearing inferences.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
     'shimano ultegra sis hyperglide': [{ bike: 'Virata', from: 1991, to: 1991, id: 6144 }],
@@ -4270,6 +4321,10 @@ const COMPONENT_OVERRIDES = {
     'shimano 105 sti': 6357, // Shimano ST-1055, 105SC (Dual Control)
   },
   'Brake Levers': {
+    'campagnolo triomphe 0118066': [
+      { bike: 'Triomphe 12', from: 1986, to: 1986, id: 233 },
+      { id: undefined },
+    ], // Campagnolo 18 bis identifies the levers supplied with the Triomphe brakes.
     'universal': [{ bike: 'Raid', from: 1986, to: 1986, id: 474 }, { id: undefined }], // Colnago Raid: LR1 blade and exposed cable by photo.
     'universal aer colnago signed': [
       { bike: 'International', from: 1986, to: 1986, id: 474 },
@@ -4451,6 +4506,14 @@ const COMPONENT_OVERRIDES = {
     'suntour blaze aero': [{ from: 1989, to: 1989, id: 453 }], // BL-BE34
   },
   Pedals: {
+    'sr sp513c': [
+      { bike: 'Everest', from: 1986, to: 1986, id: 12909 },
+      { id: undefined },
+    ],
+    'ht aid cr mo': [
+      { bike: 'K2', from: 1986, to: 1986, id: 12911 },
+      { id: undefined },
+    ], // Schwinn prints Victor HT-A-10.
     // Falcon parts catalogue pp. 2 and 7 specify Campagnolo road pedals (1037).
     'quill pattern': [{ bike: 'San Remo Model 76', from: 1970, to: 1970, id: 3708 }, { id: undefined }],
     'spidel 700 ra': [
@@ -5339,6 +5402,12 @@ const COMPONENT_OVERRIDES = {
     'shimano silver 13 23t 7 speed': [{ bike: 'Limited', from: 1989, to: 1989, id: 1199 }], // CS-6400-7, Ultegra bike
   },
   Freewheels: {
+    'atom 13 21 six speed silver': [
+      { bike: 'Strada 12', from: 1986, to: 1986, id: 2051 },
+      { bike: 'Triathlon Competitor 12', from: 1986, to: 1986, id: 2051 },
+      { bike: 'Triomphe 12', from: 1986, to: 1986, id: 2051 },
+      { id: undefined },
+    ], // Provisional Atom 77 silver. The catalogue does not establish spacing.
     'everest special cromo': [
       { bike: 'International', from: 1986, to: 1986, id: 12896 },
       { bike: 'Victory', from: 1986, to: 1986, id: 12896 },
@@ -5633,6 +5702,15 @@ const COMPONENT_OVERRIDES = {
     'regina rlsy90 silver 13 21t 7 speed': [{ from: 1989, to: 1989, id: 2205 }], // Synchro 90-S (as the 13-23T)
   },
   Tyres: {
+    '700c x 22 hutchinson white wall': [
+      { bike: 'Laser', from: 1986, to: 1986, id: 10972 },
+      { bike: 'Team Equipe', from: 1986, to: 1986, id: 10972 },
+      { bike: 'Challenger 12', from: 1986, to: 1986, id: 10972 },
+      { bike: 'Strada 12', from: 1986, to: 1986, id: 10972 },
+      { bike: 'Triathlon Competitor 12', from: 1986, to: 1986, id: 10972 },
+      { bike: 'Triomphe 12', from: 1986, to: 1986, id: 10972 },
+      { id: undefined },
+    ], // Provisional HP22 identification by size and contemporary catalogues.
     // Falcon parts catalogue pp. 2 and 8–9 identify the Model 76 Criterium cotton tubular.
     'clement tubular': [{ bike: 'San Remo Model 76', from: 1970, to: 1970, id: 8972 }, { id: undefined }],
     // 1989 De Rosa p. 5 shows the Vittoria Corsa CX Squadre Prof lettering.

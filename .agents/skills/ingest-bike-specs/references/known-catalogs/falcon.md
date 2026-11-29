@@ -13,7 +13,7 @@ After user approval, linked previously NULL spec 16365 `SR MTB-204` to component
 - Recovery correction: Velo-Pages **27335**, “Falcon sales literature (1974)”, is the ordinary **Model 76** press sheet already covered by the 1974 load. Road-test images 27470/27478 are magazine articles, not brochure pages.
 - The 2026-11-29 review added three links on Models 100 and 102, bringing source 445 to 18 linked specs of 92. [Component identities and validation](#1973-catalogue-component-link-review--2026-11-29).
 
-## 1986 Falcon — `1986_falcon_spec.csv` (19 bikes, 402 specs, 64 linked; data_source 317, GB)
+## 1986 Falcon — `1986_falcon_spec.csv` (data_source 317, GB)
 
 - Source: IceniCAM On-Line Library, https://www.icenicam.org.uk/library/Falcon/Catalogue_c1992.pdf
   (21 pp scan, no text layer; p21 is the library cover). "Falcon - Cycles
@@ -50,12 +50,163 @@ After user approval, linked previously NULL spec 16365 `SR MTB-204` to component
   Triomphe rear -> 4155 1st version (S3 equally in range), Shimano 105 ->
   A105 Golden Arrow, Sedisport -> 1402, Weinmann 605 -> 8642, Tange Falcon
   headset 3141.
-- Left unlinked: bare Shimano 'Z' and 'Z' series G5, Suntour MT Tech
+- Initially left unlinked: bare Shimano 'Z' and 'Z' series G5, Suntour MT Tech
   (several Z / MounTech variants, nothing to choose on); Weinmann side pull;
   ISCA Aero Airline / anatomical / Suede; Solida 101, SR SAC, Sugino;
   Maillard 600 hubs and CX 550 pedals; Atom 13/21 freewheel; Rigida,
   Mavic, Hutchinson.
 - Regression: no other CSV carries the new keys except 1984 Peugeot (unchanged).
+
+### 1986 component link review — applied
+
+Reviewed the 19 loaded road, touring and all-terrain bikes (950–968) in GB
+source 317 against the original p. 18 and p. 19 matrices and model photographs.
+The scan is undated and the working date stays c. 1986. Live baseline: 402
+distinct specs, all sourced to 317, of which 81 are linked. Generator/live
+comparison reproduces all 402 values and links with no differences. Subsequent
+component reviews already supplied the six D.I.D Lanner, six Rigida 1320,
+two SR SAC-310, Maillard CXC 550 and the K2 SR MTB-204 matches. The ten
+Sedisport links now use 8765. The user approved all recommended and provisional
+links and both corrections. [Original Falcon brochure](https://www.icenicam.org.uk/library/Falcon/Catalogue_c1992.pdf)
+· [Archive transcription and pages](https://ebykr.com/library/falcon-catalog-1986/).
+
+#### Existing components and missing spec lines
+
+| Bike / spec | Applied link | Evidence |
+| --- | --- | --- |
+| Challenger 12 **16101**, Strada 12 **16123**, Cotswold **16317** hubs | **3183 → 7243**, Maillard Atom Sport small-flange Q/R | Falcon explicitly distinguishes these three quick-release listings from its plain Atom alloy small flange listings. The period Maillard range and R. J. Chicken list the Sport as the light alloy small-flange Q/R version. The 11 plain Atom lines give no axle type. [R. J. Chicken Maillard catalogue](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf) · [Motobécane catalogue comparison](https://velobase.com/CatalogScans/Motobecane/1979_Motobecane_catalog.pdf). |
+| Triomphe 12 (958) Shifters **26850** | Campagnolo Triomphe 0118042/0118043 → **6002** | Falcon p. 3's detail beside the ice-blue bike shows two individually mounted side levers on the down tube, and p. 18 specifies gear-lever bosses and Triomphe gearing. Campagnolo 18 bis pp. 14 and 32 identifies the separate braze-on pair. [Campagnolo 18 bis](https://ebykr.com/library/campagnolo-catalogue-18-bis/). |
+| Triomphe 12 (958) Brake Levers **26851** | Campagnolo Triomphe 0118066 → **233** | Falcon p. 18 gives Triomphe brakes, the p. 3 bike photo shows the hooded levers, and Campagnolo 18 bis pp. 14 and 50 includes 0118066 with the 915/000 brake set. The complete brake-family link remains **16155 → 585**. [Campagnolo 18 bis](https://ebykr.com/library/campagnolo-catalogue-18-bis/). |
+
+#### Components added and linked
+
+All nine use source 317 and 1986 as catalogue attestation. Victor was created
+as brand **780** with a Pedals category entry. The linked bike specs retain
+Falcon's printed wording, including the K2 abbreviations.
+
+| Bike / spec | Component | Catalogue evidence |
+| --- | --- | --- |
+| Triathlon Competitor 12 crank **16138** | **12905** Sakae SAC-100 road double | Falcon p. 18 names SAC 100 with 42/52T. Puch lists SAC-100 forged alloy and detachable 42/52T, separately from SAC-310. Maruishi names the one-piece cotterless model. The CSV's 170 mm reading of Falcon's apparent 100 mm misprint remains an interpretation. [Puch 1986](https://ebykr.com/library/puch-1986-specifications-leaflet/) · [Maruishi 1984](https://hasbrouck.org/bike/Maruishi-1984.pdf). |
+| Cotswold crank **16311** | **12906** Sakae SAC-T310 triple | Falcon specifies 30/40/50T, 170 mm. Puch and Raleigh also name SAC-T310 triples. The existing SAC-310 **11317** is the double on Strada and Westminster. [Puch 1986](https://ebykr.com/library/puch-1986-specifications-leaflet/) · [Raleigh 1986 US](https://threespeedhub.com/wp-content/uploads/2013/04/Raleigh-Catalog-1986-US1.pdf). |
+| K2 crank **16371**, hubs **16377**, pedals **16374** | **12907** Sakae FXC-T310, **12910** Sakae MTH-300SD, **12911** Victor HT-A-10 | Falcon prints FX-T310, TH 300 SD and HT-AID on p. 19. Schwinn's 1986 High Sierra spells out all three on one build. Ring counts match Falcon's 28/38/48T, with Schwinn's 175 mm distinct from Falcon's 170 mm. The hub is small-flange sealed alloy in both, and both specify chrome-moly for the pedal axle. Trek independently names FXC-T310. Existing Sakae SXC-T310 **11318** and large-flange MTH-100SD **12205** are distinct. [Schwinn 1986 High Sierra](https://bikehistory.org/catalogs/1986-mountain.html#high-sierra) · [Trek 1986](https://bikalog.org/api/view/Trek/1986/trek-1986.pdf). |
+| Everest pedals **16354** | **12909** Sakae SP-513C | Falcon p. 19 gives SR SP513C. Schwinn's Mirada lists SR-513C platform pedals with Cr-Mo axles alongside the same TVP crank and 981 cantilevers. The Schwinn Sierra lists SP-518C. [Schwinn 1986 Mirada](https://bikehistory.org/catalogs/1986-mountain.html#mirada). |
+| K2 saddle **16375** | **12913** Viscount Terra model family | Both Falcon and Schwinn explicitly name the Terra. Bridgestone calls one variant 2218 Terra, and Trek lists Terra B-1. Existing **5687** describes a wide Lady (2218) specimen. Falcon does not establish width, covering or suffix. [Schwinn 1986](https://bikehistory.org/catalogs/1986-mountain.html) · [Bridgestone period catalogue](https://velopedia.online/Document/Show/1490) · [Trek 1988](https://media.trekbikes.com/image/upload/v1779307134/1988_Trek_Brochure.pdf). |
+| Team Equipe **16077**, Challenger 12 **16099**, Strada 12 **16121** saddles | **12912** Iscaselle Aero Airline | Falcon p. 18 repeats the full name across all three. The white saddles appear on pp. 4–5. The table separately specifies Suede Aero and Suede Tornado. |
+| Oxford crank **16267** | **12908** Sugino AL-WB | Falcon p. 19 names the alloy cotterless 40/50T, 170 mm double. Existing Sugino FE-WB **8898** is a steel model. The new record uses the printed build details. |
+
+#### Provisional links and existing date flags
+
+- **Hutchinson 700C x 22 whitewall → 10972 (HP22)** on Laser **16061**, Team
+  Equipe **16082**, Challenger **16104**, Strada **16126**, Competitor
+  **16148**, Triomphe **16169**. The size and clincher setup agree with the
+  contemporary HP22 listing in Peugeot and in Dawes. Falcon gives no
+  sidewall model mark. The 28 mm gumwalls on Black Diamond, Oxford,
+  Westminster and Cotswold remain open. [Dawes 1982](https://dawescycles.wordpress.com/wp-content/uploads/2019/07/1982-dawes-cat-vcc-library.pdf)
+  · [Peugeot 1986 technical table](https://labibleduvelocataloguespeugeot1.blogspot.com/p/peugeot-1986.html).
+- **Atom six-speed silver 13–21 → 2051 (Atom 77 silver)** on Strada
+  **16118**, Competitor **16140** and Triomphe **16161**. The Maillard
+  dealer catalogue lists the matching 13/14/15/17/19/21 ratio for standard
+  and Compact six-speed Atom 77. Falcon names silver cogs and the range
+  alone. Schwinn 1985 attests continued six-speed Atom 77 fitment, with no
+  colour distinction. The three links were applied provisionally. The
+  1982 database end date was retained, so the links produce date-review
+  flags. Spacing and later silver-cog availability remain open.
+  [Maillard freewheels](https://leblogduvelovintage.art.blog/wp-content/uploads/2022/09/maillard-1-1.pdf)
+  · [Schwinn 1985 LeTour](https://bikehistory.org/catalogs/1985.html).
+- **Competitor hubs 16145 → 3392 (Maillard 600 CX)** is a reasonable
+  provisional fit for the named 600 alloy small-flange Q/R hubset and
+  separate Atom threaded freewheel. Raleigh later spells out 600 CX. Falcon
+  omits the CX suffix and bearing construction. [Raleigh 1989 catalogue](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1989-raleigh-lightweight-catalog-p14.webp).
+- **Everest crank 16351 → 1970 (Sugino VP triple)** provisionally. The two
+  1986 Falcon and Schwinn listings agree on TVP, 170 mm and 28/38/48T.
+  Miyata names a Sugino VP triple in 1986 with another ring combination.
+  The VP and VP130 specimens are distinct candidates until a stamped arm
+  or bolt circle confirms the TVP construction. [Schwinn 1986 Mirada](https://bikehistory.org/catalogs/1986-mountain.html#mirada)
+  · [Miyata 1986 p. 23](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2086.pdf).
+- **Strada 105 16113/16114** already points to **2466/4452** (Golden Arrow
+  A105). Retain provisionally. The 1986 Shimano rear parts sheet directly
+  attests RD-A105 service support in February and justifies noting that
+  attestation on **4452**, whose current end year is 1985. Shimano's June
+  FD-1050 instructions show the transition within 1986. Falcon supplies
+  no code or SIS claim, and p. 4 does not resolve the markings. Keep
+  **2466**'s date open pending a dated front specimen or primary A105
+  front listing. [Shimano February rear parts sheet](https://si.shimano.com/en/pdfs/ev/RD-A105_1-0690/EV-RD-A105-0690D.pdf)
+  · [Shimano June front instructions](https://si.shimano.com/en/pdfs/si/P-26/SI-P-26-000-00-ENG.pdf).
+- **Competitor headset 16130 → 3141** remains a provisional Falcon-family
+  link. The current row is dated 1974 and mentions FL250C. Falcon p. 18
+  directly attests the name in c. 1986, with no maker code that distinguishes
+  that specimen from the later New Falcon **12168**. Avoid assigning the
+  1986 date to the specific FL250C construction or substituting New Falcon.
+  [Prior Tange Falcon/New Falcon review](../../../ingest-component-catalog/references/known-catalogs/tange.md#new-falcon-fitment-review--2026-11-20-applied-and-validated).
+
+#### Remaining fitment limits and source corrections
+
+- **Brakes and levers.** Keep the eight bare Weinmann side-pulls open at model
+  level. Falcon singles out 605 on the Competitor and uses the same hooded
+  Q.R. wording on the four other sport builds. Dawes distinguishes 500 and
+  605 while supplying both with hooded controls. The four tourist listings
+  with dual safety levers lack reach or model. The Competitor's 149/149-1
+  period pairing is a lead (492/8644) and the pictured levers lack a readable
+  model. Everest's 981 and K2's AT50 caliper links are supported. The
+  contemporary 281 and BL-AT50 pairings (**8113**, **448**) are leads for
+  those bikes, with no Falcon lever code. [Dawes 1984 table](https://dawescycles.wordpress.com/wp-content/uploads/2019/03/1984-dawes-cat-vcc-library.pdf)
+  · [Weinmann trade catalogue](https://www.icenicam.org.uk/library/Weinmann/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf)
+  · [Schwinn 1986](https://bikehistory.org/catalogs/1986-mountain.html).
+- **Shimano Z and SunTour MT Tech.** Challenger, Oxford and Westminster
+  Z doubles could use Z202, Z204 or Z206 fronts and Z501, Z503 or Z505
+  rears. Everest's Z G5 triple and 32T largest sprocket favour GS/SGS
+  equipment. The similarly equipped Schwinn Mirada uses Z204GS and
+  Light Action L522GS, which does not identify Falcon's rear gear. K2's
+  MT Tech and long cage narrow the family without deciding the 5500
+  revision or FD-2700 version. Keep the 10 specs NULL. The Huret Eco
+  2490-family matches remain reasonable. Eco S is a period variant, and
+  only a readable marking would warrant splitting the nine existing Eco
+  links. The Cotswold's 15-speed triple supports both existing Duopar
+  links. The two short-ratio Campagnolo Triomphe rear links remain with
+  the road version **4155**, with no S3 marking to justify a change.
+  [Shimano January 1986 catalogue](https://www.bikecatalogs.com/document/4265)
+  · [SunTour 1985 range](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_no_62.html).
+- **Cockpit and remaining wheel specs.** ITM Mod. 200 **9202** is a period
+  candidate for the five unbranded Model 200 stems. The Falcon photos give
+  no readable maker, and other stems also used the 200 number. AH is a
+  fastener description used by multiple makers. Maes/Randonneur are bends.
+  Everest's Kusuki alloy bar (BMT-3-26 **11691**) and Sansin hub (ET-MT
+  on the similar Mirada) are leads only, as is Tange SE II on K2.
+  The bare Rigida/Mavic rims, unnamed widths, unnamed gearing ratios and
+  colour-only chains lack model markings. Avoid applying the Schwinn
+  freewheel, headset or hubs to other models by resemblance. [Bianchi 1987
+  ITM listing](https://velobase.com/CatalogScans/1987Bianchi.pdf)
+  · [Koga 1986 p. 19](https://www.koga.com/files/7/0/4/Koga_Brochure_1986.pdf)
+  · [Schwinn 1986](https://bikehistory.org/catalogs/1986-mountain.html).
+- **Other named and generic equipment.** Challenger Solida 101 needs a
+  code crosswalk to rule out Solida 5171/5271 and Stronglight 101 with the
+  same fitment dimensions. Keep the ambiguous printed code. ISCA Suede,
+  anatomical and Suede Aero do not choose Iscaselle 406, Tornado or
+  another version. Everest AK 2603 saddle, HP-01G headset and AH-22
+  seatpost lack a maker crosswalk. Catalogue prose about frames, forks,
+  spokes, tyres without maker, finishing material and equipment supplies
+  no further model IDs. Sierra's unnamed drivetrain, steel fittings,
+  platform pedals and rims all stay text.
+- **Source corrections.** Strada Gearing **16115** now reads
+  `twelve speed, 42/52T chainwheel, 13/21 freewheel`. Its old value carried
+  14/24. Falcon p. 18 and Freewheel **16118** both give 13/21. K2's
+  unlinked Seatpost **16376**, `Suntour QR-120`, was removed after
+  appending `SunTour QR-120 seat-clamp quick release` to Extras **16381**.
+  The SunTour catalogue identifies
+  QR-120 as a quick-release fitting used at the seat pillar. Falcon's
+  Seat Pillar cell does not identify the post. [Falcon p. 18–19](https://www.icenicam.org.uk/library/Falcon/Catalogue_c1992.pdf#page=18)
+  · [SunTour 1979 catalogue](https://ebykr.com/library/suntour-1979-catalog/).
+
+Exact readback confirmed 19 bikes, 403 distinct specs and 105 links.
+The load inserted nine components and two control specs, updated 25 links
+(22 previously NULL and three previously 3183) and applied both source
+corrections. The maintained CSV and generator match the live rows. The full
+comparison covered 24,841 specs and retained the same 15 unrelated losses.
+The new Terra row initially matched two 1984 Peugeot GB entries in
+simulation. Model/year guards preserve their prior NULLs pending a review of
+that edition. The 44-statement rerun affected zero rows. Integrity checks
+found zero errors and only the three new Atom date-review flags. All 14 test
+files passed.
 
 
 ## 1978 Falcon — `1978_falcon_spec.csv` (data_source 351, GB)
