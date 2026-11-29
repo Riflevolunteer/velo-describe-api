@@ -397,6 +397,47 @@ To restore the previous state, clear the two links, restore both
 `updated_at` values to `2026-10-27 19:29:11` UTC, revert the two overrides and
 check all references before deleting the new freewheel.
 
+### 1987 Super Mountain Bike component link review — 2026-11-29
+
+Bike **775**, source **285**. Live readback found three component links across
+16 specs. The generator agreed with all 240 stored mappings for 1987 Colnago.
+The model page prints the Shimano AL 11 Biopace group, ITM bar and stem,
+Shimano chain and freewheel, Ambrosio California rims, Formula Inox 2 mm
+spokes, special tyres and tubes, and a Concor Mountain-Pro saddle. Individual
+crank, brake, lever, post and pedal values were derived from the group
+statement in the CSV. [Colnago Super Mountain Bike, scan 18](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiHxnmPzWXfNDZpdD2ZBOkTpMTidq_6sK_MEJpoypI6ntO9dyAvCT_AhdE7PqvTo427sU6_GIkV_WBukeDmJPhJ0ts6oQf8od4tMn2Jz7mnwjNQrHP9keLvWAuhid8CtUS1zaAjd3a7Ynli/s1600/18.png).
+
+| Spec | Proposed link or decision |
+| --- | --- |
+| Saddle **13210** | Link **12895 Selle San Marco Concor Mountain-Pro**. Colnago prints the full model name. Extend the record's observed fitment range from 1986 to **1986–87** and describe the 1987 attestation alongside the original 1986 source. The photographed Super has a blue cover. Keep cover material and rails unspecified. |
+| Crankset **13198** | Provisionally link **1776 Shimano FC-B124 Biopace Touring Triple**. The 1987 photo shows silver, windowed triple rings and the yellow Biopace decal, with a broad recessed crank face, raised polished edges and a visible centre hex. Those details together match Shimano's FC-B124 illustration more closely than the smoother arm and different cap in the FC-6206 illustration. The 1986 Super photo shows dark rings and supports its own 1797 link. The yellow sticker also appears on other Shimano models. The 1987 Super and adjacent Master images show virtually identical poses and hardware despite different printed groups, so these photos supply one visual clue and no independent fitment confirmation. Preserve the AL 11/Biopace wording as source evidence and keep tooth counts and arm length unspecified. [Shimano FC-B124, December 1986 catalogue, scan 19](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1987_scan_19_main_image.jpg) · [Shimano FC-6206, 1986 scan 20](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1986_scan_20_main_image.jpg) · [Colnago Master Mountain Bike, scan 19](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjpdfemEMSj6WU6F1hTmF2-ALrAGfISTiWOTatJqu7_qoUthKW9EuhB9YPgg9pz_CKe0lerZq99hKSBQu4KFjzIr-HtzsXmbT38E84WjIiTnwOHZ_1X_Lhpefn7XPlzxTPg0dOMs1R5h4Ay/s1600/19.png). |
+| Front **13196**, rear **13197** and rims **13207** | Keep **2458 FD-AL11**, **4446 RD-AL11** and **12686 Ambrosio California**. The derailleur links follow the printed group. The rim is named explicitly. The existing California/Off Road Durex identity question remains open. |
+| Brakes **13200**, levers **13201**, pedals **13202**, post **13199** | The photo shows cantilevers, flat-bar levers, silver cage pedals and a silver post. Shimano AT50 (**1003/448**) is a period brake/lever candidate, and Deore MT60 (**978/427**) shares some features. Pedal possibilities include **3966 PD-MX15** and **3965 PD-MT60/61**. The photo gives no distinguishing part marks. Retain the text. [Shimano AT50 and MX15, 1986 scan 19](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1986_scan_19_main_image.jpg) · [Shimano Deore, December 1986 catalogue, scan 24](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1987_scan_24_main_image.jpg). |
+| Bar **13203**, stem **13204**, chain **13205**, freewheel **13206**, frame **13195**, spokes **13208**, tyres **13209** | Keep these as source text. The ITM cockpit and Shimano drivetrain values give makers without model numbers. The 1987 stem looks like a separate raised stem, with no code to connect it to the 1988 ITM 500 ATB **9471** or Pioneer **9472**. The other entries specify tubing, spoke maker and gauge, or tyre type. Shimano lists the AL-11 **SL-MT50 7164** finger shifter, but Colnago gives no dedicated shifter spec or readable code on the photo. |
+
+#### Applied saddle and crankset links — 2026-11-29
+
+On user approval, linked saddle spec **13210** to **12895** and crankset spec
+**13198** provisionally to **1776**. Both links were previously NULL. Bike 775
+now has five links across 16 specs. The generator overrides apply to the 1987
+Super Mountain Bike and preserve the original spec values. The adjacent 1987
+Master also names the saddle, and its separate spec remains outside this
+linking action.
+
+Extended the saddle's documented fitment from 1986 to **1986–87** and updated
+its description to record both catalogue years. Source 142 and the two 1986
+links were preserved. This is a fitment range supported by the Colnago
+catalogues. The transaction updated one component and two specs. Replay changed
+zero persistent rows. Across 118 catalogues and 24,825 specs the generator
+comparison reproduced the 15 pre-existing differences. The integrity report
+found zero structural errors and identical review findings. All 14 test suites
+passed.
+
+To restore the previous state, clear the two links, restore both
+`updated_at` values to `2026-10-27 19:29:13` UTC and revert the 1987 overrides.
+Restore saddle 12895's `year_to` to 1986 and its original description,
+`Mountain-bike saddle listed for the 1986 Colnago Master Mountain Bike in the MODA grid finish.`
+
 ## 1988 Colnago — `1988_colnago_spec.csv` (28 bikes, 306 specs, 126 linked)
 
 - Source: 2velo 1988 group (01-2 .. 22.jpg, 30 pages, `?w=1400`), cover "1988 Colnago Concept" (Ferrari Engineering); intro says Colnago went to Ferrari "in late 1986" and "a year of design and testing" followed. Four-language prose per model; transcribed by hand from the Italian / English blocks. data_source 264, country IT (as 1986).

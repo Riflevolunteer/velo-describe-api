@@ -2727,7 +2727,11 @@ const COMPONENT_OVERRIDES = {
     'shimano 600 ax': [{ from: 1981, to: 1984, id: 126 }], // Shimano GB-210 / BB-6200, 600EX
   },
   Cranksets: {
-    'shimano al 11': [{ bike: 'Super Mountain Bike', from: 1986, to: 1986, id: 1797 }, { id: undefined }], // Colnago: FC-6206 Biopace triple by photo.
+    'shimano al 11': [
+      { bike: 'Super Mountain Bike', from: 1986, to: 1986, id: 1797 }, // Colnago photo: FC-6206 Biopace triple.
+      { bike: 'Super Mountain Bike', from: 1987, to: 1987, id: 1776 }, // Colnago photo: provisional FC-B124 Biopace triple.
+      { id: undefined },
+    ],
     'suntour xcu 48 38 28t powering': [{ bike: 'Ocelot', from: 1991, to: 1991, id: 8005 }], // 1991 Bianchi: CW-XU00 inferred from group and gearing.
     'suntour xce 48 38 28t powering': [{ bike: 'Ibex', from: 1991, to: 1991, id: 2002 }],
     'suntour xct 48 38 28t powering': [{ bike: 'Nyala', from: 1991, to: 1991, id: 8004 }],
@@ -3286,7 +3290,7 @@ const COMPONENT_OVERRIDES = {
       { id: undefined },
     ],
     'concor mountain pro': [
-      { bike: 'Super Mountain Bike', from: 1987, to: 1987, id: null },
+      { bike: 'Super Mountain Bike', from: 1987, to: 1987, id: 12895 }, // Colnago names the saddle on catalogue scan 18.
       { bike: 'Master Mountain Bike', from: 1987, to: 1987, id: null },
       { id: undefined },
     ],
