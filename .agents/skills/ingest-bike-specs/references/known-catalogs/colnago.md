@@ -157,7 +157,8 @@ full catalogue, loaded 2026-10-24 (below). New bike brand created on load
   stays unlinked (only Special Oro rows); Everest Nova Cromo freewheel ->
   2060 Everest Nova; Ambrosio Metamorphosis SC -> 4899, Aero -> 4892, Elite
   Aero -> 4890 19 Extra Elite Aero dynamic; Universal AER -> 1065; 3ttt mod.
-  84 stem -> 8296 AR84N black (catalogue says "nero").
+  84 stem -> 8296 AR84N black (catalogue says "nero"). The Raid, Gentleman
+  Sport and Lady Sport reviews below record the later Elite Aero link corrections.
 - Handlebars: the catalogue says "manubrio ed attacco 3TTT mod. 84 nero,
   pantografato" ("3TTT 84 stem and handlebar, engraved" in the English
   column) for bars and stem alike, but Mod. 84 is 3ttt's AR84 *stem*
@@ -170,11 +171,12 @@ full catalogue, loaded 2026-10-24 (below). New bike brand created on load
 - Set to no link: "Shimano Deore" RD (matcher hit an undated bare Deore XT
   row; in 1986 "Deore" is undecidable between the ended DE series and XT
   M700, MT60 Deore arrives 1987), "Concor or Rolls" (either/or).
-- Left unlinked: Shimano "AL 11" / "FD. AL 11" group (unidentified), bare
+- Left unlinked at initial load: Shimano "AL 11" / "FD. AL 11" group (unidentified), bare
   Shimano chain/freewheel, Universal (bare) and Universal AER levers,
   Ambrosio California (subsequently linked to 12686; see [rim reconciliation](../../../ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#ambrosio-california-coverage-triage--2026-11-25)), Gommitalia tubulars (no generic row), bare Concor and
   the MODA / Mountain-Pro Concors at initial load, ITM MTB bars and stems, ACI spokes.
   The 1986 Master Mountain Bike saddle was later linked in the [fitment review below](#1986-master-mountain-bike-component-link-review--2026-11-29).
+  The Raid's bare Universal specs were linked in the [Raid fitment review](#1986-raid-component-link-review--2026-11-29).
 - Regression at load: all 20 loaded catalogues unchanged except 1982
   Raleigh "Campagnolo Gran Sport" brakes, which the new Brakes range links
   to 554 (regenerated and back-filled in the same session, 29 -> 30).
@@ -203,6 +205,45 @@ On user approval, added Selle San Marco Concor Mountain-Pro **12895** with sourc
 The guarded transaction inserted one component and updated two specs, with zero changes on replay. The catalogue comparison across 118 sources reproduced the 15 pre-existing differences. Integrity reported zero errors and identical review findings, the saddle duplicate report returned no near pair for 12895, and all 14 test suites passed.
 
 To restore, clear the two applied links, restore their `updated_at` to `2026-10-08 21:15:18`, revert the generator overrides, and remove 12895 after checking for other references.
+
+### 1986 Raid component link review — 2026-11-29
+
+Bike 304, source 142. Before the update, the Raid had four links across 17 specs and the generator agreed with all 294 live mappings for the 1986 Colnago catalogue. The Raid's model page prints Shimano FD. AL 11 as a group, Universal brakes, a black engraved 3ttt Mod. 84 cockpit, Shimano chain and freewheel, black anodized Ambrosio Elite Aero rims, Gommitalia tubulars and a Concor saddle in MODA grid colours. The separate component lines derived from the groups should be checked against the illustration. [Colnago Raid catalogue page, p. 10](https://2velo.com/wp-content/uploads/2016/03/colnago-19860010.jpg).
+
+| Spec | Proposed link or decision |
+| --- | --- |
+| Front 5562, rear 5563 and stem 5570 | Keep **2458 Shimano FD-AL11**, **4446 Shimano RD-AL11** and **8296 3ttt AR84N**. The AL11 front and rear decisions follow the earlier maker reconciliation. The original Italian text specifies a black Mod. 84 stem. |
+| Brakes 5566 | Link provisionally to **1065 Universal AER**. The pictured front caliper has a similar deep body, side-pull layout and shoe hardware to the International on p. 3, where Colnago names the AER. The Raid's rear caliper is obscured by its bags and the front marking is illegible. Use the existing Brakes label and treat the link as a photo-based family identification. [International catalogue page](https://2velo.com/wp-content/uploads/2016/03/colnago-19860003.jpg) · [Marked Universal AER specimen](https://velobase.com/CompImages/Brakes/CD6401E9-6A24-4188-8DC1-837EE8475362.jpeg). |
+| Brake Levers 5567 | Link provisionally to **474 Universal LR1**. The Raid and International show the same all-black hood and hooked blade profile with cables visibly exiting the tops. The LR1 specimen has this exposed cable entry and matching blade shape. The LR2 is the concealed-cable version. [Universal LR1 specimen and LR2 comparison](https://velobase.com/Pages/ViewComponent.aspx?AbsPos=0&Enum=118&ID=EA385494-F849-42AD-9162-75D65756A464). |
+| Rims 5573 | Clear the link to **4890 Ambrosio 19 Extra Elite Aero dynamic** on the Raid and keep the printed value. The period importer lists that Elite Aero Durex as grey and clincher, whereas Colnago prints black anodized Elite Aero and explicitly names tubular tyres. The photo does not show the rim bed or readable decals. **9481 Ambrosio Aerodynamic** is a tubular candidate without a crosswalk to the printed Elite name. See the [white Elite Aero fitment review](#1986-gentleman-sport-and-lady-sport-rim-review--2026-11-29) for Gentleman Sport 5590 and Lady Sport 5608. [1983 Ten Speed Drive Imports catalogue, Ambrosio rim listing](https://ebykr.com/library/ten-speed-drive-imports-catalog-1983/). |
+| Crankset 5564 | The photo shows a Shimano-style five-arm triple. **1797 FC-6206** is plausible alongside **1776 FC-B124**, which Shimano's February 1986 drawing already documents. Bridgestone's 1986 MB-2 specifies FC-B124 with 600EX outer and middle rings, so the ring profile alone cannot distinguish the two. The Raid photo lacks a readable crank code, and AL11 supplies no coded crank. Leave the fitment open. [Shimano FC-6206 illustration](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1986_scan_20_main_image.jpg) · [Shimano FC-B124 drawing 8602-U720A](https://si.shimano.com/en/pdfs/ev/FC-B124-0720/EV-FC-B124-0720A.pdf) · [1986 Bridgestone catalogue, p. 26](https://ebykr.com/library/bridgestone-bicycle-catalogue-1986/). |
+| Seatpost 5565, pedals 5568 and handlebars 5569 | Colnago does not give a post or pedal code. The existing AL11-derived placeholders carry no exact model evidence. The handlebar is a 3ttt drop bar and its tape hides the model markings. |
+| Chain 5571, freewheel 5572, spokes 5574 and tyres 5575 | Preserve the source wording. Shimano and Gommitalia are given without a model, gearing or tyre size. The ACI stainless spokes are descriptive under the current categories. |
+| Saddle 5576 | Concor in MODA grid colours specifies the family and covering pattern. The side profile and finished surface do not identify the shell or rails. The older Concor-family decision stands. |
+
+#### Applied brake and rim link changes — 2026-11-29
+
+On user approval, linked Brakes 5566 from NULL to Universal AER **1065** and Brake Levers 5567 from NULL to Universal LR1 **474**, both from the photo evidence above. Cleared the Ambrosio clincher link **4890** on Rims 5573 and kept the catalogue wording. The generator applies all three decisions to the 1986 Raid. Source 142 and the original labels and values are intact. The live Raid has five links across 17 specs. See the [Gentleman Sport and Lady Sport rim review](#1986-gentleman-sport-and-lady-sport-rim-review--2026-11-29) for the white Elite Aero specs.
+
+The guarded transaction updated three rows and affected zero rows on replay. The generator comparison across 118 catalogues and 24,825 specs reproduced the 15 pre-existing differences. Integrity reported zero errors and identical review findings. All 14 test suites passed.
+
+To restore the prior state, clear the links on 5566 and 5567, restore 5573 to 4890, set `updated_at` on all three specs to `2026-10-08 21:15:17` and revert the three generator overrides.
+
+### 1986 Gentleman Sport and Lady Sport rim review — 2026-11-29
+
+Colnago prints white Ambrosio Elite Aero rims and Gommitalia tubulars for both the Gentleman Sport (bike 305, Rims 5590 and Tyres 5592) and Lady Sport (bike 306, Rims 5608 and Tyres 5610). The Italian, English, French and German text agrees on both pages. The photographs show light-coloured rim sidewalls and gumwall tyres, with no readable rim model decal or visible tyre bed. The live wording and the CSV agree with the catalogue. Before the correction, these were the only two live links to **4890 Ambrosio 19 Extra Elite Aero dynamic**. [Gentleman Sport, p. 11](https://2velo.com/wp-content/uploads/2016/03/colnago-19860011.jpg) · [Lady Sport, p. 12](https://2velo.com/wp-content/uploads/2016/03/colnago-19860012.jpg).
+
+The 1983 Ten Speed Drive Imports catalogue, p. 15, describes Elite Aero Durex as a grey, heat-treated clincher. The photographed 19 Extra Elite Aero dynamic specimen carries both the Elite and Durex decals and has a clincher profile. The importer lists Aerodynamic separately among its racing rims. **9481 Ambrosio Aerodynamic** fits the tubular description, but the reviewed sources do not establish an Elite Aero name or a white finish for that model. **9482 Ambrosio Aero Elite** is documented in the DB from 1988 and supplies no evidence of a 1986 white tubular variant. [Ten Speed Drive Imports, p. 15](https://ebykr.com/library/ten-speed-drive-imports-catalog-1983/) · [Marked 19 Extra Elite Aero dynamic specimen](https://velobase.com/Pages/ViewComponent.aspx?AbsPos=13&Enum=107&ID=3AC48FCE-E71A-45B0-B09E-4CD824C5A307).
+
+A period Ambrosio listing that ties the white rim to a part code or a clear original rim decal and tyre-bed photo could establish the exact fitment.
+
+#### Applied rim link corrections — 2026-11-29
+
+On approval, cleared Rims 5590 and 5608 from 4890 to NULL and added model- and year-specific generator overrides. Live readback confirmed the original rim and tyre wording and source 142 for both bikes. The guarded transaction updated two rows and affected zero rows on replay.
+
+The generator comparison across 118 catalogues and 24,825 specs reproduced the 15 pre-existing differences. Integrity reported zero errors and identical review findings. All 14 test suites passed.
+
+To restore the prior state, relink 5590 and 5608 to 4890, set their `updated_at` to `2026-10-08 21:15:18` and revert the white Elite Aero generator override.
 
 ## Other copies seen, not loaded (2026-10-10)
 

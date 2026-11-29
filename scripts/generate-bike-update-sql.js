@@ -2005,6 +2005,7 @@ const COMPONENT_OVERRIDES = {
     'fichtel & sachs torpedo duomatic': [{ from: 1964, to: 1973, id: 2700 }], // Torpedo Duomatic Model 102 & 101 (DA / RA 40 E)
   },
   Brakes: {
+    'universal': [{ bike: 'Raid', from: 1986, to: 1986, id: 1065 }, { id: undefined }], // Colnago Raid: AER front caliper by photo.
     'shimano stx se': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 12310 }, { id: undefined }], // Shimano's 1994 Special Edition Chromica cantilevers.
     'shimano alivio': [{ bike: 'Velociraptor', from: 1994, to: 1994, id: 12327 }, { id: undefined }], // 1994 Alivio cantilever family.
     'suntour xce balance response system': [{ bike: 'Ibex', from: 1991, to: 1991, id: 8035 }],
@@ -4176,6 +4177,7 @@ const COMPONENT_OVERRIDES = {
     'shimano 105 sti': 6357, // Shimano ST-1055, 105SC (Dual Control)
   },
   'Brake Levers': {
+    'universal': [{ bike: 'Raid', from: 1986, to: 1986, id: 474 }, { id: undefined }], // Colnago Raid: LR1 blade and exposed cable by photo.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
     'dia compe 287 aero levers': [{ bike: 'Equinox', from: 1991, to: 1991, id: 8951 }],
     'dia compe 287 levers': [{ bike: 'Axis', from: 1991, to: 1991, id: 8951 }],
@@ -5817,9 +5819,14 @@ const COMPONENT_OVERRIDES = {
     'weinmann 700c light alloy concave a124 narrow section': 7776, // 1980 Competition GS / Super Course, as 1979
     // 1985 Bianchi Japan range sheet (Piaggio Japan).
     'martano strada (tubular) araya 20a smoked (700c)': null, // Speciale-II either/or build spec; don't pick one
-    // 1986 Colnago Raid / Gentleman Sport / Lady Sport: the only Elite Aero row.
-    'ambrosio elite aero black anodized': 4890, // Ambrosio 19 Extra Elite Aero dynamic
-    'ambrosio elite aero white': 4890,
+    // The 1986 Raid lists black Elite Aero rims and tubulars. Row 4890 is a grey clincher.
+    'ambrosio elite aero black anodized': [{ bike: 'Raid', from: 1986, to: 1986, id: null }, { id: 4890 }],
+    // These 1986 Colnago models also specify tubular tyres.
+    'ambrosio elite aero white': [
+      { bike: 'Gentleman Sport', from: 1986, to: 1986, id: null },
+      { bike: 'Lady Sport', from: 1986, to: 1986, id: null },
+      { id: 4890 },
+    ],
     // 1983 Raleigh (UK "Racers" catalogue, Spring 1983).
     // Only A124 row in the DB, dated 1983 (Weinmann's concave A124).
     'weinmann a124 concave section alloy': 7776, // Gran Sport: Weinmann A124 Super X
