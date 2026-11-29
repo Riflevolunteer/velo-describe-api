@@ -95,7 +95,10 @@ Row **1098** description enriched from the recovered press report, source **470*
   "WEINMANN Sprint alloy 27x1.25\  MICHELIN..." rim value -> 7778 (the CSV
   cell has a stray backslash that MySQL drops on insert, so the key keeps
   it). Back-filled 8 specs: Peugeot 1979 (3), Kalkhoff 1981 (3), Motobecane
-  1974 (2).
+  1974 (2). The later Kalkhoff review cleared **873/890**, whose catalogue
+  cell names CLB and Weinmann, and retained the explicit 506 on **822**.
+  It also cleared the 405 link on **856** after finding a conflicting rear
+  centre-pull caption. [Applied Kalkhoff review](../../../ingest-bike-specs/references/known-catalogs/kalkhoff.md#1981-catalogue-wide-component-link-review--applied).
 
 ### Same catalogue, second copy: velo-pages.com album "Weinmann catalog (1983)" — missing pages filled (2026-10-08)
 

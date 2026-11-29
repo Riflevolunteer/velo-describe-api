@@ -1001,7 +1001,12 @@ const COMPONENT_OVERRIDES = {
     // Bare "Shimano 600" substring-hits EC-600 "Shimano-600" (1977-78). Fine
     // to 1978; from 1979 it could be FD-6100 or FD-6200 600EX, so no link.
     // 1986: FD-6207 600EX is the only 600 front (as the 1986 Raleigh "Shimano 600" crank -> FC-6207; 2026-11-02).
-    'shimano 600': [{ to: 1978, id: 7435 }, { from: 1986, to: 1986, id: 2481 }, { from: 1979, id: null }], // Shimano EC-600, Shimano-600
+    'shimano 600': [
+      { bike: 'Amateur 05 S', from: 1981, to: 1981, id: 7435 },
+      { bike: 'Touring 05 S', from: 1981, to: 1981, id: 7435 },
+      { bike: 'Touring 55 S', from: 1981, to: 1981, id: 7435 },
+      { to: 1978, id: 7435 }, { from: 1986, to: 1986, id: 2481 }, { from: 1979, id: null },
+    ], // Provisional FD-6100 on the three Kalkhoffs, following the plain 600 wording.
     // 1987 Bianchi Limited/Squadra: the SIS-era 600EX front.
     'shimano 600 sis': 2481, // Shimano FD-6207, 600EX (1984-87)
     // Catalog names the Alfa groupset by its rear derailleur ("Alfa 72");
@@ -1513,12 +1518,16 @@ const COMPONENT_OVERRIDES = {
     'simplex': null,
     // Bare "Shimano 600" substring-hit 4461 (since deleted), a velobase "Shimano 600" row
     // that is really the 1975-78 DC-200. Catalogs to 1978 get DC-200; from
-    // 1978 the name could be RD-6100 600 or RD-6200 600EX (and long cage or
-    // short for touring models), so 1981 Kalkhoff gets no link.
-    // (An uncovered year falls through to the matcher, so the null range is
-    // needed to actually block it.)
+    // 1978 the name may also mean RD-6200 600EX. Kalkhoff's three plain 600
+    // listings are provisionally RD-6100, supported by the short cages pictured.
     // 1986: RD-6207 600EX (as the 1986 Raleigh Competition FD-6207 / FC-6207; road bike, so the short cage; 2026-11-02).
-    'shimano 600': [{ bike: 'Sprintour', from: 1978, to: 1978, id: null }, { to: 1978, id: 4462 }, { from: 1986, to: 1986, id: 4470 }, { from: 1979, id: null }], // Shimano DC-200, 600
+    'shimano 600': [
+      { bike: 'Amateur 05 S', from: 1981, to: 1981, id: 4462 },
+      { bike: 'Touring 05 S', from: 1981, to: 1981, id: 4462 },
+      { bike: 'Touring 55 S', from: 1981, to: 1981, id: 4462 },
+      { bike: 'Sprintour', from: 1978, to: 1978, id: null },
+      { to: 1978, id: 4462 }, { from: 1986, to: 1986, id: 4470 }, { from: 1979, id: null },
+    ],
     'shimano 600 sis': 4471, // Shimano RD-6208, 600EX (SIS), 1986-87 (1987 Bianchi)
     // 1987 Bianchi Strada: friction Tourney TY10 (7607), whose start is
     // 1986 per Shimano's official Tourney history (previously dated 1990).
@@ -1640,6 +1649,17 @@ const COMPONENT_OVERRIDES = {
     'suntour xcd 6000': [{ from: 1989, to: 1989, id: 4790 }], // RD-XD00-GX (matcher took the "(1990)" row)
   },
   Hubs: {
+    maillard: [
+      { bike: 'Amateur 05 S', from: 1981, to: 1981, id: 3391 },
+      { bike: 'Touring 05 S', from: 1981, to: 1981, id: 3391 },
+      { bike: 'Touring 55 S', from: 1981, to: 1981, id: 3391 },
+      { id: undefined },
+    ], // Provisional Normandy oblong high-flange identification from Kalkhoff photos.
+    suntour: [
+      { bike: 'Amateur 06 S', from: 1981, to: 1981, id: 8264 },
+      { bike: 'Amateur 56 S', from: 1981, to: 1981, id: 8264 },
+      { id: undefined },
+    ], // Provisional Road VX RH-1500, low-flange Q/R.
     // c. 1984 De Rosa Professional: Campagnolo's 4000/F list specifies Record 1034 hubs.
     'campagnolo super record': [{ bike: 'Professional', from: 1984, to: 1984, id: 3259 }, { id: undefined }],
     'shimano stx se': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 12312 }, { id: undefined }], // FH-MC30-CH is the group's rear freehub.
@@ -1845,7 +1865,7 @@ const COMPONENT_OVERRIDES = {
     // 1982 Battaglin: Gipiemme Pista Special hub = Special Pista (1985 row; the 1982 sheet is earlier).
     'gipiemme pista special': [{ from: 1982, to: 1988, id: 3351 }],
     'luxe competition': 3389, // 1982 Peugeot PSV 10 S / PF 10 S: Maillard Normandy Luxe Competition (red label, low flange, 1970-80); flange and label not stated
-    'dura ace ex': 3571, // 1981 Kalkhoff Professional 11 S: Dura-Ace EX FH-7261 (small flange, 6-speed, 1981-82); gearing not checked
+    'dura ace ex': 3571, // 1981 Kalkhoff Professional 11 S: six-speed cassette confirmed, FH-7261 remains provisional.
     'sturmey archer 3 speed': null, // 1973 Falcon Super Tourist 82 / 83: brand + speed count; the hit is the bare 1950 Sturmey Archer row 3593
     // 1978 Bianchi (Italian catalogue, labibleduvelocataloguesbianchi).
     // "flange normali" is the low-flange 1034, not the high-flange bare 'campagnolo record' pick.
@@ -1980,6 +2000,7 @@ const COMPONENT_OVERRIDES = {
     'normandy luxe competition': [{ bike: 'Grand Record', from: 1976, to: 1976, id: null }, { to: 1979, id: 3388 }, { from: 1980, id: 3389 }],
     'normandy sport with quick release': 3390,
     'campagnolo record': [
+      { bike: 'Professional 13 S', from: 1981, to: 1981, id: 3259 }, // Low-flange front pictured. The rear is inferred.
       { bike: 'Team Miyata-SL', from: 1984, to: 1984, id: null },
       { bike: 'Genius Strada', from: 1994, to: 1994, id: null }, // Shamal wheelset includes its own 16-spoke hubs.
       { to: 1987, id: 3260 }, // 1035 high flange, including 1986 Cinelli.
@@ -2507,7 +2528,11 @@ const COMPONENT_OVERRIDES = {
     'weinmann 506': 7764,
     'clb gl 47 60': [{ bike: 'Cosmic', from: 1989, to: 1989, id: 612 }], // Peugeot names the GL family; badge and release variant unknown.
     'clb 47 60 white': [{ bike: 'Mont Blanc', from: 1989, to: 1989, id: 612 }], // Dutch catalogue and white 47–60 specimen support an inferred GL-family fitment.
-    'clb weinmann 506': 7764,
+    'clb weinmann 506': [
+      { bike: 'Touring 05 S', from: 1981, to: 1981, id: null },
+      { bike: 'Touring 55 S', from: 1981, to: 1981, id: null },
+      { id: 7764 },
+    ], // Kalkhoff prints both makers and leaves the allocation open.
     // 608 CLB Competition is the 1950-70 brake; the 1982-84 Peugeot PH 12 "CLB Competition (aerodynamic)" is the
     // 1980s aero brake, which has no row (drift check 2026-10-28: exact / substring matches linked the wrong era).
     'clb competition': [{ to: 1979, id: 608 }],
@@ -2549,6 +2574,7 @@ const COMPONENT_OVERRIDES = {
     'dura ace ex': 997, // Shimano BR-7200, Dura-Ace EX
     'shimano 600 ax': 965, // Shimano BR-6300, 600 AX
     'weinmann 405': 1117, // Weinmann AG 405
+    'weinmann 405 (specification table) rear centre pull (photo caption)': null, // Kalkhoff Amateur 56 S, conflicting sources in the same brochure.
     // 1983 Bianchi.
     'campagnolo nuovo record': [{ bike: 'Treviso N.R.', from: 1985, to: 1985, id: null }, { from: 1978, id: 572 }], // 2040/2040-1 Record post-CPSC family
     'campagnolo gran sport brakes': 554, // Campagnolo Gran Sport (second gen)
@@ -2629,6 +2655,7 @@ const COMPONENT_OVERRIDES = {
     'suntour xc 9010': [{ bike: 'Tangent', from: 1989, to: 1989, id: null }],
   },
   Headsets: {
+    'shimano 600 ax': [{ bike: 'Professional 10 S', from: 1981, to: 1981, id: 3089 }, { id: undefined }], // HP-6200 with AX fairing, Shimano SI L-79.
     // Falcon parts catalogue pp. 7 and 12 identify the road headset.
     'campagnolo head fittings': [{ bike: 'San Remo Model 76', from: 1970, to: 1970, id: 2963 }, { id: undefined }],
     // Printed as TH-305 sealed in the 1989 Bianchi US specifications, pp. 24–25.
@@ -2790,7 +2817,8 @@ const COMPONENT_OVERRIDES = {
     // 1981 Kalkhoff. Bare substring hits the titanium 1st-gen row; the
     // period part is the second-gen 4031.
     'campagnolo super record': 43, // Campagnolo 4031, Super Record (Second Gen)
-    'dura ace ex 42 53': 136, // Shimano BB-7200, Dura-Ace EX
+    'dura ace ex 42 53': 136, // Legacy combined wording. The 1981 Kalkhoff Dyna-Drive fitment below uses BB-7500.
+    'dura ace ex': [{ bike: 'Professional 11 S', from: 1981, to: 1981, id: 134 }, { id: undefined }],
     // 2026-11-02 bottom bracket pass. 1981 Kalkhoff Professional 10 S: no BB-6300 exists; FC-6300 (1787) ran on BB-6200 parts.
     'shimano 600 ax': [{ from: 1981, to: 1984, id: 126 }], // Shimano GB-210 / BB-6200, 600EX
   },
@@ -3304,11 +3332,12 @@ const COMPONENT_OVERRIDES = {
     // 1975 Motobecane.
     'campagnolo record 42 53': 1496,
     'stronglight 49 d cotterless 42 52': 1895,
-    // 1981 Kalkhoff. Sakae is named without a model; the DB brand row is the
-    // best available (kept deliberately, like Iris).
+    // 1981 Kalkhoff. The three Professionals have printed 42/53T doubles.
     'campagnolo super record': 1509, // Campagnolo 1049/A, Strada Super Record (bare 1513 row merged 2026-09-28)
+    'campagnolo super record 42 53': [{ bike: 'Professional 13 S', from: 1981, to: 1981, id: 1509 }, { id: undefined }],
     'dura ace ex 42 53': 1828, // Shimano FC-7200, Dura-Ace EX
     'shimano 600 ax': 1787, // Shimano FC-6300, 600 AX
+    'shimano 600 ax 42 53': [{ bike: 'Professional 10 S', from: 1981, to: 1981, id: 1787 }, { id: undefined }],
     'sakae 42 52': null, // bare-brand row 1732 deleted 2026-10-02 (SR No. 18 pass); no model named
     'sakae 40 52': null,
     // 1983 Bianchi. The DB has a Bianchi-labelled Competizione crank.
@@ -3501,7 +3530,12 @@ const COMPONENT_OVERRIDES = {
     'regal': [{ from: 1970, to: 2000, id: 5561 }], // Selle San Marco Regal
     'turbo': [{ from: 1980, to: 1990, id: 5508 }], // 1984 Peugeot PRO 10 / PY 10: bare "Turbo" is the Selle Italia Turbo
     'sella italia turbo': [{ from: 1980, to: 1990, id: 5508 }], // 1985 Peugeot PY 10 FC (p. 3 caption)
-    'selle royal': null, // 1981 Kalkhoff: brand only (brand row 5521 deleted 2026-10-23)
+    'selle royal': [
+      { bike: 'Amateur 05 S', from: 1981, to: 1981, id: 5553 }, // Pictured Corsaire conflicts with the table's brand.
+      { bike: 'Touring 05 S', from: 1981, to: 1981, id: 5529 },
+      { bike: 'Touring 55 S', from: 1981, to: 1981, id: 5529 },
+      { id: null },
+    ], // Kalkhoff's Touring photos show Sprint, with the v2 identification provisional.
     'ideale 2002 or treated leather': null, // 1976 PY 10: either / or, as the 1973 PX 10 either/or saddle (left unlinked)
     'brooks professional or ideale 90': null, // 1973 PX 10: two alternatives, not a Brooks Professional identification (spec 7624).
     // 1987 Raleigh Randonneur 18: "Brooks Professional, honey finish, pre-softened" -> 5295 Brooks Professional pre-softened (velobase dates the row 2000, treated as a misdate; the catalogue itself shows the saddle in 1987).
@@ -4018,6 +4052,7 @@ const COMPONENT_OVERRIDES = {
     'itm 200 laser etched': [{ from: 1989, to: 1989, id: 9202 }], // ITM Mod. 200
   },
   Shifters: {
+    'campagnolo 1013 5 1013 6 record braze on': [{ bike: 'Professional 13 S', from: 1981, to: 1981, id: 5989 }, { id: undefined }],
     'campagnolo triomphe 0118042 0118043': [
       { bike: 'Triomphe 12', from: 1986, to: 1986, id: 6002 },
       { id: undefined },
@@ -4321,6 +4356,9 @@ const COMPONENT_OVERRIDES = {
     'shimano 105 sti': 6357, // Shimano ST-1055, 105SC (Dual Control)
   },
   'Brake Levers': {
+    'campagnolo 4062 super record': [{ bike: 'Professional 13 S', from: 1981, to: 1981, id: 231 }, { id: undefined }],
+    'shimano bl 7200 dura ace ex': [{ bike: 'Professional 11 S', from: 1981, to: 1981, id: 439 }, { id: undefined }],
+    'shimano bl 6300 600 ax': [{ bike: 'Professional 10 S', from: 1981, to: 1981, id: 415 }, { id: undefined }],
     'campagnolo triomphe 0118066': [
       { bike: 'Triomphe 12', from: 1986, to: 1986, id: 233 },
       { id: undefined },
@@ -4506,6 +4544,11 @@ const COMPONENT_OVERRIDES = {
     'suntour blaze aero': [{ from: 1989, to: 1989, id: 453 }], // BL-BE34
   },
   Pedals: {
+    suntour: [
+      { bike: 'Amateur 06 S', from: 1981, to: 1981, id: 4014 },
+      { bike: 'Amateur 56 S', from: 1981, to: 1981, id: 4014 },
+      { id: undefined },
+    ], // Provisional Road VX PL-1500 quill pedals.
     'sr sp513c': [
       { bike: 'Everest', from: 1986, to: 1986, id: 12909 },
       { id: undefined },
@@ -5155,6 +5198,7 @@ const COMPONENT_OVERRIDES = {
   // Brand-level rows the single-word-title rule now refuses by substring,
   // but where the DB's brand entry genuinely is the product being described.
   Chains: {
+    'shimano 600 ax': [{ bike: 'Professional 10 S', from: 1981, to: 1981, id: 7451 }, { id: undefined }], // Gold outer plates match CN-6110.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
     'shimano uniglide 50': [{ bike: 'Alfana', from: 1991, to: 1991, id: 7614 }, { bike: 'Eros', from: 1991, to: 1991, id: 7614 }, { bike: 'Forza', from: 1991, to: 1991, id: 7614 }, { bike: 'Premio', from: 1991, to: 1991, id: 7614 }],
     'suntour accushift plus 10': [{ bike: 'Axis', from: 1991, to: 1991, id: 1419 }],
@@ -5321,6 +5365,8 @@ const COMPONENT_OVERRIDES = {
     'suntour gpx silver': [{ from: 1989, to: 1989, id: 7783 }], // CH-GP00
   },
   Cassettes: {
+    'shimano 600 ax cassette six speed 14 21t': [{ bike: 'Professional 10 S', from: 1981, to: 1981, id: 1197 }, { id: undefined }], // 600 AX family. Only the endpoints and sprocket count are printed.
+    'dura ace ex cassette six speed 14 21t': null, // Existing Dura-Ace EX specimen is 13–23T.
     'shimano 11 28 7 speed': [{ bike: 'Velociraptor', from: 1994, to: 1994, id: 8714 }, { id: undefined }], // SI-R110B specifies CS-HG50-C for Alivio.
     'campagnolo 13 23 8 speed': [
       { bike: 'Genius Strada', from: 1994, to: 1994, id: 1186 }, // CS-18RE, Record / Chorus / Athena Exa-Drive.
@@ -5883,6 +5929,17 @@ const COMPONENT_OVERRIDES = {
     'five spoke carbon fibre wheels': colnago1991Links(C35_COLLECTIONS, 12897),
   },
   Rims: {
+    'rigida saphir': [
+      { bike: 'Professional 13 S', from: 1981, to: 1981, id: 4939 },
+      { bike: 'Professional 11 S', from: 1981, to: 1981, id: 4939 },
+      { id: undefined },
+    ], // AVA Saphir as marketed by Rigida.
+    'rigida jade': [
+      { bike: 'Professional 10 S', from: 1981, to: 1981, id: 12914 },
+      { bike: 'Amateur 06 S', from: 1981, to: 1981, id: 12914 },
+      { bike: 'Amateur 56 S', from: 1981, to: 1981, id: 12914 },
+      { id: undefined },
+    ], // Tubular rim named on Kalkhoff p. 3 and marked on AVA specimens.
     // c.1991 MBK Course: explicit table identities; no date expansion.
     "700 mavic 190 bf anodised eyelets": [{ bike: "C387 Mirage Pro", from: 1991, to: 1991, id: 5049 }],
     "700 mavic open 4cd anodised eyelets": [{ bike: "C477 Super Record", from: 1991, to: 1991, id: 5097 }],

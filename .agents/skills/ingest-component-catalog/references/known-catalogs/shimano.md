@@ -738,9 +738,11 @@ Before-images for restoration. Record 997 was `Shimano BA-200 / BR-7200, Dura-Ac
   tensioners; 3102 HP-7500 (NJS) kept separate; BB-SL31 128 is titled
   "Adamas AX" but is the Selecta-T BB here (untouched); QA-500 Link Lock
   vs CN-6130 left separate.
-- Bike follow-up (not done): COMPONENT_OVERRIDES unlinks "Shimano 600"
-  rear / front derailleurs from 1979; 4462 DC-200 / RD-6100 and 7435
-  EC-600 / FD-6100 now run to 1982, so the 1981 Kalkhoff specs could link.
+- The 1981 Kalkhoff Amateur 05 S and Touring 05/55 S now link
+  provisionally to RD-6100 **4462** and FD-6100 **7435** under bike-scoped
+  overrides. The 1981 catalogue review also confirmed BB-7500 for the
+  Professional 11 S Dyna-Drive crank and documented the 600 AX HP-6200
+  headset application. [Applied Kalkhoff review](../../../ingest-bike-specs/references/known-catalogs/kalkhoff.md#1981-catalogue-wide-component-link-review--applied).
 
 ## Shimano "Aero Dynamics" AX brochure — printed 01.1981 (disraeligears.co.uk, 40 images)
 
