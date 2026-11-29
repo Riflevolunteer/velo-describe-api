@@ -5782,6 +5782,18 @@ const COMPONENT_OVERRIDES = {
     // c. 1994 Cinelli: named table components; null blocks ambiguous or wrong-era matches.
     'campagnolo shamal': [{ from: 1994, to: 1994, id: null }],
     'mavic ceramic': [{ from: 1994, to: 1994, id: null }],
+    // The 1986–88 Colnago Krono's 26/28-inch tubular option matches Ambrosio Aerodynamic.
+    'ambrosio aero aerodynamic black anodized 26" front 28" rear': [
+      { bike: 'Master Krono S.R.', from: 1986, to: 1987, id: 9481 },
+      { bike: 'Master Krono C-Record 180', from: 1986, to: 1987, id: 9481 },
+      { id: undefined },
+    ],
+    'ambrosio aero black anodized 26" front 28" rear': [
+      { bike: 'Super Krono 26"-28" Santé', from: 1988, to: 1988, id: 9481 },
+      { bike: 'Super Krono 26"-28" Chorus', from: 1988, to: 1988, id: 9481 },
+      { bike: 'Master Krono 26"-28" C-Record', from: 1988, to: 1988, id: 9481 },
+      { id: undefined },
+    ],
     // The Krono spoked option specifies tubulars in 26 and 28 inches.
     'ambrosio aero (spoked wheel option)': colnago1991Links([
       'Master Krono 26"-28" Dura-Ace 8V STI', 'Master Krono 26"-28" C-Record 8V',

@@ -155,10 +155,12 @@ full catalogue, loaded 2026-10-24 (below). New bike brand created on load
   (Everest chains were made by Fossati & C.; no Fossati brand in the DB);
   Everest Special Cromo chain -> 1364 Serie Special (silver), its freewheel
   stays unlinked (only Special Oro rows); Everest Nova Cromo freewheel ->
-  2060 Everest Nova; Ambrosio Metamorphosis SC -> 4899, Aero -> 4892, Elite
-  Aero -> 4890 19 Extra Elite Aero dynamic; Universal AER -> 1065; 3ttt mod.
+  2060 Everest Nova; Ambrosio Metamorphosis SC -> 4899, original Aero -> 4892,
+  Elite Aero -> 4890 19 Extra Elite Aero dynamic; Universal AER -> 1065; 3ttt mod.
   84 stem -> 8296 AR84N black (catalogue says "nero"). The Raid, Gentleman
   Sport and Lady Sport reviews below record the later Elite Aero link corrections.
+  The [Krono rim review](#198688-colnago-krono-rim-review--2026-11-29) records
+  the Aerodynamic tubular link for the two Master Krono builds.
 - Handlebars: the catalogue says "manubrio ed attacco 3TTT mod. 84 nero,
   pantografato" ("3TTT 84 stem and handlebar, engraved" in the English
   column) for bars and stem alike, but Mod. 84 is 3ttt's AR84 *stem*
@@ -753,7 +755,7 @@ frameset page supplies its fork and derailleur mount.
 | C35 tyres **19774 / 19791 / 19808** | Link **12898**, Gommitalia Colnago Servizio Corse tubular. All four C35 builds carry the same OEM wording as the previously linked **19758**. Ordinary and narrow Gommitalia entries give less detail. [Powerhouse C35 tyre markings](https://imagedelivery.net/znDGKaxxskgDbNUpqPVRFg/ph-collection-media/images/1930580.jpg/w=1600,q=80,metadata=keep). |
 | C35 Gold brakes **19752 / 19784** | Create **Campagnolo Cobalto Gold, Colnago C35** with 1989–91 fitment evidence and provisionally link Collection **19752**. The covers show gold side-pull arms, exposed hardware and side cable routing. The museum front view shows the same caliper form with a blue centre bolt. This adds cover evidence to the earlier hold. Clear **579** on Competition **19784**. The group-only text gives no Delta identification and the photograph shows the silver build. Competition Gold brakes and pedals remain unverified. The Collection SGR-1 **3694** stands. [Powerhouse front view](https://imagedelivery.net/znDGKaxxskgDbNUpqPVRFg/ph-collection-media/images/1930580.jpg/w=1600,q=80,metadata=keep). |
 | C35 Competition Dura-Ace controls **19796 / 19802** | Provisionally replace **6166 / 436** with **6365 ST-7400** on both specs. The silver bike has the bulky hood and side-exit shift housing running to a down-tube stop. Its group text says Dura-Ace 8V and omits STI. The Collection Shimano variant has no corresponding photo and its separate controls remain period defaults. [Shimano 1991 dealer manual](https://www.disraeligears.co.uk/site/shimano_bicycle_system_component_-_91.html). |
-| Master and Carbitubo Krono spoked rims **19822 / 19838 / 19853 / 19868** | Provisionally link **9481 Ambrosio Aerodynamic**. Both pages name 26-inch front and 28-inch rear Ambrosio Aero rims with tubular tyres. 9481 is the documented Aerodynamic tubular in both sizes. The marked specimen underlying **4892 Ambrosio Aero** is a clincher. The **9482 Aero Elite** listing covers 28 inches only. Keep the alternative carbon discs in Extras. The Carbitubo photo shows an Ambrosio–Colnago marked rear disc and gives no exact model code. Seven earlier Colnago Krono specs linked to 4892 use similar wording. [Ambrosio importer catalogue, p. 15](https://ebykr.com/library/ten-speed-drive-imports-catalog-1983/) · [Specimen underlying 4892](https://velobase.com/Pages/ViewComponent.aspx?AbsPos=15&Enum=107&ID=CF43E8DF-5E3B-4230-A470-4E6219C548E7). |
+| Master and Carbitubo Krono spoked rims **19822 / 19838 / 19853 / 19868** | Provisionally link **9481 Ambrosio Aerodynamic**. Both pages name 26-inch front and 28-inch rear Ambrosio Aero rims with tubular tyres. 9481 is the documented Aerodynamic tubular in both sizes. The marked specimen underlying **4892 Ambrosio Aero** is a clincher. The **9482 Aero Elite** listing covers 28 inches only. Keep the alternative carbon discs in Extras. The Carbitubo photo shows an Ambrosio–Colnago marked rear disc and gives no exact model code. See the [1986–88 Krono rim review](#198688-colnago-krono-rim-review--2026-11-29) for the earlier fitments. [Ambrosio importer catalogue, p. 15](https://ebykr.com/library/ten-speed-drive-imports-catalog-1983/) · [Specimen underlying 4892](https://velobase.com/Pages/ViewComponent.aspx?AbsPos=15&Enum=107&ID=CF43E8DF-5E3B-4230-A470-4E6219C548E7). |
 | C-Record and Chorus 8V Syncro **19828 / 19843 / 19874 / 19980 / 19919 / 19965** | Create a catalogue-level **Campagnolo Syncro 8-speed road down-tube shifters** record for 1990–91 and link six specs at family level. Both tables specify eight-speed braze-on Syncro as standard, with clip-on optional. Exact insert and assembly codes are unresolved. Earlier **5971 / 7027** describe six/seven-speed configurations and **5998** is the later index-only control. Keep C35 Gold **19747 / 19779** open because Colnago omits a Campagnolo speed count. [Campagnolo June 1990](https://ebykr.com/library/campagnolo-catalog-1990/) · [Campagnolo January 1991, pp. 4 and 6](https://ebykr.com/library/campagnolo-catalog-1991/). |
 | Shimano road clipless pedals | Provisionally link **3971 PD-7401** to Dura-Ace **19770 / 19803 / 19819 / 19865 / 19897 / 19957** and **3959 PD-6401** to Ultegra **19912 / 19942**. Shimano gives these Look-compatible clipless options for the named groups. Colnago specifies quick-release pedals for these Shimano builds and gives no model code. Carbitubo Decor C-Record **19881** is a separate transcription correction. [Shimano 1991 comparison table](https://vintagecannondale.com/cannondale/shimano/Shimano91e.pdf). |
 | Conic SLX saddles **19948 / 19963 / 19978 / 19993** | Link **5563 Selle San Marco Rolls**. Colnago explicitly prints Rolls and the white illustrated saddle shows the characteristic gold trim. Current 5563 dates are 1980–94. This approval supersedes the earlier hold. Krono's Concor-or-Rolls alternatives remain open. [1991 San Marco catalogue](https://www.scribd.com/document/596880019/Selle-San-Marco-Katalog-1991). |
@@ -819,3 +821,71 @@ and all five new components. Replaying the guarded SQL affected zero rows.
 The 118-file comparison matched the 1991 catalogue and reproduced the same
 15 pre-existing findings from other catalogues. The integrity report found
 zero errors and all 14 test files passed.
+
+### 1986–88 Colnago Krono rim review — 2026-11-29
+
+The live baseline has seven Krono rim links to **4892 Ambrosio Aero**.
+The original generator agrees with all 805 live specs across sources
+**142**, **285** and **264**. The 1986 Master Krono page specifies black
+Ambrosio Aero rims, 26-inch front and 28-inch rear, with narrow Gommitalia
+tubulars. The 1987 Master Krono spread repeats that specification and
+shows the spoked and carbon disc configurations on separate pages. The
+1988 Super Krono and Master Krono pages both offer the disc alternative.
+The Master photo shows the discs in Colnago's Italia livery. [1986 catalogue,
+p. 9](https://ebykr.com/library/colnago-1986-catalogo-generale/#page-9) ·
+[1987 catalogue, scans 15–16](https://labibleduvelocataloguescolnago1.blogspot.com/p/colnago-1987.html) ·
+[1988 catalogue, pp. 18–20](https://ebykr.com/library/colnago-1988-catalog-concept-ferrari/#page-18).
+
+**9481 Ambrosio Aerodynamic** is the strongest family match. The February
+1988 Italian parts guide lists Aerodynamic Servizio Corse at 19 mm in 24,
+26 and 28 inches. Its Aero Elite listing **9482** is 28-inch only. The 1985
+guide lists Aerodynamic in 28 inches and Aero Elite in 27 and 28. The 1983
+importer uses the Aerodynamic name and separates it from the Elite
+Aero Durex clincher. The photos do not confirm the exact Aero Dynamic decal
+or drilling on either Krono wheel. The 1988 guide's distinct 32 mm 26-inch
+**Aero (Mountain bike)** entry also supports treating the 1986 Master
+Mountain Bike's plain Aero wording (**5642**) separately. [1988 guide, scan
+07](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1988_february_-_i_componenti_da_corsa_scan_07_main_image.jpg) ·
+[1988 guide, scan 08](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1988_february_-_i_componenti_da_corsa_scan_08_main_image.jpg) ·
+[1985 guide, scan 05](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1985_november_-_i_componenti_da_corsa_scan_05_main_image.jpg) ·
+[1983 importer, p. 15](https://ebykr.com/library/ten-speed-drive-imports-catalog-1983/).
+
+| Catalogue | Bikes | Approved correction |
+| --- | --- | --- |
+| 1986, source 142 | Master Krono S.R. **302** and C-Record 180 **303** | Move **5541 / 5557** from 4892 to 9481. |
+| 1987, source 285 | Master Krono S.R. **771** and C-Record 180 **772** | Move **13141 / 13158** from 4892 to 9481. The disc alternatives are already recorded in Extras **13145 / 13162**. |
+| 1988, source 264 | Super Krono Santé **729** and Chorus **730**, Master Krono C-Record **731** | Move **12600 / 12616 / 12634** from 4892 to 9481. In the CSV and DB remove the suffix `, or carbon fibre disc wheels` from the Rims values. Add the disc alternative as source text in Extras on each Super Krono and append the original Master Krono track note to the disc alternative in Extras **12638**. |
+
+Use `Carbon fibre disc wheels as an alternative to the spoked wheels` in
+1988 Extras, matching the 1987 transcription. The Master keeps `Also as a
+track version with Campagnolo C-Record` in the same field after the disc
+alternative. Colnago identifies the livery and construction and supplies no
+wheel model. In 1988 the guide offers carbon Roulette Record and Lenticolare
+Record as separate models, and the older guide lists Ener D.M. The available
+catalogue evidence leaves Ambrosio by Logos **6951**, Record **6952** and
+Ener D.M. **9186** unresolved for these builds. [Colnago's Master Crono
+history](https://a.storyblok.com/f/263970/x/36045c6712/colnago-master-krono.pdf) ·
+[1988 disc-wheel guide, scan 36](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1988_february_-_i_componenti_da_corsa_scan_36_main_image.jpg).
+
+#### Applied and validated — 2026-11-29
+
+Repointed the seven rim specs to **9481** and kept their spec IDs, sources
+and Rims labels. Added Extras **26834** on bike **729** and **26835** on
+bike **730**, and updated existing Extras **12638** on bike **731**. The
+disc alternatives remain unlinked. The 1988 CSV carries the split locally
+and is gitignored. The generator overrides match the specified model,
+year and rim wording. Master Mountain Bike spec **5642** retains **4892**.
+
+Readback verified all three catalogues, and replay affected zero rows.
+The generator matched all 807 specs from the three catalogues. The full
+comparison matched the before-and-after findings on other catalogues across
+118 loaded catalogue files and 24,830 specs. The integrity report found zero
+errors, and all 14 test files passed.
+
+To restore the previous state, repoint the seven specs to **4892**, restore
+the combined 1988 rim values and the track-only Extras **12638**, and remove
+Extras **26834 / 26835**. Original `updated_at` in UTC was `2026-10-08 19:15:17`
+for **5541 / 5557**, `2026-10-27 19:29:13` for **13141 / 13158**,
+`2026-10-24 15:10:47` for **12600** and `2026-10-24 15:10:48` for
+**12616 / 12634 / 12638**. Restore the unsplit CSV values and revert the
+generator overrides to complete the rollback.
