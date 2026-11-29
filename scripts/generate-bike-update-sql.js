@@ -3733,6 +3733,8 @@ const COMPONENT_OVERRIDES = {
     'course steel bend': 2901, // 1980 Peugeot PH 10: Franco Belge 354, as the 1979 'steel course'
   },
   Stems: {
+    // 1989 De Rosa p. 5 shows the 2002 marking on the signed stem.
+    '3ttt pantographed': [{ bike: '35° Anniversario', from: 1989, to: 1989, id: 8309 }, { id: undefined }],
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
     'nitto dynamic ii 90 degree': [{ bike: 'Virata', from: 1991, to: 1991, id: 6614 }],
     // c.1991 MBK Course: explicit table identities; no date expansion.
@@ -4743,7 +4745,10 @@ const COMPONENT_OVERRIDES = {
     'campagnolo nuovo record': 3708, // Campagnolo 1037, Record Strada
     'campagnolo gran sport': [{ from: 1978, id: 3688 }], // Campagnolo 3700, (Nuovo) Gran Sport
     // 1987 Bianchi. Bare "C Record" substring-hits the Pista pedal.
-    'campagnolo c record': 3693, // Campagnolo 305/501, C-Record
+    'campagnolo c record': [
+      { bike: '35° Anniversario', from: 1989, to: 1989, id: 7023 }, // A620-LM is basic equipment in Campagnolo's c. 1988 dealer book.
+      { id: 3693 }, // Campagnolo 305/501, C-Record.
+    ],
     'campagnolo victory': 3720, // Campagnolo 405/000, Victory
     'ofmega master': [{ bike: 'Pista', id: 3880 }, { id: 3879 }], // 1990 Bianchi Pista: Ofmega Master Pista / else Master Strada (Road)
     'shimano 105': [{ bike: 'Delta', from: 1989, to: 1989, id: 3954 }, { to: 1989, id: 3953 }, { from: 1990, id: 3955 }], // PD-1050 / PD-1055 105SC // 1989 Raleigh Delta: PD-1051
@@ -4986,6 +4991,7 @@ const COMPONENT_OVERRIDES = {
     // 1987 Bianchi (two lengths in the DB; the common 130mm).
     'campagnolo c record': [
       { bike: 'C Record', from: 1984, to: 1984, id: 5738 }, // De Rosa p. 4 styled profile, Campagnolo No. 18 bis standard 316/101.
+      { bike: '35° Anniversario', from: 1989, to: 1989, id: 5738 }, // A0R2 is the basic styled post in Campagnolo's c. 1988 dealer book.
       { bike: 'Montello Record Noir', from: 1990, to: 1990, id: null },
       { bike: 'Montello Record', from: 1990, to: 1990, id: null },
       { to: 1991, id: 5737 }, // C-Record aero, 130 mm.
@@ -5570,6 +5576,8 @@ const COMPONENT_OVERRIDES = {
     'regina rlsy90 silver 13 21t 7 speed': [{ from: 1989, to: 1989, id: 2205 }], // Synchro 90-S (as the 13-23T)
   },
   Tyres: {
+    // 1989 De Rosa p. 5 shows the Vittoria Corsa CX Squadre Prof lettering.
+    'vittoria': [{ bike: '35° Anniversario', from: 1989, to: 1989, id: 6881 }, { id: undefined }],
     'vittoria sport': [{ bike: 'Catena Lusso', from: 1985, to: 1985, id: null }, { bike: 'Triathalon Victory', from: 1985, to: 1985, id: null }],
     'clement crit seta': [{ from: 1985, to: 1985, id: 6748 }],
     'hutchinson hp 22 "u"': [{ from: 1988, to: 1988, id: 10972 }], // MBK 1988 (FR) catalogue, spec table photo 9; see known-catalogs/motobecane.md. HP22 profil U, 700C (portraits).

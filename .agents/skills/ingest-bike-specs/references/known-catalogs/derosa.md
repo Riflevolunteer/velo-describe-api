@@ -161,6 +161,69 @@ in the table only where the applied IDs still match, then remove the five
   since the Retro-Friction 2nd gen row starts 1987.
 
 
+### 1989 catalogue component link review — 2026-11-29
+
+The [GITA catalogue](https://ebykr.com/library/de-rosa-1989-catalog-frames-and-bicycles-35-anniversario/)
+prints 1989 on the cover. Source 147 has one bike, 35° Anniversario
+(335), with 19 specs. It had 10 links before this review. The CSV also
+preserves 15 specs across Professional SLX and Pista. The generator skips
+both under the later scope decision. The old three-bike heading records
+the initial import.
+The scoped generator comparison agreed with all 19 live rows.
+
+| Anniversario spec | Previous component | Applied component | Evidence |
+| --- | --- | --- | --- |
+| Tyres 6033 | NULL | 6881, Vittoria Corsa CX Squadre Prof | The [De Rosa p. 5 front close-up](https://ebykr.com/wp-content/uploads/2019/11/ebykr-1989-de-rosa-catalog-page-5.png) shows the Corsa CX model lettering and the separate yellow Squadre Prof mark. The caption on p. 4 only says Vittoria. |
+| Stem 6031 | NULL | 8309, 3ttt A2002 Attacco 2002 | P. 5 shows the 2002 face marking and Ugo De Rosa signature. The underlying 2002 model is listed in the [May 1989 3ttt distributor sheets](../../../ingest-component-catalog/references/known-catalogs/3ttt.md#3ttt-catalogue-sheets-rj-chicken--sons-uk-1989--retrobikecouk-archive-1407-data_source-id-136). Preserve the pantograph wording. |
+| Seatpost 6029 | 5737, A0R2-S 130 mm | 5738, A0R2 180 mm, as basic group equipment | The [November 1987 US Record brochure](https://ebykr.com/library/campagnolo-record-brochure-1987/) and [c. 1988 Dealer Parts Catalogue, scan 69](https://ebykr.com/library/campagnolo-dealer-parts-catalog-1988/) both list the 180 mm styled post as standard and the short post as an alternative. [De Rosa p. 4](https://ebykr.com/wp-content/uploads/2019/11/ebykr-1989-de-rosa-catalog-page-4.png) shows the styled profile, with total length concealed. |
+| Pedals 6026 | 3693, 305/501 / A600 family | 7023, A620-L / A620-LM Triple Bearing, as basic group equipment | The 1987 Record brochure lists A600-L as basic. The later dealer book lists A620-LM as basic and A600-AM as a substitute. Its scan 80 illustrates A625-LM and A626-LM. The De Rosa p. 4 photo shows a pedal cage but does not resolve the bearing configuration. |
+
+The remaining eight live links have period support from the Campagnolo
+basic group table. The [De Rosa p. 4 list and photos](https://ebykr.com/wp-content/uploads/2019/11/ebykr-1989-de-rosa-catalog-page-4.png)
+show the braze-on mount for A021 (6020 → 2283), C-Record rear and crank
+(6021 → 4098 A010, 6022 → 1482 A040), and low-flange QR hubs
+(6028 → 3241 A300). Keep the A0D0 headset (6027 → 2954), the named
+Delta caliper family (6023 → 560) and Power Grade brake lever family
+(6024 → 214). The p. 5 lever quick-release and cable routing support
+the family. A271 Doppler (6025 → 5970) is the default in the dealer
+table. The photo corroborates the braze-on location, with mechanism
+and alternative Syncro or friction fitments open. The group heading
+6019 preserves the named group and caliper-cover engraving. Frame
+material, castings, fork and extras 6016–6018/6034 describe the frame.
+
+Keep handlebars 6030 at maker level. The p. 5 sleeve shows the 3ttt
+mark and additional lettering, but model/bend cannot be read reliably.
+The period 3ttt range offers several road bends and constructions.
+Keep rims 6032 at maker level. The named Vittoria tubular establishes
+tubular fitment for the photographed front rim. Both catalogue images
+show a dark rim finish and no readable Campagnolo model decal. The
+[November 1988 US Campagnolo rims brochure](https://ebykr.com/library/campagnolo-rim-brochure-1988/)
+lists multiple compatible tubulars, including Sigma Strada Hardox
+(4970) and Omega Hardox (4957/4958). The Delta brake designation
+does not establish Delta rims. The photos do not establish a saddle
+model or freewheel identity suitable for a new spec.
+
+**Professional SLX and Pista CSV:** [pp. 6–7](https://ebykr.com/wp-content/uploads/2019/11/ebykr-1989-de-rosa-catalog-page-7.png)
+show Athena, Chorus and Croce d’Aune build examples. P. 7 offers any
+Campagnolo or Shimano group on the complete Professional SLX, with
+Nisi rims, 3T bars and stem and Vittoria tyres. These fields give
+makers/options. The photos do not provide a reliable crosswalk to a
+single catalogue-wide fitment. Review the model as a named build if
+ingestion scope changes. P. 8 supplies the Pista frameset's Columbus SL,
+castings, Campagnolo track ends, size, finishes and colours only. Its
+frameset photograph does not establish a complete track group.
+De Rosa offered the exact Anniversary build separately.
+
+**Applied and validated.** The guarded update changed the four approved
+Anniversario specs. Replay affected zero rows. Readback verified 12 of
+19 specs linked with no date conflicts, unchanged catalogue text and
+provenance, and agreement between all 19 specs and the generator. The
+comparison across 118 loaded catalogues found only the approved mapping
+changes. The database integrity report returned zero errors, and all 14
+test suites passed. To reverse, restore the previous component IDs only
+where the applied IDs still match, then remove the four 1989 Anniversario
+generator overrides.
+
 ## c. 1991 advertisements — `1991_derosa_spec.csv` (loaded 2026-11-12)
 
 - Source: https://labibleduvelocataloguesderosa.blogspot.com/p/de-rosa-1991.html,
