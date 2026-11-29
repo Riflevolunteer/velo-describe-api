@@ -37,6 +37,7 @@ const LABEL_TO_CATEGORY = {
   'rear derailleurs': ['Rear Derailleurs'],
   rim: ['Rims'],
   rims: ['Rims'],
+  wheelset: ['Wheel(sets)'],
   'wheel rims & spokes': ['Rims'],
   stem: ['Stems'],
   stems: ['Stems'],
@@ -47,6 +48,7 @@ const LABEL_TO_CATEGORY = {
   // Integrated levers (STI, Ergopower) live in their own DB category.
   shifter: ['Shifters', 'Shifting Brake Levers'],
   shifters: ['Shifters', 'Shifting Brake Levers'],
+  'shifting brake levers': ['Shifting Brake Levers'],
   cassette: ['Cassettes'],
   cassettes: ['Cassettes'],
   'bottom bracket': ['Bottom Brackets'],

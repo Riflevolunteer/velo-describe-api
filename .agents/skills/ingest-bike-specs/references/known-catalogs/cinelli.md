@@ -198,3 +198,48 @@ The table also confirms `3T PROCROM AHEAD` and `FIR MT 222` on stem spec 20154 a
   and 2287 FD-02FCH adjustable clamp both fit 1994.
 - Regenerated all 93 CSVs: only this link changed. Rerun affected 0 rows.
 
+## Genius Strada component link proposal — 2026-11-29
+
+Reviewed bike 1190 (source 378, c. 1994). Live readback found 18 specs and six component links. Cinelli prints the component names, but gives no codes for the individual Record parts. The model photo supports integrated levers and deep-section Shamal wheels. [Spec table, spread 12](https://saarf.london/wp-content/uploads/2012/08/12-cfa226db33.jpg), [model prose, spread 13](https://saarf.london/wp-content/uploads/2012/08/13-0af7bdded2.jpg), [model photo, spread 15](https://saarf.london/wp-content/uploads/2012/08/15-bd4f5a0ba1.jpg).
+
+| Spec | Proposed mapping | Evidence |
+| --- | --- | --- |
+| 20192 Shifters and 20194 Brake Levers | 6346 Campagnolo EC-22RE CG, Record Carbon | Period groupset inference. Campagnolo's 1994 parts book p. 22 names EC-22RE for Record, and the range catalogue describes the new carbon body. The earlier EC-12RE CG (6345) is still date-compatible in the DB. The two bike specs describe the same integrated control. |
+| 20196 Rear Derailleur | 4136 Campagnolo RD-21RE, Record | Period groupset inference. The 1994 parts book p. 14 codes the Record rear RD-21RE, a stronger candidate than RD-11RE (4135, introduced in the 1993 range). No code is readable on the bike. |
+| 20204 Tyres | 6880 Vittoria Corsa CX Servizio Corse | Cinelli specifies Vittoria CX tubular. The period listings index the standard Corsa CX to 6880, and list the silk Seta separately. The Cinelli table gives no size. [Vittoria reconciliation](../../../ingest-component-catalog/references/known-catalogs/vittoria.md). |
+| 20203 Rims | 6962 Campagnolo Shamal (tubular), with a Wheelset spec label | The photo shows deep-section wheels, the table pairs Shamal with tubular tyres, and Campagnolo offers 16-spoke tubular and clincher assemblies. 6962 is in Wheel(sets), and the Rims label maps only to Rims. Before this update the database had no Wheelset label. Cinelli also prints Record hubs (20202 → 3265), but Campagnolo lists the standard Record hubs with 32/36 holes. Preserve the printed hub wording and reconcile the existing link against the Shamal assembly before treating both as independently verified fitment. |
+| 20198 Cassette | 1186 Record Exa-Drive 8-speed, conditional on a family-level match | The 1994 parts book p. 52 lists CS-18RE in 13–23T (13/14/15/16/17/19/21/23). Cinelli gives maker, speed and ratio only. Campagnolo also lists a light-alloy option and a Veloce/Stratos 13–23T. The current 1186 description starts with a measured 13–21 example, so clarify the model family's listed ratios before linking. |
+
+[Campagnolo 1994 parts book](https://ebykr.com/library/campagnolo-spare-parts-catalog-1994/), [Campagnolo 1994 range catalogue](https://ebykr.com/library/campagnolo-catalog-1994/).
+
+- Pedals 20199 still need evidence distinguishing the Record PD-22REQR clipless (7068) from PD-02RE TBS quill (3696). The 1994 book lists both on pp. 49–50. Cinelli's photo shows the pedal edge-on and the table prints only the group.
+- Cinelli Eubios 26 (20190) and San Marco Rolls Tit. (20200) are named products with no matching component records. Propose separate records using Cinelli's table and prose as fitment evidence. Keep the Eubios designation as printed and the saddle's titanium variant distinct from the other Rolls models.
+- Cork Ribbon (20205), Columbus Genius frame material (20188) and Columbus Genius fork (20189) can stay as text under the current category mappings.
+- Existing crank link 20197 → 7036 is titled FC-01RE. The 1994 parts book p. 8 lists FC-11RE, for which no separate DB row was found. Compare the underlying assemblies and continuity before revising the record or the bike link.
+- Existing brake link 20193 → 7076 matches the period Cam-Plus dual-pivot design. The 1994 parts book p. 26 gives BR-04RE for that design, a code to reconcile with the existing component record.
+
+### Applied links — 2026-11-29
+
+On user approval, linked Shifters 20192 → 6346, Rear Derailleur 20196 → 4136, Cassette 20198 → 1186, Wheelset 20203 → 6962 and Tyres 20204 → 6880. The cassette link identifies the Exa-Drive family. Its original 13/23 wording remains the evidence for the ratio. That link pass left Brake Levers 20194 unlinked. The subsequent merge is documented below. The source CSV was retained as supplied.
+
+The guarded transaction added the Wheelset label at the Rims sort position and filled the five NULL links. Spec 20203 kept its ID, original raw label Rims, value and source. Readback confirmed 11 links across 18 specs. The replay affected zero rows. To reverse, clear the five component IDs with guards for the applied values and restore 20203 to Rims. Remove Wheelset only if nothing else uses it, and revert the corresponding generator mappings.
+
+The generator comparison agreed with the live Genius Strada across all its specs. Across 118 loaded catalogues, the only differences were the same 15 pre-existing Huret mappings. All 14 test suites passed.
+
+### Integrated Record controls — 2026-11-29
+
+The user requested one entry for the Record Ergopower shifters and brake levers. The combined label is Shifting Brake Levers, at the Shifters sort position, on the linked row 20192 → 6346. The two original cells remain in the source CSV. The separate brake calipers remain a distinct spec.
+
+The pre-merge rows below both belong to bike 1190 and source 378. To reverse the merge, restore the old label and timestamp on 20192, reinsert 20194 with its original ID, and revert the generator consolidation.
+
+| Spec ID | Label ID and raw label | Value | Component ID | Previous updated_at |
+| --- | --- | --- | --- | --- |
+| 20192 | 46 Shifters | Campagnolo Record Ergopower | 6346 | 2026-11-29 09:33:22 |
+| 20194 | 50 Brake Levers | Campagnolo Record | NULL | 2026-11-12 14:17:32 |
+
+The guarded transaction created the canonical label, relabelled 20192 and removed the redundant row 20194. Live readback returned the combined control and the separate brakes. The bike now has 17 specs with 11 component links. Replaying the transaction affected zero rows.
+
+The catalogue comparison found no Genius Strada differences after the merge and reproduced the same 15 unrelated mappings across 118 catalogues. All 14 test suites passed, including a regression test for the combined label and model scope.
+
+On user request, renamed label 54 from Shifters / Brake Levers to Shifting Brake Levers to match the component category. Live readback confirmed the same spec ID, component link, raw label, sort position and provenance. The rename replay affected zero rows. All 14 test suites passed and the catalogue comparison returned the previous baseline.
+

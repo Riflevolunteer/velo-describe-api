@@ -422,6 +422,8 @@ see the Raleigh catalogue notes for the decision and source.
 
 ## Pedals
 
+- Genius Strada (c. 1994) spec 20199 prints only Campagnolo Record. The period parts book offers both PD-22REQR clipless (7068) and PD-02RE TBS quill (3696). The model photo does not distinguish the two. [Cinelli fitment review](known-catalogs/cinelli.md#genius-strada-component-link-proposal--2026-11-29).
+
 - **Bianchi SR Lowfat and SR Lowfat Pro (reviewed 2026-11-28):** Leave 1991 US Axis 26506, Sika 26713 and Equinox 26485 and 1993 Grizzly 1650 unlinked. The SR catalogues identify several numbered Lowfat pedals. None of these four Bianchi values gives a model code. The separate 1991 Japanese Sika specification explicitly prints MTP-126 and links to 9755. [Sakae pedal evidence](../../ingest-component-catalog/references/known-catalogs/sakae-ringyo.md#1994-pedals--catalogue-reconciliation-2026-11-28).
 
 - 1979 Peugeot PX 10 C spec 2598 and PV 10 Super Competition spec 2616: leave unlinked. The catalogue gives Lyotard and, for the PX, dural racing use, but no model; the previous 460D links were cleared. See the [Peugeot review](known-catalogs/peugeot.md).
@@ -474,6 +476,8 @@ see the Raleigh catalogue notes for the decision and source.
 - Leave unlinked (several rows fit): 1983-84 Raleigh "Shimano 600 AX Top Mounted Direct Fit Levers" x2 (SL-6310 or SL-6311 braze-on); 1986 Raleigh "Suntour Cyclone" (6278 / 7826 / 6279); 1989 Bianchi "SunTour XCE-4050" (6285 SL-4050 is titled Edge, the road group); 1987 Raleigh "Huret Rival ... black ratchet levers" (6108 is the indexed Aris); 1974 Motobecane "Simplex Prestige stem shifter" (stem row 6226 is 1964-65).
 
 ## Brake Levers
+
+- Genius Strada (c. 1994) brake lever spec 20194 was combined with shifter spec 20192 under Shifting Brake Levers. The combined row links to the Record Ergopower assembly 6346. [Cinelli fitment review](known-catalogs/cinelli.md#integrated-record-controls--2026-11-29).
 
 - Linked 1983 Bianchi Super Leggera spec 986 to the Campagnolo Super Record 4062 family (231) on user approval. Bianchi names engraved levers with the Super Record brakeset, and Campagnolo identifies 4062 as the matching control. The later non-Ergopower record (10507) is an unsuitable match. [Catalogue review](known-catalogs/bianchi.md#super-leggera-brake-lever-label-review--2026-11-28).
 

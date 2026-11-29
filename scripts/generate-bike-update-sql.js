@@ -549,6 +549,10 @@ const LABEL_ORDER = [
   'Hubs', 'Spokes', 'Rims', 'Tyres', 'Cable & Tape', 'Fenders', 'Chain Guard',
   'Groupset / Components', 'Other Features', 'Extras',
 ];
+const SHARED_LABEL_POSITIONS = new Map([
+  ['Shifting Brake Levers', 'Shifters'],
+  ['Wheelset', 'Rims'],
+]);
 
 // CSV columns that are about the source document, not the bike — dropped
 // entirely (no bike column, no bike_spec row). Keyed on the lowercased header.
@@ -1431,7 +1435,7 @@ const COMPONENT_OVERRIDES = {
     'shimano positron': null,
     // 1985 Bianchi Japan range sheet (Piaggio Japan).
     // 1979 Colnago (Yes advertising catalogue): "Gruppo e freni Campagnolo Record" fan-out.
-    'campagnolo record': [{ bike: 'Team Champion', from: 1979, to: 1979, id: null }, { from: 1994, to: 1994, id: null }, { from: 1970, to: 1981, id: 4125 }, { from: 1982, to: 1984, id: 4126 }, { from: 1985, to: 1987, id: 4127 }], // 1020/A Nuovo Record v3 / v4 / v5 (DB dates)
+    'campagnolo record': [{ bike: 'Team Champion', from: 1979, to: 1979, id: null }, { bike: 'Genius Strada', from: 1994, to: 1994, id: 4136 }, { from: 1994, to: 1994, id: null }, { from: 1970, to: 1981, id: 4125 }, { from: 1982, to: 1984, id: 4126 }, { from: 1985, to: 1987, id: 4127 }], // RD-21RE on Genius Strada, otherwise 1020/A Nuovo Record v3 / v4 / v5 (DB dates)
     // 1986 Colnago Catalogo generale group fan-outs.
     'campagnolo c record 180': 4096, // 0102050, C-Record first generation (1985-86), as 1986 Cinelli Record Corsa
     'campagnolo triomphe': 4155, // Triomphe (1st version, 1984-86); 0102057 leisure long cage is 1986-only and the Gentleman Sport runs a double
@@ -4089,7 +4093,7 @@ const COMPONENT_OVERRIDES = {
   },
   'Shifting Brake Levers': {
     // c. 1994 Cinelli: named table components; null blocks ambiguous or wrong-era matches.
-    'campagnolo record ergopower': [{ from: 1994, to: 1994, id: null }],
+    'campagnolo record ergopower': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 6346 }, { from: 1994, to: 1994, id: null }],
     'campagnolo chorus ergopower': [{ from: 1994, to: 1994, id: 6345 }],
     'campagnolo veloce ergopower': [{ from: 1994, to: 1994, id: 6349 }],
     'shimano stx se': [{ from: 1994, to: 1994, id: 6369 }],
@@ -5056,6 +5060,7 @@ const COMPONENT_OVERRIDES = {
     'suntour gpx silver': [{ from: 1989, to: 1989, id: 7783 }], // CH-GP00
   },
   Cassettes: {
+    'campagnolo 13 23 8 speed': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 1186 }], // 13–23T Record Exa-Drive family.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
     'suntour accushift plus 12 28t 7 speed cassette': [{ bike: 'Axis', from: 1991, to: 1991, id: 1216 }],
     'shimano hyperglide 13 23t 7 speed cassette': [
@@ -5529,6 +5534,7 @@ const COMPONENT_OVERRIDES = {
     // 1982 Battaglin: Cronometro CS (1980-88; Pista CS starts 1983) and Corsa CX Servizio Corse (1980-83).
     'vittoria cs satinato': [{ from: 1980, to: 1988, id: 6885 }],
     'vittoria cx': [{ from: 1980, to: 1983, id: 6880 }],
+    'vittoria cx tubular': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 6880 }],
     'clement strada 66 lightweight cotton tubular': 6775, // 1974 Raleigh International: Clement Strada 66 (red label)
     'clement criterium silk tubular': 6748, // Clement Criterium Seta (seta = silk)
     // 1975 Motobecane "Wheel Rims & Tires" cells, split by splitCellValue
@@ -5568,6 +5574,9 @@ const COMPONENT_OVERRIDES = {
     'michelin bib 20 ts 28 x 1 1 16': 6830, // 1982 Peugeot PH 12: Michelin BIB TS-20, as the 1983-84 PH 12
     'vittoria formula 1 tubulars': 6875, // 1990 Bianchi Pista: Vittoria Competition Formula Uno
     'challenge skinwall 27 x 1 1 8': 6846, // 1983 Peugeot UO 9 Super Sport: Peugeot Challenge (only Challenge row)
+  },
+  'Wheel(sets)': {
+    'campagnolo shamal': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 6962 }], // Tubular tyres in the same spec table.
   },
   Rims: {
     // c.1991 MBK Course: explicit table identities; no date expansion.
@@ -5959,6 +5968,10 @@ function listInputFiles(argFiles) {
     .map((f) => path.join(BIKE_SPECS_DIR, f));
 }
 
+function isGeniusStrada(catalogue, bikeTitle) {
+  return catalogue === '1994 Cinelli catalogue' && bikeTitle === 'Genius Strada';
+}
+
 // Shared by SQL generation and the read-only live-DB comparison.
 function buildCataloguePlan(files, componentRecords, brandNames) {
   const brands = new Set();
@@ -6020,8 +6033,27 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
           bikeFields[bikeColumn] = valueText;
         } else {
           for (const part of splitCellValue(expandLabel(labels[i]), valueText)) {
-            rowSpecs.push({ label: part.label, rawLabel: labels[i], valueText: part.valueText });
+            let label = part.label;
+            if (isGeniusStrada(catalogue, title) && label === 'Rims' && normalizeForMatch(part.valueText) === 'campagnolo shamal') {
+              // Cinelli used the rims column for the complete Shamal wheelset.
+              label = 'Wheelset';
+            }
+            rowSpecs.push({ label, rawLabel: labels[i], valueText: part.valueText });
           }
+        }
+      }
+
+      if (isGeniusStrada(catalogue, title)) {
+        // The recorded Record brake levers and Ergopower shifters are one unit.
+        const shifters = rowSpecs.find(spec =>
+          spec.label === 'Shifters' && normalizeForMatch(spec.valueText) === 'campagnolo record ergopower'
+        );
+        const brakeLevers = rowSpecs.findIndex(spec =>
+          spec.label === 'Brake Levers' && normalizeForMatch(spec.valueText) === 'campagnolo record'
+        );
+        if (shifters && brakeLevers >= 0) {
+          shifters.label = 'Shifting Brake Levers';
+          rowSpecs.splice(brakeLevers, 1);
         }
       }
 
@@ -6029,6 +6061,7 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
       bikeCount++;
 
       for (const { label, rawLabel, valueText } of rowSpecs) {
+        if (!labelSortOrder.has(label)) labelSortOrder.set(label, labelSortOrder.size);
         specs.push({ brand, bikeTitle: title, year, catalogue, label, rawLabel, valueText });
         specCount++;
       }
@@ -6101,7 +6134,7 @@ function renderCatalogueSql(plan) {
   // it sort after, in first-seen order. The UPDATE realigns labels that an
   // earlier run inserted with a per-catalog first-seen order.
   for (const [label, seen] of labelSortOrder) {
-    const idx = LABEL_ORDER.indexOf(label);
+    const idx = LABEL_ORDER.indexOf(SHARED_LABEL_POSITIONS.get(label) || label);
     const sortOrder = idx >= 0 ? idx : LABEL_ORDER.length + seen;
     lines.push(labelLookupInsert(label, sortOrder));
     lines.push(`UPDATE bike_spec_label SET sort_order = ${sortOrder} WHERE title = '${sqlEscape(label)}' AND sort_order <> ${sortOrder};`);
