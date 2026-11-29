@@ -197,7 +197,8 @@ links. Source 386 p. 9 is the 1979 fitment evidence.
 - The 912's `600EXLD, 52×42` on p. 9 is repeated by 1980/82 Miyata. Shimano's
   1978/79 supplement pp. 9–10 fits 52/42T and 170 mm in GC-400 (1793), while
   GC-410 (7498) has a 34–37T inner and 48–49T outer in that edition. The prose
-  One Key detail applies to the series. Keep 20324 unresolved on this conflict.
+  One Key detail applies to the series. The [1980 review](#1980-catalogue-wide-component-link-review--2026-11-30)
+  resolves the apparent LD conflict and records the proposed 20324 follow-up.
 - The 1000/800 Cyclone fronts 20296/20339 reach the FD-1300 family in SunTour
   p. 15. Its cable-stop and bare-cable versions share the model number. The
   photos do not resolve the routing, and 2624/2626/2627/2628 overlap. Leave the
@@ -497,8 +498,9 @@ labels on 20322, and revert the corresponding generator changes.
   1826, pedals 3973, stem 6678. Pro Miyata: NGC 400 -> 694, 600 AX crank
   1787 / pedals 3957, 600 EX shifter -> brazed-on 6150 (frame-set page:
   "downtube shifter basement"); 912 600 EX shifter clamp-on 6147 (frame-set
-  page: "downtube stop"), LD crank 52x39 -> 7498 FC-6210 (gearing now
-  matches the LD row), Royal II stem 8230. 600EX headset 3089, hubs 3540,
+  page: "downtube stop"), LD crank 52x39 originally linked to 7498 FC-6210
+  (see [proposed correction](#1980-catalogue-wide-component-link-review--2026-11-30)),
+  Royal II stem 8230. 600EX headset 3089, hubs 3540,
   cassette 1200, brakes 969, levers 419. SunTour: VX 2614, VX-S 4775, VGT
   4705, Seven/VII 2641 / 4756, PDL-M / PDL-S / PUB-10 as 1980. SR: Custom
   5RG -> 8251 (also the 610 triple), SI-5DRG-AH 7876, Super-Apex 5TG 1757,
@@ -532,7 +534,7 @@ labels on 20322, and revert the corresponding generator changes.
   110L (Sports, as 1979). 110L is the 19-1/2" loop-frame ladies' version of
   the 110 (touring levers, mudguards, full SunTour Seven group): kept per
   the ladies'/mixte rule. 310's 19-1/2" Mixte stays in its Frame Size cell.
-  No speed counts printed, so Gearing left empty.
+  Gearing was left empty on the chart-only transcription.
 - Uncertain readings: 912 pedals print "; K T -TP Alloy" -> transcribed
   "KKT TP Alloy", unlinked (candidate 3775 KKT T.P. Top Run, 1970-81, not
   confirmed). 710 tyres "27" x 1A" with 100 lbs -> written 27" x 1" (the
@@ -545,13 +547,117 @@ labels on 20322, and revert the corresponding generator changes.
   1980: bare "VGT" -> 4705 RD-1500 (the global 4695 is the 1971-73 4900);
   Seven rear -> 4756 RD-1900 (the 1976-79 4755 no longer overlaps); VXS ->
   4775 RD-2500 VX (S).
-- Left unlinked: Cyclone front (four 3704 / FD-1300 rows cover 1980);
-  Pro-Compe / Perfect clusters (no speed count); 600EXLD 52x42 (same
-  conflict as 1979); 5DX-AH / 5DXC cranks (no row); CT-P5 (5857 and 5858
+- Initially left unlinked, before the [subsequent review](#1980-catalogue-wide-component-link-review--2026-11-30):
+  Cyclone front (four 3704 / FD-1300 rows cover 1980);
+  Pro-Compe / Perfect clusters, 600EXLD 52x42, 5DX-AH / 5DXC cranks,
+  CT-P5 (5857 and 5858
   both cover 1980); Dia-Compe 610 (656 vs GC610 689), #500, #730 (no
   period row); RY-KM, S-WIN stems,
   KD-4L / KE-36 bars, MKS QR-K1, KKT pedals, Ariake 77-17, generic hubs.
 - Regression: all 86 other CSVs regenerate byte-identical.
+
+## 1980 catalogue-wide component link review — 2026-11-30
+
+Read-only review of **168 specs, 62 linked, eight complete bikes** in US
+source 401. The [January 1980 Miyata scan](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1980%20Miyata%20Catalog.pdf)
+has model descriptions and photos on PDF pp. 2–6, framesets on p. 7,
+the dated US distributor page on p. 8 and the OCR-reconstructed chart on p. 9.
+The 310M shares the 310 table column. Catalogue, bike and spec provenance
+agree. The live generator comparison matched all 168 spec identities and
+links, with zero current component date conflicts in this edition.
+
+### Supported links to existing components
+
+| Bike and spec | Suggested component | Evidence |
+| --- | --- | --- |
+| 1000 cluster 20468 | 2242 SunTour PC-5000, Pro-Compe five-speed | Miyata p. 2 specifies a five-speed cluster and 15 total gears. Page 9 gives gold Pro-Compe 14–28T. [SunTour April 1979, printed p. 31](https://ebykr.com/library/suntour-1979-catalog/) lists that ratio and finish for PC-5000. |
+| 912 rims 20494 | 4922 Araya 20A | Miyata p. 3 names the maker and model and shows the Araya decal. Page 9 gives 700C alloy. [Araya maker catalogue review](../../../ingest-component-catalog/references/known-catalogs/araya.md#araya-rim-catalogue-4-images-1978-reminiscence-part-31--data_source-id-215) confirms 700C in the early line. The Miyata photo distinguishes the rim from Ukai 20A 5192. |
+| 912 crank 20491 | 1793 Shimano GC-400 / FC-6200, 600EX Arabesque, after correcting the LD title | The 52/42T, 170 mm and LD designation are compatible. [Shimano 1981 printed p. 25](https://www.goatsurfer.com/assets/Shimano_1981.pdf) calls FC-6200 LD and FC-6210 MD. [Shimano's FC-6200 parts sheet](https://si.shimano.com/en/pdfs/ev/FC-6200-0329/EV-FC-6200-0329G.pdf) confirms LD and lists both rings and arm length. See the cross-edition implications below. |
+| 912 pedals 20492 | 3775 KKT T.P. Top Run | The damaged p. 9 cell retains the TP code and alloy. [Palo Alto 1976, p. 19](https://ebykr.com/library/palo-alto-bicycle-shop-1976-catalog/) expands T.P. to Top Run. [Bike Warehouse 1980, p. 14](https://ebykr.com/library/bike-warehouse-1980-catalog/) lists the alloy-cage version. The photo shows the road pedal and clip assembly. No exact finish is claimed. |
+| 912 brake levers 20496 | 419 Shimano MB-230 / BL-6200, 600EX | Page 9 gives Shimano 600EX with hooded rubber-covered levers and the p. 3 photo shows the period drilled levers. Shimano 600EX listings identify this group lever. [Shimano 1978/79 supplement](https://www.goatsurfer.com/assets/Shimano_1978.pdf), [Shimano 1982 catalogue](https://ebykr.com/library/shimano-catalog-1982/) |
+| 610 and 210 brakes 20537 / 20579 | 656 Dia-Compe 610 centre-pull | Both cells give plain Dia-Compe 610 and centre-pull. The 210 photo shows centre-pulls and Miyata's 1982 chart again gives plain 610 on the 210. The code and brand favor the standard 610 over the separately marketed Gran Compe GC610 689. [Miyata 1982, p. 15](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1982%20Miyata%20Catalog.pdf) |
+
+### Provisional existing-component links
+
+- **1000 seatpost 20479 → 5858**, early Sakae Custom-P5. The same 1000 and
+  specification used 5858 in 1979. The 1980 chart attests the model name,
+  and the photo is consistent with the earlier setup. Both 5857 and 5858
+  cover 1980, and the photo gives no variant mark. The 912's bare CT-P5
+  20500 lacks that same-model carryover. The 710's 20521 adds black
+  anodizing, which the silver-looking p. 4 photo does not verify. Keep those
+  two seatposts unlinked pending evidence for the variant.
+- **710 hubs 20518 → 3602**, Sunshine/Sansin low-flange alloy QR family.
+  Page 9 names both-end QR and low flanges, and p. 4 confirms both wheels
+  release. The 1979 710 uses the same description and provisional family
+  link. The catalogue gives no series code, drilling or hub spacing.
+  [Sansin catalogue evidence](../../../ingest-component-catalog/references/known-catalogs/sansin.md)
+
+### Source-backed data corrections and cross-edition finding
+
+- **912 cluster 20489** already links to 1200. Use existing **Cassette**
+  label and preserve `Cluster` as raw heading, per p. 9's six-speed 600EX
+  Freehub spec. Reclassify in place, following the 1979 correction.
+- **1000 gearing** is absent from the 168 loaded specs. Add a source-401
+  Gearing value of `15-speed` if approved, based on the explicit p. 2 prose.
+- The live component titles currently assign **MD** to GC-400 / FC-6200
+  **1793** and **LD** to GC-410 / FC-6210 **7498**. Shimano's 1981
+  catalogue labels are the reverse. The 1978/79 supplement matches GC-400
+  to 52/42T and 170 mm and GC-410 to the smaller touring ring ranges.
+  Recommend correcting both existing titles and search text, keeping IDs,
+  dates and roles. The three Motobecane Grand Record 40×52 links to 1793
+  match its published gearing. The read-only 1980 review also identifies
+  a separate cross-edition follow-up for the 1979, 1982 and 1983 Miyata 912
+  cranks 20324/20911/21853 (currently NULL) and 1981 912 crank 20680
+  (currently 7498, 52/39T and 170 mm, which fit 1793). This supersedes the
+  earlier review's apparent LD gearing conflict. Keep the 1980 approval
+  and any changes to other years explicit.
+- Retain the 710 chart's 100 lb tyre value as chart-derived. The model prose
+  says 90 lb, and the reconstructed size glyph does not establish a revised
+  dimension. No manufacturer model link follows from either reading.
+
+### Named component gaps and held links
+
+- Two optional catalogue-backed component records could resolve three
+  fitments. **912 stem 20502**, Sakae RY-KM forged alloy, is independently
+  printed as SR Royal KM forged alloy with the 912 in the
+  [1982 Miyata chart, p. 14](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1982%20Miyata%20Catalog.pdf).
+  **110 and 110L cranks 20596 / 20617**, Silstar 5DXC 52/40T, match
+  Sakae's dual-ring **SNS-5DXC** in [August 1980 P-5, p. 4](https://www.bikecatalogs.com/download/2235),
+  with a riveted double and maker-supported 165 or 170 mm arms. The later
+  Custom DX CTC-5DXC2 8205 and Custom A CAC-5DXC3 8206 have different
+  codes. Cranks 20533/20575 specify 5DX-AH. P-5's SN-5DX is the closest
+  model, with interchangeable rings, but does not explain the AH suffix.
+- 310 plain 500 and 110/110L 730 side-pulls stay open at the exact-model
+  level. The 310 photo confirms front quick release but has no legible suffix.
+  The 110L reconstructed cell reads `U-730`. Neither 730 cell identifies
+  the later G or N hardware, and the 1964 Dia-Weinmann 8929 is a mixed
+  period record. Keep the prior 1979 component-record exclusion for plain
+  500 and MKS QR-K1 intact. The 710 QR-K1 20513 repeats the exact maker
+  model for MKS 3003 in Edition 11 p. 4. KKT RT-E1 20555/20576/20597/20618
+  still needs the [existing identity evidence](../../../ingest-component-catalog/references/known-catalogs/kkt.md#rt-e1-source-follow-up--2026-11-25-read-only).
+- 1000 front 20465 reaches Cyclone FD-1300, but the photo does not determine
+  cable-stop and finish versions across 2624/2626/2627/2628. The same bike's
+  HKK gold chain 20469 lacks a model or finish crosswalk. The photo shows
+  contrasted plates but cannot distinguish the HKK variants. KEC is
+  maker/size wording. Pro-Compe 20510/20531/20552 and Perfect
+  20573/20594/20615 lack a verified sprocket count. SunTour's five- and
+  six-speed tables permit the stated endpoints in both families.
+- The 610's Sunshine front large flange and rear small flange do not
+  establish the asymmetric rear called Hi/Lo in row 9108. The 310/210
+  have mixed front QR and rear nuts. Preserve those distinct hub descriptions
+  and the 110/110L generic steel sets. Hold generic hooded, safety and
+  touring lever versions and branded-unknown KD-4L / KE-36 handlebars.
+  S-WIN-AH and S-WIN60-AH stay under the prior [Kusuki review](../../../ingest-component-catalog/references/known-catalogs/kusuki.md#panasonic-identity-review--2026-11-18-read-only).
+- Generic rims, MYT tyres, unmodelled posts, spokes, frame and fork
+  descriptions and accessories stay as source text. The existing 912 New
+  Levin link 3152 is a family-level selection, with no model code printed.
+  Existing 912 600EX chain, derailleur, brake and freehub links agree with
+  the catalogue. The existing Ariake saddle fitments remain supported.
+
+Seven supported links would take coverage to **69/168**, or **71/168**
+with the two provisional links. The cassette correction keeps the existing
+link. Adding the separately proposed gearing entry would raise the spec total
+by one. No live data, CSV or generator changes were made.
 
 ## 1987 Miyata — loaded (2026-11-15, source 407, country NULL; partial 512 and 1000 kept by user call)
 
