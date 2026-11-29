@@ -1629,6 +1629,8 @@ const COMPONENT_OVERRIDES = {
     'suntour xcd 6000': [{ from: 1989, to: 1989, id: 4790 }], // RD-XD00-GX (matcher took the "(1990)" row)
   },
   Hubs: {
+    // c. 1984 De Rosa Professional: Campagnolo's 4000/F list specifies Record 1034 hubs.
+    'campagnolo super record': [{ bike: 'Professional', from: 1984, to: 1984, id: 3259 }, { id: undefined }],
     'shimano stx se': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 12312 }, { id: undefined }], // FH-MC30-CH is the group's rear freehub.
     'shimano alivio': [{ bike: 'Velociraptor', from: 1994, to: 1994, id: 12330 }, { id: undefined }], // FH-MC10 rear freehub.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
@@ -4135,6 +4137,8 @@ const COMPONENT_OVERRIDES = {
     // 1986-87 as the 600EX SIS lever (was a 1980 velobase date, so unlinked).
     // 1987 Bianchi. The catalog's "levers" are the down-tube shifters.
     'campagnolo c record': [{ to: 1986, id: 5969 }, { from: 1987, id: 5970 }], // C-Record Friction (1985-91) / Retro-Friction 2nd gen (1987-91); 1984 De Rosa row fixed by one-off UPDATE
+    // c. 1984 De Rosa Professional: 4000/F specifies the 1013/5N and 1013/6N pair.
+    'campagnolo super record': [{ bike: 'Professional', from: 1984, to: 1984, id: 6000 }, { id: undefined }],
     'c record levers': 5970,
     'campagnolo c record syncro': 5973, // 1988 Mondiale: was an exact-title match until 5973 got its 0211-0213 numbers (2026-11-06)
     'shimano 105 sis': [{ to: 1989, id: 6130 }, { from: 1990, to: 1993, id: 6133 }], // SL-1050 105 (6sp) / SL-1055 105SC (1990 Bianchi Alfana)
@@ -4363,8 +4367,11 @@ const COMPONENT_OVERRIDES = {
     'shimano 600 ultegra': 7217, // Shimano BL-6400, 600 Ultegra (base model; the aero BL-6401 is not named)
     // 1982 Bianchi US racing brochure (saarf.london).
     'campagnolo gran sport drilled': 209, // 1040/1A, Nuovo Gran Sport ("Gran Sport brakes with drilled-out levers")
-    // c. 1984 De Rosa (ebykr scan).
-    'campagnolo c record': [{ to: 1986, id: 212 }, { from: 1987, id: 214 }], // 0118065 first gen (row 1984-87 since 2026-11-06, as Cinelli / Colnago) / Corsa Record with Power Grade (1987-91)
+    'campagnolo c record': [
+      { bike: 'C Record', from: 1984, to: 1984, id: 231 }, // De Rosa p. 4 shows drilled external-cable levers with Super Record side-pulls.
+      { to: 1986, id: 212 }, // 0118065 first generation.
+      { from: 1987, id: 214 }, // Corsa Record with Power Grade.
+    ],
     // Peugeot Course descriptions do not distinguish the coded lever; the tandem cell includes a double-cable lever.
     'mafac course': null,
     'mafac course (double cable on the right)': [{ from: 1982, to: 1982, id: null }],
@@ -4725,7 +4732,10 @@ const COMPONENT_OVERRIDES = {
     // Anniversary pedal.
     'campagnolo record': [{ from: 1994, to: 1994, id: null }, { id: 3708 }], // Campagnolo 1037, Record Strada
     // 1981 Kalkhoff.
-    'campagnolo super record': 3716, // Campagnolo 4021, Super Record Strada
+    'campagnolo super record': [
+      { bike: 'Professional', from: 1984, to: 1984, id: 3709 }, // De Rosa 4000/F standard 1037/A pedals. The titanium 4021 is optional.
+      { id: 3716 }, // Campagnolo 4021, Super Record Strada.
+    ],
     'dura ace ex': 3974, // Shimano PD-7200, Dura-Ace EX
     'shimano 600 ax': 3957, // Shimano PD-6300, 600 AX
     // 1984 Bianchi. Bare "Nuovo Record" substring-hits the rare orthopedic
@@ -4974,7 +4984,13 @@ const COMPONENT_OVERRIDES = {
     'campagnolo nuovo record fluted': 5748, // Campagnolo 1044, Nuovo Record (Superlegerro)
     'campagnolo fluted': 5748,
     // 1987 Bianchi (two lengths in the DB; the common 130mm).
-    'campagnolo c record': [{ bike: 'Montello Record Noir', from: 1990, to: 1990, id: null }, { bike: 'Montello Record', from: 1990, to: 1990, id: null }, { to: 1991, id: 5737 }, { from: 1992, to: 1995, id: 7037 }], // C-Record (Aero type, 130mm) / SP-RE Record (1992 Bianchi JP)
+    'campagnolo c record': [
+      { bike: 'C Record', from: 1984, to: 1984, id: 5738 }, // De Rosa p. 4 styled profile, Campagnolo No. 18 bis standard 316/101.
+      { bike: 'Montello Record Noir', from: 1990, to: 1990, id: null },
+      { bike: 'Montello Record', from: 1990, to: 1990, id: null },
+      { to: 1991, id: 5737 }, // C-Record aero, 130 mm.
+      { from: 1992, to: 1995, id: 7037 }, // SP-RE Record (1992 Bianchi JP).
+    ],
     // 1985 Raleigh (Sheldon Brown scan).
     'sugino sp kc alloy micro adjust': 5928, // Sugino SP-KC
     'sugino sp kc 230mm alloy micro adjust': 5928, // Sugino SP-KC

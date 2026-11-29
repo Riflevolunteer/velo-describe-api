@@ -40,8 +40,94 @@
 - Left unlinked: "Cinelli or 3ttt" bars (either/or, bare brands), De Rosa
   stems (no De Rosa component rows), Vittoria / Clement tyres, bare Regina
   chain, "Regina CX-S or Campagnolo" and "Regina or Campagnolo" freewheels,
-  Super Record hubs (only the 1974-75 Ti-spindle rows exist), frame prose.
+  frame prose. Professional hubs were initially unlinked. The 4000/F
+  cross-reference below establishes the Record 1034 fitment.
 - Regression: all 24 loaded catalogues unchanged (1,561 links).
+
+## c. 1984 De Rosa component link review — 2026-11-29
+
+Read-only review of source 146 and all 48 live specs on C Record (332),
+Professional (333) and Pista Sei Giorni (334). Before this update the live
+links were 12/21, 11/21 and 0/6 respectively. The scoped generator comparison
+agreed on all 48 rows. The catalogue evidence below refines the earlier
+group-based assumptions.
+
+De Rosa's [order cards and photos, pp. 4–9 and 12](https://ebykr.com/library/de-rosa-c1984-catalog-c-record-professional-six-day-track-order-cards/)
+give the road groups and customer choices. The C Record and Professional
+photos are individual examples. Campagnolo [No. 18, printed p. 6](https://velobase.com/CatalogScans/Campagnolo/Campy1985_catalog18.pdf#page=5)
+lists Professional's exact 4000/F group. The scan's colophon is 12/86.
+The [1982 Campagnolo US catalogue, printed p. 4](https://ebykr.com/library/campagnolo-1982-catalog/)
+independently lists the same small-flange 1034 hubs for both steel and
+titanium versions, and 1037/A pedals and 1046/A bottom bracket for steel.
+Campagnolo [No. 18 bis, printed pp. 6, 41, 42, 44, 48–49](https://ebykr.com/library/campagnolo-catalogue-18-bis/)
+cross-references the early C-Record road group. Both Campagnolo scans
+postdate the estimated De Rosa brochure year. The [8 December 1984
+report in L'Unità](https://archivio.unita.news/assets/derived/1984/12/08/issue_full.pdf)
+documents the Record range presentation at the Giro di Lombardia, and
+does not date the De Rosa brochure or the individual Campagnolo parts.
+Retain c. 1984 for the source and keep the existing component dates.
+
+| Bike / spec | Previous component | Applied component | Evidence and qualification |
+| --- | --- | --- | --- |
+| Professional hubs 6000 | NULL | 3259, Record 1034 | No. 18 specifies the 1034 hubset for 4000/F. The 1982 book identifies it as the low-flange road set and allows 1035 as an option. De Rosa p. 6 is consistent with low-flange hubs. |
+| Professional shifters 5997 | 6001 | 6000, Record 1013/5N and 1013/6N | The exact 4000/F list gives the braze-on pair. De Rosa p. 6 shows a downtube lever. The mounting position does not independently establish the internal mechanism. |
+| Professional pedals 5998 | 3716 | 3709, Record Superleggeri 1037/A, as standard catalogue equipment | 4000/F lists 1037/A and offers the titanium 4021 (3716) by request. The photograph does not identify the axle material. |
+| C Record brake levers 5975 | 212 | 231, Super Record drilled 4062, as pictured | De Rosa p. 4 shows drilled blades and exposed cables with side-pulls. No. 18 bis p. 6 documents the Super Record brake-set substitution, and its p. 48 shows 0118065 with a different blade and hood. Campagnolo [No. 17a, pp. 36–38](https://www.campyonly.com/history/catalogs/catalog_17a.pdf) identifies the drilled 4062. |
+| C Record seatpost 5980 | 5737 | 5738, 316/101 styled 180 mm, as standard group equipment | No. 18 bis p. 6 calls for 316/101, and p. 41 distinguishes it from the short circular 316/102. De Rosa p. 4 shows a styled profile but does not give total length. Both existing aero records start in 1986. |
+
+The catalogue cross-references show bottom brackets 1046/A (30) for
+Professional and 303/101 (7014) for C Record. Both would be additional specs
+inferred from the group listings and were outside the approved five-link
+update. De Rosa's named Microfusione Italiana shell is a frame casting and
+belongs under Lugs.
+
+Other existing links reviewed:
+
+- **C Record:** the named Ambrosio Metamorphosis rims (5984 → 4899) and
+  Regina CX-S chain (5986 → 1384) are direct. No. 18 bis supports the group
+  matches for headset (5978 → 2954), friction shifters (5976 → 5969),
+  front derailleur family (5971 → 2283), first-generation rear
+  (5972 → 4096), crank (5973 → 1483), hubs (5979 → 3241) and pedals
+  (5977 → 3693). Use the pedal plate's 305/501 over 305/101 in the group
+  paragraph. Keep side-pull brakes (5974 → 583) on the pictured build and
+  the maker's documented fallback. The exact caliper reach and front
+  derailleur mount are open.
+- **Professional:** the group listing supports brake family (5995 → 583),
+  drilled levers (5996 → 231), clip-on front (5992 → 2313), crank
+  (5994 → 1509), headset (5999 → 2968) and post (6001 → 5761). Keep rear
+  5993 → 4152 provisionally. No. 18 lists 0102018 but both 4151 and 4152
+  overlap in 1984 under that code, and p. 6 of De Rosa does not resolve
+  the spring attachment. The Ambrosio rims (6005 → 4899) and Turbo saddle
+  (6004 → 5508) are named directly.
+
+The remaining values support catalogue text. Both order cards offer
+Cinelli or 3ttt bars (5981/6002) and the De Rosa engraving on the three
+pictured stems (5982/6003/6014) does not identify the underlying stem
+model. Keep the C Record Turbo/Superturbo saddle alternatives (5983)
+and both road freewheel alternatives (5987/6008). The C Record's Regina
+freewheel option alone spans at least six-speed 2169 and seven-speed 12881.
+Professional's Regina chain (6007) is maker-only and the photo does not
+resolve the model. The C Record tyre photo shows a Vittoria Servizio
+Corse-type marking, which occurs across models in the [1983 Ten Speed
+Drive Imports catalogue](https://ebykr.com/library/ten-speed-drive-imports-catalog-1983/).
+Keep the road tyre values (5985/6006) as text. The road frame materials,
+castings, group headings and order choices are descriptive
+(5968/5969/5970/5988 and 5989/5990/5991/6009). Pista p. 9 has no fixed
+component list. Its p. 8 photo confirms fixed gear and no brakes or
+levers (6012/6013/6015), with no basis to extend the road group links to
+the track bike. Pista frame material and casting descriptions
+(6010/6011) remain text.
+
+**Applied and validated.** The approved update changed five existing rows
+under source 146. Replay affected zero rows. Readback verified 24 links
+across the 48 specs (12 on each road model), with original text, sources
+and the other 43 rows preserved. The generator matched all 48. Regression
+comparison across 118 loaded catalogues confirmed only the five approved
+mapping changes. The database integrity report returned zero errors. The
+same eight C Record date flags remain under the estimated c. 1984 bike date.
+All 14 test suites passed. To reverse, restore the previous component IDs
+in the table only where the applied IDs still match, then remove the five
+1984 model overrides.
 
 ## 1989 De Rosa — `1989_derosa_spec.csv` (3 bikes, 34 specs, 10 linked)
 
