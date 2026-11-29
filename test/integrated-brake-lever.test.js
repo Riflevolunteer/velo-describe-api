@@ -32,8 +32,8 @@ test('unlinked shifter gives nothing', () => {
   assert.strictEqual(integratedBrakeLeverLink('shimano 105 sti', 'shimano 105 sti', null, SBL), null)
 })
 
-test('1994 Cinelli Genius Strada, Proxima and Supercorsa each store one Ergopower spec', () => {
-  const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'genius-strada-'))
+test('the 1994 Cinelli integrated controls use one spec and preserve the caliper spec', () => {
+  const directory = fs.mkdtempSync(path.join(os.tmpdir(), 'cinelli-controls-'))
   try {
     const csv = path.join(directory, '1994_cinelli_spec.csv')
     fs.writeFileSync(csv, [
@@ -41,10 +41,14 @@ test('1994 Cinelli Genius Strada, Proxima and Supercorsa each store one Ergopowe
       'Genius Strada,Campagnolo Record Ergopower,Campagnolo Record,Campagnolo Record',
       'Proxima,Campagnolo Stratos Ergopower,Campagnolo Stratos,Campagnolo Stratos',
       'Supercorsa,Campagnolo Chorus Ergopower,Campagnolo Chorus,Campagnolo Chorus',
+      'Velociraptor,Shimano Alivio,Shimano Alivio,Shimano Alivio',
       'Another Model,Campagnolo Record Ergopower,Campagnolo Record,Campagnolo Record',
     ].join('\n'))
 
-    const plan = buildCataloguePlan([csv], [], new Set())
+    const components = [
+      { component_id: 8699, title: 'Shimano Alivio Rapidfire Plus', category: SBL },
+    ]
+    const plan = buildCataloguePlan([csv], components, new Set())
     const geniusSpecs = plan.specs.filter(spec => spec.bikeTitle === 'Genius Strada')
     assert.deepStrictEqual(geniusSpecs.map(spec => [spec.label, spec.rawLabel, spec.matched?.component_id]), [
       ['Shifting Brake Levers', 'Shifters', 6346],
@@ -59,6 +63,11 @@ test('1994 Cinelli Genius Strada, Proxima and Supercorsa each store one Ergopowe
     assert.deepStrictEqual(supercorsaSpecs.map(spec => [spec.label, spec.rawLabel, spec.matched?.component_id]), [
       ['Shifting Brake Levers', 'Shifters', 12889],
       ['Brakes', 'Brakes', 7077],
+    ])
+    const velociraptorSpecs = plan.specs.filter(spec => spec.bikeTitle === 'Velociraptor')
+    assert.deepStrictEqual(velociraptorSpecs.map(spec => [spec.label, spec.rawLabel, spec.matched?.component_id]), [
+      ['Shifting Brake Levers', 'Shifters', undefined],
+      ['Brakes', 'Brakes', 12327],
     ])
     assert.deepStrictEqual(plan.specs.filter(spec => spec.bikeTitle === 'Another Model').map(spec => spec.label), [
       'Shifters', 'Brake Levers', 'Brakes',

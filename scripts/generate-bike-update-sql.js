@@ -553,10 +553,11 @@ const SHARED_LABEL_POSITIONS = new Map([
   ['Shifting Brake Levers', 'Shifters'],
   ['Wheelset', 'Rims'],
 ]);
-const CINELLI_1994_ERGOPOWER_GROUPS = new Map([
-  ['Genius Strada', 'campagnolo record'],
-  ['Proxima', 'campagnolo stratos'],
-  ['Supercorsa', 'campagnolo chorus'],
+const CINELLI_1994_INTEGRATED_CONTROLS = new Map([
+  ['Genius Strada', { shifters: 'campagnolo record ergopower', brakeLevers: 'campagnolo record' }],
+  ['Proxima', { shifters: 'campagnolo stratos ergopower', brakeLevers: 'campagnolo stratos' }],
+  ['Supercorsa', { shifters: 'campagnolo chorus ergopower', brakeLevers: 'campagnolo chorus' }],
+  ['Velociraptor', { shifters: 'shimano alivio', brakeLevers: 'shimano alivio' }],
 ]);
 
 // CSV columns that are about the source document, not the bike — dropped
@@ -1613,6 +1614,7 @@ const COMPONENT_OVERRIDES = {
   },
   Hubs: {
     'shimano stx se': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 12312 }, { id: undefined }], // FH-MC30-CH is the group's rear freehub.
+    'shimano alivio': [{ bike: 'Velociraptor', from: 1994, to: 1994, id: 12330 }, { id: undefined }], // FH-MC10 rear freehub.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
     'shimano 105 sc 32h': [{ bike: 'Alfana', from: 1991, to: 1991, id: 3527 }],
     'sansin ae 60 36h': [{ bike: 'Volpe', from: 1991, to: 1991, id: 9016 }],
@@ -2004,6 +2006,7 @@ const COMPONENT_OVERRIDES = {
   },
   Brakes: {
     'shimano stx se': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 12310 }, { id: undefined }], // Shimano's 1994 Special Edition Chromica cantilevers.
+    'shimano alivio': [{ bike: 'Velociraptor', from: 1994, to: 1994, id: 12327 }, { id: undefined }], // 1994 Alivio cantilever family.
     'suntour xce balance response system': [{ bike: 'Ibex', from: 1991, to: 1991, id: 8035 }],
     'suntour xc ltd': [{ bike: 'Sika', from: 1991, to: 1991, id: 8031 }], // Japanese Sika: CT-XL00.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
@@ -4135,6 +4138,7 @@ const COMPONENT_OVERRIDES = {
     'campagnolo veloce ergopower': [{ from: 1994, to: 1994, id: 6349 }],
     'campagnolo stratos ergopower': [{ bike: 'Proxima', from: 1994, to: 1994, id: 7072 }], // EC-02ST.
     'shimano stx se': [{ from: 1994, to: 1994, id: 6369 }],
+    'shimano alivio': [{ bike: 'Velociraptor', from: 1994, to: 1994, id: null }, { id: undefined }], // ST-MC10 and ST-MC11 are both possible.
     // 1991 Colnago group defaults; unnumbered/ambiguous controls stay unlinked.
     'shimano dura ace 8v sti': [{ from: 1991, to: 1991, id: 6365 }],
     'shimano deore dx sti': [{ from: 1991, to: 1991, id: 6359 }],
@@ -5098,6 +5102,7 @@ const COMPONENT_OVERRIDES = {
     'suntour gpx silver': [{ from: 1989, to: 1989, id: 7783 }], // CH-GP00
   },
   Cassettes: {
+    'shimano 11 28 7 speed': [{ bike: 'Velociraptor', from: 1994, to: 1994, id: 8714 }, { id: undefined }], // SI-R110B specifies CS-HG50-C for Alivio.
     'campagnolo 13 23 8 speed': [
       { bike: 'Genius Strada', from: 1994, to: 1994, id: 1186 }, // CS-18RE, Record / Chorus / Athena Exa-Drive.
       { bike: 'Supercorsa', from: 1994, to: 1994, id: 1186 },
@@ -6095,16 +6100,16 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
         }
       }
 
-      const integratedGroup = catalogue === '1994 Cinelli catalogue'
-        ? CINELLI_1994_ERGOPOWER_GROUPS.get(title)
+      const integratedControls = catalogue === '1994 Cinelli catalogue'
+        ? CINELLI_1994_INTEGRATED_CONTROLS.get(title)
         : undefined;
-      if (integratedGroup) {
-        // These approved catalogue entries describe the same Ergopower unit.
+      if (integratedControls) {
+        // These approved catalogue entries describe the same shift and brake unit.
         const shifters = rowSpecs.find(spec =>
-          spec.label === 'Shifters' && normalizeForMatch(spec.valueText) === `${integratedGroup} ergopower`
+          spec.label === 'Shifters' && normalizeForMatch(spec.valueText) === integratedControls.shifters
         );
         const brakeLevers = rowSpecs.findIndex(spec =>
-          spec.label === 'Brake Levers' && normalizeForMatch(spec.valueText) === integratedGroup
+          spec.label === 'Brake Levers' && normalizeForMatch(spec.valueText) === integratedControls.brakeLevers
         );
         if (shifters && brakeLevers >= 0) {
           shifters.label = 'Shifting Brake Levers';

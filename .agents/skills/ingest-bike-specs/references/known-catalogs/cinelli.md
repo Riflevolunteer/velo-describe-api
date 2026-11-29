@@ -161,6 +161,7 @@ The table also confirms `3T PROCROM AHEAD` and `FIR MT 222` on stem spec 20154 a
 - [Maker specifications, construction test and remaining evidence](../../../ingest-component-catalog/references/known-catalogs/shimano.md#cinelli-alivio-first-generation-fitment--2026-11-21-read-only).
   Reopen only for a coded original specification or a detailed original-fitment
   photo, rather than repeating the same small scan comparison.
+- The subsequent Shimano intake added both rear derailleur records. The [current Velociraptor review](#velociraptor-specification-and-link-review--2026-11-29) records the IDs and the remaining fitment ambiguity.
 
 ## Proxima 1/E stem link — 2026-11-13, user approved
 
@@ -410,3 +411,38 @@ For restoration, use the previous spec IDs and links above, change 20210 back to
 | --- | --- | --- |
 | 1186 | `Campagnolo Record Exa-Drive (8sp)` / `Campagnolo Record Exa-Drive` | `Campagnolo Record Exa-Drive (8sp), Italy, 240 grams (Actual), 13-21sp 1994 range: Exa-Drive sprockets new for 1994, 12-26 T, Ni-Cr steel, CNC tooth timing; Super Record alloy option on Record and Chorus.` |
 | 7077 (formerly 1994–1996) | `Campagnolo Chorus dual-pivot brakes (1994)` / `Campagnolo Chorus dual-pivot brakes` | `Campagnolo Chorus dual-pivot brakes (1994), Italy. Double-fulcrum caliper, 39-50 mm, hot-pressed alloy, self-lubricating bearings, adjustable return spring and rim balance, new wet blocks; replaces the BR-02CH Monoplaner.` |
+
+## Velociraptor specification and link review — 2026-11-29
+
+Bike 1189, source 378, working year c. 1994. The live bike has one link across 19 specs, and the generator matches all 142 live spec mappings in the Cinelli catalogue. Keep the proven 20171 → 8307 3ttt CEXT Extreme handlebar link. The frame and fork both print Columbus Thron. Both model descriptions identify the Extreme bar and Procrome stem and give Hardmat as the multilayer finish. [Cinelli spec table, spread 12](https://saarf.london/wp-content/uploads/2012/08/12-cfa226db33.jpg) · [Italian description, spread 11](https://saarf.london/wp-content/uploads/2012/08/11-5154281f05.jpg) · [English description, spread 13](https://saarf.london/wp-content/uploads/2012/08/13-0af7bdded2.jpg) · [Model photo, spread 20](https://saarf.london/wp-content/uploads/2012/08/20-8df3144fb4.jpg).
+
+| Spec | Proposed link or decision |
+| --- | --- |
+| Brakes 20174 | Link to **12327 Shimano Alivio BR-MC10 / BR-MC11 / BR-MC15** at family level. Shimano's 1994 range lists these cantilever arms together. Cinelli gives the group, and the photograph supports cantilevers without distinguishing arms or front/rear codes. |
+| Cassette 20179 | Link to **8714 Shimano CS-HG50-C**, with a scoped Velociraptor override. Shimano SI-R110B (May 1993) pairs first-generation Alivio and FH-MC10 with CS-HG50-C and specifies group ac 11/13/15/18/21/24/28T. The same coded DB row already documents the 11–28T option under 400CX/Acera-X. Add the Alivio application to the record while keeping the earlier and later evidence. Cinelli prints Shimano 11/28 7V without a cassette code. The same ratio on the Argento Vivo does not determine its STX S.E. cassette. |
+| Hubs 20183 | **12330 FH-MC10 rear** and **12331 HB-MC10 front** are the common 1994 Alivio pair. Link 12330 under the current Hubs label, consistent with the existing rear-freehub convention. Preserve the front identification for the pending position-specific hub worklist. This is a groupset inference with no spacing, hole-count or axle variant claim. |
+| Shifters 20173 and Brake Levers 20175 | Combine as **Shifting Brake Levers** without choosing a component ID. Both contemporaneous candidates are integrated: **12325 ST-MC10 Rapidfire L** and **12326 ST-MC11 Rapidfire Plus**. The photo and table give no reliable variant discriminator. |
+| Front derailleur 20176 | Leave the choice open between **12323 FD-MC10** with painted steel and **12324 FD-MC11** with an aluminium rear band. Cinelli gives the group and the photo does not resolve the rear band or clamp. |
+| Rear derailleur 20177 | **12321 RD-MC10** and **12322 RD-MC11** now exist following the Shimano intake. They have distinct resin and aluminium plate bodies respectively. Both meet the printed gearing, and the model photo cannot distinguish the construction. Keep the existing fitment evidence request. |
+| Crankset 20178 | Leave the choice open between **12328 FC-MC10** with riveted rings and **12329 FC-MC11**. Both list 42/34/24T. The full-bike photo leaves the attachment details indistinct. The nearby crank close-up belongs to Argento Vivo. |
+| Stem 20172 | Correct `3T Procurve` to **3ttt Procrome**. The table and both model descriptions agree on Procrome. Existing 6402 describes the road Pro Chrome with a 22.2 mm quill from Guida ’99. An MTB Pro Chrome specimen listing shows how the same name is used for a different stem. Propose a separate **3ttt Procrome MTB** fitment record from source 378, with the installed clamp, quill and extension unspecified. |
+| Rims 20184 | Add **FiR MT 240** under existing brand FiR 18, Rims 16 and source 378, and link the printed value. No matching rim row or code alias was found. The table names the rim without giving diameter or drilling. Keep the current Rims label for this separately specified part. |
+| Tyres 20185 | The scan reads **Sava Smoke** on comparison with the adjacent Panaracer Smoke entry. Treat this as a transcription correction from `Sava Snake` and use the printed brand. No Sava brand or tyre row was found. A new catalogue-sourced Sava Smoke record could support a link, with size, casing and any relation to Panaracer unspecified. No link to Panaracer 11368 is supported by the Cinelli wording. |
+| Saddle 20181 and seatpost 20182 | The Bontrager suffix looks like `X 01` in the available table, but the model prose identifies the brand only. Leave the saddle open rather than using the Bontrager Ti 5540. `Selcof Nero` names a black Selcof post without a distinguishing model or diameter. |
+| Pedals 20180 and trim 20186–20187 | The pedals are generic aluminium with toe clips. The table places Cinelli Gorb under `MANOPOLE` (grips), currently stored under Cable & Tape. Keep both as descriptive text. Correct the finish wording in Extras from Hardtrans to **Hardmat**, attested in both languages. |
+
+The Shimano links are period groupset inferences. The catalogue-sourced rim and stem are identifiable at model level. [Shimano Alivio illustrations and specifications, pp. 30–31](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_-_94_august_1993_page_30.html) · [Shimano SI-R110B](https://si.shimano.com/en/pdfs/si/R110B/SI-R110B-000-00-ENG.pdf) · [MTB Pro Chrome specimen listing](https://www.ebay.ca/itm/304263259612).
+
+### Velociraptor links applied and validated — 2026-11-29
+
+Linked brakes 20174 to 12327 (Alivio cantilever family), cassette 20179 to 8714 (CS-HG50-C) and Hubs 20183 to 12330 (FH-MC10 rear). All three were previously NULL. Front hub 12331 is the documented counterpart for the future hub split. Cassette 8714 retains its dates, title, group and source 84. Its description and search text now include the 1994 Alivio application documented in SI-R110B.
+
+Added two model-level records from Cinelli source 378 with c. 1994 fitment bounds, 3ttt Procrome MTB **12892** and FiR MT 240 **12893**. Linked them to stem 20172 and rims 20184. The road Pro Chrome record 6402 remains separate. The source supplied no dimensions for the new records.
+
+Spec 20173 moved from label 46 to 54 (Shifting Brake Levers), keeping the `Shifters` raw label, `Shimano Alivio` value and source 378. Redundant spec 20175 was removed from the live bike. The component ID remains open between ST-MC10 and ST-MC11, enforced by a model/year-scoped NULL decision. The source CSV keeps both original control columns.
+
+Corrected the live specs and the Velociraptor row in the gitignored CSV from `3T Procurve` to `3ttt Procrome`, `Sava Snake` to `Sava Smoke` and `Hardtrans` to `Hardmat`. Sava Smoke remains catalogue text. The live bike now has six linked specs out of 18.
+
+The transaction inserted two components, updated one component and eight specs, and removed one redundant spec. Replay changed zero rows. The bike-detail response verified the new links, combined controls and corrected text. The generator matched the applied specs, and the comparison across 118 catalogues reproduced the 15 existing discrepancies. The integrity report found zero errors and the same review findings. The near-duplicate checks found no pair involving the two new records, and all 14 test suites passed.
+
+For restoration, clear the five links applied above, revert the three corrected strings in the live specs and source CSV, restore label 46 on 20173 and reinsert 20175 with label 50, raw label `Brake Levers`, value `Shimano Alivio`, component NULL and source 378. The affected rows had the previous timestamp `2026-11-12 14:17:32`. On cassette 8714, remove the appended ` Also specified for 1994 Alivio (Shimano SI-R110B).` and restore search text `Shimano CS-HG50-C 400CX Acera-X`. Revert the generator entries and check for other references before deleting the two added components.
