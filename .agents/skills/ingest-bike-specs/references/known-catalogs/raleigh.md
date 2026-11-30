@@ -1,5 +1,47 @@
 # Raleigh catalogs processed so far
 
+## Generic linked wording — named or unlinked, applied 2026-11-30
+
+Rule: a linked spec must name its part. Where recorded evidence identifies the
+part, the generic wording is replaced by the part name and the link stays;
+otherwise the link is cleared and the catalogue text kept. 98 specs changed:
+87 named and 11 unlinked. The generator reproduces both through
+`RALEIGH_NAMED_FITMENTS`, and the generator/live comparison is unchanged from
+its baseline.
+
+- **Relinked.** The 1977 Competition GS front `Campagnolo Gran Sport alloy`
+  was linked to Valentino 2050 (2316). It now reads `Campagnolo Gran Sport 3600
+  alloy` → **2276**, as the same model's 1978–84 fronts. Row 2276's year_from
+  moved from 1978 to 1977 on this catalogue.
+- **Unlinked, ambiguous or unnamed:**
+  - The 1986 Competition `Shimano 600` brakes: BR-6207 (970) and BR-6208 (972)
+    both fit 1986.
+  - The 1989 `Shimano … Q/R` front hubs (Strada, Chinook, Touriste) were
+    linked to the FH-RM50 rear freehub by group guess.
+  - The `Hatta steel CP sealed` headsets name no model.
+  - Weinmann `700C narrow section` and `High Strength Narrow Section` rims and
+    the 1973 `Narrow Alloy High Pressure` rim (Alesa not named).
+- **Named from recorded evidence:**
+  - Weinmann centre-pulls (1971–80, including the Raleigh/Weinmann wording)
+    read `Weinmann Vainqueur 999 …`, the 610/750 family, as Falcon.
+  - The 1970–74 Campagnolo cotterless cranks read `Campagnolo Record 1049 …`
+    and the Campagnolo seat pillars `Campagnolo Record 1044 …`.
+  - The 1986 Competition and Prestige `Shimano 600` parts read FD/RD/SL/HB/PD/
+    FC/HP-6207. The catalogue does not say SIS. The 1981 and 1987 `Shimano 600
+    EX` fronts and rears read Arabesque 6200, FD-6207 or RD-6208 SIS.
+  - The bike-keyed 1988–89 cassettes and Biopace cranks are named by their
+    groups.
+  - 1982 Cinelli bar and stem: 65 Criterium and 1A, as the same models'
+    1983–84 copies print.
+  - Professional Track TTT stems → Record Pista (ARP2) and track bend; its
+    Campagnolo 15T fixed sprocket → 763.
+  - Others: Weinmann A124 for the concave-section wording, which the 1977
+    A124 entry prints; Mavic Montlhéry Pro; SunTour Perfect wide ratio; Tange
+    Levin MTB-225 (the 1986 copy names Levin); Shimano BL-Z306; Gran Sport
+    3700 pedals; Sachs Huret Club AS (Eco S set).
+- Values that already name the part, such as CTP5/CT-P5, AGC 250, MA60 and
+  600AX, were left as printed.
+
 ## 1970 Raleigh — `1970_raleigh_spec.csv` (6 bikes, 114 specs, 23 linked)
 
 - Source: https://labibleduvelocataloguesraleigh.blogspot.com/p/raleigh-1970.html

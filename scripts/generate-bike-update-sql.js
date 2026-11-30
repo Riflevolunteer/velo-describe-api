@@ -1828,9 +1828,9 @@ const COMPONENT_OVERRIDES = {
     'shimano new deore xt q r front and rear': [{ from: 1987, to: 1987, id: 3550 }], // 1987 Peugeot (US) Cannon Ball Express (M730): HB-M730, as the 1989 Europe Express
     'shimano m450 452 q r': [{ from: 1989, to: 1989, id: 7629 }], // 1989 Raleigh Ozark (M452): FH-M452 / HB-M451-F Mountain LX, as the 1989 Bianchi Incline
     // 1989 Raleigh Exage Action / Trail bikes (6-speed cassettes): FH-RM50, the Aug 1988 Exage manual's freehub for Action, Motion, Trail and Country.
-    'shimano alloy q r': [{ bike: 'Strada', from: 1989, to: 1989, id: 7624 }], // Exage Action (RD-A350)
-    'shimano alloy front q r': [{ bike: 'Chinook', from: 1989, to: 1989, id: 7624 }], // Exage Trail (RD-M350)
-    'shimano q r front': [{ bike: 'Touriste', from: 1989, to: 1989, id: 7624 }], // Exage Trail (RD-M350)
+    'shimano alloy q r': null, // FH-RM50 was a group guess for a front hub (2026-11-30)
+    'shimano alloy front q r': null,
+    'shimano q r front': null,
     'campagnolo nuovo tipo quick release': [{ from: 1982, to: 1982, id: 3230 }], // 1982 Raleigh Gran Sport 12: 1251 Nuovo Tipo small flange, as the 1983 Gran Sport 12
     // Judgement calls (2026-11-06, user-approved).
     'normandy large flange qr': [{ from: 1978, to: 1978, id: 8138 }], // 1978 Raleigh Super Grand Prix: Normandy (large flange, Q/R) (8138 1979 -> 1978-1980)
@@ -2856,7 +2856,7 @@ const COMPONENT_OVERRIDES = {
     // Headset link pass 2026-10-26 (from /linkCoverage).
     'tange cd': 3155, // 1990 Bianchi Alfana / Virata: Tange Levin CD, as the 1993 'tange cd sealed'
     'hatta "vesta" sealed steel cp': 3020, // 1986 Raleigh Elkhorn: Hatta Vesta, as the 1990 Bianchi "Hatta Vesta"
-    'hatta steel cp sealed': 3020, // 1986 Raleigh Teton / Seneca: same wording as the Elkhorn, no model printed
+    'hatta steel cp sealed': null, // no model printed (2026-11-30)
     'campagnolo sport': [{ from: 1971, to: 1985, id: 2951 }], // 1978 Bianchi Campione del Mondo CX: 1040/A Gran Sport ("sold as the Sport head set")
     // 1989 Bianchi US catalogue (gringineer scans).
     "campagnolo croce d'aune": [{ from: 1989, to: 1989, id: 7028 }, { bike: "C977 Record Max", from: 1991, to: 1991, id: 7028 }], // C0D0, Croce d'Aune
@@ -6153,7 +6153,7 @@ const COMPONENT_OVERRIDES = {
     'record du monde drilled for tubulars': [{ from: 1970, to: 1981, id: 5189 }], // 1978 Peugeot PA 10 LE: Super Champion Record du Monde (Mavic's is "de l'Heure")
     'mavic professional with reinforcing ferrules': 5092, // 1980 Raleigh Professional Mk V: Montlhery Pro (double eyelet; 5055 is a 1970 row)
     // 1984 Raleigh Competition 12 / Corsa 12: Weinmann A124 Super X (1978-83), as the 1983 Competition.
-    'weinmann high strength narrow section eyeletted alloy': [{ from: 1978, to: 1984, id: 7776 }],
+    'weinmann high strength narrow section eyeletted alloy': null, // rim model not named (2026-11-30)
     // 1978 Bianchi (Italian catalogue, labibleduvelocataloguesbianchi).
     'mavic special': null, // "speciale MAVIC": a special Mavic rim, not the Service des Courses row the substring hits
     'mavic special sport': [{ from: 1980, to: 1991, id: 5109 }], // 1981 Bianchi: Mavic Spéciale Sport tubular (c. 1980 catalogue, 400 g)
@@ -6217,7 +6217,7 @@ const COMPONENT_OVERRIDES = {
     // rim; the 210 H.P. is 18mm.
     'weinmann narrow alesa high pressure alloy': 7928, // Weinmann 256 Alesa H.P.
     'weinmann narrow section alesa high pressure alloy': 7928,
-    'weinmann narrow alloy high pressure': 7928,
+    'weinmann narrow alloy high pressure': null, // Alesa not named (2026-11-30)
     // 1982 Raleigh (UK "Racing Formula" lightweights).
     'mavic gp4 alloy sprint': 5069, // Team Replica: Mavic GP 4 (1980-91)
     // CSV cell carries a stray backslash ("27x1.25\  MICHELIN"), MySQL drops it on insert
@@ -6266,7 +6266,7 @@ const COMPONENT_OVERRIDES = {
     'campagnolo sigma crono hard anodized': 4969, // 1990 Bianchi Proto: Sigma Crono Oxide (1988-91)
     'mavic module e anodised': [{ from: 1975, to: 1984, id: 5087 }], // 1982 Peugeot PFN 10 S: Module E (Red Label)
     'mavic module e grey satin stainless spokes': [{ from: 1975, to: 1984, id: 5087 }], // 1983 Peugeot PSVN 10
-    'weinmann 700c narrow section': 7776, // 1981 Raleigh Super Course / Competition GS: A124 Super X, as 1978-80
+    'weinmann 700c narrow section': null, // rim model not named (2026-11-30)
     'weinmann concave section alloy': 7776, // 1982 Raleigh Gran Sport: A124, as the 1983 Gran Sport
     '7x type alloy 36°': 4923, // 1986 Raleigh Teton: Araya 7X, as the other 1986 Raleigh MTBs
     'pellet record du monde light alloy': 5189, // 1977 Peugeot (DE) PY 10/CP: Super Champion Record du Monde ("Pellet Super Champion" in the same catalogue)
@@ -6570,6 +6570,85 @@ const PEUGEOT_NAMED_FITMENTS = [
   ['1989 Peugeot catalogue', 'Brakes', 'CLB 47-60, white', 'CLB GL 47-60, white', 612, ['Mont Blanc']],
 ];
 for (const [catalogue, label, printed, value, id, bikes] of PEUGEOT_NAMED_FITMENTS) {
+  for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
+}
+
+// Raleigh generic catalogue wording: named from recorded evidence (sister
+// editions, group and year, track context) or unlinked (id null) where the
+// part is ambiguous. See known-catalogs/raleigh.md.
+const RALEIGH_NAMED_FITMENTS = [
+  ['1970 Raleigh catalogue', 'Crankset', 'Campagnolo 44/52T', 'Campagnolo Record 1049 44/52T', 1496, ['Professional Mk II DL 180', 'International DL 170']],
+  ['1971 Raleigh catalogue', 'Brakes', 'Weinmann Center pull No. 144', 'Weinmann Vainqueur 999 center pull No. 144', 7929, ['Record DL 130']],
+  ['1971 Raleigh catalogue', 'Crankset', 'Campagnolo 44/52T', 'Campagnolo Record 1049 44/52T', 1496, ['Professional Mk III DL 180', 'International DL 170']],
+  ['1971 Raleigh catalogue', 'Seatpost', 'Campagnolo 27.2mm', 'Campagnolo Record 1044 27.2mm', 5749, ['Professional Mk III DL 180', 'International DL 170']],
+  ['1972 Raleigh catalogue', 'Brakes', 'Weinmann Center Pull', 'Weinmann Vainqueur 999 center pull', 7929, ['Record DL 130']],
+  ['1972 Raleigh catalogue', 'Crankset', 'Campagnolo 44/52T', 'Campagnolo Record 1049 44/52T', 1496, ['Professional Mk IV DL 180', 'International DL 170']],
+  ['1972 Raleigh catalogue', 'Stem', 'Alloy TTT', '3ttt Record Pista (ARP2) alloy', 6420, ['Professional Track DL 175']],
+  ['1973 Raleigh catalogue', 'Crankset', 'Campagnolo 44/52T', 'Campagnolo Record 1049 44/52T', 1496, ['Professional Mk IV DL 180', 'International DL 170']],
+  ['1973 Raleigh catalogue', 'Freewheel', 'Campagnolo 15T', 'Campagnolo 763 steel sprocket 15T', 6380, ['Professional Track DL 175']],
+  ['1973 Raleigh catalogue', 'Rims', 'Weinmann Narrow Alloy High Pressure', 'Weinmann Narrow Alloy High Pressure', null, ['Gran Sport DL 160']],
+  ['1973 Raleigh catalogue', 'Stem', 'T.T.T. 110 M.M.', '3ttt Record Pista (ARP2) 110 mm', 6420, ['Professional Track DL 175']],
+  ['1974 Raleigh catalogue', 'Brakes', 'Weinmann Center Pull with Extension Levers', 'Weinmann Vainqueur 999 center pull with Extension Levers', 7929, ['Grand Prix DL 115 & DL 115L', 'Record DL 130 & DL 130L']],
+  ['1974 Raleigh catalogue', 'Brakes', 'Weinmann Center Pull with Lightened Q/R Levers', 'Weinmann Vainqueur 999 center pull with Lightened Q/R Levers', 7929, ['International DL 170', 'Competition Mk II DL 165']],
+  ['1974 Raleigh catalogue', 'Brakes', 'Weinmann Center Pull with Q/R Levers', 'Weinmann Vainqueur 999 center pull with Q/R Levers', 7929, ['Gran Sport DL 160', 'Super Course Mk II DL 100 & DL 100L']],
+  ['1974 Raleigh catalogue', 'Crankset', 'Campagnolo Cotterless', 'Campagnolo Record 1049 Cotterless', 1496, ['Professional Mk IV DL 180']],
+  ['1974 Raleigh catalogue', 'Crankset', 'Campagnolo Cotterless Alloy', 'Campagnolo Record 1049 Cotterless Alloy', 1496, ['International DL 170']],
+  ['1974 Raleigh catalogue', 'Freewheel', 'Campagnolo 15T x 1/8" Fixed', 'Campagnolo 763 steel sprocket 15T x 1/8" Fixed', 6380, ['Professional Track DL 175']],
+  ['1974 Raleigh catalogue', 'Seatpost', 'Campagnolo Alloy', 'Campagnolo Record 1044 Alloy', 5749, ['Professional Track DL 175', 'Professional Mk IV DL 180', 'International DL 170']],
+  ['1975 Raleigh catalogue', 'Freewheel', 'Campagnolo 15 Tooth Fixed', 'Campagnolo 763 steel sprocket 15 Tooth Fixed', 6380, ['Professional Track DL 175']],
+  ['1975 Raleigh catalogue', 'Handlebars', 'TTT Track Bend', '3ttt Record Competizione Track Bend', 2753, ['Professional Track DL 175']],
+  ['1975 Raleigh catalogue', 'Seatpost', 'Campagnolo Alloy', 'Campagnolo Record 1044 Alloy', 5749, ['Professional Track DL 175', 'Professional Mk IV DL 180', 'International DL 170']],
+  ['1976 Raleigh catalogue', 'Freewheel', 'Campagnolo 15 Tooth Fixed', 'Campagnolo 763 steel sprocket 15 Tooth Fixed', 6380, ['Professional Track DL 175']],
+  ['1976 Raleigh catalogue', 'Handlebars', 'TTT Track Bend', '3ttt Record Competizione Track Bend', 2753, ['Professional Track DL 175']],
+  ['1976 Raleigh catalogue', 'Seatpost', 'Campagnolo Alloy', 'Campagnolo Record 1044 Alloy', 5749, ['Professional Track DL 175', 'Professional Mk IV DL 180', 'International DL 170']],
+  ['1977 Raleigh catalogue', 'Brakes', 'Raleigh/Weinmann forged alloy centerpull with extension levers', 'Raleigh/Weinmann Vainqueur 999 forged alloy centerpull with extension levers', 7929, ['Record Limited']],
+  ['1977 Raleigh catalogue', 'Brakes', 'Raleigh/Weinmann forged alloy centerpull with quick release levers', 'Raleigh/Weinmann Vainqueur 999 forged alloy centerpull with quick release levers', 7929, ['Grand Prix']],
+  ['1977 Raleigh catalogue', 'Front Derailleur', 'Campagnolo Gran Sport alloy', 'Campagnolo Gran Sport 3600 alloy', 2276, ['Competition GS']],
+  ['1977 Raleigh catalogue', 'Pedals', 'Campagnolo alloy with reflector', 'Campagnolo Gran Sport 3700 alloy with reflector', 3688, ['Competition GS']],
+  ['1978 Raleigh catalogue', 'Brakes', 'Raleigh/Weinmann alloy center pull with Q.R. and extension levers', 'Raleigh/Weinmann Vainqueur 999 alloy center pull with Q.R. and extension levers', 7929, ['Super Grand Prix', 'Grand Prix']],
+  ['1978 Raleigh catalogue', 'Brakes', 'Raleigh/Weinmann alloy centerpull with extension levers', 'Raleigh/Weinmann Vainqueur 999 alloy centerpull with extension levers', 7929, ['Record Ace', 'Record FFS/PPS']],
+  ['1979 Raleigh catalogue', 'Brakes', 'Raleigh/Weinmann alloy centerpull with Q.R. and extension levers', 'Raleigh/Weinmann Vainqueur 999 alloy centerpull with Q.R. and extension levers', 7929, ['Grand Prix']],
+  ['1979 Raleigh catalogue', 'Brakes', 'Raleigh/Weinmann alloy centerpull with extension levers', 'Raleigh/Weinmann Vainqueur 999 alloy centerpull with extension levers', 7929, ['Record Ace']],
+  ['1980 Raleigh catalogue', 'Brakes', 'Raleigh/Weinmann alloy centerpull with Q.R. and extension levers', 'Raleigh/Weinmann Vainqueur 999 alloy centerpull with Q.R. and extension levers', 7929, ['Super Grand Prix', 'Grand Prix']],
+  ['1980 Raleigh catalogue', 'Rims', 'Mavic Professional with reinforcing ferrules', 'Mavic Montlhéry Pro with reinforcing ferrules', 5092, ['Professional Mk V']],
+  ['1981 Raleigh catalogue', 'Front Derailleur', 'Shimano 600 EX', 'Shimano 600EX Arabesque FD-6200', 2480, ['Criterium (12)']],
+  ['1981 Raleigh catalogue', 'Rear Derailleur', 'Shimano 600 EX', 'Shimano 600EX Arabesque RD-6200 short cage', 4468, ['Criterium (12)']],
+  ['1981 Raleigh catalogue', 'Rims', 'Weinmann 700C narrow section', 'Weinmann 700C narrow section', null, ['Super Course', 'Competition GS']],
+  ['1981 Raleigh catalogue', 'Seatpost', 'Campagnolo Strada', 'Campagnolo Record 1044 Strada', 5749, ['Professional']],
+  ['1982 Raleigh catalogue', 'Handlebars', 'Cinelli alloy bend', 'Cinelli 65 Criterium alloy bend', 2804, ['Team Replica 12', 'Gran Sport 12']],
+  ['1982 Raleigh catalogue', 'Rims', 'Weinmann concave section alloy', 'Weinmann A124 concave section alloy', 7776, ['Gran Sport 12']],
+  ['1982 Raleigh catalogue', 'Stem', 'Cinelli alloy', 'Cinelli 1A alloy', 6489, ['Team Replica 12', 'Gran Sport 12']],
+  ['1983 Raleigh catalogue', 'Freewheel', 'Sun Tour Wide Ratio 14-18-23-30-34T', 'SunTour Perfect wide ratio 14-18-23-30-34T', 2245, ['Royale 10', 'Royal 10']],
+  ['1983 Raleigh catalogue', 'Seatpost', 'Campagnolo Strada', 'Campagnolo Record 1044 Strada', 5749, ['Team Replica 12']],
+  ['1984 Raleigh catalogue', 'Front Derailleur', 'Huret ECO-S', 'Sachs Huret Club AS (Eco S set)', 8489, ['Stratos 10', 'Medale 5 & 10']],
+  ['1984 Raleigh catalogue', 'Rims', 'Weinmann Concave Section Eyeletted Alloy', 'Weinmann A124 Concave Section Eyeletted Alloy', 7776, ['Sirocco 12', 'Classic 15', 'Record Ace 12']],
+  ['1984 Raleigh catalogue', 'Rims', 'Weinmann High Strength Narrow Section Eyeletted Alloy', 'Weinmann High Strength Narrow Section Eyeletted Alloy', null, ['Competition 12', 'Corsa 12']],
+  ['1984 Raleigh catalogue', 'Seatpost', 'Campagnolo Strada', 'Campagnolo Record 1044 Strada', 5749, ['Team Replica 12']],
+  ['1985 Raleigh catalogue', 'Brake Levers', 'Shimano Z-levers with gum hoods', 'Shimano BL-Z306 Z-levers with gum hoods', 410, ['Portage']],
+  ['1985 Raleigh catalogue', 'Headset', 'Tange sealed headset', 'Tange Levin MTB-225 sealed headset', 3154, ['Portage']],
+  ['1986 Raleigh catalogue', 'Brakes', 'Shimano 600', 'Shimano 600', null, ['Competition']],
+  ['1986 Raleigh catalogue', 'Crankset', 'Shimano 600 52/42 170mm', 'Shimano 600EX FC-6207 52/42 170mm', 1798, ['Competition']],
+  ['1986 Raleigh catalogue', 'Front Derailleur', 'Shimano 600', 'Shimano 600EX FD-6207', 2481, ['Competition']],
+  ['1986 Raleigh catalogue', 'Headset', 'Hatta steel CP sealed', 'Hatta steel CP sealed', null, ['Seneca', 'Teton']],
+  ['1986 Raleigh catalogue', 'Headset', 'Shimano 600 alloy', 'Shimano 600EX HP-6207 alloy', 3090, ['Prestige', 'Competition']],
+  ['1986 Raleigh catalogue', 'Hubs', 'Shimano 600', 'Shimano 600EX HB-6207', 7551, ['Competition']],
+  ['1986 Raleigh catalogue', 'Pedals', 'Shimano 600', 'Shimano 600EX PD-6207', 3961, ['Competition']],
+  ['1986 Raleigh catalogue', 'Rear Derailleur', 'Shimano 600', 'Shimano 600EX RD-6207', 4470, ['Competition']],
+  ['1986 Raleigh catalogue', 'Shifters', 'Shimano 600', 'Shimano 600EX SL-6207', 6148, ['Competition']],
+  ['1987 Raleigh catalogue', 'Front Derailleur', 'Shimano 600 EX', 'Shimano 600EX FD-6207', 2481, ['Road Ace 12']],
+  ['1987 Raleigh catalogue', 'Rear Derailleur', 'Shimano 600 EX', 'Shimano 600EX RD-6208 SIS', 4471, ['Road Ace 12']],
+  ['1988 Raleigh catalogue', 'Crankset', 'Shimano Biopace 48/38/28', 'Shimano Deore FC-MT60 Biopace 48/38/28', 1809, ['Avanti']],
+  ['1988 Raleigh catalogue', 'Freewheel', '7 speed, 12-21 Cassette', 'Shimano 600 Ultegra CS-6400-7 7 speed, 12-21 Cassette', 1199, ['Road Ace Select']],
+  ['1989 Raleigh catalogue', 'Crankset', 'Shimano Biopace 48/38/28', 'Shimano Exage Trail FC-M350 Biopace 48/38/28', 7195, ['Touriste']],
+  ['1989 Raleigh catalogue', 'Freewheel', 'Cassette 7 speed 12-21t', 'Shimano 600 Ultegra CS-6400-7 cassette 7 speed 12-21t', 1199, ['Road Ace Select']],
+  ['1989 Raleigh catalogue', 'Freewheel', 'Cassette 7 speed 13-24t', 'Shimano Santé CS-5000 cassette 7 speed 13-24t', 7562, ['Record Ace Moderne']],
+  ['1989 Raleigh catalogue', 'Freewheel', 'Cassette 7 speed Hyperglide 13-30t', 'Shimano Deore XT-II CS-M732 cassette 7 speed Hyperglide 13-30t', 7641, ['Avanti']],
+  ['1989 Raleigh catalogue', 'Freewheel', 'Cassette 7 speed Hyperglide 13-30t', 'Shimano Mountain LX CS-MT62 cassette 7 speed Hyperglide 13-30t', 7630, ['Appalachian', 'Ozark']],
+  ['1989 Raleigh catalogue', 'Hubs', 'Shimano Q/R front', 'Shimano Q/R front', null, ['Touriste']],
+  ['1989 Raleigh catalogue', 'Hubs', 'Shimano alloy Q/R', 'Shimano alloy Q/R', null, ['Strada']],
+  ['1989 Raleigh catalogue', 'Hubs', 'Shimano alloy, front Q/R', 'Shimano alloy, front Q/R', null, ['Chinook']],
+];
+for (const [catalogue, label, printed, value, id, bikes] of RALEIGH_NAMED_FITMENTS) {
   for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
 }
 
