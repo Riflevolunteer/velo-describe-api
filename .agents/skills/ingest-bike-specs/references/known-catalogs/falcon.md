@@ -1,5 +1,18 @@
 # Falcon catalogs processed so far
 
+
+## Linked/unlinked spec audit — 2026-11-30, no changes
+
+Audited all live Falcon specs (1970–86). Every link has the correct category
+and names its part. The maker mismatches are aliases (G.B. for GB, ISCA for
+Iscaselle, Atom for Maillard, TH 300 SD for SR MTH-300SD) or Falcon's own
+W.P.B. saddle row 12904. The date flags are recorded calls: the 1986
+Strada 12 105 derailleurs (A105 service support into 1986), the provisional
+Tange Falcon headset 16130, and the provisional Atom 77 silver 2051
+freewheels. No unlinked value has a printed code or model name that
+identifies a single existing row. The only name match is the either/or
+"700C narrow section high pressure or Mavic Sprint" rim 19240.
+
 ## 1986 K2 SR handlebar — 2026-11-18
 
 After user approval, linked previously NULL spec 16365 `SR MTB-204` to component 11690, corroborated by the 1986 Koga brochure. [Source and validation](../../../ingest-component-catalog/references/source-hunts.md#log).
