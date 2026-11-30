@@ -8,6 +8,24 @@ Rule: a linked spec must name its part. The 1989 35° Anniversario stem
 Every other linked De Rosa value already names its part.
 `DE_ROSA_NAMED_FITMENTS` carries the change.
 
+**Audit follow-up, applied 2026-11-30 (user approved).** Five c. 1984 values
+(source 146) printed a group name but link to a part of another name. They
+were renamed; the links are unchanged:
+- C Record brakes 5974 `Campagnolo C-Record` → `Campagnolo Super Record 4061
+  (C-Record group)` (583).
+- C Record levers 5975 `Campagnolo C-Record` → `Campagnolo Super Record 4062
+  drilled (C-Record group)` (231).
+- Professional shifters 5997, pedals 5998 and hubs 6000, each printed
+  `Campagnolo Super Record`, now read `Campagnolo Record 1013/5N-6N`,
+  `Record 1037/A` and `Record 1034`, each with `(Super Record 4000/F)`
+  (6000, 3709, 3259).
+
+The evidence is the 2026-11-29 review below. The full audit found every other
+link and leave-unlinked decision already evidenced. The guarded SQL changed 5
+rows and its rerun changed 0. The regenerated 1984 SQL reloaded with 0
+changes. The comparison matched baseline, the integrity report had 0 errors
+and all 14 tests passed.
+
 ## c. 1984 De Rosa — `1984_derosa_spec.csv` (3 bikes, 48 specs, 22 linked)
 
 - Source: ebykr.com, "De Rosa c.1984 Catalog — C Record, Professional and

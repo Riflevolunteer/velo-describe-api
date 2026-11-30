@@ -6796,6 +6796,12 @@ for (const [catalogue, label, printed, value, id, bikes] of KALKHOFF_NAMED_FITME
 
 // 1989 De Rosa: the p. 5 close-up shows the 2002 marking on the pantographed stem.
 const DE_ROSA_NAMED_FITMENTS = [
+  // c. 1984: Campagnolo No. 18 / 18 bis group listings and the De Rosa photos (known-catalogs/derosa.md).
+  ['1984 De Rosa catalogue', 'Brakes', 'Campagnolo C-Record', 'Campagnolo Super Record 4061 (C-Record group)', 583, ['C Record']],
+  ['1984 De Rosa catalogue', 'Brake Levers', 'Campagnolo C-Record', 'Campagnolo Super Record 4062 drilled (C-Record group)', 231, ['C Record']],
+  ['1984 De Rosa catalogue', 'Shifters', 'Campagnolo Super Record', 'Campagnolo Record 1013/5N-6N (Super Record 4000/F)', 6000, ['Professional']],
+  ['1984 De Rosa catalogue', 'Pedals', 'Campagnolo Super Record', 'Campagnolo Record 1037/A (Super Record 4000/F)', 3709, ['Professional']],
+  ['1984 De Rosa catalogue', 'Hubs', 'Campagnolo Super Record', 'Campagnolo Record 1034 (Super Record 4000/F)', 3259, ['Professional']],
   ['1989 De Rosa catalogue', 'Stem', '3ttt, pantographed', '3ttt Attacco 2002, pantographed', 8309, ['35° Anniversario']],
 ];
 for (const [catalogue, label, printed, value, id, bikes] of DE_ROSA_NAMED_FITMENTS) {
