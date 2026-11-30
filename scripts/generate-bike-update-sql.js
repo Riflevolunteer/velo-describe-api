@@ -3191,7 +3191,7 @@ const COMPONENT_OVERRIDES = {
     'exage a450 52 42 biopace': 1835, // Corsa: FC-A450
     'shimano fc m730 biopace ii 48 38 28': 1810, // Randonneur: FC-M730, Deore XT
     'shimano 6400 ultegra high performance 42x52': [{ from: 1989, to: 1989, id: 1790 }], // 1989 Peugeot (FR) Galibier: FC-6400, as the 1988 New 600 pick
-    'shimano sport lx a 452 42x52': [{ from: 1989, to: 1989, id: 1835 }], // 1989 Peugeot (FR) Aspin: FC-A450, Exage Sport (printed "A 452")
+    'shimano sport lx a 452 42x52': [{ from: 1989, to: 1989, id: 1842 }], // 1989 Peugeot (FR) Aspin: printed A 452 = FC-A452, Sport LX (Shimano Aug 1988 Exage manual)
     'mavic 630 42x52': [{ from: 1989, to: 1989, id: 1641 }], // 1989 Peugeot (FR) Racing Team: Mavic 630 (narrow font, 1984-89)
     'shimano exage sport lx biopace 42x52': [{ from: 1988, to: 1989, id: 1835 }], // 1989 Peugeot (NL): FC-A450, Exage Sport
     'shimano exage mountain biopace sis 28x38x48': [{ from: 1987, to: 1989, id: 1833 }], // 1989 Peugeot (NL) Alpine Express: FC-M450
@@ -5100,7 +5100,7 @@ const COMPONENT_OVERRIDES = {
     // 1989 Raleigh (UK Lightweights catalogue, issue Jan 89): Santé 5000, 600 Ultegra 6400, 105 = 1050 / 1051 (7-speed) parts, Sport LX A452, Exage Action A350,
     // Deore XT II M732, Deore II MT62, Mountain LX M452, Exage Trail M350, Deore MT60.
     'shimano deore xt ii': 5892, // 1989 Avanti: SP-M730, Deore XT
-    'suntour xc alloy 300mm': 5935, // 1987 Peugeot (US): SunTour SP-2000, XC (300mm) (SunTour linking pass 2026-10-30)
+    'suntour xc alloy 300mm': 5936, // 1987 Peugeot (US) Cannon Ball Express: SP-XC00, XC 9000 (300mm), the 1987 SunTour post; SP-2000 is listed 1984-85 (user's call 2026-11-30)
     // Judgement calls, 2026-10-30 (user's go-ahead).
     'sakae super light alloy with adjusting clamp': 5852, // 1981 Raleigh Super Course: SR RY-P1SL III, Royal-P1 Super Light (1970-82, SR catalogue), not the 1970 velobase 5854
     'suntour alloy pillar and clamp': [{ bike: 'MB 2 Canyon Express', id: 5935 }], // 1984 Peugeot MB 2: SunTour SP-2000, XC (1984-85 ATB post)
@@ -5970,10 +5970,10 @@ const COMPONENT_OVERRIDES = {
     'ritchey z max': 8382, // Nth FS: Ritchey MegaBite Z-Max
     'ritchey megabite hardrive': 8383, // Ibex / Osprey: Ritchey MegaBite HardDrive
     // Tyre link pass 2026-10-26 (from /linkCoverage).
-    'peugeot route tubulars': 6812, // 1977-78 Peugeot: Peugeot Route by Hutchinson (only Route row)
+    'peugeot route tubulars': null, // 1977-78 Peugeot house tubular: stays unlinked (house-tyre rule; user 2026-11-30)
     'michelin bib 20 ts 28 x 1 1 16': 6830, // 1982 Peugeot PH 12: Michelin BIB TS-20, as the 1983-84 PH 12
     'vittoria formula 1 tubulars': 6875, // 1990 Bianchi Pista: Vittoria Competition Formula Uno
-    'challenge skinwall 27 x 1 1 8': 6846, // 1983 Peugeot UO 9 Super Sport: Peugeot Challenge (only Challenge row)
+    'challenge skinwall 27 x 1 1 8': null, // 1983 Peugeot UO 9 Super Sport house tyre: stays unlinked (user 2026-11-30)
   },
   'Wheel(sets)': {
     'campagnolo shamal': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 6962 }], // Tubular tyres in the same spec table.
@@ -6486,6 +6486,7 @@ for (const [catalogue, label, printed, value, id, bikes] of FALCON_NAMED_FITMENT
 // editions, group tier, maker leaflets, misprints) or unlinked (id null) where
 // only a matcher assumption supported the link. See known-catalogs/peugeot.md.
 const PEUGEOT_NAMED_FITMENTS = [
+  ['1988 Peugeot catalogue', 'Pedals', 'Sakae SP 452, alu, serrated', 'Sakae SP 452, alu, serrated', 11342, ['VTT 4 L \'Alpine Express\'']],
   ['1974 Peugeot catalogue', 'Front Derailleur', 'Simplex Super LJ', 'Simplex Super LJ A500', 2587, ['PX 10 LE', 'PX 60']],
   ['1974 Peugeot catalogue', 'Handlebars', 'Philippe Dural', 'Philippe Dural', null, ['PX 60']],
   ['1974 Peugeot catalogue', 'Rear Derailleur', 'Simplex Super LJ', 'Simplex Super LJ 5000', 4650, ['PX 10 LE', 'PX 60']],

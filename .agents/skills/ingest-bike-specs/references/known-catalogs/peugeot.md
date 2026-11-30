@@ -1,5 +1,38 @@
 # Peugeot catalogs processed so far
 
+
+## Linked/unlinked spec audit — applied 2026-11-30, user approved
+
+Audited all live Peugeot specs (1970–89). Every link has the correct category.
+Most date flags come from the W-suffix edition held as 1987, or from 1988
+Helicomatic and Rival fitments a year past their rows. The Tange Falcon
+headsets follow the recorded family-level policy. Maker mismatches are
+aliases: Spidel for Simplex, Stronglight or Mafac; Atax for Philippe;
+Normandy for Maillard; Ideale for Tron & Berthet. Changes:
+
+- **1989 Aspin crank 17518** `Shimano Sport LX A 452, 42x52`: 1835 FC-A450 →
+  1842 FC-A452 Sport LX. Shimano's Aug 1988 Exage manual separates Exage
+  Sport (A450) from Sport LX (A452), and the printed code is A452. This
+  supersedes the earlier "Sport LX → A450 series" override for the crank only.
+  The Aspin parts printed A 450, A 453 or a shared code keep their links.
+- **1988 VTT 4 L 'Alpine Express' 17006** `Sakae SP 452, alu, serrated`:
+  NULL → 11342 SR SP-452, as the Raleigh Seneca and Falcon Terra Runner.
+- **1987 US Cannon Ball Express seatpost 15901** `Suntour XC alloy, 300mm`:
+  5935 SP-2000 XC (1984–85) → 5936 SP-XC00 XC 9000 (1987–91), the 1987
+  SunTour post. User's call; this clears its date flag.
+- **House tubulars unlinked:** 1977–78 `Peugeot Route tubulars` 9784, 9822,
+  9841, 9936, 9973 and 10010 were unlinked from 6812, and 1983 UO 9
+  `Challenge skinwall` 11710 from 6846. These were coverage-pass links from
+  2026-10-26 to bare Velobase rows, before the 2026-10-31 rule that house
+  tyres stay unlinked. Their generator keys are now null. The 1987 US
+  Challenge gumwalls and all Trophy tubulars were already unlinked.
+
+Validation: the guarded SQL changed 10 rows and its rerun changed 0. The
+regenerated 1977 DE, 1978, 1983, 1987 US, 1988 and 1989 FR SQL reloaded with
+0 changes. The comparison matched baseline, and the integrity report had 0
+errors; the only difference is the cleared 15901 date flag. All 14 tests
+passed.
+
 ## 1971–74 country and CSV split assessment — 2026-11-20
 
 The existing FR assignment for these four sources was the user's call and is
