@@ -1,5 +1,26 @@
 # Pinarello catalogue sources
 
+
+## Linked/unlinked spec audit — applied 2026-11-30, user approved
+
+Audited all live Pinarello specs. Every link has the correct category, no
+date conflicts exist, and no value prints a group different from its
+linked part. Every open value has a recorded decision in the sections
+below. One hold was revisited on the user's call:
+
+- c. 1990 Montello Record 26165 and Record Noir 26149 (source 497)
+  `Campagnolo C Record` seatposts: NULL → 5738 A0R2, renamed `Campagnolo C
+  Record A0R2 aero seatpost`. Campagnolo's January 1991 brochure p. 6 lists
+  the 180 mm A0R2 as standard and 130 mm as optional, as its Nov 1987 Record
+  brochure and c. 1988 dealer book do. This is standard group equipment
+  rather than a stated length, as with the 1989 De Rosa 6029. It supersedes
+  the c. 1990 load's NULL hold. The scoped null guards in the generator's
+  Seat Posts block were replaced by `PINARELLO_NAMED_FITMENTS`.
+
+Validation: the guarded SQL changed 2 rows and its rerun changed 0. The
+regenerated c. 1990 SQL reloaded with 0 changes. The comparison matched
+baseline, the integrity report had 0 errors and all 14 tests passed.
+
 ## Generic linked wording review — 2026-11-30, no changes
 
 Under the rule that a linked spec must name its part, every linked Pinarello
@@ -44,7 +65,8 @@ Loaded nine bikes, 16 existing labels, 140 specs, 49 validated links:
 - Montello C-Record FD2283/RD4133/crank1482/brakes560/levers214; Noir's explicit
   SGR pedals3694, ordinary Record's group pedals3693. R010 rear selection
   follows existing c.1990 group mappings; dating is qualified, not independent
-  introduction proof. C-Record post length is unspecified (5737/5738), held NULL.
+  introduction proof. C-Record post length is unspecified (5737/5738), held NULL (superseded
+  2026-11-30: linked 5738 as standard group equipment, see the audit above).
   Noir is the bike name, not evidence for Century group components.
 - Croce d'Aune: FD2288/RD4112/crank1489/post5742/brakes567/levers223/pedals3703.
 - Chorus: FD2286/RD4108/crank1487/post5742/brakes565/levers220/pedals3700.

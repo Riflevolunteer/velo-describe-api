@@ -5210,8 +5210,6 @@ const COMPONENT_OVERRIDES = {
     'campagnolo c record': [
       { bike: 'C Record', from: 1984, to: 1984, id: 5738 }, // De Rosa p. 4 styled profile, Campagnolo No. 18 bis standard 316/101.
       { bike: '35° Anniversario', from: 1989, to: 1989, id: 5738 }, // A0R2 is the basic styled post in Campagnolo's c. 1988 dealer book.
-      { bike: 'Montello Record Noir', from: 1990, to: 1990, id: null },
-      { bike: 'Montello Record', from: 1990, to: 1990, id: null },
       { to: 1991, id: 5737 }, // C-Record aero, 130 mm.
       { from: 1992, to: 1995, id: 7037 }, // SP-RE Record (1992 Bianchi JP).
     ],
@@ -6805,6 +6803,15 @@ const DE_ROSA_NAMED_FITMENTS = [
   ['1989 De Rosa catalogue', 'Stem', '3ttt, pantographed', '3ttt Attacco 2002, pantographed', 8309, ['35° Anniversario']],
 ];
 for (const [catalogue, label, printed, value, id, bikes] of DE_ROSA_NAMED_FITMENTS) {
+  for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
+}
+
+// Pinarello group wording named from the approved fitment evidence in known-catalogs/pinarello.md.
+const PINARELLO_NAMED_FITMENTS = [
+  // c. 1990: A0R2 180 mm is the standard C-Record post (Campagnolo Jan 1991 p. 6), as the 1989 De Rosa.
+  ['Pinarello catalogue (c.1990)', 'Seatpost', 'Campagnolo C Record', 'Campagnolo C Record A0R2 aero seatpost', 5738, ['Montello Record', 'Montello Record Noir']],
+];
+for (const [catalogue, label, printed, value, id, bikes] of PINARELLO_NAMED_FITMENTS) {
   for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
 }
 
