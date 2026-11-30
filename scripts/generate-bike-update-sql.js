@@ -6453,6 +6453,44 @@ const MAKER_SPEC_IDENTIFICATIONS = {
   ],
 };
 
+// Falcon generic catalogue wording named from the evidence in
+// known-catalogs/falcon.md (sister-model text, parts lists and photographs).
+const FALCON_NAMED_FITMENTS = [
+  ['1970 Falcon catalogue', 'Brakes', 'Weinmann centre pull', 'Weinmann Vainqueur 999 centre pull', 7929, ['Paragon Sports Model 60', 'Paragon Sports Model 61', 'Black Diamond Model 70', 'Black Diamond Model 71', 'Model 66']],
+  ['1970 Falcon catalogue', 'Brakes', 'Weinmann centre pull, quick release', 'Weinmann Vainqueur 999 centre pull, quick release', 7929, ['Olympic Model 78']],
+  ['1970 Falcon catalogue', 'Brakes', 'Weinmann Q/R', 'Weinmann Vainqueur 999 centre pull, Q/R', 7929, ['San Remo Model 76']],
+  ['1970 Falcon catalogue', 'Crankset', 'Campagnolo cotterless', 'Campagnolo Record Strada 1049 cotterless', 1496, ['San Remo Model 76']],
+  ['1970 Falcon catalogue', 'Headset', 'Campagnolo Head Fittings', 'Campagnolo Record Strada 1039 head fittings', 2963, ['San Remo Model 76']],
+  ['1970 Falcon catalogue', 'Hubs', 'Campagnolo quick release', 'Campagnolo Record 1035 high flange quick release', 3260, ['San Remo Model 76']],
+  ['1970 Falcon catalogue', 'Pedals', 'Quill pattern', 'Campagnolo Record Strada 1037 quill pattern', 3708, ['San Remo Model 76']],
+  ['1970 Falcon catalogue', 'Saddle', 'Butt leather on Q.R. seat pillar', 'W.P.B. S.57 butt leather saddle on Q.R. seat pillar', 12904, ['San Remo Model 76']],
+  ['1970 Falcon catalogue', 'Tyres', 'Clement tubular', 'Clément Criterium Cotone 12 bis tubular', 8972, ['San Remo Model 76']],
+  ['1973 Falcon catalogue', 'Brakes', 'Centre pull', 'Weinmann Vainqueur 999 centre pull', 7929, ['San Remo Model 94']],
+  ['1973 Falcon catalogue', 'Brakes', 'Weinmann centre pull', 'Weinmann Vainqueur 999 centre pull', 7929, ['San Remo Model 80', 'Black Diamond Model 70', 'Black Diamond Model 71']],
+  ['1973 Falcon catalogue', 'Crankset', 'Cotterless single type', 'Campagnolo Record Pista 1051 cotterless single', 1505, ['San Remo Model 96', 'San Remo Model 98']],
+  ['1973 Falcon catalogue', 'Hubs', 'Campagnolo quick release', 'Campagnolo Record 1035 high flange quick release', 3260, ['San Remo Model 76']],
+  ['1973 Falcon catalogue', 'Hubs', 'Campagnolo single sided track', 'Campagnolo Record Pista 1036 high flange single sided track', 3270, ['San Remo Model 96', 'San Remo Model 98']],
+  ['1973 Falcon catalogue', 'Pedals', 'Campagnolo track pattern', 'Campagnolo Record Pista 1038 track pattern', 3711, ['San Remo Model 96', 'San Remo Model 98']],
+  ['1974 Falcon catalogue', 'Brakes', 'Weinmann centre pull', 'Weinmann Vainqueur 999 centre pull', 7929, ['San Remo Model 80', 'Black Diamond Model 70', 'Black Diamond Model 71', 'San Remo Model 94', 'Model 84']],
+  ['1974 Falcon catalogue', 'Crankset', 'Cotterless single type', 'Campagnolo Record Pista 1051 cotterless single', 1505, ['San Remo Model 96', 'San Remo Model 98']],
+  ['1974 Falcon catalogue', 'Hubs', 'Campagnolo quick release', 'Campagnolo Record 1035 high flange quick release', 3260, ['San Remo Model 76']],
+  ['1974 Falcon catalogue', 'Hubs', 'Campagnolo single sided track', 'Campagnolo Record Pista 1036 high flange single sided track', 3270, ['San Remo Model 96', 'San Remo Model 98']],
+  ['1974 Falcon catalogue', 'Pedals', 'Campagnolo track pattern', 'Campagnolo Record Pista 1038 track pattern', 3711, ['San Remo Model 96', 'San Remo Model 98']],
+  ['1973 Falcon catalogue', 'Brakes', 'Weinmann centre pull with lever 144', 'Weinmann Vainqueur 999 centre pull with lever 144', 7929, ['Olympic Model 78']],
+  ['1973 Falcon catalogue', 'Crankset', 'Cotterless', 'Campagnolo Record Strada 1049 cotterless', 1496, ['San Remo Model 76']],
+  ['1974 Falcon catalogue', 'Brakes', 'Weinmann centre pull with hooded levers', 'Weinmann Vainqueur 999 centre pull with hooded levers', 7929, ['Model E.C.72']],
+  ['1974 Falcon catalogue', 'Crankset', 'Campagnolo cotterless', 'Campagnolo Record Strada 1049 cotterless', 1496, ['San Remo Model 76']],
+  ['1978 Falcon catalogue', 'Brakes', 'Alloy centre pull with dual safety levers', 'Weinmann Vainqueur 999 alloy centre pull with dual safety levers', 7929, ['Black Diamond Model 70', 'Black Diamond Model 71']],
+  ['1978 Falcon catalogue', 'Brakes', 'Centre pull with Q/R lever and rubber hoods', 'Weinmann Vainqueur 999 centre pull with Q/R lever and rubber hoods', 7929, ['Olympic Model 78', 'Olympic Model 79']],
+  ['1978 Falcon catalogue', 'Seatpost', 'Campagnolo seat pillar', 'Campagnolo Record 1044 seat pillar', 5749, ['San Remo Equipe Model 76']],
+  ['1986 Falcon catalogue', 'Freewheel', 'Atom 13/21 six speed silver', 'Atom 77 13/21 six speed silver', 2051, ['Strada 12', 'Triathlon Competitor 12', 'Triomphe 12']],
+  ['1986 Falcon catalogue', 'Tyres', '700C x 22 Hutchinson white wall', 'Hutchinson HP22 700C x 22 white wall', 10972, ['Laser', 'Team Equipe', 'Challenger 12', 'Strada 12', 'Triathlon Competitor 12', 'Triomphe 12']],
+  ['Falcon Eddy Merckx brochure (c. 1973)', 'Brakes', 'Weinmann centre-pull.', 'Weinmann Vainqueur 999 centre-pull', 7929, ['Eddy Merckx Club Special Model 108', 'Eddy Merckx Club Special Ladies Model 109', 'Eddy Merckx Special Model 110', 'Eddy Merckx Special Ladies Model 111']],
+];
+for (const [catalogue, label, printed, value, id, bikes] of FALCON_NAMED_FITMENTS) {
+  for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
+}
+
 // Shared by SQL generation and the read-only live-DB comparison.
 function buildCataloguePlan(files, componentRecords, brandNames) {
   const brands = new Set();

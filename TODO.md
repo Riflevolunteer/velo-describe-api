@@ -24,7 +24,8 @@ Keep actions here; use [existing notes](.agents/skills/ingest-component-catalog/
 ## Data quality
 
 - Standardise hub records across the database to one component per hub model and separate Front Hub and Rear Hub bike links. Audit existing paired records and links, retain the original catalogue wording, and represent documented hubsets by grouping their front and rear components. Backfill each position where fitment evidence supports it, and validate the migration and catalogue regeneration. [Existing hub overlap review](.agents/skills/ingest-component-catalog/references/known-catalogs/shimano.md#1995-full-range-reconciliation--applied-and-validated-2026-11-22).
-- Continue comparing descriptions at the 255-character limit and generic bike-link identities with source evidence using `quality-report.js`.
+- Continue comparing descriptions at the 255-character limit using `quality-report.js`.
+- Review linked bike specs whose value does not name the linked part. Work one catalogue at a time, starting with Peugeot, then Raleigh, Miyata, Motobecane, Bianchi, Colnago, MBK, Battaglin, Cinelli, Pinarello, Kalkhoff and De Rosa. Where the evidence identifies the part, rename the value to it and keep the link (Falcon pattern, `FALCON_NAMED_FITMENTS`). Otherwise clear the link and keep the catalogue text. Find candidates by comparing the value's tokens with the component's distinctive title tokens; spelling and part-code variants are false positives. [Falcon precedent](.agents/skills/ingest-bike-specs/references/known-catalogs/falcon.md#generic-wording-named-from-evidence--applied-2026-11-30).
 
 ## Waiting for distinguishing evidence
 

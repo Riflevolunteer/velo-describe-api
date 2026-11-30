@@ -501,6 +501,35 @@ After user approval, retained the 31 existing links and added the nine links bel
 
 Live readback verified all eleven formerly NULL links, fork spec 5064 in place, and the two new specs and their sources. The maintained range CSV gained the two supplementary fields. The regenerated load reproduced 21 bikes, 208 specs and 44 links. Both the six-statement change set and the 544-statement normal load reran with zero changes. The comparison of 24,839 specs across 118 loaded catalogues reproduced the same 15 pre-existing differences outside these sources. The live quality report found zero errors and no findings on the changed rows. All 14 test files passed.
 
+## Generic wording named from evidence — applied 2026-11-30
+
+User rule: a linked spec must name the part it links to. Where the evidence
+above identifies the part, the generic catalogue wording is replaced by that
+name and the link stays; with no identifying evidence the link would be
+cleared. All 58 flagged Falcon links had evidence, so none were cleared. The
+generator reproduces the names from the printed CSV values through
+`FALCON_NAMED_FITMENTS`.
+
+- **Weinmann centre-pulls → 7929** (1970, 1973, 1974, 1978 and the c. 1973
+  Merckx 108–111): values now read `Weinmann Vainqueur 999 centre pull …`
+  and keep the printed lever wording. Evidence: Falcon prints 999 on Models
+  92 and 78, the lever-144 note, the Holdsworth listings and the dated 610/750
+  calipers recorded above. Lever models and reaches remain unspecified.
+- **Campagnolo road/track parts:** San Remo 76 hubs → `Campagnolo Record 1035
+  high flange quick release` (3260), cotterless → `Campagnolo Record Strada
+  1049 cotterless` (1496), 1970 pedals, headset and 1978 pillar → 1037, 1039 and
+  1044. San Remo 96/98 → `Campagnolo Record Pista 1036 high flange single
+  sided track` (3270), `… Pista 1051 cotterless single` (1505) and `… Pista
+  1038 track pattern` (3711). Measured against the 27-inch wheel, the 1973
+  pp. 2–3 photographs show front flanges of about 70–80 mm, so they are high
+  flange, not the low-flange 1034 or 1036/2.
+- **Other:** 1970 San Remo 76 tyre → `Clément Criterium Cotone 12 bis
+  tubular`, saddle → `W.P.B. S.57 butt leather saddle on Q.R. seat pillar`.
+  The 1986 tyres → `Hutchinson HP22 700C x 22 white wall` and freewheels →
+  `Atom 77 13/21 six speed silver` keep their provisional status.
+- Values that already name the model stay as printed: Campagnolo Sport,
+  Velox, large-flange Q/R hubs, Sugino TVP, SR SP513C and TH 300 SD.
+
 ## Scope pass — 2026-10-24
 
 - Deleted as utility bikes (user decision), with their 34 specs (none linked), and added to NON_ROAD_SKIP: 1973 Super Tourist Model 82 / 83 (all-rounder bars, Sturmey-Archer 3-speed, mattress saddle, Bluemels) and 1974 Tourist Model 82 / 83 (all-rounder bars, 5-speed with AW 3-speed option, mattress saddle, Bluemels, Endrick steel rims). Same pattern as the Super-Tourist De Luxe 88 / 89 dropped 2026-10-17. Ladies' drop-bar models (Black Diamond 71, Model 69) stay.
