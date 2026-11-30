@@ -1,5 +1,52 @@
 # Bianchi catalogs processed so far
 
+## Linked/unlinked spec audit — applied 2026-11-30, user approved
+
+Audited every live Bianchi spec. Linked specs were checked for label/category
+fit, maker/model agreement with the component and date conflicts. Unlinked
+values with a maker and model were searched against the DB. All linked
+labels match their component category. The date conflicts are already
+documented fitment calls or open evidence items. The maker/model mismatches
+are aliases (TTT/3ttt, SR/SunTour, Sansin/SunTour) or reviewed group-keyed
+links.
+
+[SunTour 1991 p.6](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1991_-_page_6_main_image.jpg)
+(source 509) lists the XC-Pro chain as **CH-AP10** (code 50670116, silver and
+black, 325 g/116 links). It offers 12–28T only as the CS-AP00-S7 cassette;
+the FW-AL10-S7 freewheel starts at 13T. Changes (generator
+`BIANCHI_NAMED_FITMENTS`, source 508 unless noted):
+
+- 1991 US Equinox 26494 and Grizzly 26681 `SunTour Accushift Plus PRO`
+  NULL → 1419, renamed `SunTour CH-AP10 Accushift Plus PRO`. Both are XC-Pro
+  builds.
+- 1991 US Equinox 26493 `SunTour Accushift Plus 12-28T, 7-speed` NULL → 1222,
+  as Grizzly 26680. Both renamed `SunTour CS-AP00-S7 Accushift Plus 12-28T,
+  7-speed` (Grizzly keeps its en dash). 26680's link is unchanged.
+- 1991 US Premio 26657 `Shimano Hyperglide 20 36H` NULL → 3528 FH-HG20. The
+  printed name is the code, as the Forza's Hyperglide 50 → FH-HG50.
+- 1990 Pista 7128 (source 168) and 1991 US Pista 26820 `Ofmega Pista 36H`
+  3445 → NULL. The text names only the maker and "Pista". 3445 (Super
+  Competizione Track) is a bare Velobase row with no dates or catalogue
+  evidence. 1987 Pista 1174 (source 46) `Ofmega Competizione Pista` was
+  also unlinked from 3445: "Competizione" is not "Super Competizione". The
+  `ofmega pista 36h` and `ofmega competizione pista` overrides were removed,
+  and 3445 now has no links. This supersedes the 1987 "Ofmega Competizione
+  Pista hubs → Super Competizione Track" matcher call below.
+- Left unlinked: Equinox hubs 26491 `SunTour XC-Pro 36H` (the FH-XP00 /
+  FH-XP01 generation question as Grizzly 26678); JP Grizzly 19548 / Sika
+  19584 `SunTour, silver/black` chains (no model). Named parts without rows
+  (Kalloy SP-24x/25x, Viscount 2285, H.L./J.Y./KA stems, ITM Krono, Martano
+  G-P80, Ukai 22A, CST/IRC Triathlete tyres, Avocet Gelflex M20) await maker
+  catalogues; see source-hunts.md for the earlier empty hunts.
+
+Validation: the guarded SQL changed 7 rows, plus 1 for 1174, and reruns
+changed 0. The regenerated 1987, 1990 and 1991 US CSV SQL reloaded with 0
+changes. The
+118-catalogue comparison matched baseline (15 Huret losses). The integrity
+report had 0 errors; its one new review flag is 26493's cassette under a
+Freewheel label, as 26680. All 14 tests passed. To restore, reverse each
+guarded UPDATE and the generator entries.
+
 ## Generic linked wording — named or unlinked, applied 2026-11-30
 
 Rule: a linked spec must name its part. 56 specs changed: 52 named and 4

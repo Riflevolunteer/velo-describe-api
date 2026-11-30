@@ -1981,7 +1981,6 @@ const COMPONENT_OVERRIDES = {
     ],
     'campagnolo chorus 36h': [{ from: 1987, to: 1991, id: 3249 }], // 722/101 Chorus freewheel hub (Regina freewheel)
     'campagnolo athena 36h': [{ from: 1988, to: 1991, id: 3236 }], // D300, Athena
-    'ofmega pista 36h': [{ from: 1980, to: 1991, id: 3445 }], // Super Competizione Track (high flange), as 1987 Pista
     'ofmega super corsa 36 holes': [{ from: 1981, to: 1985, id: 11003 }], // 1981 Bianchi Sprint/81: Ofmega Super Corsa hubs (Guida '85/86; row dated 1981 from this spec)
     // 1982 Bianchi US racing brochure (saarf.london).
     'campagnolo record pista': 3270, // Campagnolo 1036, Record Pista (high flange), as the 1983 Super Pista
@@ -2078,7 +2077,6 @@ const COMPONENT_OVERRIDES = {
     'campagnolo new victory': 3281, // Campagnolo Victory 422 (low flange)
     'shimano dura ace': [{ bike: 'Team Pista', from: 1985, to: 1985, id: null }, { from: 1984, to: 1989, id: 3560 }, { from: 1990, id: 3562 }], // HB-7400-R/F freewheel hub / FH-7403-HG Hyperglide
     'shimano 105': [{ to: 1989, id: 3524 }, { from: 1990, to: 1992, id: 3527 }, { from: 1993, id: 7761 }], // HB-1050 / FH-1055-HG 105SC / FH-1056-HG 8-speed (1993 Bianchi Virata)
-    'ofmega competizione pista': 3445, // Ofmega Super Competizione Track (high flange)
     // 1993 Bianchi (spoke counts stripped from the CSV).
     'campagnolo chorus': [{ bike: 'C910 Kevlight', from: 1988, to: 1988, id: 3249 }, { from: 1987, to: 1987, id: 3249 }, { id: 3250 }], // Campagnolo FH-00CH / HB-00CH, Chorus; 1987 Peugeot (FR) Chorus: 722/101 (1987-91)
     'campagnolo veloce': 3279, // Campagnolo HB-00VL / HF-00VL, Veloce
@@ -6683,6 +6681,7 @@ const BIANCHI_NAMED_FITMENTS = [
   ['1982 Bianchi catalogue', 'Stem', 'T.T.T. track', 'T.T.T. track', null, ['Super Pista']],
   ['1985 Bianchi catalogue', 'Pedals', 'Ofmega Competizione', 'Ofmega Competizione 9600 quill', 8783, ['Speciale-II', 'Rekord 26']],
   ['1987 Bianchi catalogue', 'Brakes', 'Shimano 600', 'Shimano 600', null, ['Limited']],
+  ['1987 Bianchi catalogue', 'Hubs', 'Ofmega Competizione Pista', 'Ofmega Competizione Pista', null, ['Pista']],
   ['1989 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide silver 12-28T 7-speed', 'Shimano CS-M732 Hyperglide silver 12-28T 7-speed', 7641, ['Equinox']],
   ['1989 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide silver 13-28T 7-speed', 'Shimano CS-M732 Hyperglide silver 13-28T 7-speed', 7641, ['Super Grizzly']],
   ['1989 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide silver 13-28T 7-speed', 'Shimano CS-MT62 Hyperglide silver 13-28T 7-speed', 7630, ['Grizzly', 'Incline']],
@@ -6700,6 +6699,12 @@ const BIANCHI_NAMED_FITMENTS = [
   ['1990 Bianchi catalogue', 'Pedals', 'Ofmega Quattro', 'Ofmega Vantage (Quattro)', 3885, ['Campione d\'Italia']],
   ['1991 Bianchi (US) catalogue', 'Cassette', 'Shimano Hyperglide 13–23T 7-speed cassette', 'Shimano CS-HG90 Hyperglide 13–23T 7-speed cassette', 1202, ['Virata']],
   ['1991 Bianchi (US) catalogue', 'Cassette', 'Shimano Hyperglide 13–23T 7-speed cassette', 'Shimano CS-HG50 Hyperglide 13–23T 7-speed cassette', 1195, ['Forza', 'Premio']],
+  ['1990 Bianchi catalogue', 'Hubs', 'Ofmega Pista 36H', 'Ofmega Pista 36H', null, ['Pista']],
+  ['1991 Bianchi (US) catalogue', 'Chain', 'SunTour Accushift Plus PRO', 'SunTour CH-AP10 Accushift Plus PRO', 1419, ['Equinox', 'Grizzly']],
+  ['1991 Bianchi (US) catalogue', 'Freewheel', 'SunTour Accushift Plus 12-28T, 7-speed', 'SunTour CS-AP00-S7 Accushift Plus 12-28T, 7-speed', 1222, ['Equinox']],
+  ['1991 Bianchi (US) catalogue', 'Freewheel', 'SunTour Accushift Plus 12–28T, 7-speed', 'SunTour CS-AP00-S7 Accushift Plus 12–28T, 7-speed', 1222, ['Grizzly']],
+  ['1991 Bianchi (US) catalogue', 'Hubs', 'Ofmega Pista 36H', 'Ofmega Pista 36H', null, ['Pista']],
+  ['1991 Bianchi (US) catalogue', 'Hubs', 'Shimano Hyperglide 20 36H', 'Shimano Hyperglide 20 36H', 3528, ['Premio']],
   ['1991 Bianchi (US) catalogue', 'Shifters', 'Accushift Plus Express', 'SunTour X-Press SL-XL10 Accushift Plus', 7970, ['Ibex']],
   ['1991 Bianchi (US) catalogue', 'Shifters', 'Accushift Plus Express', 'SunTour X-Press SL-XM10 Accushift Plus', 7972, ['Nyala', 'Ocelot']],
   ['1991 Bianchi catalogue', 'Cassette', 'Shimano HG 12-28T 7-speed', 'Shimano CS-HG70 HG 12-28T 7-speed', 7567, ['Peregrine']],

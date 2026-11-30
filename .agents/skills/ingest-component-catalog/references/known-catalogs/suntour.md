@@ -1017,6 +1017,10 @@ Bianchi import. Page numbers below are printed. [Maker scan](https://www.disrael
   English/Italian 25.4mm x 24TPI, JIS or ISO crown race. VeloBase model
   HS-XP01; follows 1990 HS-XP00 (11020).”
 
+- P. 6 lists the XC-Pro chain as CH-AP10 (code 50670116, silver and black,
+  325 g/116 links). 1991 US Bianchi Equinox/Grizzly `Accushift Plus PRO`
+  chains link to 1419 on this evidence (2026-11-30, see bianchi.md).
+
 The hub scan found no new near-pair candidates. The live spec and the
 generator agree on 12229. The SQL replay affected zero rows.
 [Fitment, provenance and full-batch checks](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#1991-us-component-follow-up--applied-and-validated)
