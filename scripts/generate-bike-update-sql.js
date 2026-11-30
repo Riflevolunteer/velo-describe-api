@@ -4027,7 +4027,7 @@ const COMPONENT_OVERRIDES = {
     'forged alloy': null, // generic; substring-hits the 1950s GB Hiduminium spearpoint
     'sr ax; ah': 7901, // Sakae/Ringyo (SR) AX-AH, Apex (SR No. 18; 1981 Kalkhoff)
     // 1975 Motobecane: the Giro d'Italia bar was paired with the 1A stem; the winged-"C" 1A starts 1978.
-    "cinelli giro d'italia": [{ to: 1977, id: 6487 }, { from: 1978, id: 6489 }], // Cinelli 1A (Cinelli Milano logo / winged "C" logo)
+    "cinelli giro d'italia": null, // the bar name does not identify the stem (1A or 1R), 2026-11-30
     // 1981 Kalkhoff. Cinelli's "Super Record" stem is the 1R (1/Record).
     'cinelli super record': 6491, // Cinelli 1R (1/Record)
     'shimano 600 ax': 6674, // Shimano HS-6300, 600 AX
@@ -4315,8 +4315,8 @@ const COMPONENT_OVERRIDES = {
     // the SunTour levers are dated by the '73-'75 Products catalogues. The
     // Simplex Prestige stem lever has no 1970s row, so it stays unlinked.
     'sun tour stem power shifter': 6263, // SunTour 3080, PUB-10
-    'sun tour down tube ratchet shifter': 8056, // SunTour 3553, PDL-M
-    'sun tour down tube ratchet shifters': 8056,
+    'sun tour down tube ratchet shifter': null, // PDL-M or hooded PDL-S (2026-11-30)
+    'sun tour down tube ratchet shifters': null,
     'huret challenger stem shifter': 6073, // Huret Challenger levers 1725-1782 (down tube / stem), 1975
     // SunTour No. 61 (Sep 1983): UB-10 is the UBN-10 stem lever LD-3000 (1985 Raleigh)
     'suntour ub 10 stem mount': 6288, // SunTour LD-3000, UB-10 / UBN-10 (stem)
@@ -6649,6 +6649,24 @@ const RALEIGH_NAMED_FITMENTS = [
   ['1989 Raleigh catalogue', 'Hubs', 'Shimano alloy, front Q/R', 'Shimano alloy, front Q/R', null, ['Chinook']],
 ];
 for (const [catalogue, label, printed, value, id, bikes] of RALEIGH_NAMED_FITMENTS) {
+  for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
+}
+
+// Motobecane generic wording: named from group evidence or unlinked where
+// the variant is ambiguous. See known-catalogs/motobecane.md.
+const MOTOBECANE_NAMED_FITMENTS = [
+  ['1978 Motobecane (US) catalogue', 'Brake Levers', 'CAMPAGNOLO drilled levers with gum hoods', 'Campagnolo Super Record 4062 drilled levers with gum hoods', 231, ['Team Champion']],
+  ['1985 Motobecane catalogue', 'Brake Levers', 'Forged alloy levers', 'Campagnolo Triomphe forged alloy levers', 233, ['Grand Record']],
+  ['1974 Motobecane catalogue', 'Seatpost', 'CAMPAGNOLO seat post', 'Campagnolo Record 1044 seat post', 5749, ['Le Champion']],
+  ['1975 Motobecane catalogue', 'Seatpost', 'CAMPAGNOLO seat post', 'Campagnolo Record 1044 seat post', 5749, ['Le Champion', 'Team Champion']],
+  ['1976 Motobecane (US) catalogue', 'Seatpost', 'CAMPAGNOLO seat post', 'Campagnolo Record 1044 seat post', 5749, ['Le Champion', 'Team Champion']],
+  ['1975 Motobecane catalogue', 'Stem', 'CINELLI GIRO D\'ITALIA', 'CINELLI GIRO D\'ITALIA', null, ['Team Champion']],
+  ['1976 Motobecane (US) catalogue', 'Stem', 'CINELLI GIRO D\'ITALIA', 'CINELLI GIRO D\'ITALIA', null, ['Team Champion']],
+  ['1974 Motobecane catalogue', 'Shifters', 'SUN TOUR down tube ratchet shifter', 'SUN TOUR down tube ratchet shifter', null, ['Grand Touring']],
+  ['1975 Motobecane catalogue', 'Shifters', 'SUN TOUR down tube ratchet shifters', 'SUN TOUR down tube ratchet shifters', null, ['Tandem']],
+  ['1976 Motobecane (US) catalogue', 'Shifters', 'SUN TOUR down tube ratchet shifter', 'SUN TOUR down tube ratchet shifter', null, ['Grand Touring']],
+];
+for (const [catalogue, label, printed, value, id, bikes] of MOTOBECANE_NAMED_FITMENTS) {
   for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
 }
 

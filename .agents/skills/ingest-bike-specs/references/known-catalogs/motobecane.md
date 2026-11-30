@@ -8,6 +8,31 @@ Sedisport model. Existing named Motobecane/MBK links to8765 remain unchanged;
 nickel finish does not establish Pro. Historical link selections below do not
 imply that the retired1402 is still a separate component.
 
+## Generic linked wording — named or unlinked, applied 2026-11-30
+
+Rule: a linked spec must name its part. 12 specs changed: 7 named and 5
+unlinked. The generator reproduces them through `MOTOBECANE_NAMED_FITMENTS`,
+and the generator/live comparison is unchanged from its baseline.
+
+- **Named:**
+  - 1978 Team Champion `CAMPAGNOLO drilled levers with gum hoods` →
+    `Campagnolo Super Record 4062 …` (231, the reviewed pre-1983 4062).
+  - 1985 Grand Record `Forged alloy levers` → `Campagnolo Triomphe …` (233,
+    explicit full Triomphe group).
+  - 1974–76 Le Champion and Team Champion `CAMPAGNOLO seat post` →
+    `Campagnolo Record 1044 seat post` (5749). These bikes have Nuovo Record
+    groups, not Super Record, so the 1974 Super Record 4051 does not apply.
+    The same group test supports the 1974–80 Raleigh and other Record-group
+    1044 posts.
+- **Unlinked, ambiguous:**
+  - 1974–76 `SUN TOUR down tube ratchet shifter(s)` (Grand Touring, Tandem):
+    PDL-M 8056 and hooded PDL-S 8055 both fit.
+  - 1975–76 Team Champion stem `CINELLI GIRO D'ITALIA`: the bar name does not
+    identify the stem, which could be the 1A 6487 or the early 1R 6492. The
+    generator key is nulled.
+- Other flagged values already name the part (Rigida 13/20, CTP6, SP100BL,
+  Triomphe, Helico Sport, Campagnolo 4030) and were left as printed.
+
 ## MBK Course c.1991 — applied and validated, 2026-11-20
 
 Applied after user approval: source **498**, bikes **1517–1528**,
