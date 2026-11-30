@@ -1,5 +1,22 @@
 # Cinelli catalogs processed so far
 
+## Generic linked wording — named or unlinked, applied 2026-11-30
+
+Rule: a linked spec must name its part. 4 specs changed:
+- **Named:** the 1994 Velociraptor cassette now reads `Shimano Alivio
+  CS-HG50-C 11/28 7-speed` (8714, from Shimano SI-R110B). The Genius Strada
+  and Supercorsa cassettes now read `Campagnolo Exa-Drive CS-18RE 13/23
+  8-speed` (1186, the approved family match).
+- **Unlinked:** the 1986 840 SLX Competition `Campagnolo SL` pedals (spec
+  2292). The link to 4021 Super Record (3716) was a 1986 era pick from the
+  bike's Super Record crank, post and headset. "SL" names the 1037/A Record
+  Superleggeri (3709) equally well, so the pedal model is not identified.
+  The generator key `'campagnolo sl'` is nulled.
+
+The other flagged values (Cinelli 1/A, 1/E, X/A, Regina CXS, Clement 2001CF)
+already name their part. `CINELLI_NAMED_FITMENTS` carries the changes, and the
+comparison is unchanged from its baseline.
+
 ## 1986 Cinelli — `1986_cinelli_spec.csv` (7 bikes, 82 specs, 52 linked)
 
 - Source location (added 2026-10-21): VeloBase CatalogScans/Cinelli `Cinelli_10_Speed_Drive.pdf`, listed there as "Cinelli Frames (mid-80's)" (791 KB; https://velobase.com/Pages/Resources/CatalogScans.aspx); the filename matches the one named below. The same folder has `Cinelli_Acccessories.pdf` and `Cinelli_Accessories_2.pdf` ("Cinelli Componets (mid-80's)"), not used.

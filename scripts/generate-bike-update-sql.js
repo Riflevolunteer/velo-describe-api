@@ -4975,7 +4975,7 @@ const COMPONENT_OVERRIDES = {
     'sr sp154 alloy quill type': 3927, // Sakae/Ringyo (SR) SP-154
     'suntour road vx quill': 4014, // SunTour PL-1500, Vx
     // 1986 Cinelli (Ten Speed Drive Imports).
-    'campagnolo sl': 3716, // 4021 Super Record Strada (Superleggeri)
+    'campagnolo sl': null, // 1037/A Record SL or 4021 Super Record (2026-11-30)
     // 1986 Cinelli groupset fan-out.
     'campagnolo record corsa': 3693, // 305/501, C-Record
     'campagnolo': null,
@@ -6764,6 +6764,16 @@ const MBK_NAMED_FITMENTS = [
   ['MBK Course catalogue (c.1991)', 'Pedals', 'RX 100 with toe clips', 'Shimano RX 100 PD-A550 with toe clips', 3977, ['C227 Mirage']],
 ];
 for (const [catalogue, label, printed, value, id, bikes] of MBK_NAMED_FITMENTS) {
+  for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
+}
+
+// Cinelli generic wording: group-keyed cassettes named; the SL pedal is unlinked (1037/A SL vs 4021 Super Record).
+const CINELLI_NAMED_FITMENTS = [
+  ['1986 Cinelli catalogue', 'Pedals', 'Campagnolo SL', 'Campagnolo SL', null, ['840 SLX Competition']],
+  ['1994 Cinelli catalogue', 'Cassette', 'Campagnolo 13/23 8-speed', 'Campagnolo Exa-Drive CS-18RE 13/23 8-speed', 1186, ['Genius Strada', 'Supercorsa']],
+  ['1994 Cinelli catalogue', 'Cassette', 'Shimano 11/28 7-speed', 'Shimano Alivio CS-HG50-C 11/28 7-speed', 8714, ['Velociraptor']],
+];
+for (const [catalogue, label, printed, value, id, bikes] of CINELLI_NAMED_FITMENTS) {
   for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
 }
 
