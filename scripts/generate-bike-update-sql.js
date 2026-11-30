@@ -6777,6 +6777,16 @@ for (const [catalogue, label, printed, value, id, bikes] of CINELLI_NAMED_FITMEN
   for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
 }
 
+// 1981 Kalkhoff: 600 AX headset/BB and Tange NL named from the fitment review in known-catalogs/kalkhoff.md.
+const KALKHOFF_NAMED_FITMENTS = [
+  ['1981 Kalkhoff catalogue', 'Bottom Bracket', 'Shimano 600 AX', 'Shimano 600 AX BB-6200 bottom bracket', 126, ['Professional 10 S']],
+  ['1981 Kalkhoff catalogue', 'Headset', 'Shimano 600 AX', 'Shimano 600 AX HP-6200 headset', 3089, ['Professional 10 S']],
+  ['1981 Kalkhoff catalogue', 'Headset', 'Tange NL', 'Tange Levin LV-11 (NL)', 3152, ['Amateur 06 S', 'Amateur 56 S']],
+];
+for (const [catalogue, label, printed, value, id, bikes] of KALKHOFF_NAMED_FITMENTS) {
+  for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
+}
+
 // Shared by SQL generation and the read-only live-DB comparison.
 function buildCataloguePlan(files, componentRecords, brandNames) {
   const brands = new Set();

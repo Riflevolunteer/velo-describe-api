@@ -1,5 +1,18 @@
 # Kalkhoff catalogs processed so far
 
+## Generic linked wording — named, applied 2026-11-30
+
+Rule: a linked spec must name its part. 4 values renamed, no links changed:
+- Professional 10 S headset **817** → `Shimano 600 AX HP-6200 headset`.
+- Bottom bracket **818** → `Shimano 600 AX BB-6200 bottom bracket`. Shimano
+  documents both as the 600 AX parts; see the fitment table.
+- Amateur 06 S and 56 S headsets **851 / 868** → `Tange Levin LV-11 (NL)`,
+  keeping the reviewed LV-11 link.
+
+The other linked values are group names that are unique per part for 1981
+(Dura Ace EX, 600 AX, Super Record, Shimano 600) and were left as printed.
+`KALKHOFF_NAMED_FITMENTS` carries the change.
+
 ## 1981 Kalkhoff — `1981_kalkhoff_spec.csv` (source 41, DE)
 
 - Source (added 2026-10-21, from the user): VeloBase CatalogScans `kalhoff_prospekt_81.pdf` (sic), "1981 Kalkhoff Catalog" (1,478 KB, listed under Frames; https://velobase.com/Pages/Resources/CatalogScans.aspx). A German "Prospekt"; the index gives no market, so DE remains inferred from the language. The velopedia.online Kalkhoff leaflets seen in search are different documents.
