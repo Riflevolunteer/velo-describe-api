@@ -1,5 +1,13 @@
 # De Rosa catalogs processed so far
 
+## Generic linked wording — named, applied 2026-11-30
+
+Rule: a linked spec must name its part. The 1989 35° Anniversario stem
+**6031** `3ttt, pantographed` now reads `3ttt Attacco 2002, pantographed`
+(8309). The p. 5 close-up shows the 2002 marking. The link is unchanged.
+Every other linked De Rosa value already names its part.
+`DE_ROSA_NAMED_FITMENTS` carries the change.
+
 ## c. 1984 De Rosa — `1984_derosa_spec.csv` (3 bikes, 48 specs, 22 linked)
 
 - Source: ebykr.com, "De Rosa c.1984 Catalog — C Record, Professional and

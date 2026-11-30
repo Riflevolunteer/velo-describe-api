@@ -6787,6 +6787,14 @@ for (const [catalogue, label, printed, value, id, bikes] of KALKHOFF_NAMED_FITME
   for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
 }
 
+// 1989 De Rosa: the p. 5 close-up shows the 2002 marking on the pantographed stem.
+const DE_ROSA_NAMED_FITMENTS = [
+  ['1989 De Rosa catalogue', 'Stem', '3ttt, pantographed', '3ttt Attacco 2002, pantographed', 8309, ['35° Anniversario']],
+];
+for (const [catalogue, label, printed, value, id, bikes] of DE_ROSA_NAMED_FITMENTS) {
+  for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
+}
+
 // Shared by SQL generation and the read-only live-DB comparison.
 function buildCataloguePlan(files, componentRecords, brandNames) {
   const brands = new Set();
