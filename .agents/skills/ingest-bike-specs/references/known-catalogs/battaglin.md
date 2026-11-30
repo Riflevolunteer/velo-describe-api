@@ -1,5 +1,12 @@
 # Battaglin catalogs processed so far
 
+## Generic linked wording review — 2026-11-30, no changes
+
+Under the rule that a linked spec must name its part, every linked 1982
+Battaglin value already names its part in catalogue spelling: Gipiemme
+Cronospecial/Cronosprint, Modolo "Spidi" (Speedy), Cinelli 1/A, Vittoria C.G.
+and C.S. Satinato. No links or values changed.
+
 ## Alessandro brake text review — 2026-11-26
 
 The [original Alessandro specification sheet](https://saarf.london/wp-content/uploads/2014/02/05a1.jpg) visibly prints `Gipiemme Modolo Spidi` in full. Live bike 759 spec 12940 and the CSV contain the same complete text. The API's `/bikedetail` query selects `value_text` directly; the checked client `SpecRow` source uses flex shrink and no line limit. The reported clipping remains to be reproduced on the affected platform; the deployed client/version and viewport have not been verified.
