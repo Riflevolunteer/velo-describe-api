@@ -6723,6 +6723,37 @@ for (const [catalogue, label, printed, value, id, bikes] of BIANCHI_NAMED_FITMEN
   for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
 }
 
+// Colnago generic wording named from the approved fitment evidence in known-catalogs/colnago.md.
+const COLNAGO_NAMED_FITMENTS = [
+  ['1986 Colnago catalogue', 'Brake Levers', 'Universal AER, Colnago signed', 'Universal LR1 AER levers, Colnago signed', 474, ['International']],
+  ['1986 Colnago catalogue', 'Crankset', 'Shimano AL 11', 'Shimano FC-6206 600EX Biopace triple (AL 11)', 1797, ['Super Mountain Bike']],
+  ['1986 Colnago catalogue', 'Crankset', 'Shimano Deore', 'Shimano FC-6206 600EX Biopace triple', 1797, ['Master Mountain Bike']],
+  ['1987 Colnago catalogue', 'Brake Levers', 'Shimano 600 SIS', 'Shimano 600EX BL-6208 (600 SIS)', 421, ['Junior SIS 600']],
+  ['1987 Colnago catalogue', 'Brake Levers', 'Universal AER, Colnago signed', 'Universal LR1 AER levers, Colnago signed', 474, ['Classic International']],
+  ['1987 Colnago catalogue', 'Brakes', 'Shimano 600 SIS', 'Shimano 600EX BR-6208 (600 SIS)', 972, ['Junior SIS 600']],
+  ['1987 Colnago catalogue', 'Crankset', 'Shimano 600 SIS', 'Shimano 600EX FC-6207 (600 SIS)', 1798, ['Junior SIS 600']],
+  ['1987 Colnago catalogue', 'Crankset', 'Shimano AL 11', 'Shimano FC-B124 Biopace triple (AL 11)', 1776, ['Super Mountain Bike']],
+  ['1987 Colnago catalogue', 'Front Derailleur', 'Shimano 600 SIS', 'Shimano 600EX FD-6207 (600 SIS)', 2481, ['Junior SIS 600']],
+  ['1987 Colnago catalogue', 'Pedals', 'Shimano 600 SIS', 'Shimano 600EX PD-6207 (600 SIS)', 3961, ['Junior SIS 600']],
+  ['1987 Colnago catalogue', 'Seatpost', 'Shimano 600 SIS', 'Shimano 600EX SP-6207 (600 SIS)', 5891, ['Junior SIS 600']],
+  ['1988 Colnago catalogue', 'Crankset', 'Shimano AL 11 SIS', 'Shimano FC-B124 Biopace triple (AL 11 SIS)', 1776, ['Master Mountainbike AL 11 SIS']],
+  ['1988 Colnago catalogue', 'Shifters', 'Campagnolo Croce d\'Aune', 'Campagnolo C-Record Doppler (Croce d\'Aune)', 5970, ['Masterpiù Croce d\'Aune']],
+  ['1991 Colnago catalogue', 'Pedals', 'Look-type quick-release pedals', 'Shimano PD-7401 Look-type quick-release pedals', 3971, ['C35 Collection Dura-Ace 8V', 'C35 Competition Dura-Ace 8V', 'Master Krono 26"-28" Dura-Ace 8V STI', 'Carbitubo 91 Krono 26"-28" Decor Dura-Ace 8V STI', 'Carbitubo 91 Decor Dura-Ace 8V STI', 'Conic SLX 91 Dura-Ace 8V STI']],
+  ['1991 Colnago catalogue', 'Pedals', 'Look-type quick-release pedals', 'Shimano PD-6401 Look-type quick-release pedals', 3959, ['Superpiù Ultegra', 'Conic SLX 91 Ultegra']],
+  ['1991 Colnago catalogue', 'Shifters', 'Campagnolo Centaur 8V', 'Campagnolo Centaur Bullet ATB 8-speed twist shifters', 12902, ['Master Ibex Topazio 91']],
+  ['1991 Colnago catalogue', 'Shifters', 'Campagnolo Olympus 8V', 'Campagnolo Bullet ATB 8-speed twist shifters (Olympus 8V)', 12902, ['Olympus 91']],
+  ['1992 Colnago catalogue', 'Brake Levers', 'Shimano 400 STI', 'Shimano Exage 400LX ST-M050 (400 STI)', 7585, ['Maxim']],
+  ['1992 Colnago catalogue', 'Brakes', 'Shimano 400 STI', 'Shimano Exage 400LX BR-M351 (400 STI)', 7590, ['Maxim']],
+  ['1992 Colnago catalogue', 'Crankset', 'Shimano 400 STI', 'Shimano Exage 400LX FC-M400-SG (400 STI)', 7591, ['Maxim']],
+  ['1992 Colnago catalogue', 'Front Derailleur', 'Shimano 400 STI', 'Shimano Exage 400LX FD-M400 (400 STI)', 7589, ['Maxim']],
+  ['1992 Colnago catalogue', 'Pedals', 'Shimano 400 STI', 'Shimano Exage 400LX PD-M350 (400 STI)', 7200, ['Maxim']],
+  ['1992 Colnago catalogue', 'Rear Derailleur', 'Shimano 400 STI', 'Shimano Exage 400LX RD-M400 (400 STI)', 7588, ['Maxim']],
+  ['1992 Colnago catalogue', 'Shifters', 'Shimano 400 STI', 'Shimano Exage 400LX ST-M050 (400 STI)', 7585, ['Maxim']],
+];
+for (const [catalogue, label, printed, value, id, bikes] of COLNAGO_NAMED_FITMENTS) {
+  for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
+}
+
 // Shared by SQL generation and the read-only live-DB comparison.
 function buildCataloguePlan(files, componentRecords, brandNames) {
   const brands = new Set();

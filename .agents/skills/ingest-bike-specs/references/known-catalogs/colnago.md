@@ -58,6 +58,25 @@ To restore the prior state, clear the seven direct links, delete rear spec **268
 
 The user declined the four proposed OEM component records for the 1979 3ttt bars and stems and the 1991 Fantastic and Superlativ Oversize stems and seatposts. Keep the 18 affected specs as catalogue text. [Link decision](../link-decisions.md#colnago-specific-oem-specs).
 
+## Generic linked wording — named, applied 2026-11-30
+
+Rule: a linked spec must name its part. All 30 generic Colnago values carry
+approved fitment evidence, so each was renamed to its part and no links
+changed:
+- 1991 `Look-type quick-release pedals` → `Shimano PD-7401 …` or `PD-6401 …`,
+  by group.
+- 1992 Maxim `Shimano 400 STI` → `Shimano Exage 400LX <code> (400 STI)`.
+- 1987 Junior `Shimano 600 SIS` → `Shimano 600EX <code> (600 SIS)`.
+- 1986–88 AL 11 cranks → FC-B124 or FC-6206, as the photo identifications.
+  The 1986 Master Mountain Bike crank prints `Shimano Deore`, but the photo
+  shows FC-6206, so the value now reads `Shimano FC-6206 600EX Biopace
+  triple`.
+- Others: Campagnolo Bullet ATB twist shifters (Centaur, Olympus 8V),
+  C-Record Doppler (Croce d'Aune) and Universal LR1 AER levers.
+
+The generator reproduces them through `COLNAGO_NAMED_FITMENTS`, and the
+comparison is unchanged from its baseline.
+
 ## 1992 Colnago — loaded (2026-11-09, source 375)
 
 - CSV: `bike_specs/1992_colnago_spec.csv`; reviewed SQL:
