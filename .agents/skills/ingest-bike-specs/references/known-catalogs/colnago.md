@@ -1,5 +1,40 @@
 # Colnago catalogs processed so far
 
+## Linked/unlinked spec audit — applied 2026-11-30, user approved
+
+Audited all live Colnago specs. Linked specs were checked for label/category
+fit, maker/model agreement and date conflicts. Unlinked maker-and-model
+values were checked against the DB and recorded decisions. Labels all match.
+The six date flags are recorded fitment calls. The maker mismatches are
+aliases: Fossati made Everest chains, Caimi made Everest freewheels, and
+Concor is Selle San Marco.
+
+- **Nova Cromo freewheels:** 21 `Everest Nova Cromo` specs (1986 source 142,
+  1987 source 285, 1988 source 264) were relinked 2060 → 9145. 2060 is the
+  bare, undated Velobase Everest Nova family row. 9145 is Everest Cromo Nova,
+  a chromed-steel six-speed of 1985–88 from the La Bicicletta Guida '85/86
+  (source 259). The Guida lists the Nova line as Nera, Cromo and Lega Nova.
+  The 1988 `Everest Cromo` freewheels already link to 9145. 2060 was kept
+  separate, since nothing establishes it as the same item. Generator:
+  Freewheels `everest nova cromo` 1985–88 → 9145.
+- **1979 tubulars renamed (link 6743 unchanged):** 5232 `Colnago tubulars` →
+  `Clement Colnago tubulars`. Saronni 5251, International 5288, Roger de
+  Vlaeminck 5307 and Super 5344 `Colnago Super Corsa tubulars` → `Clement
+  Colnago Super Corsa tubulars`. The Mexico sheet prints "Clement tubulars
+  mod. Colnago"; the 2026-10-28 judgement-call links read the maker-less
+  sheets the same way. They now live in `COLNAGO_NAMED_FITMENTS`.
+- **1992 Fantastic seatpost:** 19717 `Shimano DX STI` NULL → 7673 SP-M650,
+  Deore DX, new for 1992 in Shimano's Aug 1991 catalogue. This is the same
+  group default as the Superlativ XT post (5892). The 1991 Zaffiro, 1992
+  De Luxe LX, Maxim 400 STI and 1987 Junior 105 posts stay unlinked: no
+  matching Shimano post row exists for those years.
+
+Validation: the guarded SQL changed 27 rows and its rerun changed 0. The
+regenerated 1979, 1986, 1987, 1988 and 1992 SQL reloaded with 0 changes. The
+118-catalogue comparison matched baseline (15 Huret losses, 0 changed). The
+integrity report findings were identical, with 0 errors. All 14 tests passed.
+To restore, reverse each guarded UPDATE and the generator entries.
+
 ### Open Colnago component specs — catalogue review, 2026-11-29
 
 The read-only database snapshot had 1,335 Colnago specs, with 747 component links. The local coverage classifier returned 102 open model-like rows after excluding previously reviewed and other non-actionable entries. Ten were generic mountain-bike tyre descriptions (5628, 5644, 13209, 13225, 20008, 20025, 20042, 20059, 20076, 20093), leaving 92 for the requested review. The 1992 catalogue contributed no rows to this scope. Counts below are live spec rows, including repeated wording across builds.
@@ -103,7 +138,8 @@ comparison is unchanged from its baseline.
   RD 4484 / crank 1807 / pedals 7584 / controls 7581.
 - STI controls represented by integrated-control rows on Shifters; no separate
   BL model inferred. XT brakes ambiguous; LX BR-M550 (7582) ends in 1991,
-  so no LX brake link. DX/LX posts and every Maxim `400 STI` spec unlinked.
+  so no LX brake link. DX/LX posts and every Maxim `400 STI` spec unlinked
+  (superseded: Maxim named 2026-11-30; DX post → 7673 SP-M650 2026-11-30).
   Pedals and XT post use group defaults as earlier Colnago ingests; exact OEM
   part selection is a review judgement, not confirmed by brochure wording.
 - Held out: C35, Carbitubo, Master Piu Decor, Master Piu, Conic SLX,
@@ -199,7 +235,7 @@ full catalogue, loaded 2026-10-24 (below). New bike brand created on load
   freewheel row); Colnago superlight headset -> 2981 Colnago ("super
   record", alu) (the steel one is the "record" row).
 - Left unlinked: bare "Nisi" rims, "3ttt special mod. Colnago" bars and
-  stems, Colnago / Colnago Super Corsa tubulars, Colnago anatomic saddle,
+  stems, Colnago anatomic saddle,
   Aeralpina spokes, Ale toe clips, Columbus tubing.
 
 ## 1986 Colnago — `1986_colnago_spec.csv` (24 bikes, 312 specs, 156 linked)
@@ -231,8 +267,9 @@ full catalogue, loaded 2026-10-24 (below). New bike brand created on load
 - Other links: Fossati Racing Cromo -> 1361 Everest Modello Racing Cromo
   (Everest chains were made by Fossati & C.; no Fossati brand in the DB);
   Everest Special Cromo chain -> 1364 Serie Special (silver), its freewheel
-  stays unlinked (only Special Oro rows); Everest Nova Cromo freewheel ->
-  2060 Everest Nova; Ambrosio Metamorphosis SC -> 4899, original Aero -> 4892,
+  stays unlinked (only Special Oro rows; later linked to 12896); Everest
+  Nova Cromo freewheel -> 2060 Everest Nova (superseded 2026-11-30: 9145
+  Cromo Nova); Ambrosio Metamorphosis SC -> 4899, original Aero -> 4892,
   Elite Aero -> 4890 19 Extra Elite Aero dynamic; Universal AER -> 1065; 3ttt mod.
   84 stem -> 8296 AR84N black (catalogue says "nero"). The Raid, Gentleman
   Sport and Lady Sport reviews below record the later Elite Aero link corrections.

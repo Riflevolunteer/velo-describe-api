@@ -5083,9 +5083,9 @@ const COMPONENT_OVERRIDES = {
     'campagnolo centaur 8v': [{ from: 1991, to: 1991, id: 5740 }],
     'shimano deore dx sti': [{ from: 1991, to: 1991, id: null }],
     'shimano deore xt sti': [{ from: 1991, to: 1991, id: 5892 }],
-    // 1992 Colnago: only XT has an established contemporary group post.
+    // 1992 Colnago: XT and DX have contemporary group posts (SP-M650 new for 1992, Shimano Aug 1991).
     'shimano xt sti': [{ bike: 'Superlativ', from: 1992, to: 1992, id: 5892 }],
-    'shimano dx sti': null,
+    'shimano dx sti': [{ bike: 'Fantastic', from: 1992, to: 1992, id: 7673 }],
     'shimano deore lx sti': null,
     'shimano 400 sti': null,
     // Shimano Dura-Ace EX seatpost row 10019 was merged into coded SP-7200 row 5899 on 2026-11-05;
@@ -5520,6 +5520,7 @@ const COMPONENT_OVERRIDES = {
       { bike: 'Lady Sport', from: 1986, to: 1986, id: 12896 },
       { bike: 'Classic International', from: 1987, to: 1987, id: 12896 },
     ], // Colnago names this freewheel separately from Nova Cromo.
+    'everest nova cromo': [{ from: 1985, to: 1988, id: 9145 }], // Everest Cromo Nova, chromed steel (Guida '85/86); 2060 is the undated Nova family row
     'regina cx 13 21t 7 speed': [{ bike: 'Proto', from: 1991, to: 1991, id: 12881 }], // 1991 Bianchi Japan p.9: seven-speed CX-S family.
     'regina cx 13 23t 7 speed': [{ bike: 'X-4', from: 1991, to: 1991, id: 12881 }], // 1991 Bianchi Japan p.9: same seven-speed family as Proto.
     'suntour 13 28t 7 speed': [{ bike: 'Sika', from: 1991, to: 1991, id: 7994 }], // Japanese Sika: SunTour 1991 XC-LTD chart lists FW-AL10-K7 in this ratio.
@@ -5928,10 +5929,6 @@ const COMPONENT_OVERRIDES = {
     'tubulars 700 neo pro': [{ from: 1978, to: 1990, id: 6923 }], // Wolber Neo Pro
     'clement tubulars mod colnago': 6743, // Clement Colnago (1979 Colnago Mexico / Mexico Oro)
     'coloured gommaitalia tubulars special for colnago': colnago1991Links([...C35_COLLECTIONS, C35_COMPETITION_GOLD, C35_COMPETITION_DURA_ACE], 12898),
-    // 1979 Colnago Super / Saronni / International / Roger de Vlaeminck / Export: no maker printed, read
-    // as the Clement Colnago the Mexico sheet names.
-    'colnago super corsa tubulars': [{ from: 1979, to: 1979, id: 6743 }],
-    'colnago tubulars': [{ from: 1979, to: 1979, id: 6743 }],
     'clement cotton tubulars': [{ from: 1975, to: 1983, id: 8972 }], // 1978 Bianchi: Criterium Cotone, as the 1981 Bianchi
     // 1982 Battaglin: Cronometro CS (1980-88; Pista CS starts 1983) and Corsa CX Servizio Corse (1980-83).
     'vittoria cs satinato': [{ from: 1980, to: 1988, id: 6885 }],
@@ -6730,6 +6727,9 @@ for (const [catalogue, label, printed, value, id, bikes] of BIANCHI_NAMED_FITMEN
 
 // Colnago generic wording named from the approved fitment evidence in known-catalogs/colnago.md.
 const COLNAGO_NAMED_FITMENTS = [
+  // 1979: no maker printed; read as the Clement Colnago the Mexico sheet names.
+  ['1979 Colnago catalogue', 'Tyres', 'Colnago tubulars', 'Clement Colnago tubulars', 6743, ['Export']],
+  ['1979 Colnago catalogue', 'Tyres', 'Colnago Super Corsa tubulars', 'Clement Colnago Super Corsa tubulars', 6743, ['Saronni', 'International', 'Roger de Vlaeminck', 'Super']],
   ['1986 Colnago catalogue', 'Brake Levers', 'Universal AER, Colnago signed', 'Universal LR1 AER levers, Colnago signed', 474, ['International']],
   ['1986 Colnago catalogue', 'Crankset', 'Shimano AL 11', 'Shimano FC-6206 600EX Biopace triple (AL 11)', 1797, ['Super Mountain Bike']],
   ['1986 Colnago catalogue', 'Crankset', 'Shimano Deore', 'Shimano FC-6206 600EX Biopace triple', 1797, ['Master Mountain Bike']],
