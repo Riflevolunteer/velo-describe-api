@@ -27,8 +27,14 @@ Normandy for Maillard; Ideale for Tron & Berthet. Changes:
   tyres stay unlinked. Their generator keys are now null. The 1987 US
   Challenge gumwalls and all Trophy tubulars were already unlinked.
 
-Validation: the guarded SQL changed 10 rows and its rerun changed 0. The
-regenerated 1977 DE, 1978, 1983, 1987 US, 1988 and 1989 FR SQL reloaded with
+- **1987 US P8 Avoriaz crank 15797** `Nervar 2020 S sealed B.B.`: NULL →
+  10980 Nervar 2020 at family level. The user's call supersedes the earlier
+  null hold, which kept it open because "2020 S" might be a separate
+  variant. The 1986 Avoriaz and 1987 Iseran Nervar 2020 cranks link 10980,
+  and "S" is read as the sealed bottom bracket.
+
+Validation: the guarded SQL changed 10 rows, plus 1 for 15797, and reruns
+changed 0. The regenerated 1977 DE, 1978, 1983, 1987 US, 1988 and 1989 FR SQL reloaded with
 0 changes. The comparison matched baseline, and the integrity report had 0
 errors; the only difference is the cleared 15901 date flag. All 14 tests
 passed.

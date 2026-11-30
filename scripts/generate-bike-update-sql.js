@@ -3465,7 +3465,7 @@ const COMPONENT_OVERRIDES = {
     'nervar 3020 42 x 52t forged type': [{ from: 1986, to: 1986, id: 10981 }], // 1986 Peugeot PH 10 LE
     'nervar 3020 forged alloy 42x52t': [{ from: 1987, to: 1987, id: 10981 }], // 1987 Peugeot PH 10 LE
     'nervar 3020 42x52': [{ bike: 'Grand Jubilee', from: 1984, to: 1984, id: 10981 }, { bike: 'Jubilee Sport', from: 1984, to: 1984, id: 10981 }, { bike: 'Mirage Sport', from: 1984, to: 1984, id: 10981 }, { from: 1987, to: 1989, id: 10981 }], // 1984 Motobecane table; 1987 Peugeot Comete, 1989 Cosmic.
-    'nervar 2020 s sealed bb': null, // 1987 Peugeot P8 Avoriaz: "2020 S" (sealed BB) may be a separate variant; the 1985 catalogue has no S
+    'nervar 2020 s sealed bb': [{ from: 1987, to: 1987, id: 10980 }], // 1987 Peugeot P8 Avoriaz: Nervar 2020 family, as the 1986 Avoriaz; "S" read as the sealed BB (user's call 2026-11-30)
     // 1982-83 Raleigh (Record Ace / Competition / Royal / Clubman / Rapide):
     // "SR Custom" 52/42 five-arm is the CTC-5DLA2 (SR No. 18; the other Custom
     // codes are 52x40 or riveted DX).
