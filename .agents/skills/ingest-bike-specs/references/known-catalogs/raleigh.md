@@ -1,5 +1,37 @@
 # Raleigh catalogs processed so far
 
+
+## Linked/unlinked spec audit — applied 2026-11-30, user approved
+
+Audited all live Raleigh specs (1970–89). Every link has the correct category.
+The date and broad-freewheel flags are recorded calls. The maker/model
+mismatches are aliases, such as Normandy for Maillard, G.B. for GB, ISCA for
+Iscaselle and Alesa for Weinmann's rim line. The group-wording check found no
+link that names a different part.
+
+Linked five 1986 specs (source 223) whose printed SR codes match rows added
+on 2026-11-29 from the 1986 Falcon catalogue, corroborated by Puch and
+Maruishi ([Falcon notes](falcon.md)). The earlier Raleigh crank notes
+predate those rows:
+- Supercourse 8217 and Technium 480 USA 8317 `SR SAC 100 …` → 12905 SAC-100.
+- Teton 8559 `SR SAC T310, 48/38/28, 170mm` → 12906 SAC-T310.
+- Kodiak 8277 `SR FXC T310 forged alloy` → 12907 FXC-T310.
+- Seneca 8549 `SR SP 452 alloy bear trap` → 11342 SP-452, which another
+  Raleigh SP-452 spec already uses.
+
+The values already name the code and are unchanged; the generator entries
+are in `RALEIGH_NAMED_FITMENTS`. Still unlinked:
+- Elkhorn `FXC T301` (not T310) and the AXC/CRC triples, CXC-624, CTC 612
+  and 55G cranks, which have no exact rows.
+- Teton `SP 518`, since the only row is the SP-518FB variant.
+- The Prestige Superbe Pro front hub, whose row starts in 1988.
+- The Record Hero shifters, which have no shifter row.
+
+Validation: the guarded SQL changed 5 rows and its rerun changed 0. The
+regenerated 1986 SQL reloaded with 0 changes. The comparison matched
+baseline, the integrity report had 0 errors with unchanged review findings,
+and all 14 tests passed.
+
 ## Generic linked wording — named or unlinked, applied 2026-11-30
 
 Rule: a linked spec must name its part. Where recorded evidence identifies the

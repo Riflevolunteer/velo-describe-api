@@ -6620,6 +6620,12 @@ const RALEIGH_NAMED_FITMENTS = [
   ['1985 Raleigh catalogue', 'Brake Levers', 'Shimano Z-levers with gum hoods', 'Shimano BL-Z306 Z-levers with gum hoods', 410, ['Portage']],
   ['1985 Raleigh catalogue', 'Headset', 'Tange sealed headset', 'Tange Levin MTB-225 sealed headset', 3154, ['Portage']],
   ['1986 Raleigh catalogue', 'Brakes', 'Shimano 600', 'Shimano 600', null, ['Competition']],
+  // 1986 SR codes matched to the 1986 Falcon-sourced rows (Puch / Maruishi corroboration; known-catalogs/raleigh.md).
+  ['1986 Raleigh catalogue', 'Crankset', 'SR SAC 100 forged alloy 52/40 x 170mm', 'SR SAC 100 forged alloy 52/40 x 170mm', 12905, ['Supercourse']],
+  ['1986 Raleigh catalogue', 'Crankset', 'SR SAC 100 one piece alloy, alloy rings, 170mm, 52/40', 'SR SAC 100 one piece alloy, alloy rings, 170mm, 52/40', 12905, ['Technium 480 USA']],
+  ['1986 Raleigh catalogue', 'Crankset', 'SR SAC T310, 48/38/28, 170mm', 'SR SAC T310, 48/38/28, 170mm', 12906, ['Teton']],
+  ['1986 Raleigh catalogue', 'Crankset', 'SR FXC T310 forged alloy', 'SR FXC T310 forged alloy', 12907, ['Kodiak']],
+  ['1986 Raleigh catalogue', 'Pedals', 'SR SP 452 alloy bear trap', 'SR SP 452 alloy bear trap', 11342, ['Seneca']],
   ['1986 Raleigh catalogue', 'Crankset', 'Shimano 600 52/42 170mm', 'Shimano 600EX FC-6207 52/42 170mm', 1798, ['Competition']],
   ['1986 Raleigh catalogue', 'Front Derailleur', 'Shimano 600', 'Shimano 600EX FD-6207', 2481, ['Competition']],
   ['1986 Raleigh catalogue', 'Headset', 'Hatta steel CP sealed', 'Hatta steel CP sealed', null, ['Seneca', 'Teton']],
