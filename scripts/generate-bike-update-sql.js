@@ -4702,7 +4702,7 @@ const COMPONENT_OVERRIDES = {
     'dura ace ax (dd)': [{ bike: 'Aero Miyata', from: 1983, to: 1983, id: 3973 }, { bike: 'Team Miyata', from: 1983, to: 1983, id: 3973 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'sr sp 154 alloy': [{ bike: '110', from: 1985, to: 1985, id: 3927 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour xc ii mountain oval cr mo spindle': [{ bike: 'Ridge Runner', from: 1985, to: 1985, id: 4015 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
-    'sr sp 155': [{ bike: '610', from: 1985, to: 1985, id: 3928 }, { bike: '210', from: 1985, to: 1985, id: 3928 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
+    'sr sp 155': [{ bike: '610', from: 1985, to: 1985, id: 3928 }, { bike: '210', from: 1985, to: 1985, id: 3928 }, { bike: '1000', from: 1987, to: 1987, id: 3928 }, { bike: '215 ST', from: 1987, to: 1987, id: 3928 }, { bike: '615 GT', from: 1987, to: 1987, id: 3928 }], // 1985 / 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'mks esquartz 107': [{ bike: '1000', from: 1985, to: 1985, id: 3860 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new 600 ex': [...mbk1988Links(mbkNew600ExBikes, 3961), { bike: '912', from: 1985, to: 1985, id: 3961 }],
     'mks unique custom track w cr mo axle': [{ bike: 'Team Pista', from: 1985, to: 1985, id: 10042 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.

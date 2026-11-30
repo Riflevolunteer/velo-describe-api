@@ -1,5 +1,30 @@
 # Miyata catalogs processed so far
 
+
+## Linked/unlinked spec audit — applied 2026-11-30, user approved
+
+Audited all live Miyata specs (1979–87). Every link has the correct category.
+The cassette-label and date flags are recorded load decisions, and the maker
+mismatches are maker-less Shimano group names. No value prints a group
+different from its linked part.
+
+The 1987 load notes list `SR SP-155` among the links made, but the generator's
+`sr sp 155` mapping covered only the 1985 610 / 210. The 1987 1000 22417,
+615 GT 22437 and 215 ST 22459 pedals (source 407) were NULL. They were linked
+to 3928 SR SP-155 from the exact printed code, as in 1985, by adding the three
+1987 bikes to that mapping.
+
+Still unlinked, as recorded:
+- The 1983 UB10 stem shifter (8057 ends 1982, 6288 starts 1984).
+- Values that fit several rows: 600AX posts, CTC-5DX cranks, Araya 16-B and
+  1987 "New 600EX 6 speed".
+- The 1984 Street Runner SP-513 pedals (only the 1986 SP-513C row exists).
+- Miyata house tyres.
+
+Validation: the guarded SQL changed 3 rows and its rerun changed 0. The
+regenerated 1987 SQL reloaded with 0 changes. The comparison matched
+baseline, the integrity report had 0 errors and all 14 tests passed.
+
 ## Generic linked wording review — 2026-11-30, no changes
 
 Under the rule that a linked spec must name its part, every linked Miyata
