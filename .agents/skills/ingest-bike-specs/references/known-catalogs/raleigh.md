@@ -327,8 +327,8 @@ retain their GB Forged links, now dated through 1976. [Scans and live validation
   into Extras; Derailleur row split into Front / Rear / Shifters.
 - Overrides (1978 Raleigh block in the generator): Chains 'regina oro'
   ranged { to 1980: 1382 Extra 50 Oro, from 1981: 1380 Oro BX } — the
-  matcher had hit the undated Oro BX, and the range keeps the 1986
-  Cinelli on it; 'shimano uniglide' -> 7450 CN-UG20; RD 'sun tour
+  matcher had hit the undated Oro BX (later revised: to 1984 → 1382, from
+  1985 → null, as plain Oro does not identify BX; see cinelli.md 2026-11-30); 'shimano uniglide' -> 7450 CN-UG20; RD 'sun tour
   cyclone gt' -> 4738 RD-1800, 'raleigh sun tour vgt' -> 4705 RD-1500
   V-GT Luxe v2 (1978-82), 'raleigh sun tour seven gt' -> 7788 RD-2000,
   'shimano positron' ranged { to 1979: null, from 1980: 4525 } (1978

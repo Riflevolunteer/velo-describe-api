@@ -5373,7 +5373,7 @@ const COMPONENT_OVERRIDES = {
     'regina cx s': 1384, // Regina CX / CX-S (1980-90), as the 1986 Cinelli CXS
     // 1978 Raleigh (US, ebykr scan).
     // Extra 50 Oro (1970-80) for the 1978 Professional Mk V, as the 1973-75 Raleighs; the undated Oro BX from 1981 keeps the 1986 Cinelli pick.
-    'regina oro': [{ bike: 'Catena Lusso', from: 1985, to: 1985, id: null }, { bike: 'Treviso Victory', from: 1985, to: 1985, id: null }, { bike: 'Triathalon Victory', from: 1985, to: 1985, id: null }, { to: 1984, id: 1382 }, { from: 1985, id: 1380 }], // Regina Extra 50 Oro (1970-92) / Regina Oro BX (1985); the 1982 Battaglin Oro is not the BX
+    'regina oro': [{ bike: 'Catena Lusso', from: 1985, to: 1985, id: null }, { bike: 'Treviso Victory', from: 1985, to: 1985, id: null }, { bike: 'Triathalon Victory', from: 1985, to: 1985, id: null }, { to: 1984, id: 1382 }, { from: 1985, id: null }], // Regina Extra 50 Oro (1970-92) to 1984; from 1985 plain Oro could be the 50 Oro or the Oro BX 1380 (Pinarello / Cinelli 2026-11-30)
     'shimano uniglide': 7450, // Record FFS/PPS: Shimano QA-200 / CN-UG20, Uniglide-II (1977-89), as the 1983 Road Ace
     // 1979 Colnago.
     'regina extra record': 1381, // Regina Extra 50 Record (1970-80)
@@ -6777,6 +6777,8 @@ const CINELLI_NAMED_FITMENTS = [
   ['1986 Cinelli catalogue', 'Pedals', 'Campagnolo SL', 'Campagnolo SL', null, ['840 SLX Competition']],
   ['1994 Cinelli catalogue', 'Cassette', 'Campagnolo 13/23 8-speed', 'Campagnolo Exa-Drive CS-18RE 13/23 8-speed', 1186, ['Genius Strada', 'Supercorsa']],
   ['1994 Cinelli catalogue', 'Cassette', 'Shimano 11/28 7-speed', 'Shimano Alivio CS-HG50-C 11/28 7-speed', 8714, ['Velociraptor']],
+  ['1994 Cinelli catalogue', 'Cassette', 'Shimano 11/28 7-speed', 'Shimano STX S.E. CS-HG60-C 11/28 7-speed', 12314, ['Argento Vivo']],
+  ['1994 Cinelli catalogue', 'Cassette', 'Shimano 11/28 8-speed', 'Shimano Deore XT CS-M737 11/28 8-speed', 1203, ['Genius Machine', 'Genius Soft Machine']],
 ];
 for (const [catalogue, label, printed, value, id, bikes] of CINELLI_NAMED_FITMENTS) {
   for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });

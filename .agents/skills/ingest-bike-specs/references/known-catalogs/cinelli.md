@@ -1,5 +1,40 @@
 # Cinelli catalogs processed so far
 
+## Linked/unlinked spec audit — applied 2026-11-30, user approved
+
+Audited all live Cinelli specs. Linked specs were checked for label/category
+fit, maker/model agreement and date conflicts. Unlinked maker-and-model
+values were checked against the DB and recorded decisions. Labels all match.
+The maker mismatches are aliases (Concor is Selle San Marco, 3T is 3ttt).
+
+- **1986 830 Victory 2279 and 840 SLX Competition 2298 `Regina ORO` chains:**
+  1380 → NULL (source 45). The general Chains rule `regina oro` sent every
+  plain Oro from 1985 to Oro BX 1380. Extra 50 Oro 1382 is documented to
+  1992, so both fit. The Pinarello review reached the same conclusion for its
+  1985 specs. The sheet prints `BX ORO` when it means BX: the 830 freewheel
+  (2195) does, but the 840's plain `ORO 6-speed` freewheel is the standard
+  2194. The rule's from-1985 entry is now null; no other loaded spec used it.
+  This removes the two linked-date flags.
+- **c. 1994 Genius Machine 20143 and Genius Soft Machine 20125:** `Shimano
+  11/28 8-speed` NULL → 1203 CS-M737, renamed `Shimano Deore XT CS-M737 11/28
+  8-speed`. Both bikes are Deore XT M737 builds with FH-M737 hubs. CS-M737's
+  R group is 11–28T in Shimano's 1995 European catalogue (source 174).
+- **c. 1994 Argento Vivo 20161:** `Shimano 11/28 7-speed` NULL → 12314
+  CS-HG60-C STX Special Edition, renamed `Shimano STX S.E. CS-HG60-C 11/28
+  7-speed`. Its group ac is 11–28T seven-speed in Shimano 1994 (source 173).
+  The bike's brakes, front derailleur and hub already link to STX S.E. rows.
+  This follows the Velociraptor CS-HG50-C precedent; generator entries are in
+  `CINELLI_NAMED_FITMENTS`.
+- **Left unlinked, no rows:** P.M.P. Titanio posts, Specialized Umma Gumma,
+  Selcof Alloy/Nero, Bontrager saddles, 3T Pro Light/Procrom, FiR MT 222 and
+  Mavic Ceramic.
+
+Validation: the guarded SQL changed 5 rows and its rerun changed 0. The
+regenerated 1986 and c. 1994 SQL reloaded with 0 changes. The 118-catalogue
+comparison matched baseline (15 Huret losses, 0 changed). The integrity
+report had 0 errors; only the two cleared date flags differed. All 14 tests
+passed. To restore, reverse each guarded UPDATE and the generator entries.
+
 ## Generic linked wording — named or unlinked, applied 2026-11-30
 
 Rule: a linked spec must name its part. 4 specs changed:
