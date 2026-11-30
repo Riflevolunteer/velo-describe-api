@@ -978,6 +978,46 @@ or spares source for the later 600 SH variants.
 - 1982 (NL) "Sedisport, 114 links, Delta treated" (5) -> 1402 Sedis Sedisport Delta, as the 1980 108-link value. 1984 (FR 3, GB 2) bare "Turbo" saddle -> 5508 Selle Italia Turbo (ranged 1980-90). +10 links; no other catalogue changed.
 - 1984 PCA 10: Front Derailleur "Huret Duopar" deleted (Duopar is a rear mech; the cell repeated the rear). CSV cell blanked (untracked).
 
+## Generic linked wording — named or unlinked, applied 2026-11-30
+
+Rule: a linked spec must name its part. Where recorded evidence identifies the
+part, the generic catalogue wording is replaced by the part name and the link
+stays. Where only a matcher assumption supported the link, it is cleared and
+the catalogue text kept. 138 specs changed: 67 named and 71 unlinked. The
+generator reproduces both through `PEUGEOT_NAMED_FITMENTS`, and the
+generator/live comparison is unchanged from its baseline.
+
+- **Handlebars.** Sister editions name the bar on the same model. The
+  1979–80 PSN/PKN/PFN 10 `Course` bars were **relinked from 2901 to 2897**
+  `Atax Franco Italia 352 …`, because the 1978, 1980 (NL) and 1982 copies
+  print Atax Franco Italia. PX 8 M, PL 8 M and PX 18 MC (1980–83), plus the
+  Atax-printed bars, read `Atax Philippe Franco Belge 354 …` (2901) from
+  their `Atax race bend` sisters. Every other unbranded `Course`, `Course
+  type`, `Dural course` and `Aluminium race bend` bar (55 specs) and the
+  1974–76 PX 60 `Philippe Dural` (3, no model in any edition) are **unlinked**.
+  The only basis for them was the assumption that Peugeot's unbranded French
+  bends are Philippe's.
+- **Unlinked, ambiguous:** 1979 `Maillard (dural) large flange quick
+  release` hubs (3391 oblong-hole Normandy vs 8138 Normandy large-flange Q/R
+  and 3393 700 Professional). Also `Super Champion … dural` rims (Competition
+  vs the Record du Monde named elsewhere), `San Marco, dural/lightweight`
+  posts (G.S. was an assumption), the 1980 `Simplex SLJ` lever (SLJ 5005–5008
+  all fit) and the 1983 `Weinmann centre-pull, quick release` (CP 631/751 is
+  also 1983).
+- **Named from recorded evidence:** Spidel SLJ A522 / SLJ 5500 CP (1980
+  editions print them) and Simplex Super LJ A500 / 5000. Sachs Huret Club AS
+  (Eco S set) follows Huret's 1982 leaflet. Also Shimano FD-Z202 (Z501 group),
+  Simplex SLJ 6164 / SX 1500 posts by group tier, Spidel SLJ 4164 fluted,
+  SunTour SP-2000 XC, Mafac Course 130 (Dural Promotion, lever code 13x) and
+  the MAFAC Cyclo-Tandem (user-approved 2026-11-07). The rest are Shimano 600
+  Ultegra CS-6400-7 (Galibier group), Maillard 700 6-speed, CLB GL 47-60,
+  Campagnolo Syncro II (Athena), Sachs Huret Rival ARIS Classic 3000 and
+  Simplex SX Index. The misprints `Shimano B 10` and `Spidel 57` now read
+  Stronglight B10 and Spidel S7.
+- Values that already name the part were left as printed. These include
+  code-spacing variants (SX 410 T, SJA 102), Mondia-Lita/Mondialita and
+  Helicomatic (Maillard 600 SH).
+
 ## Judgement calls — 2026-10-30
 
 - Seatposts: "Simplex aluminium" / "Simplex dural" picked by the bike's Simplex tier: 1982 / 1984 PX 10 DU (SX 610) -> 5901 SX 1500 (bike-keyed range); 1984 PY 10 LS, PRO 10, PY 10 FC (SLJ 5500 / 6600) -> 5904 SLJ6164. 1977 (DE) PS / PSN 10/E "San Marco, dural, 26.6mm" and 1978 PS / PSN 10 "San Marco, lightweight" -> 5882 G.S. earlier version (unnamed San Marco post taken as the plain G.S.). +9. Left: 1982 PH 12 "Simplex Dural, 24 mm", 1976 PY 10 "Simplex dural, anodised".

@@ -2106,9 +2106,9 @@ const COMPONENT_OVERRIDES = {
     'normandy quick release': 3389, // Normandy Luxe Competition (red label, low flange) 1970-80
     'normandy dural small flange quick release': 3389, // Normandy Luxe Competition low flange
     'normandy dural quick release': 3389, // Normandy Luxe Competition low flange
-    'maillard dural large flange quick release': 3391, // Maillard Normandy (high flange, oblong holes) 1960-80
-    'maillard large flange quick release': 3391, // Maillard Normandy high flange
-    'maillard large flange': 3391, // Maillard Normandy high flange
+    'maillard dural large flange quick release': null, // 3391 / 8138 / 3393 all fit (2026-11-30)
+    'maillard large flange quick release': null,
+    'maillard large flange': null, // 3391 / 8138 / 3393 all fit (2026-11-30)
     // 1989 Bianchi US catalogue (gringineer scans).
     'campagnolo athena': [{ from: 1989, to: 1989, id: 3236 }, { from: 1991, to: 1992, id: 3237 }], // D300, Athena; 1991-92 Bianchi JP: FH-00AT 8 speed (1990-96)
     'shimano deore xt 2': [{ from: 1989, to: 1989, id: 3551 }], // FH-M732 / HB-M730-F
@@ -3855,12 +3855,10 @@ const COMPONENT_OVERRIDES = {
     'philippe professional': 2895, // Philippe Professionnel
     // 1974-76 Peugeot PX 10 LE / PX 60: bare "Philippe" / "Philippe Dural", as the 1977-78 PX 10s'
     // Professionnel. Ranged so the 1982 PX 10 DU's bare "Philippe" stays unlinked.
-    'philippe dural': [{ from: 1974, to: 1976, id: 2895 }],
-    // 1982-83 Peugeot: the French "Course" bend, Philippe Franco Belge 354 (1979-82), as the 1980 NL
-    // `atax race bend 420 mm`.
-    'aluminium race bend': [{ from: 1979, to: 1983, id: 2901 }],
-    'aluminium race bend cables routed through the bar': [{ from: 1979, to: 1983, id: 2901 }],
-    'aluminium race bike ribbon tape': [{ from: 1979, to: 1983, id: 2901 }],
+    'philippe dural': null, // no edition names the Philippe model (2026-11-30)
+    'aluminium race bend': null, // unbranded; named sister bars go through PEUGEOT_NAMED_FITMENTS
+    'aluminium race bend cables routed through the bar': null,
+    'aluminium race bike ribbon tape': null,
     "cinelli giro d'italia": 2801, // Cinelli 64 Giro D'Italia (70's model)
     // c.1994 Cinelli Supercorsa / Unica: explicit 26mm clamp selects the later Giro d'Italia row.
     'giro d’italia 26': [{ from: 1994, to: 1994, id: 2800 }],
@@ -3890,12 +3888,12 @@ const COMPONENT_OVERRIDES = {
     // dural D/DG 354). Only PX 10 C names ATAX; the rest are inferred from the
     // bend name. "Course front, Tessinois rear" (tandems) is two bars, unlinked.
     'atax course dural': 2901, // Philippe Franco Belge 354
-    'course': 2901,
-    'course type': 2901,
-    'course type dural': 2901,
-    'course dural': [{"bike":"C231","from":1985,"to":1985,"id":null}, {id: 2901}],
-    'dural course': 2901,
-    'steel course': 2901,
+    'course': null, // unbranded bend names stay text (2026-11-30)
+    'course type': null,
+    'course type dural': null,
+    'course dural': null,
+    'dural course': null,
+    'steel course': null,
     'helvetia type': 8502, // Philippe Helvetia 303 / 304
     'sport helvetia type': 8502,
     'sport dural helvetia type': 8502,
@@ -3923,7 +3921,7 @@ const COMPONENT_OVERRIDES = {
     "cinelli 64's": 2802, // 1986 Raleigh Prestige: Cinelli 64 Giro d'Italia (80's model)
     'atax franco italia': 2897, // 1983 Peugeot UO 12 Sprint: Franco-Italia 352 (Atax branding), as 1978 / 1980
     'aluminium franco italia inscription': 2897, // 1982 Peugeot PH 10 S
-    'course steel bend': 2901, // 1980 Peugeot PH 10: Franco Belge 354, as the 1979 'steel course'
+    'course steel bend': null, // unbranded (2026-11-30)
   },
   Stems: {
     'sr royal km forged alloy extension: 70mm (500mm frame) 80mm (550mm) 100mm (570mm 600mm) 120mm (630mm)': [{ bike: '912', from: 1982, to: 1982, id: 12919 }, { id: undefined }],
@@ -4304,7 +4302,7 @@ const COMPONENT_OVERRIDES = {
     'positron stem shifters': 7436, // Record FFS/PPS: Shimano LC-410 / SL-P211, Positron Stem (1977-81)
     // 1980 Peugeot (NL) PY 10 LC: bare "Simplex SLJ" down-tube levers, read as the twin lever (a judgement:
     // the PY 10 had a pair; single SLJ5005 is the other choice).
-    'simplex slj': [{ from: 1975, to: 1981, id: 7298 }], // Simplex SLJ5007
+    'simplex slj': null, // SLJ 5005-5008 all fit (2026-11-30)
     // 1981 Peugeot PX 10 S / PSV 10: bare "Simplex SJ" levers by year (version-range check 2026-10-26).
     'simplex sj': [{ from: 1979, to: 1982, id: 6210 }, { from: 1984, to: 1990, id: 6211 }], // Simplex SJ (1st type) / (3rd type)
     // 1983 Raleigh (UK "Racers" catalogue, Spring 1983).
@@ -5244,8 +5242,8 @@ const COMPONENT_OVERRIDES = {
     'simplex dural': [{ from: 1984, to: 1989, id: 5904 }], // 1984 PY 10 FC (SLJ 6600): Simplex SLJ6164
     'simplex alloy expander binder': [{ from: 1984, to: 1989, id: 5904 }], // 1985 PY 10 FC (SLJ 6600) / PRO 10 (SLJ group): Simplex SLJ6164
     // Unnamed San Marco posts as the plain G.S. (the fluted G.S. Special would be named).
-    'san marco dural 266mm': [{ from: 1970, to: 1980, id: 5882 }], // 1977 Peugeot (DE) PS / PSN 10/E: G.S. earlier version
-    'san marco lightweight': [{ from: 1970, to: 1980, id: 5882 }], // 1978 Peugeot PS / PSN 10
+    'san marco dural 266mm': null, // San Marco post model not named (2026-11-30)
+    'san marco lightweight': null,
     // 1978 Bianchi Rekord/746 "T.T.T. Record": the 70s Mod. Record pillar (5716 extended 1975 -> 1978 on this catalogue; RSR from 1980).
     '3ttt record': [{ from: 1970, to: 1978, id: 5716 }],
     // 1986 Cinelli (Ten Speed Drive Imports).
@@ -6166,8 +6164,8 @@ const COMPONENT_OVERRIDES = {
     'mavic module e': [{ from: 1975, to: 1984, id: 5087 }], // 1978 Peugeot (NL): Module E (Red Label); the row is now dated 1975-84, so 1980 Peugeot PKN 10 / 13 too
     'mavic module e drilled': [{ from: 1975, to: 1984, id: 5087 }], // 1980 Peugeot (NL) PVN 10
     'super champion model 58 23 mm': 5178, // 1984 Peugeot (GB) PH 10 L: Super Champion Mod. 58 (1960-80)
-    'super champion dural 700c tubular': 5176, // 1980 Peugeot PY 10 S: Super Champion Competition, as 1979 'super champion 700c dural'
-    'super champion dural 32 hole stainless spokes': 5176, // 1980 Peugeot PRO 10
+    'super champion dural 700c tubular': null, // rim model not named (2026-11-30)
+    'super champion dural 32 hole stainless spokes': null,
     // 1986 Raleigh Technium 480: Rigida AL 1521 (title match; 5151 "Rigida 15/21" is an undated duplicate).
     'rigida 1521 alloy 36°': 5154,
     'rigida chrolux': [{ from: 1960, to: 1970, id: 5158 }], // 1978 Peugeot (NL) TM 8 would otherwise inherit the 1960-70 chrome rim; no 1978 Chrolux row
@@ -6256,7 +6254,7 @@ const COMPONENT_OVERRIDES = {
     // 1979 Peugeot (French catalogue).
     '700c': null, // wheel size, not a rim; hit Diamant 700C
     '350': null, // wheel size; hit Araya TX-350
-    'super champion 700c dural': 5176, // Super Champion Competition (1970-80), the standard tubular
+    'super champion 700c dural': null,
     // 1977 Raleigh Competition GS / Super Course; same A124 as the 1982/83
     // entries above (the row is dated 1983 but is the only A124).
     '27 x 1 1 4"': null, // 1976 Raleigh Record: bare tyre size, hit the Rigida 27 x 1 1/4" brand row
@@ -6488,6 +6486,90 @@ const FALCON_NAMED_FITMENTS = [
   ['Falcon Eddy Merckx brochure (c. 1973)', 'Brakes', 'Weinmann centre-pull.', 'Weinmann Vainqueur 999 centre-pull', 7929, ['Eddy Merckx Club Special Model 108', 'Eddy Merckx Club Special Ladies Model 109', 'Eddy Merckx Special Model 110', 'Eddy Merckx Special Ladies Model 111']],
 ];
 for (const [catalogue, label, printed, value, id, bikes] of FALCON_NAMED_FITMENTS) {
+  for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
+}
+
+// Peugeot generic catalogue wording: named from recorded evidence (sister
+// editions, group tier, maker leaflets, misprints) or unlinked (id null) where
+// only a matcher assumption supported the link. See known-catalogs/peugeot.md.
+const PEUGEOT_NAMED_FITMENTS = [
+  ['1974 Peugeot catalogue', 'Front Derailleur', 'Simplex Super LJ', 'Simplex Super LJ A500', 2587, ['PX 10 LE', 'PX 60']],
+  ['1974 Peugeot catalogue', 'Handlebars', 'Philippe Dural', 'Philippe Dural', null, ['PX 60']],
+  ['1974 Peugeot catalogue', 'Rear Derailleur', 'Simplex Super LJ', 'Simplex Super LJ 5000', 4650, ['PX 10 LE', 'PX 60']],
+  ['1975 Peugeot catalogue', 'Front Derailleur', 'Simplex Super LJ', 'Simplex Super LJ A500', 2587, ['PX 10 LE', 'PX 60']],
+  ['1975 Peugeot catalogue', 'Handlebars', 'Philippe Dural', 'Philippe Dural', null, ['PX 60']],
+  ['1975 Peugeot catalogue', 'Rear Derailleur', 'Simplex Super LJ', 'Simplex Super LJ 5000', 4650, ['PX 10 LE', 'PX 60']],
+  ['1976 Peugeot catalogue', 'Front Derailleur', 'Simplex Super LJ', 'Simplex Super LJ A500', 2587, ['PY 10']],
+  ['1976 Peugeot catalogue', 'Handlebars', 'Philippe Dural', 'Philippe Dural', null, ['PX 60']],
+  ['1976 Peugeot catalogue', 'Rear Derailleur', 'Simplex Super LJ', 'Simplex Super LJ 5000', 4650, ['PY 10']],
+  ['1977 Peugeot (DE) catalogue', 'Seatpost', 'San Marco, dural, 26.6mm', 'San Marco, dural, 26.6mm', null, ['PS 10/E', 'PSN 10/E']],
+  ['1978 Peugeot catalogue', 'Seatpost', 'San Marco, lightweight', 'San Marco, lightweight', null, ['PS 10', 'PSN 10']],
+  ['1979 Peugeot catalogue', 'Freewheel', 'Maillard 6-speed 13-14-15-17-19-21', 'Maillard 700 6-speed 13-14-15-17-19-21', 2123, ['PX 10 C']],
+  ['1979 Peugeot catalogue', 'Handlebars', 'Atax course, dural', 'Atax Philippe Franco Belge 354 course, dural', 2901, ['PX 10 C']],
+  ['1979 Peugeot catalogue', 'Handlebars', 'Course', 'Course', null, ['PBN 10 Course']],
+  ['1979 Peugeot catalogue', 'Handlebars', 'Course type', 'Course type', null, ['P 60 M', 'PX 8 M Sport Hommes', 'PL 8 M 5 V', 'PL 8 M 10 V', 'PH 8 M 5 V', 'PH 8 M 10 V']],
+  ['1979 Peugeot catalogue', 'Handlebars', 'Course type, dural', 'Course type, dural', null, ['PK 60 Gentlemen']],
+  ['1979 Peugeot catalogue', 'Handlebars', 'Course, dural', 'Course, dural', null, ['PK 10 Competition', 'PKN 13', 'PF 10 Competition']],
+  ['1979 Peugeot catalogue', 'Handlebars', 'Course, dural', 'Atax Franco Italia 352 course, dural', 2897, ['PKN 10', 'PFN 10']],
+  ['1979 Peugeot catalogue', 'Handlebars', 'Dural course', 'Dural course', null, ['PY 10 CP Prestige Peugeot', 'PY 10 LC Super Competition', 'PV 10 Super Competition', 'PS 10 L Competition']],
+  ['1979 Peugeot catalogue', 'Handlebars', 'Dural course', 'Atax Franco Italia 352 dural course', 2897, ['PSN 10']],
+  ['1979 Peugeot catalogue', 'Handlebars', 'Steel course', 'Steel course', null, ['H 10']],
+  ['1979 Peugeot catalogue', 'Hubs', 'Maillard dural large flange quick release', 'Maillard dural large flange quick release', null, ['PK 60 Gentlemen']],
+  ['1979 Peugeot catalogue', 'Hubs', 'Maillard large flange quick release', 'Maillard large flange quick release', null, ['P 60 M', 'P 65 M', 'PX 8 M Sport Hommes', 'PX 50 M Randonneurs']],
+  ['1979 Peugeot catalogue', 'Rims', 'Super Champion 700C dural', 'Super Champion 700C dural', null, ['PY 10 CP Prestige Peugeot', 'PY 10 LC Super Competition']],
+  ['1980 Peugeot (NL) catalogue', 'Brake Levers', 'Mafac Dural Promotion', 'Mafac Course 130, dural Promotion', 355, ['PBN 10']],
+  ['1980 Peugeot (NL) catalogue', 'Handlebars', 'Atax race bend, 420 mm', 'Atax Philippe Franco Belge 354 race bend, 420 mm', 2901, ['PL 8 M', 'PX 18 MC']],
+  ['1980 Peugeot (NL) catalogue', 'Shifters', 'Simplex SLJ', 'Simplex SLJ', null, ['PY 10 LC']],
+  ['1980 Peugeot catalogue', 'Handlebars', 'Atax course dural', 'Atax Philippe Franco Belge 354 course dural', 2901, ['PX 10 S']],
+  ['1980 Peugeot catalogue', 'Handlebars', 'Course', 'Course', null, ['PV 10', 'PK 10', 'PKN 13', 'PF 10', 'PBN 10']],
+  ['1980 Peugeot catalogue', 'Handlebars', 'Course', 'Atax Franco Italia 352 course', 2897, ['PKN 10', 'PFN 10']],
+  ['1980 Peugeot catalogue', 'Handlebars', 'Course dural', 'Course dural', null, ['P60M']],
+  ['1980 Peugeot catalogue', 'Handlebars', 'Course type', 'Course type', null, ['PF 60', 'PL 8 M-5v', 'PH 8 M-5v', 'PH 8 M', 'H 8 Helium']],
+  ['1980 Peugeot catalogue', 'Handlebars', 'Course type', 'Atax Philippe Franco Belge 354 course type', 2901, ['PX 8 M', 'PL 8 M']],
+  ['1980 Peugeot catalogue', 'Handlebars', 'Course type, dural', 'Course type, dural', null, ['PF 65']],
+  ['1980 Peugeot catalogue', 'Handlebars', 'Course, steel bend', 'Course, steel bend', null, ['PH 10']],
+  ['1980 Peugeot catalogue', 'Rims', 'Super Champion dural 700C tubular', 'Super Champion dural 700C tubular', null, ['PY 10 S']],
+  ['1980 Peugeot catalogue', 'Rims', 'Super Champion dural, 32 hole, stainless spokes', 'Super Champion dural, 32 hole, stainless spokes', null, ['PRO 10']],
+  ['1980 Peugeot catalogue', 'Seatpost', 'Spidel fluted dural', 'Spidel SLJ 4164 fluted dural', 5905, ['PRO 10']],
+  ['1981 Peugeot (CH) catalogue', 'Front Derailleur', 'Simplex Spidel', 'Spidel SLJ A522', 7283, ['PY 10 S']],
+  ['1981 Peugeot (CH) catalogue', 'Rear Derailleur', 'Simplex Spidel', 'Spidel SLJ 5500 CP', 7309, ['PY 10 S']],
+  ['1981 Peugeot catalogue', 'Brakes', 'Mafac cantilevers front, Maillard drum rear', 'MAFAC Cyclo-Tandem cantilevers front, Maillard drum rear', 845, ['TH 8', 'TM 8']],
+  ['1981 Peugeot catalogue', 'Handlebars', 'Course', 'Course', null, ['PH 10', 'PH 8 S', 'PH 8 M', 'PH 8 M 5V', 'PH 15']],
+  ['1981 Peugeot catalogue', 'Handlebars', 'Course', 'Atax Philippe Franco Belge 354 course', 2901, ['PX 8 M', 'PL 8 M']],
+  ['1981 Peugeot catalogue', 'Handlebars', 'Course dural', 'Course dural', null, ['PF 60', 'P 60 M', 'PF 65', 'P 65 M']],
+  ['1981 Peugeot catalogue', 'Rear Derailleur', 'Spidel SLJ', 'Spidel SLJ 5500 CP', 7309, ['PRO 10', 'PY 10 S']],
+  ['1981 Peugeot catalogue', 'Seatpost', 'Spidel fluted', 'Spidel SLJ 4164 fluted', 5905, ['PRO 10', 'PY 10 S']],
+  ['1982 Peugeot (NL) catalogue', 'Brake Levers', 'Mafac Dural Promotion', 'Mafac Course 130, dural Promotion', 355, ['PBN 10']],
+  ['1982 Peugeot (NL) catalogue', 'Handlebars', 'Aluminium race bend, cables routed through the bar', 'Aluminium race bend, cables routed through the bar', null, ['PH 12']],
+  ['1982 Peugeot (NL) catalogue', 'Handlebars', 'Atax race bend, 420 mm', 'Atax Philippe Franco Belge 354 race bend, 420 mm', 2901, ['PX 8 M', 'PL 8 M', 'PX 18 MC']],
+  ['1982 Peugeot catalogue', 'Handlebars', 'Course dural', 'Course dural', null, ['PF 60', 'PF 65']],
+  ['1982 Peugeot catalogue', 'Handlebars', 'Course type', 'Course type', null, ['PH 8 S', 'PH 8 M', 'PH 8M 5V', 'P 8', 'PH 15']],
+  ['1982 Peugeot catalogue', 'Headset', 'Spidel 57', 'Spidel S7', 3123, ['PY 10 S']],
+  ['1982 Peugeot catalogue', 'Rear Derailleur', 'Spidel SLJ', 'Spidel SLJ 5500 CP', 7309, ['PRO 10']],
+  ['1982 Peugeot catalogue', 'Seatpost', 'Simplex aluminium', 'Simplex SX 1500 aluminium', 5901, ['PX 10 DU']],
+  ['1983 Peugeot (NL) catalogue', 'Handlebars', 'Aluminium race bend', 'Atax Philippe Franco Belge 354 aluminium race bend', 2901, ['PX 8 M', 'PX 18 MC']],
+  ['1983 Peugeot (NL) catalogue', 'Handlebars', 'Aluminium race, Bike Ribbon tape', 'Aluminium race, Bike Ribbon tape', null, ['PSVN 10']],
+  ['1983 Peugeot catalogue', 'Brakes', 'Weinmann centre-pull, quick release', 'Weinmann centre-pull, quick release', null, ['UO 9 Super Sport']],
+  ['1984 Peugeot (GB) catalogue', 'Seatpost', 'SunTour alloy pillar and clamp', 'SunTour SP-2000 XC alloy pillar and clamp', 5935, ['MB 2 Canyon Express']],
+  ['1984 Peugeot catalogue', 'Handlebars', 'Course dural', 'Course dural', null, ['PX 50 S']],
+  ['1984 Peugeot catalogue', 'Handlebars', 'Course type', 'Course type', null, ['PH 8 S', 'PH 8 M', 'P 8 L']],
+  ['1984 Peugeot catalogue', 'Seatpost', 'Simplex aluminium', 'Simplex SLJ 6164 aluminium', 5904, ['PRO 10', 'PY 10 LS']],
+  ['1984 Peugeot catalogue', 'Seatpost', 'Simplex aluminium', 'Simplex SX 1500 aluminium', 5901, ['PX 10 DU']],
+  ['1984 Peugeot catalogue', 'Seatpost', 'Simplex dural', 'Simplex SLJ 6164 dural', 5904, ['PY 10 FC']],
+  ['1985 Peugeot catalogue', 'Handlebars', 'Course type', 'Course type', null, ['PH 8 M', 'P 8 L']],
+  ['1985 Peugeot catalogue', 'Seatpost', 'Simplex alloy, expander binder', 'Simplex SLJ 6164 alloy, expander binder', 5904, ['PY 10 FC', 'PRO 10']],
+  ['1986 Peugeot (US) catalogue', 'Front Derailleur', 'Huret Eco S, satin finish', 'Sachs Huret Club AS (Eco S set), satin finish', 8489, ['P 4 Corbier', 'P 14 Corbier']],
+  ['1986 Peugeot catalogue', 'Headset', 'Shimano B 10', 'Stronglight B10', 3114, ['PSV 10 M']],
+  ['1987 Peugeot (US) catalogue', 'Front Derailleur', 'Huret ECO 5', 'Sachs Huret Club AS (Eco S set)', 8489, ['P4 Corbier', 'P14 Corbier']],
+  ['1987 Peugeot (US) catalogue', 'Front Derailleur', 'Shimano Z501, stem shifters', 'Shimano FD-Z202 Z-Series (Z501 group), stem shifters', 2542, ['P8 Avoriaz']],
+  ['1989 Peugeot (FR) catalogue', 'Freewheel', 'Shimano 7-speed cassette 13x24', 'Shimano 600 Ultegra CS-6400-7 7-speed cassette 13x24', 1199, ['C 531 SB Z \'Galibier\'']],
+  ['1989 Peugeot (FR) catalogue', 'Shifters', 'Campagnolo Athena synchro', 'Campagnolo Syncro II (Athena) down-tube levers', 5971, ['C SLX CB Z \'Dolomites\'']],
+  ['1989 Peugeot (FR) catalogue', 'Shifters', 'Sachs-Huret Rival, white, indexed', 'Sachs Huret Rival ARIS Classic 3000, white, indexed', 6108, ['PHE 20 Z \'Mont-Blanc\'']],
+  ['1989 Peugeot (FR) catalogue', 'Shifters', 'Simplex, indexed', 'Simplex SX Index', 7361, ['P 513 B Z \'Vanoise\'', 'P 501 B Z \'Ventoux\'', 'PE 15 B Z \'Cannes\'', 'PE 15 Z \'Cassis\'']],
+  ['1989 Peugeot (FR) catalogue', 'Shifters', 'Simplex, white, indexed', 'Simplex SX Index, white', 7361, ['PE 13 D Z \'Saint-Bernard\'', 'PE 10 D Z \'Aubisque\'', 'PE 153 Z \'Monaco\'']],
+  ['1989 Peugeot catalogue', 'Brakes', 'CLB 47-60, white', 'CLB GL 47-60, white', 612, ['Mont Blanc']],
+];
+for (const [catalogue, label, printed, value, id, bikes] of PEUGEOT_NAMED_FITMENTS) {
   for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
 }
 
