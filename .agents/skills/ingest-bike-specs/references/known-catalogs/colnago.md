@@ -35,6 +35,11 @@ regenerated 1979, 1986, 1987, 1988 and 1992 SQL reloaded with 0 changes. The
 integrity report findings were identical, with 0 errors. All 14 tests passed.
 To restore, reverse each guarded UPDATE and the generator entries.
 
+Rechecked 2026-11-30 with the later printed-code / model-name matcher and the
+unnamed-link scan: no further changes. Every link names its part; the only
+unlinked matches are the 1986 Elite Aero rims, held after the 4890 correction,
+and the 1987 Master America Victory-or-Metamorphosis either/or rim.
+
 ### Open Colnago component specs — catalogue review, 2026-11-29
 
 The read-only database snapshot had 1,335 Colnago specs, with 747 component links. The local coverage classifier returned 102 open model-like rows after excluding previously reviewed and other non-actionable entries. Ten were generic mountain-bike tyre descriptions (5628, 5644, 13209, 13225, 20008, 20025, 20042, 20059, 20076, 20093), leaving 92 for the requested review. The 1992 catalogue contributed no rows to this scope. Counts below are live spec rows, including repeated wording across builds.
