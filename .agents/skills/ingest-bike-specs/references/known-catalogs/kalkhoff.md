@@ -1,5 +1,15 @@
 # Kalkhoff catalogs processed so far
 
+
+## Linked/unlinked spec audit — 2026-11-30, no changes
+
+Audited all live 1981 Kalkhoff specs. Every link has the correct category and
+names its part, and there are no date or label flags. The maker mismatches
+are maker-less `Dura Ace Ex` group values on the Professional 15 S.
+`Rigida Saphir` → 4939 AVA Saphir and the EX chain → CN-7100 follow the
+recorded decisions above. No unlinked value has a printed code or model name
+that identifies a single existing row.
+
 ## Generic linked wording — named, applied 2026-11-30
 
 Rule: a linked spec must name its part. 4 values renamed, no links changed:
