@@ -1,5 +1,12 @@
 # Pinarello catalogue sources
 
+## Generic linked wording review — 2026-11-30, no changes
+
+Under the rule that a linked spec must name its part, every linked Pinarello
+value already names its part: Cinelli I-R (1R), Regina CXS (CX-S), Mavic
+GP4, and the 1987 Asolo's Shimano 600 SIS front (FD-6207). No maker-only
+linked values remain. No links or values changed.
+
 ## Circa-1990 catalogue — applied and validated, 2026-11-20
 
 Applied after user approval: source **497**, bikes **1508–1516**,
