@@ -2049,7 +2049,8 @@ const COMPONENT_OVERRIDES = {
     // the gold- and red-label rows; the road bikes took the high-flange gold.
     // 1982 Peugeot PFN 10 S: the red label (3389, 1970-80) is the later hub.
     // c.1976 Motobecane names the family without identifying the gold/red-label variant.
-    'normandy luxe competition': [{ bike: 'Grand Record', from: 1976, to: 1976, id: null }, { to: 1979, id: 3388 }, { from: 1980, id: 3389 }],
+    // 1974-76 Motobecane Grand Record: the bare name does not identify gold vs red label (user's call 2026-11-30).
+    'normandy luxe competition': [{ bike: 'Grand Record', from: 1974, to: 1976, id: null }, { to: 1979, id: 3388 }, { from: 1980, id: 3389 }],
     'normandy sport with quick release': 3390,
     'campagnolo record': [
       { bike: 'Professional 13 S', from: 1981, to: 1981, id: 3259 }, // Low-flange front pictured. The rear is inferred.
@@ -4127,7 +4128,6 @@ const COMPONENT_OVERRIDES = {
     'shimano deore dx hyperglide thumb shifters': [{ bike: 'Peregrine', from: 1991, to: 1991, id: 6156 }],
     'campagnolo syncro': [{ bike: 'Tre Cime', from: 1987, to: 1987, id: null }], // c.1987 Pinarello: first Syncro / C-Record / Syncro II not distinguished
     "campagnolo shift levers": [{"bike":"Grand Record","from":1985,"to":1985,"id":null}], // 1985 Motobecane general catalogue p.6; brand notes.
-    "brazed downtube shifters": [{"bike":"Grand Record","from":1981,"to":1981,"id":6150}], // 1981 Motobecane US, pp.14-15; brand notes.
     "pub10 stem ratchet gears": [{"bike":"Nomade 2","from":1981,"to":1981,"id":7796}], // 1981 Motobecane US, pp.14-15; brand notes.
     "pub10 stem shifters": [{"bike":"Nomade 1","from":1981,"to":1981,"id":7796}], // 1981 Motobecane US, pp.14-15; brand notes.
     "vx (ld1900) downtube shifters": [{"bike":"Super Mirage","from":1983,"to":1983,"id":6265},{"bike":"Super Mirage","from":1982,"to":1982,"id":6265},{"bike":"Super Mirage","from":1981,"to":1981,"id":6265}], // 1981 Motobecane US, pp.14-15; brand notes.
@@ -6655,6 +6655,9 @@ for (const [catalogue, label, printed, value, id, bikes] of RALEIGH_NAMED_FITMEN
 // Motobecane generic wording: named from group evidence or unlinked where
 // the variant is ambiguous. See known-catalogs/motobecane.md.
 const MOTOBECANE_NAMED_FITMENTS = [
+  ['1981 Motobecane (US) catalogue', 'Shifters', 'Brazed downtube shifters', 'Shimano SL-6210 600EX brazed downtube shifters', 6150, ['Grand Record']],
+  ['1981 Motobecane (US) catalogue', 'Seatpost', 'CTP6 seat post, allen binder bolt', 'CTP6 seat post, allen binder bolt', 5861, ['Grand Touring']],
+  ['1981 Motobecane (US) catalogue', 'Seatpost', 'CTP6 seat post, recessed bolt', 'CTP6 seat post, recessed bolt', 5861, ['Jubile Sport']],
   ['1978 Motobecane (US) catalogue', 'Brake Levers', 'CAMPAGNOLO drilled levers with gum hoods', 'Campagnolo Super Record 4062 drilled levers with gum hoods', 231, ['Team Champion']],
   ['1985 Motobecane catalogue', 'Brake Levers', 'Forged alloy levers', 'Campagnolo Triomphe forged alloy levers', 233, ['Grand Record']],
   ['1974 Motobecane catalogue', 'Seatpost', 'CAMPAGNOLO seat post', 'Campagnolo Record 1044 seat post', 5749, ['Le Champion']],

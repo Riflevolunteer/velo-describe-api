@@ -8,6 +8,36 @@ Sedisport model. Existing named Motobecane/MBK links to8765 remain unchanged;
 nickel finish does not establish Pro. Historical link selections below do not
 imply that the retired1402 is still a separate component.
 
+
+## Linked/unlinked spec audit — applied 2026-11-30, user approved
+
+Audited all live Motobécane and MBK specs (1973–91). Every link has the
+correct category. The 1988 MBK date flags are period fitments a year either
+side of maker-dated rows. Maker mismatches are aliases: Pellet and Wolber for
+Super Champion, Laprade/CTP for SR, Aris for Sachs Huret, Ideale for Tron &
+Berthet, Hélicosport for Helicomatic and Weinmann 913 for Alesa. Changes:
+
+- **1981 Grand Record shifters 24195** `Brazed downtube shifters` → `Shimano
+  SL-6210 600EX brazed downtube shifters` (link 6150 unchanged). The bike is
+  600EX throughout, and the 1981 load records the brazed-shifter crosswalk.
+  The earlier generic-wording pass missed this value.
+- **1981 Grand Touring 24142 and Jubile Sport 24184** `CTP6 seat post, …`:
+  NULL → 5861, the only CT-P6 row. The same models link CTP6 to it in
+  1979–80 and 1982–86. Super Mirage 24121 `CTP6 steel` stays text, since
+  CT-P6 is an alloy post.
+- **1974 3756 and 1975 3941 Grand Record** `NORMANDY LUXE COMPETITION` hubs:
+  3388 gold label → NULL. User's call, applying the c. 1976 review's finding
+  that the bare name does not identify gold versus red label. This supersedes
+  the 1974 "road bikes took the high-flange gold" judgement and clears two
+  date flags. The generator's Grand Record null now spans 1974–76.
+- The 1979–83 `CTP5` posts stay unlinked under the Miyata 912 CT-P5 hold
+  (5857 and 5858 overlap in 1980–82).
+
+Validation: the guarded SQL changed 5 rows and its rerun changed 0. The
+regenerated 1974, 1975 and 1981 US SQL reloaded with 0 changes. The
+comparison matched baseline, and the integrity report had 0 errors with the
+two Grand Record date flags cleared. All 14 tests passed.
+
 ## MBK generic linked wording — named, applied 2026-11-30
 
 c.1991 MBK table values with no maker or model now name their part. The
@@ -1687,7 +1717,8 @@ generator reproduces the value and link through `MAKER_SPEC_IDENTIFICATIONS`.
 - Overrides: Campagnolo Record crank → Nuovo Record Strada v4 (BCD 144), hubs
   → 1035, headset "Campagnolo" → 1039 Gran Sport/Record; Stronglight
   Competition → V4 Competition (earlier); Stronglight 49 → 49D; Universal 61 →
-  Mod. 61; Normandy Luxe Competition → gold label; SunTour V.G.T. Lux → V-GT
+  Mod. 61; Normandy Luxe Competition → gold label (superseded 2026-11-30:
+  Grand Record 1974–76 NULL); SunTour V.G.T. Lux → V-GT
   Luxe v1, V.G.T. → V-GT type 2C/2D; Brooks Professional "with ... seat post"
   → Team Professional.
 - Left unlinked: Sedis (no plain row), Weinmann 999 De Luxe / 500, Nervar and
