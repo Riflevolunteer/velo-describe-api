@@ -1,5 +1,14 @@
 # Miyata catalogs processed so far
 
+## Generic linked wording review — 2026-11-30, no changes
+
+Under the rule that a linked spec must name its part, every linked Miyata
+value already names its part: a model number (Araya 18/20A, MKS 33, NGC-400,
+Z-204 GS) or a dated group (600 EX Arabesque 1979–83, New 600 EX = 6207
+1984–86). The 1979–80 `SUNSHINE low flange alloy … quick release` hubs link to
+family row **3602** `Sunshine/Sansin (low flange)`, which is the same
+description. No links or values changed.
+
 ## 912 component link review — 2026-11-30
 
 Reviewed the nine loaded Miyata 912s, model years 1979–87, across sources
