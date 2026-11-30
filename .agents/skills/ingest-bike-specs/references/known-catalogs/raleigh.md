@@ -9,10 +9,12 @@ otherwise the link is cleared and the catalogue text kept. 98 specs changed:
 `RALEIGH_NAMED_FITMENTS`, and the generator/live comparison is unchanged from
 its baseline.
 
-- **Relinked.** The 1977 Competition GS front `Campagnolo Gran Sport alloy`
-  was linked to Valentino 2050 (2316). It now reads `Campagnolo Gran Sport 3600
-  alloy` → **2276**, as the same model's 1978–84 fronts. Row 2276's year_from
-  moved from 1978 to 1977 on this catalogue.
+- **Gran Sport front kept on 2050.** The 1977 Competition GS front
+  `Campagnolo Gran Sport alloy` now reads `Campagnolo Gran Sport 2050 alloy`
+  → **2316**. A relink to 3600/NT 2276 was applied the same day, then
+  reverted: Campagnolo Catalogue 17 assigns the 2050 front to the 2240 Gran
+  Sport group, and the 1978–84 fronts on the same model postdate the 3600.
+  Row 2276's year_from is back at 1978.
 - **Unlinked, ambiguous or unnamed:**
   - The 1986 Competition `Shimano 600` brakes: BR-6207 (970) and BR-6208 (972)
     both fit 1986.

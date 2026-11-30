@@ -1841,7 +1841,7 @@ const COMPONENT_OVERRIDES = {
     'normandy large flange q r alloy': [{ from: 1975, to: 1976, id: 3390 }], // 1975-76 Raleigh Gran Sport DL 160: Normandy Sport, as the 1974 Gran Sport "Normandy Sport Large Flange"
     'normandy wide flange': [{ from: 1970, to: 1972, id: 3390 }], // 1970-72 Raleigh Grand Prix DL 115: Normandy Sport, as the 1973 "Normandy Sport Q/R Wide Flange"
     'normandy with quick release': [{ from: 1970, to: 1972, id: 3390 }], // 1970-72 Raleigh Super Course DL 100: Normandy Sport, as the 1973 Super Course
-    'gipiemme normal flange 32 holes': [{ from: 1981, to: 1981, id: 3352 }], // 1981 Bianchi Rekord 748: Gipiemme Special 600160 (small built-in flanges, 32 holes; 1970-83 from the SRC 1983 catalogue)
+    'gipiemme normal flange 32 holes': null, // several 1981 Gipiemme low-flange hubs fit (2026-11-30)
     'gipiemme bianchi special alloy normal flange 32 hole': [{ from: 1978, to: 1978, id: 3352 }], // 1978 Bianchi Rekord/748: Gipiemme Special 600160
     // Retain the early 126 mm specimen (3509); later 1996 front/rear hubs
     // 11426/11427 are separate configurations. See huret.md's hub review.
@@ -2651,7 +2651,7 @@ const COMPONENT_OVERRIDES = {
     // Mod. 51 is still fitted to the Rekord 74 despite the DB's 1951-61 dating.
     'universal corsa mod 68': 1082, // Universal Super 68
     'universal mod 51': 1080, // Universal Extra Mod. 51 (Brev 453949)
-    'shimano 600': [{ to: 1983, id: 963 }, { from: 1984, to: 1985, id: null }, { from: 1986, to: 1987, id: 972 }, { from: 1988, id: null }], // centre-pull / BR-6208 600EX (1987 Bianchi Limited)
+    'shimano 600': [{ to: 1983, id: 963 }, { from: 1984, id: null }], // 1986-87: BR-6207 and BR-6208 both fit (2026-11-30)
     'shimano at 50 cantilever': [{ from: 1985, id: 1003 }], // Shimano BR-AT50 (1987 Bianchi Volpe); from 1985 for the 1985 Raleigh (row widened 2026-10-30)
     // 1993 Bianchi. Bare "Chorus" substring-hits a 2000s 10-speed row.
     'campagnolo chorus': [{ from: 1994, to: 1994, id: 7077 }, { from: 1987, to: 1999, id: 565 }], // Campagnolo BR-02CH, Chorus Monoplaner (1988-93; from 1988 for the 1988 Bianchi); from 1987 for the 1987 Peugeot (FR) Chorus
@@ -3117,7 +3117,7 @@ const COMPONENT_OVERRIDES = {
     // 2026-11-05 SRC Group 1983 catalogue (data_source 361): 600100 Special road crankset (42/52, 170mm) and 600100/3 Special triple still listed in 1983, so 1595 / 1598 reach 1983.
     'gipiemme special': [{ from: 1982, to: 1983, id: 1595 }], // 1982 Battaglin Giro d'Italia: Special 600100 (Strada)
     'gipiemme triple': [{ from: 1982, to: 1983, id: 1598 }], // 1982 Bianchi Nuovo Touring: Special 600100/3 triple (judgement call: the only Gipiemme triple on sale in 1982-83)
-    'gipiemme corsa 42 52 bianchi complete': [{ from: 1981, to: 1981, id: 1595 }], // 1981 Bianchi Rekord 748: 600100 comes with 42/52 rings (weakest of the three; "Corsa" is not a Gipiemme name)
+    'gipiemme corsa 42 52 bianchi complete': null, // "Corsa" is not a Gipiemme name; no model identified (2026-11-30)
     'campagnolo chorus': [
       { bike: 'Supercorsa', from: 1994, to: 1994, id: 12891 }, // FC-11CH in the 1994 parts book.
       { to: 1991, id: 1487 }, // Chorus (1988-91).
@@ -4062,7 +4062,7 @@ const COMPONENT_OVERRIDES = {
     'alloy 3ttt': [{ bike: 'Professional Track DL 175', id: 6420 }],
     '3ttt 110 mm': [{ bike: 'Professional Track DL 175', id: 6420 }],
     // 1982 Bianchi Super Pista: the Mod. 2 Record Pista; explicit track designation.
-    '3ttt track': [{ from: 1970, to: 1991, id: 6420 }],
+    '3ttt track': null, // maker plus "track" does not identify the stem (2026-11-30)
     // 1982 Raleigh Team Replica 12 / Gran Sport 12: the same models print "Cinelli No. 1A" in 1983.
     'cinelli alloy': [{ from: 1982, to: 1982, id: 6489 }], // Cinelli 1A (winged "C" logo)
     'new 3ttt record alloy': [{ from: 1975, to: 1976, id: 6416 }], // 3ttt Mod. 1 Record Strada (2nd version); the 1976 Professional Mk IV repeats the 1975 text
@@ -6603,7 +6603,7 @@ const RALEIGH_NAMED_FITMENTS = [
   ['1976 Raleigh catalogue', 'Seatpost', 'Campagnolo Alloy', 'Campagnolo Record 1044 Alloy', 5749, ['Professional Track DL 175', 'Professional Mk IV DL 180', 'International DL 170']],
   ['1977 Raleigh catalogue', 'Brakes', 'Raleigh/Weinmann forged alloy centerpull with extension levers', 'Raleigh/Weinmann Vainqueur 999 forged alloy centerpull with extension levers', 7929, ['Record Limited']],
   ['1977 Raleigh catalogue', 'Brakes', 'Raleigh/Weinmann forged alloy centerpull with quick release levers', 'Raleigh/Weinmann Vainqueur 999 forged alloy centerpull with quick release levers', 7929, ['Grand Prix']],
-  ['1977 Raleigh catalogue', 'Front Derailleur', 'Campagnolo Gran Sport alloy', 'Campagnolo Gran Sport 3600 alloy', 2276, ['Competition GS']],
+  ['1977 Raleigh catalogue', 'Front Derailleur', 'Campagnolo Gran Sport alloy', 'Campagnolo Gran Sport 2050 alloy', 2316, ['Competition GS']],
   ['1977 Raleigh catalogue', 'Pedals', 'Campagnolo alloy with reflector', 'Campagnolo Gran Sport 3700 alloy with reflector', 3688, ['Competition GS']],
   ['1978 Raleigh catalogue', 'Brakes', 'Raleigh/Weinmann alloy center pull with Q.R. and extension levers', 'Raleigh/Weinmann Vainqueur 999 alloy center pull with Q.R. and extension levers', 7929, ['Super Grand Prix', 'Grand Prix']],
   ['1978 Raleigh catalogue', 'Brakes', 'Raleigh/Weinmann alloy centerpull with extension levers', 'Raleigh/Weinmann Vainqueur 999 alloy centerpull with extension levers', 7929, ['Record Ace', 'Record FFS/PPS']],
@@ -6667,6 +6667,59 @@ const MOTOBECANE_NAMED_FITMENTS = [
   ['1976 Motobecane (US) catalogue', 'Shifters', 'SUN TOUR down tube ratchet shifter', 'SUN TOUR down tube ratchet shifter', null, ['Grand Touring']],
 ];
 for (const [catalogue, label, printed, value, id, bikes] of MOTOBECANE_NAMED_FITMENTS) {
+  for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
+}
+
+// Bianchi generic catalogue wording: named from recorded evidence (group,
+// sister editions, maker's only model) or unlinked (id null) where the
+// part is ambiguous. See known-catalogs/bianchi.md.
+const BIANCHI_NAMED_FITMENTS = [
+  ['1973 Bianchi catalogue', 'Front Derailleur', 'Campagnolo Gran Sport', 'Campagnolo Gran Sport 2050 front', 2316, ['Special (00.5.66)']],
+  ['1978 Bianchi catalogue', 'Brake Levers', 'Universal, lightened', 'Universal Mod. 77, lightened', 480, ['Rekord/748 (00.4.60)']],
+  ['1978 Bianchi catalogue', 'Tyres', 'Clement cotton tubulars', 'Clément Criterium Cotone cotton tubulars', 8972, ['Specialissima Super-Leggera (00.4.30)', 'Campione del Mondo CX (00.4.31)']],
+  ['1981 Bianchi catalogue', 'Crankset', 'Gipiemme Corsa 42/52, Bianchi complete', 'Gipiemme Corsa 42/52, Bianchi complete', null, ['Rekord 748']],
+  ['1981 Bianchi catalogue', 'Hubs', 'Gipiemme Normal Flange, 32 holes', 'Gipiemme Normal Flange, 32 holes', null, ['Rekord 748']],
+  ['1982 Bianchi catalogue', 'Crankset', 'Gipiemme triple', 'Gipiemme Special 600100/3 triple', 1598, ['Nuovo Touring']],
+  ['1982 Bianchi catalogue', 'Stem', 'T.T.T. track', 'T.T.T. track', null, ['Super Pista']],
+  ['1985 Bianchi catalogue', 'Pedals', 'Ofmega Competizione', 'Ofmega Competizione 9600 quill', 8783, ['Speciale-II', 'Rekord 26']],
+  ['1987 Bianchi catalogue', 'Brakes', 'Shimano 600', 'Shimano 600', null, ['Limited']],
+  ['1989 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide silver 12-28T 7-speed', 'Shimano CS-M732 Hyperglide silver 12-28T 7-speed', 7641, ['Equinox']],
+  ['1989 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide silver 13-28T 7-speed', 'Shimano CS-M732 Hyperglide silver 13-28T 7-speed', 7641, ['Super Grizzly']],
+  ['1989 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide silver 13-28T 7-speed', 'Shimano CS-MT62 Hyperglide silver 13-28T 7-speed', 7630, ['Grizzly', 'Incline']],
+  ['1989 Bianchi catalogue', 'Cassette', 'Shimano silver 13-23T 7-speed', 'Shimano CS-6400-7 silver 13-23T 7-speed', 1199, ['Limited']],
+  ['1989 Bianchi catalogue', 'Cassette', 'SunTour 13-28T 7-speed', 'SunTour FH-HC10-U7 13-28T 7-speed', 11414, ['Tangent']],
+  ['1989 Bianchi catalogue', 'Cassette', 'SunTour 13-28T 7-speed', 'SunTour CS-AP00-K7U 13-28T 7-speed', 1224, ['Axis']],
+  ['1989 Bianchi catalogue', 'Pedals', 'Ofmega Quattro', 'Ofmega Vantage (Quattro)', 3885, ['Campione D\'Italia']],
+  ['1990 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide black 13-23T 7-speed', 'Shimano CS-HG50 Hyperglide black 13-23T 7-speed', 1195, ['Forza']],
+  ['1990 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide silver 12-28T 7-speed', 'Shimano CS-HG90 Hyperglide silver 12-28T 7-speed', 1202, ['Signature 2']],
+  ['1990 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide silver 13-23T 7-speed', 'Shimano CS-HG90 Hyperglide silver 13-23T 7-speed', 1202, ['Virata']],
+  ['1990 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide silver 13-23T 8-speed', 'Shimano CS-7401 Hyperglide silver 13-23T 8-speed', 1208, ['Proto']],
+  ['1990 Bianchi catalogue', 'Cassette', 'SunTour AccuShift Plus black 13-23T 7-speed', 'SunTour CS-AP00-S7 AccuShift Plus black 13-23T 7-speed', 1216, ['Eros']],
+  ['1990 Bianchi catalogue', 'Cassette', 'SunTour AccuShift Plus black 14-28T 7-speed', 'SunTour CS-AP00-S7 AccuShift Plus black 14-28T 7-speed', 1216, ['Nyala']],
+  ['1990 Bianchi catalogue', 'Freewheel', 'Shimano Hyperglide black 14-28T 6-speed', 'Shimano MF-HG20 Hyperglide black 14-28T 6-speed', 7603, ['Ocelot']],
+  ['1990 Bianchi catalogue', 'Pedals', 'Ofmega Quattro', 'Ofmega Vantage (Quattro)', 3885, ['Campione d\'Italia']],
+  ['1991 Bianchi (US) catalogue', 'Cassette', 'Shimano Hyperglide 13–23T 7-speed cassette', 'Shimano CS-HG90 Hyperglide 13–23T 7-speed cassette', 1202, ['Virata']],
+  ['1991 Bianchi (US) catalogue', 'Cassette', 'Shimano Hyperglide 13–23T 7-speed cassette', 'Shimano CS-HG50 Hyperglide 13–23T 7-speed cassette', 1195, ['Forza', 'Premio']],
+  ['1991 Bianchi (US) catalogue', 'Shifters', 'Accushift Plus Express', 'SunTour X-Press SL-XL10 Accushift Plus', 7970, ['Ibex']],
+  ['1991 Bianchi (US) catalogue', 'Shifters', 'Accushift Plus Express', 'SunTour X-Press SL-XM10 Accushift Plus', 7972, ['Nyala', 'Ocelot']],
+  ['1991 Bianchi catalogue', 'Cassette', 'Shimano HG 12-28T 7-speed', 'Shimano CS-HG70 HG 12-28T 7-speed', 7567, ['Peregrine']],
+  ['1991 Bianchi catalogue', 'Freewheel', 'Regina 13-23T 7-speed', 'Regina Synchro 90-S 13-23T 7-speed', 2205, ['Mondiale', 'Super Leggera', 'Giro']],
+  ['1991 Bianchi catalogue', 'Freewheel', 'SunTour 12-28T 7-speed', 'SunTour CS-AP00-S7U AccuShift Plus 12-28T 7-speed', 1222, ['Grizzly']],
+  ['1991 Bianchi catalogue', 'Pedals', 'Ofmega Quattro', 'Ofmega Vantage (Quattro)', 3885, ['Trofeo']],
+  ['1993 Bianchi catalogue', 'Cassette', 'Campagnolo 12-23 8-speed', 'Campagnolo CS-8S 12-23 8-speed', 1185, ['SBX / Veloce']],
+  ['1993 Bianchi catalogue', 'Cassette', 'Campagnolo 12-23T 8-speed', 'Campagnolo CS-8S 12-23T 8-speed', 1185, ['MG/Bianchi Team', 'Krono / Chorus', 'Genius / Chorus']],
+  ['1993 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide 12-23T 8-speed', 'Shimano CS-HG90-8 Hyperglide 12-23T 8-speed', 7671, ['SBX / Ultegra-STI']],
+  ['1993 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide 12-28T 7-speed', 'Shimano CS-HG90 Hyperglide 12-28T 7-speed', 1202, ['Grizzly']],
+  ['1993 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide 12-28T 8-speed', 'Shimano CS-M900-8 Hyperglide 12-28T 8-speed', 7668, ['Super Grizzly']],
+  ['1993 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide 13-23T 8-speed', 'Shimano CS-HG70-8 Hyperglide 13-23T 8-speed', 7762, ['Virata']],
+  ['1993 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide 13-28T 7-speed', 'Shimano CS-HG50 Hyperglide 13-28T 7-speed', 1195, ['Europa']],
+  ['1993 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide 13-30T 7-speed', 'Shimano CS-HG50 Hyperglide 13-30T 7-speed', 1195, ['Ibex', 'Osprey', 'Project 5', 'Project 3']],
+  ['1993 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide black 13-30T 7-speed', 'Shimano CS-HG50 Hyperglide black 13-30T 7-speed', 1195, ['Nyala']],
+  ['1993 Bianchi catalogue', 'Freewheel', 'Shimano Hyperglide 14-28T 6-speed', 'Shimano MF-HG20 Hyperglide 14-28T 6-speed', 7603, ['Ocelot']],
+  ['1993 Bianchi catalogue', 'Shifters', 'Campagnolo Chorus 8-speed Ergopower', 'Campagnolo EC-12RE Chorus 8-speed Ergopower', 6345, ['Genius / Chorus']],
+  ['1993 Bianchi catalogue', 'Shifters', 'Campagnolo Ergopower', 'Campagnolo Veloce EC-02VL Ergopower', 6349, ['SBX / Veloce']],
+];
+for (const [catalogue, label, printed, value, id, bikes] of BIANCHI_NAMED_FITMENTS) {
   for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
 }
 

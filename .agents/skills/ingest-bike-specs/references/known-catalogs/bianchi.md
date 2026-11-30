@@ -1,5 +1,40 @@
 # Bianchi catalogs processed so far
 
+## Generic linked wording — named or unlinked, applied 2026-11-30
+
+Rule: a linked spec must name its part. 56 specs changed: 52 named and 4
+unlinked. The generator reproduces them through `BIANCHI_NAMED_FITMENTS`, and
+the generator/live comparison is unchanged from its baseline.
+
+- **Named:**
+  - Bike-keyed cassettes and freewheels (1989–93) now carry the code of the
+    group they were keyed to, such as `Shimano CS-HG50 Hyperglide 13-30T
+    7-speed`, `SunTour CS-AP00-S7 …`, `Campagnolo CS-8S 12-23T 8-speed` and
+    `Shimano MF-HG20 …`.
+  - 1991 `Regina 13-23T 7-speed` → Synchro 90-S, as the same models print
+    RL.SY90 in 1989–90.
+  - 1973 `Campagnolo Gran Sport` front → `Campagnolo Gran Sport 2050 front`
+    (2316). Catalogue 17 assigns the 2050 front to the 2240 Gran Sport group.
+  - 1982 `Gipiemme triple` → Special 600100/3, Gipiemme's only triple of
+    1982–83.
+  - Ofmega Competizione 9600 quill (dealer association, provisional) and
+    Ofmega Vantage (Quattro), matching the bike's Vantage Quattro crank.
+  - Clément Criterium Cotone, as the 1981 Bianchi.
+  - Universal Mod. 77 levers, as the same bike's Mod. 77 brakes.
+  - Campagnolo Veloce EC-02VL and EC-12RE (Chorus 8-speed) Ergopower, and
+    SunTour X-Press SL-XL10 / SL-XM10, all by bike group.
+- **Unlinked:**
+  - 1987 Limited `Shimano 600` brakes: BR-6207 and BR-6208 both fit 1987.
+  - 1981 `Gipiemme Corsa 42/52` crank: "Corsa" is not a Gipiemme name.
+  - 1981 `Gipiemme Normal Flange` hubs: several 1981 low-flange Gipiemme
+    hubs fit.
+  - 1982 `T.T.T. track` stem: maker plus "track" only, as the 1983 Eco Pista
+    decision.
+  - The matching generator keys are nulled.
+- Group-named values (105-SC, 105 STI, Shimano 600 SIS, Athena / Croce
+  d'Aune Synchro 2) and model variants (Araya, Mavic, Sakae P-5) already name
+  the part and were left as printed.
+
 ## 1991 and 1992 US catalogue inventory — 2026-11-21
 
 Live readback found the 1991 and 1992 Japanese catalogue sources 358 and
