@@ -1151,14 +1151,12 @@ const COMPONENT_OVERRIDES = {
     'suntour rt': [...mbk1991Links(mbk1991SuperSprints, 12292), { id: undefined }],
     'sachs 2500': [...mbk1991Links(['C147D Super Leader'], 4405), { id: undefined }], // Portrait shows the long cage
     'aris new success': [...mbk1988Links(['C659 Super Record'], 4412), { id: undefined }], // Catalogue portrait and six-speed indexed road double
-    'simplex 6 600 aéro (pictured)': [
+    'simplex 6 600 aéro': [
       { bike: 'Pro Race', from: 1986, to: 1987, id: 4655 }, // Printed 6600 Aéro and pictured short cage.
       { bike: 'Tri-Delta', from: 1986, to: 1987, id: 4655 }, // Provisional, pictured short cage only.
       { id: undefined },
     ],
     'campagnolo': [{ bike: 'C662CA Super Record', from: 1986, to: 1987, id: null }], // First-style Triomphe or S3.
-    // Falcon reused the 1970 E.C.74 photograph, which identifies its five-speed Valentino.
-    'campagnolo valentino rear (as illustrated)': [{ bike: 'Model E.C.74', from: 1973, to: 1973, id: 4162 }, { id: undefined }],
     'campagnolo stratos': [{ bike: 'Proxima', from: 1994, to: 1994, id: 7070 }], // RD-01ST in the 1994 parts book.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
     'campagnolo record century finish': [{ bike: 'Proto', from: 1991, to: 1991, id: 11815 }],
@@ -3607,7 +3605,7 @@ const COMPONENT_OVERRIDES = {
     'regal': [{ from: 1970, to: 2000, id: 5561 }], // Selle San Marco Regal
     'turbo': [{ from: 1980, to: 1990, id: 5508 }, ...mbk1991Links(['C477 Super Record'], 5508)], // Peugeot catalogue and MBK portrait
     'sella italia turbo': [{ from: 1980, to: 1990, id: 5508 }], // 1985 Peugeot PY 10 FC (p. 3 caption)
-    'selle italia turbo (pictured)': [{ bike: 'C662CA Super Record', from: 1986, to: 1987, id: 5508 }, { id: undefined }],
+    'selle italia turbo': [{ bike: 'C662CA Super Record', from: 1986, to: 1987, id: 5508 }, { id: undefined }],
     'selle royal': null,
     'ideale 2002 or treated leather': null, // 1976 PY 10: either / or, as the 1973 PX 10 either/or saddle (left unlinked)
     'brooks professional or ideale 90': null, // 1973 PX 10: two alternatives, not a Brooks Professional identification (spec 7624).
@@ -6438,6 +6436,14 @@ const MAKER_SPEC_IDENTIFICATIONS = {
   '1974 Falcon catalogue': [
     { bikeTitle: 'San Remo Model 76', label: 'Brakes', printed: 'Campagnolo', value: 'Campagnolo Record 2040 / 2040/1', id: 573 },
   ],
+  // The catalogue photo caption names the brake; the spec text says CLB.
+  '1985 Peugeot catalogue': [
+    { bikeTitle: 'PH 10 LS', label: 'Brakes', printed: 'CLB alloy side-pull', value: 'Weinmann 500 side-pull', id: 8636 },
+  ],
+  // Spread 1 shows the bracketed STRONGLIGHT ring with a star cut-out over the 107 spider.
+  'MBK Course et Loisir (1986/87, partial)': [
+    { bikeTitle: 'Tri-Delta', label: 'Chainring', printed: 'Stronglight Aero Delta solid outer chainring', value: 'Stronglight Aero Delta solid outer chainring', id: 1319 },
+  ],
   '1981 Kalkhoff catalogue': ['Touring 05 S', 'Touring 55 S'].map((bikeTitle) => ({
     bikeTitle, label: 'Saddle', printed: 'Selle Royal', value: 'Selle Royal Sprint', id: null,
   })),
@@ -6544,7 +6550,8 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
               // The frameset equipment is documented in the parts catalogue, p. 12.
               spec.sourceCatalogue = '1970 Falcon parts catalogue';
             } else if (catalogue === '1973 Falcon catalogue' && title === 'Model E.C.74' &&
-              label === 'Rear Derailleur' && part.valueText === 'Campagnolo Valentino rear (as illustrated)') {
+              label === 'Rear Derailleur' && part.valueText === 'Campagnolo Valentino rear') {
+              // Falcon reused the 1970 E.C.74 photograph, which identifies its five-speed Valentino.
               spec.sourceCatalogue = '1970 Falcon catalogue';
             } else if (filename === '1986_mbk_spec_1986_87_partial.csv' && title === 'C662CA Super Record' &&
               label === 'Frame Material' && part.valueText.includes('eight Columbus tubes')) {

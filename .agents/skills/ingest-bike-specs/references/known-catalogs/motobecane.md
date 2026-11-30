@@ -1264,16 +1264,30 @@ Michelin Hi-Lite Competition (6835). No DB, CSV or generator change was made.
   tooth count. [MBK spread 2](https://www.rennrad-news.de/forum/attachments/1986-87-s2-jpg.867797/),
   [German source 465, record 1352, p.12](https://velopedia.online/veloTable).
 - **Tri-Delta 25378–79 and C352 25401.** Retain frame, use and construction
-  as descriptive specs. The Tri-Delta portrait supports the text-only entry
-  for the pictured Stronglight solid outer chainring. Its 107 hour-record
-  road double is a lead, and the photograph does not resolve the crank or ring
-  reference. The C352 prose gives three Columbus Cr-Mo tubes and Inexternal
+  as descriptive specs. The pictured Tri-Delta chainring is now linked; see
+  [below](#tri-delta-pictured-chainring--applied-2026-11-30). The C352 prose gives three Columbus Cr-Mo tubes and Inexternal
   welding only. The separate German C352E and adjacent JO392 equipment panels
   do not establish C352 fitment. [MBK spreads 1](https://www.rennrad-news.de/forum/attachments/1986-87-s1-jpg.867796/)
   [and 2](https://www.rennrad-news.de/forum/attachments/1986-87-s2-jpg.867797/).
 - Frame prose, spokes, kit option and inflator remain descriptive on all
   builds. Keep the five original component links. No new component identity,
   duplicate merge or variant-level date correction is proposed.
+
+### Tri-Delta pictured chainring — applied 2026-11-30
+
+Spec **26879** now reads `Stronglight Aero Delta solid outer chainring`
+→ **1319** Stronglight Aero Delta. The same day the `(pictured)` suffix was
+removed from all linked values: Pro Race 25383 and Tri-Delta 26878 now read
+`Simplex 6 600 Aéro` and C662CA 26880 reads `Selle Italia Turbo`. Their links
+are unchanged. Spread 1 shows a silver solid
+outer ring with four bracketed `STRONGLIGHT` legends and a five-point star
+cut-out over a 107-type five-arm spider. That matches the VeloBase specimen
+photograph and its note that the ring is a solid-disc look paired with the 107
+crank. Row 1319's year_to was extended from 1980 to 1987 and its description
+records the Tri-Delta fitment. The crankset itself stays unrecorded. The
+generator reproduces the value and link through `MAKER_SPEC_IDENTIFICATIONS`.
+[MBK spread 1](https://www.rennrad-news.de/forum/attachments/1986-87-s1-jpg.867796/)
+· [VeloBase Aero Delta](https://www.velobase.com/Pages/ViewComponent.aspx?ID=57E915FE-9016-4140-9EEE-DBA37B71B766).
 
 ## 1970–1990 gap source leads — 2026-11-18
 

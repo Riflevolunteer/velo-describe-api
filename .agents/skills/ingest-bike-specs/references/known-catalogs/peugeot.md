@@ -672,7 +672,10 @@ The 1982-84 Peugeot catalogues print "Maillard Helicomatic ..." where the DB row
 - Repairs: the p. 3 captions (Simplex SLJ 6600 TSP, Stronglight 107, Weinmann Carrera 400, Sella Italia Turbo) are
   page-level; applied to the featured PY 10 FC only (the 107 matches its titanium-axle text). PH 15 T / P 15 typed
   Sport (ladies). PH 501 crank: text says Nervar, caption Peyrard 3020 (kept "Nervar ... [?]"). PH 10 LS: text CLB
-  brakes, caption Weinmann 500 (CLB kept).
+  brakes, caption Weinmann 500. Applied 2026-11-30: spec **14006** now reads `Weinmann 500 side-pull` → **8636**
+  Weinmann AG 500 base row, and Extras **14007** adds `spec text says CLB alloy side-pull`; the caption is the photo evidence and the
+  variant is not visible (generator `MAKER_SPEC_IDENTIFICATIONS`). PH 501 caption Peyrard 3020 stays text: no
+  Peyrard component row exists.
 - Not loaded: CFY 10 C carbon frameset (p. 3); town PH 45 S, PH 45, P 45, PVD 05, PH 40 M, PH 22 M, PVD 02 (p. 15),
   VH 35, V 35 BAC, VL 45 M, V 25, VH 30, PRP 20 M (p. 17); juniors J 8 GL, C 50 MDL, ZC 50 L, F 50 DL, ZF 46 L,
   C 50 CY, F 46 DL, P 351 / 401 / 501 SP, Lion 16, SCHT 16 (pp. 18-19).

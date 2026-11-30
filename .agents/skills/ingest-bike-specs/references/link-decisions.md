@@ -132,7 +132,8 @@ The [applied 2026-11-29 catalogue-wide review](known-catalogs/motobecane.md#mbk-
 supersedes the original Pro Race label and uses scoped links supported by the
 portraits and comparative sources. The exact C662CA rear, Pro Race rim and
 JO392 hub remain open, with their original text retained. The Tri-Delta's
-pictured outer chainring is descriptive because the part code is unresolved.
+pictured outer chainring is linked to **1319** Stronglight Aero Delta from the
+photograph ([2026-11-30 pictured-part links](known-catalogs/motobecane.md#tri-delta-pictured-chainring--applied-2026-11-30)).
 
 ## German Motobecane 1986 — prepared link review, 2026-11-19
 

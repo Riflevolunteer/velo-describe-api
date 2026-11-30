@@ -94,10 +94,10 @@ test('MBK pictured rear derailleurs stay on the reviewed models and maker-only v
   const makers = new Set(['stronglight', 'campagnolo'])
   const match = (value, label, bike, year = 1986) => matchComponent(value, records, null, label, year, bike, makers)
   for (const bike of ['Tri-Delta', 'Pro Race']) {
-    assert.equal(match('Simplex 6 600 Aéro (pictured)', 'Rear Derailleur', bike).component_id, 4655)
-    assert.equal(match('Simplex 6 600 Aéro (pictured)', 'Rear Derailleur', bike, 1988), null)
+    assert.equal(match('Simplex 6 600 Aéro', 'Rear Derailleur', bike).component_id, 4655)
+    assert.equal(match('Simplex 6 600 Aéro', 'Rear Derailleur', bike, 1988), null)
   }
-  assert.equal(match('Simplex 6 600 Aéro (pictured)', 'Rear Derailleur', 'Other'), null)
+  assert.equal(match('Simplex 6 600 Aéro', 'Rear Derailleur', 'Other'), null)
   assert.equal(match('Stronglight', 'Headset', 'Pro Race'), null)
   assert.equal(match('Stronglight', 'Headset', 'Other'), null)
   assert.equal(match('Campagnolo', 'Front Derailleur', 'C662CA Super Record'), null)
