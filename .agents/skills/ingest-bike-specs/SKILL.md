@@ -35,9 +35,11 @@ review step matters more than speed.
   reach pairs such as "610/750". Use the existing Brakes overrides with exact
   value/bike/year scope for supported halves, and NULL for unresolved halves.
   A front/rear split does not resolve equipment that varies by frame style.
-- Linking: only labels with a `LABEL_TO_CATEGORY` entry are matched, exact
-  title first, then whole-word substring in either direction, deduped by
-  normalized title. Ambiguous (>1 candidate) means no link. A single-word title
+- Linking: only labels with a `LABEL_TO_CATEGORY` entry are matched. The
+  generator rejects maker-only values before overrides and title matching.
+  For other values it tries exact title then whole-word substring in either
+  direction, deduped by normalized title. Ambiguous (>1 candidate) means no
+  link. A single-word title
   inside a multi-word value never links (it's a brand catch-all). Anything the
   matcher can't resolve goes in `COMPONENT_OVERRIDES`, keyed by
   `component_category` title then `normalizeForMatch(value)`. An override is
@@ -51,7 +53,8 @@ review step matters more than speed.
   right one (1987 "Shimano 600" brakes vs the 1970s centre-pull).
 - Integrated controls (STI, Ergopower): an unlinked Brake Levers spec takes
   the same bike's Shifters link when that is a Shifting Brake Levers row and
-  the lever text equals, or is a whole-word part of, the shifter text
+  the lever text names more than the maker and equals, or is a whole-word part
+  of, the shifter text
   (`integratedBrakeLeverLink`; it also overrides a Brake Levers `null`). The
   generator prints how many it linked. Don't add Shifting Brake Levers to the
   'brake levers' LABEL_TO_CATEGORY entry: plain levers would hit STI rows.
@@ -190,8 +193,12 @@ unlinked values by label. Check:
 - Bike rows: sizes/colors/weight landed on the row, category isn't junk.
 - **Every linked spec**, especially era. A 1973 catalog linking to a row titled
   "(1982 - 1987)" or "50th Anniversary" or "O.R." is wrong even though it was
-  the only substring hit. Brand-only rows ("Brooks", "Sturmey Archer") are
-  acceptable only when the DB genuinely has no model-level row.
+  the only substring hit. For a maker-only value such as "Brooks" or "Sturmey
+  Archer", retain the printed value and leave it unlinked unless the evidence
+  identifies a component. When the fitment is identified, name the component
+  in the displayed spec as well as linking it, and retain the original
+  wording and provenance. Check automatic matches and manual overrides against
+  the [maker-only spec rule](references/link-decisions.md#maker-only-bike-specs).
 - Unlinked values under component labels. Query candidates:
   `node scripts/db-query.js "SELECT d.component_id, c.title cat, d.title FROM component_detail d JOIN component_category c ON c.category_id=d.category_id WHERE c.title='Hubs' AND d.title LIKE 'Normandy%'"`
   Descriptive prose (Italian saddles, "Steel C.P. Randonneur bend"), maker-only

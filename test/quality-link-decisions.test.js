@@ -89,19 +89,20 @@ test('MBK 1986/87 named tyres and Sedisport retain their reviewed identities', (
   assert.equal(match('Stronglight 200', 'Crankset', 'C502 Le Champion').component_id, 11312)
 })
 
-test('MBK pictured rear derailleurs and maker-only links stay on the approved models', () => {
+test('MBK pictured rear derailleurs stay on the reviewed models and maker-only values stay unlinked', () => {
   const records = [{ component_id: 4155, title: 'Campagnolo Triomphe', category: 'Rear Derailleurs' }]
-  const match = (value, label, bike, year = 1986) => matchComponent(value, records, null, label, year, bike)
+  const makers = new Set(['stronglight', 'campagnolo'])
+  const match = (value, label, bike, year = 1986) => matchComponent(value, records, null, label, year, bike, makers)
   for (const bike of ['Tri-Delta', 'Pro Race']) {
     assert.equal(match('Simplex 6 600 Aéro (pictured)', 'Rear Derailleur', bike).component_id, 4655)
     assert.equal(match('Simplex 6 600 Aéro (pictured)', 'Rear Derailleur', bike, 1988), null)
   }
   assert.equal(match('Simplex 6 600 Aéro (pictured)', 'Rear Derailleur', 'Other'), null)
-  assert.equal(match('Stronglight', 'Headset', 'Pro Race').component_id, 3112)
+  assert.equal(match('Stronglight', 'Headset', 'Pro Race'), null)
   assert.equal(match('Stronglight', 'Headset', 'Other'), null)
-  assert.equal(match('Campagnolo', 'Front Derailleur', 'C662CA Super Record').component_id, 2314)
+  assert.equal(match('Campagnolo', 'Front Derailleur', 'C662CA Super Record'), null)
   assert.equal(match('Campagnolo', 'Rear Derailleur', 'C662CA Super Record'), null)
-  assert.equal(match('Campagnolo', 'Rear Derailleur', 'Other').component_id, 4155)
+  assert.equal(match('Campagnolo', 'Rear Derailleur', 'Other'), null)
 })
 
 test('1986 Motobecane New 105 resolves both derailleurs without changing later or unrelated bikes', () => {

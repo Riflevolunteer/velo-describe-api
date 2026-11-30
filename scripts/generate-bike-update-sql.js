@@ -31,6 +31,7 @@ const fs = require('fs');
 const path = require('path');
 const mysql = require('mysql');
 const decrypt = require('../decrypt');
+const { buildBrandIndex } = require('../link-classify');
 
 const BIKE_SPECS_DIR = path.join(__dirname, '..', 'bike_specs');
 const OUTPUT_SQL = path.join(__dirname, '..', 'bike-update.sql');
@@ -590,11 +591,11 @@ async function readComponentRecords(conn) {
   return rows.map((r) => ({ component_id: r.component_id, title: r.title, category: r.category }));
 }
 
-// Normalized component_brand titles, so a value that is only a brand name
-// ("TTT", "Cinelli") doesn't substring-link to the one model row of that brand.
+// Include catalogue spellings such as Weinmann for Weinmann AG.
 async function readComponentBrandNames(conn) {
-  const rows = await query(conn, 'SELECT title FROM component_brand WHERE title IS NOT NULL');
-  return new Set(rows.map((r) => normalizeForMatch(r.title)));
+  const rows = await query(conn, 'SELECT brand_id, title FROM component_brand WHERE title IS NOT NULL');
+  const names = [...rows.map((row) => row.title), ...buildBrandIndex(rows, []).map((entry) => entry.phrase)];
+  return new Set(names.map(normalizeMakerName));
 }
 
 // Brand spellings that differ between these period catalogs and the DB in a
@@ -636,6 +637,18 @@ function normalizeForMatch(value) {
     .split(' ')
     .map((word) => WORD_ALIASES[word] || word)
     .join(' ');
+}
+
+function normalizeMakerName(value) {
+  return normalizeForMatch(value.normalize('NFKD')).replace(/[^\p{L}\p{N}]/gu, '');
+}
+
+function isMakerOnlyValue(value, label, year, bikeBrand, brandNames) {
+  const name = normalizeMakerName(value);
+  // These saddle names also occur in the brand table. Their existing
+  // overrides carry the applicable model and catalogue years.
+  if (label === 'saddle' && (name === 'unicanitor' || (name === 'mundialita' && Number(year) === 1988))) return false;
+  return brandNames?.has(name) || (bikeBrand && name === normalizeMakerName(bikeBrand));
 }
 
 // Manual overrides for CSV values that are genuinely ambiguous by title text
@@ -685,12 +698,6 @@ const COMPONENT_OVERRIDES = {
   'Front Derailleurs': {
     'shimano tourney': [...mbk1991Links(['C117 Sprint'], 7608), { id: undefined }],
     'suntour rt': [...mbk1991Links(mbk1991SuperSprints, 12293), { id: undefined }],
-    // The 1973 dealer advert and Falcon's companion range name Model 76's Nuovo Record build.
-    'campagnolo': [
-      { bike: 'C662CA Super Record', from: 1986, to: 1987, id: 2314 }, // Provisional Triomphe, German C662E and Campagnolo 18 bis.
-      { bike: 'San Remo Model 76', from: 1973, to: 1973, id: 2297 },
-      { id: undefined },
-    ],
     // Campagnolo's November 1971 supplement pairs the Valentino 2050 front with the Velox 2250 rear.
     'campagnolo velox': [{ bike: 'Model 84', from: 1974, to: 1974, id: 2316 }, { id: undefined }],
     'shimano stx se': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 12308 }, { id: undefined }], // Shimano's 1994 Special Edition group lists FD-MC31-CH.
@@ -1149,12 +1156,7 @@ const COMPONENT_OVERRIDES = {
       { bike: 'Tri-Delta', from: 1986, to: 1987, id: 4655 }, // Provisional, pictured short cage only.
       { id: undefined },
     ],
-    'campagnolo': [
-      { bike: 'C662CA Super Record', from: 1986, to: 1987, id: null }, // First-style Triomphe or S3.
-      { bike: 'San Remo Model 76', from: 1973, to: 1973, id: 4125 },
-      { bike: 'San Remo Equipe Model 76', from: 1978, to: 1978, id: 4125 },
-      { id: undefined },
-    ], // Falcon Model 76 Record equipment and period 1020/A.
+    'campagnolo': [{ bike: 'C662CA Super Record', from: 1986, to: 1987, id: null }], // First-style Triomphe or S3.
     // Falcon reused the 1970 E.C.74 photograph, which identifies its five-speed Valentino.
     'campagnolo valentino rear (as illustrated)': [{ bike: 'Model E.C.74', from: 1973, to: 1973, id: 4162 }, { id: undefined }],
     'campagnolo stratos': [{ bike: 'Proxima', from: 1994, to: 1994, id: 7070 }], // RD-01ST in the 1994 parts book.
@@ -1708,17 +1710,6 @@ const COMPONENT_OVERRIDES = {
   },
   Hubs: {
     'sunshine alloy low flange with front & rear quick release': [{ bike: '710', from: 1980, to: 1980, id: 3602 }, { id: undefined }], // 1980 Miyata: provisional low-flange family.
-    maillard: [
-      { bike: 'Amateur 05 S', from: 1981, to: 1981, id: 3391 },
-      { bike: 'Touring 05 S', from: 1981, to: 1981, id: 3391 },
-      { bike: 'Touring 55 S', from: 1981, to: 1981, id: 3391 },
-      { id: undefined },
-    ], // Provisional Normandy oblong high-flange identification from Kalkhoff photos.
-    suntour: [
-      { bike: 'Amateur 06 S', from: 1981, to: 1981, id: 8264 },
-      { bike: 'Amateur 56 S', from: 1981, to: 1981, id: 8264 },
-      { id: undefined },
-    ], // Provisional Road VX RH-1500, low-flange Q/R.
     // c. 1984 De Rosa Professional: Campagnolo's 4000/F list specifies Record 1034 hubs.
     'campagnolo super record': [{ bike: 'Professional', from: 1984, to: 1984, id: 3259 }, { id: undefined }],
     'shimano stx se': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 12312 }, { id: undefined }], // FH-MC30-CH is the group's rear freehub.
@@ -1899,10 +1890,7 @@ const COMPONENT_OVERRIDES = {
     'shimano exage sport': [{ from: 1988, to: 1989, id: 3575 }], // 1989 Peugeot (NL) Aspin / Chamonix: HB-A450-R / F, Exage Sport
     'shimano deore xt quick release': [{ from: 1987, to: 1989, id: 3550 }], // 1989 Peugeot (NL) Europe Express: HB-M730, Deore XT M730
     'helicomatic quick release': [{ from: 1980, to: 1989, id: 3387 }], // 1989 Peugeot (NL) Anjou: Maillard Helicomatic
-    'campagnolo': [
-      { bike: 'C662CA Super Record', from: 1986, to: 1987, id: 3277 }, // Provisional, German C662E and pictured low flange.
-      { id: null },
-    ],
+    'campagnolo': null,
     'shimano new 600': [{ from: 1988, to: 1991, id: 3534 }], // 1988 Peugeot (FR) PX SIS: FH-6400 / HB-6400-F, 600 Ultegra
     'atom alloy small flange': 3183, // 1986 Falcon: Atom (low flange aluminum), as the Raleigh Atom small-flange keys
     'atom alloy small flange quick release': [
@@ -2159,7 +2147,6 @@ const COMPONENT_OVERRIDES = {
     ],
     // 1970 Falcon Model 76 photo and period 999 quick-release listing identify the brake family.
     'weinmann q r': [{ bike: 'San Remo Model 76', from: 1970, to: 1970, id: 7929 }, { id: undefined }],
-    'universal': [{ bike: 'Raid', from: 1986, to: 1986, id: 1065 }, { id: undefined }], // Colnago Raid: AER front caliper by photo.
     'shimano stx se': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 12310 }, { id: undefined }], // Shimano's 1994 Special Edition Chromica cantilevers.
     'shimano alivio': [{ bike: 'Velociraptor', from: 1994, to: 1994, id: 12327 }, { id: undefined }], // 1994 Alivio cantilever family.
     'suntour xce balance response system': [{ bike: 'Ibex', from: 1991, to: 1991, id: 8035 }],
@@ -2700,13 +2687,7 @@ const COMPONENT_OVERRIDES = {
     // 18 bis supplies Record Corsa with Super Record-family brakes while
     // 315/101 is unavailable. User-approved inference, as the early C-Record mappings.
     'campagnolo record corsa': [{ from: 1986, to: 1986, bike: '860 Record Corsa', id: 583 }],
-    weinmann: [{ bike: 'Pro Race', from: 1986, to: 1987, id: 1168 }, { id: undefined }], // Provisional, earlier Spécial Pro.
-    'campagnolo': [
-      { bike: 'C662CA Super Record', from: 1986, to: 1987, id: 585 }, // Provisional Triomphe, German C662E.
-      { bike: 'San Remo Model 76', from: 1973, to: 1974, id: 573 },
-      { bike: 'Eddy Merckx Super Competition Model 102', from: 1973, to: 1973, id: 573 },
-      { id: null },
-    ], // Falcon's Campagnolo-equipped road builds use the period Record caliper family.
+    'campagnolo': null,
     // 1979 Peugeot (French catalogue).
     'side pull': null, // generic; matcher hit Phillips Side-Pull
     'spidel competition centre pull': 1029, // Spidel (made by Mafac); the Mafac Competition rebadged
@@ -2732,9 +2713,7 @@ const COMPONENT_OVERRIDES = {
     'suntour xc 9010': [{ bike: 'Tangent', from: 1989, to: 1989, id: null }],
   },
   Headsets: {
-    shimano: [...mbk1991Links([...mbk1991Trainers, 'C227 Mirage'], 7569), { id: undefined }], // Shimano 1991 300EX and RX100 fitment tables
     'shimano new 600 ex': [...mbk1988Links(mbkNew600ExBikes, 3090), { id: undefined }], // HP-6207 shared by the friction and SIS builds
-    stronglight: [{ bike: 'Pro Race', from: 1986, to: 1987, id: 3112 }, { id: undefined }], // Provisional A9, earlier Spécial Pro.
     'shimano 600 ax': [{ bike: 'Professional 10 S', from: 1981, to: 1981, id: 3089 }, { id: undefined }], // HP-6200 with AX fairing, Shimano SI L-79.
     // Falcon parts catalogue pp. 7 and 12 identify the road headset.
     'campagnolo head fittings': [{ bike: 'San Remo Model 76', from: 1970, to: 1970, id: 2963 }, { id: undefined }],
@@ -3012,7 +2991,6 @@ const COMPONENT_OVERRIDES = {
       { bike: 'C502 Le Champion', from: 1986, to: 1986, id: 11312 },
       { bike: 'JO392 Triathlon Olympique', from: 1986, to: 1987, id: 11312 }, // Provisional standard ST200D, based on the plain 200 wording.
     ],
-    stronglight: [{ bike: 'Pro Race', from: 1986, to: 1987, id: 1883 }, { id: undefined }], // Provisional 107, earlier Spécial Pro.
     "stronglight 100; lm 3 fach kettenblatt 30 40 50 zähne": [{"bike":"EGT40 Grand Touring","from":1986,"to":1986,"id":11311}],
     "stronglight 100; alloy triple chainrings 30 40 50t": [{"bike":"EGT40 Grand Touring","from":1986,"to":1986,"id":11311}], // English translation of the same reviewed fitment.
     "nervar 2010 chromed double 40 x 52t": [{"bike":"BC121 Nomade","from":1986,"to":1986,"id":10984}],
@@ -3161,11 +3139,7 @@ const COMPONENT_OVERRIDES = {
     'suntour xc ltd 46 36 24t powerring': 1997, // CW-XL00
     'suntour xc pro 46 36 24t powerring': 1998, // CW-XP01
     'ofmega quattro 52 42t 170 mm': 1705, // Ofmega Vantage, Bianchi Quattro version
-    'campagnolo': [
-      { bike: 'C662CA Super Record', from: 1986, to: 1987, id: 1515 }, // Provisional Triomphe, German C662E and matching crank shape.
-      { bike: 'San Remo Equipe Model 76', from: 1978, to: 1978, id: 1496 },
-      { id: null },
-    ], // The matching c. 1979 Falcon Model 76 identifies Record.
+    'campagnolo': null,
     'steel cottered': null, // 1978 Falcon Black Arrow 74: generic; matcher hit the Raleigh-made Triumph crank (2007)
     // 1986 Miyata (US catalogue): New Dura-Ace = 7400, New 600 EX = 6207, Deore XT = M700, Z-series / Light Action L-52x, New Cyclone = 1985 RD-6000 / FD-3300.
     'shimano new dura ace 53x42 teeth sealed': [{ from: 1986, to: 1986, id: 1819 }], // FC-7400
@@ -3634,12 +3608,7 @@ const COMPONENT_OVERRIDES = {
     'turbo': [{ from: 1980, to: 1990, id: 5508 }, ...mbk1991Links(['C477 Super Record'], 5508)], // Peugeot catalogue and MBK portrait
     'sella italia turbo': [{ from: 1980, to: 1990, id: 5508 }], // 1985 Peugeot PY 10 FC (p. 3 caption)
     'selle italia turbo (pictured)': [{ bike: 'C662CA Super Record', from: 1986, to: 1987, id: 5508 }, { id: undefined }],
-    'selle royal': [
-      { bike: 'Amateur 05 S', from: 1981, to: 1981, id: 5553 }, // Pictured Corsaire conflicts with the table's brand.
-      { bike: 'Touring 05 S', from: 1981, to: 1981, id: 5529 },
-      { bike: 'Touring 55 S', from: 1981, to: 1981, id: 5529 },
-      { id: null },
-    ], // Kalkhoff's Touring photos show Sprint, with the v2 identification provisional.
+    'selle royal': null,
     'ideale 2002 or treated leather': null, // 1976 PY 10: either / or, as the 1973 PX 10 either/or saddle (left unlinked)
     'brooks professional or ideale 90': null, // 1973 PX 10: two alternatives, not a Brooks Professional identification (spec 7624).
     // 1987 Raleigh Randonneur 18: "Brooks Professional, honey finish, pre-softened" -> 5295 Brooks Professional pre-softened (velobase dates the row 2000, treated as a misdate; the catalogue itself shows the saddle in 1987).
@@ -3888,7 +3857,6 @@ const COMPONENT_OVERRIDES = {
     'philippe professional': 2895, // Philippe Professionnel
     // 1974-76 Peugeot PX 10 LE / PX 60: bare "Philippe" / "Philippe Dural", as the 1977-78 PX 10s'
     // Professionnel. Ranged so the 1982 PX 10 DU's bare "Philippe" stays unlinked.
-    philippe: [{ from: 1974, to: 1976, id: 2895 }],
     'philippe dural': [{ from: 1974, to: 1976, id: 2895 }],
     // 1982-83 Peugeot: the French "Course" bend, Philippe Franco Belge 354 (1979-82), as the 1980 NL
     // `atax race bend 420 mm`.
@@ -3901,9 +3869,6 @@ const COMPONENT_OVERRIDES = {
     // c. 1994 Cinelli MTBs (source 378), as the Giro d'Italia 26 / 1/E links: exact 3ttt ATB bar names, rows extended to 1994.
     '3t extreme': [{ bike: 'Velociraptor', from: 1994, to: 1994, id: 8307 }], // 3ttt CEXT, Extreme
     '3t procompe': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 8331 }], // 3ttt CPRO, MTB Procompe
-    // 1973 Falcon San Remo Model 94: bare "Cinelli", as the 1974 San Remo 94's Giro d'Italia bar. Bike-scoped:
-    // the San Remo 96 / 98, Kalkhoff, Battaglin and other bare "Cinelli" bars have no precedent.
-    cinelli: [{ bike: 'San Remo Model 94', from: 1973, to: 1973, id: 2801 }],
     // 1990 Bianchi Signature 2: ITM ITALIA-Pro (black), 1980-90.
     'itm pro': [{ from: 1980, to: 1990, id: 2854 }],
     'itm pista': [{ from: 1985, to: 1990, id: 9194 }], // 1990 Bianchi Pista: the only ITM track bar (1985-88)
@@ -4056,15 +4021,7 @@ const COMPONENT_OVERRIDES = {
     'nitto technomic aero 80 mm (510) 90 mm (530 550)': null,
     // 1984 Raleigh (UK "Racers" catalogue, ebykr scan).
     'cinelli 1a': 6489, // Team Replica: Cinelli 1A (winged "C" logo), as the 1983 'cinelli no 1a'
-    // 1973-74 Falcon San Remo: bare "Cinelli" stem, the 1A of the Cinelli Milano logo era (1972-78). Ranged
-    // so the 1984 Peugeot PZ 10's bare "Cinelli" stays unlinked.
-    cinelli: [
-      { bike: 'San Remo Model 76', from: 1970, to: 1970, id: 6488 }, // Falcon parts p. 10 pairs the early 1A with the Giro d'Italia bar.
-      { bike: 'Eddy Merckx Competition Model 100', from: 1973, to: 1973, id: null },
-      { bike: 'Eddy Merckx Super Competition Model 102', from: 1973, to: 1973, id: null },
-      { bike: "Eddy Merckx Giro D'Italia Model 104", from: 1973, to: 1973, id: null },
-      { from: 1972, to: 1974, id: 6487 },
-    ], // Merckx brochure names no stem model; preserve the older San Remo decisions.
+    cinelli: null,
     // 1986 Colnago: "attacco 3TTT mod. 84 nero" = the black AR84N (1986-91), not the silver AR84.
     '3ttt mod 84': 8296, // 3ttt AR84N, Mod. 84 (black)
     // 1983 Raleigh (UK "Racers" catalogue, Spring 1983).
@@ -4473,7 +4430,6 @@ const COMPONENT_OVERRIDES = {
       { bike: 'Triomphe 12', from: 1986, to: 1986, id: 233 },
       { id: undefined },
     ], // Campagnolo 18 bis identifies the levers supplied with the Triomphe brakes.
-    'universal': [{ bike: 'Raid', from: 1986, to: 1986, id: 474 }, { id: undefined }], // Colnago Raid: LR1 blade and exposed cable by photo.
     'universal aer colnago signed': [
       { bike: 'International', from: 1986, to: 1986, id: 474 },
       { bike: 'Classic International', from: 1987, to: 1987, id: 474 },
@@ -4564,7 +4520,6 @@ const COMPONENT_OVERRIDES = {
     // 2026-11-06 brake lever pass: levers matched to the bike's linked brakes.
     'universal lightened': [{ from: 1978, to: 1978, id: 480 }], // 1978 Bianchi Rekord/748: Universal Mod.77 lever (706 extra light), brakes Mod. 77
     'shimano santé': [{ from: 1988, to: 1989, id: 447 }], // 1988 Colnago Super Krono / Santé bikes: BL-5001 (standard 97.5mm reach) over the short-reach BL-5002 (judgement call); brakes BR-5000-49
-    'modolo': [{ bike: 'PSV 10 M', from: 1986, to: 1986, id: 386 }], // 1986 Peugeot PSV 10 M, brakes Modolo Speedy (886): Speedy lever (386 year_to 1985 -> 1986; judgement call, brand-only cell)
     'extension levers': null, // 1985 Raleigh Record / Sportif: generic text; the matcher hit 8871 Dia-Compe 166A / 196 by title substring, brakes are plain "Alloy S.P." (unlinked 2026-11-06)
     'weinmann quick release levers': [{ from: 1974, to: 1975, id: 487 }], // 1974-75 Motobecane Grand Jubilé, Weinmann 999 brakes: Weinmann AG (with quick releases) (487 year_to 1971 -> 1975; judgement call)
     // 2026-11-02 brake lever pass.
@@ -4659,11 +4614,6 @@ const COMPONENT_OVERRIDES = {
     '300 ex with toe clips': [...mbk1991Links(mbk1991Trainers, 3977), { id: undefined }],
     "campagnolo croce d'aune with toe clips": [...mbk1991Links(['C977 Record Max'], 3703), { id: undefined }],
     'maillard ra 500': [...mbk1988Links(['MGT41 Grand Touring'], 10985), { id: undefined }],
-    suntour: [
-      { bike: 'Amateur 06 S', from: 1981, to: 1981, id: 4014 },
-      { bike: 'Amateur 56 S', from: 1981, to: 1981, id: 4014 },
-      { id: undefined },
-    ], // Provisional Road VX PL-1500 quill pedals.
     'sr sp513c': [
       { bike: 'Everest', from: 1986, to: 1986, id: 12909 },
       { id: undefined },
@@ -4830,7 +4780,6 @@ const COMPONENT_OVERRIDES = {
     'mks m 33 chrome plated': [{ from: 1985, to: 1985, id: 10831 }], // 1985 Miyata 100: MKS 6001, 33
     'mks cr 2': [{ from: 1982, to: 1984, id: 10046 }], // 1982-84 Miyata: MKS 2024, CR-2 (row widened to 1982 from Miyata fitment, 2026-11-16)
     'mks cr 2 alloy': [{ from: 1982, to: 1982, id: 10046 }], // 1982 Miyata 210: MKS 2024, CR-2
-    'shimano': [{ bike: 'PX 10 SH', from: 1985, to: 1985, id: 3961 }], // 1985 Peugeot PX 10 SH, 600EX crank / RD: PD-6207 (bare brand, bike-keyed; judgement call)
     // 1991 / 1992 Bianchi (JP) catalogues
     'campagnolo croce d\'aune': 3703, // B620-A
     'shimano 1055': 3955, // PD-1055
@@ -5033,14 +4982,7 @@ const COMPONENT_OVERRIDES = {
     'campagnolo sl': 3716, // 4021 Super Record Strada (Superleggeri)
     // 1986 Cinelli groupset fan-out.
     'campagnolo record corsa': 3693, // 305/501, C-Record
-    'campagnolo': [
-      { bike: 'C662CA Super Record', from: 1986, to: 1987, id: 3719 }, // Provisional Triomphe, German C662E.
-      { bike: 'San Remo Model 76', from: 1973, to: 1974, id: 3708 },
-      { bike: 'Eddy Merckx Competition Model 100', from: 1973, to: 1973, id: 3708 },
-      { bike: 'Eddy Merckx Super Competition Model 102', from: 1973, to: 1973, id: 3708 },
-      { bike: 'San Remo Equipe Model 76', from: 1978, to: 1978, id: 3708 }, // Provisional standard road cage.
-      { id: null },
-    ], // Campagnolo No. 17 lists 1037 as the standard Record road fitment.
+    'campagnolo': null,
     'campagnolo track pattern': 3711, // 1038 Record Pista (silver finish, 1971-85)
     // 1979 Peugeot (French catalogue).
     'lyotard dural course with toe clips and straps': null, // 1979 Peugeot: material and use do not identify a Lyotard model
@@ -5253,10 +5195,7 @@ const COMPONENT_OVERRIDES = {
     // 1982 Raleigh (UK "Racing Formula" lightweights).
     'campagnolo nuovo record': [{ to: 1985, id: 5749 }], // Campagnolo 1044, Record
     'campagnolo gran sport': 5734, // Campagnolo 3800, Gran Sport
-    'campagnolo': [
-      { bike: 'C662CA Super Record', from: 1986, to: 1987, id: 5764 }, // Provisional, Triomphe group specification in 18 bis.
-      { id: null },
-    ],
+    'campagnolo': null,
     'campagnolo seat pillar': [
       { bike: 'San Remo Equipe Model 76', from: 1978, to: 1978, id: 5749 },
       { id: undefined },
@@ -5309,7 +5248,6 @@ const COMPONENT_OVERRIDES = {
     // Unnamed San Marco posts as the plain G.S. (the fluted G.S. Special would be named).
     'san marco dural 266mm': [{ from: 1970, to: 1980, id: 5882 }], // 1977 Peugeot (DE) PS / PSN 10/E: G.S. earlier version
     'san marco lightweight': [{ from: 1970, to: 1980, id: 5882 }], // 1978 Peugeot PS / PSN 10
-    'san marco': [{ from: 1981, to: 1988, id: 5883 }], // 1983-84 Bianchi Eco Pista: G.S. later version
     // 1978 Bianchi Rekord/746 "T.T.T. Record": the 70s Mod. Record pillar (5716 extended 1975 -> 1978 on this catalogue; RSR from 1980).
     '3ttt record': [{ from: 1970, to: 1978, id: 5716 }],
     // 1986 Cinelli (Ten Speed Drive Imports).
@@ -5468,7 +5406,6 @@ const COMPONENT_OVERRIDES = {
     // Dura-Ace chain of the EX era.
     'dura ace ex': 7472, // Shimano QA-110 / CN-7100, Dura-Ace UG (was 1411, merged 1981 catalogue)
     // 1993 Bianchi.
-    rohloff: 1396, // Rohloff SLT 99 (Road)
     'shimano dura ace chain': 1414, // Shimano CN-7401, Dura-Ace 7400
     // 1986 Cinelli (Ten Speed Drive Imports).
     'regina cxs': 1384, // Regina CX / CX-S
@@ -5886,8 +5823,6 @@ const COMPONENT_OVERRIDES = {
     ], // Provisional HP22 identification by size and contemporary catalogues.
     // Falcon parts catalogue pp. 2 and 8–9 identify the Model 76 Criterium cotton tubular.
     'clement tubular': [{ bike: 'San Remo Model 76', from: 1970, to: 1970, id: 8972 }, { id: undefined }],
-    // 1989 De Rosa p. 5 shows the Vittoria Corsa CX Squadre Prof lettering.
-    'vittoria': [{ bike: '35° Anniversario', from: 1989, to: 1989, id: 6881 }, { id: undefined }],
     'vittoria sport': [{ bike: 'Catena Lusso', from: 1985, to: 1985, id: null }, { bike: 'Triathalon Victory', from: 1985, to: 1985, id: null }],
     'clement crit seta': [{ from: 1985, to: 1985, id: 6748 }],
     'hutchinson hp 22 "u"': [{ from: 1988, to: 1988, id: 10972 }], // MBK 1988 (FR) catalogue, spec table photo 9; see known-catalogs/motobecane.md. HP22 profil U, 700C (portraits).
@@ -6417,6 +6352,7 @@ function matchComponent(valueText, componentRecords, excludeTitle, label, year, 
 
   const categories = LABEL_TO_CATEGORY[normalizedLabel];
   if (!categories) return null;
+  if (isMakerOnlyValue(valueText, normalizedLabel, year, excludeTitle, brandNames)) return null;
 
   for (const category of categories) {
     const overrideId = resolveOverride(COMPONENT_OVERRIDES[category]?.[normalizedValue], year, bikeTitle);
@@ -6439,11 +6375,6 @@ function matchComponent(valueText, componentRecords, excludeTitle, label, year, 
   }
 
   if (byNormalizedTitle.has(normalizedValue)) return byNormalizedTitle.get(normalizedValue);
-  // A value that is only a brand name names no model: whichever row of that
-  // brand happens to be alone in the category would win, and the link then
-  // sticks after more rows are added (the back-fill never overwrites). Those
-  // link only by exact title or COMPONENT_OVERRIDES.
-  if (brandNames?.has(normalizedValue)) return null;
 
   const paddedValue = ` ${normalizedValue} `;
   const valueIsMultiWord = normalizedValue.includes(' ');
@@ -6493,6 +6424,28 @@ function listInputFiles(argFiles) {
 function isGeniusStrada(catalogue, bikeTitle) {
   return catalogue === '1994 Cinelli catalogue' && bikeTitle === 'Genius Strada';
 }
+
+// The CSV retains the catalogue cell. These scoped identifications add the
+// documented model to the stored spec without changing the printed source.
+const MAKER_SPEC_IDENTIFICATIONS = {
+  '1970 Falcon catalogue': [
+    // Falcon's parts catalogue p. 10 pairs the 1A with the pictured Giro d'Italia bar.
+    { bikeTitle: 'San Remo Model 76', label: 'Stem', printed: 'Cinelli', value: 'Cinelli 1A (early version)', id: 6488 },
+  ],
+  '1973 Falcon catalogue': [
+    { bikeTitle: 'San Remo Model 76', label: 'Brakes', printed: 'Campagnolo', value: 'Campagnolo Record 2040 / 2040/1', id: 573 },
+  ],
+  '1974 Falcon catalogue': [
+    { bikeTitle: 'San Remo Model 76', label: 'Brakes', printed: 'Campagnolo', value: 'Campagnolo Record 2040 / 2040/1', id: 573 },
+  ],
+  '1981 Kalkhoff catalogue': ['Touring 05 S', 'Touring 55 S'].map((bikeTitle) => ({
+    bikeTitle, label: 'Saddle', printed: 'Selle Royal', value: 'Selle Royal Sprint', id: null,
+  })),
+  '1989 De Rosa catalogue': [
+    // Both markings are visible on the tyre in the catalogue close-up, p. 5.
+    { bikeTitle: '35° Anniversario', label: 'Tyres', printed: 'Vittoria', value: 'Vittoria Corsa CX Squadre Prof', id: 6881 },
+  ],
+};
 
 // Shared by SQL generation and the read-only live-DB comparison.
 function buildCataloguePlan(files, componentRecords, brandNames) {
@@ -6638,6 +6591,14 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
   const specBikeKey = (spec) => `${spec.catalogue}|${spec.brand}|${spec.bikeTitle}|${spec.year}`;
   const isLabel = (spec, names) => names.includes(spec.label.trim().toLowerCase());
   for (const spec of specs) {
+    const identification = MAKER_SPEC_IDENTIFICATIONS[spec.catalogue]?.find((entry) =>
+      entry.bikeTitle === spec.bikeTitle && entry.label === spec.label && entry.printed === spec.valueText);
+    if (identification) {
+      spec.printedValueText = spec.valueText;
+      spec.valueText = identification.value;
+      spec.matched = identification.id === null ? null : { component_id: identification.id };
+      continue;
+    }
     spec.matched ??= matchComponent(spec.valueText, componentRecords, spec.brand, spec.label, spec.year, spec.bikeTitle, brandNames);
   }
   const shiftersByBike = new Map();
@@ -6649,6 +6610,7 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
   let integratedLeverCount = 0;
   for (const spec of specs) {
     if (spec.matched || !isLabel(spec, ['brake lever', 'brake levers'])) continue;
+    if (isMakerOnlyValue(spec.valueText, spec.label.toLowerCase(), spec.year, spec.brand, brandNames)) continue;
     for (const shifter of shiftersByBike.get(specBikeKey(spec)) || []) {
       const id = integratedBrakeLeverLink(
         normalizeForMatch(spec.valueText),
@@ -6745,6 +6707,11 @@ function renderCatalogueSql(plan) {
       `(SELECT bike_id FROM bike WHERE brand_id = ${brandIdSelect} AND title = ${bikeTitle} AND year_from = ${yearFrom} ${bikeSourceCond(bikeSourceRef)})`;
     const labelIdSelect = lookupSubquery('bike_spec_label', 'label_id', spec.label);
     const valueText = sqlString(spec.valueText);
+    // Existing rows are renamed by the reviewed correction SQL. A normal
+    // import before that correction must not insert a second copy of the spec.
+    const existingValue = spec.printedValueText
+      ? `value_text IN (${valueText}, ${sqlString(spec.printedValueText)})`
+      : `value_text = ${valueText}`;
     const rawLabel = sqlString(spec.rawLabel);
 
     const matched = spec.matched;
@@ -6756,7 +6723,7 @@ function renderCatalogueSql(plan) {
         `  SELECT ${bikeIdSelect}, ${labelIdSelect}, ${rawLabel}, ${valueText}, ${componentIdSelect}, ${sourceRefSelect}\n` +
         `  FROM DUAL\n` +
         `  WHERE NOT EXISTS (\n` +
-        `    SELECT 1 FROM bike_spec WHERE bike_id = ${bikeIdSelect} AND label_id = ${labelIdSelect} AND value_text = ${valueText}\n` +
+        `    SELECT 1 FROM bike_spec WHERE bike_id = ${bikeIdSelect} AND label_id = ${labelIdSelect} AND ${existingValue}\n` +
         `  );`
     );
     lines.push(

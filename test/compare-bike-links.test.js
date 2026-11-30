@@ -121,6 +121,36 @@ test('shared pipeline handles combined cells, integrated levers and stored trunc
   } finally { fs.rmSync(dir, { recursive: true }) }
 })
 
+test('maker-only cells cannot produce component links without a documented fitment', async () => {
+  const makers = await generator.readComponentBrandNames({
+    query: (_sql, _params, callback) => callback(null, [
+      { brand_id: 1, title: 'Weinmann AG' },
+      { brand_id: 2, title: 'Shimano' },
+      { brand_id: 3, title: 'Vittoria' },
+    ]),
+  })
+  const components = [
+    { component_id: 1, title: 'Weinmann', category: 'Brakes' },
+    { component_id: 2, title: 'Shimano Example STI', category: 'Shifting Brake Levers' },
+  ]
+  assert.equal(generator.matchComponent('Weinmann', components, 'De Rosa', 'Brakes', 1989, 'Model', makers), null)
+
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'velo-maker-only-test-'))
+  try {
+    const file = path.join(dir, '1989_derosa_spec.csv')
+    fs.writeFileSync(file, 'Model,Tyres,Shifters,Brake Levers\n35° Anniversario,Vittoria,Shimano Example STI,Shimano\nOther,Vittoria,,\n')
+    const plan = generator.buildCataloguePlan([file], components, makers)
+    const [tyres, shifters, levers, otherTyres] = plan.specs
+    assert.equal(tyres.printedValueText, 'Vittoria')
+    assert.equal(tyres.valueText, 'Vittoria Corsa CX Squadre Prof')
+    assert.equal(tyres.matched.component_id, 6881)
+    assert.equal(shifters.matched.component_id, 2)
+    assert.equal(levers.matched, null)
+    assert.equal(otherTyres.matched, null)
+    assert.match(generator.renderCatalogueSql(plan), /value_text IN \('Vittoria Corsa CX Squadre Prof', 'Vittoria'\)/)
+  } finally { fs.rmSync(dir, { recursive: true }) }
+})
+
 test('same-year Falcon Merckx brochure keeps its own provenance in generation and comparison', () => {
   const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'velo-merckx-test-'))
   try {
@@ -159,7 +189,7 @@ test('Merckx links explicit Record equipment and blocks the generic Cinelli stem
     assert.equal(match('Q/R L/F Campagnolo Hubs', 'Hubs', bike, 1972), null)
   }
   assert.equal(match('Cinelli', 'Stem', "Eddy Merckx Giro D'Italia Model 104"), null)
-  assert.equal(match('Cinelli', 'Stem', 'San Remo Model 94').component_id, 6487)
+  assert.equal(match('Cinelli', 'Stem', 'San Remo Model 94'), null)
   assert.equal(match('Q/R L/F Campagnolo Hubs', 'Hubs', 'Other model'), null)
 })
 

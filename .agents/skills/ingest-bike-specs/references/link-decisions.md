@@ -6,6 +6,15 @@ Leave-unlinked calls and reviewed-but-not-linked cases for `bike_spec.component_
 
 General rule: brand-only, size/material-only, either/or and house-part specs can correctly remain unlinked. Do not infer a model from bare `Campagnolo`.
 
+## Maker-only bike specs
+
+User direction, 2026-11-30: when evidence identifies the fitted component,
+name it in the displayed bike spec and link it, retaining the original
+catalogue wording and provenance. If the evidence identifies only the maker,
+retain the maker as plain text and leave `component_id` NULL. Apply this rule
+to explicit overrides as well as automatic matches. Details and the live
+rows affected are in the [cross-catalogue audit](known-catalogs/cross-catalog-notes.md#maker-only-bike-spec-link-audit--2026-11-30).
+
 ## Colnago-specific OEM specs
 
 The user declined catalogue-specific component records for the 1979 3ttt

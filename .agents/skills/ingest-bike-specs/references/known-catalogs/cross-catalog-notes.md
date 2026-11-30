@@ -1010,3 +1010,101 @@ same 1,948 review findings by check (1,563 incomplete dates, 326 date conflicts,
 16 remaining losses, all generic Rival rears; no missing/ambiguous identities.
 Completed application task removed from TODO; the actual identity evidence
 still needed remains open. SQL and all task scratch removed after validation.
+
+## Maker-only bike spec link audit — 2026-11-30
+
+A read-only database snapshot found 53 linked maker-only specs across 30 bikes,
+17 spec catalogue sources and seven bike brands, out of 9,153 linked specs.
+The scan matched the complete value against stored maker names and known
+aliases, allowing case, punctuation, spacing and accent differences. Manual
+review excluded 11 Mundialita saddle specs because that is the model name in
+their context. Three Unicanitor saddle specs (3980, 19235, 22994 → 5326) name
+the saddle line and were kept outside the maker-only count.
+
+Every one of the 53 links was reproduced by the current generator with an
+empty list of component-title candidates. The explicit overrides run before
+the maker-only substring guard added in `b839fe9`. Exact title matches also
+precede that guard. Regeneration only backfills NULL component IDs, so a
+generator correction alone cannot clear links already stored. Of these 53
+specs, 38 carry a November 29 update date. The stored IDs corroborate that
+the Falcon reviews restored six `Campagnolo` links cleared on November 8
+(2347, 2356, 5069, 5078, 19232, 19236). Older examples include the 1993
+Bianchi Rohloff chain override from `e4c24a4`.
+
+| Bike brand | Affected spec IDs and current component IDs |
+| --- | --- |
+| Bianchi | 1006/1085 → 5883, 1435/1469/1486 → 1396 |
+| Colnago | 5566 → 1065, 5567 → 474 |
+| De Rosa | 6033 → 6881 |
+| Falcon | 2347/5069/23216 → 573, 2354/2400/2457/5076/5120 → 6487, 2356/5078/19236/23208/23224 → 3708, 5070 → 2297, 5071/19230 → 4125, 5119 → 2801, 19141 → 6488, 19232 → 1496 |
+| Kalkhoff | 827/878/895 → 3391, 830 → 5553, 844/861 → 8264, 845/862 → 4014, 881/898 → 5529 |
+| MBK | 25381 → 3112, 25382 → 1168, 25384 → 1883, 25389 → 585, 25390 → 2314, 25392 → 1515, 25393 → 3719, 25394 → 5764, 25395 → 3277, 26383/26399/26415 → 7569 |
+| Peugeot | 7689/9476 → 2895, 13929 → 3961, 14530 → 386 |
+
+Existing catalogue notes document materially different levels of identification.
+The 1989 De Rosa photograph shows both Corsa CX and Squadre Prof markings for
+spec 6033. The 1981 Kalkhoff saddle spec 830 prints Selle Royal while the bike
+photo shows a Corsaire saddle, and the review describes the linked Selle San
+Marco as a possible supplied variant. The 1986–87 MBK Pro Race brake spec 25382
+prints Weinmann, and the review says the MBK source leaves Carrera 400 versus
+600 unresolved. The 1978 Falcon pedal spec 19236 also has two documented cage
+variants. [De Rosa evidence](derosa.md#1989-catalogue-component-link-review--2026-11-29) · [Kalkhoff provisional links](kalkhoff.md#provisional-links-applied) · [MBK fitment evidence](motobecane.md#provisional-links-and-source-evidence).
+
+Apply the [maker-only spec rule](../link-decisions.md#maker-only-bike-specs)
+when reviewing corrections. A supported family name does not by itself
+identify the particular variant linked today. This audit made no changes to
+live data, generator mappings or catalogue CSVs.
+
+### Corrections applied — 2026-11-30
+
+On user approval, a guarded transaction updated all 53 spec IDs above. The
+six rows below received model or family wording in `value_text`, and four
+retained their links. Readback verified all values and links, with the existing
+spec IDs, raw labels and source references preserved. The printed cells remain
+in the catalogue CSVs. Replaying the identical update affected zero rows.
+
+| Spec IDs | Printed cell | Applied spec and link | Basis |
+| --- | --- | --- | --- |
+| 2347, 5069 | Campagnolo | Campagnolo Record 2040 / 2040/1 → 573 | The named Nuovo Record build and shared photograph support the pre-CPSC Record caliper family. Record 573 covers both reaches. [1974 Falcon review](falcon.md#1974-catalogue-component-link-review--2026-11-29) |
+| 19141 | Cinelli | Cinelli 1A (early version) → 6488 | Falcon's own 1970 parts catalogue pairs CS.1/A with the Model 76's documented Giro d'Italia bar, consistent with the photo. [Falcon parts catalogue, p. 10](https://falconrestorebike.wordpress.com/wp-content/uploads/2023/07/1970-falcon-parts-catalogue.pdf) |
+| 6033 | Vittoria | Vittoria Corsa CX Squadre Prof → 6881 | Both marks are readable in the catalogue close-up. [De Rosa review](derosa.md#1989-catalogue-component-link-review--2026-11-29) |
+| 881, 898 | Selle Royal | Selle Royal Sprint → NULL | The Touring photos show Sprint. They do not distinguish the v1 and v2 shells. [Kalkhoff review](kalkhoff.md#provisional-links-applied) |
+
+The other 47 specs kept their printed wording and their links were cleared.
+The Falcon assumptions
+depend on nearby catalogue editions, period group defaults or parts with
+unresolved variants. This includes the 1973/1978 derailleur specimens and
+1037 versus 1037/A pedal cages. Kalkhoff hub photos show flange features shared
+by competing models. Its SunTour group crosswalk leaves pedal and hub alternatives,
+and the Amateur 05 S saddle photo conflicts with the table. The Raid's Universal
+hardware resembles the International but lacks a readable model marking or rear
+caliper view. MBK's Stronglight, Weinmann and Campagnolo links rely on similar
+builds, and its Shimano headset links rely on group charts without identifying
+marks on the bikes. The older Bianchi and Peugeot links rely on era, other
+equipment or neighbouring catalogue examples. [Falcon reviews](falcon.md#1973-catalogue-component-link-review--2026-11-29) · [Colnago Raid](colnago.md#1986-raid-component-link-review--2026-11-29) · [MBK evidence](motobecane.md#provisional-links-and-source-evidence).
+
+The generator checks maker-only values before overrides, exact matches and
+integrated brake-lever fallback. The documented model names above are scoped
+to source, bike, label and original cell. An import counts the printed and
+expanded values as the same existing spec. The Mundialita and Unicanitor
+saddle names keep their existing catalogue mappings.
+
+Compared the generator before and after across 118 loaded catalogues and
+24,866 specs. Exactly the 53 reviewed rows changed. With the proposed values
+and links on a local copy of the database snapshot, the generator/live report
+returned the same 15 pre-existing link losses and no missing, changed-target
+or ambiguous rows. All 14 Node test files passed. MySQL EXPLAIN accepted the
+update and a read-only preflight matched the exact 53 old rows with no duplicate
+target values. After application, live comparison across the same 118
+catalogues and 24,866 specs reproduced the 15 pre-existing link losses. None
+involved this change. The maker-only scan of 9,104 linked specs found zero
+maker-only values and confirmed the 14 Mundialita and Unicanitor saddle
+links. Integrity reported zero errors. Linked-date conflicts fell from 167
+to 166 and the other review counts stayed the same. All 14 Node test files
+passed after application.
+
+To restore deliberately, use the original component IDs in the audit table
+above and the printed values in the six-row correction table. The other 47
+values stayed as printed. Guard the update by spec ID, source, current value
+and current link. Revert the matching generator corrections if restoring live
+data.
