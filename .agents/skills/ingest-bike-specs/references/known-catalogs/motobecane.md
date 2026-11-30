@@ -8,6 +8,21 @@ Sedisport model. Existing named Motobecane/MBK links to8765 remain unchanged;
 nickel finish does not establish Pro. Historical link selections below do not
 imply that the retired1402 is still a separate component.
 
+## MBK generic linked wording — named, applied 2026-11-30
+
+c.1991 MBK table values with no maker or model now name their part. The
+links and evidence are those in the c.1991 fitment table above. 10 specs
+changed:
+- Trainer and Mirage cassettes → `Shimano CS-HG50 / CS-HG70 7-speed 13-23T`.
+- Super Sprint cranks → `SunTour RT CW-RT00 …`.
+- Sprint freewheel → `Shimano Tourney MF-Z012 6-speed 14-24T`.
+- Trainer and Mirage pedals → `Shimano 300 EX / RX 100 PD-A550 with toe
+  clips`.
+
+No links changed. Group-named values (300 EX, RX 100, New 600 EX) and named
+models were left as printed. The generator carries them in
+`MBK_NAMED_FITMENTS`.
+
 ## Generic linked wording — named or unlinked, applied 2026-11-30
 
 Rule: a linked spec must name its part. 12 specs changed: 7 named and 5

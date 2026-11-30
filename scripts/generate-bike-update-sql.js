@@ -6754,6 +6754,19 @@ for (const [catalogue, label, printed, value, id, bikes] of COLNAGO_NAMED_FITMEN
   for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
 }
 
+// c.1991 MBK generic table wording named from the fitment evidence in known-catalogs/motobecane.md.
+const MBK_NAMED_FITMENTS = [
+  ['MBK Course catalogue (c.1991)', 'Cassette', '7-speed 13-23T', 'Shimano CS-HG50 7-speed 13-23T', 1195, ['C207 Trainer', 'C207D Trainer']],
+  ['MBK Course catalogue (c.1991)', 'Cassette', '7-speed 13-23T', 'Shimano CS-HG70 7-speed 13-23T', 7567, ['C227 Mirage', 'C387 Mirage Pro']],
+  ['MBK Course catalogue (c.1991)', 'Crankset', 'Alloy 42/52T, 170 mm cranks', 'SunTour RT CW-RT00 alloy 42/52T, 170 mm cranks', 8011, ['C127 Super Sprint', 'C127D Super Sprint']],
+  ['MBK Course catalogue (c.1991)', 'Freewheel', '6-speed 14-24T', 'Shimano Tourney MF-Z012 6-speed 14-24T', 7209, ['C117 Sprint']],
+  ['MBK Course catalogue (c.1991)', 'Pedals', '300 EX with toe clips', 'Shimano 300 EX PD-A550 with toe clips', 3977, ['C207 Trainer', 'C207D Trainer']],
+  ['MBK Course catalogue (c.1991)', 'Pedals', 'RX 100 with toe clips', 'Shimano RX 100 PD-A550 with toe clips', 3977, ['C227 Mirage']],
+];
+for (const [catalogue, label, printed, value, id, bikes] of MBK_NAMED_FITMENTS) {
+  for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
+}
+
 // Shared by SQL generation and the read-only live-DB comparison.
 function buildCataloguePlan(files, componentRecords, brandNames) {
   const brands = new Set();
