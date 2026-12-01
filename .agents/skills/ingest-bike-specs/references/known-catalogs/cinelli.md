@@ -223,6 +223,8 @@ The table also confirms `3T PROCROM AHEAD` and `FIR MT 222` on stem spec 20154 a
 
 ## Unica / Supercorsa Giro d’Italia 26 links — 2026-11-13, user approved
 
+See the [later suffix comparison](#giro-ditalia-suffix-comparison--2026-12-01) for the reading that calls the original clamp inference into question.
+
 - Source 378, c.1994 model table: the two recorded `Giro d’Italia 26` handlebar specs match existing component 2800 `Cinelli 64 Giro D'Italia (26.0 clamp)`. Linked 20226 (Unica) and 20208 (Supercorsa), previously NULL. Added the exact normalized override `giro d’italia 26`, ranged to working year 1994. Earlier Giro variants are not used or merged.
 - Component 2800 year_to extended 1990 -> 1994, source_ref 1 -> 378; retained year_from 1990. Catalogue working date is c.1994, not an original printed publication date. No new component, title, description or spec-value changes.
 - All 85 CSVs compared: generated links 6331 -> 6333, only these two handlebar mappings change. Live snapshots across 18,283 specs confirm only 20208/20226 change from NULL to 2800. Repeated SQL affects zero rows; loaded generation is identical to the reviewed output. SQL/evidence: `/private/tmp/cinelli-giro26/` (proposed.sql, generator.diff, before/after-generator.sql, before/after-links.tsv).
@@ -448,6 +450,12 @@ Bike 1191, source 378, working year c. 1994. The live bike had eight linked spec
 Frame material, fork and Cork Ribbon remain descriptive text under the current labels.
 
 [Campagnolo 1993 parts book](https://www.bikecatalogs.com/download/2925) · [1994 parts book](https://ebykr.com/library/campagnolo-spare-parts-catalog-1994/) · [1995 parts book](https://www.campagnolo-sirer.cz/img/cms/Katalogy_nahradnich_dilu/1995_Katalog%20nahradnich%20dilu%20Campagnolo.pdf) · [1994 range](https://ebykr.com/library/campagnolo-catalog-1994/) · [Oyster VeloBase specimen](https://www.velobase.com/Pages/ViewComponent.aspx?AbsPos=16&Enum=102&ID=0FB60505-429A-4947-82FC-7BED935726CE) · [Boxed Oyster](https://www.velosaloon.com/collections/all/products/nos-nib-cinelli-oyster-stem-in-size-130mm-and-26-0-clampsize-from-1997) · [Panasonic 1992 catalogue](https://www.panasonicbikemuseum.info/wp-content/uploads/Panasonic-Katalog-1992_DE.pdf).
+
+### Giro d’Italia suffix comparison — 2026-12-01
+
+Read the 904 × 702 pixel spread at native size and enlarged the `CURVA` row. Both Supercorsa and Unica appear to print `GIRO D’ITALIA 25`, with matching final glyphs in the two columns. The same row has `CINELLI EUBIOS 26` for Genius Strada. The printed row gives no unit or definition for the number. The 1995 Sutherland service table gives 26.4 mm as the Cinelli exception in its general clamp table. It has no Giro 25 entry and cannot identify either bike's clamp. The existing Oyster specimen is reported as 26.4 mm and the boxed Oyster recorded in the earlier review as 26.0 mm. Both model names therefore remain insufficient to choose a dimension for the Supercorsa. [Cinelli specification table, spread 12](https://saarf.london/wp-content/uploads/2012/08/12-cfa226db33.jpg) · [Sutherland's sixth edition, PDF p. 442](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=442)
+
+Readback confirms 20208 and 20226 are the two links to 2800, and both store `Giro d’Italia 26` from source 378. This is a shared transcription question and the current 26.0 mm mapping remains unverified for both bikes. Check the printed suffix and the diameter independently before changing either link or the date attestation for 2800. Supercorsa rim spec 20221 still stores `Campagnolo Omega` with no component link. No database changes.
 
 ### Supercorsa links applied and validated — 2026-11-29
 

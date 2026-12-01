@@ -116,5 +116,7 @@ Validation: the exact-old-value guard selected one row, the approved update chan
 
 ## Giro d’Italia 26 later bike-fitment attestation — 2026-11-13, user approved
 
+The [later scan comparison](../../../ingest-bike-specs/references/known-catalogs/cinelli.md#giro-ditalia-suffix-comparison--2026-12-01) finds a likely `25` in both cells. The 26.0 mm identification and its date extension below need a clearer source or an original fitment.
+
 - Cinelli c.1994 bicycle catalogue, source 378, model table: the Unica and Supercorsa recorded `Giro d’Italia 26` handlebars identify existing row 2800 `Cinelli 64 Giro D'Italia (26.0 clamp)`. Extended year_to 1990 -> 1994, source_ref 1 -> 378; retained year_from 1990. This is later bike-fitment evidence, with the catalogue's c.1994 date a working attribution rather than a printed year. No new row or changes to earlier Giro variants.
 - Linked bike specs 20226 (Unica) and 20208 (Supercorsa) -> 2800. Exact generator override ranged to 1994. All 85 CSVs compared: only these two mappings added, 6331 -> 6333 generated links. Live DB snapshots confirm those two NULL-link changes only; SQL rerun zero affected rows. Files: `/private/tmp/cinelli-giro26/`.
