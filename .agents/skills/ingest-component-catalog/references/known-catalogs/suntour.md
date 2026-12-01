@@ -1090,6 +1090,23 @@ SunTour's 1991 technical chart (source 589, pp. 11 and 16) distinguishes the sta
 
 This makes 7967 the leading documented match for the cable routing on the US Nyala. Bianchi describes a cable anchored at the top in its Hi-Wire explanation on p. 7. The Nyala entry on p. 18 specifies XCM and top pull, and the enlarged bike photograph leaves the anchor detail unreadable. A close-up of the anchor and clamp on an original Nyala could distinguish the two drawings. A Bianchi parts list would settle the factory code. Live readback confirmed spec **26775** is NULL and 7967 has zero bike links. [Bianchi Hi-Wire, p. 7](https://www.bikecatalogs.com/download/2798#page=7) · [Nyala specification, p. 18](https://www.bikecatalogs.com/download/2798#page=18).
 
+#### Nyala front derailleur specimen comparison — 2026-12-02
+
+A photographed blue/silver/white Nyala matches the 1991 US catalogue colourway and shows a bare cable running down the seat tube to the front derailleur. Its resolution leaves the cable clamp and link markings unclear. The seller reports a replacement saddle and missing brake cables, and gives a broad date estimate. The bike photograph corroborates the routing in Bianchi’s catalogue. [Nyala listing](https://offerup.com/item/detail/1d6ea5e8-e94f-3d36-815b-03ab0c74b497) · [Drive-side photograph](https://images.offerup.com/fvTOJnsfCSenAj7b7fyazj119us=/1000x750/cea6/cea6243772744221b15fb72afe640115.jpg) · [Bianchi US catalogue, p. 18](https://www.bikecatalogs.com/download/2798#page=18).
+
+A loose **31.8 mm FD-TP00-GXH** is photographed beside a labelled SunTour box. It shows a black outer link marked `SUNTOUR TOP-PULL` and a silver cable-anchor arm with an outboard nut. The included Japanese instruction sheet, printed November 1989, lists both **FD-TP00-GXH** and **FD-XM01-GXH** and draws the top-pull anchor separately. The instruction date establishes documentation of the codes. The 1991 chart gives TP00 a stainless pivot pin and no cable casing option, and gives XM01 a cable casing option and 36–57 mm stroke. A close-up that resolves the outboard anchor and top-pull marking, or a Bianchi parts list, is still needed for the Nyala link. [Box and part](https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0501/users/e0667a67d4265d7f85181daf6d51cde1357b7b19/i-img1200x1200-1704112527mxfmaj372043.jpg) · [Japanese instructions](https://auctions.c.yimg.jp/images.auctions.yahoo.co.jp/image/dr000/auc0501/users/e0667a67d4265d7f85181daf6d51cde1357b7b19/i-img1200x1200-1704112527d5avyr372043.jpg) · [1991 technical chart, p. 16](https://www.bikecatalogs.com/download/2655#page=16).
+
+**Applied and verified on user approval, 2026-12-02.** Updated the descriptions and the source for 7967 and 12281 to document the 1991 clamp codes and cable hardware distinctions. Live readback confirmed source 589 on both, full descriptions of 249 and 211 characters, dates 1990–92 and 1991 respectively, zero links to both components and NULL on Nyala spec 26775. Guarded SQL replay affected zero rows. The 1990 and 1992 SunTour catalogues support the other recorded TP00 options.
+
+The SunTour front-derailleur near-duplicate report found zero pairs and the whole-database quality report found zero errors.
+
+To reverse, verify the current description and source 589 before restoring the corresponding previous values.
+
+| ID | Applied description | Previous description | Previous source |
+| --- | --- | --- | --- |
+| 7967 | Top-pull ATB front, 24T capacity, 116 g. 1990: 28.6 mm, >6T difference, 22T capacity with oval rings. 1991: 28.6/31.8 mm (29889911/29889915), one stainless pivot pin, no cable casing option. 1992: also 34.9 mm, 7–11T difference, XC-LTD / X-1 option. | `Top-pull ATB front, 24T capacity (22T oval in 1990), 116g. 1990: clamp 28.6mm, >6T difference. 1992: 28.6/31.8/34.9mm, 7-11T difference; XC-LTD / X-1 option.` | 385 |
+| 12281 | Standard XCM clamp-on front with cable casing option. 28.6 mm (29879911) or 31.8 mm (29879913), 24T capacity, >7T minimum gear difference, 36–57 mm stroke and a heat-treated cage. No stainless pivot pins listed. | `XCM clamp-on front derailleur, 28.6 or 31.8mm clamp.` | 509 |
+
 Unresolved catalogue identities: 6306's formerly uncoded X-1 Chroma specimen
 could correspond to SL-X101 or SL-CR01 rather than its present X102 title;
 manufacturer markings or an original specimen crosswalk are needed. HB-AT01
