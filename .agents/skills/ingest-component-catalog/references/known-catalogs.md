@@ -70,7 +70,7 @@ file(s) relevant to the catalog you're ingesting**, not all of them:
 - [known-catalogs/stronglight.md](known-catalogs/stronglight.md) — Stronglight; includes recovered c. 1958 pages, source 444
 - [known-catalogs/super-champion.md](known-catalogs/super-champion.md) — Super Champion derailleur leaflets and catalogues
 - [known-catalogs/super-champion.md](known-catalogs/super-champion.md#tarif-10-janvier-1938--review-2026-11-24) — Rex derailleur range in the 1938 Super Champion tariff
-- [known-catalogs/omas.md](known-catalogs/omas.md) — OMAS 1978-attributed Big Sliding hub page; identity review, no DB changes
+- [known-catalogs/omas.md](known-catalogs/omas.md) — OMAS Big Sliding hubs and wheelsets, including the 1985 and 1988 Tunturi listings
 - [known-catalogs/gipiemme.md](known-catalogs/gipiemme.md) — Gipiemme (10 entries)
 - [known-catalogs/takagi.md](known-catalogs/takagi.md) — Takagi (1 entry)
 - [known-catalogs/tange.md](known-catalogs/tange.md) — Tange (1 entry)

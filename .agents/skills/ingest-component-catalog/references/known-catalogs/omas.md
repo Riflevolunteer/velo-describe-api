@@ -12,6 +12,52 @@ The [Scribd copy titled 1985](https://www.scribd.com/document/1071009686/1985-Ro
 
 **Cover verified, 2026-11-28.** The public [original cover image](https://imgv2-2-f.scribdassets.com/img/document/1071009686/original/be712f024e/1?v=1) prints `Kilpapyöräilijä -85` and the Tunturi / Tunturipalvelu marks. This establishes the 1985 edition from the publication itself. The [transcription in the same copy](https://www.scribd.com/document/1071009686/1985-Rossin-Catalog-Tunturi) places 600/CB, 300/CBG and 101/CB on printed p. 14. The wheel-page image is still needed to verify the listing layout, rim details and hub specifications. Live readback confirmed 11771/11779 have unknown years and cite source 469. No database changes were made.
 
+### Recovered Tunturi wheel and hub listings — 2026-12-01
+
+Recovered the complete 32-page 1985 PDF from a May 2024 Internet Archive
+capture of the University of Helsinki copy. The cover prints
+*Kilpapyöräilijä -85*. Printed and PDF p. 14 gives the following
+component listings. This resolves the missing original-page evidence in the
+earlier review. [Tunturi 1985, p. 14](https://web.archive.org/web/20240518223242id_/https://www.cs.helsinki.fi/u/txsaarin/katalogit/Kilpapyorailija85.pdf#page=14).
+
+| Printed model | Tunturi listing | OMAS code and existing record |
+| --- | --- | --- |
+| 600/CB | 36H front/rear (stock 302.924.81) or 32H front/36H rear (302.925.81). | OMAS PDF p. 25 pairs **600CB** with Nisi Corsa Stretto and Big Sliding 101/CB hubs. Existing wheelset **11771**. |
+| 300/CBG | 32H front/rear (stock 302.926.81). | OMAS PDF p. 25 pairs **300CBG** with grey-anodised Nisi Countach and Big Sliding 101/CB hubs. Existing wheelset **11779**. |
+| 101/CB | Separate low-flange cartridge hub pair. 32/36H, 100 mm front and 125 mm rear, six-sprocket 1.370 × 24 TPI BSC thread and 500 g for the pair. The picture shows black-ended quick releases. | OMAS PDF p. 9 identifies **101CB/A** front with steel axle 107/A and QR 108/B, and **101CB/P** rear with steel axle 118/A and QR 117/B. The model designation, dimensions, pair weight and pictured releases agree with **11721/11722**. |
+
+The Tunturi wheel heading names Nisi rims, OMAS cartridge hubs and a
+six-sprocket BSC freewheel fitting. The specific rim models come from
+OMAS's matrix. Tunturi's 1986 catalogue, printed p. 13 (PDF p. 7), repeats
+the exact 101/CB hub listing. Its wheel caption uses generic OMAS/Nisi
+wording and repeats the earlier wheel photograph. The 1988 edition's
+printed p. 27 (PDF p. 14) explicitly lists 101/CB again with the same
+drilling, spacing and threading. No exact wheelset codes were found in the
+1986–88 text. The available 1989 archive capture is truncated and yielded
+no verifiable page.
+[OMAS hub parts, PDF p. 9](https://classicrendezvous.com/wp-content/uploads/2023/05/O.M.A.S.pdf#page=9) ·
+[OMAS wheel table, PDF p. 25](https://classicrendezvous.com/wp-content/uploads/2023/05/O.M.A.S.pdf#page=25) ·
+[Tunturi 1986, printed p. 13](https://web.archive.org/web/20240705073805id_/https://www.cs.helsinki.fi/u/txsaarin/katalogit/Kilpapyorailija86.pdf#page=7) ·
+[Tunturi 1988, printed p. 27](https://web.archive.org/web/20240517222029id_/https://www.cs.helsinki.fi/u/txsaarin/katalogit/Kilpapyorailija88.pdf#page=14).
+
+Applied and verified on 2026-12-01. Wheelsets **11771/11779** changed from
+NULL/NULL to **1985–1985** with the 1985 Tunturi catalogue (source **605**).
+Hubs **11721/11722** changed from **1980–1981** to **1980–1988** with the
+1988 Tunturi catalogue (source **606**). These are documented availability
+bounds. The OMAS maker catalogue (source **469**) supplies the technical
+cross-reference, and Bikecology (source **227**) supplies earlier dating.
+
+The transaction inserted two sources and updated four components. Live readback
+verified dates, citations, unchanged descriptions and zero bike links on all
+four components. None of the four IDs appears in the generator overrides or
+the OMAS duplicate report. The database quality report returned zero errors,
+and replaying the SQL affected zero rows.
+
+To reverse after application, verify the applied dates and source labels,
+then restore wheelset dates to NULL/NULL and source 469, and hub dates to
+1980–1981 and source 227. Remove the added sources only after checking that
+no remaining rows reference them.
+
 ## Bikecology steel-axle hubs — applied and validated 2026-11-20
 
 The [1980 catalogue](https://labibleduvelodivers.blogspot.com/p/revue-1980.html),
