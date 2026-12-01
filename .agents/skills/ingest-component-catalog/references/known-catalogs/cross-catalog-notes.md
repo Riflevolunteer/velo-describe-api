@@ -5819,6 +5819,8 @@ were discarded after validation; provenance is retained above.
     9045 Supersprint / 9046 GTX-80 Corsa / 9047 / 9049 / 10071 / 6816, Wolber 6911 Corsa 80 /
     6914 Cross Super / 6918 Invulnerable 84 / 6920 Leader 80 / 6921 Liberty / 6940 Strada 80,
     Continental 6788 Super Sport / 6789 SuperSport Ultra, 11159 Mitsuboshi, 11161 Metzeler Rollux.
+    The subsequent [Sturmey-Archer reconciliation](sturmey-archer.md#s5-retail-listing-and-alloy-hub-reconciliation--2026-12-01)
+    assigns the illustrated 1988 alloy hub to 12927 and returns 10020 to the 1981 Bike Warehouse listing.
   - 6915 Wolber Cross Super X NULL/NULL -> 1988-1988.
 - Added: 11164 3ttt Campione stem (1985-1988; also listed in the 1985 catalogue p. 80) and 11165 3ttt
   Elegance stem (1988).
