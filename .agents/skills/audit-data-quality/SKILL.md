@@ -38,6 +38,23 @@ The objective is correct identities, useful descriptions and traceable evidence.
 Row count and link coverage measure progress, but a justified unlinked spec is a
 valid result. Fix wrong existing links before adding speculative new ones.
 
+## Evidence required to add a component
+
+Every new `component_detail` row needs a verified component catalogue,
+technical specification or advertisement that independently identifies the
+proposed model or configuration. A manufacturer or dealer parts listing,
+model-specific service sheet or advertisement for the part qualifies. A
+dedicated parts listing in a mixed bicycle-and-parts catalogue also qualifies.
+Record the source, page or other locator, and what identifies the part.
+
+A complete-bike specification, build photo or original fitment can establish
+what a bicycle used and support a link to an existing component. Treat those
+sources as supplementary when adding a component, even when several bike
+catalogues name the same part. Specimens and secondary indexes can also
+corroborate the identity. If the required source is missing and no existing
+record is a supported match, retain the bike spec wording and leave
+`component_id` NULL.
+
 ## Workflow
 
 1. **Choose a bounded problem and take a baseline.** Work on one catalogue,
@@ -53,7 +70,7 @@ valid result. Fix wrong existing links before adding speculative new ones.
    | Finding | Next action |
    | --- | --- |
    | Suitable component exists, identification supported | Add/fix the link and generator mapping |
-   | Named model has no suitable row | Find a period source, then reconcile/ingest it |
+   | Named model has no suitable row | Find a qualifying component source before proposing an insert |
    | Several variants fit, or dates conflict | Seek the specific code, photo or specification that distinguishes them |
    | Transcription, label or combined-cell problem | Repair source data/structure before matching |
    | Generic, maker-only, house part or unresolved either/or | Record why it remains unlinked; revisit when new evidence arrives |
@@ -63,10 +80,10 @@ valid result. Fix wrong existing links before adding speculative new ones.
    seatposts and cranks. Avoid repeating a source hunt already recorded as empty
    unless there is a new lead.
 
-3. **Source and register the evidence.** Prefer manufacturer catalogues, technical
-   sheets and parts books; use period importer/dealer catalogues and bike
-   catalogues to supplement them. Save the original scan and record its URL or
-   filename, edition, market, stated/estimated year and relevant pages. Check
+3. **Source and register the evidence.** Check each proposed new row against the
+   [component evidence requirement](#evidence-required-to-add-a-component).
+   Save the original scan and record its URL or filename, edition, market,
+   stated/estimated year and relevant pages. Check
    `data_source` and the known-catalogue index before creating another source.
    Record uncertainty and independent confirmation needed. A source's absence of
    a part alone does not prove that the part did not exist then.

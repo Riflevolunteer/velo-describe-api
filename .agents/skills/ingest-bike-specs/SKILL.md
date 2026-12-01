@@ -1,6 +1,6 @@
 ---
 name: ingest-bike-specs
-description: Ingest a vintage bike catalog spec CSV from bike_specs/ into the bike tables (bike, bike_brand, bike_spec_label, bike_spec) and link each spec line to a component_detail row. Use this whenever the user wants to run, load, ingest, import or "have a go on" a bike catalog or spec file (e.g. "run the 1983 bianchi", "load the kalkhoff one", "re-run zeus"), asks why a spec isn't linked to a component, wants a catalog value mapped to a specific DB component, or asks to fix/repair a spec CSV before loading. Also use it when checking what bikes are already in the DB.
+description: Ingest a vintage bike catalog spec CSV from bike_specs/ into the bike tables (bike, bike_brand, bike_spec_label, bike_spec) and link supported specs to existing component_detail rows. Use this whenever the user wants to run, load, ingest, import or "have a go on" a bike catalog or spec file (e.g. "run the 1983 bianchi", "load the kalkhoff one", "re-run zeus"), asks why a spec isn't linked to a component, wants a catalog value mapped to a specific DB component, or asks to fix/repair a spec CSV before loading. Also use it when checking what bikes are already in the DB.
 ---
 
 # Ingest bike specs
@@ -16,6 +16,13 @@ value you add is catching bad source data before it's loaded and deciding which
 spec values should link to which components. Everything that touches the DB is
 reversible except a wrong `component_id` on an already-linked row, so the
 review step matters more than speed.
+
+Use bike fitment to identify and link a supported existing component. If
+there is no supported match, preserve the spec text and leave `component_id`
+NULL. A new component needs a verified component catalogue listing,
+technical specification or advertisement that identifies the part. Use
+[ingest-component-catalog](../ingest-component-catalog/SKILL.md) using the
+[shared evidence requirement](../audit-data-quality/SKILL.md#evidence-required-to-add-a-component).
 
 ## The shape of the data
 

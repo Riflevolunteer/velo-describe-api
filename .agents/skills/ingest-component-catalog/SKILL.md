@@ -1,6 +1,6 @@
 ---
 name: ingest-component-catalog
-description: Read a scanned manufacturer component catalog (PDF or a folder of page JPGs, e.g. Campagnolo Catalogo N. 12/13/14) and reconcile it with the component_detail table: list every component with DB category, part-numbered title, description and year, diff it against existing rows by part number, then apply year corrections and any genuinely new rows as idempotent SQL. Use this whenever the user drops in a component catalog, price list or parts book and asks to analyse it, list its components, "see what we can ascertain", diff it against the DB, or fix component years from a catalog. Not for bike catalogs (bikes with specs) — that is ingest-bike-specs.
+description: Reconcile a component catalogue, parts book, price list, technical specification or advertisement with component_detail. Use to list and identify components from scans or documents, compare them with existing rows, and prepare or apply reviewed corrections and evidence-backed additions as idempotent SQL. For complete-bike catalogues and spec imports, use ingest-bike-specs.
 ---
 
 # Ingest a component catalog
@@ -9,6 +9,11 @@ Use [audit-data-quality](../audit-data-quality/SKILL.md) for the shared baseline
 evidence, duplicate review, bike-link validation and result-recording process.
 Apply its checks within the requested scope; a listing or read-only review does
 not authorize loading data.
+
+Apply the [evidence requirement for new components](../audit-data-quality/SKILL.md#evidence-required-to-add-a-component)
+before proposing an INSERT. Cite a verified component catalogue, technical
+specification or advertisement that identifies the proposed model or
+configuration. Treat complete-bike fitment as supplementary evidence.
 
 A manufacturer catalog is evidence about components: which part numbers
 existed, what they were called, and which years they were on sale.
@@ -44,10 +49,10 @@ image, and everything in context is re-sent every turn). So:
 
 - **One catalogue per session.** Don't carry a previous catalogue's pages or
   diff into the next one; start fresh.
-- **Triage pages first.** Read the contents/index page and a quick skim, and
-  skip covers, adverts, dealer lists, price-only pages, tool/cable/clip
-  pages and exploded diagrams that are out of scope (see step 2). Note the
-  skipped page numbers in the `known-catalogs` entry.
+- **Triage pages first.** Skim the contents and identify pages that document
+  in-scope parts, including component advertisements, parts listings and
+  technical drawings where relevant. Note skipped page numbers in the
+  `known-catalogs` entry.
 - **Transcribe in subagents, not the main context.** For more than ~20 pages,
   spawn subagents on a cheaper model (Claude Code: the Agent tool with
   `model: "haiku"` or `"sonnet"`; Codex: its subagents) on batches of 10-15
@@ -190,7 +195,8 @@ them). Classify each catalog item as:
     as an alias: extra words narrow eBay results. The old name lives in
     `known-catalogs.md` and, if useful, the description.
 - **Genuinely missing** — only for categories that exist. Confirm by part
-  number and by name before inserting.
+  number and by name before inserting. Cite the qualifying source and
+  locator in the proposed diff.
 - **Apparent duplicates, placeholders, or rows the catalog shows don't
   belong** (two rows, same title, different source_id and weight; a row
   that's actually a bare placeholder superseded by a numbered one; a part
@@ -231,24 +237,14 @@ do not commit audit SQL to the repository.
   .ebaySearchText` when generating SQL in a script). The same applies to
   every row whose `title` changes (see the retitle bullet in step 3): set
   `search_text` alongside `title` and `source_ref` in that UPDATE.
-- **Provenance**: look up this catalogue's `data_source` row —
-  `SELECT source_id FROM data_source WHERE source_type = 'catalogue' AND label = '<label>'`
-  (label convention: `"<Manufacturer> <short catalogue name> (<year>)"`, e.g.
-  `Campagnolo Catalogue n. 18, English edition (c. 1985)` — match the
-  relevant brand file's section headings under
-  `references/known-catalogs/`, indexed from `references/known-catalogs.md`).
-  If it doesn't exist yet, insert it
-  first (`source_type = 'catalogue'`, `citation` = the source filename/path).
-  Set every new row's `source_ref` to that id, and also set it on every
-  existing row this catalogue changes (years, title or description) —
-  `source_ref` means "last source to change this row", so the catalogue
-  replaces velobase or an earlier catalogue there. Add `source_ref = <id>`
-  to the same idempotency-guarded UPDATE rather than a separate unguarded
-  one, so a re-run doesn't retag rows nothing changed on. Rows that only
-  matched with no change keep their `source_ref`. This catalogue does not need
-  to be a correction to an existing velobase row — if the brand or part isn't
-  in the DB at all, these inserts are the first and only source for it.
-  Still also give every new row a `source_id` — `component_detail.source_id`
+- **Provenance**: look up the qualifying document in `data_source` by label
+  and source type. Match the relevant brand notes and register the source
+  first if missing, using the appropriate type and a citation for the
+  original document. New rows use the qualifying source's ID as `source_ref`.
+  Record the page or other locator and what it identifies in the catalogue
+  notes. For existing rows, `source_ref` tracks the latest source-driven
+  change. Set it in the same guarded UPDATE and leave unchanged rows alone.
+  Give every new row a `source_id` — `component_detail.source_id`
   is the load-idempotency key regardless of source, so it still needs a
   unique value — but generate it as a plain UUID (`SELECT UUID()` in the SQL,
   or `crypto.randomUUID()` if scripting it) rather than the retired

@@ -8,7 +8,7 @@ General rule: brand-only, size/material-only, either/or and house-part specs can
 
 ## Fitment-only component removals
 
-Keep the approved fitment-only specs as catalogue text until a component catalogue or parts listing supports the recorded model or configuration. Existing generator overrides for the retired components now return NULL within their original scopes. [Removal scope and live validation](../../ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#fitment-only-removal-applied-and-validated).
+Keep the approved fitment-only specs as catalogue text. A new component record requires a verified component catalogue, technical specification or advertisement identifying the model or configuration. Existing generator overrides for the retired components return NULL within their original scopes. [Shared evidence requirement](../../audit-data-quality/SKILL.md#evidence-required-to-add-a-component) · [Removal scope and live validation](../../ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#fitment-only-removal-applied-and-validated).
 
 ## Maker-only bike specs
 
