@@ -40,6 +40,24 @@ Live readback verified the revised record fields and both Bianchi X4 handlebar l
 
 The two MTB forum attachments reproduce the later range with WB-1, Off Road, New Plane, Extreme and MTB Procompe. The Frameteller image indexed under 1986 is the Paris-Roubaix bar and 2002 stem advert. These leads supplied no target sheet for ACRT, CBMX or CBIKE. Direct archive requests for the expected ACRT, CBMX and CBIKE sheet positions returned 404. Keep the Criterium specimen 6425 and the 1989 Airone 8308 as candidates pending a readable sheet, a marked specimen or packaging. The live search found no bar carrying CBMX or CBIKE. [Off-road catalogue scans](https://www.mtb-news.de/forum/t/looking-for-period-infos-regarding-early-3ttt-mtb-handlebars.888391/), [Paris-Roubaix advert](https://www.frameteller.it/wordpress/wp-content/uploads/2017/06/3ttt.jpg).
 
+### CBMX catalogue entry and remaining identities — 2026-12-01
+
+The public document text retains page breaks even though the reader does not supply the target page images. Its 30-page sequence and the titles on pages 1, 7 and 17 match the partial Velo-Pages copy registered as source 134. The 25th-anniversary text on the first sheet supports a circa-1986 edition date. Page numbers below are document positions. [Public catalogue text](https://www.scribd.com/document/1065289415/3ttt-Catalog-1986) · [Archived partial album](https://web.archive.org/web/2011/http://www.velo-pages.com/main.php?g2_itemId=6809).
+
+| Document pages | Manufacturer listing | Reconciliation |
+| --- | --- | --- |
+| 20–21 | CBMX Curva BMX. The Italian and English text agree on 70 cm width, 22 mm bar diameter, 350 g average, heat-treated aluminium and gold anodising. Other colours were available for large orders. | Before applying the update, the 3ttt handlebar list had no BMX model. The generic Riserbar 2744 has a reported 25.4 mm clamp, 46 cm width and polished finish. Curva Trail Alta/Bassa 2755 is named for its reversible mounting and carries markings for both orientations. The live check found no CBMX bike spec. The new record uses the shared bilingual specifications. An exact temper or profile still needs the scan. |
+| 4–5 | ACRT Attacco Criterium. Painted forged T6 alloy, 80–130 mm extensions, 280 g average, 26 mm clamp and 22/22.2 mm quill. The parts list names the EXP expander, BR 8 × 22 mm clamp bolt and TEX cap. | 6425 shares the general name and diameters. Neither its present record nor the generic Criterium bike specs establish the ACRT code. Compare the finish and hardware with a marked specimen or illustration. |
+| 22–23 | CBIKE Curva Mountain Bike. 67 cm wide, 22 mm bar diameter, 260 g average, anodised heat-treated alloy. | The 1989 Airone 8308 has the same listed width and diameter, an engraved centre and shells for a 26 mm stem. Keep the cross-reference open until an illustration, marked bar or maker key identifies the profile and centre. |
+
+The comparison used the [Riserbar specimen data](https://velobase.com/Pages/ViewComponent.aspx?ID=61670A21-5621-4849-A056-19BDB5476C72), the [Curva Trail specimen entry](https://www.velobase.com/Pages/ViewComponent.aspx?ID=891CAB7D-B53C-4F08-836F-108594A9C0DB), and the existing [1989 R.J. Chicken listing](https://www.retrobike.co.uk/archive/1989-3ttt-chicken-sons-catalogue-extract.1407/) recorded for Airone.
+
+Applied and verified on 2026-12-01. Added **12925** `3ttt CBMX, Curva BMX` (UUID `fcec192f-edc8-11f1-a2df-02fea3763e8d`, brand 61, Handlebars category 11, no group, search text `3ttt CBMX Curva BMX`, 1986–1986, source **134**). Updated the existing catalogue citation to include the public text mirror and pages 20–21 while retaining the archive album link. Readback verified all recorded fields and zero bike links. Replaying the transaction changed zero rows. The generated mapping comparison matched across 118 catalogues and 24,866 specs. The quality report found zero errors and identical review findings, with the component count up by one. The 3ttt handlebar near-duplicate report found zero candidates before and after.
+
+To reverse, verify the record and UUID and check for bike links before deleting it. Then restore the previous source citation below.
+
+> https://web.archive.org/web/2011/http://www.velo-pages.com/main.php?g2_itemId=6809 (velo-pages album, 30 pages; only pp. 1, 7-17, 30 archived; page N = g2_itemId 6709+3N, image = item+2)
+
 ## 3ttt Product Sheets catalogue (1986) — velo-pages.com album via Wayback, data_source id 134
 
 - Source: velo-pages.com Gallery2 album `g2_itemId=6809` ("3ttt catalog -
