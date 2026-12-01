@@ -1084,6 +1084,12 @@ as baseline. The bike and maker catalogue group names are not independently
 coded fitment evidence. Restore the four new links to NULL and 26776 to 4793
 only deliberately, guarded by their new values, and revert the generator changes.
 
+#### Nyala top-pull candidate — 2026-12-01
+
+SunTour's 1991 technical chart (source 589, pp. 11 and 16) distinguishes the standard XCM **FD-XM01-GXH** (**12281**) from the separately drawn top-pull **FD-TP00-GXH** (**7967**). The 28.6/31.8 mm order codes are 29879911/29879913 for XM01 and 29889911/29889915 for TP00. TP00 has a different cable anchor, no cable casing option and one stainless pivot pin. XM01 has a cable casing option and no stainless pivot pin. Maeda's 1990 instruction sheet lists both model numbers and illustrates cable entry from above on the top-pull hardware. [Group chart, p. 11](https://www.bikecatalogs.com/download/2655#page=11) · [Front derailleur specifications, p. 16](https://www.bikecatalogs.com/download/2655#page=16) · [Maeda instructions, section 4](https://www.bikecatalogs.com/download/2652).
+
+This makes 7967 the leading documented match for the cable routing on the US Nyala. Bianchi describes a cable anchored at the top in its Hi-Wire explanation on p. 7. The Nyala entry on p. 18 specifies XCM and top pull, and the enlarged bike photograph leaves the anchor detail unreadable. A close-up of the anchor and clamp on an original Nyala could distinguish the two drawings. A Bianchi parts list would settle the factory code. Live readback confirmed spec **26775** is NULL and 7967 has zero bike links. [Bianchi Hi-Wire, p. 7](https://www.bikecatalogs.com/download/2798#page=7) · [Nyala specification, p. 18](https://www.bikecatalogs.com/download/2798#page=18).
+
 Unresolved catalogue identities: 6306's formerly uncoded X-1 Chroma specimen
 could correspond to SL-X101 or SL-CR01 rather than its present X102 title;
 manufacturer markings or an original specimen crosswalk are needed. HB-AT01

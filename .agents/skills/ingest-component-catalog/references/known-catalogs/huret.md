@@ -1096,6 +1096,8 @@ Applied and verified on 2026-11-28. Row 12497 (`Sachs CS-50, ARIS cassette`, 199
 
 The archive's searchable text for a [four-page Sachs 3x7 sales brochure](https://www.velopedia.online/Document/Show/1283), reviewed on 2026-12-01, also gives a 423% range and seven external sprockets. The archive dates the brochure broadly to 1993–99. The text gives no order suffix, tooth sequence or weight, and the scan download was unavailable for visual verification.
 
+A fresh crop of the [1994 English CS-50 panel, printed p. 15](https://sscycleworks.com/galleries/bike-museum/Sachs-1994-catalog.pdf#page=16) leaves the middle weight digit indistinct. The search index also misreads the sprocket line, so its weight transcription is insufficient corroboration. The [1995 Benelux catalogue scan](https://www.bikecatalogs.com/document/2607) survives with its contents page, which points to 3x7 sections starting on printed pp. 18 and 28. The scan omits those sections and supplies no 1994 order-code crosswalk. Live readback confirmed 12497 still records the brown 14–32T configuration, source 552.
+
 The same review found five Sachs rear hubs in Hubs (13) whose existing source-357 descriptions explicitly name internal gearing. The 1996 [*Recumbent Cyclist News* test, p. 23](https://rcnpdf.com/RCN_34-junjul1996.pdf#page=23) independently identifies Quarz as a 3x7 with a forged and machined body and a disc-brake option. It distinguishes the steel Trax 3x7 and the Torpedo 3x7. The five rows below moved to Geared Hubs (10) on 2026-11-28, following the earlier move of 3507. To reverse the category edits, verify the listed IDs, titles, source 357 and current category 10, then restore category 13.
 
 | ID | Live title | Internal gearing recorded |
