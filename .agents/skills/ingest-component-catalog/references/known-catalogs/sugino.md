@@ -1,5 +1,29 @@
 # Sugino catalogs processed so far
 
+## Super Mighty Victory description and provenance review — 2026-12-01
+
+Sugino's c. 1978 parts catalogue, p. 4 (source **210**), identifies the
+**MCVS** single and **MCVD** double by code. It gives MCVS 46–54T, MCVD
+46–54T outer and 42–50T inner, ½×3/32 in chain and five arm lengths from
+165 to 175 mm. Palo Alto's 1979 parts catalogue, printed p. 3 (source
+**293**, catalogue number **3-903**), specifies a 170 mm double with 42/52T
+standard, drilled cups and rings and a ridged outer ring. Its complete
+crankset table gives **900 g including the bottom bracket**. That figure is
+for the retailer's double. The 1982 Fuji Newest, p. 8 (source **595**), is
+the later named fitment and supports the existing 1982 upper bound.
+[Sugino p. 4](https://cyclespeugeot.web.fc2.com/catalog/sugino78/sugino78_04.jpg) ·
+[Palo Alto archive, scan 0005](https://velobase.com/Pages/Resources/DownloadFile.aspx?Path=%2fCatalogScans%2fPalo%2520Alto%2520Shop%2520Catalogs%2fPaloAlto+79-80.zip) ·
+[Fuji p. 8](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1982-fuji-catalog-p08.webp).
+
+Applied and validated on user approval. Updated **8883** to cite maker
+source **210** and scoped the 900 g figure to the documented double. Exact
+readback confirmed the 240-character description, 1978–1982 dates and zero
+bike links. To reverse the correction, verify the applied fields, then
+restore source **595** and the previous description.
+
+- Previous description, source **595**: `Sugino MCVS / MCVD, Super Mighty Victory, Japan. New Super Mighty Victory cranks, thick-plate 5-arm sprocket, 1/2x3/32 pitch: MCVS 46-54T, MCVD double outer 46-54T inner 42-50T, cranks 165-175mm. Drilled cups, ridged outer ring; 900 g with bottom bracket.`
+- Applied description, source **210**: `Five-arm crankset, ½×3/32 in, arms 165–175 mm. MCVS single 46–54T. MCVD double 46–54T outer, 42–50T inner. Palo Alto's 170 mm double has drilled cups and rings, a ridged outer ring and weighs 900 g with the bottom bracket (42/52T standard).`
+
 ## Fuji catalogue fitments — 2026-11-28
 
 Visually checked the US-market Fuji catalogue scans. Classic Fuji identifies

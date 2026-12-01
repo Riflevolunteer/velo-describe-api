@@ -601,6 +601,30 @@ alone; revisit a specific row if its original source shows missing text.
 
 **Live recheck, 2026-11-23:** the 18 descriptions at 255 characters are the same as the above set except 9599, which no longer reaches the limit. All 18 were read; none ends mid-word or in an obviously unfinished clause. The six without final punctuation (357, 994, 7922, 8931, 8996, 9799) also end on complete phrases; the 7922 set notation has the source check below. This is a boundary review, not a full source-by-source verification or proof that no complete sentence was lost. No further truncation is established and no DB values were changed.
 
+#### Remaining 255-character descriptions — 2026-12-01
+
+The live report returned zero structural errors and eight descriptions at
+the limit. All eight end on complete phrases. Stronglight 57 Super Competition
+**1900** exactly matches the complete description recorded in the approved
+[1958 catalogue reconciliation](stronglight.md#recovered-catalogue-attributed-1958--applied-and-validated-2026-11-17).
+The existing source checks cover [Weinmann 7922](weinmann.md#133-lever-description-limit-review--2026-11-24),
+[SunTour 8272](https://www.disraeligears.co.uk/site/suntour_catalog_no_59_-_page_16.html),
+[Dia-Compe 8931](dia-compe.md#136--138-description-limit-review--2026-11-27)
+and [Sansin 8996](sansin.md#cadence-pe-30aw--pe-30aws-description-limit-review--2026-11-27).
+The [A9 recheck](stronglight.md#delta-158-and-a9-3112-description-and-evidence-review--2026-12-01)
+verified both stated weights on maker pages.
+
+Applied both corrections on user approval. The transaction updated two
+components and changed zero rows on replay. Readback confirmed the dates and
+252-character description for [Stronglight Delta 158](stronglight.md#delta-158-and-a9-3112-description-and-evidence-review--2026-12-01)
+and the maker source and 240-character description for [Sugino 8883](sugino.md#super-mighty-victory-description-and-provenance-review--2026-12-01).
+Both still have zero bike links. The whole-database quality report had zero
+errors. The two description-limit flags and the missing-date flag for 158
+cleared, taking review findings from 1,982 to 1,979. All other findings and
+table counts matched. The generator/live comparison was identical across
+118 catalogues and 24,866 specs, including the 15 previously documented
+Huret losses.
+
 **Weinmann 133 / component 7922 source check, 2026-11-20:** visually checked
 the [R. J. Chicken & Sons 1979 trade catalogue](https://www.icenicam.org.uk/library/Weinmann/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf),
 PDF p. 17 / printed p. 57. It explicitly offers a 730/730 front/rear side-pull

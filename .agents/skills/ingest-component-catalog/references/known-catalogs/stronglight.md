@@ -1,5 +1,42 @@
 # Stronglight catalogs processed so far
 
+## Delta 158 and A9 3112 description and evidence review — 2026-12-01
+
+**Delta bottom bracket 158.** The August 1982 catalogue no. 27, printed
+p. 11, shows the adjustable one-piece assembly and labels the double-threaded
+shell **700** and the fully threaded shell **701**. The September 1986
+catalogue, scan 9, reproduces the lower comparison photo with the same arrows
+and labels the two shells **JPDELTA** and **JPDELTA1**, respectively. Both
+list drilled T titanium or A steel axles, 118.5 mm for doubles and 124 mm for
+triples, and approximate weights of 224 g and 288 g. This supports a
+1982–1986 documented range for the double-threaded assembly. The fully
+threaded **8806 JPDELTA1** has its own record. The 700A and 700T specimen
+records **150/151** carry different weight specifications and were outside
+the duplicate review.
+[1982 maker catalogue, p. 11](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj5AdBXYbsiLhw5RGn4Yos4eCmU1ZSnN8JAQfJ2he885KV1h8r255T3tRfxssl0W0KOFVCDQ1A03-0hXgCxlfWcGq3k-TrIJqSr32w64oqvbIlb2MYaIkkDqfH5ne1zTYSPqf7Okuf0Pxk/s1600/STRONLIGHT+1984+%252811%2529.jpg) ·
+[September 1986 maker catalogue, scan 9](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgD3-WdvaKqBlRUEUUAHKMgPl_xMHaip3-K2TGtxISOviY4SQF5ZVPivNgl64ug6VblKARD10VLHyHHzOmR7h-i9-yXnj5410qOtrsGbYa_61TaBclYgw3wZPAqVWt_8juzhav2iVoaKgc/s1600/STRONLIGHT+1986+%25289%2529.jpg).
+
+Applied and validated on user approval. Set **158** to **1982–1986** from
+two NULL date bounds and saved the 252-character description below. Readback
+confirmed source **267** and zero bike links. To reverse the correction,
+verify the applied dates and description, then restore both dates to NULL
+and the previous description.
+
+- Previous description: `Stronglight Delta (titanium axle), France. Adjustable one-piece bottom bracket shell, lateral chain-line adjustment, patented seal, drilled titanium (T) or steel (A) axle: 118.5mm double, 124mm triple; 35x100, 1.370x24F, 36x24F. 224g titanium, 288g steel.`
+- Applied description: `One-piece bottom bracket with lateral chainline adjustment and patented seal. Double-threaded 700 / JPDELTA shell. Drilled T titanium or A steel axle, 118.5 mm double or 124 mm triple. Threads 35×100, 1.370×24F, 36×24F. Approx. 224 g Ti or 288 g steel.`
+
+**A9 headset 3112.** Catalogue no. 27, printed p. 9, confirms the 20 needles
+of 2.5 mm in a detachable polyamide cage, the three 908-series fork-cone
+diameters and the approximate 78 g headline weight. The September 1986
+catalogue still lists approximately 78 g under **JDA9**. The undated
+*Les voies de la performance* brochure, PDF p. 8, gives 82 g for
+**JD A9**. The existing description's two weights and ending are supported.
+This check supplies no new evidence for the 1989 A9H fitment or its naming.
+Live readback shows source **413** and 32 bike-spec links.
+[1982 maker catalogue, p. 9](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi6GhDxy3oaIiDCvX1muwDwEVbCXW1s5nJyZuKEoyjiWlk_2-ZNYADYqaX7ksHYgyiMmSAqqQ93J_Hxpaaa5y_UuldSIVVcLkbjfV1S3GoXmVliqvNU4yZ_4HPG2GYkWgiwQkrYfecXXag/s1600/STRONLIGHT+1984+%25289%2529.jpg) ·
+[September 1986 maker catalogue, scan 13](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg7xylO9K2ulF0I6DKtfJxlOYy99bFEhf2UMEJ6euHTKQ1SkL6i7pBcsibEHoL4Sw7vyIuT4ho3MUttV5qXx79LnwZnLrbYHD5AOqrSui02-cLOtRBEGG8nOqd1f0IHGH9UadZdvhSOMbU/s1600/STRONLIGHT+1986+%252813%2529.jpg) ·
+[Maker brochure, PDF p. 8](https://velobase.com/CatalogScans/Stronglight/Stronglight_1980s.pdf#page=8).
+
 ## S7 headset 3123 — earlier Peugeot fitment review 2026-11-27
 
 The [1980 Dutch Peugeot catalogue](https://www.peugeotshow.com/1980nl.html), [PY 10 LC page](https://www.peugeotshow.com/1980nl/1980nl_32.jpg), visibly specifies `Stronglight S7` and says the components are Spidel, attesting that headset by model year 1980. The 1979 French Peugeot catalogue was previously transcribed from its page images as `Spidel S7 competition` for PY 10 CP and PY 10 LC (source 40); see the [Peugeot source notes](../../../ingest-bike-specs/references/known-catalogs/peugeot.md#1979-peugeot--1979_peugeot_speccsv-29-bikes-405-specs-88-linked). A [Scribd OCR copy](https://ro.scribd.com/doc/19690592/Peugeot-Catalogue-1979) reads the relevant code as `57`, which cannot independently distinguish S7 from an OCR error; the original 1979 viewer pages could not be reopened for a fresh visual check. A [seller's 1979 PY10 CP](https://upcycles.cc/products/peugeot-py10-cp-prestige-peugeot-road-bike-53cm-1979) reports a Stronglight S7, but the bicycle has been restored and does not establish an original fitment.
