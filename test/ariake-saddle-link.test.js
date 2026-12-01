@@ -4,16 +4,15 @@ const { matchComponent } = require('../scripts/generate-bike-update-sql')
 
 const candidates = [
   { component_id: -1, title: 'Ariake 77-17', category: 'Saddles' },
-  { component_id: 11429, title: 'Ariake 77-17-IS', category: 'Saddles' },
   { component_id: -3, title: 'Ariake 77C-DX', category: 'Saddles' },
   { component_id: -4, title: 'Ariake 77CP-DX', category: 'Saddles' },
   { component_id: 5234, title: 'Ariake Jaguar II', category: 'Saddles' },
 ]
 const match = (value, year, bike, rows = candidates) => matchComponent(value, rows, null, 'Saddle', year, bike)
 
-test('Miyata full 77-17-IS code resolves base-code ambiguity only on attested bikes', () => {
+test('Miyata 77-17-IS stays unlinked after removing the fitment-only record', () => {
   for (const [year, bike] of [[1979, '912'], [1979, '710'], [1979, '600'], [1980, '710'], [1980, '610']]) {
-    assert.equal(match('ARIAKE 77-17-IS padded', year, bike).component_id, 11429)
+    assert.equal(match('ARIAKE 77-17-IS padded', year, bike), null)
   }
   for (const [year, bike] of [[1980, '912'], [1981, '710'], [1979, 'Other bike']]) {
     assert.equal(match('ARIAKE 77-17-IS padded', year, bike), null)

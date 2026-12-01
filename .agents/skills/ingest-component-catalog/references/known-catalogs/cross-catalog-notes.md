@@ -7079,6 +7079,24 @@ The earlier two approved batches and their before-images are recorded in cross-c
 Validation: all 19 guarded updates applied and read back; a second run affected zero rows. The 23 45CA links remain intact. Generator/live comparison remained unchanged: zero gained or changed and 15 pre-existing lost proposals. The quality report found zero errors and unchanged review findings. Near-duplicate scans of GB, Chater Lea, Lyotard, Mafac, Brooks, TA and Holdsworth found no pairs; Simplex reported the unrelated 1985–88 SX440 T 4625 / 4673 cross-brand pair, which this edition does not resolve.
 
 **45CA follow-up applied and validated:** The 1969 p.69 alloy-frame / steel-barrel description conflicts with the 1981 retailer steel-cage / 380 g listing documented above. The previous final-batch description was `Quill-pattern pedal with alloy frame and steel barrel; 3½in wide, 11 oz listed. Earlier recorded weight 310 g.` The corrected description dates both retailer claims and preserves the earlier 310 g value. The update affected one row; readback confirmed all 23 links and source 562; a rerun affected zero rows. The quality report remained at zero errors with unchanged review findings. The sources do not resolve whether the 1981 cage description reflects a variant or an error.
+
+## Bike-fitment component audit
+
+The live read-only audit found 92 component records based on bicycle fitment without a documented standalone component listing, with 331 current bike-spec links across 244 bicycles. Six of the component records have no links. This is an impact estimate against the recorded evidence. The database holds the source of the latest change in `component_detail.source_ref`, so the audit checked the source register, catalogue notes and recorded additions before counting exact component IDs against `bike_spec`.
+
+| Evidence for the recorded model or configuration | Component IDs | Live spec links |
+| --- | --- | ---: |
+| Bicycle specifications or original fitment | 10815, 10972–10973, 11307, 11310, 11316–11324, 11326–11335, 11342–11346, 11370, 11428–11435, 11690–11695, 12094, 12168, 12170, 12202–12206, 12230–12235, 12580, 12744, 12753, 12880, 12886, 12893, 12896, 12898–12899, 12903, 12905–12913, 12915–12919, 12924 | 297 |
+| Bicycle fitment with corroboration from a technical reference, advertisement or specimen | 11710, 12207–12208, 12685–12686, 12881, 12892, 12895, 12914 | 34 |
+
+The five Nashbar rows 11342–11346 came from its complete-bike specifications. The dedicated Panasonic/Panaracer tyre table qualifies as a component listing for Record 11371. Later manufacturer references also support Sakae CLE-100 11308 and San Marco Rolls Titanio 12884. This audit covers records based on fitment. Older independent records such as Maillard 600 CX 3392 and Selle Italia Turbo Special 5519 predate their documented bike-derived updates.
+
+### Fitment-only removal applied and validated
+
+On approval, the guarded transaction removed the 83 components in the first row of the table and set `bike_spec.component_id` to NULL on their 297 links across 217 bicycles. Readback verified all 297 spec IDs, catalogue fields and timestamps against the preflight snapshot. No references to the removed IDs remained. The nine corroborated components and their 34 links are still present. Replay affected zero permanent rows. The user-requested SQL at `/private/tmp/velo-fitment-only-removal.sql` includes the original component records and exact spec-to-component pairs for restoration review.
+
+The bike generator clears the former fitment-only overrides within their existing scopes and retains the reviewed stored wording. The old generator would have restored 200 links to deleted IDs. The updated generator agreed with all 297 cleared mappings and reproduced the same 15 pre-existing differences across 118 catalogues and 24,866 specs. The database integrity report found zero errors and one fewer review finding, for Aero Miyata spec 20825's former Freewheel-to-cassette link. All 14 test suites passed.
+
 ## Ambrosio California coverage triage — 2026-11-25
 
 Before application, live coverage found five NULL rim specs named Ambrosio California: 5626 on the 1986 Colnago Super Mountain Bike, 13207/13223 on the 1987 Super/Master Mountain Bikes, and 12825/12838 on the 1988 Master Mountainbike AL 11 SIS/Deore XT SIS. The [1986 Colnago catalogue](https://ebykr.com/library/colnago-1986-catalogo-generale/), p.13, names California for the Super Mountain Bike; its adjacent Master page names Aero instead. The [1988 catalogue](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf) names California on both Master Mountainbike pages. These are fitment evidence, not Ambrosio construction specifications. The 1987 pages were subsequently checked as described below.

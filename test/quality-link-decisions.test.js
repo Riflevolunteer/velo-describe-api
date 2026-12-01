@@ -10,10 +10,10 @@ test('1985 Bianchi Competizione pedal selection is scoped to the two reviewed bi
   assert.equal(matchComponent('Ofmega Competizione', records, null, 'Pedals', 1985, 'Other'), null)
 })
 
-test('Bianchi Aero II saddle fitments use the named component', () => {
-  const records = [{ component_id: 12753, title: 'Selle Italia Aero II', category: 'Saddles' }]
+test('Bianchi Aero II saddle fitments stay unlinked after the fitment-only record is retired', () => {
+  const records = [{ component_id: 5501, title: 'Selle Italia Aero', category: 'Saddles' }]
   for (const [bike, year] of [['Professional', 1983], ['Speciale-II', 1985], ['Rekord 26', 1985]]) {
-    assert.equal(matchComponent('Selle Italia Aero II', records, null, 'Saddle', year, bike).component_id, 12753)
+    assert.equal(matchComponent('Selle Italia Aero II', records, null, 'Saddle', year, bike), null)
   }
 })
 
@@ -244,18 +244,18 @@ test('1986 Team Miyata SP-7200 restores the stored decision without selecting ot
   assert.equal(matchComponent('SHIMANO Dura-Ace EX', records, null, 'Seatpost', 1986, 'Other'), null)
 })
 
-test('1985–86 SR and Kusuki fitments link without conflating H.L. or generic Rocky', () => {
+test('1985–86 SR and Kusuki fitments stay unlinked without conflating H.L. or generic Rocky', () => {
   const rows = [
-    { component_id: 11690, title: 'Sakae/Ringyo (SR) MTB-204', category: 'Handlebars' },
-    { component_id: 11691, title: 'Kusuki BMT-3-26', category: 'Handlebars' },
-    { component_id: 11692, title: 'Kusuki Rockey-2', category: 'Stems' },
-    { component_id: 11694, title: 'Sakae/Ringyo (SR) MTB-210', category: 'Handlebars' },
+    { component_id: 1, title: 'SR MTB-204', category: 'Handlebars' },
+    { component_id: 2, title: 'Kusuki BMT-3', category: 'Handlebars' },
+    { component_id: 3, title: 'Kusuki Rocky 2', category: 'Stems' },
+    { component_id: 4, title: 'Sakae/Ringyo (SR) MTB-210', category: 'Handlebars' },
   ]
   const match = (value, label, year, bike) => matchComponent(value, rows, null, label, year, bike)
-  assert.equal(match('SR MTB-204 Alloy', 'Handlebars', 1985, 'Terra Runner OR').component_id, 11690)
-  assert.equal(match('SR MTB-204', 'Handlebars', 1986, 'K2').component_id, 11690)
-  assert.equal(match('KUSUKI BMT-3-26 Alloy', 'Handlebars', 1986, 'Trail Runner').component_id, 11691)
-  assert.equal(match('KUSUKI ROCKY 2 Alloy Black', 'Stem', 1986, 'Trail Runner').component_id, 11692)
+  assert.equal(match('SR MTB-204 Alloy', 'Handlebars', 1985, 'Terra Runner OR'), null)
+  assert.equal(match('SR MTB-204', 'Handlebars', 1986, 'K2'), null)
+  assert.equal(match('KUSUKI BMT-3-26 Alloy', 'Handlebars', 1986, 'Trail Runner'), null)
+  assert.equal(match('KUSUKI ROCKY 2 Alloy Black', 'Stem', 1986, 'Trail Runner'), null)
   assert.equal(match('H.L. MTB 210', 'Handlebars', 1987, '830'), null)
   assert.equal(match('Rocky II, alloy', 'Stem', 1986, 'Orient Express'), null)
   assert.equal(match('Kusuki Rocky III adjustable, alloy', 'Stem', 1986, 'Seneca'), null)

@@ -694,6 +694,8 @@ const mbk1991Cassettes = [
   ...mbk1991Links(['C227 Mirage', 'C387 Mirage Pro'], 7567), // RX100 / 105SC, CS-HG70 group I
 ];
 
+// Keep the reviewed scopes when fitment-only component records were retired.
+// Explicit nulls preserve their catalogue specs and prevent fallback to a different part.
 const COMPONENT_OVERRIDES = {
   'Front Derailleurs': {
     'shimano tourney': [...mbk1991Links(['C117 Sprint'], 7608), { id: undefined }],
@@ -1717,17 +1719,17 @@ const COMPONENT_OVERRIDES = {
     'sansin ae 60 36h': [{ bike: 'Volpe', from: 1991, to: 1991, id: 9016 }],
     // Raleigh US 1985/86 original tables: explicit SR model codes only.
     // Source/identity ledger: known-catalogs/sakae-ringyo.md, Raleigh coded hubs.
-    'sr crh 310 alloy (front); sr crh 310 alloy qr 36° (rear)': [{ bike: 'Supercourse', from: 1986, to: 1986, id: 12202 }],
+    'sr crh 310 alloy (front); sr crh 310 alloy qr 36° (rear)': [{ bike: 'Supercourse', from: 1986, to: 1986, id: null }],
     'sr crh 310 small flange qr sealed alloy 36°': [
-      { bike: 'Technium 480 USA', from: 1986, to: 1986, id: 12202 },
-      { bike: 'Technium 460 USA', from: 1986, to: 1986, id: 12202 },
-      { bike: 'Technium 440 USA', from: 1986, to: 1986, id: 12202 },
+      { bike: 'Technium 480 USA', from: 1986, to: 1986, id: null },
+      { bike: 'Technium 460 USA', from: 1986, to: 1986, id: null },
+      { bike: 'Technium 440 USA', from: 1986, to: 1986, id: null },
     ],
-    'sr crh 310 alloy sealed qr 36°': [{ bike: 'Olympian', from: 1986, to: 1986, id: 12202 }],
-    'sr crh 301 alloy': [{ bike: 'Grand Prix', from: 1986, to: 1986, id: 12203 }],
-    'sr mth 100 large flange alloy qr 36 hole front 40 hole rear precision sealed bearings': [{ bike: 'Portage', from: 1985, to: 1985, id: 12204 }],
-    'sr mth 100 precision sealed 36°': [{ bike: 'Crested Butte', from: 1986, to: 1986, id: 12204 }],
-    'sakae ringyo mth 100sd precision sealed bearing large flange alloy bolt on': [{ bike: 'Crested Butte', from: 1985, to: 1985, id: 12205 }],
+    'sr crh 310 alloy sealed qr 36°': [{ bike: 'Olympian', from: 1986, to: 1986, id: null }],
+    'sr crh 301 alloy': [{ bike: 'Grand Prix', from: 1986, to: 1986, id: null }],
+    'sr mth 100 large flange alloy qr 36 hole front 40 hole rear precision sealed bearings': [{ bike: 'Portage', from: 1985, to: 1985, id: null }],
+    'sr mth 100 precision sealed 36°': [{ bike: 'Crested Butte', from: 1986, to: 1986, id: null }],
+    'sakae ringyo mth 100sd precision sealed bearing large flange alloy bolt on': [{ bike: 'Crested Butte', from: 1985, to: 1985, id: null }],
     // c.1991 MBK Course: explicit table identities; no date expansion.
     "shimano 1055 quick release": [{ bike: "C387 Mirage Pro", from: 1991, to: 1991, id: 3527 }],
     "shimano rx 100 quick release": [{ bike: "C227 Mirage", from: 1991, to: 1991, id: 3579 }],
@@ -1905,7 +1907,7 @@ const COMPONENT_OVERRIDES = {
       { id: undefined },
     ], // Provisional 600 CX fitment.
     'th 300 sd small flange alloy cr mo sealed': [
-      { bike: 'K2', from: 1986, to: 1986, id: 12910 },
+      { bike: 'K2', from: 1986, to: 1986, id: null },
       { id: undefined },
     ], // Schwinn prints the full MTH-300SD code.
     'campagnolo triomphe small flange quick release': 3277, // 1986 Falcon Triomphe 12: 922/000, Triomphe (low flange; 921/000 is the high flange)
@@ -2292,7 +2294,7 @@ const COMPONENT_OVERRIDES = {
     'shimano dura ace 8v sti': [{ from: 1991, to: 1991, id: 993 }],
     'campagnolo c record 8v syncro': [{ from: 1991, to: 1991, id: 560 }],
     'campagnolo c record syncro gold plated': [
-      { bike: C35_COLLECTION_GOLD, from: 1991, to: 1991, id: 12899 }, // Gold Cobalto from the covers and the museum comparison.
+      { bike: C35_COLLECTION_GOLD, from: 1991, to: 1991, id: null }, // Gold Cobalto from the covers and the museum comparison.
       { bike: C35_COMPETITION_GOLD, from: 1991, to: 1991, id: null }, // The adjacent photo illustrates the Shimano build.
       { from: 1991, to: 1991, id: 579 },
     ],
@@ -2716,14 +2718,14 @@ const COMPONENT_OVERRIDES = {
     'campagnolo head fittings': [{ bike: 'San Remo Model 76', from: 1970, to: 1970, id: 2963 }, { id: undefined }],
     // Printed as TH-305 sealed in the 1989 Bianchi US specifications, pp. 24–25.
     'th 305 sealed': [
-      { bike: 'Grizzly', from: 1989, to: 1989, id: 12230 },
-      { bike: 'Incline', from: 1989, to: 1989, id: 12230 },
-      { bike: 'Forte', from: 1989, to: 1989, id: 12230 },
-      { bike: 'Tangent', from: 1989, to: 1989, id: 12230 },
-      { bike: 'Axis', from: 1989, to: 1989, id: 12230 },
-      { bike: 'Volpe', from: 1989, to: 1989, id: 12230 },
+      { bike: 'Grizzly', from: 1989, to: 1989, id: null },
+      { bike: 'Incline', from: 1989, to: 1989, id: null },
+      { bike: 'Forte', from: 1989, to: 1989, id: null },
+      { bike: 'Tangent', from: 1989, to: 1989, id: null },
+      { bike: 'Axis', from: 1989, to: 1989, id: null },
+      { bike: 'Volpe', from: 1989, to: 1989, id: null },
     ],
-    'tange aw 27': [{ bike: 'T50 Tracker', from: 1986, to: 1986, id: 12233 }], // German Motobécane, p. 9.
+    'tange aw 27': [{ bike: 'T50 Tracker', from: 1986, to: 1986, id: null }], // German Motobécane, p. 9.
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
     'suntour xc pro grease guard': [{ bike: 'Grizzly', from: 1991, to: 1991, id: 3138 }],
     'ofmega competition': [{ bike: 'Pista', from: 1991, to: 1991, id: 3060 }],
@@ -2742,7 +2744,7 @@ const COMPONENT_OVERRIDES = {
     'campagnolo 1039': [{"bike":"Team Champion","from":1981,"to":1981,"id":2963},{"bike":"Team Champion","from":1980,"to":1980,"id":2963}, { from: 1978, to: 1978, id: 2963 }],
     'suntour xc pro': [{ from: 1990, to: 1990, id: 11020 }], // 1990 Bianchi Project 7 / Grizzly: HS-XP00, the 1990 catalogue XC-Pro headset (3138 is VeloBase HS-XP01)
     // Bike Nashbar Spring 1988 rows (source 422, 2026-11-16); see known-catalogs/cross-catalog-notes.md.
-    // Unique X "Loose-Proof" and Unique FE are separate Tange models; 11346 is bare Unique only.
+    // Unique X "Loose-Proof" and Unique FE are distinct from bare Unique.
     'tange unique x "loose proof"': null,
     'tange unique fe': null,
     'hatta vesta sealed black': [{ bike: '712', from: 1987, to: 1987, id: 3020 }, { bike: 'Sky Runner', from: 1987, to: 1987, id: 3020 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
@@ -2894,19 +2896,19 @@ const COMPONENT_OVERRIDES = {
     'bio strong 28 38 48': [...mbk1988Links(['MT40 Ranger Hi-Tech'], 8803), { id: undefined }],
     // 1986 Falcon models. Keep the wording from the bike catalogue.
     'sr sac 100 42 52t x 170 alloy cotterless': [
-      { bike: 'Triathlon Competitor 12', from: 1986, to: 1986, id: 12905 },
+      { bike: 'Triathlon Competitor 12', from: 1986, to: 1986, id: null },
       { id: undefined },
     ],
     'sr sac t310 30 40 50t x 170 triple alloy': [
-      { bike: 'Cotswold', from: 1986, to: 1986, id: 12906 },
+      { bike: 'Cotswold', from: 1986, to: 1986, id: null },
       { id: undefined },
     ],
     'sr fx t310 28 38 48t x 170 triple': [
-      { bike: 'K2', from: 1986, to: 1986, id: 12907 },
+      { bike: 'K2', from: 1986, to: 1986, id: null },
       { id: undefined },
     ],
     'sugino al wb 40 50t x 170 alloy cotterless': [
-      { bike: 'Oxford', from: 1986, to: 1986, id: 12908 },
+      { bike: 'Oxford', from: 1986, to: 1986, id: null },
       { id: undefined },
     ],
     'sugino tvp 28 38 48t x 170 triple': [
@@ -3029,20 +3031,20 @@ const COMPONENT_OVERRIDES = {
     'sugino tgt 50x40x28 teeth sealed bb chromoly axle': 1967, // GT (TGT) triple; 11336 consolidated into 1967, see known-catalogs/panasonic.md.
     'sugino tgt 52x44x28 teeth': 1967,
     'sugino tgt lp 52x44x28 teeth sealed bb': null, // 1985 Miyata 610 TGT-LP: LP/plain-TGT identity unproven; reviewed decision in known-catalogs/panasonic.md
-    'sr sac 310 42 52t x 170 alloy cotterless': 11317,
-    'sr sac 310 forged alloy outer ring 52 40': 11317,
-    'sr sac 310 one piece alloy with alloy outer ring 170mm 52 40': 11317,
-    'sr sac 310 one piece alloy with alloy rings 170mm 52 40': 11317,
-    'sr sac 310 one piece forged': 11317,
-    'sr sac 310 36 50t x 170 alloy cotterless': 11317,
-    'sr sxc t310 48 38 28': 11318,
-    'sr sxc t310 48 38 28t': 11318,
-    'sr sxc 310 52 42': 11319,
-    'sr ctc 532 52 42': 11320,
-    'sr ctc 5sg 52x42 teeth': 11321,
-    'sr cxc 300 50x36 teeth': 11322,
-    'sr cxc 300 52x42 teeth': 11322,
-    'sr ctc680 40x52t 170mm': 11323,
+    'sr sac 310 42 52t x 170 alloy cotterless': null,
+    'sr sac 310 forged alloy outer ring 52 40': null,
+    'sr sac 310 one piece alloy with alloy outer ring 170mm 52 40': null,
+    'sr sac 310 one piece alloy with alloy rings 170mm 52 40': null,
+    'sr sac 310 one piece forged': null,
+    'sr sac 310 36 50t x 170 alloy cotterless': null,
+    'sr sxc t310 48 38 28': null,
+    'sr sxc t310 48 38 28t': null,
+    'sr sxc 310 52 42': null,
+    'sr ctc 532 52 42': null,
+    'sr ctc 5sg 52x42 teeth': null,
+    'sr cxc 300 50x36 teeth': null,
+    'sr cxc 300 52x42 teeth': null,
+    'sr ctc680 40x52t 170mm': null,
     'shimano fc b124 bio pace 48 38 28 tange fr s sealed': [{ bike: 'Sky Runner', from: 1987, to: 1987, id: 1776 }, { bike: 'Trail Runner', from: 1987, to: 1987, id: 1776 }, { bike: '615 GT', from: 1987, to: 1987, id: 1776 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new deore xt bio pace 48 38 28 new 600ex sealed': [{ bike: 'Ridge Runner', from: 1987, to: 1987, id: 1810 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano fc b126 bio pace tange fr s sealed': [{ bike: '512', from: 1987, to: 1987, id: 7560 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
@@ -3493,9 +3495,9 @@ const COMPONENT_OVERRIDES = {
       { id: undefined },
     ], // Preserve the Peugeot mappings pending review of the earlier fitment.
     'isca aero airline': [
-      { bike: 'Team Equipe', from: 1986, to: 1986, id: 12912 },
-      { bike: 'Challenger 12', from: 1986, to: 1986, id: 12912 },
-      { bike: 'Strada 12', from: 1986, to: 1986, id: 12912 },
+      { bike: 'Team Equipe', from: 1986, to: 1986, id: null },
+      { bike: 'Challenger 12', from: 1986, to: 1986, id: null },
+      { bike: 'Strada 12', from: 1986, to: 1986, id: null },
       { id: undefined },
     ], // 1986 Falcon p. 18.
     // Falcon parts catalogue pp. 2 and 11 identify the W.P.B. S.57 saddle and pillar assembly.
@@ -3520,8 +3522,8 @@ const COMPONENT_OVERRIDES = {
     ],
     // Cinelli c. 1994 model table names Tuono for both bikes.
     'san marco tuono': [
-      { bike: 'Proxima', from: 1994, to: 1994, id: 12886 },
-      { bike: 'Unica', from: 1994, to: 1994, id: 12886 },
+      { bike: 'Proxima', from: 1994, to: 1994, id: null },
+      { bike: 'Unica', from: 1994, to: 1994, id: null },
     ],
     rolls: [
       ...colnago1991Links(['Conic SLX 91 Ultegra', 'Conic SLX 91 Dura-Ace 8V STI', 'Conic SLX 91 Chorus 8V', 'Conic SLX 91 C-Record 8V'], 5563),
@@ -3529,7 +3531,7 @@ const COMPONENT_OVERRIDES = {
     ],
     'san marco rolls': [{ bike: 'Supercorsa', from: 1994, to: 1994, id: 5563 }],
     'san marco rolls tit': [{ bike: 'Genius Strada', from: 1994, to: 1994, id: 12884 }],
-    'selle italia aero ii': [{ bike: 'Professional', from: 1983, to: 1983, id: 12753 }, { bike: 'Speciale-II', from: 1985, to: 1985, id: 12753 }, { bike: 'Rekord 26', from: 1985, to: 1985, id: 12753 }], // Bianchi catalogues explicitly name Aero II.
+    'selle italia aero ii': [{ bike: 'Professional', from: 1983, to: 1983, id: null }, { bike: 'Speciale-II', from: 1985, to: 1985, id: null }, { bike: 'Rekord 26', from: 1985, to: 1985, id: null }], // Bianchi catalogues explicitly name Aero II.
     // c.1979 Pinarello Prestige / Super Record: no maker printed; not Iscaselle.
     'super leggera': null,
     'mundialita': [{ from: 1988, to: 1988, id: 5497 }], // MBK 1988 (FR) catalogue, spec table photo 9; see known-catalogs/motobecane.md. Selle Italia Mundialita (1985-90); 5436 is the Bianchi celeste version.
@@ -3544,7 +3546,7 @@ const COMPONENT_OVERRIDES = {
     // c.1973 Motobecane: conflicting saddle descriptions, not optional equipment.
     'racing padded delux (table); ideal 80 leather racing saddle (portrait)': [{ bike: 'Grand Touring', from: 1973, to: 1973, id: null }],
     // Miyata 1979-80: full 77-17-IS code distinguishes it from 77-17; see miyata.md.
-    'ariake 77 17 is padded': [{ bike: '912', from: 1979, to: 1979, id: 11429 }, { bike: '710', from: 1979, to: 1980, id: 11429 }, { bike: '600', from: 1979, to: 1979, id: 11429 }, { bike: '610', from: 1980, to: 1980, id: 11429 }],
+    'ariake 77 17 is padded': [{ bike: '912', from: 1979, to: 1979, id: null }, { bike: '710', from: 1979, to: 1980, id: null }, { bike: '600', from: 1979, to: 1979, id: null }, { bike: '610', from: 1980, to: 1980, id: null }],
     // Miyata frame-dependent alternatives: one component link cannot represent both saddles.
     'ariake 77 17 quilted vinyl top padded; 81 l for ladies': null, // 1982 110, p.15
     'ariake 77 17 (81l for mixte)': null, // 1983 90, p.17
@@ -3724,9 +3726,9 @@ const COMPONENT_OVERRIDES = {
     "pivo professional cotton tape": [{"bike":"Grand Jubile","from":1977,"to":1977,"id":11169}], // c.1977 Motobecane US, specifications pp.10-11.
     "pivo professional randonneur bend cotton tape": [{"bike":"Grand Touring","from":1977,"to":1977,"id":11169}], // c.1977 Motobecane US, specifications pp.10-11.
     // Koga-Miyata 1986 / Trek 1987 reviewed fitments; separate SR and H.L. MTB-210.
-    'sr mtb 204 alloy': [{ bike: 'Terra Runner OR', from: 1985, to: 1985, id: 11690 }],
-    'sr mtb 204': [{ bike: 'K2', from: 1986, to: 1986, id: 11690 }],
-    'kusuki bmt 3 26 alloy': [{ bike: 'Trail Runner', from: 1986, to: 1986, id: 11691 }],
+    'sr mtb 204 alloy': [{ bike: 'Terra Runner OR', from: 1985, to: 1985, id: null }],
+    'sr mtb 204': [{ bike: 'K2', from: 1986, to: 1986, id: null }],
+    'kusuki bmt 3 26 alloy': [{ bike: 'Trail Runner', from: 1986, to: 1986, id: null }],
     'hl mtb 210': null, // H.L. and SR share a number, not a proven identity
     // 1978 Motobecane US tables and model captions; reviewed crosswalks in motobecane.md.
     'pivo professional soft stitched sleeves': [{ from: 1978, to: 1978, id: 11169 }],
@@ -3734,16 +3736,16 @@ const COMPONENT_OVERRIDES = {
     'cinelli 66 cotton tape': [{ from: 1978, to: 1978, id: 2809 }],
     // Panasonic USA 1985-89 fitment rows (2026-11-16, sources 417-421); see known-catalogs/panasonic.md.
     'sr ctb alloy with alloy sleeve': 11325,
-    'sr mtb 301': 11326,
-    'sr mtb 301 chrome plated': 11326,
-    'sr mtb 301 steel': 11326,
-    'sr mtb 200 alloy': 11327,
-    'kusuki light alloy wp b': 11329,
-    'kusuki wp b alloy': 11329,
-    'kusuki wp b light alloy': 11329,
-    'kusuki wpr b randonneur style': 11330,
-    'kusuki kd lb': 11331,
-    'kusuki bmt ii 26b steel': 11332,
+    'sr mtb 301': null,
+    'sr mtb 301 chrome plated': null,
+    'sr mtb 301 steel': null,
+    'sr mtb 200 alloy': null,
+    'kusuki light alloy wp b': null,
+    'kusuki wp b alloy': null,
+    'kusuki wp b light alloy': null,
+    'kusuki wpr b randonneur style': null,
+    'kusuki kd lb': null,
+    'kusuki bmt ii 26b steel': null,
     'sr rnd': [{ bike: '1000', from: 1983, to: 1983, id: 2910 }, { bike: '610', from: 1983, to: 1983, id: 2910 }, { bike: '210', from: 1983, to: 1983, id: 2910 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'sr rnd randonneur alloy with cushion rubber grips': [{ bike: '1000', from: 1982, to: 1982, id: 2910 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
     'sr ctd alloy with cloth tape width: 390mm': [{ bike: '1200', from: 1982, to: 1982, id: 7888 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
@@ -3774,7 +3776,7 @@ const COMPONENT_OVERRIDES = {
     'nitto 55f alloy': [{ bike: 'Team Miyata', from: 1985, to: 1985, id: 2878 }, { bike: 'Pro Miyata', from: 1985, to: 1985, id: 2878 }, { bike: 'Carbon Tech 5000', from: 1987, to: 1987, id: 2878 }, { bike: 'Carbon Tech 3000', from: 1987, to: 1987, id: 2878 }, { bike: 'Team Miyata', from: 1987, to: 1987, id: 2878 }, { bike: 'Team Miyata', from: 1986, to: 1986, id: 2878 }, { bike: 'Pro Miyata', from: 1986, to: 1986, id: 2878 }],
     'nitto 55f': [{ bike: 'Team Miyata', from: 1983, to: 1983, id: 2878 }, { bike: 'Pro Miyata', from: 1983, to: 1983, id: 2878 }],
     'nitto olympiad b115 alloy': [{ bike: 'Pista', from: 1985, to: 1985, id: 2876 }, { from: 1986, to: 1986, id: 2876 }], // B115, Olympiade
-    'nitto 804 aa alloy': [{ from: 1986, to: 1986, id: 10815 }], // Ridge Runner / Terra Runner: B-804 AA, aluminium ATB bar
+    'nitto 804 aa alloy': [{ from: 1986, to: 1986, id: null }], // Ridge Runner / Terra Runner: B-804 AA, aluminium ATB bar
     // Judgement calls 2026-11-02: Sport 10 "SR 7D-701" -> SR 7D, 7/8 Drop (7894 year_to moved 1982 -> 1986; 701 read as a later code in the 7D range);
     // Omnium "NITTO Triathlon" -> Nitto NTR55, Triathlon Bar (8623 year_from moved 1989 -> 1986; the only Nitto triathlon bar row).
     'sr 7d 701': [{ from: 1986, to: 1986, id: 7894 }],
@@ -3845,7 +3847,7 @@ const COMPONENT_OVERRIDES = {
     // 1982 Raleigh (UK "Racing Formula" brochure): the same two models print "Cinelli No. 65" in 1983-84.
     'cinelli alloy bend': [{ from: 1982, to: 1982, id: 2804 }], // Team Replica 12 / Gran Sport 12: Cinelli 65 Criterium
     'shimano dura ace alloy engraved': 2917, // Road Ace (600 AX bike): Shimano HD-7300, Dura-Ace AX
-    'sr ctsd': [{ bike: '100', from: 1986, to: 1986, id: 12744 }, { bike: '112', from: 1987, to: 1987, id: 12744 }], // Miyata specifications; CTSD is distinct from CTD.
+    'sr ctsd': [{ bike: '100', from: 1986, to: 1986, id: null }, { bike: '112', from: 1987, to: 1987, id: null }], // Miyata specifications; CTSD is distinct from CTD.
     'sr ctd': 7888, // Sakae/Ringyo (SR) CTD, Custom Double Tube (SR No. 18; 1987 Bianchi)
     // Ambiguous between "Cinelli 67 Pista" and "Cinelli 67 Pista (old
     // logo)"; a 1973 catalog predates the logo change.
@@ -3923,9 +3925,9 @@ const COMPONENT_OVERRIDES = {
     'course steel bend': null, // unbranded (2026-11-30)
   },
   Stems: {
-    'sr royal km forged alloy extension: 70mm (500mm frame) 80mm (550mm) 100mm (570mm 600mm) 120mm (630mm)': [{ bike: '912', from: 1982, to: 1982, id: 12919 }, { id: undefined }],
+    'sr royal km forged alloy extension: 70mm (500mm frame) 80mm (550mm) 100mm (570mm 600mm) 120mm (630mm)': [{ bike: '912', from: 1982, to: 1982, id: null }, { id: undefined }],
     'sr aerox anodized': [{ bike: '912', from: 1986, to: 1986, id: 12923 }, { id: undefined }], // Sakae P-7 names the Aerox stem AE.
-    'sakae ry km forged alloy': [{ bike: '912', from: 1980, to: 1980, id: 12919 }, { id: undefined }], // 1980 Miyata: Royal KM.
+    'sakae ry km forged alloy': [{ bike: '912', from: 1980, to: 1980, id: null }, { id: undefined }], // 1980 Miyata: Royal KM.
     // 1989 De Rosa p. 5 shows the 2002 marking on the signed stem.
     '3ttt pantographed': [{ bike: '35° Anniversario', from: 1989, to: 1989, id: 8309 }, { id: undefined }],
     // 1991 US Bianchi builds; see the Bianchi catalogue notes for fitment evidence.
@@ -3937,11 +3939,11 @@ const COMPONENT_OVERRIDES = {
     '3ttt record pantograph': [{ from: 1985, to: 1985, id: 6404 }],
     "cosmos alloy; stem lengths vary with frame sizes": [{"bike":"Mirage","from":1985,"to":1985,"id":9204},{"bike":"Nomade","from":1985,"to":1985,"id":9204}], // 1985 Motobecane general catalogue p.6; brand notes.
     // 1986 Miyata / Koga: named Kusuki Rocky 2; maker-free Rocky II remains unresolved.
-    'kusuki rocky 2 alloy black': [{ bike: 'Trail Runner', from: 1986, to: 1986, id: 11692 }],
+    'kusuki rocky 2 alloy black': [{ bike: 'Trail Runner', from: 1986, to: 1986, id: null }],
     'rocky ii alloy': null,
     // Panasonic USA 1985-89 fitment rows (2026-11-16, sources 417-421); see known-catalogs/panasonic.md.
-    'kusuki s win alloy': 11333,
-    'kusuki win σ': 11334,
+    'kusuki s win alloy': null,
+    'kusuki win σ': null,
     'nitto triathlon': [{ bike: 'Omnium', from: 1987, to: 1987, id: 8592 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'nitto young ii black': [{ bike: 'Carbon Tech 1000', from: 1987, to: 1987, id: 8590 }, { bike: '912', from: 1987, to: 1987, id: 8590 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'nitto ntc a gmg': [{ bike: 'Aero Miyata', from: 1987, to: 1987, id: 8589 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
@@ -4609,11 +4611,11 @@ const COMPONENT_OVERRIDES = {
     "campagnolo croce d'aune with toe clips": [...mbk1991Links(['C977 Record Max'], 3703), { id: undefined }],
     'maillard ra 500': [...mbk1988Links(['MGT41 Grand Touring'], 10985), { id: undefined }],
     'sr sp513c': [
-      { bike: 'Everest', from: 1986, to: 1986, id: 12909 },
+      { bike: 'Everest', from: 1986, to: 1986, id: null },
       { id: undefined },
     ],
     'ht aid cr mo': [
-      { bike: 'K2', from: 1986, to: 1986, id: 12911 },
+      { bike: 'K2', from: 1986, to: 1986, id: null },
       { id: undefined },
     ], // Schwinn prints Victor HT-A-10.
     // Falcon parts catalogue pp. 2 and 7 specify Campagnolo road pedals (1037).
@@ -4632,8 +4634,8 @@ const COMPONENT_OVERRIDES = {
     'shimano 105 sis': [{ bike: 'Prologo', from: 1987, to: 1987, id: 3953 }, { bike: 'Dolomite', from: 1987, to: 1987, id: 3953 }, { bike: 'Piccolo', from: 1987, to: 1987, id: 3953 }], // c.1987 Pinarello: 1050-series group; existing period row
     // 1993 Bianchi Project models print the alloy qualifier before the model.
     'tioga alloy surefoot 6': [
-      { bike: 'Project 7', from: 1993, to: 1993, id: 12170 },
-      { bike: 'Project 5', from: 1993, to: 1993, id: 12170 },
+      { bike: 'Project 7', from: 1993, to: 1993, id: null },
+      { bike: 'Project 5', from: 1993, to: 1993, id: null },
     ],
     'campagnolo record sl': [{ bike: 'Treviso N.R.', from: 1985, to: 1985, id: 3709 }],
     // 1985 Pinarello: printed 4000F group; Montello offers two alternative groups.
@@ -4686,13 +4688,13 @@ const COMPONENT_OVERRIDES = {
     "alloy platform maillard cx 500": [{ bike: "Jubilee Sport", from: 1984, to: 1984, id: 10986 }],
     "sr mtp 110 alloy": [{ bike: "Mt. Becane", from: 1984, to: 1984, id: 10473 }],
     // Bike Nashbar Spring 1988 rows (source 422, 2026-11-16); see known-catalogs/cross-catalog-notes.md.
-    'alloy bear trap sr sp 452': 11342, // 1985 Raleigh Seneca
-    'sr sp 452': 11342, // 1987 Miyata Terra Runner
-    'sr sp 452 cr mo spindle': 11342, // 1986 Miyata Terra Runner
-    'mks ar3 alloy touring platform': 11344, // 1987 Raleigh Zenith / Granada / Royal 18
+    'alloy bear trap sr sp 452': null, // 1985 Raleigh Seneca
+    'sr sp 452': null, // 1987 Miyata Terra Runner
+    'sr sp 452 cr mo spindle': null, // 1986 Miyata Terra Runner
+    'mks ar3 alloy touring platform': null, // 1987 Raleigh Zenith / Granada / Royal 18
     // Panasonic USA 1985-89 fitment rows (2026-11-16, sources 417-421); see known-catalogs/panasonic.md.
-    'mks pb 20': 11335,
-    'sr sp 518fb cr mo spindle': 11328,
+    'mks pb 20': null,
+    'sr sp 518fb cr mo spindle': null,
     'shimano mx 15': [{ bike: 'Sky Runner', from: 1987, to: 1987, id: 3966 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new deore xt': [{ bike: 'Ridge Runner', from: 1987, to: 1987, id: 3967 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new 105 w toe clips': [{ bike: '712', from: 1987, to: 1987, id: 3953 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
@@ -4989,22 +4991,22 @@ const COMPONENT_OVERRIDES = {
   'Seat Posts': {
     'sr ct p5 pillar': [{ bike: '912', from: 1983, to: 1983, id: 5857 }, { id: undefined }],
     'sr custom p5': [{ bike: '912', from: 1984, to: 1984, id: 5857 }, { id: undefined }],
-    'alloy sre 105': [...mbk1988Links(['MGT41 Grand Touring'], 11343), { id: undefined }],
+    'alloy sre 105': [...mbk1988Links(['MGT41 Grand Touring'], null), { id: undefined }],
     // Explicit NS-3 fitments: Miyata 1987 and Bianchi 1990/91/92.
     // NS-1, NS-3C and unnamed Strong posts have no established alias here.
     'strong ns 3': [
-      { bike: 'Sky Runner', from: 1987, to: 1987, id: 12206 },
-      { bike: 'Terra Runner', from: 1987, to: 1987, id: 12206 },
-      { bike: 'Peregrine', from: 1990, to: 1990, id: 12206 },
-      { bike: 'Sika', from: 1990, to: 1990, id: 12206 },
-      { bike: 'Osprey', from: 1990, to: 1990, id: 12206 },
-      { bike: 'Virata', from: 1991, to: 1991, id: 12206 },
-      { bike: 'Alfana', from: 1991, to: 1991, id: 12206 },
-      { bike: 'Peregrine', from: 1991, to: 1991, id: 12206 },
+      { bike: 'Sky Runner', from: 1987, to: 1987, id: null },
+      { bike: 'Terra Runner', from: 1987, to: 1987, id: null },
+      { bike: 'Peregrine', from: 1990, to: 1990, id: null },
+      { bike: 'Sika', from: 1990, to: 1990, id: null },
+      { bike: 'Osprey', from: 1990, to: 1990, id: null },
+      { bike: 'Virata', from: 1991, to: 1991, id: null },
+      { bike: 'Alfana', from: 1991, to: 1991, id: null },
+      { bike: 'Peregrine', from: 1991, to: 1991, id: null },
     ],
     'strong ns 3 silver': [
-      { bike: 'Alfana', from: 1992, to: 1992, id: 12206 },
-      { bike: 'Premio', from: 1992, to: 1992, id: 12206 },
+      { bike: 'Alfana', from: 1992, to: 1992, id: null },
+      { bike: 'Premio', from: 1992, to: 1992, id: null },
     ],
     'atax alloy': [{ bike: 'Cosmic', from: 1989, to: 1989, id: null }], // 1989 Peugeot (NL): maker and material only; 8528 is a specific 1982 pillar. See cross-catalog notes 2026-11-20.
     // c.1991 MBK Course: explicit table identities; no date expansion.
@@ -5020,11 +5022,11 @@ const COMPONENT_OVERRIDES = {
     'campagnolo record con freni e particolari super record': null, // c.1979 Pinarello Record Special: unspecified mixed-group details.
 
     // German Motobecane 1986, printed panels pp.3-15; reviewed identities in brand notes.
-    "laprade ctp 5 e dural 254 x 200": [{"bike":"C352E Super-Mirage","from":1986,"to":1986,"id":11316}],
-    "sakae ctp 5 e mit schnellverschluß": [{"bike":"T50 Tracker","from":1986,"to":1986,"id":11316}],
-    "sakae ctp 5 e with quick release": [{"bike":"T50 Tracker","from":1986,"to":1986,"id":11316}], // English translation of the same reviewed fitment.
+    "laprade ctp 5 e dural 254 x 200": [{"bike":"C352E Super-Mirage","from":1986,"to":1986,"id":null}],
+    "sakae ctp 5 e mit schnellverschluß": [{"bike":"T50 Tracker","from":1986,"to":1986,"id":null}],
+    "sakae ctp 5 e with quick release": [{"bike":"T50 Tracker","from":1986,"to":1986,"id":null}], // English translation of the same reviewed fitment.
     "laprade ctp 6": [{"bike":"EGT40 Grand Touring","from":1986,"to":1986,"id":5861}],
-    "laprade sr ctp5e; diameter 266x180 integral clamp (portrait)": [{"bike":"C441","from":1985,"to":1985,"id":11316}], // Motobecane FR c.1984-85, pp.10-11; provisional DB year1985; brand notes.
+    "laprade sr ctp5e; diameter 266x180 integral clamp (portrait)": [{"bike":"C441","from":1985,"to":1985,"id":null}], // Motobecane FR c.1984-85, pp.10-11; provisional DB year1985; brand notes.
     "laprade sr ctp5": [{"bike":"C551","from":1985,"to":1985,"id":5857}], // Motobecane FR c.1984-85, pp.10-11; provisional DB year1985; brand notes.
     "simplex slj": [{"bike":"Spécial Pro","from":1985,"to":1985,"id":null}], // Motobecane FR c.1984-85, pp.10-11; provisional DB year1985; brand notes.
     "ctp6 alloy": [{"bike":"Mirage","from":1985,"to":1985,"id":5861}], // 1985 Motobecane general catalogue p.6; brand notes.
@@ -5048,21 +5050,21 @@ const COMPONENT_OVERRIDES = {
     'campagnolo alloy seat post': [{ from: 1978, to: 1978, id: null }], // No code to distinguish Record 1044 from Super Record 4051.
     // 1984 Motobecane UK distributor catalogue, PDF p.10; decisions in motobecane.md.
     "ctp5 seat post": [{ bike: "Prolight", from: 1984, to: 1984, id: 5857 }],
-    "sr ctp5e seat post w quick release": [{ bike: "Mt. Becane", from: 1984, to: 1984, id: 11316 }, { bike: "City-Becane", from: 1984, to: 1984, id: 11316 }],
+    "sr ctp5e seat post w quick release": [{ bike: "Mt. Becane", from: 1984, to: 1984, id: null }, { bike: "City-Becane", from: 1984, to: 1984, id: null }],
     "ctp 6 seat post": [{ bike: "Grand Touring", from: 1984, to: 1984, id: 5861 }],
     "alloy ctp 6 seat post": [{ bike: "Super Mirage", from: 1984, to: 1984, id: 5861 }],
     // Bike Nashbar Spring 1988 rows (source 422, 2026-11-16); see known-catalogs/cross-catalog-notes.md.
-    'sr sre 105': 11343, // 1987 Miyata 215 ST / 112; SRE-100 stays a gap
+    'sr sre 105': null, // 1987 Miyata 215 ST / 112; SRE-100 stays a gap
     // Panasonic USA 1985-89 fitment rows (2026-11-16, sources 417-421); see known-catalogs/panasonic.md.
-    'sr cre 100 micro adjust': 11324,
+    'sr cre 100 micro adjust': null,
     // Exact SR codes: Fuji 1989 pp.33/35, Miyata 1986 p.23, Bianchi 1989/90 tables.
-    'sr mte 300': [{ from: 1986, to: 1992, id: 11307 }], // 1992 Bridgestone US p.48, MB-2.
+    'sr mte 300': [{ from: 1986, to: 1992, id: null }], // 1992 Bridgestone US p.48, MB-2.
     'sr cle 100': [{ from: 1989, to: 1994, id: 11308 }], // SR SunTour 1994 Sales Manual p.30.
     'sr ct p6c pillar': [{ bike: '210', from: 1983, to: 1983, id: 5861 }, { bike: '110', from: 1983, to: 1983, id: 5861 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'sr ct p6 pillar': [{ bike: '710', from: 1983, to: 1983, id: 5861 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'sr ct p6': [{ bike: '210', from: 1985, to: 1985, id: 5861 }, { bike: '110', from: 1985, to: 1985, id: 5861 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
-    'sr ct p5e 220mm': 11316, // 1985 Miyata: SR CT-P5E, Custom-P5E (separate code from CT-P5; Panasonic USA 1985-87, source 417)
-    'sr custom p5e': 11316, // 1984 Miyata Street Runner: SR CT-P5E, Custom-P5E
+    'sr ct p5e 220mm': null, // 1985 Miyata: SR CT-P5E, Custom-P5E (separate code from CT-P5; Panasonic USA 1985-87, source 417)
+    'sr custom p5e': null, // 1984 Miyata Street Runner: SR CT-P5E, Custom-P5E
     'sr custom p6': [{ bike: '210', from: 1984, to: 1984, id: 5861 }, { bike: 'Terra Runner', from: 1984, to: 1984, id: 5861 }, { bike: '110', from: 1984, to: 1984, id: 5861 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano dura ace ex': [{ bike: 'Carbon Tech 5000', from: 1987, to: 1987, id: 5899 }, { bike: 'Carbon Tech 3000', from: 1987, to: 1987, id: 5899 }, { bike: 'Team Miyata', from: 1986, to: 1987, id: 5899 }, { bike: 'Team Miyata', from: 1985, to: 1985, id: 5899 }, { bike: 'Team Pista', from: 1985, to: 1985, id: 5899 }, { bike: 'Team Miyata', from: 1984, to: 1984, id: 5899 }], // Restore the reviewed 1986 Team Miyata SP-7200 pick (spec 18750); see known-catalogs/miyata.md.
     'sr custom p6 alloy 268 dia x 180mm': [{ bike: '610', from: 1982, to: 1982, id: 5861 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
@@ -5092,7 +5094,7 @@ const COMPONENT_OVERRIDES = {
     // 1986 Team Miyata catalog also lists Dura-Ace EX for the seatpost.
     'dura ace ex': [{ from: 1981, to: 1986, id: 5899 }], // Shimano SP-7200, Dura-Ace EX
     // 1986 Miyata (US catalogue): New Dura-Ace = 7400, New 600 EX = 6207, Deore XT = M700, Z-series / Light Action L-52x, New Cyclone = 1985 RD-6000 / FD-3300.
-    'sr ct p5e': 11316, // 1985-87 Miyata, 1987 Bianchi, "SR CT P5E": SR CT-P5E, Custom-P5E (not CT-P5 5857)
+    'sr ct p5e': null, // 1985-87 Miyata, 1987 Bianchi, "SR CT P5E": SR CT-P5E, Custom-P5E (not CT-P5 5857)
     'sugino spk': [{ bike: 'Pro Miyata', from: 1984, to: 1984, id: 5927 }, { from: 1986, to: 1986, id: 5927 }], // SP-K
     // Finish only: the matcher found it inside 'Cinelli chrome seat pillar' (Raleigh 1970-76).
     chrome: null,
@@ -5115,17 +5117,17 @@ const COMPONENT_OVERRIDES = {
     // 1978 Bianchi (Italian catalogue, labibleduvelocataloguesbianchi).
     'campagnolo record strada': [{ from: 1969, to: 1985, id: 5749 }], // Super-Leggera: 1044 Record
     // 1986 Raleigh: SR CT-P5 (Sakae Laprade). 5857 is the later version (1980-82) vs 5858 early;
-    // The CT-P5E cells link to 11316 SR CT-P5E (Technium 440 prints "CPT5E", a transposition).
-    'sr cpt5e alloy micro adjust': 11316,
-    'sr ctp5e alloy micro adjust': 11316,
-    'sr ctp 5e alloy micro adjust': 11316,
+    // The Technium 440 prints "CPT5E", a transposition of CT-P5E.
+    'sr cpt5e alloy micro adjust': null,
+    'sr ctp5e alloy micro adjust': null,
+    'sr ctp 5e alloy micro adjust': null,
     'sr ctp 5 laprade alloy micro adjust': 5857,
     'sr cpt 5 laprade micro adjust': 5857,
     'sr laprade ctp5 alloy micro adjust': 5857,
     // 1988-89 Raleigh "Sakae CTP-5" (2026-11-02): 5857 CT-P5 year_to 1986 -> 1989.
     'sakae ctp 5 alloy': [{ from: 1988, to: 1988, id: 5857 }],
     'sakae ctp 5 alloy micro adjust': [{ from: 1989, to: 1989, id: 5857 }],
-    'sakae ctp 5e alloy': 11316, // 1988 Raleigh: SR CT-P5E, Custom-P5E
+    'sakae ctp 5e alloy': null, // 1988 Raleigh: SR CT-P5E, Custom-P5E
     // 1986 Miyata: SR CT-P6 / CT-P6C (5861 year_to 1982 -> 1986; judgement call 2026-11-02).
     'sr ct p 6': [{ from: 1986, to: 1986, id: 5861 }],
     'sp laprade alloy micro adjust': 5857, // Grand Prix, by the same catalogue's rule
@@ -5512,11 +5514,11 @@ const COMPONENT_OVERRIDES = {
       { id: undefined },
     ], // Provisional Atom 77 silver. The catalogue does not establish spacing.
     'everest special cromo': [
-      { bike: 'International', from: 1986, to: 1986, id: 12896 },
-      { bike: 'Victory', from: 1986, to: 1986, id: 12896 },
-      { bike: 'Gentleman Sport', from: 1986, to: 1986, id: 12896 },
-      { bike: 'Lady Sport', from: 1986, to: 1986, id: 12896 },
-      { bike: 'Classic International', from: 1987, to: 1987, id: 12896 },
+      { bike: 'International', from: 1986, to: 1986, id: null },
+      { bike: 'Victory', from: 1986, to: 1986, id: null },
+      { bike: 'Gentleman Sport', from: 1986, to: 1986, id: null },
+      { bike: 'Lady Sport', from: 1986, to: 1986, id: null },
+      { bike: 'Classic International', from: 1987, to: 1987, id: null },
     ], // Colnago names this freewheel separately from Nova Cromo.
     'everest nova cromo': [{ from: 1985, to: 1988, id: 9145 }], // Everest Cromo Nova, chromed steel (Guida '85/86); 2060 is the undated Nova family row
     'regina cx 13 21t 7 speed': [{ bike: 'Proto', from: 1991, to: 1991, id: 12881 }], // 1991 Bianchi Japan p.9: seven-speed CX-S family.
@@ -5584,7 +5586,7 @@ const COMPONENT_OVERRIDES = {
     'sun tour new winner gold 13 15 18 21 24 28 teeth': [{ bike: '710', from: 1982, to: 1982, id: 2238 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano 600 ug silver 13 15 17 19 21 24 teeth': [{ bike: '912', from: 1982, to: 1982, id: 1200 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano dura ace ex ug freehub gold 13 14 16 18 20 22 teeth': [{ bike: 'Team Miyata', from: 1982, to: 1982, id: 1210 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano dura ace ex ug gold 13 14 15 16 17 18 20 teeth': [{ bike: 'Aero Miyata', from: 1982, to: 1982, id: 12880 }], // The 1982 Miyata catalogue lists all seven sprockets and the AX Freehub pairing.
+    'shimano dura ace ex ug gold 13 14 15 16 17 18 20 teeth': [{ bike: 'Aero Miyata', from: 1982, to: 1982, id: null }], // The 1982 Miyata catalogue lists all seven sprockets and the AX Freehub pairing.
     'shimano 600 ex freehub silver 13 14 16 18 20 22 teeth': [{ bike: 'Pro Miyata', from: 1981, to: 1981, id: 1200 }], // 1981 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano dura ace ex freehub gold 13 14 16 18 20 22 teeth': [{ bike: 'Team Miyata', from: 1981, to: 1981, id: 1210 }], // 1981 Miyata: printed component; see known-catalogs/miyata.md.
     'sun tour pro compe 14 28 teeth gold': [{ bike: '1000', from: 1979, to: 1980, id: 2242 }], // Miyata 1000: five-speed rear cluster in both model pages.
@@ -5806,20 +5808,20 @@ const COMPONENT_OVERRIDES = {
   },
   Tyres: {
     '700c x 22 hutchinson white wall': [
-      { bike: 'Laser', from: 1986, to: 1986, id: 10972 },
-      { bike: 'Team Equipe', from: 1986, to: 1986, id: 10972 },
-      { bike: 'Challenger 12', from: 1986, to: 1986, id: 10972 },
-      { bike: 'Strada 12', from: 1986, to: 1986, id: 10972 },
-      { bike: 'Triathlon Competitor 12', from: 1986, to: 1986, id: 10972 },
-      { bike: 'Triomphe 12', from: 1986, to: 1986, id: 10972 },
+      { bike: 'Laser', from: 1986, to: 1986, id: null },
+      { bike: 'Team Equipe', from: 1986, to: 1986, id: null },
+      { bike: 'Challenger 12', from: 1986, to: 1986, id: null },
+      { bike: 'Strada 12', from: 1986, to: 1986, id: null },
+      { bike: 'Triathlon Competitor 12', from: 1986, to: 1986, id: null },
+      { bike: 'Triomphe 12', from: 1986, to: 1986, id: null },
       { id: undefined },
     ], // Provisional HP22 identification by size and contemporary catalogues.
     // Falcon parts catalogue pp. 2 and 8–9 identify the Model 76 Criterium cotton tubular.
     'clement tubular': [{ bike: 'San Remo Model 76', from: 1970, to: 1970, id: 8972 }, { id: undefined }],
     'vittoria sport': [{ bike: 'Catena Lusso', from: 1985, to: 1985, id: null }, { bike: 'Triathalon Victory', from: 1985, to: 1985, id: null }],
     'clement crit seta': [{ from: 1985, to: 1985, id: 6748 }],
-    'hutchinson hp 22 "u"': [{ from: 1988, to: 1988, id: 10972 }], // MBK 1988 (FR) catalogue, spec table photo 9; see known-catalogs/motobecane.md. HP22 profil U, 700C (portraits).
-    'hutchinson hp 22 "u" 700c': [{ from: 1988, to: 1988, id: 10972 }], // MBK 1988 (FR) catalogue, spec table photo 9; see known-catalogs/motobecane.md. as above.
+    'hutchinson hp 22 "u"': [{ from: 1988, to: 1988, id: null }], // MBK 1988 (FR) catalogue, spec table photo 9; see known-catalogs/motobecane.md. HP22 profil U, 700C (portraits).
+    'hutchinson hp 22 "u" 700c': [{ from: 1988, to: 1988, id: null }], // MBK 1988 (FR) catalogue, spec table photo 9; see known-catalogs/motobecane.md. as above.
     'michelin hi lite competition': [{ from: 1988, to: 1988, id: 6835 }, { bike: 'C662CA Super Record', from: 1986, to: 1987, id: 6835 }, { bike: 'JO392 Triathlon Olympique', from: 1986, to: 1987, id: 6835 }], // MBK 1986/87 spread2 names Competition; suppress the 1996 Hi Lite 10530 substring match.
     // German Motobecane 1986, printed panels pp.3-15; reviewed identities in brand notes.
     "michelin hi lite competition slicks 700 x 23 c": [{"bike":"C662E Super Record","from":1986,"to":1986,"id":6835}],
@@ -5855,16 +5857,16 @@ const COMPONENT_OVERRIDES = {
     // 2026-11-09 tyre pass: original Peugeot 1986/1989, Raleigh 1989 and Bianchi 1992 tables.
     // HP22 also existed in 27-inch: keep these 700C identifications scoped to the reviewed bikes.
     'hutchinson hp 22 700 x 22': [
-      { from: 1986, to: 1986, bike: 'P 10 LS', id: 10972 },
-      { from: 1986, to: 1986, bike: 'PH 10 LS', id: 10972 },
+      { from: 1986, to: 1986, bike: 'P 10 LS', id: null },
+      { from: 1986, to: 1986, bike: 'PH 10 LS', id: null },
     ],
-    'hutchinson hp 22': [{ from: 1986, to: 1986, bike: 'PH 13', id: 10972 }, { from: 1989, to: 1989, bike: 'EC185 Mirage 8', id: 10972 }],
-    'hp 22': [{ from: 1986, to: 1986, bike: "PH 20 M 'Jubilé'", id: 10972 }], // maker omitted, same HP22 code
-    'two tone reflective sidewalls hp 22 700 x 22c': [{ from: 1989, to: 1989, bike: 'Mont Blanc', id: 10972 }],
+    'hutchinson hp 22': [{ from: 1986, to: 1986, bike: 'PH 13', id: null }, { from: 1989, to: 1989, bike: 'EC185 Mirage 8', id: null }],
+    'hp 22': [{ from: 1986, to: 1986, bike: "PH 20 M 'Jubilé'", id: null }], // maker omitted, same HP22 code
+    'two tone reflective sidewalls hp 22 700 x 22c': [{ from: 1989, to: 1989, bike: 'Mont Blanc', id: null }],
     'panaracer timbuk ii 26 x 2': [
-      { from: 1989, to: 1989, bike: 'Avanti', id: 10973 },
-      { from: 1989, to: 1989, bike: 'Appalachian', id: 10973 },
-      { from: 1989, to: 1989, bike: 'Ozark', id: 10973 },
+      { from: 1989, to: 1989, bike: 'Avanti', id: null },
+      { from: 1989, to: 1989, bike: 'Appalachian', id: null },
+      { from: 1989, to: 1989, bike: 'Ozark', id: null },
     ],
     'vittoria formula 1 tubular': [
       { from: 1992, to: 1992, bike: 'Virata', id: 6875 },
@@ -5926,7 +5928,7 @@ const COMPONENT_OVERRIDES = {
     // 1987 Peugeot (FR) PX CA W 'Dolomites': maker not printed; Neo Pro is Wolber's model (the 1987 US PX / PX 10 print "Wolber Neo Pro"). Judgement call 2026-11-02.
     'tubulars 700 neo pro': [{ from: 1978, to: 1990, id: 6923 }], // Wolber Neo Pro
     'clement tubulars mod colnago': 6743, // Clement Colnago (1979 Colnago Mexico / Mexico Oro)
-    'coloured gommaitalia tubulars special for colnago': colnago1991Links([...C35_COLLECTIONS, C35_COMPETITION_GOLD, C35_COMPETITION_DURA_ACE], 12898),
+    'coloured gommaitalia tubulars special for colnago': colnago1991Links([...C35_COLLECTIONS, C35_COMPETITION_GOLD, C35_COMPETITION_DURA_ACE], null),
     'clement cotton tubulars': [{ from: 1975, to: 1983, id: 8972 }], // 1978 Bianchi: Criterium Cotone, as the 1981 Bianchi
     // 1982 Battaglin: Cronometro CS (1980-88; Pista CS starts 1983) and Corsa CX Servizio Corse (1980-83).
     'vittoria cs satinato': [{ from: 1980, to: 1988, id: 6885 }],
@@ -5981,8 +5983,7 @@ const COMPONENT_OVERRIDES = {
   },
   Rims: {
     'wolber alpina 700c sha urethane rim tape': [
-      { bike: '912', from: 1987, to: 1987, id: 12924 },
-      { from: 1987, to: 1987, id: null }, // The 1987 review covered only the 912.
+      { from: 1987, to: 1987, id: null }, // The 912's fitment-only component was retired.
       { id: undefined },
     ],
     '700c model 20a alloy': [{ bike: '912', from: 1980, to: 1980, id: 4922 }, { id: undefined }], // 1980 Miyata p. 3 names Araya and shows its decal.
@@ -6090,7 +6091,7 @@ const COMPONENT_OVERRIDES = {
       ...colnago1991Links([
         'Olympus 91', 'Master Ibex Zaffiro 91', 'Master Ibex Smeraldo 91', 'Master Ibex Topazio 91',
         'Fantastic 91 Oversize', 'Superlativ 91 Oversize',
-      ], 12903),
+      ], null),
       { id: undefined },
     ],
     // 2026-11-06: Ukai 1980 catalogue rows (source 354), year_to 1980 -> 1986 from the 1986 Raleigh / Miyata catalogues.
@@ -6475,7 +6476,7 @@ const FALCON_NAMED_FITMENTS = [
   ['1978 Falcon catalogue', 'Brakes', 'Centre pull with Q/R lever and rubber hoods', 'Weinmann Vainqueur 999 centre pull with Q/R lever and rubber hoods', 7929, ['Olympic Model 78', 'Olympic Model 79']],
   ['1978 Falcon catalogue', 'Seatpost', 'Campagnolo seat pillar', 'Campagnolo Record 1044 seat pillar', 5749, ['San Remo Equipe Model 76']],
   ['1986 Falcon catalogue', 'Freewheel', 'Atom 13/21 six speed silver', 'Atom 77 13/21 six speed silver', 2051, ['Strada 12', 'Triathlon Competitor 12', 'Triomphe 12']],
-  ['1986 Falcon catalogue', 'Tyres', '700C x 22 Hutchinson white wall', 'Hutchinson HP22 700C x 22 white wall', 10972, ['Laser', 'Team Equipe', 'Challenger 12', 'Strada 12', 'Triathlon Competitor 12', 'Triomphe 12']],
+  ['1986 Falcon catalogue', 'Tyres', '700C x 22 Hutchinson white wall', 'Hutchinson HP22 700C x 22 white wall', null, ['Laser', 'Team Equipe', 'Challenger 12', 'Strada 12', 'Triathlon Competitor 12', 'Triomphe 12']],
   ['Falcon Eddy Merckx brochure (c. 1973)', 'Brakes', 'Weinmann centre-pull.', 'Weinmann Vainqueur 999 centre-pull', 7929, ['Eddy Merckx Club Special Model 108', 'Eddy Merckx Club Special Ladies Model 109', 'Eddy Merckx Special Model 110', 'Eddy Merckx Special Ladies Model 111']],
 ];
 for (const [catalogue, label, printed, value, id, bikes] of FALCON_NAMED_FITMENTS) {
@@ -6486,7 +6487,7 @@ for (const [catalogue, label, printed, value, id, bikes] of FALCON_NAMED_FITMENT
 // editions, group tier, maker leaflets, misprints) or unlinked (id null) where
 // only a matcher assumption supported the link. See known-catalogs/peugeot.md.
 const PEUGEOT_NAMED_FITMENTS = [
-  ['1988 Peugeot catalogue', 'Pedals', 'Sakae SP 452, alu, serrated', 'Sakae SP 452, alu, serrated', 11342, ['VTT 4 L \'Alpine Express\'']],
+  ['1988 Peugeot catalogue', 'Pedals', 'Sakae SP 452, alu, serrated', 'Sakae SP 452, alu, serrated', null, ['VTT 4 L \'Alpine Express\'']],
   ['1974 Peugeot catalogue', 'Front Derailleur', 'Simplex Super LJ', 'Simplex Super LJ A500', 2587, ['PX 10 LE', 'PX 60']],
   ['1974 Peugeot catalogue', 'Handlebars', 'Philippe Dural', 'Philippe Dural', null, ['PX 60']],
   ['1974 Peugeot catalogue', 'Rear Derailleur', 'Simplex Super LJ', 'Simplex Super LJ 5000', 4650, ['PX 10 LE', 'PX 60']],
@@ -6621,12 +6622,12 @@ const RALEIGH_NAMED_FITMENTS = [
   ['1985 Raleigh catalogue', 'Brake Levers', 'Shimano Z-levers with gum hoods', 'Shimano BL-Z306 Z-levers with gum hoods', 410, ['Portage']],
   ['1985 Raleigh catalogue', 'Headset', 'Tange sealed headset', 'Tange Levin MTB-225 sealed headset', 3154, ['Portage']],
   ['1986 Raleigh catalogue', 'Brakes', 'Shimano 600', 'Shimano 600', null, ['Competition']],
-  // 1986 SR codes matched to the 1986 Falcon-sourced rows (Puch / Maruishi corroboration; known-catalogs/raleigh.md).
-  ['1986 Raleigh catalogue', 'Crankset', 'SR SAC 100 forged alloy 52/40 x 170mm', 'SR SAC 100 forged alloy 52/40 x 170mm', 12905, ['Supercourse']],
-  ['1986 Raleigh catalogue', 'Crankset', 'SR SAC 100 one piece alloy, alloy rings, 170mm, 52/40', 'SR SAC 100 one piece alloy, alloy rings, 170mm, 52/40', 12905, ['Technium 480 USA']],
-  ['1986 Raleigh catalogue', 'Crankset', 'SR SAC T310, 48/38/28, 170mm', 'SR SAC T310, 48/38/28, 170mm', 12906, ['Teton']],
-  ['1986 Raleigh catalogue', 'Crankset', 'SR FXC T310 forged alloy', 'SR FXC T310 forged alloy', 12907, ['Kodiak']],
-  ['1986 Raleigh catalogue', 'Pedals', 'SR SP 452 alloy bear trap', 'SR SP 452 alloy bear trap', 11342, ['Seneca']],
+  // 1986 SR codes attested in bike catalogues (known-catalogs/raleigh.md).
+  ['1986 Raleigh catalogue', 'Crankset', 'SR SAC 100 forged alloy 52/40 x 170mm', 'SR SAC 100 forged alloy 52/40 x 170mm', null, ['Supercourse']],
+  ['1986 Raleigh catalogue', 'Crankset', 'SR SAC 100 one piece alloy, alloy rings, 170mm, 52/40', 'SR SAC 100 one piece alloy, alloy rings, 170mm, 52/40', null, ['Technium 480 USA']],
+  ['1986 Raleigh catalogue', 'Crankset', 'SR SAC T310, 48/38/28, 170mm', 'SR SAC T310, 48/38/28, 170mm', null, ['Teton']],
+  ['1986 Raleigh catalogue', 'Crankset', 'SR FXC T310 forged alloy', 'SR FXC T310 forged alloy', null, ['Kodiak']],
+  ['1986 Raleigh catalogue', 'Pedals', 'SR SP 452 alloy bear trap', 'SR SP 452 alloy bear trap', null, ['Seneca']],
   ['1986 Raleigh catalogue', 'Crankset', 'Shimano 600 52/42 170mm', 'Shimano 600EX FC-6207 52/42 170mm', 1798, ['Competition']],
   ['1986 Raleigh catalogue', 'Front Derailleur', 'Shimano 600', 'Shimano 600EX FD-6207', 2481, ['Competition']],
   ['1986 Raleigh catalogue', 'Headset', 'Hatta steel CP sealed', 'Hatta steel CP sealed', null, ['Seneca', 'Teton']],
