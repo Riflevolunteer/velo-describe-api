@@ -688,7 +688,37 @@ saddle 12895's `year_to` to 1987 and description to
 - 2026-10-30: bare "Concor", "Concor Moda" and "Concor in MODA grid colours" saddles (1986-88, 23 specs) left unlinked by decision: by 1985 Concor is a family, not one model.
 
 
+## Confirmed Shimano AL-11 models and open fitments — 2026-12-01
+
+Live readback found 27 AL-11-labelled specs across four Colnagos. Nine are
+linked, including six derailleur links and three provisional crankset links.
+The [Shimano component review](../../../ingest-component-catalog/references/known-catalogs/shimano.md#al-11-component-catalogue-and-fitment-review--2026-12-01)
+confirms the existing FD-AL11, RD-AL11 and friction SL-MT50 records. The 1987
+Miyata Path Winder's explicitly named SL-MT50, spec **22375**, is also linked.
+Both Colnago Super builds lack a dedicated shifter spec.
+
+| Colnago | Linked AL-11 specs | Open AL-11 specs |
+| --- | --- | --- |
+| 1986 Raid **304** | **5562** FD-AL11, **5563** RD-AL11 | Crankset **5564**, post **5565**, pedals **5568** |
+| 1986 Super Mountain Bike **307** | **5615** FD-AL11, **5616** RD-AL11, **5617** FC-6206 | Post **5618**, brakes **5619**, levers **5620**, pedals **5621** |
+| 1987 Super Mountain Bike **775** | **13196** FD-AL11, **13197** RD-AL11, **13198** FC-B124 | Post **13199**, brakes **13200**, levers **13201**, pedals **13202** |
+| 1988 Master Mountainbike AL 11 SIS **742** | **12820** FC-B124 | Shifters **12817**, front derailleur **12818**, rear derailleur **12819**, post **12821**, brakes **12822**, levers **12823**, pedals **12824** |
+
+The 1986 Raid photo still leaves FC-6206 and FC-B124 plausible. Colnago's
+1988 SIS label supplies no model codes. The documented SL-MT50 is friction
+and the service handbook classifies RD-AL11 as non-indexing. An original
+build sheet or legible markings on the 1988 drivetrain would help distinguish
+the candidates in the [1988 review](#1988-master-mountainbike-al-11-sis-component-link-review--2026-11-29).
+The new source evidence supports keeping the 18 open specs as text. No
+component rows, bike links or generator rules changed.
+[1986 Raid photo](https://2velo.com/wp-content/uploads/2016/03/colnago-19860010.jpg) ·
+[1988 Master catalogue page](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf#page=27).
+
 ## AL11 reconciliation — 2026-11-12 (no database changes)
+
+The figures and component dates below reflect the November 12 readback. See
+the [December 1 review](#confirmed-shimano-al-11-models-and-open-fitments--2026-12-01)
+for current link coverage. SL-MT50 now has a 1987 end date in the database.
 
 - Live readback supersedes the original "no DB rows" / "unidentified group"
   notes above: 1986 Raid (304), 1986 Super Mountain Bike (307) and 1987

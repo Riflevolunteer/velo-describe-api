@@ -1,5 +1,43 @@
 # Shimano catalogs processed so far
 
+## AL-11 component catalogue and fitment review — 2026-12-01
+
+The June 1984 Shimano dealer catalogue (source 26) independently documents the
+following models. Live readback found an existing row citing that source for
+each model.
+
+| Component | Shimano documentation |
+| --- | --- |
+| **2458 FD-AL11** | Trap-Ease front derailleur, 28.6 mm clamp, 8–22T capacity, 140 g. [June 1984, p. 46](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1984_page_46_main_image.jpg) |
+| **4446 RD-AL11** | Servo-Panta long-cage rear derailleur, 34T maximum sprocket, 40T total capacity and 259 g without bracket. Sutherland's service handbook lists it under non-indexing rear derailleurs. [June 1984, p. 28](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1984_page_28_main_image.jpg) · [Sutherland's handbook](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=200) |
+| **7164 SL-MT50** | Friction thumb levers, SL-MT50-FF front and SL-MT50-RF rear, 22.2 mm clamp and 150 g per pair. 1987 Miyata Path Winder spec **22375** explicitly names SL-MT50 and already links to 7164. [June 1984, p. 59](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1984_page_59_main_image.jpg) |
+
+Shimano's April 1985 parts sheets **8504-E697A** and **8504-U697A** retain
+the **RD-AL11** code and show a stepped, two-slot outer cage plate. The pulley
+plate assembly **519 9802-2** and outer plate with stopper screw **519 9803-2**
+supersede the corresponding `-1` parts in the 1984 drawing **8403-562B**. The
+inner plate changes from **567 2201** to **563 6130**. These document a service
+revision within RD-AL11. The bike specifications give no cage revision, so
+the existing model-level row covers both drawings for linking.
+[1985 sheet E697A](https://www.disraeligears.co.uk/site/00_main_images/shimano_web_site_2020_-_exploded_views_from_1985_al_11_al11_main_image.jpg) ·
+[1985 sheet U697A](https://www.disraeligears.co.uk/site/00_main_images/shimano_web_site_2020_-_exploded_views_from_1985_al_11_al11_2nd_version_main_image.jpg).
+
+The 1984 system charts illustrate FC-6206, PD-MX15, BR-MC70 and BL-M700 in
+a Deore XT build. The January 1986 catalogue lists BR-AT50 and BL-AT50 under
+AT50. These factory listings establish the parts' own identities. Colnago's
+group wording supplies no cross-reference to them, and the pictured brakes,
+levers, pedals and posts lack markings that distinguish the candidates. The
+1988 model-year catalogue gives separate codes for indexed Shimano parts.
+No reviewed Shimano source identifies an indexed AL-11 model or a complete
+AL-11 parts list that resolves the open Colnago specs.
+[June 1984, p. 16](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1984_page_16_main_image.jpg) ·
+[June 1984, p. 17](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1984_page_17_main_image.jpg) ·
+[January 1986, scan 19](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1986_scan_19_main_image.jpg) ·
+[December 1987 Shimano catalogue](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_december_1987.html).
+
+All three documented AL-11 models are present. The live audit found no new
+component or fitment link to apply. See the [Colnago spec breakdown](../../../ingest-bike-specs/references/known-catalogs/colnago.md#confirmed-shimano-al-11-models-and-open-fitments--2026-12-01).
+
 ## Dura-Ace 10 hub and 600 UG freewheel descriptions — 2026-11-28
 
 - **7452 HA-310 / HB-7020, source 153.** The [late-1976 launch sheet](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEinJmXSg6ngDuugIN03nfiJ4HOAm9-vmAQ5VZ-wUCslVnsxRYOsgftB2oY3JytFBc89nRWhZDmGyWOc_TBWHxJi2kKPeZzQN8OrzyzsRJEGeerDyeLDOxq_oQM2SBWsbl8oQHWKwavrMkK8/s16000/SHIMNANO+GROUPSET+2.jpg) labels the rear's 303 g as including the lockring. The [May 1978 catalogue, p. 10](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1978_page_10_main_image.jpg) lists 225 g front and 295 g rear with lockring for HA-310. The [1981 catalogue, printed p. 18](https://www.goatsurfer.com/assets/Shimano_1981.pdf#page=19) gives the same weights, spacing and threads under HB-7020. The [VeloBase record](https://velobase.com/Pages/ViewComponent.aspx?ID=4C2227BA-F279-4AE9-B9FD-901E4D72ED74) lists 520 g in its weight field, but its detailed 32-hole specimen figures are 217.7 g front, 286.7 g rear and 11.3 g for the lockring, totalling 515.7 g. The 520 g figure matches the sum of Shimano's later catalogue weights. The previous description called this `520g measured`. The cited [archive page](https://labibleduvelocataloguesshimano.blogspot.com/p/shimano-1976.html) labels the launch image `SHIMNANO GROUPSET 2`; source 153 previously cited `SHIMNANO GROUPSET 3`, the later HB-7020 catalogue page.
