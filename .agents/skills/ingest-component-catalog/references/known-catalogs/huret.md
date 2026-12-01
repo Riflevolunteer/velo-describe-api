@@ -23,7 +23,15 @@ The 1969 Huret parts plate labels the **2101 Touring** and **2101-C Compétition
 
 Rotating 4297's VeloBase underside photograph to put the outer link upright makes its mounting pivot and cable-housing stop comparable to the two Disraeli Gears specimens. Along the length of the link, the pivot centre sits well above the stop, by roughly three quarters of the mounting screw head's diameter in the photograph. The Touring reference has a similar longitudinal offset. The Compétition reference has its pivot centre nearly level with the stop. The resulting identification is **Touring 2101 geometry** on the photographed 4297. The photo has no readable part stamp. The common short cage and the branding montage do not distinguish the links. [4297 underside](https://www.velobase.com/CompImages/RDerailleur/8FC478C1-F853-48A8-B0F3-1531FAFFDC1D.jpeg) · [Touring underside](https://www.disraeligears.co.uk/site/00_additional_images/huret_luxe_touring_2100_additional_image_02.jpg) · [Compétition underside](https://www.disraeligears.co.uk/site/00_additional_images/huret_luxe_competition_2100c_additional_image_02.jpg)
 
-Readback confirms 4297 is the generic Luxe row, with four 1970–71 Raleigh specifications (7803, 7822, 7841 and 9406) that name the family. The earlier bike specifications have no Touring code, and the 1973 service entry supplies no model-specific fitment cross-reference for them. Record the specimen geometry on 4297 without moving the generic links to Touring 4296 or Compétition 12463. No database changes.
+Readback confirmed 4297 is the generic Luxe row, with four 1970–71 Raleigh specifications (7803, 7822, 7841 and 9406) that name the family. The earlier bike specifications have no Touring code, and the 1973 service entry supplies no model-specific fitment cross-reference for them. This evidence supports a description of the specimen geometry on 4297 while the generic links remain at family level.
+
+### Huret Luxe 4297 description correction — applied and validated 2026-12-01
+
+Updated **4297** to record that the pictured specimen matches Touring part 2101's outer-link geometry. Live readback confirmed the Luxe 2100 family identity, the 1966–1974 dates and the 1967 Huret catalogue (source 543). Raleigh specs 7803, 7822, 7841 and 9406 retain their generic links to 4297. The distinct Touring 4296 and Compétition 12463 rows have zero bike links.
+
+The SQL updated one description and replay affected zero rows. The targeted fitment check found no unlinked specs naming Huret Luxe. The near-duplicate report returned only the previously recorded Svelto candidate (4294 and 7940). Quality report findings stayed identical and the generator comparison had no findings involving 4297.
+
+For restoration, verify the current description, then restore: `Huret Luxe 2100 family rear with short pulley cage. Compétition and Touring share cage plates 2131/2132 and use different outer links, 2101-C and 2101 respectively. Exact outer link on the photographed specimen is unconfirmed.`
 
 ## Driver source hunt — 2026-11-26, read-only
 

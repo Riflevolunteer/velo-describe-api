@@ -25,9 +25,7 @@ Use bike specifications and original fitment to identify what a bike used and to
 
 ## Data quality
 
-- Standardise hub records to one component per hub model and separate Front Hub and Rear Hub bike links. Audit paired records and links, use component sources to identify individual hub models, and group the documented front and rear components of each hubset. Preserve catalogue wording, backfill each position where fitment supports the link, and validate the migration and catalogue regeneration. [Existing hub overlap review](.agents/skills/ingest-component-catalog/references/known-catalogs/shimano.md#hb-6400-front-hub-coverage--applied-2026-11-28).
-- Review attaching the 1931-season illustrated catalogue to Cyclo Standard triangular-hanger record 4211 and recording the season as an attestation. [Hanger comparison](.agents/skills/ingest-component-catalog/references/known-catalogs/cyclo-gear-company.md#recovered-standard-fitting-and-service-drawings--2026-12-01).
-- Review recording the photographed 2101 Touring outer-link geometry on Huret Luxe 4297 while preserving its generic Raleigh fitment links. [Aligned specimen comparison](.agents/skills/ingest-component-catalog/references/known-catalogs/huret.md#luxe-4297-outer-link-comparison--2026-12-01).
+- Prepare and validate the Front Hub and Rear Hub migration and generator update for the Motobecane Course-Training pilot. Then audit paired component records against maker sources and group the individually documented hubs. [Pilot review](.agents/skills/ingest-bike-specs/references/known-catalogs/motobecane.md#front-and-rear-hub-pilot--2026-12-01) · [Shimano hub overlap review](.agents/skills/ingest-component-catalog/references/known-catalogs/shimano.md#hb-6400-front-hub-coverage--applied-2026-11-28).
 
 ## Waiting for distinguishing evidence
 

@@ -356,6 +356,16 @@ maintained original photographs and CSV retained.
 - Source URLs/pages and maintained CSV preserve transcription/evidence. Temporary PDF, page renders/crops, agent transcriptions, helpers, duplicate reports, SQL and validation outputs removed after readback and zero-change rerun. Existing Motobecane TODO still concerns1984-edition comparison and other missing editions; no completed3792load task remains.
 
 
+### Front and rear hub pilot — 2026-12-01
+
+The Course-Training specification table on pp. 10–11 gives the exact hub cell `Front Atom; rear Helicosport` for D21, DM21, CT2 and CTM2. Live rows 25060, 25077, 25144 and 25162 respectively carry the combined value under `Hubs` and link to rear hub **3387**. The dealer parts listing cited on 3387 (source 381) identifies the Sport 36H quick-release rear Helicomatic hub. See the [original Course-Training evidence](#france-course-training-c-198485--loaded-and-validated-2026-11-18) and the [positional link decision](../link-decisions.md#motobecane-france-course-training-c198485-reviewed-2026-11-18).
+
+The pilot proposes retaining those four spec IDs for the `Rear Hub` value `rear Helicosport` and its existing link. Add a `Front Hub` value `Front Atom` for each model. Both positions retain raw label `Hubs` and catalogue source 461. The maintained CSV retains the complete original cell. This tests positional bike links on an existing individual hub.
+
+The generator preview is at `/tmp/velo-data-quality.m0QSkh/hub-pilot-preview.patch` for migration review. The live schema has neither positional label. The migration needs to add both, retire the four combined values in place, and verify row IDs, label display order, sources, links and no changes on rerun. Coordinate this with the generator update. Normal regeneration inserts missing rows and fills NULL links, so running regenerated SQL alone would leave the combined rows alongside the positional rows.
+
+In the preview, all generated bikes and specs outside the four hub entries stayed identical. Simulating the migrated rows on a read-only snapshot of 118 loaded catalogues added four matching specs and left the link comparison findings identical.
+
 ## 1985 six-page general catalogue — loaded and validated 2026-11-18
 
 - Source **460**, `1985 Motobecane catalogue`, **country NULL**. [Six-page scan](https://www.bikecatalogs.com/download/3793), original host identified in PDF metadata at `http://equusbicycle.com/bike/motobecane/catalog85/index.html`. Printed1985 explicit in model prose pp.2,3,5; specification table p.6, portraits pp.2–5. Archive metadata calls it US, but the printed pages contain no specific market statement, distributor address, country or dealer stamp. English/inches/lbs/psi/Schrader and the product-of-MBK-industrie footer do not establish market, so do not infer US from earlier editions or metadata. This is distinct from archive3792, a12-page French Course-Training brochure indexed1984or1985; no values/provenance imported from that undated source.
