@@ -64,7 +64,7 @@ the generator/live comparison is unchanged from its baseline.
     (2316). Catalogue 17 assigns the 2050 front to the 2240 Gran Sport group.
   - 1982 `Gipiemme triple` → Special 600100/3, Gipiemme's only triple of
     1982–83.
-  - Ofmega Competizione 9600 quill (dealer association, provisional) and
+  - Ofmega Competizione 9600 quill ([1985 model code](../../../ingest-component-catalog/references/known-catalogs/ofmega.md#competizione-9600-model-code-verified--2026-12-01)) and
     Ofmega Vantage (Quattro), matching the bike's Vantage Quattro crank.
   - Clément Criterium Cotone, as the 1981 Bianchi.
   - Universal Mod. 77 levers, as the same bike's Mod. 77 brakes.
@@ -722,7 +722,7 @@ The guarded update affected one row and replay affected zero. Live readback conf
   Sakae RY / AH stems, Sakae bare 390 bar, Dia-Compe 500G / DC400N / GC200
   / NGC200 / DC195 (no 1985 rows by those codes), Campagnolo Victory hubs
   (flange unknown), Suzue LPF / 28H, Ofmega Junior cranks and Competizione
-  pedals (later provisionally linked to 8783), Sakae CT/SPG triple, MKS Promenade, Vittoria (bare and Seta),
+  pedals (later linked to 8783, verified against the [1985 model code](../../../ingest-component-catalog/references/known-catalogs/ofmega.md#competizione-9600-model-code-verified--2026-12-01)), Sakae CT/SPG triple, MKS Promenade, Vittoria (bare and Seta),
   Panaracer, Sedis / HKK, Selle Italia Aero II / ANA (Aero II later added as 12753), Martano Pro / G-P80,
   Ambrosio, Bianchi original rims, frame prose.
 - Regression: all 22 loaded catalogues unchanged (1,449 links).

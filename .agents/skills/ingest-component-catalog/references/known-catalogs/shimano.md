@@ -2469,6 +2469,12 @@ Shimano's [600 Ultegra brochure, scan 4](https://www.disraeligears.co.uk/site/00
 
 To reverse, verify the applied fields before restoring the 1993 start and prior description `Front hub, 100mm over locknut, 108mm axle, 36 / 32 / 28H, 38mm spoke hole circle, forged aluminium, anodized, 212g with QR.` The [batch validation](clb.md#mont-blanc-gl-family-link--applied-2026-11-28) covers the database replay and bike-link comparison.
 
+#### HB-6400 front-hub service parts — 2026-12-01
+
+The 1988 Brügelmann catalogue, section `B 88 5 Nabe…`, PDF pp. 1 and 4 (printed pp. 129 and 131), lists the six-speed 600 Ultegra pair as `88459-29KNUL` and stocks an Ultegra front dust ring (`80427-31DSV`) and front cone with seal ring (`80426-31KSV`). The shop lists different order numbers for 600 New and for the Ultegra rear. The scan establishes the early front seal arrangement and gives period order numbers to cross-reference. Brügelmann's numbers are retailer codes. [Brügelmann catalogue scans](https://www.dropbox.com/sh/x646ycsiuna0k8l/AADpyJvsSwygU-eMF94Zv29Na?dl=1)
+
+Wheels Manufacturing lists a 9 × 1 mm replacement axle (AXLE-17), CN-R096 cone and 3/16-inch balls for HB-6400. It specifies a 15 mm diameter and 12.7 mm length for its cone, supplied without the seal. The same replacement fits several other hubs, so the chart supplies comparison dimensions but cannot date or identify the Shimano originals. A Shimano code cross-reference or dated disassembled specimens are still needed to compare cones, spacing washers and seals across the run. Readback confirmed 3534 at 1988–1991 with seven links, including Peugeot spec 15055, and 9712 at 1988–1997 with zero links. No database changes. [Replacement parts chart](https://wheelsmfg.com/pages/hub-parts) · [Cone dimensions](https://wheelsmfg.com/products/cn-r096)
+
 ## Shimano 1988 Bicycle System Components Dealer Catalog — January 1988 (Downloads/Shimano 88.pdf, 146 pages, scan, no text layer)
 
 - Colophon "(c) Jan. 1988 by Shimano Industrial Co., Ltd." printed West

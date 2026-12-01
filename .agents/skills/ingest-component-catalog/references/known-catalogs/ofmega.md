@@ -6,9 +6,15 @@ The [1987 Bianchi USA catalogue](https://ebykr.com/library/bianchi-1987-catalog-
 
 ## Bianchi Competizione pedals — 2026-11-27
 
-The [1985 Bianchi Japan range sheet](https://ebykr.com/library/bianchi-1985-japan-range-sheet/) names `Ofmega Competizione` pedals on Speciale-II and Rekord 26; live specs 5749 / 5800 are NULL. The held Ofmega catalogue lists numbered quill pedals without connecting them to the Competizione group. A [vintage dealer listing](https://www.velosaloon.com/collections/ofmega?page=3) calls one pedal `Competizione #9600`, a new but secondary crosswalk lead. Its individual product URL returned HTTP 429 during this review, so the listing's photographs or packaging could not be checked; it is not maker or dated original-fitment evidence. Existing 8783 `Ofmega 9600, quill` is dated 1979–88; 8784 is 9650, and 3884 is Super Competizione, a separately named group. The Bianchi sheet gives no model code, so 8783 is a plausible but provisional inference rather than a confirmed 1985 fitment.
+The [1985 Bianchi Japan range sheet](https://ebykr.com/library/bianchi-1985-japan-range-sheet/), p. 2, names `Ofmega Competizione` pedals on Speciale-II and Rekord 26. The 1979 trade list identified the quill pedals by code and finish. A vintage dealer's `Competizione #9600` identification initially supported a provisional match to existing 8783.
 
-**Applied provisionally on user approval:** 5749 / 5800 NULL → 8783, without retitling 8783; scoped generator mappings and a regression test retain this selection. The 1985 Bianchi comparison before applying showed exactly the two intended gains. After applying, readback confirmed both links with original text and source 144; SQL replay changed zero rows; the 118-catalogue comparison retained only the 15 pre-existing unrelated Huret losses, with no gains or changed mappings; link-decision tests passed. A coded maker parts list or marked original 1985 Bianchi fitment is needed to confirm the inference. To reverse, set both specs to NULL guarded by 8783 and remove their scoped overrides.
+**Applied provisionally on user approval, 2026-11-27.** Specs 5749 / 5800 moved from NULL to 8783. The 1985 Bianchi comparison showed exactly the two expected gains. SQL replay changed zero rows. The 118-catalogue comparison retained only the 15 pre-existing unrelated Huret losses. The scoped mappings and link-decision regression test preserve these two links.
+
+### Competizione 9600 model code verified — 2026-12-01
+
+The November 1985 Italian buyer's guide explicitly lists Ofmega **Competizione Mod. 9600** in light alloy at 334 g and **Gran Premio Mod. 9650** with a light-alloy body and steel cage at 398 g. This supplies the period code for the pedal name on both Japanese-market Bianchi models. The February 1988 edition lists Competizione at 335 g with a light-alloy body and cage and Gran Premio at 405 g with a steel cage. It lists Super Competizione separately at 360 g (3884). Readback confirms that Bianchi specs 5749 / 5800 both store `Ofmega Competizione 9600 quill` and link to 8783 with source 144. This verifies the catalogue fitment at model level. [November 1985 guide, scan 25](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1985_november_-_i_componenti_da_corsa_scan_25_main_image.jpg) · [February 1988 guide, scan 31](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1988_february_-_i_componenti_da_corsa_scan_31_main_image.jpg) · [February 1988 guide, scan 32](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1988_february_-_i_componenti_da_corsa_scan_32_main_image.jpg)
+
+The guides give dated specifications alongside the existing 320 g in both quill records. The 1979 trade list describes 9600 as black anodized and 9650 as silver anodized. The later steel-cage 9650 description warrants checking against a coded early specimen before treating those specifications as one construction. The modern dealer photos show a black cut-out cage and silver caps, with no readable model code. The pictured Ofmega box is labelled for chainwheels. No database changes. [1979 trade list, printed p. 25](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf#page=12) · [Specimen photographs](https://cicli-berlinetta.com/product/ofmega-competizione-road-bicycle-pedals/)
 
 ## Master headset 3063 — date correction applied 2026-11-20
 
@@ -252,9 +258,7 @@ the [applied reconciliation below](#premier-test-and-specimen-reconciliation--20
   Maillard freewheel tools that share the trade price sheet.
 - Unresolved: which Super Competizione crank version (1st or 2nd) the 1979
   set belongs to (assumed 1st, 1701, because the 2nd version is dated
-  1980-90); Ofmega Competizione bike specs ("Ofmega Competizione" pedals, 2
-  bikes) have no pedal row to link to, since the catalogue's quill pedals
-  carry model numbers only.
+  1980-90). The later [1985 pedal code cross-reference](#competizione-9600-model-code-verified--2026-12-01) verifies the two Bianchi pedal links.
 
 ## Ofmega "Gruppo Squadra 002000" brochure — printed 1988 (8 scans, disraeligears.co.uk), data_source id 384
 
