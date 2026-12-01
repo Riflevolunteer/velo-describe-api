@@ -58,6 +58,20 @@ To reverse, verify the record and UUID and check for bike links before deleting 
 
 > https://web.archive.org/web/2011/http://www.velo-pages.com/main.php?g2_itemId=6809 (velo-pages album, 30 pages; only pp. 1, 7-17, 30 archived; page N = g2_itemId 6709+3N, image = item+2)
 
+### Criterium specimen and ACRT clamp comparison — 2026-12-02
+
+The Criterium entry for 6425 records a polished silver quill stem with a 26.0 mm bar clamp, 22.2 mm quill and conical expander. The side and size views show a split clamp and an `80` marking. The underside photograph shows a recessed clamp screw and a separate threaded fitting. The weight list records 257 g at 80 mm, 245 g at 85 mm, 253 g at 90 mm and 279 g at 110 mm, averaging 258.5 g. [VeloBase specimen entry and weight list](https://velobase.com/Pages/ViewComponent.aspx?ID=9B52522F-60AD-4EB3-B29B-039CF7533541) · [Side view](https://www.velobase.com/CompImages/Stems/1CE8806A-DD1A-4F77-9EA2-F1FEEA0CB8AD.jpeg) · [Underside view](https://www.velobase.com/CompImages/Stems/87194ACA-2D0F-4C46-8317-29C3449DE522.jpeg).
+
+A photographed black stem that its owner calls an Attacco Criterium has a protruding socket-head clamp bolt, a conical expander and a 3ttt logo. It was selected as a restoration replacement. The stamp reads `st 88 100`. The black finish is consistent with the circa-1986 ACRT sheet text, which specifies a painted finish and a BR 8 × 22 mm bolt. The photos establish two visible clamp arrangements under the Criterium name. The partial catalogue archive still lacks the ACRT and CBIKE illustrations. An original ACRT drawing or coded stem is needed to assign the catalogue code. [Restoration account](https://cycling-obsession.com/colnago-nuovo-mexico-bicycle-restoration-part-5/) · [Black stem side view](https://cycling-obsession.com/wp-content/uploads/2020/06/stem.jpg) · [Stamp](https://cycling-obsession.com/wp-content/uploads/2020/06/stem4-small.jpg) · [Maker catalogue text, pp. 4–5](https://www.scribd.com/document/1065289415/3ttt-Catalog-1986).
+
+**Applied and verified on user approval, 2026-12-02.** Updated the description on 6425. Live readback confirmed the full 239 characters, title `3ttt Criterium`, 1980 database date, specimen source 1 and zero loaded bike links. The photos supply no dated evidence. SQL replay affected zero rows.
+
+> Polished silver quill stem, 26.0 mm bar clamp and 22.2 mm quill with conical expander. One photographed example has a recessed clamp screw and a separate threaded fitting. Measured examples weigh 245–279 g (258.5 g average). Made in Italy.
+
+To reverse, guard on that description and restore `3ttt Criterium, Italy, 258.5 grams (avg)` with its original nonbreaking space.
+
+The 3ttt stem near-duplicate report found zero pairs. The whole-database quality report found zero errors after both updates.
+
 ## 3ttt Product Sheets catalogue (1986) — velo-pages.com album via Wayback, data_source id 134
 
 - Source: velo-pages.com Gallery2 album `g2_itemId=6809` ("3ttt catalog -

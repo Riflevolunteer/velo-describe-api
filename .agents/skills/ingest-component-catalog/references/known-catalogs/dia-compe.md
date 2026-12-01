@@ -38,6 +38,18 @@ The original Dia-Compe pages place the 38–48 mm DC400N under the common N-brak
 
 Restoration: both records previously had `year_to = 1986` and `source_ref = 209`. Restore those values with guards on the new endpoints and sources 586/513, and return both override endpoints to 1986.
 
+### QS400N on the 1985 League Fuji — 2026-12-02
+
+The original Fuji US Edition No. 15, printed p. 11, specifies `DIA COMPE QS 400N` with 144G levers and hoods on the League Fuji. The cover gives the edition number, and the back cover mentions Mark Gorski’s 1984 Olympic gold. Classic Fuji and Ebykr attribute the edition to the 1985 range. The 1984 Club Fuji uses the same lever model with calipers explicitly marked `GX 400N` in its specification. The League Fuji scan supplies a 1985 model-year attestation for QS400N. [1985 League Fuji scan](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1985-fuji-catalog-p11.webp) · [Edition No. 15 archive](https://classicfuji.posthaven.com/1985-fuji-catalog-no-15-edition) · [1984 Club Fuji scan](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1984-fuji-catalog-p10.webp).
+
+The [1986 maker parts page](https://cyclespeugeot.web.fc2.com/catalog/yoshigai86/1986dc_28.jpg) gives 52 mm for front pivot set 40N and 32 mm for rear set 42N. Both are labelled for the N-series generally. The separate question of DC400N 10977 and DC-N family 681 still requires a model-specific parts crosswalk or coded specimens.
+
+**Applied and verified on user approval, 2026-12-02.** Moved the start of 10978 from 1986 to 1985, registered Fuji Edition No. 15 as source 612 and updated the exact `dia compe qs 400n` override to 1985–88. The 1988 endpoint is attested by Mongoose source 513 and Fuji Edition No. 18. Dia-Compe source 209 supplies the reach and weight. Live readback confirmed 1985–88, source 612 and the existing 1986 Raleigh Grand Prix link, spec 8243. SQL replay affected zero rows.
+
+To reverse, guard on 1985–88 and source 612, restore `year_from = 1986` and `source_ref = 513`, return the override to 1986 and check for other references before removing source 612.
+
+The live comparison across 118 catalogues and 24,866 specs reproduced the baseline with only the 15 existing Huret discrepancies. The Dia-Compe brake near-duplicate report found zero pairs, the quality report found zero errors, and all 14 repository tests passed.
+
 ## Q-N family 693 later fitments — 2026-11-28
 
 Fuji Edition No. 17 (1987) specifies Q400N on Tivoli (p. 11) and Q500N on Sagres, Palisade and 450 SE (pp. 16–18). Edition No. 18 (1988) again lists Q400N on Tivoli and Q500N on 450SE (p. 33). The same table prints QS400N for 450RE. The 1988 family endpoint rests on the Q400N and Q500N fitments. The dated evidence here for Q630N, Q730N and Q810N comes from the 1986 maker catalogue. [Fuji 1987 catalogue](https://ebykr.com/library/fuji-1987-catalog/), [Fuji 1988 specification scan](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1988-fuji-catalog-p33.webp), [Dia-Compe Products 1986 p. 4](https://cyclespeugeot.web.fc2.com/catalog/yoshigai86/1986dc_07.jpg).
