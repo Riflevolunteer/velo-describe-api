@@ -1254,6 +1254,7 @@ const COMPONENT_OVERRIDES = {
     'shimano new 600 ex': [
       ...mbk1988Links(['C656 Super Record II'], 4471), // MBK portrait explicitly describes indexed shifting
       { bike: '912', from: 1984, to: 1985, id: 4470 }, // Miyata friction derailleur
+      { bike: '912', from: 1986, to: 1986, id: 4471 }, // The original 912 photo shows Shimano 600 SIS.
     ],
     'sun tour 7': [{ bike: '110', from: 1982, to: 1982, id: 4756 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
     'sun tour bl gt': [{ bike: '710', from: 1982, to: 1982, id: 4731 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
@@ -4161,6 +4162,7 @@ const COMPONENT_OVERRIDES = {
     'a 105 top mount shifter': [{ bike: '310', from: 1983, to: 1983, id: 6132 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano at 50 shifter': [{ bike: 'Terra Runner OR', from: 1985, to: 1985, id: 7192 }, { bike: 'Street Runner', from: 1985, to: 1985, id: 7192 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new 600ex top mount shifter': [{ bike: '912', from: 1985, to: 1985, id: 6148 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
+    'shimano gmg side mount shifter': [{ bike: '912', from: 1986, to: 1986, id: 6149 }, { id: undefined }], // Original 912 photo shows the SIS selector.
     'shimano new dura ace shifter': [{ bike: 'Team Miyata', from: 1985, to: 1985, id: 6164 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour ub 10 shifter': [{ bike: '100', from: 1984, to: 1984, id: 6288 }, { bike: '90', from: 1984, to: 1984, id: 6288 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano slz 401 top mount shifter': [{ bike: '110', from: 1984, to: 1984, id: 6194 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
@@ -5983,7 +5985,8 @@ const COMPONENT_OVERRIDES = {
   },
   Rims: {
     'wolber alpina 700c sha urethane rim tape': [
-      { from: 1987, to: 1987, id: null }, // The 912's fitment-only component was retired.
+      { bike: '912', from: 1987, to: 1987, id: 12926 }, // Original decal matches the independently advertised rim.
+      { from: 1987, to: 1987, id: null }, // Other models lack a reviewed decal match.
       { id: undefined },
     ],
     '700c model 20a alloy': [{ bike: '912', from: 1980, to: 1980, id: 4922 }, { id: undefined }], // 1980 Miyata p. 3 names Araya and shows its decal.

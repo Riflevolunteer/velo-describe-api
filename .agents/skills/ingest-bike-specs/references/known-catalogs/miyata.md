@@ -77,6 +77,8 @@ both new records.
   912 repeats the rim model. The pre-change Wolber inventory had no exact row.
   Keep the catalogue designation and omit unstated rim measurements.
   [Miyata 1987 p. 26](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2087.pdf#page=26), [Miyata 1988 specifications](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2088.pdf)
+  The fitment-only row was subsequently retired and 22183 unlinked.
+  [Component removal](../../../ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#fitment-only-removal-applied-and-validated)
 
 ### Fitments to hold
 
@@ -99,8 +101,9 @@ both new records.
 - The 1986 p. 22 table calls the shifter `GMG side mount` on the 912
   and also uses `GMG` for the 310's shifter and rims. The model photo
   and the group-only brake and derailleur text do not distinguish the
-  overlapping 6207/6208 parts. Keep 18803/18804/18812 open pending stamped
-  original parts or a coded build sheet. The 1987 912 chart specifies SIS.
+  overlapping 6207/6208 parts. The 1987 912 chart specifies SIS.
+  See the [original-part photo follow-up](#912-original-part-photo-follow-up--2026-12-01)
+  for the 1986 derailleur, shifter and caliper decisions.
   [Miyata pp. 7 and 22](https://sscycleworks.com/galleries/bike-museum/1986-miyata-catalog-compressed.pdf), [Shimano December 1986 catalogue](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_december_1986.html)
 - Custom-P5 specs 20500/20689/20920 lack the details to distinguish
   the two 1980–82 database rows. The published 1982 length and diameter
@@ -111,6 +114,46 @@ both new records.
   the Pro Miyata's Levin Alloy. The 1985 Kusuki Sigma and 1986 Miyata
   Signature handlebar still lack a reliable crosswalk. Leave generic
   fitments and unprinted separate lever specs as recorded.
+
+### 912 original part photo follow-up — 2026-12-01
+
+Applied and validated three links from previously unlinked specs. The
+catalogue text, labels, spec IDs and bike source references were preserved.
+The generator scopes each link to the reviewed 912 model and year.
+
+| Spec | Applied link | Distinguishing evidence |
+| --- | --- | --- |
+| 1986 rear derailleur 18803 | Shimano RD-6208, 600EX (SIS), 4471 | The seller described the original equipment with exceptions for tyres, bar tape and hoods. The drive-side photo shows `SHIMANO 600 SIS` on the short-cage derailleur. Shimano identifies RD-6208 as the 600EX SIS rear. [Owner listing](https://www.bikeforums.net/classic-vintage-sales/1207478-immaculate-miyata-912-sale-trade.html) · [Drive-side photo](https://cimg5.ibsrv.net/gimg/bikeforums.net-vbulletin/2000x1325/imgp2212_a754dd852a6ad83bf2bb47ee88b1d2a8c09dd99c.jpg) · [Shimano P-1A](https://si.shimano.com/en/pdfs/si/P-1A/SI-P-1A-000-00-ENG.pdf) |
+| 1986 shifters 18804 | Shimano SL-6208, 600EX SIS, 6149 | The right lever has the ribbed blade and black selector collar with a pointer and D-ring that match SL-6208. The lever with the collar is paired with the visible SIS rear derailleur. The photo leaves the braze-on suffix unspecified. [Owner close-up](https://cimg0.ibsrv.net/gimg/bikeforums.net-vbulletin/2000x1325/imgp2219_f8809a9214edbe22acc298db552dee8a50f94b8c.jpg) · [Shimano P-2A](https://si.shimano.com/en/pdfs/si/P-2A/SI-P-2A-000-00-ENG_FRA_GER.pdf) · [SL-6208 comparison photos](https://www.velosaloon.com/products/shimano-new-600-ex-6207-6208-group-set-from-1986-1987) · [SL-6207 comparison photos](https://www.velosaloon.com/products/shimano-600-new-ex-sl-6207-braze-on-gear-lever-shifter-set-from-1984) |
+| 1987 rims 22183 | Wolber Super Champion Alpine, 700C, 12926 | The owner photographed the original rim before the rebuild. Its dark rim and `Wolber Super Champion Alpine` decal match the advertised bare 622 mm clincher rim, independently of the Miyata chart's `Alpina` spelling. [Rebuild account](https://washingtongravelriding.home.blog/2020/12/13/1987-miyata-912-rebuild/) · [Original rim photo](https://washingtongravelriding.home.blog/wp-content/uploads/2020/12/20200913_134654.jpg) · [Standalone rim advertisement](https://www.sl-sport-equipments.com/gb/pr/5915-wolber-super-champion-alpine-700-rim-19-mm-36-holes-aluminium.html) |
+
+The rim uses advertisement source 607. The 1987 912 establishes the
+attested year of this decal configuration. The bare-rim listing
+documents a 36-hole specimen. The Miyata photo leaves the original drilling
+unspecified. The T430 advertisement shows a long yellow decal explicitly
+marked `T 430 ALPINE` and `Chrome Magnesium`. The database records the plain
+Super Champion Alpine configuration separately from legacy T430 wheelset
+6988. The evidence distinguishes the markings and leaves any relationship
+between the rim extrusions open. Other similar Alpina/Alpine specs lack a
+reviewed photo match in this pass. [T430 advertisement and photos](https://www.velosaloon.com/products/new-wolber-t430-alpine-clincher-single-rim-700c-622mm-with-32-holes-from-the-1980s-nos)
+
+Live readback confirmed all three links and the rim's category and provenance.
+The guarded SQL rerun affected zero rows. The generator comparison across 118
+catalogues and 24,866 specs reproduced the same 15 pre-existing differences.
+The integrity report returned zero errors and the same review findings. The
+Wolber duplicate reports returned no candidates involving 12926.
+
+The 1986 caliper photograph shows the Shimano 600 logo, external quick
+release and dark pivot washer. BR-6208 looks consistent with that front
+view, but the caliper stamp is hidden and its mount and pivot can be shared
+with BR-6207. Keep 18812 unlinked pending a stamped original or a coded
+build sheet. The newly identified SIS controls also put the 1986 MF-6207
+link on 18806 in question. Shimano lists MF-6208 and FH-6208 in the SIS
+instructions. Another 1986 owner reports removing a threaded freewheel
+without identifying its model. The original 1987 side-view photograph also
+leaves the rear interface obscured. Keep the 1986 and 1987 rear assemblies
+open pending identifiable hub and sprocket-mount views.
+[1986 caliper view](https://cimg0.ibsrv.net/gimg/bikeforums.net-vbulletin/2000x1325/imgp2219_f8809a9214edbe22acc298db552dee8a50f94b8c.jpg) · [BR-6208 instructions](https://si.shimano.com/en/pdfs/si/N-91/SI-N-91-000-00-ENG.pdf) · [Shared front pivot assembly](https://www.greenwich-market-trader.co.uk/en/item.php?ITM=15861) · [1986 rear-wheel discussion](https://www.bikeforums.net/classic-vintage-bicycles-whats-worth-appraisals/1195114-pristine-1986-miyata-912-a.html) · [1987 side view before rebuild](https://washingtongravelriding.home.blog/wp-content/uploads/2020/12/00s0s_57a52kbmzfo_0ci0t2_1200x900.jpg)
 
 ### 912 application — 2026-11-30
 

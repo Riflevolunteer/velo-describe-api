@@ -83,3 +83,22 @@ unchanged.
   (1960-84, already carries the four sizes and weights). 5221 had no bike
   links or overrides; 5178's one link and override stand. Invulnerable 84 (6918) shows as plain "Invulnerable" here
   (280 g, 21.5 mm).
+
+## Super Champion Alpine 700C rim advertisement — 2026-12-01
+
+Added rim **12926**, Wolber Super Champion Alpine, 700C, for the
+configuration with the plain Alpine decal. The standalone bare-rim
+advertisement identifies a 700C (622 mm) clincher and shows the dark
+eyeleted rim. The record uses advertisement source **607** and component
+load key `94e9aaa4-2a3d-47c3-9cdc-629083f684e0`. The original 1987 Miyata
+912 photo matches the decal, supports the 1987 attestation and identifies
+the rim for spec **22183**. The advertisement specifies 36 holes.
+The Miyata photo leaves the drilling unspecified.
+[Bare-rim advertisement](https://www.sl-sport-equipments.com/gb/pr/5915-wolber-super-champion-alpine-700-rim-19-mm-36-holes-aluminium.html)
+· [Miyata evidence and validation](../../../ingest-bike-specs/references/known-catalogs/miyata.md#912-original-part-photo-follow-up--2026-12-01).
+
+Legacy wheelset **6988** uses the T430 Alpine name. The standalone
+T430 rim listing shows explicit T430 and Chrome Magnesium markings.
+The decal configurations differ. The relationship between the two
+extrusions remains open. The Wolber duplicate reports returned no
+candidates involving 12926. [T430 advertisement](https://www.velosaloon.com/products/new-wolber-t430-alpine-clincher-single-rim-700c-622mm-with-32-holes-from-the-1980s-nos)

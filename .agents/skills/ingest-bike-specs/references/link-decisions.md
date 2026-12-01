@@ -200,11 +200,15 @@ and MKS QR-K1 pedals 20387 as unlinked catalogue text.
 
 ## Miyata 912 cross-edition review — 2026-11-30
 
-Retain the holds on the 1986 GMG shifter, rear derailleur and caliper
-generation (18804/18803/18812), and the early CT-P5 variants
-(20500/20689/20920). Require rear hub or sprocket-mount evidence before
-changing the 1982/83 cluster labels or choosing the 1987 assembly.
-[Catalogue and maker evidence](known-catalogs/miyata.md#fitments-to-hold).
+The original-part photos support the applied RD-6208 and SL-6208 links for
+1986 specs 18803/18804. Keep 18812 open pending the original caliper stamp or coded
+build sheet. Require rear hub or sprocket-mount evidence before changing
+the 1982/83 cluster labels or choosing the 1986/87 rear assemblies. The
+early CT-P5 variants (20500/20689/20920) still need distinguishing evidence.
+The 1987 912 rim 22183 links to the independently advertised Wolber Super
+Champion Alpine 700C (12926) on a photographed decal match. The T430-marked rim has a
+different decal. [Catalogue and maker evidence](known-catalogs/miyata.md#fitments-to-hold)
+· [Original-part photos and validated links](known-catalogs/miyata.md#912-original-part-photo-follow-up--2026-12-01).
 
 ## 1986 Peugeot Orient Express Rocky II stem
 
@@ -389,7 +393,11 @@ see the Raleigh catalogue notes for the decision and source.
 - Leave unlinked (several rows fit): Miyata "ARAYA 16-B" (four 16B rows); 1989 Bianchi "Campagnolo Omega Super hard anodized" (4957 / 4961 / 4958 all cover 1989); 1989 Bianchi Campione d'Italia "Ambrosio Elite anodized" (Extra Elite / Super Elite / Aero Elite); "Araya RM alloy" (RM series); 1989 Peugeot "Mavic 190 NE" (DB has 190FB and 195NE); 1988 Peugeot "Mavic 400" x2 (model not identified); 1989 Bianchi "Crono 700 and Hypothesis 26" (two rims in one cell); Raleigh 1989 "Alesa alloy / hollow section" (12) and "Nisi Sprint / High Pressure" (maker, no model).
 - The 1991 Japanese Bianchi Trofeo's `Ambrosio Elite, anodised` spec 19499 links to Super Elite 4909 on user approval. The choice is inferred from related Bianchi catalogue builds. [Fitment evidence and validation](known-catalogs/bianchi.md#trofeo-freewheel-and-rims-fitment-review--2026-11-28).
 - Leave the 1986 Colnago Raid's `Ambrosio Elite Aero, black anodized` spec 5573 and the Gentleman Sport and Lady Sport's `Ambrosio Elite Aero, white` specs 5590 and 5608 unlinked. Colnago specifies tubulars for all three, and component 4890 is a grey clincher. [Raid fitment review](known-catalogs/colnago.md#1986-raid-component-link-review--2026-11-29) · [Gentleman Sport and Lady Sport fitment review](known-catalogs/colnago.md#1986-gentleman-sport-and-lady-sport-rim-review--2026-11-29).
-- Also several rows fit: 1991-92 Bianchi Proto / X-4 "Campagnolo Sigma" (4; tubulars 4970 Sigma Strada, 7032 Sigma 20 Strada, 7031 Sigma Pave, 4969 Sigma Crono all cover 1991), 1994 Cinelli Supercorsa "Campagnolo Omega" (4955 / 4957 / 4961). Either/or and two-rim cells stay unlinked: "Campagnolo Victory or Ambrosio Metamorphosis" (Victory Strada vs Crono also open), "Mavic Monthlery / Sport or Pellet", "Martano Strada (tubular) / Araya 20A smoked", "FIR Tour or Ambrosio Giro d'Italia". Still no row: Araya RM-18T, Ukai LA-14 / EX-17 / 22A / 7Z, Weinmann 716E / 425 X / Aero, Sumo 7X / 14F, Rigida Jade / Saphir / CTX 10, Wolber Alpine, Velotech, FiR Mase Lega / MT 222. The Velociraptor MT 240 stays unlinked after the [fitment-only removal](#fitment-only-component-removals) retired 12893. [Cinelli fitment evidence](known-catalogs/cinelli.md#velociraptor-specification-and-link-review--2026-11-29).
+- Also several rows fit: 1991-92 Bianchi Proto / X-4 "Campagnolo Sigma" (4; tubulars 4970 Sigma Strada, 7032 Sigma 20 Strada, 7031 Sigma Pave, 4969 Sigma Crono all cover 1991), 1994 Cinelli Supercorsa "Campagnolo Omega" (4955 / 4957 / 4961). Either/or and two-rim cells stay unlinked: "Campagnolo Victory or Ambrosio Metamorphosis" (Victory Strada vs Crono also open), "Mavic Monthlery / Sport or Pellet", "Martano Strada (tubular) / Araya 20A smoked", "FIR Tour or Ambrosio Giro d'Italia". Still no row: Araya RM-18T, Ukai LA-14 / EX-17 / 22A / 7Z, Weinmann 716E / 425 X / Aero, Sumo 7X / 14F, Rigida Jade / Saphir / CTX 10, Velotech, FiR Mase Lega / MT 222. The Velociraptor MT 240 stays unlinked after the [fitment-only removal](#fitment-only-component-removals) retired 12893. [Cinelli fitment evidence](known-catalogs/cinelli.md#velociraptor-specification-and-link-review--2026-11-29).
+- The 1987 Peugeot Savoie spec 15095 and the other 1987 Miyata Alpina
+  entries 22097, 22205 and 22227 remain unlinked pending a match to the
+  plain Alpine decal or the T430 marking on an original rim.
+  [912 decal comparison](known-catalogs/miyata.md#912-original-part-photo-follow-up--2026-12-01).
 - The four 1991 Colnago Krono spoked Ambrosio Aero specs now link provisionally to Aerodynamic tubular **9481**. The catalogue's front and rear wheel sizes resolve the earlier hold among **4892 / 9481 / 9482**. [Colnago fitment evidence](known-catalogs/colnago.md#1991-catalogue-wide-component-link-review--2026-11-29).
 
 ## Hubs
