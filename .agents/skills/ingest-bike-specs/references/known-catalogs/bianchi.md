@@ -404,7 +404,35 @@ Bianchi specifies Century Delta brakes, Record Century derailleurs, a braze-on f
 
 Readback confirmed the four links, date bounds and sources. The transaction updated three component records and four specs, and replay changed zero rows. The comparison across 118 catalogues matched baseline, the integrity report found zero errors and no new review flags, no near-duplicate candidates involved the four records, and all 14 tests passed. To reverse, restore the four links to NULL if they still point to the stated IDs, remove the scoped overrides, and restore the three original date bounds and source 471 after checking for subsequent dependencies.
 
-Shifter spec 26549 names Record Syncro II, Century finish, alongside an eight-speed Record cassette. Fuji's 1991 Titanium Record table independently names eight-speed Record Syncro in Century finish, and Sutherland shows a grey metallic eight-speed Syncro insert. Existing component 5971 describes 6- and 7-speed assemblies. A dated Campagnolo parts listing or marked original lever and insert can establish whether the eight-speed assembly belongs under 5971. Spec 26549 remains unlinked pending that check. [Fuji 1991 catalogue, p. 39](https://ebykr.com/library/fuji-1991-catalog/), [Sutherland's Syncro insert chart](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf).
+#### US Proto eight-speed Syncro shifter — 2026-12-01
+
+The US catalogue, PDF p. 15, specifies `Campagnolo Record Syncro 2, Century finish`
+and an eight-speed Record cassette on the Proto. The January 1991 Campagnolo
+Record page lists eight-speed Syncro levers, with braze-on standard and
+clip-on optional, and pictures the dark levers with the Century group.
+Fuji's 1991 Titanium Record table also names eight-speed Record Syncro and
+specifies Century finish elsewhere in that build. It does not separately
+state the lever finish. The Campagnolo page gives neither the assembly nor
+insert code. [Bianchi US catalogue, PDF p. 15](https://cdn.shopify.com/s/files/1/0786/6705/5385/files/1991_Bianchi_catalog_-_USA.pdf#page=15) ·
+[Campagnolo Record page](https://ebykr.com/wp-content/uploads/2026/11/ebykr-campagnolo-catalog-1991-p06.webp) ·
+[Fuji specifications](https://ebykr.com/library/fuji-1991-catalog/).
+
+Use existing **12900**, Campagnolo Syncro 8-speed road down-tube shifters
+(1990–1991, maker source **113**), for the model-level fitment. The earlier
+**5971** candidate covers 6-/7-speed levers, and **5998** is the later
+index-only Record part beginning in 1992. The Japanese-market Proto has
+separate specifications. The gold Colnago levers lack a confirmed speed or
+insert identification. [Component review](../../../ingest-component-catalog/references/known-catalogs/campagnolo.md#record-century-eight-speed-syncro--2026-12-01).
+
+Applied on user approval: linked spec **26549** on US Proto **1532**, source
+**508**, from NULL to **12900**. The generator rule is restricted to the
+catalogue, model, label and stored wording. Readback verified the link and
+original wording. The guarded SQL updated one row, and replay affected zero.
+The generator/live comparison across 118 catalogues and 24,866 specs matched
+the baseline, including the 15 pre-existing Huret losses. The quality report
+had zero errors and the same review findings. All 14 test suites passed.
+To reverse, verify the link still points to 12900, clear it, restore
+`updated_at` to `2026-11-21 19:31:03` UTC and remove the scoped rule.
 
 ## 1994–99 catalogue source review — 2026-11-21
 

@@ -1317,6 +1317,21 @@ PDF pp. 7–8 list D0D0 as Athena's standard headset and no headset substitute; 
 
 - The 1991 Bianchi US Proto documents Century Delta brakes and both Century derailleurs. Extended components 11813–11815 through 1991 with source 508 and verified the scoped Proto links on 2026-11-28. [Fitments, prior sources and validation](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#us-proto-century-fitment-review--2026-11-28).
 
+### Record Century eight-speed Syncro — 2026-12-01
+
+Visually checked the Record page in the January 1991 maker brochure (source
+**113**, archive scan 6). The table offers Standard and Century finishes and
+lists eight-speed Syncro levers with braze-on standard and clip-on optional.
+The lower photo includes the dark-finish levers with the Century parts.
+The existing **12900** represents the 1990–91 road eight-speed lever family
+and already has six Colnago links. **5971** has six links and covers the
+0221/0222/0223 6-/7-speed assemblies. **5998** covers the separate
+1992-onward index-only Record levers; it has no links. The 1991 plate gives
+no assembly or insert number. Applied the model-level link **26549 → 12900** for the
+[US Bianchi Proto](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#us-proto-eight-speed-syncro-shifter--2026-12-01)
+after user approval. The link joins the six existing Colnago links to 12900.
+[Campagnolo Record scan](https://ebykr.com/wp-content/uploads/2026/11/ebykr-campagnolo-catalog-1991-p06.webp).
+
 ## Campagnolo rims and Fluid-Dynamic wheels, GB edition — January 1991 (Campy_1991Rims.pdf, 12 pp)
 
 - Cover "1/91". Scan, no text layer. Pages: tubular rims (Sigma, Omega,
