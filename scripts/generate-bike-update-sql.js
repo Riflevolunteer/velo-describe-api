@@ -5710,7 +5710,7 @@ const COMPONENT_OVERRIDES = {
     // 1981 Bianchi (Vespa of America, US spec table; values spelled "Rekord").
     'regina extra oro 14 22 5 speed': 2182, // Regina Extra Oro (5 speed)
     'regina extra oro 14 28 5 speed': 2182,
-    'regina extra 14 28 5 speed': 8171, // Regina Extra (5 speed, scalare)
+    'regina extra 14 28 5 speed': null, // 1981 Bianchi US p. 4: wide ratio rules out Scalare. Standard Extra/Corsa versus BX remains open.
     // 1984 Raleigh (UK "Racers" catalogue, ebykr scan).
     'suntour nw6000 silver 13 14 15 16 17 19 21t': 2238, // Competition: SunTour NW-6000, New Winner (6-speed)
     'suntour pn6000 14 15 17 19 21 24t': 7813, // Sirocco: SunTour PN-6000 / PS-6000, Perfect (6-speed); ebykr's transcription reads "Pro6000", the scan "PN6000"
@@ -6642,6 +6642,8 @@ const RALEIGH_NAMED_FITMENTS = [
   ['1987 Raleigh catalogue', 'Front Derailleur', 'Shimano 600 EX', 'Shimano 600EX FD-6207', 2481, ['Road Ace 12']],
   ['1987 Raleigh catalogue', 'Rear Derailleur', 'Shimano 600 EX', 'Shimano 600EX RD-6208 SIS', 4471, ['Road Ace 12']],
   ['1988 Raleigh catalogue', 'Crankset', 'Shimano Biopace 48/38/28', 'Shimano Deore FC-MT60 Biopace 48/38/28', 1809, ['Avanti']],
+  // 1983 Racers pp. 12 and 15 specify single rings on the five-speed builds.
+  ['1983 Raleigh catalogue', 'Front Derailleur', 'Huret Eco', 'Huret Eco (10-speed only)', null, ['Medale 5 & 10 Mens', 'Wisp 5 & 10']],
   ['1988 Raleigh catalogue', 'Freewheel', '7 speed, 12-21 Cassette', 'Shimano 600 Ultegra CS-6400-7 7 speed, 12-21 Cassette', 1199, ['Road Ace Select']],
   ['1989 Raleigh catalogue', 'Crankset', 'Shimano Biopace 48/38/28', 'Shimano Exage Trail FC-M350 Biopace 48/38/28', 7195, ['Touriste']],
   ['1989 Raleigh catalogue', 'Freewheel', 'Cassette 7 speed 12-21t', 'Shimano 600 Ultegra CS-6400-7 cassette 7 speed 12-21t', 1199, ['Road Ace Select']],

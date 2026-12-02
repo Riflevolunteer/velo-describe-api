@@ -337,6 +337,8 @@ see the Raleigh catalogue notes for the decision and source.
 
 ## Freewheels / cassettes
 
+- **1981 Bianchi Sprint/81 and Rekord Stradas**, specs **6547/6564/6581**. Retain the printed Regina Extra 14–28T five-speed and leave the link NULL. The ratio rules out Scalare 8171. Standard Extra/Corsa and Extra BX remain possible. [Catalogue evidence and applied correction](known-catalogs/cross-catalog-notes.md#bianchi-and-raleigh-guarded-corrections--applied-2026-12-02).
+
 - **1987 Bianchi Limited and Squadra**, specs **1256/1276**: N600 does not identify MF-6208-6 or rule out a cassette. Links cleared; bike-scoped NULL overrides retain the decision. The Squadra's printed 24–24T is preserved with an as-printed qualifier. [Evidence](known-catalogs/bianchi.md#squadra-freewheel-source-text--review-2026-11-27).
 
 - **1982 Aero Miyata, spec 20825:** the 1982 catalogue specifies a seven-sprocket Dura-Ace EX Uniglide cassette. The [fitment-only removal](#fitment-only-component-removals) retired 12880 and restored the scoped NULL override. [Evidence](known-catalogs/cross-catalog-notes.md#aero-miyata-cassette-configuration--applied-2026-11-28).
@@ -702,6 +704,8 @@ see the Raleigh catalogue notes for the decision and source.
 - The 1988 Colnago Masterpiù Santé rear derailleur spec **12643** links provisionally to **4535** on approval. Shimano's 1988 Santé documentation supports the group default and supersedes the earlier hold for this bike. [Fitment review](known-catalogs/colnago.md#1988-masterpiù-santé-component-link-review--2026-11-29).
 
 ## Front Derailleurs
+
+- **1983 Raleigh Wisp and men's Medale**, specs **4987/4946**. Store `Huret Eco (10-speed only)` on each shared 5/10-speed bike record. The catalogue identifies the 10-speed build's double chainset and leaves the regular Club/Eco versus spring push-plate front unresolved. Keep the front link NULL. [Catalogue evidence and applied correction](known-catalogs/cross-catalog-notes.md#bianchi-and-raleigh-guarded-corrections--applied-2026-12-02).
 
 - The 1990 Bianchi Axis CSV's `SunTour XCD Top Pull` stays unlinked under a
   bike/year-scoped override. The boxed FD-XD10-GXH identifies **2662** as
