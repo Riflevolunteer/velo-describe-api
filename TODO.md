@@ -27,7 +27,6 @@ Verify bike-spec links using text or identifiable visual evidence in a catalogue
 
 - Randomly select 10 bikes with linked specs. Check every component link on those bikes against qualifying text or visual evidence. Record the supporting sources and flag any unsupported or incorrect links for review. [Bike-spec link evidence](.agents/skills/audit-data-quality/SKILL.md#evidence-required-to-verify-a-bike-spec-link).
 - Prepare and validate the Front Hub and Rear Hub migration and generator update for the Motobecane Course-Training pilot. Then audit paired component records against maker sources and group the individually documented hubs. [Pilot review](.agents/skills/ingest-bike-specs/references/known-catalogs/motobecane.md#front-and-rear-hub-pilot--2026-12-01) · [Shimano hub overlap review](.agents/skills/ingest-component-catalog/references/known-catalogs/shimano.md#hb-6400-front-hub-coverage--applied-2026-11-28).
-- Review the proposed Campagnolo 1049/A double consolidation and triple title corrections. Before any merge, verify incoming links, generator matches and specimen provenance. [API and catalogue reconciliation](.agents/skills/ingest-component-catalog/references/known-catalogs/campagnolo.md#1049a-api-and-catalogue-reconciliation--2026-12-02).
 
 ## Waiting for distinguishing evidence
 
