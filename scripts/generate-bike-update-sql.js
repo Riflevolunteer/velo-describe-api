@@ -1297,7 +1297,7 @@ const COMPONENT_OVERRIDES = {
     'campagnolo athena': [{ to: 1991, id: 4092 }, { from: 1992, to: 1992, id: 4091 }], // Athena (1988-91) / Athena RS RD-01AT;/ 1992 Bianchi (JP): 1992-range row
     'shimano 600 ultegra 8 speed': 4467, // 1992 Bianchi Virata: RD-6401 (8-speed generation, 1992-97)
     'shimano 105sc': [{ from: 1990, to: 1992, id: 4455 }, { from: 1993, id: 4456 }], // RD-1055 to 1992, RD-1056 from 1993
-    'shimano rx100': [{ from: 1989, to: 1993, id: 4532 }], // RD-A550-GS / -SS; RD-A551 (4533) only from 1994
+    'shimano rx100': [{ from: 1989, to: 1993, id: 4532 }], // Early RD-A550-GS / -SS fitments; RD-A551-GS is documented from 1996.
     // 1991 / 1992 Bianchi (JP) catalogues
     'shimano 105sc (1055)': 4455, // RD-1055
     'suntour xc ltd': 4784, // RD-XL00-GXB
@@ -1663,7 +1663,7 @@ const COMPONENT_OVERRIDES = {
     'shimano dura ace sti': 4505, // Shimano RD-7402, Dura-Ace (8sp)
     'shimano ultegra sti': 4467, // Shimano RD-6401, 600 Ultegra
     'shimano 105 sti': [{ to: 1992, id: 4455 }, { from: 1993, id: 4456 }], // 1993 Bianchi era fix: RD-1056 (was 4455 for every year)
-    'shimano rx100 gs sis': 4532, // Shimano RD-A550-GS / -SS, RX100 (was 4533 RD-A551-GS, 1994-97: a year late for the 1993 Eros)
+    'shimano rx100 gs sis': 4532, // 1993 Bianchi Eros. The printed RX100-GS fitment maps to the contemporary A550 family.
     'shimano xtr': 4542, // Shimano RD-M900, XTR M900
     'shimano xtr top pull dual sis': 4542,
     'shimano deore dx top pull dual sis': 4480, // Shimano RD-M650, Deore DX (SGS)
