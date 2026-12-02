@@ -1,5 +1,11 @@
 # Motobécane catalogs processed so far
 
+## Nervar complete assembly stock 98838 — 2026-12-02
+
+November 1982 tariff no. 7177 lists a complete Nervar crankset as Motobécane stock **98838** on printed p. 215 (PDF p. 217). The adjacent lines list right arm **98839** and left arm **98840**. The following page explicitly names 3020 replacement rings **98863–98871** and bolt **98872**. The entry for 98838 supplies no Nervar model, tooth counts or pedal threading. [November 1982 tariff, pp. 215–216](https://motobecane.s3.eu-west-1.amazonaws.com/document/telechargement/tg1982.pdf#page=217).
+
+The May 1985 dealer parts book (source 381) repeats **98839** as the 170 mm French-threaded right arm and **98872** as the double-chainring fastening hardware under its shared **2020–3020** heading. It lists **89778** as the complete 170 mm BSC 42×52 3020, with BSC arm numbers **99944** and **99943** in the illustration. Its French-threaded left arm is **99470**. The overlap identifies shared service parts, while the complete assembly line leaves 98838 unresolved. The earliest verified complete 3020 listing for 10981 remains the 1983 US catalogue. Seek an earlier listing or fitment naming the assembled 3020, or a period parts page identifying 98838. [Illustrated p. 14](https://i.servimg.com/u/f70/20/23/69/69/20231600.jpg) · [Dated index, p. 9](https://i.servimg.com/u/f70/20/23/69/69/20231603.jpg) · [1983 fitment and date review](../../../ingest-bike-specs/references/known-catalogs/motobecane.md#1983-us-volume-2--loaded-and-validated-2026-11-18).
+
 ## Nervar 2010/2011 10984 — German 1986 fitment, applied 2026-11-19
 
 German Motobecane1986 source465, printed p.13, names Nervar2010 chrome double40x52 on BC121 Nomade. Extended10984 `year_to` **1985→1986**, retaining `year_from1985`; `source_ref381→465`. The maker identity/specification remains supported by the May1985 parts catalogue below; this later bike catalogue extends observed availability. No model2011-specific fitment is claimed. The old source/date values permit restoration. Duplicate review found no candidate involving10984; bike-link readback, zero-change rerun and integrity checks pass. [Catalogue evidence and validation](../../../ingest-bike-specs/references/known-catalogs/motobecane.md#german-1986-catalogue--dating-and-source-verification-2026-11-18).

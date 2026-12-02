@@ -2,9 +2,13 @@
 
 - JBM "Japan's Top Bicycle Parts Makers" (July 1974, data_source 271): 10 pedals added, 7 rows retitled/dated. Full entry in cross-catalog-notes.md.
 
+## RT-E and RT-E II specimen comparison — 2026-12-02
+
+The box end in the RT-E II listing visibly reads **KKT RT-E II** and **9/16–20**. The pictured pair has openings beside the reflectors in the cage plates. The comparison pair advertised as **RT-E** has solid plates in the corresponding positions, and the seller states 1/2-inch threads. The two comparison photos checked for that pair supply no legible model stamp. The boxed RT-E II provides a coded specimen reference alongside the 1985 Panasonic catalogue's separate RT-E and RT-E II fitments. A marked RT-E1 or a period KKT/OEM key is still needed to identify the Miyata fitment. [RT-E II box end](https://baseec-img-mng.akamaized.net/images/item/origin/45c56baf69c6ff3e55cd582dc86e9989.jpg) · [Boxed pair listing](https://screaminwhs.base.shop/items/135353818) · [RT-E comparison listing](https://screaminwhs.base.shop/items/104666871).
+
 ## RT-E1 source follow-up — 2026-11-25 (read-only)
 
-Visually inspected page 9 of the [original 1979 Miyata catalogue scan](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1979%20MIyata%20Catalogue.pdf): the table headed `'79 Model Specification` prints **KKT RT-E1** for both Model 310 and Model 200. This confirms the printed fitment spelling in that edition, not the separate 1980 OCR-normalized values, nor a crosswalk to 1974 RT-E 3773 or the later RT-E II. No construction or maker-code legend accompanies the cells. A modern [seller listing labelled RT-E II](https://screaminwhs.base.shop/items/135353818) is a specimen lead, but its title alone is not a dated manufacturer key or an E1/E comparison. Searches for KKT/ Kyokuto code variants and maker material did not recover a qualifying crosswalk. Keep the existing hold and seek a maker key or coded comparative originals. No database or link changes.
+Visually inspected page 9 of the [original 1979 Miyata catalogue scan](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1979%20MIyata%20Catalogue.pdf): the table headed `'79 Model Specification` prints **KKT RT-E1** for both Model 310 and Model 200. This confirms the printed fitment spelling in that edition, not the separate 1980 OCR-normalized values, nor a crosswalk to 1974 RT-E 3773 or the later RT-E II. No construction or maker-code legend accompanies the cells. See the [later boxed RT-E II comparison](#rt-e-and-rt-e-ii-specimen-comparison--2026-12-02) for the original packaging and its identification limits. Searches for KKT/ Kyokuto code variants and maker material did not recover a qualifying crosswalk. Keep the existing hold and seek a maker key or coded comparative originals. No database or link changes.
 
 
 ## Panasonic identity review — 2026-11-18 (read-only)
