@@ -38,6 +38,20 @@ The objective is correct identities, useful descriptions and traceable evidence.
 Row count and link coverage measure progress, but a justified unlinked spec is a
 valid result. Fix wrong existing links before adding speculative new ones.
 
+## Evidence required to verify a bike-spec link
+
+Verify a fitment only from a catalogue, advertisement or bicycle magazine
+review that covers the relevant bike model and version. Either explicit text
+or a clear photograph or illustration in that source can verify the link.
+The text, markings or visible construction must identify the fitted component
+at the level claimed by the link. Record the source and page or image locator,
+with the wording or visual feature that identifies the part.
+
+Standalone bike or component photos, owner accounts and forum posts can
+guide the search for published evidence. Keep the spec text and leave
+`component_id` NULL when the allowed sources leave the fitment unresolved.
+Apply this standard to automatic matches and manual overrides.
+
 ## Evidence required to add a component
 
 Every new `component_detail` row needs a verified component catalogue,
@@ -47,13 +61,11 @@ model-specific service sheet or advertisement for the part qualifies. A
 dedicated parts listing in a mixed bicycle-and-parts catalogue also qualifies.
 Record the source, page or other locator, and what identifies the part.
 
-A complete-bike specification, build photo or original fitment can establish
-what a bicycle used and support a link to an existing component. Treat those
-sources as supplementary when adding a component, even when several bike
-catalogues name the same part. Specimens and secondary indexes can also
-corroborate the identity. If the required source is missing and no existing
-record is a supported match, retain the bike spec wording and leave
-`component_id` NULL.
+Treat complete-bike fitment evidence as supplementary when adding a
+component, even when several bike catalogues name the same part. Specimens
+and secondary indexes can also corroborate the identity. If the required
+component source is missing and no existing record is a supported match,
+retain the bike spec wording and leave `component_id` NULL.
 
 ## Workflow
 
@@ -126,8 +138,9 @@ record is a supported match, retain the bike spec wording and leave
    merges in reviewed SQL; do not merge on title similarity alone.
 
 8. **Run the bike-link follow-through.** Recheck unlinked specs for the changed
-   makers/categories after component identities are settled. Match model,
-   generation and distinguishing specifications, not just maker or bend name.
+   makers/categories after component identities are settled. Apply the
+   [bike-spec link evidence rule](#evidence-required-to-verify-a-bike-spec-link)
+   to the model, generation and other distinguishing specifications.
    Use scoped overrides for decisions the matcher cannot safely make; an exact
    automatic match may only need its existing NULL link back-filled. Handle
    corrections to existing wrong links explicitly: normal regeneration fills

@@ -17,9 +17,11 @@ spec values should link to which components. Everything that touches the DB is
 reversible except a wrong `component_id` on an already-linked row, so the
 review step matters more than speed.
 
-Use bike fitment to identify and link a supported existing component. If
-there is no supported match, preserve the spec text and leave `component_id`
-NULL. A new component needs a verified component catalogue listing,
+Verify each fitment link using text or identifiable visual evidence in a
+catalogue, advertisement or bicycle magazine review. Follow the shared
+[bike-spec link evidence rule](../audit-data-quality/SKILL.md#evidence-required-to-verify-a-bike-spec-link).
+If there is no supported match, preserve the spec text and leave
+`component_id` NULL. A new component needs a verified component catalogue listing,
 technical specification or advertisement that identifies the part. Use
 [ingest-component-catalog](../ingest-component-catalog/SKILL.md) using the
 [shared evidence requirement](../audit-data-quality/SKILL.md#evidence-required-to-add-a-component).
@@ -198,7 +200,8 @@ The summary shows labels, bike rows, every linked spec with its DB title, and
 unlinked values by label. Check:
 
 - Bike rows: sizes/colors/weight landed on the row, category isn't junk.
-- **Every linked spec**, especially era. A 1973 catalog linking to a row titled
+- **Every linked spec** against the qualifying source, including model and era.
+  A 1973 catalog linking to a row titled
   "(1982 - 1987)" or "50th Anniversary" or "O.R." is wrong even though it was
   the only substring hit. For a maker-only value such as "Brooks" or "Sturmey
   Archer", retain the printed value and leave it unlinked unless the evidence

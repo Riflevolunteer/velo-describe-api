@@ -2,7 +2,7 @@
 
 Keep actions here; use [existing notes](.agents/skills/ingest-component-catalog/references/known-catalogs.md) for evidence and [link decisions](.agents/skills/ingest-bike-specs/references/link-decisions.md) before changing mappings. Use live `/linkCoverage`, `quality-report.js` and `duplicate-report.js` instead of copied gap/count inventories. Follow [housekeeping](.agents/skills/audit-data-quality/references/todo-housekeeping.md).
 
-Use bike specifications and original fitment to identify what a bike used and to link it to a supported existing component. Before adding a component, verify its model or configuration in a component catalogue, technical specification or component advertisement. Keep the bike spec as catalogue text while that evidence is missing and no existing component matches. [Component evidence requirement](.agents/skills/audit-data-quality/SKILL.md#evidence-required-to-add-a-component).
+Verify bike-spec links using text or identifiable visual evidence in a catalogue, advertisement or bicycle magazine review. Before adding a component, verify its model or configuration in a component catalogue, technical specification or component advertisement. [Bike-spec link evidence](.agents/skills/audit-data-quality/SKILL.md#evidence-required-to-verify-a-bike-spec-link) · [Component evidence](.agents/skills/audit-data-quality/SKILL.md#evidence-required-to-add-a-component).
 
 ## Product and infrastructure
 
@@ -30,7 +30,7 @@ Use bike specifications and original fitment to identify what a bike used and to
 
 ## Waiting for distinguishing evidence
 
-Reopen these when the specified material becomes available. Compare markings, construction or dates against the existing candidates and use bike-specific evidence to resolve fitment links.
+Reopen these when the specified material becomes available. Compare markings, construction or dates against the existing candidates. Use the bike-spec link evidence rule above when verifying fitment. Other specimen leads can help narrow the candidates.
 
 - Obtain marked original Miyata 912 rear hubs or clear sprocket-mount views for the 1982/83 and 1986/87 rear assemblies. Obtain an original caliper stamp or coded build sheet for 1986 brake spec 18812. [Earlier assemblies](.agents/skills/ingest-bike-specs/references/known-catalogs/miyata.md#fitments-to-hold) · [1986/87 photo evidence](.agents/skills/ingest-bike-specs/references/known-catalogs/miyata.md#912-original-part-photo-follow-up--2026-12-01).
 - Obtain a coded build sheet or marked original fitment for the 1991 C35 Collection Gold Syncro and engraved 3ttt cockpit (specs 19747/19755/19756) and Competition Gold brakes and pedals (19784/19786). Compare the identified fitments with existing components and verify the provisional pedal link to 3693. [Fitment evidence](.agents/skills/ingest-bike-specs/references/known-catalogs/colnago.md#1991-catalogue-wide-component-link-review--2026-11-29).

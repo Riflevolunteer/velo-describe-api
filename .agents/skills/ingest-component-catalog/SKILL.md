@@ -14,6 +14,8 @@ Apply the [evidence requirement for new components](../audit-data-quality/SKILL.
 before proposing an INSERT. Cite a verified component catalogue, technical
 specification or advertisement that identifies the proposed model or
 configuration. Treat complete-bike fitment as supplementary evidence.
+When verifying a bike-spec link, follow the shared
+[bike-spec link evidence rule](../audit-data-quality/SKILL.md#evidence-required-to-verify-a-bike-spec-link).
 
 A manufacturer catalog is evidence about components: which part numbers
 existed, what they were called, and which years they were on sale.
