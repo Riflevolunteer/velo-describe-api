@@ -197,6 +197,12 @@ The guarded update affected four rows and replay affected zero. Live readback pr
 
 The table also confirms `3T PROCROM AHEAD` and `FIR MT 222` on stem spec 20154 and rim spec 20166. No matching component records were found under the exact spellings or model variants. Read-only validation of a proposed pair of records under 3ttt / Stems and FiR / Rims, using the printed titles and source 378, found exactly the two expected simulated links. The user limited this pass to the four Shimano links, so the stem and rim proposal was closed. Live readback confirmed the four links and the NULL stem and rim specs. The pending insert SQL was removed.
 
+#### Argento Vivo STX fitment comparison — 2026-12-02
+
+Shimano’s dated parts sheets distinguish the 1994 Chromica Special Edition RD-MC31-CH from RD-MC32-SGS, even though both SGS assemblies share 32T maximum sprocket, 38T capacity and an inner cage plate. The photographed Cinelli crank still lacks readable model and tooth markings. A club’s photographed silver Argento Vivo has a suspension fork, different tyres and a different saddle from the catalogue bike. Its October 1996–July 1999 use dates and distant drivetrain view supply no factory codes for the c. 1994 build. Seek an original control stamp, rear derailleur model and cage marking, and the crank’s back stamp or tooth counts to review 20155/20157/20159/20160. [Shimano parts comparison](../../../ingest-component-catalog/references/known-catalogs/shimano.md#stx-mc32-dated-parts-and-specimen-comparison--2026-12-02) · [Cinelli catalogue photo](https://saarf.london/wp-content/uploads/2012/08/20-8df3144fb4.jpg) · [Club specimen](https://www.mtbcucuzzoli.it/potentimezzi_storico.html).
+
+After the two MC32 date corrections, live readback confirmed the four existing links on the 1994 Argento Vivo. Specs 20155 and 20157 link to 6369, 20159 to 4537 and 20160 to 1843. All retain the catalogue’s `Shimano STX S.E.` wording.
+
 ## Velociraptor Alivio rear review — 2026-11-21, read-only
 
 - Existing spec **20177**, source378, `Shimano Alivio`, remains NULL. Shimano's

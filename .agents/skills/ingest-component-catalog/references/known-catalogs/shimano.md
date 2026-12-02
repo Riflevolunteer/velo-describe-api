@@ -2217,6 +2217,32 @@ SP-M650 and the matching 325g/360mm specification; p.38's CS-HG70-C ab
 
 **2026-11-28 Argento Vivo follow-up.** Linked the 1994 Special Edition brakes, front derailleur and rear freehub by group and the PD-M323 pedals by the printed code. The earlier fitment and date review still applies to the existing controls, rear derailleur and crank. [Cinelli link evidence and validation](../../../ingest-bike-specs/references/known-catalogs/cinelli.md#argento-vivo-stx-special-edition-and-named-parts--2026-11-28).
 
+#### RX100 A551 short- and long-cage parts crosswalk — 2026-12-02
+
+Shimano sheet **9307-1390** is headed 1994 and depicts the unsuffixed eight-speed RD-A551 with a short cage. It gives 273 g, 12–28T, 13T front difference and 28T total capacity. The September 1997 revision **9709-1390A**, headed 1998, labels **RD-A551-SS** and **RD-A551-GS** separately. It retains the earlier outer plate **51J 9803** and inner plate **54A 0820** for SS, confirming the short-cage crosswalk previously inferred from capacity. GS uses outer plate **51J 9806**, inner plate **52D 0900**, B-axle **51J 9805** and B-tension spring **52C 1100**. The standard axle and spring are **51J 9801** and **54A 2200**. The revised sheet supplies no capacity table. October 1996 SI-52D0C remains the earliest verified GS-specific source and its 26T/35T figures still differ from the 1998 US catalogue. [1994 parts sheet](https://www.disraeligears.co.uk/site/shimano_rx100_a551_exploded_view_-_1390_july_1993.html) · [1998 parts sheet](https://www.disraeligears.co.uk/site/shimano_rx100_a551_series_exploded_view_-_1390a_september_1997.html) · [1996 service sheet](https://si.shimano.com/en/pdfs/si/52D0C/SI-52D0C-000-00-ENG.pdf).
+
+**Applied and verified on user approval, 2026-12-02.** Registered sheet 1390A as source **613** and updated GS 4533 and SS 10876 with the distinguishing parts. Readback confirmed source 613, full descriptions of 222 and 182 characters, 1994–98 dates and zero bike links. The GS description retains both sets of ratings and its start remains provisional. SQL replay affected zero rows. To reverse, verify the new descriptions and source 613, then restore the values below. Check for other references before removing source 613.
+
+| ID | Previous description | Previous source |
+| --- | --- | --- |
+| 4533 | `8-speed rear derailleur. 1998 catalogue: 12-30T, 20T front difference, 36T capacity. Shimano SI-52D0C: 12-26T, 22T front difference, 35T capacity; the conflicting specifications are unresolved.` | 365 |
+| 10876 | `Short-cage 7/8-speed RX100 rear derailleur, 28T max, 12T min, 13T front difference and 28T capacity. 1994 catalogue lists an unsuffixed RD-A551 with these figures; SS identity inferred from capacities.` | 173 |
+
+#### STX MC32 dated parts and specimen comparison — 2026-12-02
+
+The photographed 170 mm **FC-MC32** right crank carries a legible **SB** stamp, February 1994 in Shimano’s date-code sequence. Its chainring is marked for IG. Shimano sheet **9406-1462A** documents the 94/58 mm circles, SG-XII round rings and chain-guard hardware. Sheet **9407-1466B** is headed 1995 and identifies **RD-MC32-SGS**, 299 g, 11–32T, 20T front difference and 38T total capacity. These attestations support 1994 as the earliest confirmed calendar year for the two rows. The 1994 model programme names the preceding standard MC30 and Special Edition MC31-CH. [FC-MC32 stamp](https://www.velosaloon.com/cdn/shop/products/DSC_0231_1ed8664e-d5ec-481b-9c8b-e2320497ed71.jpg?v=1616587095&width=1000) · [Date-code key](https://vintagetrekarchive.com/component_dates.htm) · [Shimano crank sheet 1462A](https://si.shimano.com/en/pdfs/ev/FC-MC32-1462/EV-FC-MC32-1462A.pdf) · [Shimano derailleur sheet 1466B](https://www.disraeligears.co.uk/site/shimano_stx_mc32_sgs_exploded_view_-_1466b_july_1994.html).
+
+The October 1993 **9310-1371B** sheet for the 1994 RD-MC31-CH gives the same 32T maximum and 38T capacity for its SGS version. MC31-CH and MC32-SGS share inner plate **5TA 1010**, while their B-axle assemblies are **5UD 9801** and **5TC 9801** respectively. The MC32-SGS sheet marks its outer plate and bolt as usable on MC31-CH-SGS with differences. Shared ratings and the inner plate alone cannot identify a Cinelli fitment. [Shimano MC31-CH parts sheet](https://www.disraeligears.co.uk/site/shimano_stx_mc31-ch_series_exploded_view_-_1371b_october_1993.html).
+
+**Applied and verified on user approval, 2026-12-02.** Moved 1843 and 4537 from 1993–95 to **1994–95** and registered parts sheets 1462A and 1466B as sources **614** and **615** respectively. Readback verified the new dates and sources, the crank’s chain-guard option and the rear derailleur’s SGS cage and 299 g weight. The existing c. 1994 Cinelli links 20160 → 1843 and 20159 → 4537 fall within the revised dates and the original fitments still need verification. SQL replay affected zero rows. To reverse, guard on the new values and restore `year_from = 1993`, source 174 and the respective descriptions below. Check for other references before removing sources 614 and 615.
+
+| ID | Previous description |
+| --- | --- |
+| 1843 | `STX triple crankset, 42/32/22T, 94/58mm bolt circles, 170/175mm arms; IG compatible, HyperDrive-C with SGX-II chainrings.` |
+| 4537 | `STX 7-speed SIS rear derailleur, 11–32T sprockets, maximum 20T front difference and 38T total capacity; Advanced Light Action, IG compatible, stainless steel fasteners.` |
+
+After both updates, the comparison across 118 catalogues and 24,866 specs reproduced the 15 existing Huret discrepancies with zero new changes. The live quality report found zero errors, and the Shimano near-duplicate report found zero pairs.
+
 #### Applied rows and restoration values
 
 Previous dates and source references for the updated rows are recorded below; restore only if the row still matches its applied values. Previous descriptions are included where changed; titles and search text were unchanged.
