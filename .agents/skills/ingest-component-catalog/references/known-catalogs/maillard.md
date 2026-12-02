@@ -144,6 +144,8 @@ below remains an option for researching earlier availability.
 
 A [seller-described original 1981 PY10/S](https://www.vintageveloberlin.de/shop/Peugeot_PY10S_1981_SHOP.php) lists Spidel Maillard 700 pedals. Its [drivetrain photo](https://www.vintageveloberlin.de/pictures_cycles/Peugeot_PY10S_Pics/Peugeot_PY10S_1981_Reynolds_531_Professional_Spidel_Simplex__Vintage_Velo_BerlinIMG_4779.jpg) shows a bright cage and Spidel cap, but the image and listing do not establish the cage material or suffix; the seller's originality claim does not independently establish factory fitment. An [individual 1982 PRO 10](https://johnkatsaras.com/album/5ed9768fe2834c0017d0ebf8/) is described with black-anodised Spidel 700 cages even though the 1982 catalogue specifies RA, illustrating the need to distinguish individual builds from the catalogue. Neither observation resolves the 1981 catalogue specs 10671/10691; keep them unlinked pending coded fitment or an identified original cage. No database changes.
 
+The [1981 Reynolds 753R PRO 10 restoration thread](https://www.velovintageagogo.com/t16225-peugeot-pro10-reynolds-753r-1981) describes gathering a Spidel group during the rebuild and names the pedals only as Maillard 700. The rebuild supplies no original cage or suffix evidence for specs 10671/10691. Reviewed 2026-12-02.
+
 ### Applied 1982 reconciliation — 2026-11-22
 
 User approved a separate catalogue-backed **Maillard 700 RA (Spidel)**,
