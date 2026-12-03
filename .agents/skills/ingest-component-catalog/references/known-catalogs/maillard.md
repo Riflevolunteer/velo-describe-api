@@ -6,6 +6,15 @@ The 1995 sixth edition of *Sutherland’s Handbook for Bicycle Mechanics*, PDF p
 
 The public API confirms **8130** five-speed and **8131** six-speed compact both at 1982–87. Their descriptions record catalogue ratios and chain spacing. The handbook supplies service compatibility for a description update and leaves retail end dates and the 1987 Comete fitment unresolved. Retain the period ratio examples as distinct from service combinations. [Earlier workshop evidence](#peugeot-helicomatic-600-sh-workshop-board--2026-11-22).
 
+**Applied and validated, 2026-12-03.** A visual check of sixth-edition p. 141 places **MG 15–30, 32T** in the five-speed row, and its box may also span the six-speed row. The chart alone does not establish that the MG range applies to the six-speed, so the proposal claims it only for 8130. Note A's garbled text line still reads MH, spacer 2261 and "when used on a" 5-speed. The proposal removes the repeated title and country, keeps the catalogue ratios and attributes the interchange as service data. It points `source_ref` from 103 to existing source **489**, following the Regina 1194 precedent for the last modifying source. Each update is guarded by component ID, current title and `description <>` the new text.
+
+| Row | Previous (source 103) | Applied (source 489) |
+| --- | --- | --- |
+| 8130 | `Maillard 600 SH, France, Helicomatic system, original equipment model, 5 speed, 14x15x16x17x19 to 14x17x20x24x28; all teeth ratios 14-32T` | `Helicomatic five-speed, original equipment model. 14x15x16x17x19 to 14x17x20x24x28; all teeth ratios 14-32T. Service: MG inner sprockets 15-30T and 32T; a Maillard 700 fifth sprocket fits directly; a six-speed MH outer sprocket needs spacer 2261.` (246 characters) |
+| 8131 | `Maillard 600 SH, France, Helicomatic system, original equipment model, 6 speed compact for narrow chain, 14x16x18x20x22x24 to 13x15x17x20x24x28; all teeth ratios 13-32T` | `Helicomatic six-speed compact for narrow chain, original equipment model. 14x16x18x20x22x24 to 13x15x17x20x24x28; all teeth ratios 13-32T. Service: MH outer sprockets 14-20T; the wide-flange Maillard 700 fifth sprocket is too wide.` (231 characters) |
+
+Titles, dates and search text are unchanged. The generator's 1984–89 overrides reference 8131 by ID and do not read descriptions. Pre-load database readback matched the previous values. The two guarded updates changed both rows. Readback confirmed the exact 246- and 231-character text, source 489, unchanged titles, search text and 1982–87 dates, and 14 and 90 bike links. Replay affected zero rows. The Maillard group report still pairs 8130/8131 as a configuration pair, and the near-pair report found zero pairs. The quality report found zero errors and the baseline 1,978 review findings, with neither row flagged. To reverse, verify the applied values and restore the previous text and source 103.
+
 ## Peugeot Helicomatic 600 SH workshop board — 2026-11-22
 
 The [Peugeot–Maillard workshop board](https://cdn.shopify.com/s/files/1/1041/1160/products/DSC_0217_326099e0-6935-45d7-8cad-a6b6bcd9c952.jpg?v=1603008687)
