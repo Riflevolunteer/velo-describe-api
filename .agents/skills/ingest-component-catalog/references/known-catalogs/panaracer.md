@@ -13,8 +13,25 @@ variant. [Catalogue evidence](cross-catalog-notes.md#rivendell-no4-remaining-com
 - Original scan [printed p.14, Ebykr image p13](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1989-raleigh-lightweight-catalog-p13.webp), from [the catalogue index](https://ebykr.com/library/raleigh-1989-lightweight-catalog/), explicitly lists Panaracer Timbuk II 26 x 2 for Avanti / Appalachian / Ozark. Image p14 is the next printed page, p.15, and is not the evidence page.
 - Dates **1989-1989** are attestation only. Description is limited to mountain-bike tyre, 26 x 2 inches. Later reissues exist; do not import their folding bead, weight, casing or other construction details into the original row.
 - Linked Raleigh specs **18183 / 18200 / 18217**. Generator entries scoped to these three bikes in 1989. No matching model row existed; no duplicate merge or other Panaracer component change.
-- Still open: 1993 Bianchi Project 5 / Project 7 bare Smoke specs are on **700C** bikes; do not identify them with 26-inch Smoke tyres. Smoke / Dart Comp and Kevlar compound entries also need separate front/rear and construction evidence. The 1991 Grizzly Smoke Comp K is another variant, not proof for ordinary Smoke.
+- For the Bianchi Smoke and Smoke/Dart Comp fitments, see the later [1993 USA catalogue review](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#1993-us-panaracer-tyre-specifications--2026-12-03). The 1991 Grizzly Smoke Comp K remains a separate identification question.
 - Applied SQL: `/private/tmp/tyres-review-2026-11-09.sql` (two component inserts and ten tyre links across brands); original scan saved as `/private/tmp/tyres-raleigh1989-p13.webp`.
+
+## Gekko Hardcore and Spike tyre listings — 2026-12-03
+
+Gekko Mountain Cycles, Mannheim, identifies its German catalogue as 1995. The standalone tyre price list on printed p. 32 (PDF p. 29) gives position, construction and average weight. [Dated cover](https://www.mtb-kataloge.de/Bikekataloge/PDF/Gekko/Gekko95.pdf#page=1) · [Tyre list](https://www.mtb-kataloge.de/Bikekataloge/PDF/Gekko/Gekko95.pdf#page=29).
+
+| Panaracer tyre | Position | Folding version | Wire version |
+|---|---|---|---|
+| Smoke Hardcore 2.1 | Rear | Comp, 530 g | 750 g |
+| Dart Hardcore 2.1 | Front | Comp, 530 g | 750 g |
+| Spike 1.95 | Front | Kevlar, 620 g | |
+| Spike 2.0 | Rear | Kevlar, 600 g | |
+
+The 1994 Breezer catalogue names Hardcore in 26×2.10 with Kevlar beads and places Dart on the front and Smoke on the rear. This corroborates the folding configuration a year before Gekko. Use 1995 for the documented wire-bead option. [Breezer Beamer](https://www.mtb-kataloge.de/Bikekataloge/PDF/Breezer/1994.pdf#page=7) · [Breezer Jet Stream](https://www.mtb-kataloge.de/Bikekataloge/PDF/Breezer/1994.pdf#page=8).
+
+Public component searches returned **11368** Smoke and **11369** Dart as the plain 26×2.1 models, with 1997 Classic specifications. The Gekko list identifies Hardcore by name, position, construction and different weights. The earlier Panasonic `Smoke-Dart-HC` wording already appears in the evidence history for the plain rows. Review that wording and its existing mappings before proposing row boundaries or link changes. Bianchi's Comp and Comp Kevlar fitments need their own cross-reference to Hardcore. [1993 US Bianchi fitment evidence](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#1993-us-panaracer-tyre-specifications--2026-12-03).
+
+The Spike listings match the sizes and positions of **11442** front and **11443** rear. Public API readback shows 1997–1997 and the 1997 USA brochure as the source for both rows. Use 1995 as the earlier retail attestation for the Kevlar versions. Keep the 1995 weights distinct from the 1997 USA brochure's 640 g front and 680 g rear folding specifications. The review was read-only.
 
 ## Panaracer USA tyre and rim brochure (1997) — applied and validated 2026-11-17
 

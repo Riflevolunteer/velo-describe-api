@@ -1570,6 +1570,25 @@ generation open.
   one component date/provenance update and one spec link. Read-back passed;
   rerun affected zero rows. Live brake coverage 625 -> 626 of 1013.
 
+## 1993 US Panaracer tyre specifications — 2026-12-03
+
+The original USA catalogue specifies the tyre sizes omitted by `1993_bianchi_spec.csv`. The pictured sidewalls leave the model suffix and construction unresolved beyond what the specification text supplies. [PDF p. 24](https://cdn.shopify.com/s/files/1/0786/6705/5385/files/1993_Bianchi_catalog_-_USA.pdf?v=1751937419#page=24) · [PDF p. 25](https://cdn.shopify.com/s/files/1/0786/6705/5385/files/1993_Bianchi_catalog_-_USA.pdf?v=1751937419#page=25) · [PDF p. 28](https://cdn.shopify.com/s/files/1/0786/6705/5385/files/1993_Bianchi_catalog_-_USA.pdf?v=1751937419#page=28).
+
+| Bike | Spec | PDF page | Tyre specification |
+|---|---|---|---|
+| Super Grizzly | 1623 | 24 | Panaracer Smoke/Dart Comp, 26×2.1, Kevlar bead |
+| Denali | 1640 | 24 | Panaracer Smoke/Dart Comp, 26×2.1 |
+| Grizzly | 1657 | 25 | Panaracer Smoke/Dart Comp, 26×2.1, Kevlar bead |
+| Peregrine | 1674 | 25 | Panaracer Smoke/Dart Comp, 26×2.1 |
+| Project 7 | 1759 | 28 | Panaracer Smoke, 700×45C |
+| Project 5 | 1776 | 28 | Panaracer Smoke, 700×45C |
+
+Public API readback confirmed all six specs have NULL links and use the shorter CSV values. Super Grizzly and Grizzly currently read `Panaracer Smoke/Dart Comp Kevlar`, Denali and Peregrine read `Panaracer Smoke/Dart Comp`, and both Project models read `Panaracer Smoke`. The 1991 Grizzly spec **19549** reads `Panaracer Smoke Comp K 26 x 2.1` and also has a NULL link.
+
+The Denali and Peregrine entries leave the bead type unspecified. The four combined entries give no front or rear assignment and no Hardcore suffix. Gekko's parts list identifies separate Hardcore models and their configurations, so these Bianchi specs still need a cross-reference before they can be linked at that level. [Gekko tyre listing comparison](../../../ingest-component-catalog/references/known-catalogs/panaracer.md#gekko-hardcore-and-spike-tyre-listings--2026-12-03).
+
+The Project 7 and Project 5 texts identify the 700×45C fitment explicitly. The 1992 Diamond Back catalogue corroborates the same tyre and size on the Overdrive and Overdrive Comp. The *Rivendell Reader* mentions the model and size in its coverage of 700C tyre availability. A dedicated component listing or equivalent is still needed for a new row. This review changed no CSV, live spec or link. [Diamond Back specs, PDF p. 35](https://www.rideandrepair.co.uk/Retrobike/DiamondBack92_Catalogue_RB.pdf#page=35) · [*Rivendell Reader* 18, p. 12](https://notfine.com/rivreader/RR18.pdf#page=12).
+
 ## 1993 US Grizzly Sugino Mighty crankset review — 2026-11-28
 
 The 1993 US catalogue lists Sugino Mighty 46/36/26T with SG-X chainrings. The product photo shows a silver triple with no legible crank-arm model marking. Spec 1649 on bike 107 (source 47) stores `Sugino Mighty 46/36/26T`. [Bianchi US 1993, PDF p. 25](https://www.bikecatalogs.com/download/2800#page=25).
