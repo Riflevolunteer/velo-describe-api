@@ -84,6 +84,37 @@ unchanged.
   links or overrides; 5178's one link and override stand. Invulnerable 84 (6918) shows as plain "Invulnerable" here
   (280 g, 21.5 mm).
 
+## Model 58 inside width and 1988 availability — 2026-12-03
+
+[Bike Nashbar Spring 1988, p. 64](https://drive.google.com/file/d/1a93988JbJO2Sn9v8pOBZB5U4Z4plTAdh/view#page=64),
+source 422, names the Wolber Type 58 clincher, stock `WO-SCC`. The rim
+listing specifies satin anodized, 36 holes and 27-inch only. The table gives
+520 g and identifies 17 mm as **inside width**. The drawing shows one hollow
+cell on each side, matching the named Model 58 profile in the
+[Wolber maker folder, p. 3](https://ebykr.com/library/wolber-tubulars-tires-rims-folder/)
+(source 273) and the earlier Bikecology and Palo Alto listings. The
+[1984 Palo Alto table, printed p. 18](https://velobase.com/CatalogScans/Palo%20Alto%20Shop%20Catalogs/palo_alto_1984.pdf#page=20)
+also gives 520 g for 27 × 1¼ and 505 g for 700C, both 36 holes. The maker's
+22.8 × 13.6 mm section dimensions are overall width × height. See the
+[earlier profile crosswalk](cross-catalog-notes.md#palo-alto-clincher-identities--2026-11-22-applied-and-validated).
+
+[Holdsworthy 1981, folio 31](https://ebykr.com/wp-content/uploads/2026/11/ebykr-holdsworth-1981-aids-catalog-p17-scaled.webp)
+names Model 58 H.P. and lists a nominal 22.5 mm width, consistent with the
+maker's overall width. It lists 480 g and offers 27-inch and 700C, with 40
+holes offered in 27-inch. [Holdsworthy 1976, folio 68](https://ebykr.com/wp-content/uploads/2026/11/ebykr-holdsworth-1976-aids-catalog-p47-scaled.webp)
+offers a hollow, high-polish, ferruled and serrated Super Champion HP rim at
+16 oz and 17 mm. Its artwork and text give neither the model code nor the
+diameter. Model 58 is the strongest candidate, and Nashbar's inside width
+explains how the two width figures could describe the same profile. The
+measurement convention, diameter and exact 1976 retail configuration still
+need a contemporary cross-reference before assigning the 16 oz claim to 5178.
+
+API readback found 5178 at 1960–1985, latest source 295 (Zeus 1985). Prepare
+the 1988 end-year attestation and its source 422, attributing the 17 mm inside
+width and 520 g to the Nashbar 27-inch offering and keeping the maker's
+published sizes, dimensions and weights distinct. The listing dates retail
+availability and leaves production dates open. This review was read-only.
+
 ## Super Champion Alpine 700C rim advertisement — 2026-12-01
 
 Added rim **12926**, Wolber Super Champion Alpine, 700C, for the

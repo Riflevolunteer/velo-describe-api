@@ -200,6 +200,32 @@ SR's [1994 lineup, printed p. 35](https://www.bikecatalogs.com/download/2243#pag
 - Previous description: `Reversible 10° threadless stem, AC4C melt-forged and T6-treated I-beam. 25.4mm listed inner steerer diameter, 90/110/130/150mm extension, 216g, polished silver (AB) or black (BL), Japan. Lineup code HP-COS-350.`
 - Applied description: `Reversible 10° threadless AC4C-T6 melt-forged I-beam; 90/110/130/150mm extension, 216g, polished silver (AB) or black (BL), Japan. HP-COS-350: 25.4mm steerer ID; the paired DuoTrack 9001 implies 28.6mm OD. The feature table prints 26.8mm OD.`
 
+The [1988 Nashbar follow-up](#1988-nashbar-cts-component-listing--2026-12-03)
+records the later retirement of 11310 and the standalone CTS evidence.
+
+### 1988 Nashbar CTS component listing — 2026-12-03
+
+[Bike Nashbar Spring 1988, p. 52 item N](https://drive.google.com/file/d/1a93988JbJO2Sn9v8pOBZB5U4Z4plTAdh/view#page=52),
+source 422, lists and pictures the standalone Sakae CTS quill stem. The
+light-alloy stem has hex-bolt hardware and retailer stock code `SR-CTS`
+with diameter and extension suffixes. The listing gives 40, 80 and 100 mm
+extensions and either 22.2 mm or 0.833 in quill diameters. It advertises
+180 mm length generally and specifies 150 mm length for the 100 mm extension
+with the 22.2 mm quill. The listing's 330 g weight has no configuration key.
+
+The listing establishes independent component evidence for the CTS with a
+100 mm extension. The [1989 Fuji table](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1989-fuji-catalog-p32.webp)
+corroborates the CTS 100 name on the Roubaix and Club Fuji and leaves the
+quill dimensions unspecified. Former CTS-100 record 11310 used only Fuji
+bike fitment (source 412) and was removed in the [fitment-only cleanup](cross-catalog-notes.md#fitment-only-removal-applied-and-validated).
+The API returned no row for 11310 and still shows CT Custom 8234 at
+1978–1989, source 246. The 1980 maker sheet's 100 mm CT Custom also used a
+150 mm quill and listed a 22.2 mm option. Nashbar's CTS name and the wider
+standalone range justify preparing a component proposal, with the overlap
+checked before restoring 11310 or expanding 8234. The exact relationship
+with the unnumbered 1994 CTS Road still needs a cross-reference. This review
+was read-only.
+
 ## 1994 seatposts — catalogue reconciliation, 2026-11-28
 
 The [1994 SR SunTour Sales Manual](https://www.bikecatalogs.com/download/2243#page=32), source 583, gives length, diameter, weight, finish and factory on printed p. 30 (PDF p. 32). The [lineup on p. 35](https://www.bikecatalogs.com/download/2243#page=37) adds the `SP-` prefixed codes `SP-MTE-330`, `SP-MTE-335`, `SP-MTE340` and `SP-MTE345`. The [1993 SR catalogue p. 18](https://www.mtb-kataloge.de/Bikekataloge/PDF/SunTour/SunTour93.pdf#page=18), source 278, pictures SP-MTE-315HG2 TCO, SP-MTE-325 TCO Sport, SP-MTE-335, SP-FXE-100DM and CTE-100.

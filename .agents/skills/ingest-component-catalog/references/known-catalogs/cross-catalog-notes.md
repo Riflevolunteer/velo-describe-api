@@ -397,7 +397,7 @@ Source/variant conflicts kept as recorded: 1976 GB Menton is printed 17 × 4⅛ 
 
 **Brake and drivetrain spot-check, 2026-11-24:** Live readback confirms that Evian Racer 9340 already describes the folio 28 black centre-pull and covers 1976; the previous scratch snapshot search missed this row. Universal CX/51/61/68 calipers 1086/1080/1081/1082, CX lever 475, Weinmann 500 and Vainqueur 999 8636/7929, Regina Record Oro and Oro chains 1381/1382, TA 104/106 rings 1301/1302 and 314/344/374 axles 8839/144/8840, Stronglight 49D crank 1895 and 34/65 bottom brackets 153/155, and Campagnolo Super Record bottom bracket 19 all cover 1976 and already carry the identifying details checked against folios 23–39. The TA ring tooth ranges in the retailer offer are narrower than the existing manufacturer ranges, not corrections to them. No database changes were made in this spot-check.
 
-**Additional HP rim width lead, 2026-11-24:** Frank Berto's [wheel-upgrading guide, photo 11-3](https://notfine.com/bikes/books/Bicycling%20magazine%27s%20complete%20guide%20to%20upg%20-%20Berto%2C%20Frank%20J.pdf) labels a later Wolber Super Champion Model 58 cross-section as 17 mm. This is suggestive alongside Holdsworthy's uncoded 17 mm listing, but the 1976 listing does not specify the measurement convention or wheel size; the 1981 Model 58 lists 22.5 mm and the live 5178 description also has a different width. The later photograph is not a dated 1976 crosswalk. The existing hold remains and no DB change was made.
+**Additional HP rim width lead, 2026-11-24, updated 2026-12-03:** Frank Berto's [wheel-upgrading guide, photo 11-3](https://notfine.com/bikes/books/Bicycling%20magazine%27s%20complete%20guide%20to%20upg%20-%20Berto%2C%20Frank%20J.pdf) labels a later Wolber Super Champion Model 58 cross-section as 17 mm. The [Nashbar follow-up](wolber.md#model-58-inside-width-and-1988-availability--2026-12-03) establishes 17 mm as an inside width for the 27-inch Model 58, consistent with the larger overall widths in Holdsworthy 1981 and the Wolber maker drawing. The 1976 listing still needs a model and diameter crosswalk before its 16 oz claim can be assigned to 5178.
 
 **Super Champion HP rim identity review:** [1976 folio 68](https://ebykr.com/library/holdsworth-1976-aids-catalog/) offers a new 16oz, hollow 17mm Super Champion HP rim with serrated sides and ferruled holes, without a maker model code, wheel size or definition of the 17mm dimension. Live rim inventory includes high-pressure Model 58 5178, Gentleman 5183/5184 and unidentified blue-label clincher 5175. The [blue-label specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=63BEA9A0-586D-4218-A068-64AB5A3F8978) has no recorded width or date; its label alone does not establish the 1976 listing's identity. [1975 folio 68](https://ebykr.com/library/holdsworth-1975-aids-catalog/) lists only tubular Super Champion models; the 1976 seller's “new” wording does not establish a manufacturing introduction date. The [1980 Bike Warehouse catalogue](https://ebykr.com/library/bike-warehouse-1980-catalog/) separately lists a 16mm-inside Super Champion clincher and a Gentleman, but does not crosswalk either to the 1976 listing. Do not insert an HP row or transfer its specifications to an existing candidate without a model/size crosswalk. The [1976 Palo Alto listing](https://ebykr.com/parts/fiamme-ergal-yellow-label-rim/) separately attests Fiamme Ergal at 290g; Holdsworthy folio 69 offers Ergal at 10½oz and 28/36 holes, but does not establish the maker code 01 or the exact version represented by 4992. Keep its current independent specifications unchanged pending a crosswalk.
 
@@ -6297,14 +6297,19 @@ the Sugino group report lists nine previously classified configuration or
 generation pairs, none involving these changed rows, and Swallow has no group.
 Task-owned scan, inventories and SQL were removed after validation.
 
-Other reviewed offerings remain at family-level or ambiguous: Sugino Aero
-Tour may correspond to 1964 AT but no manufacturer crosswalk is established;
-Sakae CTS/MTS/MTE, Ritchey Force I/II, Tioga Prestige/T-Bone, uncoded
-Specialized hubs, Matrix ISO variants, Vetta Racing/Touring and Selle Italia
-Turbo Ventilated cannot safely select a specific existing variant. Wolber Type
-58's 17 mm inside width differs from 5178's recorded 13.6 mm, and the HED
-disc's composite description does not establish its material or the identity
-of carbon-disc 6969. Campagnolo rim and Ritchey tyre weight discrepancies do
+The [Model 58 follow-up](wolber.md#model-58-inside-width-and-1988-availability--2026-12-03)
+identifies the Type 58 as 5178 and clarifies the dimensions. Nashbar's 17 mm
+is inside width and 5178's 13.6 mm is section height. The
+[Sakae CTS follow-up](sakae-ringyo.md#1988-nashbar-cts-component-listing--2026-12-03)
+records the independent listing and available configurations.
+
+Other reviewed offerings remain at family-level or ambiguous. Sugino Aero
+Tour may correspond to 1964 AT and still needs a manufacturer crosswalk.
+Sakae MTS/MTE, Ritchey Force I/II, Tioga Prestige/T-Bone, uncoded Specialized
+hubs, Matrix ISO variants, Vetta Racing/Touring and Selle Italia Turbo
+Ventilated still need specific variant identification. The HED disc's
+composite description leaves its material and match to 6969 open.
+Campagnolo rim and Ritchey tyre weight discrepancies do
 not independently establish a new configuration. Panaracer tubular weights
 have no model key; retailer stock numbers do not supply one. The prior
 decisions on house wheels/tyres and Nashbar bikes remain in force.
