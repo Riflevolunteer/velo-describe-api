@@ -599,7 +599,7 @@ For restoration, guard on the applied dates and sources and restore the prior da
 #### S-1 magazine advertisement and catalogue photo — 2026-12-03
 
 Serenissima's [SunTour S-1 advertisement](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_1993_june_-_suntour_main_image.jpg),
-archived as the June 1993 issue of [*La Bicicletta*](https://www.disraeligears.co.uk/site/la_bicicletta_1993_january_-_suntour.html),
+archived under 1993 in [*La Bicicletta*](https://www.disraeligears.co.uk/site/la_bicicletta_1993_january_-_suntour.html),
 uses a monochrome crop of the same group photograph reproduced in the
 [1994 SR SunTour sales manual, printed p. 19](https://www.bikecatalogs.com/download/2243#page=21)
 (source 583). The three rear derailleurs are in the same order and positions.
@@ -612,16 +612,36 @@ RD-S110-GXB and RD-S120-SSB, and the X-Press shifter as SL-S110-R5. The ad
 attests the pictured configurations in 1993. The 1994 table supplies the
 explicit seven-speed S110 and five-speed S120 and X-Press ratings.
 
-Public API readback showed **12787**, **12788** and **12777** at 1994–1994,
-all source 583. Prepare 1993–1994 bounds for those three rows based on the
-shared photograph, keeping the source 583 specifications attributed to 1994.
+Fresh scan comparison confirmed the shared photograph. The archive's heading
+says January 1993, while its date field and image filename say June 1993.
+The visible ad carries no issue month, so record the year only.
+
+**Applied and validated on user approval, 2026-12-03.** The guarded update
+moved **12787**, **12788** and **12777** from 1994–1994 to 1993–1994. Source
+583 documents the specifications. The S120 description already attributed its
+five-speed rating to 1994. The other two descriptions now explicitly date
+their ratings to the same manual.
+
+| Component | Previous description | Applied description |
+| --- | --- | --- |
+| 12777 | `Right five-speed X-Press Ultra shifter for the S-1 system.` | `Right X-Press Ultra shifter for the S-1 system. The 1994 manual specifies five speeds.` |
+| 12787 | `7-speed chainstay-mount rear derailleur with index cam, 38T capacity and 30T max sprocket. Photo and lineup call it RD-S110-GXB; the group table gives RD-S110-SSZ.` | `Chainstay-mount rear derailleur with index cam. The 1994 manual gives 7 speeds, 38T capacity and a 30T max sprocket. Its photo and lineup say RD-S110-GXB. Its group table says RD-S110-SSZ.` |
+
+Exact readback verified all three specifications, both year bounds, source
+583 and zero bike links. The update affected three rows and replay affected
+zero. SunTour near-duplicate checks found zero pairs before and after. The
+integrity report returned zero errors and the baseline 1,978 review findings.
+Across 24,866 specs the generator comparison matched the baseline, with the
+same 15 pre-existing lost proposals and zero gained or changed mappings.
+To reverse, verify the applied values and restore the 1994 start on all three
+rows and the previous descriptions in the table.
+
 The ad leaves the code conflicts open. Printed p. 19 captions the middle
 rear `RD-S110-GXB` and prints `RD-S110-SSZ` in the table. The table and
 photo caption agree on `SL-S110-R5`, while the [p. 36 compatibility chart](https://www.bikecatalogs.com/download/2243#page=38)
 calls the X-Press control `SL-S100-R5` and pairs it with RD-S120 and
 FW-S100-5. The ad does not identify the loose twist-shifter specimen 6370 or
-settle the reported seven-speed S120 specimen from 1992. This review was
-read-only.
+settle the reported seven-speed S120 specimen from 1992.
 
 ## Sprint CB-7600/CB-8600 brake reach review — 2026-11-27
 
