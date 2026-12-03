@@ -1294,6 +1294,7 @@ const COMPONENT_OVERRIDES = {
     'shimano l 513 ss': [{ bike: '110', from: 1985, to: 1985, id: 12745 }], // Shimano E692A identifies RD-L513-SS.
     'shimano l 514 sgs': [{ bike: '610', from: 1985, to: 1985, id: 12746 }], // Shimano U694A identifies RD-L514-SGS.
     'gipiemme cronosprint': [{ from: 1982, to: 1982, id: 4260 }], // 1982 Battaglin Alessandro: Crono Sprint 801 CC (1982-86), rear of the 800CC set with the 802 DD front (2369) that Marostica links; not 4261 800DS (Economy set)
+    'gipiemme sprint 610': [{ bike: 'Marostica', from: 1982, to: 1982, id: 4261 }], // 1982 Battaglin Marostica: portrait matches the 1984 G5 800DS rear; printed 610 pairs with the SX610-stamped specimen
     'campagnolo athena': [{ to: 1991, id: 4092 }, { from: 1992, to: 1992, id: 4091 }], // Athena (1988-91) / Athena RS RD-01AT;/ 1992 Bianchi (JP): 1992-range row
     'shimano 600 ultegra 8 speed': 4467, // 1992 Bianchi Virata: RD-6401 (8-speed generation, 1992-97)
     'shimano 105sc': [{ from: 1990, to: 1992, id: 4455 }, { from: 1993, id: 4456 }], // RD-1055 to 1992, RD-1056 from 1993
@@ -5107,7 +5108,9 @@ const COMPONENT_OVERRIDES = {
     // Judgement calls, 2026-10-30 (user's go-ahead).
     'sakae super light alloy with adjusting clamp': 5852, // 1981 Raleigh Super Course: SR RY-P1SL III, Royal-P1 Super Light (1970-82, SR catalogue), not the 1970 velobase 5854
     'suntour alloy pillar and clamp': [{ bike: 'MB 2 Canyon Express', id: 5935 }], // 1984 Peugeot MB 2: SunTour SP-2000, XC (1984-85 ATB post)
-    'gipiemme sprint': null, // 1982 Battaglin: bare Sprint cannot distinguish 600DD (5788) from 600BA (5789); former type 1 / 2 stubs merged into these rows
+    // 1982 Battaglin: bare Sprint names both 600DD (5788) and 600BA (5789); the Alessandro, Marostica and Vuelta portraits show
+    // the deep-fluted shaft and short black neck of 600DD (1984 G5, 1988 p. 11). Other uses stay unlinked.
+    'gipiemme sprint': [{ bike: 'Alessandro', from: 1982, to: 1982, id: 5788 }, { bike: 'Marostica', from: 1982, to: 1982, id: 5788 }, { bike: 'Vuelta', from: 1982, to: 1982, id: 5788 }, { id: null }],
     'royal alloy': null, // 1983 Peugeot UO 9: SR Royal smooth (5850) or fluted (5851), finish not printed
     'simplex 6164 dural': 5904, // 1987 Peugeot (FR) Perthus / Santé: Simplex SLJ6164
     'campagnolo chorus aero': 5742, // 1987 Peugeot (FR) Chorus: C0R2 Chorus (styled)
