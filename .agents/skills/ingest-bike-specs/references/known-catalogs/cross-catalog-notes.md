@@ -1,5 +1,20 @@
 # Cross-catalog notes catalogs processed so far
 
+## Shimano Altus derailleur fitment audit — 2026-12-03, no changes
+
+Scope: every front or rear derailleur spec linked to one of the 19 Altus derailleur rows, naming Altus, or using an Altus model code (`AT10`–`AT20`, `CT10`–`CT92`, `EF-100/110`, `DH-100/110`). Twelve specs qualify. The `AT-50` hits are cantilever brakes and levers, outside derailleur scope. Each value was checked visually against its source scan.
+
+| Specs | Bike | Printed text | Link | Result |
+|---|---|---|---|---|
+| 1560 / 1561 | 1993 Bianchi Europa, source 47, PDF p. 22 | `Shimano AT10 SIS` | 7721 FD-AT10/AT11 / 7720 RD-AT10, Altus A10 | Supported by the model code. Both rows cover the cage and clamp variants that the text leaves open. |
+| 1713 / 1714 | 1993 Bianchi Nyala, PDF p. 26 | `Shimano CT10 Dual SIS Rapidfire Plus` | 7732 FD-CT10 / 7731 RD-CT10, Altus C10 | Supported by the model code. |
+| 1730 / 1731 | 1993 Bianchi Ocelot, PDF p. 26 | `Shimano CT20 SIS Thumb shifter` | 7739 FD-CT20 / 7738 RD-CT20-GS, Altus C20 | Supported by the model code. |
+| 23776 / 23777 | 1979 Motobécane Grand Sprint, source 455, p. 14 table and p. 9 portrait | `Front and Rear SHIMANO 'Altus LT'` | 2485 EF-110/FD-AT12 / 4477 DH-110/RD-AT12, Altus-LT | Supported by the named model. |
+| 23965 / 23966 | 1980 Motobécane Grand Sprint, source 456, PDF p. 7 table | `SHIMANO ALTUS LT front and rear, downtube shifters` | 2485 / 4477 | Supported by the named model. |
+| 23652 / 23653 | 1979 Motobécane Nomade Sprint, source 455, p. 3 portrait and p. 13 table | Portrait `Shimano "ALTUS ST/RS" with stem shifters`. The table reads `Front: SHIMANO ALTUS ST/RS`, then a malformed `Rear: stem shifters`. | NULL / NULL | **User decision 2026-12-03: keep both unlinked.** |
+
+Nomade Sprint reasoning: Altus-ST has a front, EF-100 2484, and a rear, DH-100 4476. Shimano-RS DH-500/510, 4443, is a rear only. `ST/RS` could name an Altus-ST front with an RS rear, or two alternative rears with the front unnamed. The main photo shows a short-cage rear too small to distinguish DH-100 from DH-500, and the crank close-up crops off the front derailleur. Disraeli Gears' RS12 page describes RS as a Skylark-derived steel rear with the Centeron lever on the outer plate. A legible close-up showing that body, or the Altus-ST body, would reopen the rear decision. The existing scoped null overrides already encode this hold. No other bike spec lists Altus derailleurs by code without the Altus name. The audit made no CSV, live-spec, link or generator changes.
+
 ## Random bike-spec link audit — 2026-12-02
 
 Read-only draw from live bikes with at least one non-NULL `bike_spec.component_id`. Drew 10 distinct bike IDs using MySQL `RAND(641879493)` and audited all 64 links on those bikes. The table preserves the draw order and uses `bike_spec_id → component_id`. Verified links are supported at the model or family level represented by their target. Maker component catalogues cross-reference model designations and distinguish variants. The bicycle catalogue supplies fitment evidence in every case. The audit verified 47 links and flagged 17, including two that apply only to the 10-speed build of a shared 5/10-speed bike record. The recorded spec and component IDs reconcile one-to-one with the live sample.
