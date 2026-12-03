@@ -596,6 +596,33 @@ For restoration, guard on the applied dates and sources and restore the prior da
 - **2664** `ATB front, clamp-on 28.6 / 31.8 / 34.9mm, 24T capacity, 112g (28.6mm); XC-Expert MD, new for 1993`
 - **4714** `Long-cage 7-speed rear derailleur for a special chainstay braze-on; built-in index cam and direct-link cable routing. 30T max sprocket; 34T capacity in Sutherland, 38T in the 1994 manual. Measured 345g.`
 
+#### S-1 magazine advertisement and catalogue photo — 2026-12-03
+
+Serenissima's [SunTour S-1 advertisement](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_1993_june_-_suntour_main_image.jpg),
+archived as the June 1993 issue of [*La Bicicletta*](https://www.disraeligears.co.uk/site/la_bicicletta_1993_january_-_suntour.html),
+uses a monochrome crop of the same group photograph reproduced in the
+[1994 SR SunTour sales manual, printed p. 19](https://www.bikecatalogs.com/download/2243#page=21)
+(source 583). The three rear derailleurs are in the same order and positions.
+The left long-cage unit has the black `Index Adj.` cover, the middle long-cage
+unit has an exposed silver plate and a curved cage with a projecting tip, and
+the third has a very short cage with a round opening around the lower pulley.
+The same two freewheels and right-hand X-Press shifter sit directly above them.
+The catalogue captions identify these rear derailleurs as RD-S100-GXB,
+RD-S110-GXB and RD-S120-SSB, and the X-Press shifter as SL-S110-R5. The ad
+attests the pictured configurations in 1993. The 1994 table supplies the
+explicit seven-speed S110 and five-speed S120 and X-Press ratings.
+
+Public API readback showed **12787**, **12788** and **12777** at 1994–1994,
+all source 583. Prepare 1993–1994 bounds for those three rows based on the
+shared photograph, keeping the source 583 specifications attributed to 1994.
+The ad leaves the code conflicts open. Printed p. 19 captions the middle
+rear `RD-S110-GXB` and prints `RD-S110-SSZ` in the table. The table and
+photo caption agree on `SL-S110-R5`, while the [p. 36 compatibility chart](https://www.bikecatalogs.com/download/2243#page=38)
+calls the X-Press control `SL-S100-R5` and pairs it with RD-S120 and
+FW-S100-5. The ad does not identify the loose twist-shifter specimen 6370 or
+settle the reported seven-speed S120 specimen from 1992. This review was
+read-only.
+
 ## Sprint CB-7600/CB-8600 brake reach review — 2026-11-27
 
 SunTour's [1987 Sprint 9000 leaflet](https://www.radiolabworks.com/bikes/catalogs/Suntour%201987%20Sprint%209000%20Leaflet.pdf) lists CB-7600 short reach and CB-8600 standard reach in the same group; the [1988 English catalogue, p. 5](https://ebykr.com/library/suntour-catalog-1988/) specifies 40–50 mm and 47–57 mm respectively. The 306 g pair weight is explicitly for CB-7600. Current 1042 is 1985–88, group 66 Sprint, and contains a 316 g Sprint-marked VeloBase specimen; 7850 is 1987–88, group 147 Sprint 9000, and has no bike links. The maker evidence puts both codes in Sprint 9000 by 1987 but does not establish when CB-8600 first appeared. Existing 1986 Pro Miyata brake spec 18789 links 1042 on a period-based Sprint identification; neither the bicycle wording nor the 1987 catalogue independently establishes its exact code or reach.
