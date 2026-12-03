@@ -730,11 +730,22 @@ of the 1991 scan conflicts with the page image. The remaining specimen lead
 needs a direct bore measurement or a model-specific maker listing to support
 an additional size.
 
-Public API readback confirmed 2634 at 1989–1991, source 86, with both mounting
-types, the 28.6 mm clamp, the two weights and the unqualified 16T capacity.
-Prepare a description update that adds the oval-chainring qualification from
-1990. There is no new evidence for a date or bike-fitment change. This review
-was read-only.
+Fresh inspection of printed p. 26 confirmed that the 16T and 12T figures
+share one specification block for both mounts.
+
+**Applied and validated on user approval, 2026-12-03.** Updated **2634**
+and moved its latest source from 86 (1989 SunTour road catalogue) to 385.
+
+- Previous description: `GPX double front derailleur: FD-GP00-SSB braze-on, 96 g; FD-GP00-SSH clamp-on, 28.6 mm, 99 g. Low-normal parallelogram, sealed pivots, heat-treated chrome cage, 16T capacity.`
+- Applied description: `GPX double front derailleur: FD-GP00-SSB braze-on, 96 g; FD-GP00-SSH clamp-on, 28.6 mm, 99 g. Low-normal parallelogram, sealed pivots, heat-treated chrome cage, 16T capacity (12T with an oval chainring, 1990 specification).`
+
+One row changed and replay affected zero. Exact live readback verified the
+223-character description, source 385, 1989–1991 model years and the existing
+family-level link to 1989 Bianchi Brava spec **18447**. The quality report
+returned zero errors and the baseline 1,978 review findings. The preflight
+SunTour front-derailleur near-duplicate check found zero pairs. The generator
+reads component titles and categories for matching. To reverse, verify the
+applied values and restore the previous description and source 86.
 
 ## SunTour GPX shifter family review — 2026-11-27
 
