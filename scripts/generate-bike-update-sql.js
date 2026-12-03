@@ -6016,7 +6016,9 @@ const COMPONENT_OVERRIDES = {
     // German Motobecane 1986, printed panels pp.3-15; reviewed identities in brand notes.
     "mavic ma 40 black anodised": [{"bike":"C662E Super Record","from":1986,"to":1986,"id":5077}],
     "mavic mod e alloy racing rims": [{"bike":"C502 Le Champion","from":1986,"to":1986,"id":5087}],
-    "rigida alliage 13x20": [{"bike":"C221","from":1985,"to":1985,"id":9895},{"bike":"C150","from":1985,"to":1985,"id":9895},{"bike":"C150DA","from":1985,"to":1985,"id":9895}], // Motobecane FR c.1984-85, pp.10-11; provisional DB year1985; brand notes.
+    // C221 prints no wheel size (table and portrait caption say only Michelin Elan), so it stays off the 700C row (user decision 2026-12-03).
+    "rigida alliage 13x20": [{"bike":"C221","from":1985,"to":1985,"id":null},{"bike":"C150","from":1985,"to":1985,"id":9895},{"bike":"C150DA","from":1985,"to":1985,"id":9895}], // Motobecane FR c.1984-85, pp.10-11; provisional DB year1985; brand notes.
+    "rigida 13 20 700c": [{"bike":"EC185 Mirage 8","from":1989,"to":1989,"id":9895}], // 1989 Programm 89 Mirage 8 sheet: RIGIDA-Felgen 13/20 700c (9895 extended to 1989, user decision 2026-12-03).
     "mavic ssc": [{"bike":"Spécial Pro","from":1985,"to":1985,"id":null}], // Motobecane FR c.1984-85, pp.10-11; provisional DB year1985; brand notes.
     "rigida 27 inch alloy (15 21)": [{"bike":"Mirage","from":1985,"to":1985,"id":5154}], // 1985 Motobecane general catalogue p.6; brand notes.
     "wolber 700c arc en ciel anodized 345gm": [{"bike":"Grand Record","from":1985,"to":1985,"id":5180}], // 1985 Motobecane general catalogue p.6; brand notes.

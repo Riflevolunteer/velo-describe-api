@@ -325,7 +325,7 @@ CX500/CXC500 identity precedent), HutchinsonHP22→10972 (700C wheels explicitly
 printed, unlike unresolved27-inch cases). All dates/categories fit1989.
 Remaining values stay text: SakaeCAC single50T does not establish a complete
 code and loaded CAC rows are1982-only; Huret-Rival SDS8/8/handlebar index lever
-lack a unique maker-code crosswalk; Rigida1320 700C9895 ends1987. Generic Atom
+lack a unique maker-code crosswalk; Rigida1320 700C9895 then ended1987; it was extended to1989 and EC185 linked on 2026-12-03 ([Rigida audit](cross-catalog-notes.md#rigida--ava-rim-fitment-audit--2026-12-03-two-corrections-applied)). Generic Atom
 hubs, alloy post/stem, saddle, bars/headset/levers and uncoded13–32T cluster
 remain unlinked. No component creation, date change or merge performed.
 
