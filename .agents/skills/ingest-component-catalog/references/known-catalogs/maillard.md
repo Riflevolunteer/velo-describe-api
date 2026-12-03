@@ -1,5 +1,11 @@
 # Maillard catalogs processed so far
 
+## 600 SH sprocket interchange in Sutherland’s handbook — 2026-12-03
+
+The 1995 sixth edition of *Sutherland’s Handbook for Bicycle Mechanics*, PDF pp. 141–142, has separate service rows for five-speed and narrow six-speed 600 SH. The table labels the MG inner sprocket options 15–30T and 32T and the narrow six-speed outer positions MH 14–20T. Note A specifies that the wide-flange 700 fifth-position sprocket fits the five-speed 600 SH directly and is too wide for the six-speed. It calls for spacer 2261 to fit an MH outer sprocket to the five-speed. The 1990 fifth edition carries the same interchange note on printed p. 4-13. The Peugeot–Maillard workshop board corroborates the MG and MH families and spacer reference, with a shorter list of pictured tooth counts. [Sixth edition chart](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=141) · [Sixth edition note A](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=142) · [Fifth edition](https://pdfcoffee.com/sutherlands-handbook-5th-edition-5-pdf-free.html).
+
+The public API confirms **8130** five-speed and **8131** six-speed compact both at 1982–87. Their descriptions record catalogue ratios and chain spacing. The handbook supplies service compatibility for a description update and leaves retail end dates and the 1987 Comete fitment unresolved. Retain the period ratio examples as distinct from service combinations. [Earlier workshop evidence](#peugeot-helicomatic-600-sh-workshop-board--2026-11-22).
+
 ## Peugeot Helicomatic 600 SH workshop board — 2026-11-22
 
 The [Peugeot–Maillard workshop board](https://cdn.shopify.com/s/files/1/1041/1160/products/DSC_0217_326099e0-6935-45d7-8cad-a6b6bcd9c952.jpg?v=1603008687)
