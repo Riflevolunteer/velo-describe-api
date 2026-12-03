@@ -1,5 +1,22 @@
 # Battaglin catalogs processed so far
 
+## Gipiemme Sprint seatposts and Marostica rear derailleur — 2026-12-03
+
+The catalogue's model sheets and portraits provide fitment evidence for four currently unlinked specs. The enlarged Ebykr scans show the same model sheets as source **268**, filed under 1982 from its 1981–82 price list. The archive's approximate 1981 label supplies no separate model year. [Battaglin catalogue scans](https://ebykr.com/library/battaglin-catalog-about-1981/).
+
+| Bike | Live spec and value | Proposed component | Original portrait and spec |
+|---|---|---|---|
+| Alessandro 759 | 12939 `Gipiemme Sprint` | 5788 Gipiemme Crono Sprint 600DD | [Scan 8](https://ebykr.com/wp-content/uploads/2026/11/ebykr-battaglin-catalog-about-1981-p08-scaled.webp) · [scan 9](https://ebykr.com/wp-content/uploads/2026/11/ebykr-battaglin-catalog-about-1981-p09-scaled.webp) |
+| Marostica 760 | 12958 `Gipiemme Sprint` | 5788 Gipiemme Crono Sprint 600DD | [Scan 10](https://ebykr.com/wp-content/uploads/2026/11/ebykr-battaglin-catalog-about-1981-p10-scaled.webp) · [scan 11](https://ebykr.com/wp-content/uploads/2026/11/ebykr-battaglin-catalog-about-1981-p11-scaled.webp) |
+| Vuelta 1185 | 20101 `Gipiemme Sprint` | 5788 Gipiemme Crono Sprint 600DD | [Scan 12](https://ebykr.com/wp-content/uploads/2026/11/ebykr-battaglin-catalog-about-1981-p12-scaled.webp) · [scan 13](https://ebykr.com/wp-content/uploads/2026/11/ebykr-battaglin-catalog-about-1981-p13-scaled.webp) |
+| Marostica 760 | 12956 `Gipiemme Sprint 610` | 4261 Gipiemme Crono Sprint 800DS | [Scan 10](https://ebykr.com/wp-content/uploads/2026/11/ebykr-battaglin-catalog-about-1981-p10-scaled.webp) · [scan 11](https://ebykr.com/wp-content/uploads/2026/11/ebykr-battaglin-catalog-about-1981-p11-scaled.webp) |
+
+All three seatpost portraits show a silver shaft with long, deep dark flutes and a short black neck and clamp. Gipiemme's October 1984 G5 identifies that construction as **600DD**. Its 1988 catalogue repeats the construction and explicitly names it **DD 600 Sprint**, beside the long black neck of BA 600 Cronobagarre. The c. 1986–87 maker spread also distinguishes the shallow-fluted 600BA and the smooth 600SS. The bike photos leave diameter unspecified. This supplies the visual identification that the earlier wording-only review lacked. [1984 G5](https://www.disraeligears.co.uk/site/00_main_images/gipiemme_catalogue_1984_-_page_g5_main_image.jpg) · [1988 p. 11](https://www.disraeligears.co.uk/site/00_main_images/gipiemme_catalogue_1988_-_page_011_main_image.jpg) · [c. 1986–87 scan 7](https://www.disraeligears.co.uk/site/00_main_images/catalogo_gipiemme_-_8_times_world_champions_scan_007_main_image.jpg).
+
+Marostica scan 11 places **Sprint 610** under `Cambio` and **Gipiemme Modolo Sporting** under `Freni`. The portrait shows the short derailleur cage with a curved opening beside the lower pulley and a long rectangular parallelogram badge. G5 illustrates the matching Gipiemme derailleur as the rear of Economy set **800DS**. The G4 Aero **800CS** has a similar outline, so the strongest distinguishing detail is the printed `610` paired with the visible **SX610** stamp on the G5-style Gipiemme-badged specimen. The stamp itself is too small to read in the bike portrait. The proposed link is a model identification from the combined evidence. [1984 G5](https://www.disraeligears.co.uk/site/00_main_images/gipiemme_catalogue_1984_-_page_g5_main_image.jpg) · [1984 G4](https://www.disraeligears.co.uk/site/00_main_images/gipiemme_catalogue_1984_-_page_g4_main_image.jpg) · [Stamped specimen](https://www.velobase.com/CompImages/RDerailleur/79F54A50-6E97-4B98-B18E-01BE075F07BE.jpeg).
+
+Public API readback confirmed four NULL links and the separate Sporting brake link **12959 → 888**. The proposed components are already live, **5788** at 1982–88 and **4261** at 1980–84. Use the existing IDs and retain the original fitment wording and source when preparing the guarded links. The review made no database or generator changes. [Gipiemme component notes](../../../ingest-component-catalog/references/known-catalogs/gipiemme.md#battaglin-sprint-model-cross-reference--2026-12-03).
+
 ## Generic linked wording review — 2026-11-30, no changes
 
 Under the rule that a linked spec must name its part, every linked 1982

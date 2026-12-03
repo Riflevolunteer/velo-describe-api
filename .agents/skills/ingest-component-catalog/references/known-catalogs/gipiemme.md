@@ -1,5 +1,11 @@
 # Gipiemme catalogs processed so far
 
+## Battaglin Sprint model cross-reference — 2026-12-03
+
+Gipiemme's October 1984 catalogue G5 pictures the deep-fluted 600DD seatpost. Printed p. 11 of the 1988 catalogue calls the same configuration DD 600 Sprint and shows the deep rounded flutes, short black neck and black clamp. The c. 1986–87 seatpost plate distinguishes the smooth 600SS Sprint. The 1988 BA 600 and the earlier shallow-fluted 600BA also give comparison shapes. This distinguishes the catalogue portraits of the three 1982 Battaglin bikes that print `Gipiemme Sprint` by name. The proposed links use the existing **5788** row. [1984 G5](https://www.disraeligears.co.uk/site/00_main_images/gipiemme_catalogue_1984_-_page_g5_main_image.jpg) · [1988 p. 11](https://www.disraeligears.co.uk/site/00_main_images/gipiemme_catalogue_1988_-_page_011_main_image.jpg) · [c. 1986–87 scan 7](https://www.disraeligears.co.uk/site/00_main_images/catalogo_gipiemme_-_8_times_world_champions_scan_007_main_image.jpg).
+
+G5 also identifies the Economy rear derailleur as part of set **800DS**. The photographed Gipiemme-badged specimen corresponding to that illustration has **SX610** stamped beside the faceplate. That stamp corroborates Battaglin's `Sprint 610` name and the body and cage visible in the Marostica portrait. The September 1981 Simplex catalogue supports the period availability of the SX610 design. October 1984 is the directly coded Gipiemme catalogue reference and the proposed 1982 link uses the earlier bike evidence. [Gipiemme-badged specimen](https://www.velobase.com/CompImages/RDerailleur/79F54A50-6E97-4B98-B18E-01BE075F07BE.jpeg) · [Simplex September 1981 catalogue](https://www.disraeligears.co.uk/site/simplex_-_derailleurs_specialites_1981.html) · [Battaglin fitment proposal](../../../ingest-bike-specs/references/known-catalogs/battaglin.md#gipiemme-sprint-seatposts-and-marostica-rear-derailleur--2026-12-03).
+
 ## Tecno wheel duplicate review — 2026-11-25 (read-only)
 
 The [1995 Gipiemme catalogue](https://gipiemme.com/wp-content/uploads/2023/11/GIPIEMME-Catalogo-1995.pdf), source 423, distinguishes these near-title pairs. Page numbers below are printed pages (PDF pages are one higher). Do not merge solely on title similarity. None of the eight rows had bike-spec links at review.
@@ -637,6 +643,8 @@ Other leads checked:
   repeats the Marostica Sprint 610 rear and Vuelta Cronospecial headset values
   in the held 1982 Battaglin material. The website's approximate date supplies
   no manufacturer code key or independent reason to change the held dating.
+
+See the [later model cross-reference](#battaglin-sprint-model-cross-reference--2026-12-03) for the photo evidence that supports preparing the four Battaglin fitment links.
 
 Live readback confirmed 1595 Special 600100 (1978–83), 3353 Sprint 400SA
 (1982–88), 3753 Sprint 300SA (1982–87) and the existing Sprint seatpost records.
