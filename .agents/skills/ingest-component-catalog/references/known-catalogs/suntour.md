@@ -690,6 +690,25 @@ Retain 1989–91 as the documented model-year range for 2634 and record the earl
 
 A second retailer, Der Ritzler, claims 31.8 mm for its FD-GP00-SSH, stock g0004319. The recovered product photos show the hinged clamp from two angles and the Maeda, Japan and VIA marks inside the cage. Neither photo shows a legible size stamp or a scale across the bore. Request a bore measurement of that specimen to verify the claim. [Retailer listing](https://en.der-ritzler.de/collections/new-hits/Products/suntour-gxp-front-derailleur-31-8mm-clamp) · [Rear cage and clamp](https://en.der-ritzler.de/cdn/shop/files/suntour-gxp-umwerfer0064.jpg?v=1737117948) · [Inside clamp](https://en.der-ritzler.de/cdn/shop/files/suntour-gxp-umwerfer0065.jpg?v=1737117949)
 
+### GPX oval chainring capacity and clamp comparison — 2026-12-03
+
+The [1990 maker catalogue, printed p. 26](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1990_-_page_26_main_image.jpg)
+(source 385) lists FD-GP00-SSH at 28.6 mm and 99 g, and FD-GP00-SSB
+braze-on at 96 g. It specifies 16T capacity and **12T with an oval chainring**.
+The original [1991 printed p. 20](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1991_-_page_20_main_image.jpg)
+(source 509) confirms the same clamp, weights and 16T figure. It leaves the
+oval-chainring figure unspecified. The 1990 and 1991 catalogues both support
+28.6 mm for the documented clamp. The 31.8 mm value in the search transcription
+of the 1991 scan conflicts with the page image. The remaining specimen lead
+needs a direct bore measurement or a model-specific maker listing to support
+an additional size.
+
+Public API readback confirmed 2634 at 1989–1991, source 86, with both mounting
+types, the 28.6 mm clamp, the two weights and the unqualified 16T capacity.
+Prepare a description update that adds the oval-chainring qualification from
+1990. There is no new evidence for a date or bike-fitment change. This review
+was read-only.
+
 ## SunTour GPX shifter family review — 2026-11-27
 
 The [1989 SunTour GPX catalogue scans](https://equusbicycle.com/bike/suntour/suntourscans.html) are source 86 for 6286 SL-GP00-B (braze-on, 80 g) and former 6287 SL-GP00-C (28.6 mm clamp-on, 100 g), AccuShift I.F.C. versions. The separate 11098 SL-GP10-B/C is sourced to the [1991 equipment catalogue](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1991.html) and described as AccuShift Plus; it carries a 1990–91 range. Different codes alone do not establish the redesign or a precise changeover, so retain that family separately pending a component-level crosswalk. Before the merge none of the three records had bike links.

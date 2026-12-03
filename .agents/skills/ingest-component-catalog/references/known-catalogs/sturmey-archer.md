@@ -61,6 +61,33 @@ The transaction inserted one component and updated one. Replay affected zero row
 
 For restoration, verify the current fields, then restore 10020's end year of 1988, source 391 and original description `5-speed hub sold with control levers, cables and hardware, 18T sprocket standard, 36H, 1033g`. Check 12927's UUID `6f692f40-e5d6-4e76-9d80-ee0248dc2a53`, description and references before removing the added row.
 
+### Bike Warehouse SA-5H 1980 listing — 2026-12-03
+
+[Bike Warehouse No. 16 (1980), printed p. 14 / scan 15](https://ebykr.com/wp-content/uploads/2026/11/ebykr-1980-bike-warehouse-catalog-p15-scaled.webp)
+lists stock `SA-5H` at $38.90 as a five-speed Sturmey-Archer hub with dual
+levers, cables and hardware. It labels the offer new to the catalogue.
+[No. 21 (1981), printed p. 29](https://archive.org/download/bike-warehouse-catalog-21-1981/page/n29.jpg)
+uses the same stock code and repeats the artwork, including the perforated
+lever plates and coiled cables. It prints 36 holes, an 18T standard sprocket,
+115 mm, 1033 g and the five gear ratios as −33⅓%, −21.1%, direct, +26.6% and
++50%. This establishes the retailer's offer from 1980 through 1981. The
+115 mm dimension and the ratios are specified in the 1981 edition.
+
+The [1980 Sturmey-Archer trade catalogue, printed p. 17](https://www.icenicam.org.uk/library/Sturmey-Archer/Catalogue_1980.pdf)
+lists the same ratios and 114.3 mm nominal over-locknut spacing for its
+S5. The HSA 270 shell and HSA 317/318 pinions in the factory drawing
+identify the S5/1 configuration. This makes S5/1 a plausible match for the
+retail kit. The 1981 art has no legible factory suffix or part number, and
+the ratios also match the S5/2. Keep the retail identification until a
+labelled kit or a retailer-to-factory cross-reference confirms the suffix.
+The Brügelmann chrome-shell listing remains a separate identification.
+
+Public API readback shows 10020 at 1981–1981, source 315, with the 36H, 18T
+and 1033 g claims already recorded. Prepare a guarded 1980–1981 date
+correction and add the 1981 figures with their edition attribution. Keep
+source 315 as the later, more detailed catalogue and cite No. 16 for the
+1980 date. This review was read-only.
+
 ## S5/2 and Five Speed Alloy service sheet — review 2026-11-24
 
 The undated [five-page maker service sheet](https://hadland.wordpress.com/wp-content/uploads/2012/07/s52.pdf) gives five ratios (66.7/78.9/100/126.6/150%), 13–22T sprockets and two indicator rods (p.1). Page 4 identifies S5/2 chrome shell assemblies HSA 333/334 (28/36 holes), alloy shell HSA 337 (36 holes), and three axle lengths 149.2/155.6/161.9mm. It lists HSJ 776 as a complete alloy stem-mounted dual lever with cables, and HSJ 777 as a replacement cable assembly with 1346/1194mm cables. Page 5 identifies the indicator rods by axle length. Internal replacement parts, shells, sprockets, cables and clips are outside the catalogue's complete-component scope. No date is printed on the sheet; do not infer a dated availability from it.
