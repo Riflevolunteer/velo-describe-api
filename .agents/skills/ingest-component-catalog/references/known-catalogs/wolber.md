@@ -109,11 +109,27 @@ explains how the two width figures could describe the same profile. The
 measurement convention, diameter and exact 1976 retail configuration still
 need a contemporary cross-reference before assigning the 16 oz claim to 5178.
 
-API readback found 5178 at 1960–1985, latest source 295 (Zeus 1985). Prepare
-the 1988 end-year attestation and its source 422, attributing the 17 mm inside
-width and 520 g to the Nashbar 27-inch offering and keeping the maker's
-published sizes, dimensions and weights distinct. The listing dates retail
-availability and leaves production dates open. This review was read-only.
+**Applied and validated on user approval, 2026-12-03.** Updated **5178**
+from 1960–1985 to 1960–1988 for Nashbar's retail attestation and moved the
+latest source from 295 (1985 Zeus catalogue, [spread 8](https://www.equusbicycle.com/bike/zeus/zeus85/pdf/zeuscatalog1985%20-%200008.pdf#page=1))
+to 422. A fresh inspection of Nashbar p. 64 confirmed the stock code and
+rim chart values.
+
+- Previous description: `Standard-width high-pressure clincher, 22.8 x 13.6 mm, 36H (40-48H polished in 650B/700C/27 x 1 1/4). Wolber: 485 g (600A), 525 g (650B), 555 g (700C), 565 g (27 x 1 1/4). Palo Alto 1976: serrated; 480 g (700C, Presta), 495 g (27 x 1 1/4, Schrader).`
+- Applied description: `High-pressure clincher, 22.8×13.6 mm overall, 36H (40–48H polished: 650B/700C/27×1¼). Wolber: 600A 485g, 650B 525g, 700C 555g, 27×1¼ 565g. Palo Alto 1976 serrated: 700C Presta 480g, 27×1¼ Schrader 495g. Nashbar 1988: 27-inch, 17 mm inside width, 520g.`
+
+The update affected one row. Exact readback confirmed the 251-character
+description, dates and source. Replay affected zero rows. To reverse, verify
+the applied values before restoring the previous description, end year 1985
+and source 295. The Super Champion near-duplicate check found zero pairs.
+The quality report returned zero errors and the baseline 1,978 review
+findings. Across 24,866 bike specs the generator comparison returned the
+same 15 pre-existing lost proposals, with zero gained or changed mappings.
+
+The sole live bike link, spec **12413**, is the 1984 UK Peugeot PH 10 L
+Criterium. The brochure specification is `Super Champion Model 58, 23 mm`
+and the bike generator maps that value to 5178. The 23 mm nominal width is
+consistent with the maker's 22.8 mm overall width. [1984 UK Peugeot brochure specifications, image 39](https://bikeboompeugeot.com/Brochures%20UK/Peugeot%201984%20UK%20Brochure/Peugeot%201984%20UK%20Brochure.htm)
 
 ## Super Champion Alpine 700C rim advertisement — 2026-12-01
 

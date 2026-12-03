@@ -3503,8 +3503,9 @@ originals and maintained CSVs are preserved.
   additional fitment was inferred.
 - The guarded SQL updated two descriptions and moved 4999's source
   259 → 245. Readback confirmed the same IDs, UUIDs, titles and date
-  ranges, exactly 140/249 characters, no links to 4999 and existing
-  1978 Bianchi spec **12413 → 5178**. The repeat affected zero rows.
+  ranges, exactly 140/249 characters, no links to 4999 and existing spec
+  **12413 → 5178** for the 1984 UK Peugeot PH 10 L Criterium. The repeat
+  affected zero rows.
   Whole-database quality and bike-link comparison findings matched the
   pre-rim readback. Rim duplicate reports each returned one configuration
   pair and no exact duplicate.
