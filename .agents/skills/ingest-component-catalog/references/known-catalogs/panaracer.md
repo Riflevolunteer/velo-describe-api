@@ -33,6 +33,15 @@ Public component searches returned **11368** Smoke and **11369** Dart as the pla
 
 The Spike listings match the sizes and positions of **11442** front and **11443** rear. Public API readback shows 1997–1997 and the 1997 USA brochure as the source for both rows. Use 1995 as the earlier retail attestation for the Kevlar versions. Keep the 1995 weights distinct from the 1997 USA brochure's 640 g front and 680 g rear folding specifications. The review was read-only.
 
+**Applied and validated, 2026-12-03.** A visual check confirmed the cover, *Der Katalog 1995*, with the Gekko Mannheim imprint. Printed p. 32 lists `Panaracer Spike Rear 2.0 Kevlar` as *Falt-Hinterradreifen*, 600 g, and `Panaracer Spike Front 1.95 Kevlar` as *Falt-Vorderradreifen*, 620 g. Registered the catalogue as source **617**: `catalogue`, label `Gekko Mountain Cycles catalogue (1995)`, country DE, with the PDF URL and page locator as the citation. **11442** and **11443** changed from 1997–1997 to 1995–1997 and from source 433 to 617. The descriptions now date the brochure weights to 1997 and add the Gekko Kevlar weights.
+
+| Row | Previous description (source 433) | Applied description (source 617) |
+| --- | --- | --- |
+| 11442 | `Front mud tyre with pointed, mud-shedding tread and hard-rubber compound. 26 x 1.95, 46 mm wide; steel/folding bead versions weigh 730/640 g.` | `… 26 x 1.95, 46 mm wide; 1997 steel/folding bead versions weigh 730/640 g. Gekko listed the Kevlar folding version at 620 g in 1995.` (204 characters) |
+| 11443 | `Rear mud tyre with pointed, mud-shedding tread and hard-rubber compound. 26 x 2.0, 47 mm wide; steel/folding bead versions weigh 770/680 g.` | `… 26 x 2.0, 47 mm wide; 1997 steel/folding bead versions weigh 770/680 g. Gekko listed the Kevlar folding version at 600 g in 1995.` (202 characters) |
+
+The source insert was guarded by label, and the updates by ID, title and the 1997 start. The first load affected one source and two components, and replay affected zero rows. Titles, search text and the 1997 end are unchanged. No bike spec, CSV value or generator override references Spike, so the earlier start cannot create links. The generator comparison across 118 catalogues was unchanged, with zero gains or changes and the 15 pre-existing Huret losses. The quality report found zero errors and the baseline 1,978 review findings, neither involving these rows. The Panaracer near-pair report found zero pairs. To reverse, restore 1997, source 433 and the previous descriptions. Remove source 617 only after confirming that it has no other references.
+
 ## Panaracer USA tyre and rim brochure (1997) — applied and validated 2026-11-17
 
 - Source: [manufacturer brochure, two scan sheets](https://bikalog.org/api/view/Panaracer/1999/panaracer99.pdf). Archive path says 1999, but sheet 1 prints copyright **1997 National Tire Co.**, Panaracer USA / National Tire addresses and **For 1997** sponsorship copy. USA edition with a Polish distributor stamp. No printed model part numbers. Sheet/panel references below describe the scan layout, since individual folded panels have no page numbers.
