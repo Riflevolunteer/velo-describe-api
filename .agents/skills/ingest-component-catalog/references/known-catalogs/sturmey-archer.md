@@ -82,11 +82,24 @@ the ratios also match the S5/2. Keep the retail identification until a
 labelled kit or a retailer-to-factory cross-reference confirms the suffix.
 The Brügelmann chrome-shell listing remains a separate identification.
 
-Public API readback shows 10020 at 1981–1981, source 315, with the 36H, 18T
-and 1033 g claims already recorded. Prepare a guarded 1980–1981 date
-correction and add the 1981 figures with their edition attribution. Keep
-source 315 as the later, more detailed catalogue and cite No. 16 for the
-1980 date. This review was read-only.
+Fresh visual inspection confirmed the shared stock code and illustration.
+The 1981 retailer prints 115 mm without identifying the measurement. The
+maker's nominal over-locknut dimension is useful context for interpreting it.
+
+**Applied and validated on user approval, 2026-12-03.** Updated **10020**
+from 1981–1981 to 1980–1981 using the earlier retail listing (source 360).
+Source 315 identifies the detailed 1981 specifications.
+
+- Previous description: `Five-speed rear hub sold as SA-5H with dual levers, cables and hardware, 36H and an 18T standard sprocket. Listed at 1033 g. Maker suffix unconfirmed.`
+- Applied description: `Five-speed rear hub sold as SA-5H with dual levers, cables and hardware. The 1981 listing gives a 115 mm dimension, 36H, standard 18T and 1033 g hub weight. Gearing: −33⅓%, −21.1%, direct, +26.6%, +50%. Factory suffix unconfirmed.`
+
+One row changed and replay affected zero. Exact readback verified the
+230-character description, dates, source 315 and zero bike links. The
+integrity report returned zero errors and the baseline 1,978 review findings.
+The Sturmey-Archer geared hub near-duplicate check returned zero pairs.
+The live bike mapping comparison across 24,866 specs returned the same 15
+pre-existing lost proposals and zero gained or changed mappings. To reverse,
+verify the applied values and restore the previous description and 1981 start.
 
 ## S5/2 and Five Speed Alloy service sheet — review 2026-11-24
 
