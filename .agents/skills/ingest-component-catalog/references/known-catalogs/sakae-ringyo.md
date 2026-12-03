@@ -218,13 +218,34 @@ The listing establishes independent component evidence for the CTS with a
 corroborates the CTS 100 name on the Roubaix and Club Fuji and leaves the
 quill dimensions unspecified. Former CTS-100 record 11310 used only Fuji
 bike fitment (source 412) and was removed in the [fitment-only cleanup](cross-catalog-notes.md#fitment-only-removal-applied-and-validated).
-The API returned no row for 11310 and still shows CT Custom 8234 at
-1978–1989, source 246. The 1980 maker sheet's 100 mm CT Custom also used a
-150 mm quill and listed a 22.2 mm option. Nashbar's CTS name and the wider
-standalone range justify preparing a component proposal, with the overlap
-checked before restoring 11310 or expanding 8234. The exact relationship
-with the unnumbered 1994 CTS Road still needs a cross-reference. This review
-was read-only.
+Fresh comparison with the 1980 Sakae P-5 catalogue, printed p. 8, confirmed
+that CT-100 shares the 100 mm extension, 150 mm length and 22.2 mm option.
+The maker's CT range is 60/80/100 mm with 22.2 or 22.0 mm quills, while the
+1988 retailer offers CTS in 40/80/100 mm and 22.2 mm or 0.833 in. The CT-100
+line specifies 330 g. Nashbar's 330 g refers to the CTS listing generally.
+Fuji p. 32 prints CTS 100 for Roubaix and Club Fuji, and p. 33 lists the Ace's
+black CTS 100. The pages give no CT-to-CTS cross-reference. Keep the two coded
+catalogue identities separate pending an SR sheet or marked specimen that
+establishes equivalence. The unnumbered 1994 CTS Road still needs a crosswalk.
+[1980 Sakae maker page](https://cyclespeugeot.web.fc2.com/catalog/sakae80/save0055.jpg) · [1989 Fuji Ace, p. 33](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1989-fuji-catalog-p33.webp)
+
+**Restored and validated on user approval, 2026-12-03.** The guarded insert
+restored **11310** and its original UUID
+`986ef9dd-0c41-4c5c-b39a-5959f6e22ac3`, with 1988–1989 attestations and
+standalone catalogue source 422. The applied description reads `Light-alloy quill stem with hex-bolt hardware and 100 mm extension. Nashbar lists the 22.2 mm version at 150 mm long. Black finish documented on the 1989 Fuji Ace.`
+The former row used source 412, 1989–1989 and `Alloy road/touring stem; black finish listed.`
+To reverse the restoration, verify the applied row and check for references
+before removing it.
+
+Readback confirmed the 163-character description, brand 49, Stems category 22,
+NULL group, search text `Sakae/Ringyo CTS-100`, dates, provenance and zero bike
+links for 11310. CT Custom **8234** retained its 60 links, 1978–1989 dates and
+source 246. One row was inserted and replay inserted zero. Sakae stem
+near-duplicate reports found zero pairs before and after. The quality report
+returned zero errors and the baseline 1,978 review findings. The read-only
+simulation and the live generator comparison across 118 catalogues and 24,866
+specs showed the same 15 pre-existing lost proposals and zero gained or
+changed mappings. The 1989 Fuji catalogue has no loaded bikes.
 
 ## 1994 seatposts — catalogue reconciliation, 2026-11-28
 
