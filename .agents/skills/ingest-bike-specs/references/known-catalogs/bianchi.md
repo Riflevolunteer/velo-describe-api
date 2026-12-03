@@ -494,6 +494,16 @@ Visual follow-up on 2026-11-22 checked all five attachments in that post.
 The other four show a later Bianchi geometry sheet, two Campagnolo sheets
 and a Mercian brochure. They supply no model labels for this table.
 
+Source hunt, 2026-12-03: [Bulgier's `Bianchi-85` folder](http://bulgier.net/pics/bike/Catalogs/Bianchi-85/)
+(five JPEGs, dated 12 September 2001) was visually checked. It holds the same
+fragment as the archive PDF: the cover, the "second hundred years" introduction,
+the Racing Series photograph and the two Professional pages (Mondiale, Giro,
+Pista and Centenario). It contains no specification table, so it supplies no
+left half. The [Retrobike 1985 Bianchi catalogue entry](https://www.retrobike.co.uk/archive/1985-bianchi-catalogue.1141/)
+returned 403 and is still unchecked. A Bike Forums member reported owning
+1985 scans in the [1991–95 catalogue thread](https://m.bikeforums.net/showthread.php?t=1085158).
+That member is a possible contact for the full album.
+
 ### Early and 1997 source follow-up — 2026-11-22
 
 The [Ruko of Canada catalogue, PDF p. 94 / printed p. 97](https://www.berettaweb.com/Beretta%20Catalogs/Catalogs/1974_Ruko_%26_Beretta_Catalog.pdf#page=94)
