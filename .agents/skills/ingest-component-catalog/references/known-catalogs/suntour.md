@@ -735,7 +735,7 @@ The [1991 printed p. 20 scan](https://www.disraeligears.co.uk/site/00_main_image
 
 Retain 1989–91 as the documented model-year range for 2634 and record the earlier specimen date separately. Live readback verified the 28.6 mm description and the single family-level link to 1989 Bianchi Brava spec 18447. The SunTour front-derailleur parenthetical-name report found zero pairs. This review made no database or mapping changes.
 
-A second retailer, Der Ritzler, claims 31.8 mm for its FD-GP00-SSH, stock g0004319. The recovered product photos show the hinged clamp from two angles and the Maeda, Japan and VIA marks inside the cage. Neither photo shows a legible size stamp or a scale across the bore. Request a bore measurement of that specimen to verify the claim. [Retailer listing](https://en.der-ritzler.de/collections/new-hits/Products/suntour-gxp-front-derailleur-31-8mm-clamp) · [Rear cage and clamp](https://en.der-ritzler.de/cdn/shop/files/suntour-gxp-umwerfer0064.jpg?v=1737117948) · [Inside clamp](https://en.der-ritzler.de/cdn/shop/files/suntour-gxp-umwerfer0065.jpg?v=1737117949)
+A second retailer, Der Ritzler, lists 31.8 mm for its FD-GP00-SSH, stock g0004319. The two initially reviewed photos show the hinged clamp and the Maeda, Japan and VIA marks inside the cage. The [fourth photo reviewed December 4](#gpx-318-mm-clamp-stamp--2026-12-04) settles the specimen's nominal clamp size. [Retailer listing](https://www.der-ritzler.de/products/suntour-gxp-umwerfer-31-8mm-schelle) · [Rear cage and clamp](https://www.der-ritzler.de/cdn/shop/files/suntour-gxp-umwerfer0064.jpg?v=1737117948) · [Inside clamp](https://www.der-ritzler.de/cdn/shop/files/suntour-gxp-umwerfer0065.jpg?v=1737117949).
 
 ### GPX oval chainring capacity and clamp comparison — 2026-12-03
 
@@ -766,6 +766,14 @@ returned zero errors and the baseline 1,978 review findings. The preflight
 SunTour front-derailleur near-duplicate check found zero pairs. The generator
 reads component titles and categories for matching. To reverse, verify the
 applied values and restore the previous description and source 86.
+
+#### GPX 31.8 mm clamp stamp — 2026-12-04
+
+Der Ritzler stock `g0004319` has `Ø31.8` stamped inside the clamp in photo `0066`. The same view shows the SunTour GPX badge on the clamp body. Photo `0064` shows the Maeda, Japan and VIA cage markings. The seller identifies the assembly as FD-GP00-SSH. The photos substantiate the nominal diameter and GPX identity. An order code and weight for this specimen remain unverified. [Retailer listing](https://www.der-ritzler.de/products/suntour-gxp-umwerfer-31-8mm-schelle) · [Size stamp and GPX badge](https://www.der-ritzler.de/cdn/shop/files/suntour-gxp-umwerfer0066.jpg?v=1737117949) · [Cage markings](https://www.der-ritzler.de/cdn/shop/files/suntour-gxp-umwerfer0064.jpg?v=1737117948).
+
+Printed p. 20 of the 1991 SunTour catalogue lists FD-GP00-SSH order code `28809901`, 28.6 mm and 99 g. The photo of the stamped clamp is independent evidence for a second nominal size. Brava spec **18447** identifies the GPX family without a clamp diameter. [1991 catalogue p. 20](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1991_-_page_20.html).
+
+**Applied and validated on user approval, 2026-12-04.** Updated component **2634** to `GPX double front derailleur. FD-GP00-SSB braze-on, 96 g. FD-GP00-SSH clamp-on (28.6 mm, 99 g in catalogue, 31.8 mm on stamped specimen). Low-normal parallelogram, sealed pivots, heat-treated chrome cage, 16T capacity (12T with oval chainring, 1990 spec).` One row changed and replay affected zero. Live readback verified all 254 characters, source **385** for the catalogue specifications, model years 1989–1991 and the single family-level Brava link **18447 → 2634**. To reverse, guard on the description above and restore the December 3 applied description.
 
 ## SunTour GPX shifter family review — 2026-11-27
 
