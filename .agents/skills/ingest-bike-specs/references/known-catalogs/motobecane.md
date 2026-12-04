@@ -1846,7 +1846,9 @@ The US catalogue attributed to 1975 lists a Brooks Professional saddle and an al
 
 Raleigh’s 1972 catalogue explicitly calls the saddle on its two Professional models “Brooks Professional Team Special” and the one on its International “Brooks Professional”. Bike Warehouse later listed Team Pro (stock BR-TP) with extra-large copper rivets and a chrome steel frame. Bikecology’s summer 1981 catalogue lists normal-diameter copper rivets on its Professional. Rivet diameter would help distinguish the constructions. The alloy seatpost in Motobécane’s specification gives no information about the saddle frame or rivets. [Raleigh specification table, PDF p. 7](https://www.sheldonbrown.com/retroraleighs/catalogs/Raleigh-Catalog-1972.pdf#page=7) · [Bike Warehouse 1980, stock BR-TP](https://ebykr.com/library/bike-warehouse-1980-catalog/) · [Bikecology 1981, p. 15](https://ebykr.com/library/bikecology-1981-catalog/)
 
-Live spec **3942** reads `BROOKS PROFESSIONAL` (source 39) and links to **5303**, the large-rivet Team Professional. The normal-rivet Professional **10057** is documented from 1981, and the Grand Record specification gives no Team Special designation for **5304**. Propose clearing **3942 → 5303** and adding a 1975 Grand Record exception to the generator’s `brooks professional` rule. Retain the printed text. A model-specific parts listing or a published view showing the rivet heads clearly could support a more precise link.
+Cleared the link from **3942** to the large-rivet Team Professional **5303**. The normal-rivet Professional **10057** is documented from 1981, and the Grand Record specification gives no Team Special designation for **5304**. A 1975 Grand Record exception keeps this value unlinked on regeneration. A model-specific parts listing or a published view showing the rivet heads clearly could establish the variant.
+
+Database readback confirmed `BROOKS PROFESSIONAL`, source 39 and a NULL component link. The guarded update affected one row on first application and zero on replay. All 154 specs in the 1975 catalogue then matched the generator.
 
 ### Grand Record Stronglight Competition headset — 2026-12-04
 

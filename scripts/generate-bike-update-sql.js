@@ -3652,7 +3652,13 @@ const COMPONENT_OVERRIDES = {
     'brooks b17 leather': 5315, // Brooks B17 Champion Standard
     // Brooks c. 1991-95 brochure: the plain Professional (normal rivets, 10057) and the large-rivet
     // Team Professional (5303) are separate; the 1981 Bikecology sheet already has both rivet sizes.
-    'brooks professional': [{ bike: 'Grand Record', from: 1977, to: 1977, id: null }, { bike: 'Le Champion', from: 1973, to: 1973, id: null }, { to: 1980, id: 5303 }, { from: 1981, id: 10057 }], // Team Professional / Professional
+    'brooks professional': [
+      { bike: 'Grand Record', from: 1975, to: 1975, id: null }, // Saddle rivet size unresolved in the catalogue portrait.
+      { bike: 'Grand Record', from: 1977, to: 1977, id: null },
+      { bike: 'Le Champion', from: 1973, to: 1973, id: null },
+      { to: 1980, id: 5303 }, // Team Professional
+      { from: 1981, id: 10057 }, // Professional
+    ],
     'brooks professional team special leather': 5304, // Brooks Team Professional "Team Special"
     'brooks professional leather team special': 5304, // 1974 Raleigh word order
     'brooks professional team special': 5304, // 1975 Raleigh
