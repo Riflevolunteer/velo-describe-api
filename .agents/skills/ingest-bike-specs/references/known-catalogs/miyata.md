@@ -602,6 +602,13 @@ labels on 20322, and revert the corresponding generator changes.
   AEROX stems; Nitto B92, SR SC-713 bars (no rows).
 - Regression: all 91 other CSVs regenerate byte-identical.
 
+### 90 brake lever 164 and 164G evidence — 2026-12-04
+
+- The US Model 90 table pairs Dia-Compe 500 calipers with a hooded 164 lever. The blue drop-bar 90 portrait shows a hood and appears to show an auxiliary blade. The side view leaves the main blade's drillings and any code unreadable. [Miyata 1983, printed p. 15](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2083.pdf#page=17).
+- Bridgestone's 1982 table specifies a Dia-Compe 164 with safety lever and quick release. Its 1985 junior Model 90 page repeats those details and shows an exposed metal bracket in the captioned 164 close-up. The 164 designation therefore also appears on an unhooded assembly. [Bridgestone 1982, PDF p. 15](https://www.sheldonbrown.com/bridgestone/1982/1982%20Bridgestone%20Bicycles%20catalog.pdf#page=15) · [Bridgestone 1985, p. 14](https://ebykr.com/wp-content/uploads/2026/11/ebykr-bridgestone-catalogue-1985-p14-scaled.webp).
+- Dia-Compe identifies 164G as the hooded, drilled Compe-G 161G main lever with a 166 extension blade, listed at 140 g. The same catalogue shows the plain 161 with a smooth blade and exposed bracket. Quick release and an extension alone do not identify the hooded Compe-G assembly. [Dia-Compe 1986, Compe-G p. 13](https://cyclespeugeot.web.fc2.com/catalog/yoshigai86/1986dc_16.jpg) · [standard levers p. 14](https://cyclespeugeot.web.fc2.com/catalog/yoshigai86/1986dc_17.jpg) · [extension levers p. 16](https://cyclespeugeot.web.fc2.com/catalog/yoshigai86/1986dc_19.jpg).
+- Live spec **22017** still reads `DIA-COMPE 164 hooded lever` (source 406) and links to **8873**, the 164G record (source 209). The evidence supports that candidate, with exact identity pending a parts cross-reference or a published close-up of the 90's main blade or markings. No change was applied to the database or generator.
+
 ## 1982 Miyata — loaded (2026-11-14, source 403)
 
 - CSV: `bike_specs/1982_miyata_spec.csv` (scratchpad `build_miyata82.js`,
