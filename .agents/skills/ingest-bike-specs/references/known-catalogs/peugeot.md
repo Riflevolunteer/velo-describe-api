@@ -880,6 +880,10 @@ The 1982-84 Peugeot catalogues print "Maillard Helicomatic ..." where the DB row
   / M535, the Deore XT / Deore cantilever + U-brake pair cells, US Shimano 105 hub pair cell, generic cells.
 - Regression: all other catalogues' link counts unchanged.
 
+## 1987 US Triathlon and Galaxie Shimano 105 hubs — 2026-12-04
+
+The US brochure's [Triathlon p. 6](https://www.bikeboompeugeot.com/Brochures%20USA/Peugeot%201987%20USA%20Brochure/Peugeot%201987%20USA%20Brochure%20Page%206.jpg) and [Galaxie p. 8](https://www.bikeboompeugeot.com/Brochures%20USA/Peugeot%201987%20USA%20Brochure/Peugeot%201987%20USA%20Brochure%20Page%208.jpg) both print `HUBS Shimano Frt: FH1050 Rer: HB1050` and `FREE WHEEL Shimano MF-Z012`; the CSV matches. MF-Z012 (**7209**) is a threaded SIS freewheel. It fits the threaded HB-1050-R rear and cannot fit an FH-1050 freehub. Shimano made no FH front, and HB-1050-F is the front with either 105 rear. The printed front code is therefore a misprint for HB-1050-F, and the pair link to **3524** (HB-1050-R / HB-1050-F) is verified for specs **15698** and **15718**. The Triathlon derailleur inset shows a brown/gold sprocket cluster, consistent with MF-Z012's brown finish. Do not map either spec to FH-1050 **3523**. The generator override carries a comment pointing here; no DB change.
+
 ## 1988 Peugeot — `1988_peugeot_spec.csv` (FR, data_source 319: 41 bikes, 753 specs, 154 linked)
 
 - Source: https://labibleduvelocataloguespeugeot1.blogspot.com/p/peugeot-1988.html (loaded 2026-10-31). Two image sets:

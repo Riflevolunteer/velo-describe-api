@@ -1957,6 +1957,7 @@ const COMPONENT_OVERRIDES = {
     'shimano new 105 qr': [{ from: 1987, to: 1987, id: 3524 }], // Triathlon: HB-1050 105
     // 1987 Peugeot (US) Galaxie / Triathlon: the cell swaps the codes; both bikes run an MF-Z012 screw-on freewheel, so
     // the rear is the threaded HB-1050-R, not the FH-1050 freehub.
+    // 1987 Peugeot US Triathlon / Galaxie: the printed front "FH1050" is a misprint; the MF-Z012 threaded freewheel needs HB-1050-R, and HB-1050-F is the only 105 front. Verified in peugeot.md (2026-12-04).
     'shimano frt: fh1050 rer: hb1050': [{ from: 1987, to: 1987, id: 3524 }],
     'shimano 600ex small flange qr light alloy': [{ from: 1987, to: 1987, id: 3539 }], // Road Ace: FH-6208 / HB-6207-F 600EX SIS freehub (bike has the 600EX cassette)
     // 1986 Raleigh (US) Prestige: only the front hub is named; BH-1500 (1980-85), BH-1600 (1984-85) and the 1988+ HB-SB00 all fit, none dated 1986.
