@@ -1535,7 +1535,8 @@ const COMPONENT_OVERRIDES = {
     'huret titanium bodied duopar': 8173, // Huret Duopar 2648 / 2654 (titanium, long cage); Sachs Huret DuoPar (titanium) 4398 merged into it 2026-11-02
     // 1978 Raleigh (US, ebykr scan).
     'sun tour cyclone gt': [{ bike: '1000', from: 1979, to: 1979, id: 4738 }, { bike: '800', from: 1979, to: 1979, id: 4738 }, { id: 4738 }], // Super Course: SunTour 2812 99 01 / RD-1800, Cyclone GT (1976-82)
-    'raleigh sun tour vgt': 4705, // Super Grand Prix / Grand Prix: RD-1500 V-GT Luxe version 2 (1978-83); v1 ended 1976
+    // 1978 left unlinked: SunTour's 1978 catalogue omits the V range, so neither 4704 (to 1976) nor 4705 (from April 1979) is maker-dated for 1978; review in motobecane.md (2026-12-04).
+    'raleigh sun tour vgt': [{ from: 1978, to: 1978, id: null }, { id: 4705 }], // Super Grand Prix / Grand Prix: RD-1500 V-GT Luxe version 2 (1979-83); v1 ended 1976
     'raleigh sun tour seven gt': 7788, // Record Ace: SunTour RD-2000, Seven GT (1978-85)
     // "Positron" alone does not identify a model: leave the 1978 Record FFS/PPS and 1989 Monaco unlinked.
     // The 1983 Silhouette also stays unlinked: its standard five-speed freewheel does not establish Positron-FH.
@@ -1636,7 +1637,8 @@ const COMPONENT_OVERRIDES = {
     // Shifter halves now live in the Shifters column (compound-cell split).
     // Plain "V.G.T." in the 1974 catalogue alongside a "V.G.T. LUX": the
     // pre-Luxe 4900 VGT (SunTour '73 Products), not the 1974 4902.
-    'sun tour vgt': [{ bike: 'Mirage', from: 1978, to: 1978, id: 4705 }, { bike: 'Super Mirage', from: 1978, to: 1978, id: 4705 }, { bike: 'Grand Touring', from: 1978, to: 1978, id: 4705 }, { bike: '610', from: 1982, to: 1982, id: 4705 }, { bike: '610', from: 1981, to: 1981, id: 4705 }, { bike: '710', from: 1980, to: 1980, id: 4705 }, { bike: '610', from: 1980, to: 1980, id: 4705 }, { bike: 'Mirage', from: 1974, to: 1974, id: 4704 }, { id: 4695 }], // SunTour 4900, VGT (type 2C / 2D); 1974 Mirage -> 4902 V-GT Luxe (replaced the 4900 in 1974, 2026-11-15)
+    // 1978 Mirage, Super Mirage, Grand Touring: unlinked (no maker-dated V-GT for 1978); review in motobecane.md (2026-12-04).
+    'sun tour vgt': [{ bike: 'Mirage', from: 1978, to: 1978, id: null }, { bike: 'Super Mirage', from: 1978, to: 1978, id: null }, { bike: 'Grand Touring', from: 1978, to: 1978, id: null }, { bike: '610', from: 1982, to: 1982, id: 4705 }, { bike: '610', from: 1981, to: 1981, id: 4705 }, { bike: '710', from: 1980, to: 1980, id: 4705 }, { bike: '610', from: 1980, to: 1980, id: 4705 }, { bike: 'Mirage', from: 1974, to: 1974, id: 4704 }, { id: 4695 }], // SunTour 4900, VGT (type 2C / 2D); 1974 Mirage -> 4902 V-GT Luxe (replaced the 4900 in 1974, 2026-11-15)
     'sun tour vgt lux': 4704, // SunTour 4902, V-GT Luxe (version 1)
     // 1975 Motobecane.
     'huret jubilee wide ratio': 4303,

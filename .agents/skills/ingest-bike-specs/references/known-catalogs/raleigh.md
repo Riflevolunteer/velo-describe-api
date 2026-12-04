@@ -362,7 +362,9 @@ retain their GB Forged links, now dated through 1976. [Scans and live validation
   matcher had hit the undated Oro BX (later revised: to 1984 → 1382, from
   1985 → null, as plain Oro does not identify BX; see cinelli.md 2026-11-30); 'shimano uniglide' -> 7450 CN-UG20; RD 'sun tour
   cyclone gt' -> 4738 RD-1800, 'raleigh sun tour vgt' -> 4705 RD-1500
-  V-GT Luxe v2 (1978-82), 'raleigh sun tour seven gt' -> 7788 RD-2000,
+  V-GT Luxe v2 (1978-82; the 1978 Super Grand Prix 5904 / Grand Prix 5924
+  were unlinked on 2026-12-04, with a 1978 null in the override, as no
+  maker-dated V-GT row covers 1978; see motobecane.md's Mirage VGT review), 'raleigh sun tour seven gt' -> 7788 RD-2000,
   'shimano positron' ranged { to 1979: null, from 1980: 4525 } (1978
   undecidable between Positron-II / EM / 400; the matcher exact-hit the
   bare 1980 velobase row, which the 1983 Silhouette keeps); Shifters

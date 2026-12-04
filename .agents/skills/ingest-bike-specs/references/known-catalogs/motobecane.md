@@ -1420,6 +1420,8 @@ Maeda’s parts card pairs VGT with RD-1500, but the card has no printed year. D
 
 Live readback confirmed that **23025** still links to **4705** under the wording `SUN TOUR VGT`. The generator also specifies 4705 for the 1978 Mirage. Only the VGT family is verified. Review clearing that Mirage-specific link and guarding it against automatic reassignment unless a period build sheet or a clearer published Mirage photograph identifies the cage. This evidence review made no database or generator changes.
 
+**Decision and applied result — 2026-12-04.** SunTour's 1978 catalogue (source 126) omits the whole V range. The maker last lists 4704 in 1976 and first lists 4705 in the April 1979 Japanese catalogue; 4705's 1978 start rests only on VeloBase. No maker-dated V-GT row covers 1978, so all five 1978 `VGT` rear specs were unlinked: Mirage **23025**, Super Mirage **23045** and Grand Touring **23066** (source 431), and the Raleigh Super Grand Prix **5904** and Grand Prix **5924** (source 145). The generator now maps these to null: 1978-scoped `sun tour vgt` entries for the three Motobécane models, and a 1978 null before the 4705 fallback for `raleigh sun tour vgt`. A guarded update (component 4705, bike and exact wording) changed 5 rows and 0 on replay. Readback shows the five as NULL and the 1979 Raleigh specs 8126/8146/8166 still on 4705. The comparison returned to its baseline (24855 unchanged; the 15 lost rows are the known Huret Rival 4401 differences). The quality report showed 0 errors and tests passed. Relink only if a period build sheet or a clearer published photograph identifies the cage.
+
 ## 1978 US catalogue — loaded 2026-11-17
 
 - [Original Flickr album](https://www.flickr.com/photos/stronglight/albums/72157714839758201/).
@@ -1446,7 +1448,7 @@ Live readback confirmed that **23025** still links to **4705** under the wording
   **8796** and rear **4399**. CompeV/VGT on Mirage/Super Mirage separates
   front **2603** from rear **4705**; Grand Touring SL/VGT separates front
   **2616** from rear **4705**, following manufacturer naming. The 1978 VGT
-  was linked to RD-1500 at ingestion, replacing automatic obsolete4900 **4695**. The [Mirage cage comparison](#1978-mirage-vgt-pulley-cage-comparison--2026-12-04) revises the confidence in that model’s link. No front
+  was linked to RD-1500 at ingestion, replacing automatic obsolete4900 **4695**; all three were unlinked on 2026-12-04 (see the [Mirage cage comparison](#1978-mirage-vgt-pulley-cage-comparison--2026-12-04)). No front
   specifications invented from the other bikes' rear-only names.
 - Reviewed crosswalks: Campagnolo4030 crank/BB bundle → 1049/A Super Record
   **1509** (Catalogue17 crosswalk), 4061 brakes **582**, supplied pre-1983
