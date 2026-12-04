@@ -50,6 +50,37 @@ test('MBK partial catalogue preserves the printed 1986/87 interval and uppercase
   } finally { fs.rmSync(dir, { recursive: true }) }
 })
 
+test('the Course-Training hub pilot splits only the reviewed catalogue entries', () => {
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'velo-motobecane-hubs-test-'))
+  try {
+    const pilot = path.join(dir, '1985_motobecane_fr_spec.csv')
+    const otherEdition = path.join(dir, '1985_motobecane_spec.csv')
+    const models = ['D21', 'DM21', 'CT2', 'CTM2']
+    const combined = 'Front Atom; rear Helicosport'
+    fs.writeFileSync(pilot, ['Model,Hubs', ...models.map(bike => `${bike},${combined}`),
+      `Other,${combined}`, 'D21,Helicosport'].join('\n') + '\n')
+    fs.writeFileSync(otherEdition, `Model,Hubs\nD21,${combined}\n`)
+    const components = [
+      { component_id: 3183, title: 'Front Atom', category: 'Hubs' },
+      { component_id: 3387, title: 'Maillard Helicomatic', category: 'Hubs' },
+    ]
+    const plan = generator.buildCataloguePlan([pilot, otherEdition], components, new Set())
+    const hubSpecs = plan.specs.map(spec => [spec.bikeTitle, spec.label, spec.rawLabel,
+      spec.valueText, spec.matched?.component_id ?? null])
+    assert.deepEqual(hubSpecs.slice(0, 8), models.flatMap(bike => [
+      [bike, 'Front Hub', 'Hubs', 'Front Atom', null],
+      [bike, 'Rear Hub', 'Hubs', 'rear Helicosport', 3387],
+    ]))
+    assert.deepEqual(hubSpecs.slice(8).map(spec => spec.slice(0, 4)), [
+      ['Other', 'Hubs', 'Hubs', combined],
+      ['D21', 'Hubs', 'Hubs', 'Helicosport'],
+      ['D21', 'Hubs', 'Hubs', combined],
+    ])
+    assert.match(generator.renderCatalogueSql(plan), /SELECT 'Front Hub', 23 FROM DUAL/)
+    assert.match(generator.renderCatalogueSql(plan), /SELECT 'Rear Hub', 23 FROM DUAL/)
+  } finally { fs.rmSync(dir, { recursive: true }) }
+})
+
 test('compares identities independent of order, with explicit null transitions and component titles', () => {
   const f = fixture()
   f.add('gain', null, 1); f.add('loss', 1, null); f.add('change', 1, 2)

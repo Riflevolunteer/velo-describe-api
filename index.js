@@ -381,7 +381,9 @@ app.get('/bikedetail', function (req, res, next) {
                           left join bike_spec_label bsl on bsl.label_id=bs.label_id
                           left join component_detail compd on compd.component_id=bs.component_id
                           left join component_category compc on compc.category_id=compd.category_id
-                          where bs.bike_id=? order by bsl.sort_order, bs.bike_spec_id`, [bike_id], function (error, specResults) {
+                          where bs.bike_id=? order by bsl.sort_order,
+                            case bsl.title when 'Front Hub' then 1 when 'Rear Hub' then 2 else 0 end,
+                            bs.bike_spec_id`, [bike_id], function (error, specResults) {
         if (error) return reject(error)
         resolve(specResults)
       });

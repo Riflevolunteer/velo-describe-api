@@ -560,7 +560,10 @@ const SHARED_LABEL_POSITIONS = new Map([
   ['Shifting Brake Levers', 'Shifters'],
   ['Chainring', 'Crankset'],
   ['Wheelset', 'Rims'],
+  ['Front Hub', 'Hubs'],
+  ['Rear Hub', 'Hubs'],
 ]);
+const MOTOBECANE_COURSE_TRAINING_HUB_SPLIT = new Set(['D21', 'DM21', 'CT2', 'CTM2']);
 const C35_COLLECTION_GOLD = 'C35 Collection C-Record Gold';
 const C35_COLLECTION_DURA_ACE = 'C35 Collection Dura-Ace 8V';
 const C35_COMPETITION_GOLD = 'C35 Competition C-Record Gold';
@@ -6912,6 +6915,17 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
               );
               continue;
             }
+            if (filename === '1985_motobecane_fr_spec.csv' && label === 'Hubs' &&
+              MOTOBECANE_COURSE_TRAINING_HUB_SPLIT.has(title) &&
+              part.valueText === 'Front Atom; rear Helicosport') {
+              // The catalogue names the rear model and gives only the front maker.
+              const [front, rear] = part.valueText.split('; ');
+              rowSpecs.push(
+                { label: 'Front Hub', rawLabel: labels[i], valueText: front, matched: null },
+                { label: 'Rear Hub', rawLabel: labels[i], valueText: rear, matched: { component_id: 3387 } }
+              );
+              continue;
+            }
             if (label === 'Rims') {
               const rimValue = normalizeForMatch(part.valueText);
               if ((isGeniusStrada(catalogue, title) && rimValue === 'campagnolo shamal') ||
@@ -6992,7 +7006,9 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
       spec.matched = identification.id === null ? null : { component_id: identification.id };
       continue;
     }
-    spec.matched ??= matchComponent(spec.valueText, componentRecords, spec.brand, spec.label, spec.year, spec.bikeTitle, brandNames);
+    if (spec.matched === undefined) {
+      spec.matched = matchComponent(spec.valueText, componentRecords, spec.brand, spec.label, spec.year, spec.bikeTitle, brandNames);
+    }
   }
   const shiftersByBike = new Map();
   for (const spec of specs) {

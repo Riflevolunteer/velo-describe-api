@@ -27,6 +27,8 @@ const LABEL_TO_CATEGORY = {
   // Hub gears (Sturmey-Archer, Sachs Torpedo) are their own DB category.
   hub: ['Hubs', 'Geared Hubs'],
   hubs: ['Hubs', 'Geared Hubs'],
+  'front hub': ['Hubs'],
+  'rear hub': ['Hubs', 'Geared Hubs'],
   crankset: ['Cranksets'],
   cranksets: ['Cranksets'],
   chainring: ['Chainrings'],
