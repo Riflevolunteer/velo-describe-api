@@ -489,3 +489,16 @@ The guarded SQL (each update keyed to the exact old description) changed 26 rows
 - **8335** `Regina Extra (6 speed, scalare), Italy. Close-ratio six-speed on the 22.7mm scalare body (144 grams bare), 30mm overall, 2.10mm teeth, 1/2 x 3/32 chain: 12-17 (267 grams), 12-13-14-15-17-19 (287) or 12-13-14-16-18-20 (308).`
 - **8336** `Regina Extra Oro (4 speed), Italy. The Corsa 4-speed in Oro quality for 1/2 x 3/32 chain: ground ball tracks for maximum smoothness, gold sprockets, for high-level racing.`
 - **8337** `Regina Extra Titanio Superstar (5 / 6 speed), Italy. Built entirely in titanium except balls, pawls and springs; extremely light, made in very small quantities. 1/2 x 3/32 chain.`
+
+## 1992 group-part description cleanup — 2026-12-04
+
+Removed the repeated full title and `Italy` prefix from the America, Strada and Enduro 1992 crankset, derailleur and shifter descriptions (1716, 1717, 2422, 2423, 4376, 4377, 4378, 6098), using the rules of the [chain](#chain-description-cleanup--2026-12-04) and [freewheel](#freewheel-description-cleanup--2026-12-04) batches. None of these rows has bike links. The guarded SQL changed 8 rows, then 0 on replay. Readback matched, the quality report showed 0 errors, the bike-link comparison stayed on its baseline and tests passed. The only Regina descriptions still repeating the title are the 28 bare `Title, Italy` placeholders, which need catalogue text rather than a prefix cut. Previous descriptions for restoration:
+
+- **1716** `AMERICA 1992 by Regina (Ofmega), Italy, 710 grams. America group chainwheel and crank: one piece in hardened light alloy, anodised aluminium, 42-52T, 170mm, 9/16 x 20F thread.`
+- **1717** `Regina Strada 1992 (Ofmega), Italy, 710 grams (Actual). Strada group chainwheel and crank: one piece in hardened light alloy, metallised silver, 42-52T, 170mm.`
+- **2422** `Regina America 1992 (by Sachs Huret), Italy. America group front derailleur: forged light alloy, anodised aluminium, 100g with clip (90g braze-on), 16T capacity, parallelogram with profiled inner cage.`
+- **2423** `Regina Strada 1992 (Sachs), Italy, 135 grams (Actual). Strada group front derailleur: light alloy, metallised silver, 130g with clip, 16T capacity, parallelogram with profiled inner cage.`
+- **4376** `Regina Enduro 1992 (Sachs made), Italy. Enduro group rear derailleur for mountain bikes: light alloy, 360g, 40T capacity, 32T maximum freewheel, three-point chain control, cable saver, balance wheel with chain protector.`
+- **4377** `Regina Strada 1992 (Sachs), Italy. Strada group rear derailleur: light alloy, metallised silver, 285g, 28T capacity and maximum freewheel, cable saver, spoke-barrier pulley cage.`
+- **4378** `Regina America 1992 (by Sachs), Italy, 229 grams (avg). America group rear derailleur: forged light alloy, anodised aluminium, 230g, 28T capacity and maximum freewheel, three-point chain control.`
+- **6098** `Regina America 1992, Italy. America group shifters: forged light alloy, anodised aluminium, right shifter indexed for 6 / 7 speed, left retro-friction, 90g; braze-on bosses (ISO) or 22mm handlebar.`
