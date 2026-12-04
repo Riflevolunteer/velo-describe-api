@@ -2519,6 +2519,14 @@ Brügelmann's 1988 front cone with seal `80426-31KSV` corresponds by description
 
 The guarded update changed one row. Exact readback verified the 249-character description, 1988–1997 dates, source 84 and zero linked bike specs. Front/rear set **3534** retained its seven links. Replay affected zero rows. The database quality report returned zero errors and the baseline 1,978 review findings. The generator/live comparison across 24,866 specs returned the baseline 15 existing links the generator omits, with zero gained or changed mappings.
 
+##### HB-6400-F axle assembly comparison — 2026-12-04
+
+The [full-resolution Shimano scan](https://s3.manualzz.com/store/data/053869848_1-9d9b235e9b2e36fb7296cce260e1994a.png) resolves the incomplete Manualzz transcription. Shimano labels both sheets HB-6400-F and specifies 100 mm over locknuts and a 108 mm axle. In the [January 1988 dealer catalogue, printed p. 74](https://www.velofilie.nl/_downloads/6009f1a13354ec9f4235cda128b4f923#page=76), the complete axle assembly is `3-214 9801` (item 4) and the 3 mm locknut is `210 0820-1` (item 5). On the sheet with footer `9212-831B` (December 1992 by Shimano's date-code convention), the assembly is `338 9802` (item 2) and both locknuts are 3.5 mm `210 0821-1` (item 3).
+
+The sheets agree on the 1.5 mm washer `301 0700`, M9 × 10.5 mm cone with seal ring `214 9802` (printed `3-214 9802` in the early table), separate seal ring `214 0600`, bare axle `338 0400` and shell dust cap `214 0400`. The late drawing shows the seal ring with the cone as item 6 and the dust cap at the shell as item 8. Shimano's [August 1989 HB-1055-F sheet](https://si.shimano.com/de/pdfs/ev/HB-1055-1113/EV-HB-1055-1113.pdf#page=1) already lists the same `338 9802` complete assembly and `210 0821-1` locknut on the 105 front hub, with a different shell dust cap. That 105 listing does not date the switch on the Ultegra hub.
+
+This establishes a documented axle assembly revision within HB-6400-F. The factory cutover and Brügelmann `80427-31DSV` cross-reference remain unverified. Read-only database verification confirmed that front-only **9712** describes the January 1988 parts and has zero bike-spec links. The combined set **3534** has seven. Keep the model coverage and the set links as recorded. No database or generator edits were made.
+
 ## Shimano 1988 Bicycle System Components Dealer Catalog — January 1988 (Downloads/Shimano 88.pdf, 146 pages, scan, no text layer)
 
 - Colophon "(c) Jan. 1988 by Shimano Industrial Co., Ltd." printed West
