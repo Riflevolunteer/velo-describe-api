@@ -1824,6 +1824,14 @@ passed.
   SunTour V-GT Luxe bikes (Tandem, Mirage, Grand Touring) — see 1974 note.
   208 -> 205 specs.
 
+### Grand Record Stronglight Competition headset — 2026-12-04
+
+The US catalogue attributed to 1975 prints `STRONGLIGHT Competition` in the Grand Record headset cell. The portrait on printed p. 9 shows the upper headset from the side at small scale. The locknut flats and pin holes cannot be resolved, and the detail inset shows the drivetrain. The catalogue supports the Competition name only. [Specifications, PDF p. 15](https://velobase.com/CatalogScans/Motobecane/1975_Motobecane_catalog.pdf#page=15) · [Grand Record portrait, PDF p. 11](https://velobase.com/CatalogScans/Motobecane/1975_Motobecane_catalog.pdf#page=11).
+
+Stronglight catalogue no. 22 documents the period V4 with octagonal locknut (3125, parts 303–308, 185 g). This establishes availability. Verifying that version on the Grand Record would require an identifiable locknut in a published view of this build or a parts list specifying the version. The earlier two-pin V4 is 3124. [Stronglight catalogue review](../../../ingest-component-catalog/references/known-catalogs/stronglight.md).
+
+Live readback found 1975 Grand Record spec **3929 → 3125** and c.1973 specs **23429, 23447 and 23465 → NULL**. The same evidence standard applies to both editions. Withdraw the December 3 verification of 3929 and retain the three c.1973 holds. The proposed correction clears only 3929 and guards its 1975 Grand Record generator match.
+
 ## Link-gap pass on the weakest categories — 2026-10-08
 
 - 1974 Le Champion Handlebars "T.T.T. RECORD" -> 2771 3ttt Record (1st
