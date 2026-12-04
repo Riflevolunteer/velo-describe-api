@@ -1884,3 +1884,25 @@ Live readback found 1975 Grand Record spec **3929 → 3125** and c.1973 specs **
 - 2026-11-13 Brakes sweep (user approved): 1974 Grand Record "WEINMANN 999 De
   LUXE or UNIVERSAL 61, Center Pull, quick release" -> 7929, the first-listed
   option, as the other 1974-75 Weinmann 999 bikes.
+
+## Le Champion Philippe Professionnel bar review — 2026-12-04
+
+Five Le Champion handlebar specs name the Philippe Professional bar but remain unlinked. The same bar is linked to **2895** (Philippe Professionnel 351) on the 1975–78 and 1980 Motobécane and 1977–82 Peugeot specs. No earlier decision records why these five were held back. Their values carry suffixes that the existing overrides do not match. Each value was checked visually against its scan.
+
+| Spec | Bike | Printed text | Source |
+|---|---|---|---|
+| 23814 | 1979 Le Champion (1373) | `PHILIPPE 8` / `professional anodized, cotton tape and plugs` | [1979 US, PDF p. 14](https://www.velobase.com/CatalogScans/Motobecane/1979_Motobecane_catalog.pdf#page=14), source 455 |
+| 24210 | 1981 Le Champion (1393) | `PHILIPPE PROFESSIONNEL, MB SOFT SLEEVES WITH LEVER HOODS` | [1981 US, PDF p. 14](https://www.bikecatalogs.com/download/3788), source 457 |
+| 24500 | 1982 Le Champion (1408) | `PHILIPPE PROFESSIONAL Anodized, leather tape, CAMPAGNOLO lever hoods` | [1982 US, PDF p. 14](https://www.bikecatalogs.com/download/3789), source 458 |
+| 24580 | 1983 Le Champion (1412) | Same wording as 1982 | [1983 US vol. 2, PDF p. 14](https://www.bikecatalogs.com/download/3790), source 459 |
+| 22622 | 1984 Le Champion (1307) | `Philippe Professional anodized/Motobecane sleeves/hooded levers` | [1984 GB, PDF p. 10](https://velobase.com/CatalogScans/Motobecane/1984_Motobecane_catalog.pdf#page=10), source 429 |
+
+The "8" in 1979 is printed in the scan and is not explained. Philippe bend numbers are in the 300s, so it does not name another model. The anodised wording fits the DG 351/3 engraved, silver-anodised variant in 2895's description. The [1979 spares book](../../../ingest-component-catalog/references/source-hunts.md#bike-link-source-priorities--2026-11-21-read-only) lists a Philippe professionnel anodised bar, PD 105046, on type C5. Its equipment matches the US Le Champion.
+
+The only other Professionnel row is **2896** (`Philippe Professionnel (later version)`, 1950). Its [VeloBase page](https://www.velobase.com/Pages/ViewComponent.aspx?ID=77FC1432-D2E9-40D4-9B0E-76FDD4F44D8C&Enum=110) carries a 2016 report that its photos show the earlier 1950s bar, with a 25.0 or 25.4 mm clamp. The [2895 specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=372E0D16-3107-4AC6-A62C-8706AF76DB32&Enum=110) has `ATAX Professionel` and `Guidons Philippe` sleeve markings, matching the ATAX-era bar. 2896 is therefore not a competing identity for 1979–84.
+
+**Applied and validated on user approval, 2026-12-04.** Linked the five specs to 2895 at model level, as for 1975–80. Extended 2895's `year_to` from 1982 to **1984** on the 1983 US and 1984 GB attestations, keeping title, description and source. Added scoped generator overrides for the four normalised values: `philippe 8 professional anodized cotton tape and plugs` (1979), `philippe professionnel mb soft sleeves with lever hoods` (1981), `philippe professional anodized leather tape campagnolo lever hoods` (1982–83) and `philippe professional anodized motobecane sleeves` (1984), each limited to Le Champion. Live readback found no other unlinked Philippe Professionnel bar spec. The Philippe stems stay unlinked, because the 1979 spares book's CF designation does not establish a stem record.
+
+The guarded load updated one component and five specs, and replay affected zero rows. Readback confirmed all five specs on 2895 and its 1970–1984 bounds. The generator comparison across 118 catalogues and 24,870 specs went from 24,855 unchanged plus 15 lost to 5 gained once the overrides were added, then back to 24,855 unchanged after the load. The 15 pre-existing Huret Rival differences were unchanged. The quality report found zero errors and the same 1,971 review findings. The Philippe handlebar duplicate report found only the existing Pista configuration pair and no near pairs. All 14 tests passed.
+
+To restore, set specs 23814, 24210, 24500, 24580 and 22622 back to NULL, guarded by `component_id = 2895`. Then set 2895's `year_to` back to 1982, guarded by `year_to = 1984`, and remove the four overrides.

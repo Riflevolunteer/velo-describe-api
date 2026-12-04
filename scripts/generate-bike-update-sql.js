@@ -3728,6 +3728,11 @@ const COMPONENT_OVERRIDES = {
     "cinelli 66 cotton tape rubber hoods": [{"bike":"Team Champion","from":1981,"to":1981,"id":null}], // 1981 Motobecane US, pp.14-15; brand notes.
     // 1980 Motobecane US, tables pp.6-7; scoped decisions and Criterium date evidence in brand notes.
     "philippe professional mb soft sleeves with turbor hoods": [{"bike":"Le Champion","from":1980,"to":1980,"id":2895}],
+    // 1979 and 1981-84 Motobecane Le Champion: Philippe Professionnel 351; review in motobecane.md (2026-12-04).
+    "philippe 8 professional anodized cotton tape and plugs": [{"bike":"Le Champion","from":1979,"to":1979,"id":2895}],
+    "philippe professionnel mb soft sleeves with lever hoods": [{"bike":"Le Champion","from":1981,"to":1981,"id":2895}],
+    "philippe professional anodized leather tape campagnolo lever hoods": [{"bike":"Le Champion","from":1982,"to":1983,"id":2895}],
+    "philippe professional anodized motobecane sleeves": [{"bike":"Le Champion","from":1984,"to":1984,"id":2895}],
     "cinelli66 cotton tape rubber hoods": [{"bike":"Team Champion","from":1980,"to":1980,"id":null}],
     // 1979 Motobecane US, tables pp.13-14; scoped decisions in brand notes.
     "cinelli 66 cotton tape and plugs": [{"bike":"Team Champion","from":1979,"to":1979,"id":2809}],
