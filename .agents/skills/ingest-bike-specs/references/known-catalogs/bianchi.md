@@ -533,6 +533,18 @@ context for the copy. The photographs do not include the full US
 component tables or establish its market imprint. Keep the existing
 US and Japanese recovery action for the full ranges.
 
+### 1974 factory catalogue search — 2026-12-04
+
+The eight-page Italian factory brochure uses the cover caption for Felice Gimondi's 1973 world title. The caption dates the achievement, while the cover gives no separate catalogue edition year. The Treviglio imprint and the Rekord 74 model code **00.5.67** on PDF p. 3 match the edition already loaded as source **35** under 1973. The digitized copy names `Bianchi1973_ital.pdf` as its source. In the forum thread that initially offered a 1974 copy, the contributor corrected the year to 1973 and linked that same filename. The 1976–77 brochure below reuses the same Gimondi photograph with a separate printed edition date. [Italian factory scan](https://www.bikecatalogs.com/download/5651#page=1) · [Forum correction and attachment](https://www.bdc-mag.com/forum/t/produzione-bianchi-anni-70.173498/?amp=1).
+
+The public searches in Bike Catalogs, Ebykr, VeloBase and La Bottega della Bici yielded the existing Italian edition. The May 16, 1974 *l'Unità* report names the Bianchi and Chiorda model categories and the Treviglio factory, without a retail model list. Ruko's printed 1974 cover, Canadian imprint and Specialissima Professional listing on PDF p. 94 were visually rechecked. The Ruko entry is still the dated Canadian build evidence. The live source register has the Italian 1973 and 1978 editions and no 1974 Bianchi or Ruko catalogue. [Ebykr holdings](https://ebykr.com/showroom/bianchi/) · [La Bottega archive](https://labottegadellabici.it/archivio1/) · [1974 *l'Unità*, PDF p. 14](https://archivio.unita.news/assets/derived/1974/05/16/issue_full.pdf#page=14) · [Ruko build listing](https://www.berettaweb.com/Beretta%20Catalogs/Catalogs/1974_Ruko_%26_Beretta_Catalog.pdf#page=94).
+
+The full 1974 factory range remains unverified. Museo Storico Bianchi in Treviglio states that it preserves historical company documents and lists `infomuseo@bianchi.com`. A dated factory catalogue, dealer price list or specification sheet would settle whether there was a separate 1974 edition and establish which models it covered. [Museo Storico Bianchi](https://www.bianchi.com/museo-storico-bianchi/).
+
+### 1976–77 Italian factory catalogue photographs — 2026-12-04
+
+The cover in MotoManuali's gallery prints **1976–77**, lists Corsa, Sport, Viaggio, Pieghevoli and Cross, and bears the F.I.V. Edoardo Bianchi Treviglio imprint. The seller describes a 14-page booklet. The gallery shows the cover and six spreads. Its road spread gives specifications for **Rekord Strada 00.5.08** and **Rekord 28-inch tubolari “Sprint” 00.4.24**, with Strada/Eco 00.5.19 and Europa 00.5.50 listed as derived models. The Sprint entry specifies Universal brakes, Nisi rims and Campagnolo Valentino gearing. Obtain the full booklet and check whether a separate Corsa sheet documents additional racing builds. The photos establish a distinct Italian edition, with the complete range still to be confirmed. [Catalogue listing and gallery](https://www.motomanuali.it/index.php/it/shop/bianchibiciclettecorsa-cross-pieghevolidepliantanni70originale31129-detail) · [Dated cover](https://www.motomanuali.it/immagini/prodotti/20260130_145824.jpg) · [Road specification spread](https://www.motomanuali.it/immagini/prodotti/20260130_145835.jpg).
+
 ### 1993 Reparto Corse edition recovered — 2026-11-22
 
 [Upcycles' complete 52-page Bianchi Reparto Corse scan](https://cdn.shopify.com/s/files/1/0786/6705/5385/files/1993_Bianchi_Reparto_Corse_catalog.pdf?v=1755877446)
