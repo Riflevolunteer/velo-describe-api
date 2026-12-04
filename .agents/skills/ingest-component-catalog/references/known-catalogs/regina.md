@@ -456,3 +456,36 @@ The guarded SQL (each update keyed to the exact old description) changed 17 rows
 - **8169** `Regina Extra 80 / 81 (block chain), Italy. 1in (25.40mm) pitch bicycle block chain, 3.30 / 4.80mm inside width, 1000kg, 0.21 / 0.25kg/m, in standard 54-pitch strands, n.26 connecting link.`
 - **8334** `Regina Extra 50 Record S, Italy. Record chain, nickel-plated and polished for a rustproof finish, 0.23 kg/m; the Record II "S".`
 - **8799** `Regina Extra 50 Silver, Italy. 1/2 x 3/32 narrow chain (50 series: 12.70mm pitch, 7.75mm rollers), 8.1mm overall, 0.26kg/m, listed in 1992 with the 50 Corsa and 50 Oro.`
+
+## Freewheel description cleanup — 2026-12-04
+
+Removed the repeated full title and `Italy` prefix from 26 freewheel descriptions, following the [chain batch](#chain-description-cleanup--2026-12-04). Specification text is unchanged. Leading weights moved to the end as `NNN g`, with VeloBase "(Actual)" weights as `measured` and "(avg)" weights as `average measured`. Five weight-only placeholders (2163, 2169, 2176, 2183, 2191) now hold only the weight, and 2206 reads `13-21 cluster, 330 g measured.` Titles, search text, dates, sources and bike links did not change; six rows are linked. The remaining bare `Title, Italy` freewheel placeholders were left for a pass with catalogue text.
+
+The guarded SQL (each update keyed to the exact old description) changed 26 rows, then 0 on replay. Readback matched all 26. The quality report showed 0 errors, the bike-link comparison stayed on its baseline (24855 unchanged; 15 known Huret losses), and tests passed. Previous descriptions for restoration:
+
+- **2158** `Regina Extra America S 1992 (7 speed), Italy, 372 grams (Actual). America 1992: premier freewheel with chrome-plated body, ground ball race and plastic dirt seal; 12 to 34T cogs, 1.8mm thick (2.0mm before); 5, 6, 7 or 8 speed.`
+- **2159** `Regina Extra America S 1992 (8 speed), Italy. America 1992: premier freewheel with chrome-plated body, ground ball race and plastic dirt seal; 12 to 34T cogs, 1.8mm thick (2.0mm before); 5, 6, 7 or 8 speed.`
+- **2163** `Regina Corsa (6 speed, gold), Italy, 397 grams (Actual)`
+- **2167** `Regina Extra Corsa (3 speed), Italy. Racing triple, sprockets interchangeable 14-31T, 2.10mm teeth, 21mm body, 19mm overall: 14-16-18, 15-17-19, 16-18-20 or 17-19-21 (214-268 grams, body 157). Known example stamped "Italy 81".`
+- **2169** `Regina CX/CX-S (6 speed), Italy, 413 grams (Actual)`
+- **2170** `Regina Extra (1 speed), Italy. Single freewheel, 16-24T, 13mm ring, 15mm body: 00902099 for 51/53 chain (2.90mm teeth, 132-271g) or 00912099 for 54 C (4.40mm teeth, 141-315g); Italian, British or French thread.`
+- **2174** `Regina Extra Corsa (5 speed), Italy. For 50 / 50 Oro chain, 2.10mm teeth, 2-notch 21mm body, 24mm overall: 13-21, 14-22, 15-23 or 16-24, 309-393 grams (1978; 316-400 in c. 1970), 355 grams (Actual), body 165.`
+- **2175** `Regina Extra Corsa (6 speed), Italy. For 50 / 50 Oro chain, 2.10mm teeth, 2-notch 21mm body, 30mm overall: 13-23, 14-24, 15-25 or 16-26, 387-467 grams (1978; 405-505 in c. 1970), body 165; other 13-31T sprockets to order.`
+- **2176** `Regina Extra (7 speed, bronze), Italy, 260 grams (Actual)`
+- **2177** `Regina Extra (7 speed, silver), Italy, 328 grams (Actual). Silver 7-speed Regina Extra, late 1980s; seen in 12-21T and 12-24T ranges (merged 2178).`
+- **2182** `Regina Extra Oro (5 speed), Italy. The Extra 5-speed in Oro quality: same dimensions, ball tracks ground and sprockets trued one by one for smoothness and minimal side-wobble, gold sprockets, 100% inspected. Threaded cogs. Two-prong or splined remover.`
+- **2183** `Regina Extra Record (Ti) (5,6 speed), Italy, 221 grams (avg)`
+- **2191** `Regina Gran Sport Corse (4 speed), Italy, 279 grams (Actual)`
+- **2194** `Regina Oro (6 speed), Italy, 335 grams. The Extra 6-speed in Oro quality (13-23 to 16-26, 30mm wide): ball tracks ground and sprockets trued one by one for smoothness and minimal side-wobble, gold sprockets. Threaded cogs. Two-prong or splined remover.`
+- **2197** `Regina Extra Tripla Sport (3 speed), Italy. 16-18-20, narrow (16mm overall) to replace a single freewheel on a tourist bike; 1/2 x 1/8 or 1/2 x 3/32 chain, 2.10mm teeth, 231 grams (body 152). Only model offered with the splined hub (28mm spanner).`
+- **2200** `Regina Synchro 92 (7 speed), Italy. Synchro 1992: evenly spaced cogs with an improved tooth profile for index shifting; 12 to 36T in 5, 6, 7 or 8 speed, road and off-road; Campagnolo-designated freewheel.`
+- **2202** `Regina Extra Titanio (5 / 6 speed), Italy, 200 grams (Actual). Steel body with ground ball tracks, titanium sprockets, made to very strict tolerances; 1/2 x 3/32 chain, for high-level racing.`
+- **2203** `Regina America 1992 Superleggera (7 speed), Italy, 255 grams. The America Superlight: top competition freewheel for quick indexing action, 114g lighter than other freewheels.`
+- **2205** `Regina Synchro 90-S (7 speed), Italy, 400 grams (avg). 1992 groups: Synchro 90S Silver 7-speed 13-14-15-17-19-21-23T about 410g (Strada), 14-16-18-21-24-28-32T about 510g (Stelvio, Enduro); treated steel, zinc-chromium plated sprockets.`
+- **2206** `Regina Futura (6 speed, gold), Italy, 330 grams (Actual),With 13-21 cluster`
+- **2207** `Regina Synchro 90 (6 speed, silver), Italy, 376.5 grams (avg). 1992 groups: Strada 13-14-15-17-19-21T about 350g; Stelvio and Enduro 14-16-19-23-28-32T about 500g; treated steel, zinc-chromium plated sprockets.`
+- **8170** `Regina Extra Corsa (4 speed), Italy. For 50 / 50 Oro chain, 2.10mm teeth, 2-notch 21mm body: 14-20, 15-21, 16-22 or 17-23, 258-325 grams (1978; 265-330 in c. 1970), body 165; other 13-31T sprockets to order.`
+- **8171** `Regina Extra (5 speed, scalare), Italy. Close-ratio five-speed, 13-14-15-16-17 (245 grams) or 13-14-15-17-19 (265 grams), on its own 22.7mm body (144 grams bare), 24mm overall, 2.10mm teeth, for 50 / 50 Oro chain.`
+- **8335** `Regina Extra (6 speed, scalare), Italy. Close-ratio six-speed on the 22.7mm scalare body (144 grams bare), 30mm overall, 2.10mm teeth, 1/2 x 3/32 chain: 12-17 (267 grams), 12-13-14-15-17-19 (287) or 12-13-14-16-18-20 (308).`
+- **8336** `Regina Extra Oro (4 speed), Italy. The Corsa 4-speed in Oro quality for 1/2 x 3/32 chain: ground ball tracks for maximum smoothness, gold sprockets, for high-level racing.`
+- **8337** `Regina Extra Titanio Superstar (5 / 6 speed), Italy. Built entirely in titanium except balls, pawls and springs; extremely light, made in very small quantities. 1/2 x 3/32 chain.`
