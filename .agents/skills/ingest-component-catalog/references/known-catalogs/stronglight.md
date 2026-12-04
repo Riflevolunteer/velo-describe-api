@@ -233,6 +233,14 @@ Rerunning all nine SQL statements changes zero rows. Removed the completed
 TODO action and task-created scans, SQL, scripts and preflight snapshot after
 validation. Source/page URLs and full old/new values are retained here.
 
+### 57 Super Competition description cleanup — 2026-12-04
+
+The previous description for **1900** repeated the title and reached 255 characters. The maker catalogue gives the crank lengths, interchangeable rings and approximate 28 oz complete-set weight. VeloBase records 575 g for one 170 mm set with 50/47T rings, bolts and no dust caps. [Maker catalogue p. 4](https://web.archive.org/web/20210818101853id_/http://www.velo-pages.com/main.php?g2_view=core.DownloadItem&g2_itemId=11516&g2_serialNumber=2) · [Measured specimen](https://velobase.com/Pages/ViewComponent.aspx?id=e606468b-0afb-49f2-bed8-6b296fea207d).
+
+Applied description `Cotterless alloy cranks in 6.5, 6.75 or 7 in. Five bolts secure interchangeable inner and outer rings (40T, 44-54T) for 1/2 x 3/32 in chain. About 28 oz complete per catalogue. A 170 mm 50/47T set weighed 575 g with bolts and no dust caps.`
+
+The guarded update affected one row and replay affected zero. Live readback verified the 239-character description, 1957–1963 dates, source 444 and zero bike links. The database quality report found zero errors and the length flag for 1900 cleared. To reverse, guard on the applied value and restore the 255-character description in the [November catalogue update](#applied-change-set-and-restoration-values).
+
 ## A9 3112 fitment and date review — 2026-11-25 (applied and validated)
 
 Before the update, live readback showed 3112 as the `Stronglight France` locknut specimen, 1982–1986, source 413, source_id `258187AB-51E4-4370-940F-4DD06A434D4C`; 3113 is the `Stronglight Spidel` locknut specimen, 1982–1984, source 282. 3112 has 32 linked specs: eight 1984, six 1986, seven 1987, nine 1988 and two 1989; none is linked to 3113. 1987–89 links comprise Peugeot and two 1988 MBK bikes.
