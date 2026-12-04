@@ -1840,6 +1840,14 @@ Live readback confirmed that **23025** still links to **4705** under the wording
   SunTour V-GT Luxe bikes (Tandem, Mirage, Grand Touring) — see 1974 note.
   208 -> 205 specs.
 
+### 1975 Grand Record Brooks Professional rivets
+
+The US catalogue attributed to 1975 lists a Brooks Professional saddle and an alloy seatpost. In the Grand Record portrait on printed p. 9 the rider’s gloved hand covers much of the saddle top. The side view shows bright fasteners at the nose and rear, but their head diameter and the nose-plate finish cannot be read reliably, even in an enlarged crop. The inset shows the drivetrain. [Grand Record portrait, PDF p. 11](https://velobase.com/CatalogScans/Motobecane/1975_Motobecane_catalog.pdf#page=11) · [Specification table, PDF p. 15](https://velobase.com/CatalogScans/Motobecane/1975_Motobecane_catalog.pdf#page=15)
+
+Raleigh’s 1972 catalogue explicitly calls the saddle on its two Professional models “Brooks Professional Team Special” and the one on its International “Brooks Professional”. Bike Warehouse later listed Team Pro (stock BR-TP) with extra-large copper rivets and a chrome steel frame. Bikecology’s summer 1981 catalogue lists normal-diameter copper rivets on its Professional. Rivet diameter would help distinguish the constructions. The alloy seatpost in Motobécane’s specification gives no information about the saddle frame or rivets. [Raleigh specification table, PDF p. 7](https://www.sheldonbrown.com/retroraleighs/catalogs/Raleigh-Catalog-1972.pdf#page=7) · [Bike Warehouse 1980, stock BR-TP](https://ebykr.com/library/bike-warehouse-1980-catalog/) · [Bikecology 1981, p. 15](https://ebykr.com/library/bikecology-1981-catalog/)
+
+Live spec **3942** reads `BROOKS PROFESSIONAL` (source 39) and links to **5303**, the large-rivet Team Professional. The normal-rivet Professional **10057** is documented from 1981, and the Grand Record specification gives no Team Special designation for **5304**. Propose clearing **3942 → 5303** and adding a 1975 Grand Record exception to the generator’s `brooks professional` rule. Retain the printed text. A model-specific parts listing or a published view showing the rivet heads clearly could support a more precise link.
+
 ### Grand Record Stronglight Competition headset — 2026-12-04
 
 The US catalogue attributed to 1975 prints `STRONGLIGHT Competition` in the Grand Record headset cell. The portrait on printed p. 9 shows the upper headset from the side at small scale. The locknut flats and pin holes cannot be resolved, and the detail inset shows the drivetrain. The catalogue supports the Competition name only. [Specifications, PDF p. 15](https://velobase.com/CatalogScans/Motobecane/1975_Motobecane_catalog.pdf#page=15) · [Grand Record portrait, PDF p. 11](https://velobase.com/CatalogScans/Motobecane/1975_Motobecane_catalog.pdf#page=11).
