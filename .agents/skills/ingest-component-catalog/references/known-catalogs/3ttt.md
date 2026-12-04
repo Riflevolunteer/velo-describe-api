@@ -2,9 +2,11 @@
 
 ## Racing saddle description cleanup — 2026-12-04
 
-**Prepared for approval.** The descriptions of **8301** (#10), **8300** (#20) and **5228** (#30 Superleggero) start by repeating their full titles. Remove the repeated title and start each description with `Racing saddle.` The edit preserves all subsequent wording, including each model's construction, the catalogue weights of 312 g, 390 g and 290 g respectively, and the separately recorded 294 g average for #30. PDF p. 6 lists the three models under the same distributor edition already registered as source **135**. [Bicycle Parts Pacific catalogue, PDF p. 6](https://bulgier.net/pics/bike/Catalogs/3T/3TTT%20Catalog%201975.pdf#page=6).
+**Applied and verified on user approval, 2026-12-04.** Removed the repeated full titles from the descriptions of **8301** (#10), **8300** (#20) and **5228** (#30 Superleggero). Each now starts with `Racing saddle.` The edit preserves all subsequent wording, including each model's construction, the catalogue weights of 312 g, 390 g and 290 g respectively, and the separately recorded 294 g average for #30. PDF p. 6 lists the three models under the same distributor edition registered as source **135**. [Bicycle Parts Pacific catalogue, PDF p. 6](https://bulgier.net/pics/bike/Catalogs/3T/3TTT%20Catalog%201975.pdf#page=6).
 
-The guarded SQL in `/private/tmp/velo-3ttt-racing-saddle-descriptions.sql` holds the exact original descriptions and their replacements. Live preflight matched all three rows, each with zero bike links. The 3ttt saddle duplicate report found no near pairs. To restore after applying, verify the edited description and prepend the full title and a space, with a lowercase `r` starting `racing saddle.` No database changes were applied during review.
+The guarded transaction updated three rows and zero on replay. Live readback verified all three descriptions and their existing titles, search text, dates and source 135. All three had zero bike links before and after. The preflight duplicate report found no near pairs and the post-update integrity report found zero errors.
+
+To restore, verify the edited description and prepend the full title and a space, with a lowercase `r` starting `racing saddle.` This reconstructs the original description for each of the three records.
 
 ## Forma SL retrospective date evidence — applied 2026-11-25
 
