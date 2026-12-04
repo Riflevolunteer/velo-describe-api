@@ -62,7 +62,7 @@ Reopen these when the specified material becomes available. Compare markings, co
 
 - **Ambrosio California 12686 / Off Road Durex 9771:** obtain a maker crosswalk or a positively identified Off Road Durex with rim width, spoke-end diameter and profile to compare with the California technical table. [Identity evidence](.agents/skills/ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#ambrosio-california-technical-provenance--2026-12-01).
 
-- **Stronglight A9 3112:** seek a locknut close-up of the photographed Peugeot Cyclo CY 80 B Z or a marked original 1989 Savoie headset. Establish what A9H denotes from a marked specimen or maker crosswalk. [Cyclo specimen lead and fitment evidence](.agents/skills/ingest-component-catalog/references/known-catalogs/stronglight.md#cyclo-cy-80-b-z-specimen--2026-12-01).
+- **Stronglight A9 3112:** obtain a top view of the locknut shoulder on an original Peugeot Cyclo CY 80 B Z (17693) and Savoie C 531 HB Z (17504). Seek a maker crosswalk or a marked original headset from an A9H-listed Peugeot, including the W-suffix models. [Savoie and A9H evidence](.agents/skills/ingest-component-catalog/references/known-catalogs/stronglight.md#peugeot-a9h-specification-and-savoie-specimen--2026-12-04) · [Cyclo specimen](.agents/skills/ingest-component-catalog/references/known-catalogs/stronglight.md#cyclo-cy-80-b-z-specimen--2026-12-01).
 
 - Obtain a model stamp or compare the dark Gipiemme 26-inch tubular front's hub and rim fittings with a coded Tecno Strada, Pista or 935 front. Obtain separate size, rim and hub evidence for the grey wheels. [Wheel and tyre comparison](.agents/skills/ingest-component-catalog/references/known-catalogs/gipiemme.md#five-spoke-front-tyre-and-rim-comparison--2026-12-01).
 
