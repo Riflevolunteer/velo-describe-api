@@ -80,3 +80,36 @@
 ## Rivendell No.4 (1998) — scoped reconciliation applied, 2026-11-20
 
 See the [shared change set, page evidence, old/new values and identity decisions](cross-catalog-notes.md#rivendell-no4-nittomks-reconciliation--2026-11-20-applied-and-validated). Inserted12167 Platform retail offering; enriched/extended2031 Sylvan Track and2033 Sylvan Touring. Nuevo Keirin is not yet equated to Royal Nouvo3862, whose dates/measurement remain unchanged. Applied under source490. Exact readback, zero-change rerun, duplicate/near checks, unchanged whole-catalogue mappings and zero integrity errors verified; shared notes record complete results.
+
+## Pedal description cleanup — 2026-12-04
+
+Removed the repeated full title and `Japan` prefix from 26 pedal descriptions. The catalogue specification text is unchanged, apart from a closing full stop added where one was missing. Alternative names printed in brackets after the title now close the description as `Also called …`: 3857 BMX-7, 3859 Esquartz Amateur 102 and 3865 SY-1. Four VeloBase weight rows now give the measured weight with its condition (3853, 3861, 3862, 3873). Titles, search text, dates, sources and bike links did not change; nine rows are linked. The seven bare `Title, Japan` placeholders (3852, 3855, 3856, 3860, 3866, 3868, 3870) were left for catalogue text.
+
+The guarded SQL (each update keyed to the exact old description) changed 26 rows, then 0 on replay. Readback matched all 26. The quality report showed 0 errors, the bike-link comparison stayed on its baseline (24855 unchanged; 15 known Huret losses), and tests passed. Previous descriptions for restoration:
+
+- **3853** `MKS Radius 7000 (track / road), Japan, 260 grams (Actual),weight without toe clips and straps`
+- **3857** `MKS 2034, BM-7 (BMX-7), Japan. BMX pedal, light alloy one-piece plate, cast body, Cr-Mo spindle, red / gold / blue, 63mm, 360g pair.`
+- **3858** `MKS 2023, Esquartz, Japan. Light alloy body, frame and toe clip, Cr-Mo spindle, 355g pair (380g with alloy toe clip No. 126), clip size M / L.`
+- **3859** `MKS 2025, Esquartz 102 (Esquartz Amateur 102), Japan. One-piece light alloy frame, carbon steel spindle, 365g pair (390g with alloy toe clip), clip size M / L.`
+- **3861** `MKS Mikashima New Quill, Japan, 384 grams (Actual), One pair`
+- **3862** `MKS Royal Nouvo Track, Japan, 297 grams (Actual)`
+- **3863** `MKS 3002, Quill-2K, Japan. Quill pedal, light alloy plate, screwed dust cap, 54mm, 380g pair; black finish to order. 348g measured.`
+- **3865** `MKS 2021, Sylvan Road (SY-1), Japan. Cast light alloy body, light alloy frame, carbon steel spindle, 63mm, 360g pair (Kitching 1984: 390g); black finish to order.`
+- **3867** `MKS 2013, Unique Track, Japan. Track pedal, steel frame (cage), 63mm, 410g pair.`
+- **3869** `MKS 1002, Unique Custom Road, Japan. Forged light alloy body, light alloy frame, Cr-Mo spindle, 63mm, 360g pair; black finish to order.`
+- **3871** `MKS 2012, Unique Royal Track, Japan. Cast light alloy body, light alloy frame, carbon steel spindle, 63mm, 350g pair; black finish to order.`
+- **3872** `MKS 2002, Unique Royal Road, Japan. Cast light alloy body, light alloy frame, carbon steel spindle, 63mm, 360g pair; black finish to order.`
+- **3873** `MKS Unique Road, Japan, 356 grams (Actual),used pair (without screws, clips or reflectors)`
+- **9408** `MKS 2026, GR-8, Japan. One-piece light alloy frame, platform pedal for grand racing, 73mm, 400g pair.`
+- **9409** `MKS 2027, 505, Japan. One-piece light alloy frame, self-balanced (counterweighted) platform with amber reflector (CPSC / CHP / AS approved), 99mm, 560g pair.`
+- **9410** `MKS 2028, 707, Japan. One-piece light alloy frame, self-balanced platform, toe clip and strap attachable, amber reflectors (CPSC / CHP / AS approved), 88mm, 560g pair.`
+- **10042** `MKS 1012, Unique Custom Track, Japan. Track pedal, forged light alloy body, light alloy frame, Cr-Mo spindle, 63mm, 350g pair; black finish to order.`
+- **10045** `MKS 3001, Quill-2, Japan. Quill pedal, one-piece steel plate, screwed dust cap, 54mm, 480g pair.`
+- **10046** `MKS 2024, CR-2, Japan. One-piece light alloy frame, self-balanced, amber reflectors (CPSC / CHP / AS approved), 63mm, 400g pair.`
+- **10047** `MKS 2032, Gents, Japan. Cast light alloy body, light alloy frame, white or black vinyl tread inserts, amber reflectors, 80mm, 510g pair.`
+- **10048** `MKS 2601, BM-1, Japan. BMX (motocross) pedal, steel one-piece plate, Cr-Mo spindle, 86mm, 630g pair; reflectors (CPSC / CHP / AS approved).`
+- **10049** `MKS 2503, BM-2, Japan. BMX (motocross) pedal, steel, Cr-Mo spindle, winged dust cap, 90mm, 620g pair; reflectors (CPSC / CHP / AS approved).`
+- **10050** `MKS 2507, BM-5, Japan. BMX (motocross) pedal, steel, Cr-Mo spindle, winged dust cap, gold / red / blue / black / chrome, 82mm, 540g pair; reflectors.`
+- **10051** `MKS 2035, BM-10, Japan. BMX pedal, light alloy one-piece plate, cast body, Cr-Mo spindle, red / gold / blue / silver / black, 63mm, 360g pair.`
+- **10831** `MKS 6001, 33, Japan. Steel-plate pedal, winged dust cap, amber reflectors (CPSC / CHP / AS approved), 97mm, 630g pair.`
+- **10832** `MKS 9004, RT-7, Japan. Rat-trap pedal, one-piece steel frame, pressed dust cap (CPSC / CHP / AS approved), 97mm, 400g pair.`
