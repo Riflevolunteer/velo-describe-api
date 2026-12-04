@@ -270,3 +270,33 @@ mapping decision is reversed. Component 2878's dates/source/description were
 never overwritten. SQL, snapshots, comparison output, downloads, page renders
 and helper files were removed after validation; source URLs/pages above retain
 the evidence. The completed TODO was removed.
+
+## Description cleanup — 2026-12-04
+
+Removed the repeated full title and `Japan` prefix from 23 handlebar, stem and seat post descriptions. The catalogue text on 8932–8943, 9411 and 9412 is unchanged, apart from a closing full stop added where one was missing. Nine VeloBase weight rows now state the weight with its basis: measured, average measured, specified or approximate (2882, 2887, 2888, 5831, 5832, 6608, 6616, 6617, 6619). The 5832 NJS-rail note and the 6616 1966 specification are kept. Titles, search text, dates, sources and bike links did not change; one row is linked. The eight bare `Title, Japan` placeholders (2879, 2880, 2883, 5829, 6607, 6609, 6611, 6615) were left for catalogue text.
+
+The guarded SQL (each update keyed to the exact old description) changed 23 rows, then 0 on replay. Readback matched all 23. The quality report showed 0 errors, the bike-link comparison stayed on its baseline (24855 unchanged; 15 known Huret losses), and tests passed. Previous descriptions for restoration:
+
+- **2882** `Nitto M196, Japan, 279 grams (Actual),Digital kitchen scales`
+- **2887** `Nitto Tsubasa 5 Pursuit Bar / Stem combo, Japan, 1,450 grams (Spec)`
+- **2888** `Nitto Tsubasa 6 Pursuit Bar / Stem combo, Japan, 1,520 grams (Spec)`
+- **5831** `Nitto S-83, Japan, 280 grams`
+- **5832** `Nitto 72, Japan, 270 grams (Spec),Version for saddles with 30mm NJS rail weighs 250g`
+- **6608** `Nitto (First Gen.), Japan, 284 grams (Actual)`
+- **6616** `Nitto Hi-Crown, Japan, 277.5 grams (avg) 1966: forged light alloy (ALCOA 17S-T4), 50mm 250g / 70mm 260g, the first world-class Japanese alloy stem.`
+- **6617** `Nitto Jaguar (steel), Japan, 420 grams`
+- **6619** `Nitto MT-18, Japan, 300 grams, approximate`
+- **8932** `Nitto 101 / 102, Universiade (steel), Japan. Universiade drop bars in steel, width 370, reach 95mm: 101 22.2x1.4t 640g, 102 23.8x1.2t 580g; bulge 25.4x32 / 25.4x120`
+- **8933** `Nitto 103, Universiade (alloy), Japan. Universiade drop bar in light alloy 23.8x1.85t, bulge 25.4x32, width 370, reach 95mm, 300g`
+- **8934** `Nitto B-121 / B-122, Other's Drop (track), Japan. Track-race drop bars, steel 22.2x1.4t, bulge 25.4x32, width 370: B-121 655g (pursuit), B-122 670g (sprint and time trial)`
+- **8935** `Nitto 131, Grand Randonneur (steel), Japan. Touring and camping drop bar, steel 22.2x1.4t, bulge 25.4x32, width 400, 650g; the 132 is the alloy version`
+- **8936** `Nitto B-202 / 203 / 204 / 205 / 207 / 208, All Rounder, Japan. Flat bars for commuting sports bikes, 22.2mm: steel 370-380g, alloy (AA) 180-190g, widths 480-500`
+- **8937** `Nitto B-301 / 304 / 305, North Road, Japan. Raised North Road bars for beginners, 22.2mm: steel 425-510g, alloy (AA) 210-250g`
+- **8938** `Nitto Prior 40 / 50 / 60 / 70, Japan. One-piece stem forged with the clamp, patent 4082320, "Prior" is Latin for supreme. Extension 40 / 50 / 60 / 70mm, post 160 / 150 / 140 / 140mm, 340 / 340 / 340 / 345g`
+- **8939** `Nitto Special 50 / 60 / 70, Japan. The Hyper with a rib on the upper pipe for strength: extension 50 / 60 / 70mm, post 150 / 140 / 140mm, 340 / 340 / 345g`
+- **8940** `Nitto Hyper 40 / 50 / 60 / 70, Japan. The original pipe-construction stem, low-temperature brazed: extension 40 / 50 / 60 / 70mm, post 160 / 150 / 140 / 140mm, 340 / 335 / 335 / 335g`
+- **8941** `Nitto Hi-Way 50, Japan. Die-cast aluminium stem (five Pb-free grades), over 140kg static load: extension 50mm, post 150mm, 250g`
+- **8942** `Nitto Slider 100, Japan. Track-racing stem with adjustable extension 50-100mm, flip-able, bar about 30mm lower, post 150mm, 525g`
+- **8943** `Nitto S-62 / S-11, Japan. Light sports stems: S-62 extension 55mm, post 165mm, 345g; S-11 extension 30mm, post 190mm, 360g`
+- **9411** `Nitto B801, Japan. Chrome-moly mountain bike bar, 22.2mm, 50mm lift, 625g`
+- **9412** `Nitto MT-1, Japan. Mountain bike stem: CrMo column, forged alloy extension, two-piece clamp, 22.2mm, 495g`
