@@ -1410,7 +1410,7 @@ Motobécane names SunTour stem Power shifters on the Mirage. In the main photogr
 
 The **1978 model-year code** comes from SunTour’s catalogue printed in October 1977. The earlier parts drawing calls the black-capped double lever **3080**. The 1976 catalogue shows the same cap profile under **3104 99 01**, with the same 227 g weight as LD-1300. The fitment photograph identifies the lever family. It cannot distinguish earlier stock carrying one of those order numbers. [1978 catalogue imprint](https://www.disraeligears.co.uk/site/00_main_images/suntour_catalog_1978_-_rear_cover_main_image.jpg) · [3080 parts drawing, printed p. 17](https://www.equusbicycle.com/bike/suntour/earlysuntourcatblue/pdf/earlysuntourcatalogblue%20-%200019.pdf#page=1) · [1976 control lever plate](https://www.disraeligears.co.uk/site/00_main_images/suntour_76_products_-_scan_6_main_image.jpg)
 
-For **Mirage spec 23026**, review changing **6263 → 7796** to use the PUB-10 record for the catalogue year. The live spec reads `SUN TOUR stem power shifters` and still links to 6263. The generator’s 1978 rule also maps Super Mirage spec 23046 to 6263. Scope the proposed correction to the Mirage fitment examined here.
+Changed **Mirage shifter spec 23026 from 6263 to 7796** for the 1978 US catalogue (source 431). The generator now selects LD-1300 for the Mirage. The Super Mirage uses the same wording, `SUN TOUR stem power shifters`, and its spec 23046 still links to 6263. Database readback confirmed both links. The guarded update matched one row on first application and zero on replay. All 177 specs in this catalogue then matched the generator.
 
 ## 1978 Mirage VGT pulley cage comparison — 2026-12-04
 

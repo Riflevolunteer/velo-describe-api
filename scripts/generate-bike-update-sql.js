@@ -4142,7 +4142,10 @@ const COMPONENT_OVERRIDES = {
     // 1979 Motobecane US, tables pp.13-14; scoped decisions in brand notes.
     "shimano lb 180 downtube shifters": [{"bike":"Grand Sprint","from":1979,"to":1979,"id":7114}],
     // 1978 Motobecane US tables and model captions; reviewed crosswalks in motobecane.md.
-    'sun tour stem power shifters': [{ from: 1978, to: 1978, id: 6263 }],
+    'sun tour stem power shifters': [
+      { bike: 'Mirage', from: 1978, to: 1978, id: 7796 },
+      { from: 1978, to: 1978, id: 6263 },
+    ],
     'sun tour down tube power shifters': [{ from: 1978, to: 1978, id: 8056 }],
     'shimano slz 401': [{ bike: 'Nimbus', from: 1987, to: 1987, id: 6194 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano sl z 401 stem shifter': [{ bike: '100', from: 1987, to: 1987, id: 6194 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
