@@ -35,7 +35,17 @@ The [front](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-
 
 The quality report flags hub 8996 because its description occupies all 255 characters. Its final phrase is `635g, 280g front, 355g rear`; those front and rear figures add to the stated total and the phrase is grammatically complete, though it lacks a final full stop. The length alone does not establish lost text. Live readback shows 1987–87, catalogue source 234 and no bike links. The original [1987 catalogue scan](http://cyclotourist.web.fc2.com/catarogue/part108/index.html), recorded below, was unavailable during this review, so its weights and any omitted detail were not independently rechecked. No database change was made.
 
-**Source recheck, 2026-11-28.** Recovered [printed p. 2](https://cyclotourist.web.fc2.com/catarogue/part108/images/02.jpg) and visually confirmed all three weights. It lists 100 mm front and 120/126 mm rear over locknuts. The 15 mm dimension is the length of the single-sided twin-cog thread. [P. 16](https://cyclotourist.web.fc2.com/catarogue/part108/images/16.jpg) gives a 67 mm front and rear spoke-hole pitch circle and distinguishes the standard sealed system from the optional PE-30AWS sealed bearing. The stored ending is complete and the extra dimensions are absent rather than cut off mid-entry. Close the truncation review without a database change.
+**Source recheck, 2026-11-28.** Recovered [printed p. 2](https://cyclotourist.web.fc2.com/catarogue/part108/images/02.jpg) and visually confirmed all three weights. It lists 100 mm front and 120/126 mm rear over locknuts. The 15 mm dimension is the length of the single-sided twin-cog thread. [P. 16](https://cyclotourist.web.fc2.com/catarogue/part108/images/16.jpg) gives a 67 mm front and rear spoke-hole pitch circle and distinguishes the standard sealed system from the optional PE-30AWS sealed bearing. The truncation review confirmed the stored ending was complete.
+
+### Cadence hub description cleanup — 2026-12-04
+
+The updated description for **8996** replaces the repeated title with the catalogue's over-locknut dimensions, identifies the 15 mm thread length and spells out the bearing difference. Page 2 specifies loose balls for PE-30AW and sealed bearings for PE-30AWS. [Sansin catalogue No. 11, p. 2](https://cyclotourist.web.fc2.com/catarogue/part108/images/02.jpg) · [Options table, p. 16](https://cyclotourist.web.fc2.com/catarogue/part108/images/16.jpg).
+
+Applied description `Large-flange forged anodised alloy track training hubs. Quick Lock QR, 32/36H. Single-sided rear twin-cog thread, 15 mm long. Over locknuts 100 mm front, 120/126 mm rear. PE-30AW loose balls, PE-30AWS sealed bearings. 635 g (280 g front, 355 g rear).`
+
+The guarded update affected one row and replay affected zero. Live readback confirmed the 250-character description, 1987 dates, source 234 and zero bike links. The database quality report found zero errors and the length flag for 8996 cleared.
+
+To reverse, guard on the applied description and restore `Sansin PE-30AW / PE-30AWS, Japan. Cadence Pro-Training hub for track racers: large flange, single-sided threading (twin cog, 15mm), quick release with Quick Lock, forged light alloy, anodized; PE-30AWS sealed bearing; 32 / 36h; 635g, 280g front, 355g rear`.
 
 ## RE-50, RE-60 and AX-10A availability review — 2026-11-28
 
