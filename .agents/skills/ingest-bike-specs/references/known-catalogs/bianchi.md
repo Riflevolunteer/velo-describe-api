@@ -1632,6 +1632,14 @@ generation open.
   one component date/provenance update and one spec link. Read-back passed;
   rerun affected zero rows. Live brake coverage 625 -> 626 of 1013.
 
+## 1991 Grizzly Smoke Comp bead and tread evidence — 2026-12-04
+
+Bianchi’s 1991 US Grizzly specification explicitly identifies a **Panaracer Smoke Comp, 26×2.1, with a Kevlar bead** (spec 26682). In the Japanese table, the Grizzly row pairs the Smoke Comp entry with the same nominal size and a Ritchey Vantage Comp rim. Spec 19549 transcribes the tyre as `Panaracer Smoke Comp K 26 x 2.1`. The US entry supports reading the Japanese K as Kevlar. The Japanese scan has no legible key expanding the suffix, so the bead material is explicit for the US bike and inferred for the Japanese bike. [US catalogue, PDF p. 17, Grizzly Tires/Rims](https://www.bikecatalogs.com/download/2798#page=17) · [Japanese model rows](https://2velo.com/wp-content/uploads/2014/03/1991-catalog-p0811.jpg) · [Japanese tyre and rim columns](https://2velo.com/wp-content/uploads/2014/03/1991-catalog-p0911.jpg)
+
+Diamond Back’s 1992 table gives an independent period comparison at the same size. The Axis Pro specifies **Smoke Compe Kevlar**, while the adjacent Axis and Apex columns specify **Smoke**. Panaracer’s technical letter in section 3I of the October 1997 *Mountain Biking FAQ* identifies the distinguishing Hard-Core feature as a hard centre inside each tread knob with softer rubber over it. Kevlar describes the bead at the rim. Neither Grizzly catalogue identifies the compound inside the knobs or gives a Hardcore model code. [Diamond Back, p. 34, Tyres row](https://www.rideandrepair.co.uk/Retrobike/DiamondBack92_Catalogue_RB.pdf#page=34) · [Panaracer letter, section 3I, Compound](https://www.faqs.org/faqs/bicycles-faq/mountain-bikes/index.html#:~:text=The%20Hard-Core%20tires)
+
+Live readback confirmed that specs **19549** and **26682** both have NULL component links. The plain Smoke row **11368** spans several bead options. The folding Smoke Hardcore **12929** also has a Kevlar bead. Assigning either row requires a period Panaracer product listing or original-fitment label tying the Grizzly’s Smoke Comp to that variant.
+
 ## 1993 US Panaracer tyre specifications — 2026-12-03
 
 The original USA catalogue specifies the tyre sizes omitted by `1993_bianchi_spec.csv`. The pictured sidewalls leave the model suffix and construction unresolved beyond what the specification text supplies. [PDF p. 24](https://cdn.shopify.com/s/files/1/0786/6705/5385/files/1993_Bianchi_catalog_-_USA.pdf?v=1751937419#page=24) · [PDF p. 25](https://cdn.shopify.com/s/files/1/0786/6705/5385/files/1993_Bianchi_catalog_-_USA.pdf?v=1751937419#page=25) · [PDF p. 28](https://cdn.shopify.com/s/files/1/0786/6705/5385/files/1993_Bianchi_catalog_-_USA.pdf?v=1751937419#page=28).
