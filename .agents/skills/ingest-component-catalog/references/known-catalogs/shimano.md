@@ -2599,6 +2599,27 @@ This establishes a documented axle assembly revision within HB-6400-F. The facto
   matching category, same as fork ends/tools/cables/brazed-on parts.
 
 
+### Santé brake lever reach and weight — 2026-12-04
+
+The January 1988 dealer catalogue (source **48**, printed p. 110) lists
+**447 BL-5001** at 97.5 mm standard reach and **7216 BL-5002** at 87.5 mm
+short reach. The page gives one exploded drawing and parts list, a shared
+23.8–24.2 mm clamp range and white or gray covers. It assigns the 266 g
+pair weight including covers specifically to BL-5001. The December 1987
+and August 1988 complete-line catalogues use the same weight attribution.
+The Santé sales manual shows spring-assisted SLR and a push-button quick
+release for both reaches. [January 1988 dealer catalogue, p. 110](https://www.velofilie.nl/_downloads/6009f1a13354ec9f4235cda128b4f923#page=112)
+· [December 1987, scan 15](https://www.disraeligears.co.uk/site/shimano_bicycle_system_components_december_1987_-_scan_15.html)
+· [August 1988 catalogue, p. 8](https://ebykr.com/library/shimano-complete-line-catalog-1988/)
+· [Santé sales manual, p. 18](https://ebykr.com/wp-content/uploads/2026/11/ebykr-shimano-sante-sales-manual-about-1987-p10-scaled.webp).
+
+The former description of **7216** attributed `266g pair (Dec 1987, new)`
+to the short lever. The dealer catalogue gives no short-lever weight. On
+2026-12-04, a guarded update removed that trailing claim with user approval.
+The description now ends after `23.8 or 24.2mm`. Readback confirmed source **48**, dates
+**1988–1989**, the 87.5 mm short-reach description and zero bike links. The
+update affected one component and replay affected zero. [Colnago fitment comparison](../../../ingest-bike-specs/references/known-catalogs/colnago.md#1988-super-krono-santé-brake-lever-evidence--2026-12-04).
+
 ## Shimano "Dura-Ace 10 Series Track Ensemble" launch sheet — late 1976 (labibleduvelocataloguesshimano.blogspot.com "SHIMANO 1976", 1 image)
 
 - `data_source` 153. The blog's "SHIMANO 1976" page is not a catalogue but

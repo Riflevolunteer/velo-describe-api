@@ -578,6 +578,7 @@ see the Raleigh catalogue notes for the decision and source.
 
 ## Brake Levers
 
+- Leave the 1988 Colnago Super Krono Santé brake lever spec **12596** unlinked. The catalogue names `Shimano Santé`, and the shared portrait gives no lever marking or reach that distinguishes BL-5001 from BL-5002. [Fitment evidence and scoped override](known-catalogs/colnago.md#1988-super-krono-santé-brake-lever-evidence--2026-12-04).
 - Genius Strada (c. 1994) brake lever spec 20194 was combined with shifter spec 20192 under Shifting Brake Levers. The combined row links to the Record Ergopower assembly 6346. [Cinelli fitment review](known-catalogs/cinelli.md#integrated-record-controls--2026-11-29).
 - Proxima (c. 1994) brake lever spec 20248 was combined with shifter spec 20246 under Shifting Brake Levers. The combined row links to the EC-02ST Stratos Ergopower assembly 7072. [Cinelli fitment review](known-catalogs/cinelli.md#proxima-shifting-brake-levers-review--2026-11-29).
 

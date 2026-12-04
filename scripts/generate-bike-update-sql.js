@@ -4529,7 +4529,11 @@ const COMPONENT_OVERRIDES = {
     'shimano 400 sti': null,
     // 2026-11-06 brake lever pass: levers matched to the bike's linked brakes.
     'universal lightened': [{ from: 1978, to: 1978, id: 480 }], // 1978 Bianchi Rekord/748: Universal Mod.77 lever (706 extra light), brakes Mod. 77
-    'shimano santé': [{ from: 1988, to: 1989, id: 447 }], // 1988 Colnago Super Krono / Santé bikes: BL-5001 (standard 97.5mm reach) over the short-reach BL-5002 (judgement call); brakes BR-5000-49
+    'shimano santé': [
+      // The 1988 Colnago Super Krono catalogue gives the group without a lever reach.
+      { bike: 'Super Krono 26"-28" Santé', from: 1988, to: 1988, id: null },
+      { from: 1988, to: 1989, id: 447 }, // Provisional standard-reach BL-5001 mapping.
+    ],
     'extension levers': null, // 1985 Raleigh Record / Sportif: generic text; the matcher hit 8871 Dia-Compe 166A / 196 by title substring, brakes are plain "Alloy S.P." (unlinked 2026-11-06)
     'weinmann quick release levers': [{ from: 1974, to: 1975, id: 487 }], // 1974-75 Motobecane Grand Jubilé, Weinmann 999 brakes: Weinmann AG (with quick releases) (487 year_to 1971 -> 1975; judgement call)
     // 2026-11-02 brake lever pass.

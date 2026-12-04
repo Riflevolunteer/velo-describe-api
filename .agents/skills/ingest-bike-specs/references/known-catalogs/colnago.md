@@ -567,6 +567,45 @@ Restore saddle 12895's `year_to` to 1986 and its original description,
 - New ranged overrides: Santé FD-5000 2533, FC-5000 1841, BR-5000 1008, SL-5000 6190; Croce d'Aune FD 2288, RD short cage 4112, crank 1489, Delta brakes 567, levers 223, pedals 3703 B620-A, seatpost 5742 C0R2; Deore XT SIS FD-M730 2499, RD-M730 4491 (matcher hit the bare undated 4496), FC-M730 1810, BL-M730 429, SL-M730 6159; Ofmega Super Competizione crank 1703; Chorus shifters 7027 A281; Regal saddle 5561. Other catalogues unchanged.
 - Left unlinked: C-Record brakes (existing null; Delta vs Cobalto in 1988), Santé RD (5000 / 5001) and levers (BL-5001 / 5002), Deore XT brakes (BR-M730 / M731), pedals (PD-M730 / M731) and seatpost (SP-M730 dated from 1989), Shimano AL 11 SIS, bare Gipiemme, Gommitalia, Concor and ITM. Ambrosio California was subsequently linked to 12686; see [rim reconciliation](../../../ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#ambrosio-california-coverage-triage--2026-11-25). Possible duplicate rows: Everest freewheels 9145 "Cromo Nova" (hit by "Everest Cromo") and 2060 "Nova" (hit by "Everest Nova Cromo").
 
+### 1988 Super Krono Santé brake lever evidence — 2026-12-04
+
+Bike **729**, source **264**, lists Santé and Chorus on one page with a
+shared photograph. The pictured crank has a polished finish, windows in
+the outer ring and visible ring fasteners consistent with Campagnolo's
+April 1988 Chorus chainwheel. Shimano's Santé FC-5000 reference shows a
+painted crank with flush-fitting bolts and an unwindowed Biopace outer
+ring. The portrait offers no identifiable Santé build view. The white
+hoods and side view of the blades give no readable lever marking or reach
+measurement. [Colnago catalogue, p. 18](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1988-colnago-catalog-p18.jpg)
+· [Campagnolo Chorus chainwheel](https://ebykr.com/wp-content/uploads/2026/12/ebykr-campagnolo-chorus-brochure-april-1988-p07.webp)
+· [Shimano Santé sales manual, p. 16](https://ebykr.com/wp-content/uploads/2026/11/ebykr-shimano-sante-sales-manual-about-1987-p09-scaled.webp).
+
+Shimano lists **447 BL-5001** at 97.5 mm standard reach and **7216 BL-5002**
+at 87.5 mm short reach. Both share the hood options, and Shimano's November
+1987 service sheet lists both with the BR-5000 49-type caliper. The caliper
+link **12595 → 1008** therefore supplies group and compatibility evidence
+only. The catalogue copies reviewed reproduce the shared view. A marked
+lever or measurable reach in a published build-specific view, or a coded
+build sheet, would distinguish the two candidates. [Shimano reach and weight evidence](../../../ingest-component-catalog/references/known-catalogs/shimano.md#santé-brake-lever-reach-and-weight--2026-12-04)
+· [Shimano BR-5000 service sheet](https://si.shimano.com/en/pdfs/si/R-12/SI-R-12-000-00-ENG.pdf#page=1).
+
+**Applied and validated on user approval, 2026-12-04.** Cleared **12596 → 447**
+and added a scoped generator override for the 1988 `Super Krono 26"-28" Santé`
+brake lever value ahead of the general Santé mapping. Readback confirmed
+label **50**, raw label `Brake Levers`, value `Shimano Santé`, source **264**
+and a NULL component link. The Super Krono caliper **12595 → 1008** and
+Masterpiù lever **12647 → 447** read back as before.
+
+The guarded update affected one spec and replay affected zero rows. Before
+application, the generator comparison isolated the intended unlink. After
+application, the comparison across 118 catalogues and 24,870 specs reproduced
+the same 15 pre-existing differences. The integrity report showed zero
+structural errors and the same review findings. All 14 test suites passed.
+
+To reverse, restore **447** from NULL for spec **12596** with the identity
+above, restore its stored `updated_at` of `2026-11-06 09:48:23` and remove the
+scoped override.
+
 ### 1988 Super Sprint International component link review — 2026-11-29
 
 Bike **741**, source **264**. The live bike has two links across 19 specs.
