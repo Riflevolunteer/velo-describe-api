@@ -1898,7 +1898,21 @@ Exact live readback confirmed the 252-character description and source. The SQL 
 
 Previous description for restoration with source 462: `SunTour CB-3200, Superbe Pro (brake lever, dual slot drilled), Japan. Hooded lever, die-cast alloy bracket, forged drilled lever, gum hood, 23.8-24.0mm; 210g pair (1979, filed under Superbe), 219g (No. 61), 232g w/o cable (No. 62); in CB-3000 / 4000 sets.`
 
-[No. 59, p. 16](https://www.disraeligears.co.uk/site/suntour_catalog_no_59_-_page_16.html) separately confirms LS-3300 Type III 8272 at 470 g and LS-3200 Type II 8273 at 365 g, both for the IC rear derailleur and chainwheel with 25.4 mm top-tube mounting. Their current descriptions agree with the printed specifications.
+### IC console shifter description cleanup — 2026-12-04
+
+SunTour lists **8272 LS-3300 Type III** at 470 g and **8273 LS-3200 Type II** at 365 g. Both fit a 25.4 mm top tube, have a plastic cover and grip, use steel internals and show the selected gear through a clear window. Both are for the IC rear derailleur and chainwheel. The two live records are dated 1982, cite source 127 and have zero bike links. [SunTour No. 59, p. 16](https://www.disraeligears.co.uk/site/suntour_catalog_no_59_-_page_16.html).
+
+**Applied and verified.** The descriptions remove the repeated full titles and retain the catalogue specifications.
+
+- **8272** `Top-tube IC shifter with a plastic cover and grip, steel internals and a numbered gear display behind a clear window. Fits 25.4 mm top tubes. For the IC rear derailleur and chainwheel only. 470 g.`
+- **8273** `Top-tube IC shifter with a plastic cover and grip, steel internals and a numbered gear display behind a clear window. Fits 25.4 mm top tubes. For the IC rear derailleur and chainwheel only. 365 g.`
+
+The guarded transaction updated two rows and replay changed zero. Live readback verified both 196-character descriptions, both 1982 dates, source 127 and zero bike links. The database quality report found zero errors and the length flag for 8272 cleared.
+
+To reverse, guard on the applied descriptions and restore the previous values.
+
+- **8272** `SunTour LS-3300, Console Lever (Type III), Japan. Top-tube console shifter for the IC system, plastic body cover and grip, steel inner parts, digital gear indication through a clear window, 25.4mm top tube, 470g; IC rear derailleur and IC chainwheel only.`
+- **8273** `SunTour LS-3200, Console Lever (Type II), Japan. Top-tube console shifter for the IC system, plastic body cover and grip, steel inner parts, digital gear indication through a clear window, 25.4mm top tube, 365g; IC rear derailleur and IC chainwheel only.`
 
 ### FD-2000 / FD-2050 mounting and retained VeloBase identifier — 2026-11-15 review
 
