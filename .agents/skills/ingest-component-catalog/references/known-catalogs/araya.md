@@ -1,5 +1,13 @@
 # Araya catalogs processed so far
 
+## Araya 15 27-inch fitment — 2026-12-04
+
+The 1986 US Miyata Sport 10 specifications list Araya 15 in 27×1¼. The 1986 US Bridgestone 200 specification independently names alloy Araya #15 in a 27-inch size written as `27×1-1/4~3/8`. The live Miyata rim spec 19118 already points to component 8422. The exact-name check found a single Araya 15 row, with 1982–1995 dates and Araya catalogue source 152. The existing description covers 20-, 22-, 24- and 26-inch examples. [Miyata PDF p. 23](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2086.pdf#page=23) · [Bridgestone p. 19 transcription](https://ebykr.com/showroom/bridgestone/1986/200/).
+
+**Applied and verified.** The guarded update appended `27x1-1/4 fitted in 1986.` to component 8422. The first load updated one row and a replay updated zero. Live readback verified the 248-character description, 1982–1995 dates, source 152 and the link from Miyata spec 19118. The database quality report found zero errors. The bike matcher reads component IDs, titles and categories, so the description edit does not affect matching.
+
+To reverse the change, guard on the applied description and restore `Wide touring clincher, 26.0/20.3mm, 36/28h; new 1982. 26x1-3/8 570g, 26x1-1/2 565g, 24x1-3/8 520g, 22x1-3/8 490g, 20x1-3/8 435g; No. 64477 20x1-3/8 450g for BMX. Sold as the M-15 from 1992 (445g 20", welded, dimpled holes).`
+
 ## Araya catalogue excerpts 1980-1995 — bmxmuseum.com reference 4505, data_source id 152
 
 - Source: https://bmxmuseum.com/reference/4505 ("1980-1995 Araya
