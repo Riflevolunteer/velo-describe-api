@@ -432,3 +432,27 @@ Applied exactly one source insertion and one component description/source update
 Live follow-up confirmed that 1194 retains source 489, two unknown date
 bounds and zero bike links. The date-only search is off the worklist. The
 dated offering or packaging needed to revisit the bounds is recorded above.
+
+## Chain description cleanup — 2026-12-04
+
+Removed the repeated full title and `Italy` prefix from 17 chain descriptions. All specifications, alternative sale names, dimensions and weights are kept. Leading weights moved to the end as `NNN g`; VeloBase "(Actual)" weights now read `measured`. On 1376, 1381, 1382 and 1391 the `Also sold as …` note now follows the specification. Titles, search text, dates, sources and bike links did not change. Bare placeholders **1375** `Regina Extra (center drilled), Italy` and **1378** `Regina Gran Sport, Italy` were left as they are: removing the title would leave only the country, so they need catalogue text first.
+
+The guarded SQL (each update keyed to the exact old description) changed 17 rows, then 0 on replay. Readback matched all 17. The quality report showed 0 errors, the bike-link comparison stayed on its baseline (24855 unchanged; 15 known Huret losses), and tests passed. To restore, guard on the current value and set the previous description:
+
+- **1376** `Regina Extra 50 Corsa, Italy. Also sold as Gran Sport Super Corsa / Extra Black. Standard 1/2 x 3/32 derailleur chain (ISO 082), 5/6-speed; 12.70mm pitch, 2.38mm inside, 8.1mm riveted width, 1000kg, 0.26kg/m; n.7 outer link.`
+- **1377** `Regina Extra Super Racing, Italy, 321 grams (Actual),via digital scale. Listed in 1992 as the 50 Super Racing: 7.2mm overall, 0.23kg/m.`
+- **1380** `Regina Oro BX, Italy. 50 Oro BX chain with gold plates`
+- **1381** `Regina Extra 50 Record, Italy, 390g. Also sold as Record Oro / Gran Sport Super Corsa Oro Drilled Out. 1/2 x 3/32 racing chain; BC riveted bushes, high-quality materials, lightening hole in every outer plate, gold outer plates.`
+- **1382** `Regina Extra 50 Oro, Italy, 415g. Also sold as Gran Sport Super Corsa Oro. Undrilled gold outer plates, selected parts, finer finish, BC riveted bushes; 1/2 x 3/32 (ISO 082), 2.38mm inside, 10.6mm overall, 1000kg, 0.26kg/m.`
+- **1383** `Regina Record Super Star, Italy, 355 grams`
+- **1386** `Regina Extra "Silver BX", Italy. 50 Silver BX chain with silver plates`
+- **1387** `Regina Racing, Italy. Listed in 1992 as the 50 Racing: 7.2mm overall, 0.23kg/m.`
+- **1388** `Regina Extra 50 Anniversario, Italy. Asymmetric uni-directional chain combining the 50 Racing and CX-S: high-arch inner plate glides up the cogs under pressure; for standard and narrow freewheels, approved by Campagnolo. 7.2mm overall, 0.23kg/m (1992).`
+- **1389** `Regina America Superleggera, Italy, 250 grams. The 50 America S.L.: tested to 400kg, nickel plated, low-friction bronze-plated rollers, for road use; 7.2mm overall, 0.19kg/m (1992).`
+- **1391** `Regina Extra 50 Titanio, Italy, 250g measured. 1/2 x 3/32 racing chain; titanium plates, other components as 50 Record, with hardened pins; 0.18kg/m. Also sold as Record III Titanium.`
+- **8166** `Regina Extra 51, Italy. 1/2 x 1/8 chain (ISO 081) for single freewheels: 12.70mm pitch, 7.75mm rollers, 3.30mm inside, 9.3mm riveted width, 1000kg, 0.29kg/m; n.26 spring-clip link, n.30 offset section. 1992 (51 Sport): 9.1mm, 0.28kg/m.`
+- **8167** `Regina Extra 53, Italy. 1/2 x 1/8 chain (ISO 081) for single freewheels, dimensions of the 51: 3.30mm inside, 9.3mm riveted width, 900kg, 0.29kg/m; n.26 spring-clip link, n.30 offset section. Listed in 1992 as the 53 Turismo.`
+- **8168** `Regina Extra 54 C, Italy. 1/2 x 3/16 chain (non-ISO) for 4.40mm-tooth single freewheels: 12.70mm pitch, 4.88mm inside, 12.9mm riveted width, 1000kg, 0.43kg/m; n.26 link, n.30 offset section.`
+- **8169** `Regina Extra 80 / 81 (block chain), Italy. 1in (25.40mm) pitch bicycle block chain, 3.30 / 4.80mm inside width, 1000kg, 0.21 / 0.25kg/m, in standard 54-pitch strands, n.26 connecting link.`
+- **8334** `Regina Extra 50 Record S, Italy. Record chain, nickel-plated and polished for a rustproof finish, 0.23 kg/m; the Record II "S".`
+- **8799** `Regina Extra 50 Silver, Italy. 1/2 x 3/32 narrow chain (50 series: 12.70mm pitch, 7.75mm rollers), 8.1mm overall, 0.26kg/m, listed in 1992 with the 50 Corsa and 50 Oro.`
