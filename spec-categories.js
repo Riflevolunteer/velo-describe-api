@@ -29,6 +29,8 @@ const LABEL_TO_CATEGORY = {
   hubs: ['Hubs', 'Geared Hubs'],
   crankset: ['Cranksets'],
   cranksets: ['Cranksets'],
+  chainring: ['Chainrings'],
+  chainrings: ['Chainrings'],
   headset: ['Headsets'],
   headsets: ['Headsets'],
   'front derailleur': ['Front Derailleurs'],

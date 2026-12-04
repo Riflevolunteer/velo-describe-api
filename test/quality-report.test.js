@@ -105,6 +105,22 @@ test('linked category checks allow split brakes, integrated levers, and geared h
   assert.equal(byCheck(data, 'unmapped_linked_label')[0].severity, 'review')
 })
 
+test('chainring labels use the Chainrings category for links and matching', () => {
+  const data = fixture()
+  data.component_category[0].title = 'Chainrings'
+  const chainring = { component_id: 1, title: 'Example', category: 'Chainrings' }
+  const crankset = { component_id: 2, title: 'Example', category: 'Cranksets' }
+
+  for (const label of ['Chainring', 'Chainrings']) {
+    data.bike_spec_label[0].title = label
+    assert.equal(buildQualityReport(data).findings.length, 0)
+    assert.equal(matchComponent('Example', [crankset, chainring], null, label, 1985, 'Tourer').component_id, 1)
+  }
+
+  data.component_category[0].title = 'Cranksets'
+  assert.equal(byCheck(data, 'linked_category_conflict').length, 1)
+})
+
 test('date conflicts are review findings; partial overlap is flagged and missing bounds stay unknown', () => {
   const data = fixture()
   data.bike[0].year_from = '1979'

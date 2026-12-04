@@ -1369,6 +1369,14 @@ generator reproduces the value and link through `MAKER_SPEC_IDENTIFICATIONS`.
 [MBK spread 1](https://www.rennrad-news.de/forum/attachments/1986-87-s1-jpg.867796/)
 · [VeloBase Aero Delta](https://www.velobase.com/Pages/ViewComponent.aspx?ID=57E915FE-9016-4140-9EEE-DBA37B71B766).
 
+**Category rule verified, 2026-12-04.** Spec 26879 is the only live record
+labelled `Chainring`. It links to component 1319 in `Chainrings`. The shared
+category rule now accepts both `Chainring` and `Chainrings` for that category.
+The integrity report cleared the unmapped-label finding and reported zero
+errors. The before/after comparison across 118 loaded catalogues found the
+same 15 existing Huret differences and no mapping changes. All 14 test suites
+passed.
+
 ## 1970–1990 gap source leads — 2026-11-18
 
 - [User-supplied c.1973 US scan](https://www.bikecatalogs.com/download/3780) is now loaded; see the validated entry above. No printed year established; the [Ebykr index](https://ebykr.com/library/motobecane-catalog-about-1973/) corroborates *about* 1973, not an imprint date. The Michigan dealer stamp supports US distribution.
