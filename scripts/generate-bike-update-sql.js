@@ -1368,7 +1368,7 @@ const COMPONENT_OVERRIDES = {
     'sun tour 7gt': 7788, // 1980 Raleigh: SunTour RD-2000, Seven GT (SunTour linking pass 2026-10-30)
     'raleigh sun tour 7gt': 7788, // 1980 Raleigh: RD-2000, Seven GT
     'suntour xc': 4778, // 1986 Raleigh: SunTour RD-6300, XC
-    'sun tour superbe': 4760, // 1980 Raleigh: SunTour RD-2100, Superbe (road bike, not the long-cage Superbe II)
+    'sun tour superbe': null, // 1980 Raleigh Superbe: RD-2100 4760 and RD-3100 Superbe Pro 4766 were both sold with the same capacity; no catalogue, advert or test resolves it. Review in raleigh.md (2026-12-04)
     'sun tour gt': 7789, // 1981 Raleigh: SunTour RD-1200, GT
     'suntour lepree': 7827, // 1986 Raleigh Technium: SunTour RD-6700, Le Pree (GT), the only 1980s LePree rear
     'suntour xc sport rear': 4788, // 1986 Peugeot (US): SunTour RD-XS00, XC Sport 7000

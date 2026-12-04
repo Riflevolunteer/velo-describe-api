@@ -463,6 +463,17 @@ retain their GB Forged links, now dated through 1976. [Scans and live validation
   centerpulls, Maillard, Mavic, Araya, stems, bars, tyres, vinyl saddles.
 - Regression: all 42 other CSVs regenerate with unchanged link counts.
 
+## 1980 Superbe rear derailleur evidence — 2026-12-04
+
+Spec **9057** prints `Sun Tour Superbe` and links to **4760** RD-2100. SunTour's April 1979 Japanese catalogue (source 128) lists both RD-2100 Superbe and the new RD-3100 Superbe Pro (**4766**, 1979–83). Both are slant-parallelogram, top-normal racing rears with the same published capacity: 22T with a 12T front difference and 13–23T in 1979, and 23T max in 1982. The bike's 13-24T Ultra-6 and 42/52T crank therefore do not separate them. Raleigh's catalogue calls the bike's calipers `Superbe`, although SunTour then sold only Superbe Pro calipers, so Raleigh's plain name does not exclude Pro parts.
+
+- The catalogue's p. 5 studio photograph shows the derailleur too small to resolve the body or cage. Its blurb says only "Top-of-the-line Sun Tour Superbe components". The inset column shows the RS-1000 stem, a fork end with lever boss and a lug; none shows the rear derailleur. Pp. 2–3 and 22–25 have no Superbe component detail. [p. 5](https://theheadbadge.com/wp-content/uploads/Raleigh-1980-US-5.jpg).
+- The [1980 Canada catalogue](https://theheadbadge.com/catalogs/1980-raleigh-catalog-canada-2/) (possibly 1979) has only the 3-speed Superbe roadster; its technical table stops at the Professional.
+- Web searches found only owner and forum accounts, which conflict ("first-generation Superbe group", "Superbe Pro throughout"). The bike-spec evidence rule does not accept these. Bikeforums returns a bot check. The Internet Archive holds only the 1979 Bicycling index, and Google Books' API quota was exhausted.
+- Same-bike checks: front **9056 → 2645** FD-1500 stays, because the April 1979 catalogue lists no Superbe Pro front, and FD-2000/2050 (2652/8268) start with No. 59 in 1982. The hub, crank, stem and seatpost links have no 1979–80 Superbe Pro counterpart.
+- A trial null override for `sun tour superbe` in the rear-derailleur map changes only 9057 in the live comparison.
+- **Applied 2026-12-04:** the generator now maps rear `sun tour superbe` to null. A guarded update (bike 507, component 4760, exact wording) changed 1 row, then 0 on replay. Readback shows 9057 NULL, and front 9056 still on 2645. The comparison is back to its baseline (24855 unchanged; the 15 lost rows are the known Huret Rival 4401 differences). The quality report showed 0 errors and tests passed. Relink only if a Raleigh parts list, advert or magazine test identifies the model.
+
 ## 1981 Raleigh (Canada) — `1981_raleigh_spec.csv` (7 bikes, 131 specs, 24 linked)
 
 - Source: https://theheadbadge.com/catalogs/1981-raleigh-catalog-canada/ (15
