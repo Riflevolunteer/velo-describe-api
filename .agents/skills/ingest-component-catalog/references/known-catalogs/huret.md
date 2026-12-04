@@ -1537,6 +1537,14 @@ and fetched copies were removed after recording these findings.
   4300, 4289.
 
 
+### Challenger front derailleur clamp identification — 2026-12-04
+
+Component **2377** matches the assembled Challenger on Huret’s 1975 plate H6. The specimen has five graduated holes in its outer cage and a removable band with a knurled, slotted fastener at one end and a slotted hex screw at the other. H6 identifies the drilled cage as 946 and the fasteners as 753 and 754. Huret lists assembly 950 for nominal 28 mm tubing and 951 for 25.4 mm. The exploded drawing pairs band 750 with 28–28.6 mm and band 751 with 25.4 mm. The photos establish the bolt-on construction. A bore measurement would be needed to choose the individual assembly number. [1975 catalogue, H6](https://www.disraeligears.co.uk/site/00_main_images/huret_accessoires_cycles_cyclomoteurs_motos_-_1975_page_6_main_image.jpg) · [2377 clamp](https://www.velobase.com/CompImages/FDerailleur/3C5A2F89-B4E9-4608-B4A1-78FC85CD4771.jpeg) · [2377 cage](https://www.velobase.com/CompImages/FDerailleur/D3A2DA9E-CBF6-4AAF-9F20-F07938591F43.jpeg).
+
+Component **2388** has a hinge pin where 2377 has the knurled fastener. The standard Challenger panel on p. 2 of Huret’s leaflet, archive-dated c. 1977, shows that hinge and repeats the 950/951 size pair. Use this panel as evidence for the hinged construction and its listed 156 g. H6 documents the bolt-on construction. Keep the two records separate. Neither illustration establishes production endpoints or identifies the clamp on a particular bike. [Huret leaflet, p. 2](https://www.disraeligears.co.uk/site/00_main_images/huret_leaflet_-_1977_scan_2_main_image.jpg) · [2388 hinge](https://www.velobase.com/CompImages/FDerailleur/13FF3DBD-E1AA-4E54-AE91-94BA1E9C6195.jpeg).
+
+Live readback found 2377 undated with source 1 and zero bike links, and 2388 with seven bike links. The proposed edit to 2377 records the clamp evidence in its description and cites source 96. The previous description is `Huret Challenger (bolt-on clamping band), France`.
+
 ## Huret "Accessoires Cycles, Cyclomoteurs, Motos" — 1976 (disraeligears.co.uk, 40 images)
 
 - `data_source` 118, label "Huret Accessoires Cycles Cyclomoteurs Motos
