@@ -496,11 +496,10 @@ supplies a legible right-hand table with ten rows, including hubs, shifters,
 derailleurs, gear clusters, rims and tyres. The photo omits the left half
 that identifies each model and supplies frame, crank and brake specifications.
 Its English text, CPSC notation and pound weights support US-market treatment.
-The matching left half or full album is needed to align the rows and establish
-whether the photo belongs to the exact brochure represented by the fragment.
+The missing model labels prevented a row match at this stage.
 Visual follow-up on 2026-11-22 checked all five attachments in that post.
 The other four show a later Bianchi geometry sheet, two Campagnolo sheets
-and a Mercian brochure. They supply no model labels for this table.
+and a Mercian brochure. See the [recovered pair below](#1985-usa-specification-spread-recovered--2026-12-04) for the model labels.
 
 Source hunt, 2026-12-03: [Bulgier's `Bianchi-85` folder](http://bulgier.net/pics/bike/Catalogs/Bianchi-85/)
 (five JPEGs, dated 12 September 2001) was visually checked. It holds the same
@@ -511,6 +510,27 @@ left half. The [Retrobike 1985 Bianchi catalogue entry](https://www.retrobike.co
 returned 403 and is still unchecked. A Bike Forums member reported owning
 1985 scans in the [1991–95 catalogue thread](https://m.bikeforums.net/showthread.php?t=1085158).
 That member is a possible contact for the full album.
+
+### 1985 USA specification spread recovered — 2026-12-04
+
+Both pages appear together in the first post of a May 2026 Bike Forums discussion. The right-hand image in that post matches the previously recovered high-resolution right half by its yellow column headings, paired grey and white bands, warranty and Strada Jr. note, and all ten rows of components and weights. The companion image supplies the model names and the missing size, colour, tubing, fork, headset, bar, stem, brake, crank and pedal columns. The table starts at Centenario in both images and the row shading and separators align through Stelvio. [Forum post with both pages](https://www.bikeforums.net/classic-vintage/1320968-mid-1980s-bianchi-models-geometry-components.html#post23748332) · [Recovered left](https://cimg2.ibsrv.net/gimg/bikeforums.net-vbulletin/828x1792/img_2139_e26b2fa4e61baf20ec9a6d965636347379214442.png) · [Paired right](https://cimg1.ibsrv.net/gimg/bikeforums.net-vbulletin/828x1792/img_2140_6113554060b8ab380b78f96ae439d21efecd5991.png) · [Higher-resolution right](https://cimg1.ibsrv.net/gimg/bikeforums.net-vbulletin/1743x1860/73473a67_f7c6_4518_91f3_f4bcd24ec310_b574c54d05b023781a243cb673363d44a8de138d.jpeg).
+
+| Row | Printed model | Cross-check across the spread |
+| --- | --- | --- |
+| 1 | Centenario | Black nickel Columbus SLX, Campagnolo Record and Vittoria Seta tubulars. |
+| 2 | Mondiale | Super Record brakes and derailleurs, Nuovo Record hubs and Mavic GP4. |
+| 3 | Campione | Modolo Equipe brakes, Nuovo Record derailleurs, Victory hubs and Mavic GP4. |
+| 4 | Vittoria | Campagnolo Victory brakes, derailleurs and hubs, with Mavic G40. |
+| 5 | Trofeo | Modolo Black Speedy brakes, SunTour Superbe Pro derailleurs and Miche Primato hubs. |
+| 6 | Veloce | Campagnolo Triomphe brakes, derailleurs and hubs. |
+| 7 | Nuovo Alloro | Modolo America brakes, Nuovo Record derailleurs and Ofmega Nuovo Gran Prix hubs. |
+| 8 | Alloro | Modolo Sporting brakes, Gran Sport derailleurs and Ofmega quick-release hubs. |
+| 9 | Limited | Shimano 600 EX brakes, derailleurs and quick-release hubs. |
+| 10 | Stelvio | Modolo Corsa brakes, Triomphe derailleurs and Ofmega Mundial quick-release hubs. |
+
+The left-hand text dates the Bianchi Special tubing to the 1985 Centenario programme. The right-hand text uses US CPSC terminology, and the earlier collector identifies the page as Bianchi USA. The five-page English fragment agrees on the black Centenario and celeste Mondiale, but its illustrated Giro and Pista are outside this ten-row spread. There is no shared page, folio or imprint to prove that the spread and fragment came from the same printing. The recovered spread is sufficient to identify the ten US road builds on its own. The Strada Jr. note points to a following specification page beyond these images. [English brochure fragment](https://www.bikecatalogs.com/download/2790) · [Collector's US source identification](https://www.bikeforums.net/classic-vintage/1245218-bianchi-catalog-treasure-trove-plus-other-stuff.html).
+
+The live 1985 source **144** is the separate Piaggio Japan range sheet. Preserve it and prepare a distinct US edition for any future load. Both original screenshots and the higher-resolution right half are kept locally in the gitignored `bike_specs/_sources/bianchi-1985-usa/` with URL provenance in `sources.tsv`. No CSV or database rows were written.
 
 ### Early and 1997 source follow-up — 2026-11-22
 
