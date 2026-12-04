@@ -5583,7 +5583,7 @@ const COMPONENT_OVERRIDES = {
     "maillard helicomatic (6) 13x32": [{ bike: "Mt. Becane", from: 1984, to: 1984, id: 8131 }, { bike: "City-Becane", from: 1984, to: 1984, id: 8131 }],
     'suntour pn 6000 brown 6 speed 14 28t': [{ bike: 'Street Winder', from: 1987, to: 1987, id: 7813 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour pn 6000 brown 6 speed 14 30t': [{ bike: 'Triton', from: 1987, to: 1987, id: 7813 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
-    'suntour pt 6000 brown 6 speed 14 30t': [{ bike: 'Terra Runner', from: 1987, to: 1987, id: 7813 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
+    'suntour pt 6000 brown 6 speed 14 30t': null, // 1987 Miyata Terra Runner: PT-series code, not PN-6000 / PS-6000 7813 (SunTour No. 61 lists PT-5000 Perfect 5-speed and PT-6100/6200/6300 as separate models; no PT-6000). Unlinked 2026-12-04; see known-catalogs/miyata.md.
     'shimano new deore xt 6 speed 13 30t': [{ bike: 'Ridge Runner', from: 1987, to: 1987, id: 1201 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano z 012 brown 5 speed 14 28t': [{ bike: 'Victor', from: 1987, to: 1987, id: 7209 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano z 012 black 6 speed 14 28t': [{ bike: 'Path Winder', from: 1987, to: 1987, id: 7209 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
@@ -5595,8 +5595,8 @@ const COMPONENT_OVERRIDES = {
     'shimano new 600ex 6 speed 13 24t': [{ bike: 'Carbon Tech 1000', from: 1987, to: 1987, id: 2218 }, { bike: 'Omnium', from: 1987, to: 1987, id: 2218 }, { bike: '912', from: 1987, to: 1987, id: 2218 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new dura ace 6 speed 13 21t': [{ bike: 'Aero Miyata', from: 1987, to: 1987, id: 2221 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new dura ace 7 speed 13 21t': [{ bike: 'Carbon Tech 5000', from: 1987, to: 1987, id: 1204 }, { bike: 'Carbon Tech 3000', from: 1987, to: 1987, id: 1204 }, { bike: 'Team Miyata', from: 1987, to: 1987, id: 1204 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
-    'suntour pt6s 14 32 teeth': [{ bike: '100', from: 1983, to: 1983, id: 7813 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
-    'suntour pt6s 14 28 teeth': [{ bike: '110', from: 1983, to: 1983, id: 7813 }, { bike: '90', from: 1983, to: 1983, id: 7813 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
+    'suntour pt6s 14 32 teeth': null, // 1983 Miyata 100: PT-series code, not PN-6000 / PS-6000 7813 (SunTour No. 61 lists PT-5000 Perfect 5-speed and PT-6100/6200/6300 as separate models; no PT-6000). Unlinked 2026-12-04; see known-catalogs/miyata.md.
+    'suntour pt6s 14 28 teeth': null, // 1983 Miyata 110 and 90: PT-series code, not PN-6000 / PS-6000 7813 (SunTour No. 61 lists PT-5000 Perfect 5-speed and PT-6100/6200/6300 as separate models; no PT-6000). Unlinked 2026-12-04; see known-catalogs/miyata.md.
     'suntour pt5s 14 32 teeth': [{ bike: '210', from: 1983, to: 1983, id: 2245 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano 600ug silver 13 24 teeth': [{ bike: '912', from: 1983, to: 1983, id: 1200 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'dura ace ex ug gold 13 22 teeth': [{ bike: 'Team Miyata', from: 1983, to: 1983, id: 1210 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
