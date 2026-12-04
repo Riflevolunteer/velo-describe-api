@@ -2545,7 +2545,7 @@ The sheets agree on the 1.5 mm washer `301 0700`, M9 × 10.5 mm cone with seal r
 
 This establishes a documented axle assembly revision within HB-6400-F. The factory cutover and Brügelmann `80427-31DSV` cross-reference remain unverified. Read-only database verification confirmed that front-only **9712** describes the January 1988 parts and has zero bike-spec links. The combined set **3534** has seven. Keep the model coverage and the set links as recorded. No database or generator edits were made.
 
-The [paired hub audit](cross-catalog-notes.md#shimano-600-ultegra-fh-6400-67) reconciles the representation question raised above. The separate 126 mm FH-6400-6/7 rear is documented by Shimano and has no rear-only row. The proposed rear joins existing group 45, where shared front 9712, seven-speed Hyperglide rear 7565 and eight-speed Hyperglide rear 3535 already sit. All seven generic hubset links stay on 3534.
+**Applied and validated 2026-12-04.** The 126 mm FH-6400-6/7 rear is now component **12931** in group **45**, alongside front 9712, seven-speed Hyperglide rear 7565 and eight-speed Hyperglide rear 3535. All seven generic hubset links read back on 3534. [Maker evidence and applied batch](cross-catalog-notes.md#shimano-600-ultegra-fh-6400-67).
 
 ## Shimano 1988 Bicycle System Components Dealer Catalog — January 1988 (Downloads/Shimano 88.pdf, 146 pages, scan, no text layer)
 

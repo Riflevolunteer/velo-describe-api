@@ -1780,11 +1780,10 @@ const COMPONENT_OVERRIDES = {
     // 1978 Motobecane US tables and model captions; reviewed crosswalks in motobecane.md.
     'maillard 700 low flange quick release': [{ from: 1978, to: 1978, id: 3394 }],
     'suntour xce 4050': [{ from: 1989, to: 1989, id: 11403 }], // 1989 Bianchi Volpe: HB-AT45, the XCE 4050 hubs on the Edition No. 89 ATB chart
-    // Peugeot USA fitment; Mavic 1986-87 p.16 identifies the 506 RD rear
-    // within the 500 RD road hub family already represented by 3397.
+    // Peugeot USA fitment; Mavic 1986-87 p.16 names the 506 RD rear.
     'mavic 506 rd': [
-      { bike: 'PX', from: 1986, to: 1986, id: 3397 },
-      { bike: 'PX 10', from: 1987, to: 1987, id: 3397 },
+      { bike: 'PX', from: 1986, to: 1986, id: 12933 },
+      { bike: 'PX 10', from: 1987, to: 1987, id: 12933 },
     ],
     'sansin re 60 sealed (f) qr (r) nut': [{ bike: 'Sky Runner', from: 1987, to: 1987, id: 9003 }, { bike: 'Terra Runner', from: 1987, to: 1987, id: 9003 }, { bike: 'Trail Runner', from: 1987, to: 1987, id: 9003 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new deore xt qr': [{ bike: 'Ridge Runner', from: 1987, to: 1987, id: 3550 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.

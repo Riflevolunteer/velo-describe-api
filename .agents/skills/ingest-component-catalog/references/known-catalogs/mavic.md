@@ -2213,7 +2213,7 @@ and downloaded page copies were removed after recording the source URLs here.
 
 ## Peugeot 506 RD hub identification — 2026-11-15, read-only review
 
-The [paired hub audit](cross-catalog-notes.md#mavic-500-rd-front-and-506-rd-rear) verified that the 1984–85 maker catalogue uses 506 RD as the 126 mm pair order code and the 1986–87 and 90/91 tables use it for the rear itself. The earlier usage qualifies the pair-code wording below. The contemporary rear listing still supports Peugeot specs 14700 and 15661. A dedicated rear record would allow both scoped links to move from the legacy 500 RD family row, and the Peugeot specifications would retain their printed value.
+**Paired hub follow-up applied and validated 2026-12-04.** The 1984–85 maker catalogue uses 506 RD as the 126 mm pair order code and the 1986–87 and 90/91 tables use it for the rear itself. The earlier usage qualifies the pair-code wording below. Added front **12932** and rear **12933** to Mavic group **334**. Peugeot specs 14700 and 15661 now use the dedicated rear, with their printed value and label retained. Family row 3397 remains available as the legacy set. [Maker evidence and applied batch](cross-catalog-notes.md#mavic-500-rd-front-and-506-rd-rear).
 
 - Visually checked source **119**, [Mavic 1986–87 printed p.16](https://www.disraeligears.co.uk/site/00_main_images/mavic_-_trade_catalogue_1986-1987_page_16_main_image.jpg):
   heading **500 RD Hubs**, front **500 RD**, 100 mm; rear **506 RD**,
