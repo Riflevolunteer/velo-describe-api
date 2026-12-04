@@ -374,3 +374,38 @@ after checking for references. No bike links were changed.
 ## Performance 1985–86 reconciliation — applied 2026-11-18, source 462
 
 Consolidated shared 7000 BB **94→88**, retaining the measured 320g/116.5mm specimen, preserving identity UUID and making group NULL for the shared groups. Competizione/CX hubs and CX double/triple cranks received the approved availability/detail updates. [Exact old/new values, retired/new UUIDs and validation](cross-catalog-notes.md#performance-fallwinter-198586-reconciliation--applied-2026-11-18). Readback matched, SQL rerun changed zero rows, all 107 loaded catalogues retained their mappings, all 13 tests passed and whole-DB quality stayed unchanged with zero errors.
+
+## Description cleanup — 2026-12-04
+
+Removed the repeated full title and `Italy` prefix from 28 descriptions: cranksets, hubs, pedals, headset, derailleurs and brakes. The specification text is unchanged, apart from a closing full stop added where one was missing. Four VeloBase weight rows now give the measured weight with its condition: 1678 `871 g measured without cotter pins.`, 1687 `570 g measured with dust caps.`, 1689 `Variants: stamped logo; painted logo. 566.5 g average measured.` and 3444 `150 g measured without skewer.` Titles, search text, dates, sources and bike links did not change; three rows are linked. The 32 bare `Title, Italy` placeholders were left for catalogue text.
+
+The guarded SQL (each update keyed to the exact old description) changed 28 rows, then 0 on replay. Readback matched all 28. The quality report showed 0 errors, the bike-link comparison stayed on its baseline (24855 unchanged; 15 known Huret losses), and tests passed. Previous descriptions for restoration:
+
+- **1678** `Ofmega (steel, cottered, fixed single ring), Italy, 871 grams (Actual),Without cotter pins.`
+- **1687** `Ofmega Competizione BIANCHI, Italy, 570 grams (Actual), with dustcaps`
+- **1689** `Ofmega Competizione, Italy, 566.5 grams (avg). Variants: stamped logo; painted logo.`
+- **1694** `Ofmega Gran Premio, Italy. Model 1200 stamped light alloy cotterless double chainwheel set with ground teeth, 5-pin detachable rings, black anodised Allen key bushes, forged fluted cranks (1290, 170mm), 42/52; with 7100 bottom bracket and 1990 extractor`
+- **1701** `Ofmega Super Competizione (road, 1st version), Italy. Model 1000 stamped double alloy chainwheel set with ground teeth, 5-pin anodised cut-out detachable rings with slotted arms, forged fluted cranks (1090, 170mm), 42/52, 570g; with 7000 bottom bracket`
+- **3444** `Ofmega Super Competizione (high flange), Italy, 150 grams (Actual), Without skewer.`
+- **3446** `Ofmega Super Competizione, Italy. Model 6000 alloy small-flange QR hubs, silver anodised, 36 hole (also 24 / 28 / 32), sealed bearings, spring lubricator, 495g pair with quick releases; 5- or 6-speed`
+- **8775** `Ofmega 1920, Turismo, Italy. Cotterless pressed light alloy single interchangeable chainwheel set, 48T ring, 170mm cranks, supplied with the 7100 bottom bracket; slotted alloy chainwheel protector 1970 for 52T rings`
+- **8776** `Ofmega 2100, Gruppo Titanio, Italy. Ultra-lightweight stamped alloy double chainwheel set with ground teeth, 5-pin black anodised cut-out detachable rings with slotted arms, forged fluted cranks, Allen key bushes, 42/52, 170mm, 520g complete`
+- **8777** `Ofmega 4000, steel single, Italy. Plated steel (nickel, copper, bright nickel, chrome) single chainwheel set, 5-arm ring with cut-outs, 46 or 48T, 3/32in or 1/8in chain, 170mm (6-3/4in) or 165mm (6in) fluted cranks`
+- **8778** `Ofmega 3120, steel double, Italy. Plated steel double chainwheel set for 3/32in chain, 42/52, 170mm (6-3/4in) or 165mm (6in) plain cranks; steel chainwheel protector 3950 for 52T rings`
+- **8779** `Ofmega 2200, Gruppo Titanio, Italy. Patented ultra-lightweight bottom bracket set: alloy cups, cylindrical roller bearings and bush thrust ball bearing, titanium axle and crank fixing bolts, 185g, for 68mm shells`
+- **8780** `Ofmega 2300, Gruppo Titanio, Italy. Ultra-lightweight magnesium alloy small-flange 36-hole hubs with special sealed bearings and titanium spindles, super de-luxe QR, for 5- and 6-speed freewheels; front 160g, rear 210g`
+- **8781** `Ofmega 5800, steel hubs, Italy. Precision machined small-flange steel hubs, four-phase plating (nickel, copper, bright nickel, chrome); 5800 front 5851 / rear 5852 36 hole, 5870 28 hole, 5895 front 32 / rear 40 hole, five-speed rears 5852 and 5897`
+- **8782** `Ofmega 2400, Gruppo Titanio, Italy. Forged ultra-lightweight alloy pedals with cylindrical roller bearing and ball bearing, titanium spindles, 270g`
+- **8783** `Ofmega 9600, quill, Italy. Lightweight alloy quill pedals with cut-out sides and ends, polished barrel, black anodised cage and caps, ground bearings, 320g`
+- **8784** `Ofmega 9650, quill, Italy. Lightweight alloy quill pedals with cut-out sides and ends, silver anodised, 320g`
+- **8785** `Ofmega 8000, Italy. Nickelled chrome steel headset with selected and ground ball races`
+- **9162** `Ofmega Mundial, Italy. Alloy hubs, 234g front, 330g rear, 36 holes`
+- **9163** `Ofmega 9760, Slipper, Italy. Alloy pedals with nickel-chrome axle, 636g, sold with 24g cleats`
+- **9476** `Ofmega Linea, Italy. Alloy rear derailleur, to 28T, 255g`
+- **9477** `Ofmega Alpine LP, Italy. Mountain bike rear derailleur, alloy, to 34T`
+- **9478** `Ofmega Alpine LP, Italy. Mountain bike front derailleur, delrin / steel clamp, 24T capacity, 130g`
+- **9485** `Ofmega Alpine, Italy. Mountain bike centre-pull brake with one-piece pads and alloy arms, 440g`
+- **9486** `Ofmega Mountain, Italy. Mountain bike centre-pull brake with alloy arms, 400g`
+- **9494** `Ofmega Mistral, Italy. Forged anodised alloy hubs on sealed bearings, 28-32-36 holes, 470g pair`
+- **9495** `Ofmega Mountain, Italy. Monoblock anti-slip resin mountain bike pedal, chrome-moly axle, 340g`
+- **9496** `Ofmega Alpine LP, Italy. Mountain bike pedal, alloy body, chrome-moly axle, removable cage with anti-slip teeth, 440g`
