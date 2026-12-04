@@ -60,7 +60,17 @@ Restoration: restore `year_to = 1986` and `source_ref = 102` on component 693, g
 
 ## 136 / 138 description-limit review — 2026-11-27
 
-The quality report flags 8931 because its description is exactly 255 characters. Its final sentence, `The 1986 "138" hand rest is a different part`, is grammatically complete and matches the distinction already recorded in the 1964 catalogue review below. The missing final punctuation alone does not establish lost text; no rewrite is needed. The source review identifies 136 and 138 as 1964 touring levers and the later 138 hand rest as a different product. Live readback confirms 8931 has no bike links. No DB changes.
+The quality report flagged the 255-character description for 8931. The review found no evidence of truncation. The last sentence preserved the distinction between the 1964 touring levers and the later 138 hand rest. Live readback confirmed zero bike links.
+
+### 136 / 138 touring lever description cleanup — 2026-12-04
+
+The 1964 maker drawing lists the flat lever 136 and Parisienne-type lever 138, their bracket assemblies 136.1 and 138.1, cable cup 94 and bands 136.22 and 136.235. The 1986 maker catalogue uses code 138 for a covered hand rest, recorded separately as 268. The cleanup removed the repeated title and retained the part references and model distinction. [1964 parts page](https://cyclespeugeot.web.fc2.com/catalog/yoshigai64/1964_dia-weinmann_03l.jpg) · [1986 catalogue p. 20](https://cyclespeugeot.web.fc2.com/catalog/yoshigai86/1986dc_23.jpg).
+
+Applied description `Touring levers with a nylon bushing and cable cup 94. Flat lever 136 (136.1) and Parisienne-type lever 138 (138.1). Bands 136.22 (22 mm) and 136.235 (23.5 mm). The 1986 catalogue reuses 138 for a hand rest.`
+
+The guarded update affected one row and replay affected zero. Live readback confirmed the 206-character description, 1964 dates, source 216 and zero bike links. The database quality report found zero errors and the length flag for 8931 cleared.
+
+To reverse, guard on the applied description and restore `Dia-Compe 136 / 138, Dia-Weinmann touring levers, Japan. Touring levers with nylon bush and the 94 cable cup: 136 flat-bar lever (136.1), 138 Parisienne-type lever (138.1); bands 136.22 / 136.235 (22 / 23.5mm). The 1986 "138" hand rest is a different part`.
 
 ## 500G / 730G reach-family review — 2026-11-27
 
