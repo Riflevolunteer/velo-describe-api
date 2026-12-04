@@ -2241,6 +2241,14 @@ classifications matched the baseline. None of the three components has a
 live bike link or a spec naming its exact model. The integrity report still
 has zero errors and the same findings. All 14 test files passed.
 
+## Bikecology’s Summer 1981 Record front derailleur — 2026-12-04
+
+Bikecology’s cover dates the catalogue to **Summer 1981**. On printed p. 22 the photograph caption reads “New Super Record front”, while the order entry immediately below reads “Record 104007” and gives Bikecology stock number **39-273-8**. The photographed outer cage plate has four punched openings. Three extend along the plate and the fourth sits beyond the winged-wheel mark, toward the mounting pivot. [Dated cover](https://ebykr.com/wp-content/uploads/2026/11/ebykr-1981-bikecology-catalog-p01-scaled.webp) · [Printed p. 22, left column](https://ebykr.com/wp-content/uploads/2026/11/ebykr-1981-bikecology-catalog-p22-scaled.webp)
+
+Campagnolo’s Vicenza parts sheet labels that four-hole configuration **Record 0104007** and its cage **7180058**. The hole layout and order code identify the pattern pictured by Bikecology as the one on **2295**. The extra hole beyond the logo distinguishes it from the three-hole clip-on Super Record **2313**. This is a dated use of the Super Record name beside a four-hole Record photograph. It dates the illustration, but the dealer could have reused artwork, so it cannot establish when manufacture of 2295 ended or when 2313 began. [Campagnolo parts plate, p. 5](https://ebykr.com/wp-content/uploads/2026/10/ebykr-campagnolo-parts-sheets-vicenza-1980-p05-scaled.webp) · [2295 specimen photographs](https://velobase.com/Pages/ViewComponent.aspx?ID=d6566c27-a564-4fd4-a756-6aea9e52b615) · [1982 Super Record parts plate](https://www.campyonly.com/history/catalogs/1982_olympic_catalog.pdf#page=12)
+
+The live 1978 Barcellona spec **12484** reads “Campagnolo Super Record” and links to **2313**. The Bikecology example shows why that wording alone cannot identify its cage. A Bianchi fitment photograph showing the cage openings, linkage finish and mounting band would distinguish the candidates. This evidence review made no changes to component dates or bike links.
+
 ## Record front derailleur specimen comparison — 2026-11-18
 
 Compared retained specimens 2295 / 2299 / 2300. Keep all three configurations
