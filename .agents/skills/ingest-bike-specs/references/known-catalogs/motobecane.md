@@ -1404,6 +1404,14 @@ passed.
 - Actual post-load readback matches all four approved values with the same IDs, NULL components and source429. Comparing every live spec against the pre-load snapshot found exactly the four intended value changes and no other field changes. There are **zero duplicate specs** in source429 and **zero remaining PDF/page citations in live Motobecane spec values**. Actual shared-generator/live comparison across **96 catalogues / 21,196 specs** reproduces the baseline exactly (same 15 pre-existing lost mappings, no gains/new changes or identity mismatches), validating CSV/live parity.
 - Source evidence, old/new values, IDs and validation remain here. Temporary SQL, CSV backup, baseline, scripts and reports were removed after successful readback, zero-change rerun and mapping/duplicate validation. The maintained cleaned CSV remains in `bike_specs/`; it is gitignored as usual. No note depends on the deleted scratch directory.
 
+## 1978 Mirage VGT pulley cage comparison — 2026-12-04
+
+The US catalogue’s Mirage specification names the SunTour VGT rear derailleur. The main photograph on scan 5 shows the open crescent-shaped guard around the lower pulley. Both candidate specimens have that guard. The identifying detail lies just above it, beside the small round rivet. On **4902 (4704)** a triangular opening pierces the flat cage plate. On **RD-1500 (4705)** a solid rib runs along the plate at that point. In the Mirage scan the edge of the guard is clear, but the metal between the pulleys blends into the spokes and background. The image does not resolve the triangular opening or the rib. [Mirage photograph and specification, scan 5](https://ebykr.com/wp-content/uploads/2026/11/ebykr-motobecane-1978-catalog-p05.webp) · [4704 cage and rivet](https://velobase.com/CompImages/RDerailleur/35535D1E-0317-498B-8685-B8BC5CD2251B.jpeg) · [4705 outer cage](https://velobase.com/CompImages/RDerailleur/3CFE22E4-9B6A-42F4-B15C-8D0165B0B8C0.jpeg)
+
+Maeda’s parts card pairs VGT with RD-1500, but the card has no printed year. Disraeli Gears also documents a red flat-cage 4902 and reports a VC (March 1979) date code on that example. The date belongs to the specimen’s stamped link. It does not date the cage separately or establish the last year of production. It does make the database’s 1976 endpoint insufficient grounds to exclude the early-style cage on the Mirage. [Maeda parts card](https://www.disraeligears.co.uk/site/00_main_images/suntour_v_gt_luxe_derailleur_1500_-_card_main_image.jpg) · [Flat-cage specimen and reported date](https://www.disraeligears.co.uk/site/suntour_v_gt_luxe_derailleur_red_4902.html)
+
+Live readback confirmed that **23025** still links to **4705** under the wording `SUN TOUR VGT`. The generator also specifies 4705 for the 1978 Mirage. Only the VGT family is verified. Review clearing that Mirage-specific link and guarding it against automatic reassignment unless a period build sheet or a clearer published Mirage photograph identifies the cage. This evidence review made no database or generator changes.
+
 ## 1978 US catalogue — loaded 2026-11-17
 
 - [Original Flickr album](https://www.flickr.com/photos/stronglight/albums/72157714839758201/).
@@ -1430,7 +1438,7 @@ passed.
   **8796** and rear **4399**. CompeV/VGT on Mirage/Super Mirage separates
   front **2603** from rear **4705**; Grand Touring SL/VGT separates front
   **2616** from rear **4705**, following manufacturer naming. The 1978 VGT
-  matches RD-1500, replacing automatic obsolete4900 **4695**. No front
+  was linked to RD-1500 at ingestion, replacing automatic obsolete4900 **4695**. The [Mirage cage comparison](#1978-mirage-vgt-pulley-cage-comparison--2026-12-04) revises the confidence in that model’s link. No front
   specifications invented from the other bikes' rear-only names.
 - Reviewed crosswalks: Campagnolo4030 crank/BB bundle → 1049/A Super Record
   **1509** (Catalogue17 crosswalk), 4061 brakes **582**, supplied pre-1983
