@@ -1,5 +1,19 @@
 # 3ttt catalogs processed so far
 
+## Seatpost and coded saddle wording review — 2026-12-04
+
+**Reviewed read-only.** The first three descriptions repeat their full titles. The Mod. Record proposal retains the separate weights and Bianchi's fitment wording. The 500/1 and 50/1 entries have distinct item numbers on scan 9. The former uses the Italian, French and English category headings, so `3ttt 500/1` is a candidate title. Keep the 50/1 construction and use wording in its title for search, since the application searches titles, brands and categories. Scan 10 shows why `Reggisella Criterium` is a different case: it is the heading of a named model. [3ttt c. 1978 catalogue, scan 9](https://cyclespeugeot.web.fc2.com/catalog/3ttt78/3ttt_09s.jpg) · [Scan 10](https://cyclespeugeot.web.fc2.com/catalog/3ttt78/3ttt_10s.jpg) · [Bicycle Parts Pacific catalogue, PDF p. 6](https://bulgier.net/pics/bike/Catalogs/3T/3TTT%20Catalog%201975.pdf#page=6).
+
+| ID | Title | Proposed description |
+| --- | --- | --- |
+| 5715 | 3ttt RMBIKE, Mountain Top | ATB seatpost. Forged 6061 aluminium, 310 mm long. Diameters 26.2, 26.4, 26.6, 26.8, 27.0 and 27.2 mm. Italy. |
+| 5716 | 3ttt Mod. Record | Highly polished seat pillar in pressed and forged duralumin, 160 mm long. Diameters 26.0, 26.2, 26.4, 26.8, 27.0 and 27.2 mm. Catalogue weight 250 g, also recorded at 254 g. Listed as "T.T.T. Record" on the 1978 Bianchi Rekord/746. Italy. |
+| 5717 | 3ttt RSR, Record | Forged 6061 aluminium seatpost, 195 mm long. Diameters 25–27.2 mm in 0.2 mm steps. Measured weight 250 g. Italy. |
+| 8850 | 3ttt 500/1 (candidate) | Pressed and forged duralumin seatpost, 160 mm, 230 g. Patented. Italy. |
+| 8851 | 3ttt 50/1, molded racing saddle | Uncovered molded racing saddle. Italy. |
+
+The current title is `3ttt 500/1, Reggisella`. The proposed title still matches `3ttt 500/1` and `3ttt seat post 500/1` under the application search predicate. A search for `3ttt reggisella 500/1` would stop returning it. Its proposed marketplace search text is `3ttt 500/1`. The title substitution in a read-only snapshot produced an identical generator comparison across 118 catalogues and 24,866 specs. The live links are 12563 for 5716 and 1213/1253/1273 for 5717, with no bike links on the three other records. The proposed descriptions retain current catalogue citations.
+
 ## Racing saddle description cleanup — 2026-12-04
 
 **Applied and verified on user approval, 2026-12-04.** Removed the repeated full titles from the descriptions of **8301** (#10), **8300** (#20) and **5228** (#30 Superleggero). Each now starts with `Racing saddle.` The edit preserves all subsequent wording, including each model's construction, the catalogue weights of 312 g, 390 g and 290 g respectively, and the separately recorded 294 g average for #30. PDF p. 6 lists the three models under the same distributor edition registered as source **135**. [Bicycle Parts Pacific catalogue, PDF p. 6](https://bulgier.net/pics/bike/Catalogs/3T/3TTT%20Catalog%201975.pdf#page=6).
