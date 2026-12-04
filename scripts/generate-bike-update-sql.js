@@ -2835,7 +2835,7 @@ const COMPONENT_OVERRIDES = {
     'campagnolo veloce': 2970, // 1993 Bianchi: Campagnolo HS-01VL, Veloce (part-number retitle)
     'shimano 600': [{ from: 1983, to: 1987, id: 3090 }], // 1987 Bianchi: Shimano HP-6207, 600EX
     campagnolo: null, // brand alone does not identify a headset model
-    'stronglight competition': [{ bike: 'Grand Touring', from: 1973, to: 1973, id: null }, { bike: 'Grand Record', from: 1973, to: 1973, id: null }, { bike: 'Le Champion', from: 1973, to: 1973, id: null }, { id: 3125 }], // Stronglight V4 Competition (later version, octagonal locknut, 1960-80); was the 1950-60 earlier version until the 1970 Peugeot pass
+    'stronglight competition': 3125, // Stronglight V4 Competition (later version, octagonal locknut), the only V4 in Stronglight catalogue no. 22 (c.1974); period maker evidence, 2026-12-04. Was the 1950-60 earlier version until the 1970 Peugeot pass
     // 1981 Kalkhoff (ambiguous with the Super Record Pista row).
     'campagnolo super record': 2968, // Campagnolo 4041, Super Record
     // 1983 Bianchi. Bare "Nuovo Record" substring-hits the Alleggerita
