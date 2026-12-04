@@ -7145,6 +7145,12 @@ The independent listing establishes component provenance at the Mountain Pro fam
 
 Read-only verification confirmed **12895** is dated 1986–1988 and uses source **142**, with six Colnago links (**5629**, **5645**, **12828**, **12841**, **13210**, **13226**). The guide supports a provenance and description update using source 262 and an explicitly attributed 580 g. The existing fitments, date bounds and Colnago MODA wording are supported independently of that figure. The source acquisition for the saddle is complete. The live update is pending review.
 
+**Prepared for approval.** The update changes the component citation from 142 to 262. Each Colnago bike spec retains its own catalogue citation. The proposed description reads as follows.
+
+> Anatomical mountain-bike saddle. Colnago calls it Concor Mountain-Pro in 1986–87 and Mountain-Pro in 1988. The 1986 Master and Super specify the MODA grid finish. The 1988 component guide lists 580 g for Mountain Pro.
+
+The guarded SQL in `/private/tmp/velo-mountain-pro-12895-source.sql` is retained for approval and includes the original description and restoration instructions. A read-only check matched exactly one row and confirmed the 217-character description fits. The San Marco saddle duplicate report found no near pairs. The generator agreed with all 808 live spec mappings across the three relevant Colnago catalogues. No database change was applied during review.
+
 ## Ambrosio California coverage triage — 2026-11-25
 
 Before application, live coverage found five NULL rim specs named Ambrosio California: 5626 on the 1986 Colnago Super Mountain Bike, 13207/13223 on the 1987 Super/Master Mountain Bikes, and 12825/12838 on the 1988 Master Mountainbike AL 11 SIS/Deore XT SIS. The [1986 Colnago catalogue](https://ebykr.com/library/colnago-1986-catalogo-generale/), p.13, names California for the Super Mountain Bike; its adjacent Master page names Aero instead. The [1988 catalogue](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf) names California on both Master Mountainbike pages. These are fitment evidence, not Ambrosio construction specifications. The 1987 pages were subsequently checked as described below.
