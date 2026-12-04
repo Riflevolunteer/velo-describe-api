@@ -7143,13 +7143,15 @@ At that check, three records had specimen corroboration and still needed an inde
 
 The independent listing establishes component provenance at the Mountain Pro family level for **12895**. Colnago calls the saddle Concor Mountain-Pro in 1986–87 and Mountain-Pro on both 1988 Master builds. The 1988 guide supplies no MODA finish, shell or rail specification. Its 580 g is the guide's figure for its listing. The later black specimen's reported 377 g is a separate measurement and does not establish the weight of the Colnago saddle. [1986 Colnago catalogue, pp. 13–14](https://ebykr.com/library/colnago-1986-catalogo-generale/) · [1988 AL 11 SIS, PDF p. 27](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf#page=27) · [1988 Deore XT SIS, PDF p. 28](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf#page=28) · [Later specimen listing](https://www.velosaloon.com/products/black-selle-san-marco-mountain-pro-mtb-saddle-from-the-1990s).
 
-Read-only verification confirmed **12895** is dated 1986–1988 and uses source **142**, with six Colnago links (**5629**, **5645**, **12828**, **12841**, **13210**, **13226**). The guide supports a provenance and description update using source 262 and an explicitly attributed 580 g. The existing fitments, date bounds and Colnago MODA wording are supported independently of that figure. The source acquisition for the saddle is complete. The live update is pending review.
-
-**Prepared for approval.** The update changes the component citation from 142 to 262. Each Colnago bike spec retains its own catalogue citation. The proposed description reads as follows.
+**Applied and verified on user approval, 2026-12-04.** Updated the description of **12895** and changed its component citation from **142** to **262**. Live readback confirmed the existing title, search text, 1986–1988 date bounds and the six Colnago links (**5629**, **5645**, **12828**, **12841**, **13210**, **13226**), each with its original bike-spec citation. The applied description reads as follows.
 
 > Anatomical mountain-bike saddle. Colnago calls it Concor Mountain-Pro in 1986–87 and Mountain-Pro in 1988. The 1986 Master and Super specify the MODA grid finish. The 1988 component guide lists 580 g for Mountain Pro.
 
-The guarded SQL in `/private/tmp/velo-mountain-pro-12895-source.sql` is retained for approval and includes the original description and restoration instructions. A read-only check matched exactly one row and confirmed the 217-character description fits. The San Marco saddle duplicate report found no near pairs. The generator agreed with all 808 live spec mappings across the three relevant Colnago catalogues. No database change was applied during review.
+The guarded update affected one row and replay affected zero. The San Marco saddle duplicate check before application found no near pairs. The generator agreed with all 808 live spec mappings across the three relevant Colnago catalogues before and after the update. The post-update integrity report returned zero errors.
+
+To restore, verify UUID `1adfc7a3-b0a1-47bc-9a9d-b2dc68235ae1`, source 262 and the applied description above. Then restore source 142 and the prior description below.
+
+> Mountain-bike saddle named as Concor Mountain-Pro in the 1986 and 1987 Colnago catalogues and as Mountain-Pro in 1988. The 1986 Master and Super specifications list the MODA grid finish.
 
 ## Ambrosio California coverage triage — 2026-11-25
 
