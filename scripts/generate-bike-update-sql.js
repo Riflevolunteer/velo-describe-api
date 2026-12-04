@@ -3904,7 +3904,8 @@ const COMPONENT_OVERRIDES = {
     'course dural': null,
     'dural course': null,
     'steel course': null,
-    'helvetia type': 8502, // Philippe Helvetia 303 / 304
+    // 1984 French Peugeot PH 18 M: the catalogue specifies a bend without a maker.
+    'helvetia type': [{ bike: 'PH 18 M', from: 1984, to: 1984, id: null }, { id: 8502 }],
     'sport helvetia type': 8502,
     'sport dural helvetia type': 8502,
     // 1980 Peugeot (NL) PX 18 M: the 430 mm Helvetia bend is the row's own width.
