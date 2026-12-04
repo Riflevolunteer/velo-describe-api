@@ -1,5 +1,15 @@
 # Shimano catalogs processed so far
 
+## BR-M250 Exage Country description — 2026-12-04
+
+Shimano's August 1988 Exage dealer lineup (source 78) labels the bottom row Exage Country M250 on p. 11 and lists BR-M250 with SLR on its facing page. The June 1988 service sheet SI-R-53 pairs BR-M250 brakes with BL-M250 levers. The 1990 dealer manual (source 77) lists the same brake code under Exage 300LX and gives 235 g per pair. The 1989 Bianchi Alante brake spec 18634 reads Shimano Exage Country and already links to 7592. The live check found one BR-M250 record, dated 1989–1991 with source 77. [Exage lineup p. 11](https://www.disraeligears.co.uk/site/00_main_images/shimano_-_the_new_system_component_family_for_every_riding_style_page_11_main_image.jpg) · [p. 12](https://www.disraeligears.co.uk/site/00_main_images/shimano_-_the_new_system_component_family_for_every_riding_style_page_12_main_image.jpg) · [SI-R-53](https://si.shimano.com/en/pdfs/si/R-53/SI-R-53-000-00-ENG.pdf) · [1990 dealer manual p. 54](https://www.disraeligears.co.uk/site/shimano_-_dealers_1990_product_manual_-_page_54.html).
+
+**Applied and verified.** The guarded load updated one row and replay affected zero. Readback confirmed the 192-character description, the 1989–1991 dates, source 77 and Alante spec 18634 linked to 7592. The database quality report found zero errors and 1,976 review findings. The bike matcher uses component IDs, titles and categories, so this description edit does not affect matching.
+
+Applied description `Cantilever brake for 1989 Exage Country, paired with BL-M250 levers. The 1990 Exage 300LX manual lists STI/SLR compatibility, steel and resin, rigid arms, low-profile shoes and 235 g per pair.`
+
+To reverse, guard on the applied description and restore `Shimano BR-M250, Exage 300LX (cantilever), Japan, 1990 manual: STI / SLR compatible cantilever, steel and resin, rigid shape, low-profile shoe, 235g pair`.
+
 ## AL-11 component catalogue and fitment review — 2026-12-01
 
 The June 1984 Shimano dealer catalogue (source 26) independently documents the
