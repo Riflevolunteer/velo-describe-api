@@ -299,7 +299,17 @@ Row **1098** description enriched from the recovered press report, source **470*
 
 ## 133 lever description-limit review — 2026-11-24
 
-Row 7922 ends at exactly 255 characters with “730 / 730 sets”. This is a complete front/rear brake-set designation, not a repeated-number typo: the [R. J. Chicken 1979 catalogue, p. 56](https://www.icenicam.org.uk/library/Weinmann/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf) explicitly lists 730/730 with 133 levers, and separately 730/810 with 133. The earlier 1963 catalogue section above lists 133 with 812-A and 1022-A. The two sources attest examples, not an exhaustive list of compatible sets. Live readback confirms the record is 1963–1981, source 162, and has no bike links. No description or database change was needed; reaching the field limit alone does not show truncation.
+Row 7922 ended at exactly 255 characters with “730 / 730 sets”. The [R. J. Chicken 1979 catalogue, p. 57](https://www.icenicam.org.uk/library/Weinmann/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf#page=17) confirms 730/730 as a front/rear set offered with 133 levers and also lists 730/810 with 133. The earlier 1963 catalogue section above gives the 812-A and 1022-A examples. Live readback confirmed the record was 1963–1981, source 162, with zero bike links. The review found no evidence of truncation.
+
+### 133 tourist lever description cleanup — 2026-12-04
+
+The c. 1975 catalogue shows the normal-span 133 in left and right versions with the 7/8-inch clamp 132.22 and lever with bracket 133.1. It lists shared parts with the extra-small-span 131. The cleanup dropped the repeated title and preserved the documented brake set examples. The 1979 catalogue on p. 57 labels the levers 133, while its price list calls the 7/8-inch tourist levers 134. [Weinmann c. 1975 catalogue, p. 3](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0EXX84zZV6_B6Zivj1-Xpt_iZKLkOYJOtlqQ-Ak0rwsQuaabhS2HQPnYiyJvSTKdILI7fh1LfRQil0AAfSNgpyNBGvNIUAiIBxmdWzdIdHL7cgA3MhYIrcTrc823JluXIb1IxTIZuCfI/s1600/WEINMANN+CATALOGUE+1975+%25283%2529.jpg) · [R. J. Chicken 1979 price list](https://www.icenicam.org.uk/library/Weinmann/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf#page=29).
+
+Applied description `Straight touring lever, regular span, left or right. 7/8 in clamp 132.22 and lever/bracket 133.1. Shares parts with 131. Uses 80.x barrel-nipple cables. Catalogue examples include 812-A, 1022-A and 730/730 brake sets.`
+
+The guarded update affected one row and replay affected zero. Live readback confirmed the 217-character description, 1963–1981 dates, source 162 and zero bike links. The database quality report found zero errors and the length flag for 7922 cleared.
+
+To reverse, guard on the applied description and restore `Weinmann 133-W / 133 tourist lever (straight), Switzerland. Normal (regular) Span tourist lever, 133 L / R, 7/8in clamp 132.22, lever with bracket 133.1, parts interchangeable with the 131; barrel-nipple cables 80.x; with 812-A / 1022-A and 730 / 730 sets`.
 
 ## Weinmann Parts Catalog, Weinmann Sports Inc. — October 1981 (labibleduvelocataloguesweinmann.blogspot.com, 17 scans)
 
