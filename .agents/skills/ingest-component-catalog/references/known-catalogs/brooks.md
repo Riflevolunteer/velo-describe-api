@@ -1,5 +1,102 @@
 # Brooks catalogs processed so far
 
+## Description cleanup — 2026-12-05
+
+**Applied and validated on user approval, 2026-12-05.** Removed the repeated full title and `England` prefix from 81 descriptions under brand 529.
+
+- **Catalogue text kept verbatim:** 69 rows lost only `Title, England. ` from the front, and 36 of them gained a closing full stop.
+- **Leading weight moved behind the text:** 5273, 5279, 5307. 5273 and 5279 end `450 g measured.` and `405 g measured.` 5307 ends with a listed imperial weight, so it reads `555 g also recorded.`
+- **Weight-only rows:** 5298, 5299, 5301, 5309, 5316. The weight states its VeloBase basis where one was given.
+- **Reworded by hand:** 5305, 5310, 5313, 9823. 5305 now starts `The B.15 Sports in 1950.` 5310 and 5313 keep their codes at the front as `B17N: narrow sports…` and `B17S: short sports…`, since the titles do not carry them. 9823 had no country and read as one sentence, so it now starts `Light with powerful saddle grip…` A word-level check confirmed that only the title and country were dropped.
+
+The 20 bare `Title, England` placeholders under brand 529 were left for catalogue text.
+
+The guarded SQL, each update keyed to the exact old description, changed 81 rows and 0 on replay. Readback matched all 81, with the longest description at 225 characters. Titles, search text, years, sources, categories, groups and bike-link counts were identical before and after; 5282, 5310, 5315 and 10057 carry 2, 11, 5 and 2 links and their generator overrides are unaffected. The Brooks grouped, near and parenthetical duplicate reports were unchanged. The quality report was identical, with zero errors and no findings added or removed. The bike-link comparison across 24,876 specs was identical, with zero gained or changed mappings and the same 15 pre-existing lost proposals.
+
+Previous descriptions for restoration:
+
+- **5268** `Brooks B10/2 Tourist, England. Four-wire Tourist saddle for heavier riders, extra-wide top, double-loop frame, black enamel; listed 2 lb in 1950 and 1959, 11½ x 9½ x 2½in.`
+- **5269** `Brooks B130, England. Tension-coil saddle: girder bracket, two large closely wound rear coils (double compression springs), butt hide top; 11¾ x 9¼ x 3in, 4 lb 10 oz (1938). c. 1991: 210 x 280mm, black, chrome / enamel (BZL 347).`
+- **5272** `Brooks B19 Champion Narrow (long), England. The B17 Champion Narrow on a lengthened frame, two-wire; 12½ x 6 x 2¾in, 1 lb 14 oz, enamel. 620g measured`
+- **5273** `Brooks B27 Lightweight Champion (Standard), England, 450 grams (Actual). Standard-width two-wire sports saddle in best butt leather with copper rivets; stainless steel wires, heat-treated light-alloy frame; listed 1 lb 4 oz, 11 x 6½ x 3½in.`
+- **5274** `Brooks B31, England. Three-coil saddle, best quality leather top, four-wire bracket, three large fine-pitch coils; 10½ x 8½ x 3¼in, 2 lb 4 oz, enamel. Ladies B31L with shortened top and turned-down peak`
+- **5275** `Brooks B33 (double sprung), England. Heavy-duty saddle, lighter than the B90 models: six-wire bracket, double-loop front spring, stranded rear coils; 11½ x 9¼ x 4¼in, 3 lb 7 oz (1959).`
+- **5276** `Brooks B33 (double sprung) - 1970s version, England. Triple-frame heavy-duty saddle for heavier riders; c. 1991: 235 x 292mm, black, enamel (BZL 256). 1,568 grams (Actual).`
+- **5278** `Brooks B37 Lightweight Champion (Narrow), England. Narrow two-wire sports saddle in best butt leather with copper rivets; stainless steel wires, heat-treated light-alloy frame; listed 1 lb 3 oz, 11 x 6 x 3½in.`
+- **5279** `Brooks B47 Lightweight Champion (Sprinter), England, 405 grams (Actual). Short two-wire sprinter in best butt leather with copper rivets; stainless steel wires, heat-treated light-alloy frame; listed 1 lb 2 oz, 11 x 4½ x 2½in.`
+- **5282** `Brooks B66, England. Two-coil Tourist saddle, four-wire upswept bracket with patent tensioning adjustment, two rear coils; 2 lb 5 oz in 1950 and 1959. As the B66 Universal c. 1991: 210 x 260mm, black or antique brown (BZL 281 / 306); ladies B66S.`
+- **5283** `Brooks B66S, England. Ladies version of the B66 Universal two-coil saddle, 210 x 235mm, black or antique brown on chrome (BZL 293 / 307).`
+- **5285** `Brooks B72, England. Four-wire Tourist saddle, single-loop frame; listed 1 lb 11 oz in 1950 and 1959, 10½ x 8½ x 2½in; ladies version B72L. c. 1991: 210 x 260mm, black, chrome (BZL 291).`
+- **5286** `Brooks B72L, England. Ladies version of the B72 four-wire Tourist saddle, single-loop frame, black enamel or chrome; 9¾ x 8¼ x 2¼in, 1 lb 10 oz.`
+- **5287** `Brooks B73, England. Three-coil Tourist saddle, four-wire bracket, for heavy duty or touring; 2 lb 6 oz in 1950 and 2 lb 9 oz in 1959, 10½ x 8½ x 3½in; ladies B73L. c. 1991: 210 x 260mm, black, chrome (BZL 271).`
+- **5288** `Brooks B90/3, England. Heavy-duty loop-front saddle, six-wire bracket, front loop spring and stranded rear coils; 4 lb 8 oz in 1950 and 4 lb 4 oz in 1959, 12 x 9½ x 4½in. c. 1991: 248 x 305mm, black, enamel (BZL 252).`
+- **5289** `Brooks Countess, England. Ladies sprung saddle for ATB and hybrid bikes, 172 x 235mm, black top; frame black, yellow, red or purple enamel (BZL 354 / 355 / 356 / 357).`
+- **5290** `Brooks Colt, England. Modern-styled leather saddle sold in a presentation box, 152 x 280mm; black or antique brown on enamel, honey on copper frame (BZL 304 / 303 / 311). 530 grams (Spec).`
+- **5292** `Brooks Conquest, England. ATB saddle on a coil-sprung frame, 160 x 270mm, black top; frame black, yellow, red or purple enamel (BZL 336 / 337 / 338 / 353). 790 grams.`
+- **5296** `Brooks Professional S (Small), England. Smaller Professional designed for women, 177 x 245mm; black or antique brown on chrome, honey on copper frame (BZL 313 / 314 / 310). 520 grams (Actual).`
+- **5297** `Brooks Professional Select, England. The Professional with extra-large copper rivets and black rails, treated leather, steel back plate, sold in a gift box with a tin of Proofide; 540g. 548g (velobase).`
+- **5298** `Brooks Release, England, 1,361 grams`
+- **5299** `Brooks S22/1, England, 1,259 grams (Actual)`
+- **5301** `Brooks Swift (Steel Rail), England, 495 grams (Spec)`
+- **5302** `Brooks Swift (Ti Rail), England. Lightweight racing saddle with titanium undercarriage, the top of the range, 152 x 280mm; black or honey (BZL 360 / 361). 370 grams (Spec).`
+- **5305** `Brooks B15 Champion (Standard), England; the B.15 Sports in 1950. Two-wire saddle, enamel or chrome frame; listed 1 lb 11 oz, 11 x 6½ x 3½in.`
+- **5306** `Brooks B15 Champion (Narrow), England. Narrower B15 two-wire sports saddle, black enamel or chrome frame; 11 x 6 x 3¼in, 1 lb 10 oz.`
+- **5307** `Brooks B15 Swallow, England, 555 grams. Cut-away two-wire sports saddle, chrome frame; listed 11 x 6 x 3¼in, 1 lb 9 oz.`
+- **5308** `Brooks B17 Champion Flyer, England. Short two-wire sports saddle, chrome frame only; 11 x 5½ x 3in, 1 lb 10 oz.`
+- **5309** `Brooks B17 Champion Lightweight, England, 570 grams (Actual)`
+- **5310** `Brooks B17 Champion Narrow (B17N), England. Narrow sports two-wire saddle in best butt leather; listed 1 lb 10 oz in 1950, 11 x 6 x 3½in.`
+- **5313** `Brooks B17 Champion Sprinter (B17S), England. Short sports two-wire saddle, enamel frame; listed 1 lb 7 oz in 1950, 11 x 4½ x 2½in.`
+- **5315** `Brooks B17 Champion Standard, England. Sports two-wire saddle in best butt leather with copper rivets, enamel or chrome frame; listed 1 lb 12 oz in 1950. As the B17 Standard c. 1991: 170 x 280mm, black, enamel frame (BZL 211).`
+- **5316** `Brooks B17 Champion Standard - Early, B17, England, 570 grams (Actual)`
+- **5318** `Brooks B17 Competition Standard, England. Two-wire competition saddle with chamfered flaps, "polished" or "dressed" top, black enamel or chrome frame; 11 x 6½ x 3¼in, 1 lb 7 oz.`
+- **8967** `Brooks B90/2 Heavy Duty, England. Heavy-duty loop-front saddle, six-wire bracket; listed 3 lb 12 oz in 1950 and 1959, 11½ x 9½ x 4½in.`
+- **8968** `Brooks J3 Juvenile, England. Juvenile three-coil saddle with clip; listed 1 lb 10 oz in 1950, 9 x 6½ x 3½in.`
+- **8969** `Brooks J5 Juvenile, England. Juvenile four-wire single-loop saddle; listed 1 lb 7 oz in 1950 and 1 lb 8 oz in 1959, 10½ x 6½ x 2in.`
+- **9034** `Brooks B17 Competition (Campagnolo model), England. Competition saddle with an underframe made to suit the narrow-type Campagnolo seat pillar clip (the 1045 only), for more front-to-rear adjustment; chamfered flaps, chrome frame; 1 lb 3 oz.`
+- **9035** `Brooks B15 Flyer, England. Short two-wire sports saddle, chrome frame only; 11 x 5½ x 3in, 1 lb 8 oz.`
+- **9036** `Brooks B66 Champion, England. Two-coil sports tourist saddle, narrower race-shaped top like the B17, four-wire upswept bracket; 11 x 6½ x 2¼in, 2 lb 6 oz (1959). c. 1991: 172 x 275mm, black or antique brown (BZL 305 / 236); ladies B66 S Champion.`
+- **9037** `Brooks B33/1, England. Heavy-duty saddle like the B33 but lighter and smaller; six-wire bracket, double-loop front spring, stranded rear coils; 3 lb 2 oz.`
+- **9038** `Brooks B12, England. Saddle for rough roads and tracks, top slung on a hammock spring frame with front and rear loops; 11½ x 9¼ x 4¼in, 3 lb 9 oz.`
+- **9039** `Brooks B22, England. Multi-mattress spring saddle in full girder frame, four-wire bracket with two rear coils, felt and rubber interlay, leathercloth top; chrome; 10½ x 9¼ x 3¼in, 3 lb 4 oz.`
+- **9040** `Brooks B22L, England. Ladies version of the B22, same construction; chrome; 9 x 9¼ x 3¼in, 3 lb.`
+- **9041** `Brooks J9 Juvenile, England. Juvenile mattress-spring saddle on a two-wire frame, felt and rubber interlay, light tan leathercloth top; chrome; 8¼ x 7 x 3¼in, 1 lb 10 oz.`
+- **9789** `Brooks B66L, England. Ladies version of the B66 two-coil Tourist saddle, black enamel or chrome; 10 x 8¼ x 2⅜in, 2 lb 4 oz.`
+- **9790** `Brooks B73L, England. Ladies version of the B73 three-coil Tourist saddle, four-wire bracket, black enamel or chrome; 9¾ x 8¼ x 3⅞in, 2 lb 6 oz.`
+- **9791** `Brooks J4 Juvenile, England. Four-wire single-loop saddle with leather top for smaller children, chrome ⅞in clip, black enamel; 9 x 6½ x 3¼in, 1 lb 4 oz.`
+- **9792** `Brooks J6 Juvenile, England. For older children, wider seat than the J5: best solid leather top on a four-wire single-loop bracket, chrome clip, black enamel; 10 x 8½ x 2½in, 1 lb 9 oz.`
+- **9793** `Brooks B17 Champion Flyweight Flyer, England. The lightest Brooks saddle: special lightweight materials, non-rigid wire frame, B17 Champion Flyer shape and size, de luxe solid butt hide top, chamfered flaps, polished; 11 x 5¼ x 2⅝in, 1 lb 2 oz`
+- **9794** `Brooks B17 Champion Flyweight Narrow, England. Recently introduced lightweight saddle with a slightly wider seat: B17 Flyweight Flyer specification at B17 Champion Narrow size, polished; 11 x 6 x 2⅝in, 1 lb 3 oz`
+- **9795** `Brooks B11 Champion, England. Sports saddle for the fast tourist: unlooped four-wire frame for added resilience, super quality solid butt hide top; 11 x 6 x 2½in, 1 lb 8 oz, enamel`
+- **9796** `Brooks B32, England. Light sports saddle shaped like the B17 Champion Narrow, best quality leather top, two-wire frame; 11 x 6 x 2⅝in, 1 lb 8 oz, enamel`
+- **9797** `Brooks B5, England. Popular sports saddle, good quality leather top, two-wire Champion-type frame; 10¾ x 6 x 2¾in, 1 lb 7 oz, enamel`
+- **9798** `Brooks B22 (sports), England. Low-priced sports saddle of the racing design, good quality leather top, two-wire frame; 10½ x 6 x 2⅝in, 1 lb 7 oz, enamel. Not the later B22 mattress saddle`
+- **9800** `Brooks B75 / B75L, England. Three-coil roadster saddle for an upright position, three large fine-pitch coils, de luxe solid butt hide top, four-wire bracket; gents 10½ x 8½ x 3½in 2 lb 6 oz, ladies 9½ x 8½ x 3½in 2 lb 5 oz; enamel or nickel`
+- **9801** `Brooks B2 / B2L, England. Three-coil saddle, good quality leather top, four-wire bracket; gents 10½ x 8½ x 3½in 2 lb 2 oz, ladies 9¾ x 8½ x 3¼in 2 lb 1 oz, enamel`
+- **9802** `Brooks B21 / B21L, England. Low-priced three-coil saddle on a four-wire frame, good quality leather top; gents 10½ x 8½ x 3¼in 2 lb 2 oz, ladies 9¾ x 8½ x 3¼in 2 lb 1 oz, enamel`
+- **9803** `Brooks B18 / B18L (four-wire), England. Single-loop four-wire saddle for riders who do not race and want less spring than a three-coil, de luxe solid butt hide top; gents 10½ x 8½ x 2¼in 1 lb 11 oz, ladies 9½ x 8½ x 2in 1 lb 10 oz, enamel`
+- **9804** `Brooks B30 / B30L, England. Single-loop four-wire saddle, best quality leather top; gents 10½ x 8½ x 2¼in 1 lb 12 oz, ladies 9½ x 8½ x 2in 1 lb 8 oz, enamel`
+- **9805** `Brooks B3 / B3L, England. Single-loop four-wire saddle, good quality leather top; gents 10½ x 8½ x 2in 1 lb 9 oz, ladies 9½ x 8½ x 2in 1 lb 8 oz, enamel`
+- **9806** `Brooks B20 / B20L, England. Low-priced single-loop four-wire saddle, good quality leather top; gents 10½ x 8½ x 2in 1 lb 9 oz, ladies 9½ x 8½ x 2in 1 lb 8 oz, enamel`
+- **9807** `Brooks B90/1, England. Smallest of the B90 loop-front comfort saddles: six-wire bracket, double loop front spring, stranded wire rear coils, de luxe solid butt hide top; 10¾ x 8¾ x 3½in, 3 lb 4 oz, enamel`
+- **9808** `Brooks B35, England. Loop-front saddle, super quality leather top, six-wire bracket, double loop front spring, stranded wire rear coils; 11¾ x 9¼ x 3½in, 3 lb 8 oz; enamel, nickel or chrome`
+- **9809** `Brooks B6, England. Low-priced loop-front comfort saddle, good quality leather top, four-wire bracket, single loop front spring, plain wire rear coils; 10½ x 8½ x 3¾in, 2 lb 6 oz, enamel`
+- **9810** `Brooks B23, England. Loop-front saddle, good quality leather top, four-wire bracket, single loop front spring, plain wire rear coils; 12 x 8½ x 3¾in, 2 lb 4 oz, enamel`
+- **9811** `Brooks B80, England. Release hammock saddle using over 6 feet of wire, for rough overseas roads: hammock spring frame with front and rear loops and auxiliary steadying springs, de luxe solid butt hide top; 11½ x 9¼ x 4in, 4 lb`
+- **9812** `Brooks S25/NH, England. Narrowest spring-seat saddle: super quality butt hide top on a Suplex spring mattress, felt interlay, two-wire frame; 10¾ x 6¾ x 2¾in, 2 lb, enamel`
+- **9813** `Brooks S30/N, England. Spring-seat saddle on a rigid girder frame, black weatherproof leathercloth top on a Suplex spring mattress, felt interlay; 10¾ x 7 x 3¼in, 2 lb 1 oz, enamel`
+- **9814** `Brooks S20/2, England. Spring-seat saddle, girder bracket with three coil springs, black weatherproof leathercloth top on a Suplex spring mattress, felt interlay; 11 x 11 x 3¾in, 3 lb 12 oz; enamel or nickel`
+- **9815** `Brooks S20/1H, England. Spring-seat saddle, four-wire bracket and three coil springs, super quality leather top over a Suplex spring mattress, felt interlay; 10½ x 8 x 3½in, 2 lb 10 oz, enamel`
+- **9816** `Brooks S20/1, England. Spring-seat saddle, four-wire bracket and two coil springs, black weatherproof leathercloth top on a Suplex spring mattress, felt interlay; 10 x 8 x 3¼in, 2 lb 8 oz, enamel`
+- **9817** `Brooks S30/1, England. Spring-seat saddle on a rigid girder frame, black weatherproof leathercloth on a Suplex spring mattress, felt interlay; 10¾ x 8½ x 3¼in, 2 lb 3 oz, enamel`
+- **9818** `Brooks P205 / P205L, Plyflex, England. Weatherproof saddle, four-wire bracket, three large fine-pitch coils, Plyflex patent moulded multi-ply top on a stout leather foundation; gents 10¾ x 8½ x 3½in 2 lb 4 oz, ladies 9¾ x 8½ x 3¼in 2 lb 6 oz`
+- **9819** `Brooks P208, Plyflex, England. Weatherproof saddle for carrier cycles: girder bracket, three large strong coils, Plyflex patent moulded multi-ply top on a stout leather foundation; 10¾ x 8½ x 3½in, 3 lb, enamel`
+- **9820** `Brooks P209, Plyflex, England. Sports-type weatherproof saddle, two-wire frame, Plyflex patent moulded multi-ply top on a stout leather foundation; 11 x 6 x 2½in, 1 lb 11 oz, enamel`
+- **9821** `Brooks P207, Plyflex, England. Weatherproof loop-front saddle, six-wire bracket, double loop front spring, stranded wire rear coils, Plyflex patent top; 11¾ x 9¼ x 3½in, 3 lb 10 oz, enamel`
+- **9822** `Brooks P211, Plyflex, England. Weatherproof release hammock saddle as the B12, Plyflex patent moulded multi-ply top on a stout leather foundation; 11½ x 9¼ x 4in, 3 lb 12 oz, enamel`
+- **9823** `Brooks patent seat pillar, light with powerful saddle grip, adjustable between forward and normal positions by turning it round. Nos. 1-5, 1 to 1 5/64in; No. 5 also printed as 1.072in, conflicting with the fraction. Length 9 or 12in.`
+- **10057** `Brooks Professional, England. Butt-leather road saddle with normal-size copper rivets and chrome rails, 160 x 260mm; black or antique brown (BZL 220 / 323), dark brown only in 1981; 532g. The large-rivet version is the Team Professional.`
+- **10058** `Brooks B66 S Champion, England. Ladies version of the B66 Champion two-coil saddle, 177 x 245mm, black or antique brown, chrome / enamel frame (BZL 329 / 330).`
+
 ## Brooks range leaflet — June 1950 (ebykr.com, transcription of 3 panels)
 
 - `data_source` label "Brooks range leaflet (June 1950)". Source:
