@@ -4,6 +4,45 @@ The Ideale saddles live under component_brand 580 "Tron & Berthet" (about 80
 rows titled "Ideale ..."; also BIM, Franceix and Norex). Search by component
 title, not brand title, before assuming the brand is missing.
 
+## Description cleanup — 2026-12-05
+
+**Applied and validated on user approval, 2026-12-05.** Removed the repeated full title and `France` prefix from 24 saddle descriptions.
+
+- **Catalogue text kept verbatim, closing full stop added:** 5598, 5602, 5603, 5605, 5650, 5652, 5658, 5660, 5661, 9787 and 9788. The `681g (velobase)` tag on 5652 is kept so that the figure does not read as a catalogue weight.
+- **Unbased leading weight moved behind the text:** 5599 (`518 g; 490g with No. 2 clip in 1981.`), 5600 (`518 g.`), 5648 (`500 g.`) and 5656 (`575 g.`). 5609 and 5659 end with a different catalogue weight, so theirs read `469 g also recorded.` and `454 g also recorded.`
+- **Weight-only VeloBase rows:** the weight now states its basis, as in the Nitto batch. 5614 `645 g (specified).`, 5618 `603 g measured.`, 5624 `669.33 g average measured.`, 5647 `680.4 g (specified).`, 5662 `750 g (specified).`, 5664 `548 g measured.` and 5665 `450 g measured.`
+
+The same load corrected the wording on **5640** from `Measured specimen 10 3/4 x 6 in, 488 g.` to `Specimen record 10 3/4 x 6 in, 488 g.` The 42 bare `Title, France` placeholders under brand 580 were left for catalogue text.
+
+The guarded SQL, each update keyed to the exact old description, changed 25 rows and 0 on replay. Readback matched all 25, with the longest description at 224 characters. Titles, search text, years, sources and bike-link counts were identical before and after; 5599, 5600, 5648 and 5652 carry 12, 11, 2 and 2 links. The Tron & Berthet near and parenthetical duplicate reports returned no pairs. The quality report was identical, with zero errors and no findings added or removed. The bike-link comparison across 24,876 specs was identical, with zero gained or changed mappings and the same 15 pre-existing lost proposals. 5624's old text has a non-breaking space before `(avg)`.
+
+Previous descriptions for restoration:
+
+- **5598** `Ideale 2000, France. Rilsan-top racing saddle in the modern style, No. 2 clip, 270 x 150mm, 450g`
+- **5599** `Ideale 2001, France, 518 grams. Unpadded saddle on a moulded nylon base, fine-grain black chrome leather top, chrome-plated wire frame that fits all posts. 490g with No. 2 clip in 1981.`
+- **5600** `Ideale 2002, France, 518 grams. Padded version of the 2001: moulded nylon base, very dense foam padding, fine-grain black chrome leather top, chrome-plated wire frame that fits all posts.`
+- **5602** `Ideale 2003 (leather / steel rails), France. De luxe version of the 2001 / 2002 with all-chrome fittings and a special hide cover (natural leather, suede or plaid), steel rails, 560g`
+- **5603** `Ideale 2003 (suede / steel rails), France. De luxe version with all-chrome fittings and a suede cover, steel rails, 560g; titanium version 43% lighter`
+- **5605** `Ideale 2004 Randonneuse, France. Descendant of the 2002: hide cover (black or natural), 15mm latex foam, Rilsan top, No. 2 clip, 270 x 150mm; 645g with steel frame and clip, 488g without clip; 425g titanium`
+- **5609** `Ideale 39, France, 469 grams. Low-priced traditional leather saddle, black; standard equipment on many mid-priced 10-speeds. Butt leather top, black enamelled frame and clip; 10 x 5.5 in, 22 oz with clip in 1974.`
+- **5614** `Ideale 42, France, 645 grams (Spec)`
+- **5618** `Ideale 45, France, 603 grams (Actual)`
+- **5624** `Ideale 52 Professionnel Type Benelux, France, 669.33 grams (avg)`
+- **5647** `Ideale 75 Cyclo Touriste, France, 680.4 grams (Spec)`
+- **5648** `Ideale 80, France, 500 grams. Moderately priced firm leather saddle, dark brown, chrome rivets and a micro-adjusting unit built into the frame; shape close to the 90; fits tube-type seat posts only.`
+- **5650** `Ideale 80 Record (steel rails), France. Best-quality leather on a black-enamelled 2-wire steel frame, saddle-back shape with cambered back plate and cut-away leather, No. 2 clip, 260 x 155mm, 750g; 715.5g avg measured`
+- **5652** `Ideale 80 Speciale Competition, France. The 80 Record with a specially tanned, waterproofed butt-hide top on a treated steel frame, No. 2 clip; a professional saddle. 681g (velobase)`
+- **5656** `Ideale 90 Speciale Competition, France, 575 grams. Leather saddle factory-suppled to Daniel Rebour's recommendations, large-head copper rivets, shrouded tension screw, steel rails; 90-3 on No. 3 clip (wires 32mm apart), 90-2 on No. 2 clip (38mm).`
+- **5658** `Ideale 90 Speciale Competition (titanium), France. The 90 with optional titanium fittings, 43% lighter than steel; 451.5g avg measured`
+- **5659** `Ideale 91 Swallow style, France, 454 grams. Swallow-type competition saddle in treated leather, with No. 2 seat clip; 24 oz listed.`
+- **5660** `Ideale 92 Diagonale "Dame", France. Ladies version of the 92 Diagonale KR: wide Rebour-softened leather top, large rivets, No. 2 clip, 230 x 170mm. Sold in the US as the 92 Touriste Lady (new there in 1981), natural tan.`
+- **5661** `Ideale 92 Diagonale (long model), France. The 90 top made 2cm wider and 1cm longer, flatter cantle, Rebour-softened, No. 2 clip; 270 x 170mm, 750g. Sold in the US as the 92 Touriste (1980-81): steel rails and butt plate, natural tan, 2 1/2 lb.`
+- **5662** `Ideale 92 Diagonale (short model), France, 750 grams (Spec)`
+- **5664** `Ideale Columbia, France, 548 grams (Actual)`
+- **5665** `Ideale Profil TB1, France, 450 grams (Actual)`
+- **9787** `Ideale 60 Professionnel, France. The 60 Record with plain flaps and special waterproofed leather, duralumin girder frame, individually numbered and guaranteed, 1lb 6oz`
+- **9788** `Ideale 47, France. Leather saddle on a chrome 2-wire frame, perforated flaps, 10 x 6in, patented cyclo-cross nose, butt hide, copper rivets, 1lb 9oz`
+
 ## c.1936 maker catalogue — source assessment 2026-11-25
 
 The [Tron & Berthet Idéale catalogue](https://ebykr.com/library/ideale-c-1936-catalog-tron-berthet-title-page-and-pages-3-to-11/) comprises the title page and printed pp.3–11, with accessible scans and a transcription. Ebykr estimates c.1936; no year is printed in the pages, so the estimate is not a firm production date. Pages 3–9 cover road, racing, touring and ladies' models alongside out-of-scope children's and motorised saddles; pp.10–11 list rubber-topped Idéale-Dunlop and motorised models. The catalogue uses the same numbers for different tops and leather grades, and names the Elaedy and Nortex grades separately: do not equate them or date an individual specimen from its number alone.
@@ -102,7 +141,7 @@ The comparison resolves the hold against the existing No. 60 records. The live T
 **Applied and validated on user approval, 2026-12-05.** Both documents were read again visually before the change. Julien p. 52 prints `Nº 60 - 61 - Selle course Idéale, ressorts 2 fils méplats émaillés, démontables cuir croupon extra, longueur 31 c.m.` The advertisement prints top size 10¼″ × 6″, perforated flaps and 1 lb 7 oz for the Record, and says all three new saddles have patented nose tension, butt hide tops, copper rivets and a reinforced pillar clip. VeloBase's specimen page for 5640 gives length 10.75″, width 6″, 488 g and alloy rails. The earlier description's `top 10 3/4 x 6in` was the specimen length printed as the advertised size.
 
 - **Added 12934**, `Ideale 60 / 61 (racing)`, brand 580, category 17, source 573, years 1927–1929 from the catalogue cover, search text `Tron Berthet Ideale 60 61`, source_id `56511ea5-eea5-458c-aff9-9b063dc0c649`. Description: `Racing saddle listed as Nos. 60 and 61 under one description: extra-grade butt leather, two removable enamelled flat-wire springs, 310 mm long.` The sibling Julien row 12739 keeps its NULL years.
-- **Updated 5640** to `Leather saddle on a duralumin girder frame with perforated flaps, butt hide top, copper rivets, patented nose tension and reinforced pillar clip. Advertised top 10 1/4 x 6 in, 1 lb 7 oz. Measured specimen 10 3/4 x 6 in, 488 g.` Title, 1960–1970 years, search text and source 281 are unchanged. Previous description: `Ideale 60 Record, France. Leather saddle on a duralumin girder frame, top 10 3/4 x 6in, perforated flaps, butt hide, copper rivets, patented nose tension, 1lb 7oz; 488g (velobase)`.
+- **Updated 5640** to `Leather saddle on a duralumin girder frame with perforated flaps, butt hide top, copper rivets, patented nose tension and reinforced pillar clip. Advertised top 10 1/4 x 6 in, 1 lb 7 oz. Specimen record 10 3/4 x 6 in, 488 g.` The first load read `Measured specimen`; the [cleanup batch](#description-cleanup--2026-12-05) changed it the same day because VeloBase does not say how its figures were obtained. Title, 1960–1970 years, search text and source 281 are unchanged. Previous description: `Ideale 60 Record, France. Leather saddle on a duralumin girder frame, top 10 3/4 x 6in, perforated flaps, butt hide, copper rivets, patented nose tension, 1lb 7oz; 488g (velobase)`.
 
 The load inserted one row and updated one. Replay affected zero rows. Readback matched both rows, with descriptions of 143 and 226 characters and zero bike links on 5640 and 12934. No generator override names 5640 or 9787. The Tron & Berthet near and parenthetical duplicate reports returned no pairs before and after. The quality report was identical before and after, with zero errors and no added or removed findings. The bike-link comparison across 24,876 specs was identical, with zero gained or changed mappings and the same 15 pre-existing lost proposals.
 
