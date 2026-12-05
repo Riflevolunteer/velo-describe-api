@@ -4,6 +4,14 @@
 
 Handlebar spec **6890** `ITM Pro` was cleared from 2854 ITM ITALIA-Pro (black). The Signature 2 is a mountain bike, and 2854 is a road drop bar. The `itm pro` override now returns NULL. The Deore XT headset, brake, derailleur, pedal and cassette variants remain flagged. [Evidence, validation and reversal](cross-catalog-notes.md#road-ace-and-signature-2-corrections--applied-2026-12-05) · [Open variants](cross-catalog-notes.md#links-flagged-for-review--2026-12-05-second-round).
 
+## 1990 Signature 2 portrait read — 2026-12-05
+
+The Signature 2 portrait is on PDF p. 9 of the [1990 Bianchi US catalogue](https://www.bikecatalogs.com/download/2797?download=1#page=9), a drive-side studio view. The page scan is 1275 × 1754 px, about 154 ppi. No links changed.
+
+- **Rear derailleur 6895 → 4493, verified.** The table prints `48/38/26T` chainrings and a `12-28T` cassette, a 38-tooth total. RD-M735-SGS **4493** is rated for 38 teeth and the SS cage **4494** for 28. The portrait shows a long cage, about 105 mm from knuckle to lower pulley when scaled against the 26 × 2.0 wheel.
+- **Brakes 6892 → 983, front verified.** The front brake cable runs from the stem to a straddle hanger above the tyre, and a black arm sits on the fork leg at the rim. That is a cantilever, as BR-M732. The rear brake is mounted on the upper stay behind the seat tube. Its arm shape is unreadable at this resolution, so a rear U-II BR-M733 **984** is not excluded.
+- **Unresolved from the portrait.** The headset size, front derailleur model, pedal model and cassette code cannot be read at this resolution. Their candidates are unchanged in the [second-round flags](cross-catalog-notes.md#links-flagged-for-review--2026-12-05-second-round).
+
 ## Linked/unlinked spec audit — applied 2026-11-30, user approved
 
 Audited every live Bianchi spec. Linked specs were checked for label/category
