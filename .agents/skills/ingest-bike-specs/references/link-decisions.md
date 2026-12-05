@@ -337,6 +337,8 @@ see the Raleigh catalogue notes for the decision and source.
 
 ## Freewheels / cassettes
 
+- Leave 1975 Motobécane Grand Record spec **3935** unlinked. The catalogue photo shows dark Atom cogs and leaves the body marking unresolved between the standard black Atom and Atom 66. [Catalogue and specimen comparison](known-catalogs/motobecane.md#1975-grand-record-atom-freewheel-finish--2026-12-05).
+
 - **1981 Bianchi Sprint/81 and Rekord Stradas**, specs **6547/6564/6581**. Retain the printed Regina Extra 14–28T five-speed and leave the link NULL. The ratio rules out Scalare 8171. Standard Extra/Corsa and Extra BX remain possible. [Catalogue evidence and applied correction](known-catalogs/cross-catalog-notes.md#bianchi-and-raleigh-guarded-corrections--applied-2026-12-02).
 
 - **1987 Bianchi Limited and Squadra**, specs **1256/1276**: N600 does not identify MF-6208-6 or rule out a cassette. Links cleared; bike-scoped NULL overrides retain the decision. The Squadra's printed 24–24T is preserved with an as-printed qualifier. [Evidence](known-catalogs/bianchi.md#squadra-freewheel-source-text--review-2026-11-27).
@@ -404,6 +406,8 @@ see the Raleigh catalogue notes for the decision and source.
 
 ## Hubs
 
+- Leave 1979 French Peugeot PK 10, PKN 10 and PKN 13 hub specs **2657/2673/2691** unlinked. Their shared wording fits both standard and De-Luxe small-flange Normandy quick-release hubs. [Catalogue comparison](known-catalogs/peugeot.md#1979-pk-10-and-pkn-equipment-comparison--2026-12-05).
+
 - Genius Strada (c. 1994) spec 20202 retains the printed Campagnolo Record wording. Its link to standard hubset 3265 was cleared because the bike uses the complete 16-spoke tubular Shamal assembly linked to 6962. [Cinelli reconciliation](known-catalogs/cinelli.md#hub-crank-brake-and-missing-component-reconciliation--2026-11-29).
 
 - **1987 Bianchi Limited**, spec **1254**: Shimano N600 does not distinguish HB-6207 threaded hubs from the FH-6208 freehub family. Link cleared; bike-scoped NULL override retains the decision. [Evidence](known-catalogs/bianchi.md#limited-and-squadra-600-hubfreewheel-ambiguity--review-2026-11-27).
@@ -464,6 +468,8 @@ see the Raleigh catalogue notes for the decision and source.
 - Decided 2026-10-30, leave unlinked: Sakae RY / RY 70 mm / RY 80-90 mm, 1985 Bianchi Randonneur 700 / Rekord 26 / Speciale-II [5779 5796 5746] (only 1974 RY-70 / 90 / 110 and 1982 RY2 rows); TTT Grand Prix, 1970-71 Raleigh Professional Mk II / III [7753 9356] (only 1960 / 1964 / undated Gran Prix *Special* rows).
 
 ## Handlebars
+
+- Leave 1979 French Peugeot PKN 10 spec **2681** unlinked as `Course, dural`. The edition shares the generic PK 10 bar specification. [Catalogue comparison](known-catalogs/peugeot.md#1979-pk-10-and-pkn-equipment-comparison--2026-12-05).
 
 - Proxima (c. 1994) handlebar 20244 prints the same Cinelli 1/E designation as stem 20245. Other period catalogues identify 1/E as a stem and list the bar separately. Leave the bar unlinked. [Proxima fitment review](known-catalogs/cinelli.md#proxima-component-link-proposal--2026-11-29).
 

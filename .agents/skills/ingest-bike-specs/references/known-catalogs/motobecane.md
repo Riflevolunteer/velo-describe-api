@@ -1842,6 +1842,14 @@ Live readback confirmed that **23025** still links to **4705** under the wording
   SunTour V-GT Luxe bikes (Tandem, Mirage, Grand Touring) — see 1974 note.
   208 -> 205 specs.
 
+### 1975 Grand Record Atom freewheel finish — 2026-12-05
+
+The Grand Record specification table prints `ATOM 14-26`. On printed p. 9, the full-bike photograph and the inset both show dark sprockets next to a bright Nuovo Record derailleur. The inset gives a clear finish comparison. The freewheel face is partly hidden by the dropout and chainstay. Raleigh's 1973 US parts list, H-18, gives a period Atom five-speed with these endpoints, 14/16/19/22/26T under stock 134692 and part reference `532/926`. The Raleigh listing identifies a retail combination. Motobécane gives only the endpoints in its table. [Grand Record photo, PDF p. 11](https://velobase.com/CatalogScans/Motobecane/1975_Motobecane_catalog.pdf#page=11) · [Motobécane specification table, PDF p. 15](https://velobase.com/CatalogScans/Motobecane/1975_Motobecane_catalog.pdf#page=15) · [Raleigh H-18](https://threespeedhub.com/wp-content/uploads/2013/06/Raleigh-Parts-and-Accessories-1973-US.pdf#page=111).
+
+The dark cogs make the existing silver-cog assignment **3935 → 2044** unsupported. The black-cog specimen for **2043** shows a script Atom mark and splined remover fitting. The **2049** specimen has dark cogs too and carries an `ATOM 66` stamp. The 1975 image leaves the face and extraction fitting unresolved, so it cannot choose between those records. The later **8127** Atom 77 five-speed listing gives a 24T maximum. [Black Atom reference](https://www.velobase.com/CompImages/Freewheels/32105C4B-5660-4AD2-9279-1D1358EAFA14.jpeg) · [Marked Atom 66 reference](https://www.velobase.com/CompImages/Freewheels/E466D643-A777-493D-8C79-2A5F3080E862.jpeg).
+
+**Applied and validated, 2026-12-05.** Spec **3935** (bike 52, source 39) changed from **2044** to NULL. Readback confirmed `ATOM 14-26`, raw label `Gear Cluster` and one freewheel spec on the bike. The same catalogue's Le Champion spec **3954** still links to **2044**. To reverse, guard on the same row, source, value and current NULL before restoring **2044**, and remove the 1975 Grand Record override. [Batch validation](cross-catalog-notes.md#links-flagged-for-review--2026-12-03).
+
 ### 1975 Grand Record Brooks Professional rivets
 
 The US catalogue attributed to 1975 lists a Brooks Professional saddle and an alloy seatpost. In the Grand Record portrait on printed p. 9 the rider’s gloved hand covers much of the saddle top. The side view shows bright fasteners at the nose and rear, but their head diameter and the nose-plate finish cannot be read reliably, even in an enlarged crop. The inset shows the drivetrain. [Grand Record portrait, PDF p. 11](https://velobase.com/CatalogScans/Motobecane/1975_Motobecane_catalog.pdf#page=11) · [Specification table, PDF p. 15](https://velobase.com/CatalogScans/Motobecane/1975_Motobecane_catalog.pdf#page=15)

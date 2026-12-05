@@ -95,7 +95,7 @@ This was a read-only draw from live bikes with at least one non-NULL `bike_spec.
 | Mirage 1978 **23025→4705** rear | The page prints `VGT`. The target claims RD-1500, version 2. The [Mirage cage comparison](motobecane.md#1978-mirage-vgt-pulley-cage-comparison--2026-12-04) documents the 4902’s triangular opening and the RD-1500’s solid rib. The catalogue photograph resolves only the lower guard shared by both. The reported VC stamp on a flat-cage specimen also weakens the original year-based assignment. **Unlinked 2026-12-04** with the other four 1978 VGT rears (no maker-dated V-GT row for 1978). |
 | Mirage 1978 **23026 → 7796** shifters | Corrected from 6263 to the 1978 LD-1300 record. The Mirage photograph shows the black-capped PUB-10, and SunTour’s catalogue supplies the model-year order number. [Mirage lever comparison](motobecane.md#1978-mirage-pub-10-stem-shifters--2026-12-04) |
 
-No database, CSV or generator changes were made in this round.
+**December 5 follow-up applied on approval.** Cleared the links for the 1975 Grand Record freewheel, the three 1979 Peugeot PK/PKN hub specs and the PKN 10 handlebar. Restored `Course, dural` on the handlebar. The guarded update affected five rows and zero on replay. Live readback verified all five values, links and sources, with one spec per affected label on each bike. The generator comparison across 118 catalogues and 24,870 specs reproduced the 15 baseline differences. The integrity report found zero errors and all 14 test suites passed. [Grand Record evidence and restoration](motobecane.md#1975-grand-record-atom-freewheel-finish--2026-12-05) · [Peugeot evidence and restoration](peugeot.md#1979-pk-10-and-pkn-equipment-comparison--2026-12-05).
 
 ## Random bike-spec link audit — 2026-12-02
 

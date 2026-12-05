@@ -2111,7 +2111,10 @@ const COMPONENT_OVERRIDES = {
     // 1979 Peugeot (French catalogue).
     'spidel 700 small flange quick release': 3591, // Spidel/Maillard 700
     'normandy quick release': 3389, // Normandy Luxe Competition (red label, low flange) 1970-80
-    'normandy dural small flange quick release': 3389, // Normandy Luxe Competition low flange
+    'normandy dural small flange quick release': [
+      ...['PK 10 Competition', 'PKN 10', 'PKN 13'].map(bike => ({ bike, from: 1979, to: 1979, id: null })),
+      { id: 3389 },
+    ], // 1979 Peugeot, p. 6: small-flange Q/R covers standard and De-Luxe hubs.
     'normandy dural quick release': 3389, // Normandy Luxe Competition low flange
     'maillard dural large flange quick release': null, // 3391 / 8138 / 3393 all fit (2026-11-30)
     'maillard large flange quick release': null,
@@ -5818,8 +5821,11 @@ const COMPONENT_OVERRIDES = {
     'maillard 700 13 14 15 16 17 18 19': [{ from: 1980, to: 1984, id: 2124 }], // Maillard 700 Compact Super (7 speed), row 1980-82
     'normandy 14 17 20 24 28': [{ from: 1979, to: 1983, id: 8125 }], // 1983 Peugeot UO 9: Normandy (5-speed), row 1979-82, a year early
     'atom 14 24': [{ from: 1978, to: 1982, id: 7239 }], // 1982 Peugeot PH 10 S: Maillard Atom (5-speed); the 1982 catalogue lists 13-24T
-    // 1974-75 Motobecane: Atom (5 speed, silver cogs), 1960-80. The Maillard-brand 7239 starts in 1978.
-    'atom 14 26': [{ from: 1960, to: 1977, id: 2044 }],
+    // The Maillard-brand 7239 starts in 1978. Preserve the earlier silver-cog mapping outside the reviewed Grand Record.
+    'atom 14 26': [
+      { bike: 'Grand Record', from: 1975, to: 1975, id: null },
+      { from: 1960, to: 1977, id: 2044 },
+    ], // 1975 Grand Record: dark cogs in p. 9 portrait, variant unresolved.
     'atom 14 28 with huret spoke protector': [{ from: 1960, to: 1977, id: 2044 }], // Grand Jubile
     'atom 14 32 with huret spoke protector': [{ from: 1960, to: 1977, id: 2044 }], // Tandem
     // 1981-82 Peugeot: Normandy Sport, the only 6-speed Normandy in the 1982 catalogue (row 1982). The 1980
@@ -6539,8 +6545,8 @@ const PEUGEOT_NAMED_FITMENTS = [
   ['1979 Peugeot catalogue', 'Handlebars', 'Course', 'Course', null, ['PBN 10 Course']],
   ['1979 Peugeot catalogue', 'Handlebars', 'Course type', 'Course type', null, ['P 60 M', 'PX 8 M Sport Hommes', 'PL 8 M 5 V', 'PL 8 M 10 V', 'PH 8 M 5 V', 'PH 8 M 10 V']],
   ['1979 Peugeot catalogue', 'Handlebars', 'Course type, dural', 'Course type, dural', null, ['PK 60 Gentlemen']],
-  ['1979 Peugeot catalogue', 'Handlebars', 'Course, dural', 'Course, dural', null, ['PK 10 Competition', 'PKN 13', 'PF 10 Competition']],
-  ['1979 Peugeot catalogue', 'Handlebars', 'Course, dural', 'Atax Franco Italia 352 course, dural', 2897, ['PKN 10', 'PFN 10']],
+  ['1979 Peugeot catalogue', 'Handlebars', 'Course, dural', 'Course, dural', null, ['PK 10 Competition', 'PKN 10', 'PKN 13', 'PF 10 Competition']],
+  ['1979 Peugeot catalogue', 'Handlebars', 'Course, dural', 'Atax Franco Italia 352 course, dural', 2897, ['PFN 10']],
   ['1979 Peugeot catalogue', 'Handlebars', 'Dural course', 'Dural course', null, ['PY 10 CP Prestige Peugeot', 'PY 10 LC Super Competition', 'PV 10 Super Competition', 'PS 10 L Competition']],
   ['1979 Peugeot catalogue', 'Handlebars', 'Dural course', 'Atax Franco Italia 352 dural course', 2897, ['PSN 10']],
   ['1979 Peugeot catalogue', 'Handlebars', 'Steel course', 'Steel course', null, ['H 10']],

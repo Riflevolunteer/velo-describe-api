@@ -1033,6 +1033,14 @@ or spares source for the later 600 SH variants.
 - 1982 (NL) "Sedisport, 114 links, Delta treated" (5) -> 1402 Sedis Sedisport Delta, as the 1980 108-link value. 1984 (FR 3, GB 2) bare "Turbo" saddle -> 5508 Selle Italia Turbo (ranged 1980-90). +10 links; no other catalogue changed.
 - 1984 PCA 10: Front Derailleur "Huret Duopar" deleted (Duopar is a rear mech; the cell repeated the rear). CSV cell blanked (untracked).
 
+## 1979 PK 10 and PKN equipment comparison — 2026-12-05
+
+French p. 6 says the PKN 10 is the same model as the PK 10 with Michelin Elan tyres, and the PKN 13 is the PKN 10 with a Stronglight 49 D triple. The hub and handlebar wording comes from the shared PK 10 specification. The photo captioned PKN 10 shows small flanges, while the hub labels and bar markings are unreadable. The PK 10 text specifies a dural racing bar and gives neither maker nor code. Same-year PK 10 and PKN 13 already carry that generic bar wording. The sister-edition identification in the November 30 notes below was provisional for this French PKN 10. [French catalogue, printed p. 6](https://www.bikeboompeugeot.com/Brochures%20France/Peugeot%201979%20France%20Brochures/Peugeot_1979_French_Full_Brochure_Page6_BikeBoomPeugeot.JPG).
+
+The shared hub text specifies small-flange quick-release Normandy in dural. The dated R. J. Chicken distributor page separately offers standard **8137** and De-Luxe Competition **8136** in this construction. The latter has a stated 510 g weight for the pair. The French page gives neither grade, weight nor a readable label. The existing target **3389** represents a red-label low-flange front specimen. [R. J. Chicken parts catalogue, p. 3](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf#page=3) · [Red-label Normandy record](https://velobase.com/Pages/ViewComponent.aspx?id=76c3b1f9-f5b4-4862-8406-618ca5cb7f4f).
+
+**Applied and validated, 2026-12-05.** Cleared hub links **2657/2673/2691 → 3389** with the original wording retained. Changed handlebar **2681** from `Atax Franco Italia 352 course, dural` → **2897** to `Course, dural` with a NULL link. Readback verified source **40** and one spec per affected label. The PFN 10 handlebar **2734 → 2897** and PSVN 10 hub **11817 → 3389** retained their links. To reverse, match the same row identities, applied values and NULL links before restoring **3389** on the three hubs and the previous text and **2897** on the PKN 10 handlebar. Revert the scoped generator entries together. [Batch validation](cross-catalog-notes.md#links-flagged-for-review--2026-12-03).
+
 ## Generic linked wording — named or unlinked, applied 2026-11-30
 
 Rule: a linked spec must name its part. Where recorded evidence identifies the
