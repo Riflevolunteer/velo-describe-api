@@ -5736,7 +5736,7 @@ const COMPONENT_OVERRIDES = {
     'maillard normandy 14 16 18 20 23t': [{ from: 1977, to: 1978, id: 7240 }],
     'maillard normandy 14 17 20 24 28t': [{ from: 1977, to: 1978, id: 7240 }],
     // 1987 Raleigh (UK Lightweights catalogue): period rows for the 1987 range (105 = the 1987 "105" 1050 series, 600EX = the 1986-87 6208 SIS series).
-    'shimano 600ex cassette 13 14 15 17 19 21t silver': [{ from: 1987, to: 1987, id: 7563 }], // Road Ace: CS-6208-6 600EX cassette for FH-6208 (row dated 1988); printed as a cassette, so not the threaded MF-6208-6 2218
+    'shimano 600ex cassette 13 14 15 17 19 21t silver': [{ from: 1987, to: 1987, id: 7563 }], // Road Ace: CS-6208-6 600EX cassette for FH-6208 (the Aug 1986 FH-6208-R entry lists this set); printed as a cassette, so not the threaded MF-6208-6 2218
     'sun tour ultra 6 13 24t': [{ from: 1979, to: 1985, id: 2240 }], // 1979 Raleigh Super Course: NW-6500 (13T top sprocket rules out US-6500), as the 1983 Clubman
     'sun tour ultra 6 14 28t': [{ bike: 'Super Course', from: 1980, to: 1980, id: null }], // Both US-6500 and NW-6500 allow these endpoints.
     'sun tour ultra 6': [{ from: 1979, to: 1985, id: 2240 }], // 1982 Raleigh's prose is resolved by the technical table in RALEIGH_NAMED_FITMENTS.
