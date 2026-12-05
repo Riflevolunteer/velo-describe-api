@@ -8,6 +8,8 @@ The box end in the RT-E II listing visibly reads **KKT RT-E II** and **9/16–20
 
 ## RT-E1 source follow-up — 2026-11-25 (read-only)
 
+**Specimen lead, 2026-12-05:** An owner-described [1981 Miyata 110](https://www.pedalroom.com/bike/1981-miyata-110-48248) lists KKT RT-E 1 pedals and describes a long-stored bicycle. The page does not establish that the pedals are original or show a verified model marking; the owner reports no longer having the bike. It is a possible comparison lead, not a maker crosswalk or evidence for linking 3773. No database changes.
+
 Visually inspected page 9 of the [original 1979 Miyata catalogue scan](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1979%20MIyata%20Catalogue.pdf): the table headed `'79 Model Specification` prints **KKT RT-E1** for both Model 310 and Model 200. This confirms the printed fitment spelling in that edition, not the separate 1980 OCR-normalized values, nor a crosswalk to 1974 RT-E 3773 or the later RT-E II. No construction or maker-code legend accompanies the cells. See the [later boxed RT-E II comparison](#rt-e-and-rt-e-ii-specimen-comparison--2026-12-02) for the original packaging and its identification limits. Searches for KKT/ Kyokuto code variants and maker material did not recover a qualifying crosswalk. Keep the existing hold and seek a maker key or coded comparative originals. No database or link changes.
 
 
