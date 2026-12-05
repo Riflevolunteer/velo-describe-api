@@ -564,6 +564,12 @@ const SHARED_LABEL_POSITIONS = new Map([
   ['Rear Hub', 'Hubs'],
 ]);
 const MOTOBECANE_COURSE_TRAINING_HUB_SPLIT = new Set(['D21', 'DM21', 'CT2', 'CTM2']);
+const BIANCHI_1993_TYRE_PAIRS = new Map([
+  ['Super Grizzly', '26×2.1 in, Kevlar bead'],
+  ['Denali', '26×2.1 in'],
+  ['Grizzly', '26×2.1 in, Kevlar bead'],
+  ['Peregrine', '26×2.1 in'],
+]);
 const C35_COLLECTION_GOLD = 'C35 Collection C-Record Gold';
 const C35_COLLECTION_DURA_ACE = 'C35 Collection Dura-Ace 8V';
 const C35_COMPETITION_GOLD = 'C35 Competition C-Record Gold';
@@ -6924,6 +6930,9 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
         nonRoadSkipped.push(`${year} ${brand} ${title}`);
         continue;
       }
+      const bianchiTyreDetails = filename === '1993_bianchi_spec.csv'
+        ? BIANCHI_1993_TYRE_PAIRS.get(title)
+        : undefined;
       const bikeFields = { category: null, sizes: null, colors: null, weight: null };
       const rowSpecs = [];
 
@@ -6956,6 +6965,16 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
               rowSpecs.push(
                 { label: 'Front Hub', rawLabel: labels[i], valueText: front, matched: null },
                 { label: 'Rear Hub', rawLabel: labels[i], valueText: rear, matched: { component_id: 3387 } }
+              );
+              continue;
+            }
+            if (label === 'Tyres' && bianchiTyreDetails &&
+              part.valueText === `Panaracer Smoke/Dart Comp ${bianchiTyreDetails}`) {
+              // Bianchi lists both tyre models together, with the size and any bead qualifier shared.
+              const printed = { label, rawLabel: labels[i], printedValueText: part.valueText };
+              rowSpecs.push(
+                { ...printed, valueText: `Panaracer Smoke Comp ${bianchiTyreDetails}`, matched: { component_id: 11368 } },
+                { ...printed, valueText: `Panaracer Dart Comp ${bianchiTyreDetails}`, matched: { component_id: 11369 } }
               );
               continue;
             }
