@@ -70,6 +70,8 @@ To restore, verify the applied fields before reinstating 1987–1987 and source 
 
 Targeted English and Japanese searches for Sansin ET-Q / ET-QS, Raleigh OEM hubs and period maker material did not recover a 1984–85 maker key, coded specimen or suffix crosswalk. A [Panasonic DX-3000 forum listing](https://www.bikeforums.net/classic-vintage/561211-ebay-craigslist-finds-you-looking-one-these-part-ii-1152.html) repeats ET-Q with the sealed, alloy small-flange and quick-release wording already known from the 1986 Panasonic specification; it is not independent maker evidence of ET-QS equivalence. The 1985 Raleigh ET-QS specs 3448/3468/3488 remain unlinked. Revisit with a coded OEM key, marked comparative specimens or an independently documented suffix crosswalk. No database or link changes.
 
+**Follow-up, 2026-12-05:** Ebykr's full-text search returned no document for `ET-Q` or `ET-QS`. Its transcriptions of the Bridgestone 1985 and 1986, Fuji 1985 and 1986, Cannondale 1986, Falcon c. 1986, Panasonic 1988 and Miyata 1986 catalogues name Sansin or Sunshine hubs without either code. The recovered [1984 and 1990 Brügelmann text](../source-hunts.md#brügelmann-missing-editions--2026-11-19-source-hunt) has no ET-Q entry. English and Japanese web searches returned nothing relevant. No database changes.
+
 ## SunShine Hubs for Bicycles, Catalog-3 (Jan 1981) (Reminiscence Part 89, 8 pages)
 
 - `data_source` 233, label "SunShine Hubs for Bicycles Catalog-3 (Jan 1981)". Source:

@@ -621,3 +621,23 @@ A Delpher newspaper search (KB SRU, `DDD_artikel`) for `helicomatic` found eight
 | 5 Jul 1990 | [*Het Vrije Volk*](http://resolver.kb.nl/resolve?urn=ddd:010948891:mpeg21:a0144:ocr) | Lugless racer with a `6-voudige Helicomatic freewheel` and Huret Eco |
 
 The 1988 and 1989 Peugeot catalogues likewise print only `6-speed, Helicomatic` with sprocket ranges. Live readback shows those specs linked to **8131** by the reviewed generator overrides, and the 1988 MBK catalogue names `Maillard 700 SH, 7 speeds` only on the C658 Pro Racer. These sources show six-speed Helicomatic fitment on new Peugeot bicycles sold into 1990. They do not name 600 SH or 700 SH, so 8131's 1987 end date stays. No database changes.
+
+### 1990 Brügelmann Helicomatic cluster listing — 2026-12-05
+
+The recovered text of the 1990 Brügelmann catalogue has a retail listing of complete Helicomatic clusters. This is machine-recognised text from an archived Velopedia page. The page scan has not been seen, so every value below needs visual confirmation. [Recovery and text source](../source-hunts.md#brügelmann-missing-editions--2026-11-19-source-hunt).
+
+Printed p. 307 (PDF p. 306), under a Sachs Maillard mark, is headed `Original 6fach-Zahnkranz für die Helicomatic-Naben` and `Compact-Ausführung, nur mit einer S-Kette zu fahren`. It lists seven six-speed clusters at 48,70 DM each:
+
+| Sprockets as recognised | Order code |
+|---|---|
+| 13-15-17-19-21-23 | 03172-07HEI7 |
+| 13-15-17-20-13-26 (the fifth figure is presumably 23) | 03182-07HEI8 |
+| 13-15-18-21-24-28 | 03192-07HE99 |
+| 13-16-19-22-26-30 | 03202-07HE98 |
+| 13-16-20-24-28-32 | 03212-07HE97 |
+| 14-16-18-20-22-24 | 03222-07HE96 |
+| 14-16-18-20-23-26 | 03232-07HE22 |
+
+The same block lists the threaded lockring `00462-66HESI`, its key `00461-66HESC` and a `Spezial MTB-Kranz mit Speichenschutz`, 14-17-21-26-32, `03242-07HEMI`, also 48,70 DM. Printed p. 197 (PDF p. 196) offers the Helicomatic rear hub with quick release, `08427-97HEHI`, and a matching front hub, `08426-97HEVO`, and says the system is original equipment for several bicycle makers. The catalogue guarantees its prices until March 1991.
+
+The listing describes compact six-speed clusters for narrow chain, which is the configuration of **8131**, and 14-16-18-20-22-24 is the first ratio in 8131's maker description. The text does not print 600 SH or 700 SH, the same limit as the [1988 Brügelmann listing](cross-catalog-notes.md#brügelmann-radsport-shop-catalogue--1988-dropbox-section-pdfs-data_source-391-2026-11-14). 8131's 1987 end date stays until the page is verified and the model question is decided. No database changes.
