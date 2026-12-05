@@ -1,5 +1,38 @@
 # Weinmann catalogs processed so far
 
+## Brand-level link demand and source search — 2026-12-05 (read-only)
+
+A read-only pass listed every unlinked bike spec naming Weinmann and classified it with the `/linkCoverage` classifier. Counts are live figures for this date and exclude the values already in the reviewed-unlinked registry.
+
+| Measure | Count |
+|---|---|
+| Weinmann component rows (brand 105) | 167: 79 brakes, 61 brake levers, 24 rims, 3 others |
+| Linked specs (rows used) | 341 (25) |
+| Unlinked specs, all | 218 |
+| Of those, maker and generic words only | 165 |
+| Already in the reviewed-unlinked registry | 19 |
+
+The unlinked specs come from Peugeot (70), Raleigh (67), Motobécane (60) and Falcon (14), mostly 1980–89. Three quarters are text such as `Weinmann side-pull`, `Weinmann extension levers` or `Weinmann alloy`, which names no model and stays unlinked whatever source is found. The classifier counts 50 as model-named, but many of those are descriptions too. The values that print a model are few:
+
+| Value as printed | Specs | Existing row | State |
+|---|---|---|---|
+| `Weinmann 501` side-pull, some with `recessed front nut` | 7, Motobécane 1980–85 (23858, 23963, 24423, 24760, 22708, 24947, 24965) | None; 500 is 8636 and 506 is 7764 | No maker source naming 501 is recorded in these notes |
+| `Weinmann S571` rim | 4, Motobécane 1980–85 (23888, 24096, 24432, 24954) | 7777 `571 S`, 1981–83, no links | The matcher misses the reversed code. Not reviewed as a link |
+| `Weinmann A256` rim | 3, Motobécane Super Mirage 1981–83 (24117, 24352, 24711) | 7928 `256 Alesa H.P.`, 1963–81 | The `A` prefix is not printed in any held Weinmann source |
+| `Weinmann 716E 700C alloy eyeletted` | 2, 1987 Raleigh (8748, 8771) | None | See Sutherland's below |
+| `Weinmann 425 X alloy, sealed` | 1, 1989 Peugeot Hudson (17404) | None | See Sutherland's below |
+| `Weinmann Aero Alloy`, `hollow section 700C eyeletted` | 11, 1987–88 Raleigh | None by that name; 8649 is a 1981 hollow tubular | No model number printed |
+| `Weinmann 431 26x1.75` | 1, 1984 Motobécane (23191) | 7780 `431 BMX`, 1983 | Held unlinked in [link decisions](../../../ingest-bike-specs/references/link-decisions.md) |
+| `A 129 700 C/concave` | 1, 1986 Motobécane (25338) | 5208, 1978–84 | Finish and version hold recorded in link decisions |
+
+Source search results:
+
+- **Sutherland's sixth edition, source 489.** The rim tables name Weinmann rims with their old reference numbers. PDF pp. 290, 303, 327 and 329 give `2115 (716, 416, 116)` as a 16 mm alloy rim in 630, 622, 597 and 590 sizes, plain, with dimples or with single eyelets. PDF p. 321 gives `2225 (425X)` and `2225-1 (525X)` as 25-559 rims with single eyelets, beside `(522 X)`, `217`, `BCX-1` to `BCX-3` and `(420)`. PDF p. 290 lists `(256)` as 17-630, and p. 308 lists tubular `904 Professional`, `906 Race` and `Carrera "AS"`. This is a text-layer reading and the pages were not checked visually. It identifies 716 and 425X as Weinmann rim references. It gives no dates and does not print the `E` suffix or the `A` prefix.
+- **Weinmann Europa sheets, Disraeli Gears, dated `1989?` there.** [Europa RSA/RSD](https://disraeligears.co.uk/site/weinmann_europa_rsarsd.html) scan 2 is a keyed drawing listing `Alpha LT or Delta II caliper brakes` and `aero levers No. 188-2`. [Europa MTB](https://disraeligears.co.uk/site/weinmann_europa_mtb.html) scan 2 lists `Brakes NCL 620` and `ATB levers No. 1372`. Both carry the Singen and Schaffhausen addresses and no printed date. They name no rims, and no unlinked spec names these parts. Scan 1 of each and the [EDCO Tech Line](https://disraeligears.co.uk/site/weinmann_edco_tech_line.html) sheet were not read.
+- **Web searches** for a 1984–89 Weinmann or Alesa rim catalogue, a Weinmann catalogue naming 501, and a listing of 716E returned retailer and forum pages only. Bikecatalogs.com has no Weinmann or Alesa page. The South Salem Cycleworks [rim page](https://sscycleworks.com/components/rims-Weinmann.html) has no period document. The velo-pages [rim histography, 1961–1986](https://www.velo-pages.com/main.php?g2_itemId=32690) returned HTTP 500 and was not read.
+
+The held maker sources stop at the May 1983 catalogue, the c. 1985 French advert and the c. 1987 US leaflets, none of which lists rims after 1983. No database changes.
+
 ## Carrera 400 / 600 reach-family review — 2026-11-27
 
 The [October 1981 Weinmann parts catalogue](https://labibleduvelocataloguesweinmann.blogspot.com/p/weinmann-1981.html), source 162, lists Carrera 400 and 600 together: 400 has 41–52.5 mm reach and cable-anchor quick release 1717; 600 has 46–60 mm reach and quick-release cable adjuster 1651. Both use lever 185, but the hardware differs; 600 also has an optional rear offset pivot. The 400's 1988 end comes from a Peugeot bike catalogue, source 319, and does not demonstrate that the 600 was sold until 1988. [1979 R. J. Chicken](https://www.icenicam.org.uk/library/Weinmann/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf) lists an earlier 46–60 mm Carrera with different levers; 1167/1169 remain separate, as the continuity with the numbered 600 is not established by the maker catalogue.
