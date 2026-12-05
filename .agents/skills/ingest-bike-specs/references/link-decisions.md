@@ -615,7 +615,8 @@ see the Raleigh catalogue notes for the decision and source.
 
 ## Chains
 
-- Leave 1987 Raleigh Road Ace 12 spec **8717** unlinked as `Shimano Uniglide Black/Silver`. CN-6208 7232 and CN-6120 7473 both have black and silver plates, and the table does not say narrow. CN-UG20 7450 has brown pin plates. [Evidence](known-catalogs/cross-catalog-notes.md#road-ace-and-signature-2-corrections--applied-2026-12-05).
+- Leave 1987 Raleigh Road Ace 12 spec **8717** unlinked as `Shimano Uniglide Black/Silver`. CN-6208 7232 and CN-6120 7473 both have black and silver plates, and the table does not say narrow. CN-UG20 7450 has brown pin plates. Shimano's August 1986 and January 1988 SIS charts recommend a Shimano UG chain for six-speed 600EX SIS without naming a model. Reopen only for a Raleigh parts list or other Raleigh source that prints the chain code or `narrow`. [Evidence](known-catalogs/cross-catalog-notes.md#road-ace-and-signature-2-corrections--applied-2026-12-05) · [SIS charts](known-catalogs/cross-catalog-notes.md#1983-and-1984-road-ace-chain-links-cleared--applied-2026-12-06).
+- Leave 1983 and 1984 Raleigh Road Ace 12 specs **4660** and **6085** unlinked as `Shimano Uniglide, Black/Silver` and `Shimano Uniglide, Silver/Black`. CN-6120 7473 and CN-6200 1407 both have black roller plates and satin nickel pin plates in Shimano's January 1982 catalogue, which assigns no chain to the 600 AX group. Reopen only for a Raleigh source that prints the chain code. [Evidence](known-catalogs/cross-catalog-notes.md#1983-and-1984-road-ace-chain-links-cleared--applied-2026-12-06).
 - Applied and validated2026-11-21: ordinary named Sedisport fitments use
   **8765**; duplicate1402 was merged into it. Delta is a shared pin treatment,
   not another model. Cleared1980 Peugeot NL specs **10547/13376/13396/13414**

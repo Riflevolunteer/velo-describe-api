@@ -5407,13 +5407,13 @@ const COMPONENT_OVERRIDES = {
     'suntour z gold': 7821,
     'sun tour z silver': 7821,
     'suntour ultra 6 narrow': 7820, // Record Ace: SunTour UC-6000, Ultra-6 chain
-    'shimano uniglide silver black': 7450, // Road Ace: Shimano QA-200 / CN-UG20, Uniglide-II
+    'shimano uniglide silver black': null, // 1984 Road Ace: silver/black fits CN-6120 7473 or CN-6200 1407, not the black/brown CN-UG20 7450
     // c. 1984 De Rosa (ebykr scan).
     'regina cx s': 1384, // Regina CX / CX-S (1980-90), as the 1986 Cinelli CXS
     // 1978 Raleigh (US, ebykr scan).
     // Extra 50 Oro (1970-80) for the 1978 Professional Mk V, as the 1973-75 Raleighs; the undated Oro BX from 1981 keeps the 1986 Cinelli pick.
     'regina oro': [{ bike: 'Catena Lusso', from: 1985, to: 1985, id: null }, { bike: 'Treviso Victory', from: 1985, to: 1985, id: null }, { bike: 'Triathalon Victory', from: 1985, to: 1985, id: null }, { to: 1984, id: 1382 }, { from: 1985, id: null }], // Regina Extra 50 Oro (1970-92) to 1984; from 1985 plain Oro could be the 50 Oro or the Oro BX 1380 (Pinarello / Cinelli 2026-11-30)
-    'shimano uniglide': 7450, // Record FFS/PPS: Shimano QA-200 / CN-UG20, Uniglide-II (1977-89), as the 1983 Road Ace
+    'shimano uniglide': 7450, // Record FFS/PPS: Shimano QA-200 / CN-UG20, Uniglide-II (1977-89)
     // 1979 Colnago.
     'regina extra record': 1381, // Regina Extra 50 Record (1970-80)
     // 1986 Colnago. Everest chains were made by Fossati & C., so the catalogue's "Fossati Racing Cromo" is the Everest Racing Cromo row.
@@ -5427,7 +5427,7 @@ const COMPONENT_OVERRIDES = {
     'sun tour z gold': 7821, // Rapide
     'shimano uniglide black silver': [
       { from: 1987, to: 1987, id: null }, // 1987 Road Ace: black/silver fits CN-6208 7232 or CN-6120 7473, not the black/brown CN-UG20 7450
-      { from: 1983, to: 1983, id: 7450 }, // 1983 Road Ace: existing CN-UG20 link kept pending the same colour review
+      { from: 1983, to: 1983, id: null }, // 1983 Road Ace: black/silver fits CN-6120 7473 or CN-6200 1407, not the black/brown CN-UG20 7450
     ],
     'uniglide 1 2" x 3 32"': 7450, // Silhouette
     // 1982 Raleigh (UK "Racing Formula" lightweights).
