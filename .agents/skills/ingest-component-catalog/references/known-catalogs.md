@@ -44,6 +44,7 @@ file(s) relevant to the catalog you're ingesting**, not all of them:
 - [known-catalogs/sugino.md](known-catalogs/sugino.md) — Sugino (2 entries)
 - [known-catalogs/gb.md](known-catalogs/gb.md) — GB / G.B. Cycle Components (4 entries)
 - [known-catalogs/atax.md](known-catalogs/atax.md) — ATAX / Guidons Philippe (1 entry)
+- [known-catalogs/avocet.md](known-catalogs/avocet.md) — Avocet (1 entry)
 - [known-catalogs/nitto.md](known-catalogs/nitto.md) — Nitto (3 entries)
 - [known-catalogs/mks.md](known-catalogs/mks.md) — MKS / Mikashima pedals (2 entries: c. 1985 edition, Panasonic 1985-86 PB-20)
 - [known-catalogs/kusuki.md](known-catalogs/kusuki.md) — Kusuki bars and stems (1 entry: Panasonic USA 1985-89 fitment, sources 417-421)
