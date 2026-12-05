@@ -6226,6 +6226,19 @@ were discarded after validation; provenance is retained above.
   Wolber Pro (vs 6923 Neo Pro, 1978); MAFAC Racer (velobase 1952-69 version); Sedis "Sedis /
   Peugeot" chain (vs 1398 Sedis Gold).
 
+## Bike Nashbar catalogue No. 27 — 1983 (archive.org) — transcribed 2026-12-05, not yet diffed
+
+- Source: [Internet Archive `bike-nashbar-27`](https://archive.org/details/bike-nashbar-27), mirrored as [bikecatalogs.com document 6124](https://www.bikecatalogs.com/document/6124). 43-page PDF with an unusable OCR layer, so it was read visually. PDF p. 2 prints `Copyright 1983 Bike/Sports Nashbar`, and p. 3 says catalogue 27 goes out of date with catalogue 28. The archive record dates it c. 1982. Printed page numbers match PDF pages 2–37; PDF p. 38 is unnumbered and pp. 39–43 are printed f2–f6. Same retailer as Bike Warehouse No. 12, 16 and 21 (sources 246, 360, 315). Not registered in `data_source` yet.
+- Method: each page was rendered at 230 dpi in four tiles and transcribed by subagents in four page batches. The 322 entries cover 277 distinct brand and stock-number pairs; 45 items are printed on two pages. Readings are 277 high, 43 medium and 2 low confidence. PDF p. 20 was compared with its page overview and p. 25 was read directly at 230 dpi.
+- Components: PDF pp. 10 (headsets), 14 (Avocet, Modolo), 15 (brakes), 16–17 (Shimano 600 EX, Dura-Ace EX, Dura-Ace AX, 600 AX), 18–19 (SunTour, Pro Compe, Regina, Sedis), 20 (Campagnolo), 21 (Zeus), 22 (OMAS and the SR Super Apex block), 23 (Sugino, TA), 24 (pedals), 25 (Cinelli, SR, Campagnolo seatposts), 26 (saddles), 28 (rims, tubulars), 29 (clinchers), 30 (built wheels), 31 (hubs), 41 (five Colnago-branded parts).
+- Out of scope: pp. 1–4 cover and ordering, 5–9 rollers and clothing, 11–13 bags and racks, 27 car racks, 32–33 tools and accessories, 34–37 camping and books, 38–40 and 42–43 complete bicycles and framesets. The bicycle pages name fitted parts in their specifications and were read from overviews only.
+- Stock numbers are retailer codes. The Campagnolo and Zeus numbers carry the makers' part numbers (CA-1020/A, ZU-27000). SR-, SH-, ST- and SU- codes are Nashbar's own.
+- Marked NEW on the page: Campagnolo touring rear derailleur CA-3550 and alloy-cog freewheel; SunTour AG front and rear, Superbe Tech, Winner five-speed, UltraLite six-speed and sealed small-flange hubs; Regina CX freewheel and chain; Sugino GT, GS, Aero Maxy FE and Aero Tour; KKT Pro Vic II; Specialized Tri-Cross tyre and steel headset; Wolber Record 18 tubulars; Araya aerodynamic tubular rim; Ambrosio clincher rim; Super Champion Gentlemen clincher rim; Cyclepro small-flange hubs and touring saddle; Cinelli buffalo-hide saddle. An Avocet notice on pp. 10 and 14 reads `NEW SEALED HEADSET DUE OUT SPRING '83`, with no stock number or price.
+- Statements in the catalogue: the Sugino Aero Mighty `Replaces the Mity Compe & Custom` (p. 23); Super Champion rims are headed `NOW MADE BY WOLBER` (p. 28); Zeus parts are special order (p. 21).
+- Readings to confirm before use: the Super Record crankset stock number on p. 20 (CA-K-1048/A-X or 1049/A-X); Zeus braze-on levers ZU-20900 or 20800 on p. 21; Campagnolo track hub CA-1036/2-X on pp. 20 and 31; Dia-Compe DC-730G on p. 15; the Avocet prices on p. 14. The catalogue prints two prices for Zeus ZU-27000-X (pp. 15 and 21) and for the Super Record brakesets (pp. 15 and 20).
+- The SR block is recorded in the [SR notes](sakae-ringyo.md#brand-level-link-demand-and-source-search--2026-12-05-read-only). The Super Apex cranks, chainrings and bottom brackets appear on both pp. 22 and 25.
+- Status: listing only. No comparison with `component_detail`, no SQL and no database changes.
+
 ## Bike Nashbar catalogue — Spring 1988 (Google Drive scan, data_source 422), 2026-11-16
 
 - `data_source` label "Bike Nashbar catalogue (Spring 1988)", country US. Source: Google Drive
