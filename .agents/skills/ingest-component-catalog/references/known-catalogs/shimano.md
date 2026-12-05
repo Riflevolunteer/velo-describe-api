@@ -2545,6 +2545,8 @@ The sheets agree on the 1.5 mm washer `301 0700`, M9 × 10.5 mm cone with seal r
 
 This establishes a documented axle assembly revision within HB-6400-F. The factory cutover and Brügelmann `80427-31DSV` cross-reference remain unverified. Read-only database verification confirmed that front-only **9712** describes the January 1988 parts and has zero bike-spec links. The combined set **3534** has seven. Keep the model coverage and the set links as recorded. No database or generator edits were made.
 
+**Parts follow-up, 2026-12-05.** A [cycle-parts retailer](https://cyclebasket.com/m9b0s418p2632/Shimano_214_0600_HB-6400_Seal_Ring) independently describes `214 0600` as the HB-6400 front cone seal, consistent with Shimano's drawing. It does not identify Brügelmann `80427-31DSV`; the retailer's description cannot establish which of the two Shimano parts that dealer supplied. A keyed dealer illustration or labelled packet remains necessary.
+
 **Applied and validated 2026-12-04.** The 126 mm FH-6400-6/7 rear is now component **12931** in group **45**, alongside front 9712, seven-speed Hyperglide rear 7565 and eight-speed Hyperglide rear 3535. All seven generic hubset links read back on 3534. [Maker evidence and applied batch](cross-catalog-notes.md#shimano-600-ultegra-fh-6400-67).
 
 ## Shimano 1988 Bicycle System Components Dealer Catalog — January 1988 (Downloads/Shimano 88.pdf, 146 pages, scan, no text layer)
