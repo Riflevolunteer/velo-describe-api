@@ -25,7 +25,7 @@ Many 1977–82 values already carry a recorded hold in [link decisions](../../..
 Source search results:
 
 - **Bikecatalogs.com SR page.** Its P-5, P-7, No. 17, No. 18 and Light Alloy Pedals files are the held editions. [Document 5904, `SR Undated Brochure`](https://www.bikecatalogs.com/document/5904) is two pages numbered 16–17 from a distributor catalogue showing the Litage ATB frame set with a sterling price. It has no component content. Do not re-check. The SR Suntour page adds only 1997, 1999 and 2000 editions, later than any open spec.
-- **Bike Nashbar catalogue No. 27, 1983** ([Internet Archive `bike-nashbar-27`](https://archive.org/details/bike-nashbar-27), mirrored as [document 6124](https://www.bikecatalogs.com/document/6124); 43 pages; PDF p. 2 prints `Copyright 1983 Bike/Sports Nashbar`; the archive record says c. 1982). Not ingested. Printed p. 25, read visually at 230 dpi, has an SR Sakae block:
+- **Bike Nashbar catalogue No. 27, 1983** ([Internet Archive `bike-nashbar-27`](https://archive.org/details/bike-nashbar-27), mirrored as [document 6124](https://www.bikecatalogs.com/document/6124); 43 pages; PDF p. 2 prints `Copyright 1983 Bike/Sports Nashbar`; the archive record says c. 1982). Registered as source 619 on 2026-12-05. Printed p. 25, read visually at 230 dpi, has an SR Sakae block:
 
   | Stock number | Entry |
   |---|---|
@@ -40,12 +40,12 @@ Source search results:
   | SR-100AL-X, SR-100BL, SR-200BL | Silstar 100AL quill pedal, black version and black track version |
   | SR-A5-X, SR-A5T-X | Super Apex-5 Touring crankset and triple, with chainrings, arms and Super Apex bottom bracket sets listed below |
 
-  Every entry corresponds to a model that already has a row. The page gives a dated 1983 retail attestation, which is later than the 1982 end date on rows such as Custom-P5A 5859, ASP 7908, Apex stem 7901, the Swan stems and SP-200 3929. It names none of the 1983–89 codes above. The [full catalogue transcription](cross-catalog-notes.md#bike-nashbar-catalogue-no-27--1983-archiveorg) covers the other makers.
+  Every entry corresponds to a model that already has a row. The page gives a dated 1983 retail attestation. On that basis the end dates of Custom-P5A 5859, ASP 7908, Apex stem 7901, World Randonneur 2913, SP-200 3929 and the Super Apex bottom bracket 7882 were extended from 1982 to 1983. The Swan stem and All-Rounder bar entries fit several rows and were left. It names none of the 1983–89 codes above. The [full catalogue transcription](cross-catalog-notes.md#bike-nashbar-catalogue-no-27--1983-archiveorg-data_source-619) covers the other makers.
 - **Internet Archive.** Title and subject searches found no other Nashbar edition, no Sakae or SR catalogue and no 1983–89 mail-order parts catalogue beyond the held Bike Warehouse 16 and 21.
 - **Web searches.** English and Japanese searches for 1985–87 SR catalogues by code, a 1990–92 SR catalogue naming Low Fat, Tall Cool One or X-Cross, and a 1977–79 catalogue naming the SI and SAX codes returned seller listings and VeloBase pages only. [BMX Museum reference 6559](https://bmxmuseum.com/reference/6559), titled 1986–1987 SR, is an owner's question with pedal photographs. The [Room36 Sakae post](http://mtb36.blogspot.com/2015/08/sakae.html) shows specimens of MTP-100, SP-475 and SP-473 without catalogue pages. Do not re-check either.
 - **Sutherland's sixth edition, source 489.** The crank and bottom-bracket tables name SR series only (`RG series`, `5LA series`, `Custom 3`, `Apex`), with none of the 1983–89 codes.
 
-This agrees with the [mid-1980s review](#mid-1980s-source-gap-review--2026-11-15-read-only). No database changes.
+This agrees with the [mid-1980s review](#mid-1980s-source-gap-review--2026-11-15-read-only). The search itself made no database changes; the Nashbar date extensions were applied afterwards.
 
 ## 1994 cranks, chainrings and bottom brackets — catalogue reconciliation, 2026-11-28
 

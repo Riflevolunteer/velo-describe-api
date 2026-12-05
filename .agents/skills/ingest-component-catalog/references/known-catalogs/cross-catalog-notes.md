@@ -6226,9 +6226,9 @@ were discarded after validation; provenance is retained above.
   Wolber Pro (vs 6923 Neo Pro, 1978); MAFAC Racer (velobase 1952-69 version); Sedis "Sedis /
   Peugeot" chain (vs 1398 Sedis Gold).
 
-## Bike Nashbar catalogue No. 27 — 1983 (archive.org)
+## Bike Nashbar catalogue No. 27 — 1983 (archive.org, data_source 619)
 
-- Source: [Internet Archive `bike-nashbar-27`](https://archive.org/details/bike-nashbar-27), mirrored as [bikecatalogs.com document 6124](https://www.bikecatalogs.com/document/6124). 43-page PDF with an unusable OCR layer, so it was read visually. PDF p. 2 prints `Copyright 1983 Bike/Sports Nashbar`, and p. 3 says catalogue 27 goes out of date with catalogue 28. The archive record dates it c. 1982. Printed page numbers match PDF pages 2–37; PDF p. 38 is unnumbered and pp. 39–43 are printed f2–f6. Same retailer as Bike Warehouse No. 12, 16 and 21 (sources 246, 360, 315). Not registered in `data_source` yet.
+- Source: [Internet Archive `bike-nashbar-27`](https://archive.org/details/bike-nashbar-27), mirrored as [bikecatalogs.com document 6124](https://www.bikecatalogs.com/document/6124). 43-page PDF with an unusable OCR layer, so it was read visually. PDF p. 2 prints `Copyright 1983 Bike/Sports Nashbar`, and p. 3 says catalogue 27 goes out of date with catalogue 28. The archive record dates it c. 1982. Printed page numbers match PDF pages 2–37; PDF p. 38 is unnumbered and pp. 39–43 are printed f2–f6. Same retailer as Bike Warehouse No. 12, 16 and 21 (sources 246, 360, 315). Registered as `data_source` 619, `Bike Nashbar catalogue No. 27 (1983)`, country US.
 - Method: each page was rendered at 230 dpi in four tiles and transcribed by subagents in four page batches. The 322 entries cover 277 distinct brand and stock-number pairs; 45 items are printed on two pages. Readings are 277 high, 43 medium and 2 low confidence. PDF p. 20 was compared with its page overview and p. 25 was read directly at 230 dpi.
 - Components: PDF pp. 10 (headsets), 14 (Avocet, Modolo), 15 (brakes), 16–17 (Shimano 600 EX, Dura-Ace EX, Dura-Ace AX, 600 AX), 18–19 (SunTour, Pro Compe, Regina, Sedis), 20 (Campagnolo), 21 (Zeus), 22 (OMAS and the SR Super Apex block), 23 (Sugino, TA), 24 (pedals), 25 (Cinelli, SR, Campagnolo seatposts), 26 (saddles), 28 (rims, tubulars), 29 (clinchers), 30 (built wheels), 31 (hubs), 41 (five Colnago-branded parts).
 - Out of scope: pp. 1–4 cover and ordering, 5–9 rollers and clothing, 11–13 bags and racks, 27 car racks, 32–33 tools and accessories, 34–37 camping and books, 38–40 and 42–43 complete bicycles and framesets. The bicycle pages name fitted parts in their specifications and were read from overviews only.
@@ -6239,11 +6239,11 @@ were discarded after validation; provenance is retained above.
 - The SR block is recorded in the [SR notes](sakae-ringyo.md#brand-level-link-demand-and-source-search--2026-12-05-read-only). The Super Apex cranks, chainrings and bottom brackets appear on both pp. 22 and 25.
 - Transcribed 2026-12-05. Printed p. 28 spells the Wolber tubular `Touresta Renforce`; pp. 19, 24 and 28 were re-read at 150 dpi and agree with the transcription.
 
-### Comparison with `component_detail` — 2026-12-05, proposal prepared, not applied
+### Comparison with `component_detail` — 2026-12-05, applied and validated
 
 Compared 288 distinct items (the three groupset entries were left out) by maker and model: a script proposed candidate rows and each exception was then checked by hand against row titles, dates and descriptions. Most items already have a row whose dates include 1983, largely from the makers' own catalogues: every Shimano 600 EX, Dura-Ace EX, Dura-Ace AX and 600 AX part, the Campagnolo range apart from the two rows below, and SunTour apart from Superbe Tech S.
 
-Proposed changes, 26 rows, all with `source_ref` to a new `data_source` row `Bike Nashbar catalogue No. 27 (1983)`:
+Changes, 26 rows, all with `source_ref` set to 619. The previous `source_ref` values are listed under validation below:
 
 | Change | Rows (current end year) |
 |---|---|
@@ -6261,9 +6261,34 @@ Left unchanged, with reasons:
 - Regina 2168 `CX (6 speed)`, undated with four links, sits beside 2169 `CX/CX-S (6 speed)`, 1980–88. The catalogue marks the CX freewheel and chain NEW in 1983. This is a duplicate and start-date question for a Regina review.
 - The SunTour UltraLite and Campagnolo alloy freewheels are both transcribed at 161 g. Confirm the UltraLite figure on the scan before using it.
 
-Possible additions, each identified by this listing and with no existing row: Specialized Stumpjumper mountain tyre (p. 29), Specialized Channel-Seal sealed headset and steel headset (p. 10), SunTour UltraLite six-speed alloy freewheel (p. 18), Sugino Aero Maxy FE (p. 23), Michelin 50 (p. 29), Cycle Pro Maxima headset (p. 10) and small-flange hubs (p. 31), Zeus aluminium track cogs 28450 (p. 21). None is prepared.
+Possible additions, not prepared by user decision on 2026-12-05. Each is identified by this listing and has no existing row: Specialized Stumpjumper mountain tyre (p. 29), Specialized Channel-Seal sealed headset and steel headset (p. 10), SunTour UltraLite six-speed alloy freewheel (p. 18), Sugino Aero Maxy FE (p. 23), Michelin 50 (p. 29), Cycle Pro Maxima headset (p. 10) and small-flange hubs (p. 31), Zeus aluminium track cogs 28450 (p. 21).
 
 Link effect: a search of unlinked 1982–85 bike specs for the affected models found two. The 1983 Miyata `SR CT-P5A pillar` still has two length rows to choose from (5859, 5860). The 1983 Peugeot `Michelin Chevron gumwall 27 x 1 1/4` resembles the Michelin 50 entry (`Chevron tread`, 27 x 1 1/4) without naming it. The catalogue adds date evidence and no direct links.
+
+**Applied and validated on user approval, 2026-12-05.** The guarded file registered source 619 and updated the 26 rows. Readback against the pre-load snapshot showed each row changed only in the intended date fields, `source_ref` and, for 3772, the description; titles, search text, groups and link counts are unchanged. Replay affected zero rows. `component_detail` stays at 11,889 rows and `data_source` has one row with this label. The quality report returned zero errors, with review findings down from 1,971 to 1,968. The bike generator comparison across 118 catalogues and 24,876 specs showed 24,861 unchanged, none gained and the same 15 existing Huret Rival differences, so the longer date ranges created no new automatic matches.
+
+To reverse, restore these values and delete source 619 once no row cites it.
+
+| Rows | Previous `source_ref` |
+|---|---|
+| 5859, 3929 | 122 |
+| 7908 | 200 |
+| 7901 | 246 |
+| 2913 | 271 |
+| 7882 | 123 |
+| 3189, 3191, 5189 | 248 |
+| 97, 3067 | 247 |
+| 4049, 5946 | 286 |
+| 9824 | 336 |
+| 1235 | 292 |
+| 5989 | 7 |
+| 10015 | 360 |
+| 9023, 6947 | 389 |
+| 9027, 9022, 10010, 9097 | 315 |
+| 6859, 3772 | 1 |
+| 4761 | 518 |
+
+The applied description of 3772 reads: `Forged aluminium body, tempered steel axle, serviceable bearings. Campagnolo-style cage plate with large rivet attachment. Silver. English or French thread.`
 
 
 ## Bike Nashbar catalogue — Spring 1988 (Google Drive scan, data_source 422), 2026-11-16
