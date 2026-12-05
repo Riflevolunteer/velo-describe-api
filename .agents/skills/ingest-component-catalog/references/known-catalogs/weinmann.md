@@ -33,6 +33,26 @@ Source search results:
 
 The held maker sources stop at the May 1983 catalogue, the c. 1985 French advert and the c. 1987 US leaflets, none of which lists rims after 1983. No database changes.
 
+### Rim identity review — 2026-12-05 (read-only, proposal awaiting a decision)
+
+Checked the three rim questions against the Motobécane scans and Sutherland's page images. No database, generator or CSV changes.
+
+**`S571` and row 7777 `571 S`.** The Motobécane US specification tables print the code with the letter first, the same way they print the Alesa rims:
+
+| Catalogue | Page | Printed |
+|---|---|---|
+| [1980 US](https://www.bikecatalogs.com/download/3787), source 456 | PDF p. 6 | Super Mirage `WEINMANN S 571 alloy, HUTCHINSON 27 x 1 tires`, beside Grand Touring `WEINMANN A 124 alloy` |
+| [1981 US](https://www.bikecatalogs.com/download/3788), source 457 | PDF p. 15 | Mirage `WEINMANN S571 ALLOY RIMS WITH SPOKE PROTECTOR AND MICHELIN ELAN 27 x 1 TIRES` |
+| [1982 US](https://www.bikecatalogs.com/download/3789), source 458 | PDF p. 15 | Mirage Sport and Nobly `WEINMANN S571 alloy 27 x 1 1/4 rims`, beside `WEINMANN A 124 CONCAVE` and `WEINMANN A 125 SPRINT` |
+
+The scans are about 1100 pixels wide; the codes are legible at native size. The 1978 table already prints A124 as `124 A` (spec 23072, linked to 7776), so the letter position varies in these catalogues. Weinmann's October 1981 parts catalogue, source 162, lists one 571 rim, `571 Model S`, an alloy rim for foldable clinchers in 27 x 1-1/4 or 700C. Sutherland's sixth edition, PDF p. 303, lists Weinmann `571 S` as a 14-622 alloy rim with single eyelets. The Motobécane fitments pair the rim with 27 x 1 tyres, including the folding Michelin Elan. Proposed: link 23888, 24096 and 24432 to 7777 by generator override and move 7777's start from 1981 to 1980 on the 1980 fitment. Spec 24954 is from the undated French Course-Training catalogue, loaded under a provisional 1985; linking it would need 7777's end date moved from 1983 on a date that is not printed.
+
+**`A256` and row 7928 `256 Alesa H.P.`.** The 1981 table (PDF p. 15) prints Super Mirage `WEINMANN A256 ALLOY RIMS WITH SPOKE PROTECTOR`, and the 1982 table (PDF p. 15) prints `WEINMANN A 256 alloy rims, spoke protector, MICHELIN BIB 25, 27 x 1 tires`, in the same style as `A 124` and `A 125`. The 1983 table was not re-read. The 1978 Super Mirage prints `WEINMANN 256 alloy` and is linked to 7928. Weinmann's October 1981 catalogue lists `256 Sport` in 27 x 1-1/4 or 700C without a prefix, and Sutherland's PDF p. 290 lists `(256)` as a 17-630 alloy rim. No Weinmann source prints `A-256`; the identity rests on Motobécane's own prefix habit and the same model's 1978 wording. Proposed: link 24117, 24352 and 24711 to 7928 and move 7928's end from 1981 to 1983 on the 1982 and 1983 fitments.
+
+**`716E` and `425 X`.** Sutherland's page images confirm the text-layer reading. PDF p. 303 (700C) lists Weinmann alloy `2115 (716, 416, 116)` as 16-622, plain, with dimples and with single eyelets, under the heading `old reference numbers in parentheses`. PDF p. 321 (26 in MTB) lists `2225 (425X)` and `2225-1 (525X)` as 25-559 with single eyelets, and `525/431` as 25-559 with dimples or eyelets. The handbook groups 716, 416 and 116 as one entry and does not explain the `E` that Raleigh prints; Raleigh's own text says `eyeletted`. The handbook is dated 1995 and gives no production years. The [Alpha-5000 review](dia-compe.md#alpha-5000--applied-2026-11-19) is the precedent for a row identified by this handbook and dated by fitment. Proposed: two new rim rows citing source 489, `Weinmann 716` dated 1987 from the Raleigh fitments (8748, 8771) and `Weinmann 425X` dated 1989 from the Peugeot Hudson (17404), with those three specs linked. The Raleigh and Peugeot wording comes from the reviewed CSVs and was not re-read on the scans. An Ebykr transcription of the 1986 Raleigh catalogue also prints `Weinmann 716E 700C`; it was not checked against a scan.
+
+The same handbook page gives `525/431` as a 25-559 rim, which matches the size of the 1984 Motobécane City-Becane `Weinmann 431 26x1.75 alloy` (23191) better than the title of 7780 `431 BMX` suggests. That hold is recorded in link decisions and was not reopened.
+
 ## Carrera 400 / 600 reach-family review — 2026-11-27
 
 The [October 1981 Weinmann parts catalogue](https://labibleduvelocataloguesweinmann.blogspot.com/p/weinmann-1981.html), source 162, lists Carrera 400 and 600 together: 400 has 41–52.5 mm reach and cable-anchor quick release 1717; 600 has 46–60 mm reach and quick-release cable adjuster 1651. Both use lever 185, but the hardware differs; 600 also has an optional rear offset pivot. The 400's 1988 end comes from a Peugeot bike catalogue, source 319, and does not demonstrate that the 600 was sold until 1988. [1979 R. J. Chicken](https://www.icenicam.org.uk/library/Weinmann/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf) lists an earlier 46–60 mm Carrera with different levers; 1167/1169 remain separate, as the continuity with the numbered 600 is not established by the maker catalogue.
