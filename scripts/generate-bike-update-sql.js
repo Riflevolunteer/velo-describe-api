@@ -1602,7 +1602,7 @@ const COMPONENT_OVERRIDES = {
     // 1986 per Shimano's official Tourney history (previously dated 1990).
     // TY20 SIS launched in 1990; the earlier DB-series is a different era.
     'shimano tourney': [{ from: 1987, to: 1987, bike: 'Strada', id: 7607 }, ...mbk1991Links(['C117 Sprint'], 7606)],
-    'simplex prestige': [{ bike: 'Mirage', from: 1973, to: 1973, id: null }, { from: 1900, to: 1979, id: 4583 }, { from: 1980, to: 1987, id: 4647 }], // Simplex Prestige (variant of AR637P/NI), 1971-1974; 1982 Peugeot (NL) PL 8 M: S001 T Prestige (1975-89)
+    'simplex prestige': [{ bike: 'Mirage', from: 1973, to: 1973, id: null }, { from: 1900, to: 1979, id: 4583 }, { from: 1980, to: 1987, id: 4647 }], // Simplex Prestige (AR 637 P / AR 637 NI), 1971-1976; 1982 Peugeot (NL) PL 8 M: S001 T Prestige (1975-89)
     // 1973-76 Raleigh Gran Sport DL 160 "Simplex Maxi": the AR 642 Maxi-Prestige,
     // Simplex's only Maxi rear (long cage, wide range; 14-28 freewheel on the bike).
     'new simplex maxi': [{ from: 1973, to: 1976, id: 9692 }], // Simplex AR 642 P, Maxi-Prestige
@@ -1626,7 +1626,7 @@ const COMPONENT_OVERRIDES = {
     'huret jubilee super light 10 speed': 4303,
     'huret jubilee 5 or 10 speed': 4303,
     'new huret challenger alloy 10 speed': 4273, // Huret Challenger 2400 / 2440 / 2448 / 2454
-    'simplex prestige 10 speed': 4583, // Simplex Prestige (variant of AR637P/NI), 1971-1974
+    'simplex prestige 10 speed': 4583, // Simplex Prestige (AR 637 P / AR 637 NI), 1971-1976
     // 1975 Raleigh (US) spec table.
     'campagnolo super record 12 speed': 4148, // Campagnolo 4001, Super Record (1st Generation) — Team Professional
     'huret jubilee 10 speed': 4303,

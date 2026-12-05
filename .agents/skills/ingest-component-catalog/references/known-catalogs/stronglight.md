@@ -1,5 +1,104 @@
 # Stronglight catalogs processed so far
 
+## Description cleanup — 2026-12-05
+
+**Applied and validated on user approval, 2026-12-05.** Removed the repeated title and `France` prefix from 83 descriptions under brand 54.
+
+- **Catalogue text kept verbatim, closing full stop added where missing:** 62 rows that read `Title, France. Text`.
+- **Shortened title repeats:** 1895, 8802, 8803, 8804, 8805, 8806, 8810, 11311, 11312. These repeated the title without its code or parenthetical and were treated the same way.
+- **Weight-only rows:** 1887, 1891, 1896, 1901, 3115, 3118, 3124, 5920. Each weight states its VeloBase basis where one was given.
+- **Reworded by hand:** 1872 `727 g measured, crank arms only.` · 1892 `Cottered 5-pin cranks, square fluted, 21 oz pair; sold with single, double or triple chainwheels. 660 g measured, arms only.` · 1898 `Cottered 3-arm cranks, light section fluted, 18 oz pair; sold with single, double or triple chainwheels. 510.3 g (specified), crank arms only.` · 5919 `299 g measured, 26.2mm size.`
+
+The 22 bare `Title, France` placeholders under brand 54 were left for catalogue text.
+
+One guarded SQL file covered Michelin, Maillard, Stronglight and Simplex, with each update keyed to the exact old description. Readback against the pre-change snapshot matched all 83 rows for this brand, and replay changed 0. The longest description is 226 characters. 26 of the rows carry bike links. Titles, search text, years, sources, categories, groups and bike-link counts were identical before and after. The grouped, near and parenthetical duplicate reports for the brand were unchanged. The quality report kept zero errors; its only change was the cleared 255-character flag on Stronglight 3112. The bike-link comparison across 24,876 specs was identical, with zero gained or changed mappings and the same 15 pre-existing lost proposals. All 14 tests passed.
+
+Previous descriptions for restoration:
+
+- **150** `Stronglight 700a, France. One-piece sealed-bearing bottom bracket (700A), drilled steel axle, 118.5mm double / 124mm triple; threads 35x100, 1.370x24F, 36x24F. 262g catalogued; 290g (Actual) with steel bolts and washers.`
+- **151** `Stronglight 700t, France. One-piece sealed-bearing bottom bracket (700T), drilled titanium axle, 118.5mm double / 124mm triple; threads 35x100, 1.370x24F, 36x24F. 212g.`
+- **153** `Stronglight No. 34, France. Light bottom bracket set with hollow axle for cotters (16mm / 5/8"), drilled through, ground bearing surfaces, lightened cups; axle lengths 125, 127, 130, 132 and 135mm; threads 35x1, 1.370x24F. 285g.`
+- **155** `Stronglight Competition ref. 65 (cup-and-spindle), France. Set JPCOMP: ground cups 661 / 671, lockring 681, hollow tapered-square axle AX65; 35x100, 35.5x100, 1.370x24F, 36x24F; axle 113-125.5mm, 130mm tandem / TS triple. 262g.`
+- **1317** `Stronglight 63, France. Inner chainring no. 63 of the 93 and 49 cranksets: 38, 40, 42, 44, 45, 46, 47 and 48T for 2.38 chain.`
+- **1319** `Stronglight Aero Delta, France. Solid-disc outer chainring with star cut-out, paired with the Stronglight 107 crank; silver or black. Pictured on the 1986/87 MBK Tri-Delta.`
+- **1322** `Stronglight Type 49, France. Outer chainring of the 49 crankset (no. 49 in catalogue no. 22, replacing ring no. 12; no. 490 in no. 25): 46, 48, 49, 50, 51, 52 and 53T for 2.38 chain.`
+- **1872** `Stronglight (3 arm steel, cottered), France, 727 grams (Actual), crank arms only`
+- **1875** `Stronglight 100 LX, France. Crankset ST 100 LXD (double) / LXT (triple): arms 167.5-172.5mm, hand-polished, anodised, Luxe mark; BL61/62 bolts, JP65 BB, BL64 chain guide; 86mm BCD, rings 28-54T. 540g single, 582g double, 664g triple; 914g / 980g with BB.`
+- **1876** `Stronglight 101, France. Touring double crankset ST101D, anodised light alloy: forged high-tensile 170mm arms crimped onto a five-arm star, 122mm BCD, rings 38-53T for 2.38 chain; BL61E/62E bolts, JPTOUR BB; chainguard PCFV52 / PCFV48 optional. 892g.`
+- **1877** `Stronglight 103, France. Double crankset, anodised light alloy: one-piece 170mm arms with lateral offset for foot clearance, rings 38-40-42-45-46-48-50-52-53T for 2.38 chain, sport bottom bracket, glass-fibre chainguard optional. 918g.`
+- **1879** `Stronglight 104 bis, France. The 104 crankset with perforated 105 bis chainrings.`
+- **1880** `Stronglight 105 Bis, France. Anodised, perforated crankset, double or triple, with or without chain guard: arms 165-180mm, rings 37-56T for 2.38 chain; track version 165-170 with 46-53T. 908g; 1023g with guard; 870g or 775g super-light.`
+- **1883** `Stronglight 107, France. Aerodynamic road and track crankset ST 107D / ST 107RHD (hour-record): forged arms 165-182.5mm, 144mm BCD, rings 41-56T for 3/32 chain; track ring 1070, 46-52T. 610g double (884g with BB, 810g with 700T); 635g measured.`
+- **1884** `Stronglight 107 (triple), France. Road crankset ST 107T: arms 165-182.5mm, 144mm BCD; third ring 28-30-32-36T on pins (1982), 28-38T on BL106T bolts at 86mm BCD (1986); axle 65 (123 or 125). 644g; 944g with bottom bracket, 884g with 700T.`
+- **1887** `Stronglight 185, France, 610 grams`
+- **1889** `Stronglight 200 LX, France. Double crankset ST200LXD, anodised light alloy, hand-polished arms with lateral offset, marked Luxe, 167.5-172.5mm; 122mm BCD, rings 38-53T for 2.38 chain; BL61/62 recessed bolts, JP65 BB, BL64 chain guide. 880g.`
+- **1891** `Stronglight 390, France, 710 grams (Actual)`
+- **1892** `Stronglight 45 Competition, France, 660 grams (Actual), arms only. Cottered 5-pin cranks, square fluted, 21 oz pair; sold with single, double or triple chainwheels.`
+- **1893** `Stronglight 49 Tri, France. Triple crankset, with or without chain guard: arms 165-175mm, rings no. 99 (28-48T) with special outer ring 490 TRI (48-50-52T). The 49 bis tri option is anodised with perforated rings. 975g.`
+- **1894** `Stronglight 49A, France. Double or triple crankset, arms 165-175mm; the 49 bis option is anodised, perforated. Rings 1055 / 490 (46-53T; 48-53T in no. 26), 895g. Catalogue no. 22 (1974): new model with Intraviss bolts, rings no. 63 and no. 49, 810g.`
+- **1895** `Stronglight 49D, France. Forged, hardened light-alloy cotterless cranks, double or track; 6.5, 6.75 or 7in, British pedal thread. Outer ring 12, inner 12 bis; exposed fixing screws. DEPOSE lettering includes incised variants (merged 1912).`
+- **1896** `Stronglight 49D (Marque Deposee), France, 579 grams (avg)`
+- **1897** `Stronglight Diamant No. 52, France. 3-pin cranks marked "Made by Stronglight": half-hard steel (R 60 kg), joggled 3-arm star, half gear-case clearance, 100mm bore, 170mm only. 680g per pair.`
+- **1898** `Stronglight Standard No. 54 (Single), France, 510.3 grams (Spec), crankarms only. Cottered 3-arm cranks, light section fluted, 18 oz pair; sold with single, double or triple chainwheels.`
+- **1899** `Stronglight Competition No. 55, France. Solid-forged high-resistance steel, heavy-section 3-arm cottered cranks for single or double rings; 6.5, 6.75 or 7in. About 20oz per pair of arms. Chromed steel double chainwheel, 1/2x3/32, 45-54T; about 16oz.`
+- **1901** `Stronglight 57 Super Competition Track, France, 488 grams`
+- **1904** `Stronglight 93, France. Double crankset: light-alloy cranks and rings, chrome-nickel steel axle, recessed Intraviss bolts, taper square. Arms 165-180mm, rings 38-56T for 1/2x3/32 chain. 850g complete; Velobase lists 626g. Variants: Gold Anodized.`
+- **1905** `Stronglight 93 Piste, France. Track version of the 93 crankset, listed as available alongside the road series.`
+- **1906** `Stronglight 99, France. Touring crankset with non-perforated, slotted rings, double or triple; the 99 bis is the perforated version. Intraviss bolts, arms 165-175mm, rings 28-56T. 800g double, 850g triple; 540g (Actual) arms and 48/30 rings, no BB.`
+- **1907** `Stronglight 99 (new style, drilled), France. The 99 Bis double crankset: anodised, perforated rings and milled inner arm face, hollow taper-square axle, hex-socket bolts. Arms 165-175mm, rings 28-54T for 2.38 chain, with or without chain guard. 900g.`
+- **1909** `Stronglight 99 BIS NM, France. Touring crankset for climbing, perforated rings 28-54T, double or triple, with or without chain guard; arms 165-175mm, new model only in 170mm; axle 118 or 125mm. 944g double, 1000g triple.`
+- **1910** `Stronglight Delta, France. Professional team crankset ST DEL TAD (double) / TAT (triple): arms 167.5-175mm, polished; 130mm BCD with carbon-fibre ring carrier, 48-56T outer, Zicral 39-47T inner; triple inner 26-32T on 74mm BCD. 644g double, 702g triple.`
+- **1914** `Stronglight Touring Sport, France. 3-arm touring and sport crankset ('T.S.'), 170mm one-piece arm fitting steel 255 or dural 352 double chainwheels; axle ref. 330 (122mm). The Touring Sport Bis is the perforated-ring version.`
+- **1915** `Stronglight Touring Sport Bis, France. 3-arm crankset, perforated rings, double or triple: 170mm one-piece arm fitting steel 255 or dural 352 double chainwheels; rings 452 bis 46/48/50/52T, 252 bis 36/38/40/42/45T; axle ref. 330 (122mm). 920g.`
+- **1916** `Stronglight 107 Pista, France. Track crankset ST 107 S / ST 107 RHS (hour-record type): arms 165-182.5mm, 144mm BCD, BL78/79 bolts; track rings 46-52T for 1/8 chain, hour-record solid or lightened rings 48-56T for 3/32 or 1/8.`
+- **3112** `Stronglight A9 (Stronglight France on locknut), France. Light-alloy silver anodised needle-bearing headset (20 needles of 2.5mm, polyamide cage), used in professional racing; parts 903-909 (908 Ø27, bis Ø26.5, ter Ø26.4). 78g; 82g in the 1985-89 brochure.`
+- **3114** `Stronglight B10 (Stronglight Spidel on locknut), France. Extra-light needle-bearing headset: threaded parts in light alloy, the rest black grained Delrin; parts 903 and 1005-1008 plus 909 (1008 Ø27, bis Ø26.5, ter Ø26.4), 20 needles of 2.5mm. 66g.`
+- **3115** `Stronglight B10 Bernard Hinault (Stronglight B-Hinault on locknut), France, 68 grams (Actual)`
+- **3116** `Stronglight D6 Extra Leger, France. Extra-light anodised headset: parts 606 and 608 high-tensile steel, the rest light alloy with steel race inserts; refs 603-608 (608 Ø27 or 608 bis Ø26.5), 25x100 or 1"x24F, ball cages 3.96. About 125g.`
+- **3117** `Stronglight D8 Extra Leger, France. Professional extra-light headset, light alloy with steel inserts, silver anodised; refs 803-808, ground bearings with 4.76mm balls, 25x100 or 1"x24F. 137g with balls.`
+- **3118** `Stronglight JDX94, France, 122 grams`
+- **3119** `Stronglight P3 (earlier version, four pin round locknut), France. Extra-light headset with micrometric adjustment, nickel-chrome steel hardened and ground after hardening; refs 103-108. 120g catalogued; 113.4g.`
+- **3120** `Stronglight P3 (later version, octagonal locknut), France. Extra-light headset, nickel-chrome steel specially hardened and ground after hardening; refs 303 (octagonal locknut) and 104-108, 25x100 or 1"x24F. About 120g.`
+- **3122** `Stronglight S5 Super Competition, France. Special-steel headset; refs 503-508 (508 Ø27 or 508 bis Ø26.5), 25x100 or 1"x24F, ball cages 3.96. 225g in no. 22; 210g (190g with alloy 603 / 604) in no. 25; 210g (avg) measured.`
+- **3123** `Stronglight S7 Super Competition, France. Special-steel headset, deluxe chrome polish; refs 703-708, ground bearings with 4.76mm balls, 25x100 or 1"x24F. 192g with bearings.`
+- **3124** `Stronglight V4 Competition (earlier version, two pin locknut), France, 170.1 grams`
+- **3125** `Stronglight V4 Competition (later version, octagonal locknut), France. Competition headset with V-type bearings, nickel-chrome case-hardened steel, refs 303-308, 25x100 or 1"x24F. 185g catalogued, 210g measured.`
+- **3126** `Stronglight X12, France. Headset JD X12 with needle bearings fitted in opposition, used by professional teams. 106g catalogued, 120g (avg).`
+- **3127** `Stronglight Delta, France. Sealed headset JDDELTA, silver anodised light alloy with silk-screen marking, black anodised anti-friction washer, three nitrile seals (both cones and locknut), clearance groove in locknut; stack 39mm. 92g (86g Spec).`
+- **3128** `Stronglight C11 Super Competition, France. Extra-light needle-bearing headset JDC11: all parts black grained acetal (Delrin), white optional; stack 43mm. 59g catalogued; 60g.`
+- **3592** `Stronglight Delta, France. Sealed-bearing competition hubs MFR Delta (front, 100mm) and MRR Delta (rear, 126mm); 28/32/36 holes of 2.5mm, thread 34.7x100 or 1.375x24F. 475g (Spec), advertised on box.`
+- **3995** `Stronglight PR300, Pista, France. Aerodynamic pedal, glass-fibre / polyamide body, high-tensile heat-treated steel axle, combined ball and needle bearings, sealed; 9/16x20F or 14x125. 255g pair catalogued; 251g (Actual).`
+- **5919** `Stronglight (fluted), France, 299 grams (Actual), 26.2mm size`
+- **5920** `Stronglight (two-bolt aero; quill style), France, 340 grams (Actual)`
+- **5921** `Stronglight Delta, France. Aerodynamic seatpost TSDELTA, monobloc Calypso-type alloy, forged moving parts, two 7mm hex-socket bolts, 42mm rail spacing, 210mm; polished, silver anodised or black epoxy; 25-27.4mm. TSDELTAEX for alloy frames.`
+- **8802** `Stronglight 300 LX, France. Crankset ST 300 LXD (double) / LXT (triple): arms 167.5-175mm, polished, anodised and marked Luxe. 130mm BCD, rings 39-53T, triple inner 26-32T on 74mm BCD. 686g double, 702g triple.`
+- **8803** `Stronglight Bio Strong 400 LXT, France. MTB crankset ST 400 LXT BIO: arms 170 and 172.5mm, thread 9/16 x 20F, oval rings 28/38/48T.`
+- **8804** `Stronglight 100 LX tandem, France. Tandem crankset ST 100 LXTD (double) / LXTDT (triple): arms 167.5-172.5mm, cross-over rings 28/30/32/34T.`
+- **8805** `Stronglight 107 tandem, France. Tandem crankset ST 107 TDD (double) / TDT (triple): arms 165-182.5mm, cross-over ring 42T.`
+- **8806** `Stronglight JP Delta 1, France. All-threaded bottom bracket set JPDELTA1, recommended for light-alloy frames.`
+- **8807** `Stronglight JD X12 VTT/MTB, France. Mountain-bike headset derived from the road JD X12, needle bearings. 136g.`
+- **8808** `Stronglight MR Delta VTT/MTB, France. Mountain-bike sealed-bearing hubs MFR Delta VTT (front, 100mm) and MRR Delta VTT (rear, 126mm); 36 holes, thread 1.375x24F. 495g.`
+- **8809** `Stronglight TS 200, France. Seatpost, monobloc Calypso-type alloy, 8mm hex-socket bolt with notched adjustment, 42mm rail spacing, 200mm long, moving parts and grooves black epoxy; diameters 25.2-27.4mm (c. 1985), 24-27.4mm (1986).`
+- **8810** `Stronglight TS 300, France. Mountain-bike seatpost, 300mm long, diameters 25.2-27.4mm in 0.2mm steps.`
+- **8811** `Stronglight 104, France. Touring crankset, double or triple, anodised light alloy, one-piece 170mm arm: rings 48/50/52/53T (double) or 38/40/42/45T (triple) for 2.38 chain; the 104 bis has perforated 105 bis rings. 949g double, 1013g triple.`
+- **9079** `Stronglight 105, France. New for 1976: the model 93 with a satin finish and cut-out (lightened) chainrings that interchange with the 93; 925 g complete with standard bottom bracket (863 g with the 651, 787 g with the 650).`
+- **9500** `Stronglight 93 Tri, France. Triple version of the 93: light-alloy cranks and rings, chrome-nickel steel axle, recessed Intraviss bolts; arms 165-180mm, three rings 38-56T for 1/2x3/32 chain (development 3 to 10 metres). 900g complete.`
+- **9501** `Stronglight No. 53, France. Forged heat-treated 3-arm cranks, half gear-case clearance, 100mm centring, deluxe chrome; 170mm only. 540g.`
+- **9502** `Stronglight 255, France. Steel double chainwheel, 3-pin bolted take-down, 100mm bore, deluxe chrome: inner no. 355 (36, 38 or 39, 40, 42, 45, 47T; 39 in no. 22, 38 in no. 25), outer no. 455 (46, 48, 50, 52T) for 1/2x3/32 chain. 420g.`
+- **9503** `Stronglight 253, France. Steel 3-arm chainring with double chain rest, 100mm bore, deluxe chrome, for 1/8 and 3/32 chain: 46, 48, 50, 52T in no. 25; 46, 47, 48, 49, 50, 52T in no. 22. 230g.`
+- **9504** `Stronglight 106 (triple), France. The 106 with a third ring 28-30-32-36T on pins, five-arm anodised cranks 165-182.5mm, axle 65 (123 or 125). 918g with bottom bracket, 844g with 700T.`
+- **9505** `Stronglight 330, France. Sport or touring bottom bracket set (JPTOUR in 1986): forged, case-hardened and tempered steel axle AX330 with tapered square ends, heat-treated steel cups CF331 / CR332 / CE333. Threads 35x100, 1.370x24F, 36x24F.`
+- **9506** `Stronglight 600, France. Monobloc bottom bracket, heat-treated high-tensile steel axle, lateral chain-line adjustment, for double or triple chainwheels; shells 35x100, 1.370x24F, 36x24F. 312g.`
+- **9507** `Stronglight Cyclo-Cross, France. One-piece high-tensile light-alloy cranks, 170mm, rings 45-48-50-52-53T for 2.38 chain with double light-alloy chainguard. 1114g with balls.`
+- **9508** `Stronglight BMX, France. One-piece light-alloy cranks, 170mm, rings 40-42-45-46T for 2.38 or 3.17 chain; clear, blue, red or gold anodised. 864g with balls.`
+- **9956** `Stronglight No. 97, France. Cotterless bottom bracket with axle fixing screws, on the No. 34 cups and lockring; axles 127, 130, 132 or 134mm.`
+- **11311** `Stronglight 100, France. Standard crankset ST100D (double) / ST100T (triple), anodised light alloy, vibration-polished arms with lateral offset, 170mm only; 86mm BCD, rings 28-54T for 2.38 chain; BL61E/62E bolts, JPTOUR BB. 914g double, 980g triple.`
+- **11312** `Stronglight 200, France. Standard double crankset ST200D, anodised light alloy, vibration-polished arms with lateral offset, 170mm only; 122mm BCD, rings 38-53T for 2.38 chain; BL61E/62E bolts, JPTOUR BB; chainguard PCFV52 / PCFV48 optional. 880g.`
+- **11313** `Stronglight JP65 (luxe), France. Luxury bottom bracket set JP65: forged, case-hardened, tempered, zinc-plated and ground steel axle AX65; polished heat-treated steel cups CF66 / CR67 / CE68. Specified for the 100 LX and 200 LX cranksets.`
+- **11314** `Stronglight TS 80, France. Seatpost, monobloc Calypso-type light alloy, 8mm hex-socket bolt with notched adjustment, 42mm rail spacing, 180mm long; head and grooves fine sandblasted. Diameters 24-27.4mm.`
+- **11315** `Stronglight Delta, PRDELTA, France. Aerodynamic pedal, polished anodised light-alloy body, high-tensile heat-treated steel axle, combined ball and needle bearings, sealed; for clips and straps; 9/16x20F or 14x125. 310g pair.`
+- **12225** `Stronglight Serie Tandem 99, France. Double/triple tandem set; left crank has right-hand pedal thread. Front axle 118.5mm; rear axle 118.5mm double/125.5mm triple. Right cranks threaded for relay rings (standard 99: 32T). No.27, p.7.`
+
 ## Delta 158 and A9 3112 description and evidence review — 2026-12-01
 
 **Delta bottom bracket 158.** The August 1982 catalogue no. 27, printed

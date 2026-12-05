@@ -1,5 +1,40 @@
 # Michelin catalogs processed so far
 
+## Description cleanup — 2026-12-05
+
+**Applied and validated on user approval, 2026-12-05.** Removed the repeated title and `France` prefix from 19 descriptions under brand 649.
+
+- **Catalogue text kept verbatim, closing full stop added where missing:** 18 rows that read `Title, France. Text`.
+- **Weight-only rows:** 6829. Each weight states its VeloBase basis where one was given.
+
+The 3 bare `Title, France` placeholders under brand 649 were left for catalogue text.
+
+**Select 6826 sizes.** The 5 December bike-spec audit noted that the description listed only 20-622 while Raleigh prints 700 × 28C. It now reads `Road clincher. Bike catalogues specify 700 x 20C (20-622) on 1986-87 Bianchi and Peugeot, 700 x 23C on 1987-88 Peugeot and 700 x 28C on 1987-89 Raleigh and 1988 Peugeot.` The sizes come from the 22 linked fitments: Bianchi Rekord 920 (1986, `20-622`) and six 1987 Bianchi models (`700 x 20C`); Peugeot Comete (1987, `700x20C`), PH 501 Ventoux and PH 10 LE Tourmalet (1987, `700x23C`), PH 10 TC and PH 15 TC (1988, `700x23`), PH 8 SL and PH 18 SL (1988, `700x28`); Raleigh Randonneur 18 and Royal 18 (1987), Royal and Randonneur (1988) and Randonneur (1989, reflective), all `700 x 28C`. No maker listing of the size range has been found, so the text attributes the sizes to bike catalogues. Previous description: `Road clincher, offered in 20-622.`
+
+One guarded SQL file covered Michelin, Maillard, Stronglight and Simplex, with each update keyed to the exact old description. Readback against the pre-change snapshot matched all 20 rows for this brand, and replay changed 0. The longest description is 191 characters. 9 of the rows carry bike links. Titles, search text, years, sources, categories, groups and bike-link counts were identical before and after. The grouped, near and parenthetical duplicate reports for the brand were unchanged. The quality report kept zero errors; its only change was the cleared 255-character flag on Stronglight 3112. The bike-link comparison across 24,876 specs was identical, with zero gained or changed mappings and the same 15 pre-existing lost proposals. All 14 tests passed.
+
+Previous descriptions for restoration:
+
+- **6827** `Michelin Sports, France. Popular low-priced all-rounder: 26 x 1-1/4 (32-597), 27 x 1-1/4 (32-630) and 26 x 1-3/8 (37-590), translucent, whitewall or black`
+- **6829** `Michelin Axial Sport, France, 360 grams`
+- **6830** `Michelin BIB TS-20, France. Folding tyre with flexible bead cores, 700 x 20C (20-622) whitewall; narrow section, the lightest and fastest in the range at about 8.5oz; only for crochet rims`
+- **6831** `Michelin BIB TS-23, France. Folding tyre with flexible bead cores, 700 x 23C (23-622) whitewall; narrow section, about 8.5oz, only for crochet rims`
+- **6832** `Michelin BIB-SPORT 25, France. Conventionally built, very resilient lightweight tyre, about 13.5oz, max 90 psi; 27 x 1 (25-630) and 700 x 25C (25-622), translucent`
+- **6833** `Michelin BIB-TS32, France. Folding Bib TS tyre with flexible bead cores in 650B (32-584), whitewall`
+- **6834** `Michelin Elan, France. Narrow-section performance lightweight tyre, translucent, max 100 psi; 27 x 1 (25-630 in 1979, 23-630 in 1983) and 700C (25-622, 23-622 in 1983)`
+- **8788** `Michelin Club Tourist, France. Touring tyre with all the grip and staying power expected of a great touring tyre, 27 x 1-1/8 (28-630), translucent, max 95 psi`
+- **8789** `Michelin Elan TS, France. Red/black 700 x 25c (25-622) narrow-section tyre, listed in 1979 alongside the Elan`
+- **8790** `Michelin CL, France. Touring tyre for junior and adult bikes with a chevron pattern and centre ribs, translucent; 700 x 28C (28-622), 700C Course (32-622) and 650 sizes; centre-lined, replacing the chevron tyres`
+- **8791** `Michelin Speed, France. Lively high-pressure touring tyre giving exceptionally good grip, translucent; 26 x 1-1/4 (32-597), 27 x 1-1/4 (32-630) and 24 x 1-3/8 (32-540)`
+- **8792** `Michelin Bib TS Cross, France. Narrow-section fold-up cyclo-cross tyre for crochet rims, 700 x 23C (23-622) and 700 x 28C (28-622) whitewall, max 95 psi; easier to repair than a tubular`
+- **9051** `Michelin Falco, France. Road tubular, 320 g, cotton, 28 mm, rib and file tread, butyl tube; for touring and general-purpose training.`
+- **9052** `Michelin Nibbio, France. Lightweight road tubular, 275 g, cotton, 26 mm, rib and fine file tread, butyl tube, 90-105 psi.`
+- **9053** `Michelin Fifty, France. Clincher with rubberised tan sidewall, 27 x 1 1/4 in (also 700C), 470 g, 27 mm, classic chevron tread; narrow and low profile, rated 70 psi (85 OK).`
+- **9054** `Michelin High Speed, France. Clincher 27 x 1 1/4 in, 510 g, 27 mm, thick ribbed tread, rubberised tan sidewall; for distance and varied terrain, 90 psi.`
+- **9268** `Michelin Bib TS 19 Pro, France. Folding tyre with silk tread, sold with butyl tube, 210g, 19mm`
+- **9269** `Michelin Bib TS 25, France. Folding tyre with knurled tread, sold with butyl tube, 260g, 25mm`
+- **9499** `Michelin Super Elan, France. Clincher with reinforced nylon casing, diamond tread with centre band, 23 x 622, 300g`
+
 ## BIB TS-23 6831 — MBK 1986/87 fitment, applied 2026-11-19
 
 ProRace explicitly prints MichelinBIBTS23 and describes its flexible bead in

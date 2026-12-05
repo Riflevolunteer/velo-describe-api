@@ -1,5 +1,72 @@
 # Maillard catalogs processed so far
 
+## Description cleanup — 2026-12-05
+
+**Applied and validated on user approval, 2026-12-05.** Removed the repeated title and `France` prefix from 47 descriptions under brand 273.
+
+- **Catalogue text kept verbatim, closing full stop added where missing:** 1 rows that read `Title, France. Text`.
+- **Text joined to the prefix by a comma:** 26 rows that read `Title, France, text`. The text is unchanged apart from a capital on its first word and a closing full stop.
+- **Shortened title repeats:** 3393, 3394, 8125, 8126, 8127, 8129, 8132, 8133, 8134, 8135, 8136, 8137, 8138, 8139. These repeated the title without its code or parenthetical and were treated the same way.
+- **Leading weight moved behind the text:** 2123, 2124. The weight states its basis as in the earlier batches: `measured`, `average measured`, `(specified)`, or `also recorded` where the text already gives a catalogue weight.
+- **Weight-only rows:** 2128, 2130, 3395. Each weight states its VeloBase basis where one was given.
+- **Reworded by hand:** 3389 `115 g measured, front small flange.`
+
+The 19 bare `Title, France` placeholders under brand 273 were left for catalogue text.
+
+**600 CX 3392 left unchanged.** The audit asked for a maker hub description in place of the 1989 Randonneur sentence. No maker source in the notes describes the 600 CX hub, and the [5 December source search](#brand-level-link-demand-and-source-search--2026-12-05-read-only) found none, so the sentence stays until the 1983–89 hub catalogue sought in TODO is found.
+
+One guarded SQL file covered Michelin, Maillard, Stronglight and Simplex, with each update keyed to the exact old description. Readback against the pre-change snapshot matched all 47 rows for this brand, and replay changed 0. The longest description is 208 characters. 19 of the rows carry bike links. Titles, search text, years, sources, categories, groups and bike-link counts were identical before and after. The grouped, near and parenthetical duplicate reports for the brand were unchanged. The quality report kept zero errors; its only change was the cleared 255-character flag on Stronglight 3112. The bike-link comparison across 24,876 specs was identical, with zero gained or changed mappings and the same 15 pre-existing lost proposals. All 14 tests passed.
+
+Previous descriptions for restoration:
+
+- **2112** `Maillard 700 Compact, France, steel, for narrow chain, 6 speed, 13-30T (sprockets MR 16-21T, MB 15T no shoulder, MS 13-17T)`
+- **2123** `Maillard 700 (6 speed), France, 149 grams. Dural cogs, electrolytically hardened; 6.4 oz average, the lightest cluster made and the most used in the 1975 Tour de France. English thread, smallest cog 13T (6-speed), none above 26T.`
+- **2124** `Maillard 700 Compact Super (7 speed), France, 370 grams, steel, for narrow chain, 12-30T (sprockets MR, MB, MS, MT 12/13-combos)`
+- **2128** `Maillard 700 Professional (5 speed), France, 135 grams (Actual)`
+- **2130** `Maillard sachs-maillard 8 speed, France, 456 grams`
+- **3387** `Maillard Helicomatic, France, rear hub for the Helicomatic freewheel; Helicomatic Sport 36-hole quick-release version for 5/6-speed`
+- **3389** `Normandy Luxe Competition (red label, low flange), France, 115 grams (Actual),front small flange`
+- **3391** `Maillard Normandy (high flange, oblong holes), France, large flange, 36 hole (32/40 on request), elongated flange cut-outs; Front & Rear, single side/gear threading, 460g, or D/S Gear & Fixed / Double Fixed threading, 300g`
+- **3393** `Maillard 700, France, light alloy large-flange racing hub, precision ground bearings, quick release, 28/32/36 hole. Front ref. 2098.01; rear 2099.01 (5-speed, 122 mm), 2099.03 (5/6-speed, 122 mm), 2099.04 (PRO, 126 mm)`
+- **3394** `Maillard 700, France, light alloy small-flange racing hub, precision ground bearings, quick release, 28/32/36 hole, 560 grams. Front ref. 2291.01; rear 2292.01 (5-speed, 122 mm), 2292.03 (5/6-speed, 122 mm), 2292.04 (PRO, 126 mm)`
+- **3395** `Maillard 700, Professional Pista (large Flange), France, 600 grams`
+- **7233** `Maillard Atom, France, single freewheel, full balls model, BSC 1.37"x24tpi or ISO 34.7/36/32x100, 16-24T`
+- **7234** `Maillard Atom Luxe, France, single freewheel, reinforced model for mopeds, 2 or 4 pawls`
+- **7235** `Maillard Atom Inter, France, single freewheel, half balls model`
+- **7236** `Maillard T.B.W., France, single freewheel, original equipment model, billes et intercalaires`
+- **7237** `Maillard Atom (3-speed), France, 1/2"x1/8" chain, 14-21T`
+- **7238** `Maillard Atom (4-speed), France, 1/2"x3/32" derailleur chain, 14-24T, all sprockets demountable`
+- **7239** `Maillard Atom (5-speed), France, 1/2"x3/32", recommended for close-ratio combinations, 13-28T (13-24T per the 1982 catalogue; all screwed sprockets, dismountable); 14-16-18-20-22 combo confirmed by the 1979 R.J. Chicken catalogue`
+- **7240** `Maillard Normandy (5-speed, sealed bearings), France, special model with chain-guard and sealed bearings`
+- **7241** `Maillard GC4, France, hub for juvenile bicycles, threaded ISO 32x100 for single freewheel, axle 8x100`
+- **7242** `Maillard Atom Junior, France, hub for juvenile bicycles, reinforced axle, for flexible frames`
+- **7243** `Maillard Atom Sport, France, light alloy quick release hub, small flange`
+- **7244** `Maillard Atom 63, France, one block pedal, black rubber, for mopeds`
+- **7245** `Maillard Atom 2 BIS, France, two block pedal, white rubber, light alloy body, with or without reflectors`
+- **7247** `Maillard Atom 600 Sport, France, one piece light alloy body, racing type`
+- **7248** `Maillard Atom, France, bottom bracket, axle, flanged cup, adjusting cup, locking ring, for juvenile and adult bicycles, chromed or zinc plated`
+- **8123** `Maillard Atom (3-speed, first sprocket 16T), France, full balls model, 16x19x22, 16x18x20, 16x20x24; 32x100 thread on request`
+- **8124** `Maillard T.B.W. (3-speed, first sprocket 16T), France, half balls model, 16x19x22, 16x18x20, 16x20x24`
+- **8125** `Maillard Normandy, France, 5 speed, 1/2"x3/32", original equipment model, 14x16x18x20x22, 14x16x18x21x24, 14x17x19x21x24, 14x17x20x23x26, 14x17x20x24x28, 14x17x21x26x32, 14x18x23x30x34, to 14x17x23x28x34`
+- **8126** `Maillard Normandy Sport, France, 5 speed, recommended with Commander gear, 14x17x19x21x24 standard; wider ratios to 14x17x20x24x28 on request`
+- **8127** `Maillard Atom 77, France, 5 speed, close teeth ratios, 14x15x17x19x21 or 14x16x18x20x22; all teeth ratios 14-24T`
+- **8128** `Maillard Special Tandem, France, freewheel with 4 reinforced pawls, all teeth ratios with first sprocket 14 or 16T`
+- **8129** `Maillard Normandy Sport, France, 6 speed, recommended with Commander gear, 13x15x17x19x21x24 standard; wider ratios to 13x15x17x20x24x28 on request. On the 1980 and 1982 Peugeot (NL) PKN / PVN 10 as "Maillard Normandy 14-15-17-19-21-24".`
+- **8132** `Maillard 700 SH, France, Helicomatic system, racing model, 6 speed compact for narrow chain, all teeth ratios 13-32T (sprockets SHA 15-32T except 27-29/31, SHB 14-18T, SHD 13-15T)`
+- **8133** `Maillard 700 SH, France, Helicomatic system, racing model, 7 speed compact for narrow chain, all teeth ratios 12-32T (sprockets SHE 12-13T, SHF 13-16T)`
+- **8134** `Maillard Atom, France, small flange, solid axle, 36 hole (32/40, 28 on request), Double Side/Gear & Fixed and Double Fixed threading, 275g, individually boxed`
+- **8135** `Maillard Atom, France, small flange, solid axle, 36 hole (32/40, 28 on request), Single Side/Gear threading, 400g, individually boxed`
+- **8136** `Maillard Normandy, France, small flange, competition hub, hollow spindles, quick-release skewers, 510g`
+- **8137** `Maillard Normandy, France, small flange, standard version with quick-release, weight not stated`
+- **8138** `Maillard Normandy, France, large flange, hollow spindles, quick-release skewers, 600g`
+- **8139** `Maillard Normandy de-Luxe, France, large flange, competition hub, hollow spindles, quick-release skewers, 590g`
+- **8140** `Maillard Atom 600RC, France, forged light alloy quill pedal, chrome, shrink-wrapped, 13mm long-thread spindle, 430g`
+- **8141** `Maillard Atom 600RN, France, forged light alloy quill pedal, black cage, shrink-wrapped, 13mm long-thread spindle, 430g`
+- **8142** `Maillard Atom 450RA, France, quill pedal, chrome, 13mm spindle; listed in the R.J. Chicken price list only, not pictured`
+- **8143** `Maillard Atom 450RN, France, quill pedal, black cage, 13mm spindle; listed in the R.J. Chicken price list only, not pictured`
+- **9070** `Maillard 700 (5 speed), France. Dural cogs, electrolytically hardened; 6.4 oz average, the lightest cluster made. English thread, smallest cog 14T (5-speed), none above 26T.`
+- **10985** `Maillard Atom 500RA, France, dural racing pedal, 9/16" x 20 (BSC), without reflectors`
+
 ## Brand-level link demand and source search — 2026-12-05 (read-only)
 
 A read-only pass grouped every unlinked, unreviewed bike spec by the maker it names (the `/linkCoverage` classifier) and compared that with each maker's component rows. Maillard, with Atom and Normandy, has the largest demand per component row of any major maker. Counts are live figures for this date.

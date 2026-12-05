@@ -29,6 +29,8 @@ The read-only sample used MySQL `ORDER BY RAND() LIMIT 10` on live bikes with at
 
 Three description points came out of the reading and were left unchanged. Michelin Select **6826** lists only 20-622, while Raleigh prints 700 × 28C. Maillard 600 CX **3392** carries a sentence about the 1989 Randonneur in place of a hub description. Simplex **4583** is titled as a variant of AR 637 P/NI and serves as the Prestige family row. The audit made no changes to live data, source CSVs or matcher overrides.
 
+**Follow-up, 2026-12-05.** The Select description now lists the three catalogue sizes ([Michelin notes](../../../ingest-component-catalog/references/known-catalogs/michelin.md#description-cleanup--2026-12-05)) and 4583 is retitled `Simplex Prestige (AR 637 P / AR 637 NI)` ([Simplex notes](../../../ingest-component-catalog/references/known-catalogs/simplex.md#description-cleanup--2026-12-05)). The 600 CX sentence stays until a maker hub source is found ([Maillard notes](../../../ingest-component-catalog/references/known-catalogs/maillard.md#description-cleanup--2026-12-05)).
+
 ## Random bike-spec link audit — 2026-12-04
 
 The read-only sample used MySQL `ORDER BY RAND() LIMIT 10` on live bikes with at least one non-NULL component link. The table records the draw order and the bike catalogue source ID. All 59 linked specs were checked against the same-model, same-market catalogue, with maker literature used for model-code crosswalks. The audit verified 45 links and flagged 14 where the published evidence supports a family or partial fitment but leaves the database variant uncertain. Each pair is `bike_spec_id → component_id`.

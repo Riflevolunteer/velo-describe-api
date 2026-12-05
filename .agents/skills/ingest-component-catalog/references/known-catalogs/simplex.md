@@ -1,5 +1,262 @@
 # Simplex catalogs processed so far
 
+## Description cleanup — 2026-12-05
+
+**Applied and validated on user approval, 2026-12-05.** Removed the repeated title and `France` prefix from 238 descriptions under brand 177.
+
+- **Catalogue text kept verbatim, closing full stop added where missing:** 89 rows that read `Title, France. Text`.
+- **Text joined to the prefix by a comma:** 87 rows that read `Title, France, text`. The text is unchanged apart from a capital on its first word and a closing full stop.
+- **Leading weight moved behind the text:** 2573, 2574, 2577, 2586, 4564, 4569, 4632, 4633, 4655, 6197, 6234, 7279, 7280. The weight states its basis as in the earlier batches: `measured`, `average measured`, `(specified)`, or `also recorded` where the text already gives a catalogue weight.
+- **Weight-only rows:** 1296, 1297, 2566, 2572, 2584, 4572, 4576, 4577, 4579, 4580, 4581, 4604, 4605, 4611, 4613, 4634, 4636, 4640, 4642, 4643, 4648, 5900, 5902, 6200, 6201, 6203, 6204, 6207, 6210, 6211, 6217, 6218, 6219, 6222, 6223, 6224, 6225, 6226, 6228, 6229, 6238, 6681. Each weight states its VeloBase basis where one was given.
+- **Reworded by hand:** 2554 `155.9 g (specified), 1953 spec.` · 2587 `Super LJ, AV.326. Parallelogram front derailleur, forged anodised alloy body and links, 28/28.6mm hinged clip, double or triple, 20t inter-ring, 45t min big ring, gold or adjustable-spread cages, 115-120g. Peugeot to 1976.` · 4570 `240 g (specified), 270 g in GT version. T/SP 11402, GT/SP 11403 (270g, 38t, max 32t), hanger plate 5122/150.` · 4652 `Merged with SLJ5500 (version 1), 1979-1984. 219 g.` · 4654 `GT/SP 208g, 39t capacity, max sprocket 36t.` · 4657 `T/P 282g, 30t capacity, max sprocket 30t, P only.` · 6196 `84 g measured, without bolt.`
+
+The 53 bare `Title, France` placeholders under brand 177 were left for catalogue text.
+
+**4583 retitled on user decision, 2026-12-05.** `Simplex Prestige (variant version of AR637P/NI)` → `Simplex Prestige (AR 637 P / AR 637 NI)`. The c. 1971 catalogue (source 186, pp. 4–5) prints rear AR 637 P for standard fork ends and AR 637 NI for a gear hanger under `Prestige`. The user chose this form over `Simplex AR 637 P / AR 637 NI, Prestige` so that the eBay search text stays `Simplex Prestige`. The guarded update changed one row and 0 on replay. Search text, years, source and all 32 bike links are unchanged, and the row is still reached by the `simplex prestige` and `simplex prestige 10 speed` overrides, whose comments now carry the new title. App search for `Simplex Prestige` and for `637` returns the row. The quality report shows the same date-conflict finding for spec 7291 under the new title. To reverse, guard on the new title and restore the old one.
+
+One guarded SQL file covered Michelin, Maillard, Stronglight and Simplex, with each update keyed to the exact old description. Readback against the pre-change snapshot matched all 238 rows for this brand, and replay changed 0. The longest description is 231 characters. 48 of the rows carry bike links. Titles, search text, years, sources, categories, groups and bike-link counts were identical before and after, apart from the 4583 title above. The grouped, near and parenthetical duplicate reports for the brand were unchanged. The quality report kept zero errors; its only change was the cleared 255-character flag on Stronglight 3112. The bike-link comparison across 24,876 specs was identical, with zero gained or changed mappings and the same 15 pre-existing lost proposals. All 14 tests passed.
+
+Previous descriptions for restoration:
+
+- **1296** `Simplex Competition (double, alloy), France, 235 grams (Spec)`
+- **1297** `Simplex Competition (double, steel), France, 413.45 grams (avg)`
+- **1298** `Simplex Touriste, France. 5-pin steel double chainwheel, 1/2 x 3/32in: outers 44-50T, inners 28-40T.`
+- **2549** `Simplex SJ A302, France. Double front derailleur for the Vallée set, 14t, ref 10539, 125g (1989); velobase 120g (Spec).`
+- **2554** `Simplex Competition (LE SIMPLEX Bte SGDG; stop knob on upper shaft; metal top knob), France, 155.9 grams (Spec), 1953 spec`
+- **2564** `Simplex LJ A100, France. Parallelogram front derailleur, Delrin body, anodised alloy links, 28/28.6mm hinged clip, double or triple, 14t inter-ring, 42t min big ring, adjustable-spread cage option, 116g`
+- **2565** `Simplex LJ A200, France. Parallelogram front derailleur, Delrin body, chromed steel links and cage, 28/28.6mm hinged clip, double or triple, 14t inter-ring, 42t min big ring, 137g`
+- **2566** `Simplex LJ A200 Criterium (CPSC version), France, 139 grams`
+- **2572** `Simplex Randonneur 22D (later version; straight lever), France, 157 grams (Spec)`
+- **2573** `Simplex SJ A102, France, 115 grams (avg), light alloy housing/clip, double/triple, 14t inter-ring, clamp-on 28-28.6mm`
+- **2574** `Simplex SJ A103, France, 126 grams (Spec), light alloy housing/clip, double/triple, 24t inter-ring, clamp-on 28-28.6mm`
+- **2575** `Simplex SJ A222, France. Double front derailleur, 14t, for brazed tunnel 4123 on 28/28.6mm tube, bare cable only; CX aero option (adapter 4580, boss 4587). 108g (Sep 1981, 1982), 126g (1984).`
+- **2576** `Simplex SJ A223, France. Triple version of SJ A222, 24t, for brazed tunnel 4123 on 28/28.6mm tube, CX option (shim 4580). 119g (Sep 1981, 1982, 1984); velobase 126g.`
+- **2577** `Simplex SX A22, France, 118 grams (Actual), Delrin housing, steel clip, double/triple, 14t inter-ring, clamp-on 28-28.6mm`
+- **2578** `Simplex SX A32, France. Double front derailleur, Delrin and steel, 14t, clamp 25.4/28/28.6mm, with or without outer casing, 117g (1984); velobase 123g. 1989 refs: 10500 standard, 10503 black, 10517 grey, 10502 white. Variants: white. Peugeot from 1983.`
+- **2580** `Simplex SX A52, France. Push-rod front derailleur, chromed LUXE finish, Delrin housing, hinged clip 25.4/28/28.6mm, double/triple, 14t inter-ring (46t min), large-capacity cage option 24t (50t min), braze-on tunnel 4123; 130g, 131g (Spec)`
+- **2582** `Simplex Alpha, France. Dated from the 1989 Peugeot Touraine fitment only (no Alpha front in the 1989 Simplex catalogue).`
+- **2583** `Simplex Prestige Criterium AV 223, France. AV 223 double ring and AV 323 triple ring front changers for 28mm tubes (clamp housing C 252, brazed-on C 253); screw 1928 replaced by 24 converts a 223 into a 323. 144 grams (Actual)`
+- **2584** `Simplex Prestige Senior AV 223, France, 121 grams (Spec)`
+- **2585** `Simplex SA02, Serie SA, France. Push-rod (va-et-vient) front derailleur, Delrin housing, zamak clip, chromed steel cage, 25.4/28/28.6mm; 14t inter-ring (46t min big ring), large-capacity cage option 24t (50t min); 142g, 143.5g (avg). Peugeot to 1982.`
+- **2586** `Simplex SA12, Serie SA, France, 144 grams (Spec), Delrin housing, zamak clip, double only, 14t inter-ring, horizontal twin-adjust. Peugeot fitment to 1982.`
+- **2587** `Simplex SLJ A500 (Super LJ, AV.326), France. Parallelogram front derailleur, forged anodised alloy body and links, 28/28.6mm hinged clip, double or triple, 20t inter-ring, 45t min big ring, gold or adjustable-spread cages, 115-120g. Peugeot to 1976.`
+- **4550** `Simplex (like Cyclo; chainstay mount), France, "Le Simplex Type Route" 1928-35 pricing: 2-speed 87fr, 3-speed 110fr, 4-speed 120fr (complete with freewheel); 3 fixation options: axle-mount, braze-on frame, clamp-on collar`
+- **4551** `Simplex (like Cyclo; hanger mount), France, "Le Simplex Type Route" 1928-35 pricing: 2-speed 87fr, 3-speed 110fr, 4-speed 120fr (complete with freewheel); 3 fixation options: axle-mount, braze-on frame, clamp-on collar`
+- **4558** `Simplex Selection Standard (Super Simplex Competition), France, "Super-Simplex": parallelogram-arm fork separated from tendeur (tensioner), adjustable arm travel, ratchet anti-return`
+- **4561** `Simplex Alpha T, France. Rear derailleur, 30t, max sprocket 24 or 28t (screw J), indexed 5-6 or non-indexed 3-7, 240g (1989), 242g measured. Refs T/P 10071, T/SP 10074; white 10073/10076, black 10072/10075. Alpha T/P on 1987 Peugeot bikes.`
+- **4564** `Simplex SX Vallee T, France, 270 grams (Spec), SX Vallée T/SP 10111, 271g, 28t, max 28t, patented cable routing, indexed 5-7`
+- **4565** `Simplex SX Foret GT, France. Slant-parallelogram rear derailleur, patented cable routing, anti-wear coating, indexed 5-7, GT/SP ref 10116, 40t capacity, max sprocket 34t, 313g (1989).`
+- **4569** `Simplex Fun Bike SX GT, France, 317 grams (Spec), GT/SP 10117, 313g, 40t, max 34t, Teflon-coated, internal pivot fixing`
+- **4570** `Simplex S002 T, France, 240 grams (Spec), 270 g in GT version, T/SP 11402, GT/SP 11403 (270g, 38t, max 32t), hanger plate 5122/150`
+- **4572** `Simplex S007 T, France, 257 grams (Spec)`
+- **4575** `Simplex AR 306, Prestige Cadet, France. Rear derailleur for children's bikes: 6T capacity, 2-3 speeds, 1/8in chain, fits all standard dropouts. Right control 2335 C (28mm clamp) or 2540 C (brazed-on), cable 2334 (117cm), sheath 594 (107cm)`
+- **4576** `Simplex Prestige Promotion, France, 158 grams (Spec)`
+- **4577** `Simplex Prestige Criterium (earlier version), France, 152 grams (Spec)`
+- **4578** `Simplex AR 532, Prestige Criterium (later version), France. Extra-light Criterium version of the AR 532 P (normal dropouts) and N (special dropouts): 32T capacity, 2-5 speeds, 3/32in or 1/8in chain. 155g`
+- **4579** `Simplex Raidexport 32 (version 1), France, 260 grams (avg)`
+- **4580** `Simplex Raidexport 32 (version 2), France, 240 grams`
+- **4581** `Simplex Raidexport 32 (version 3), France, 263 grams (Spec)`
+- **4583** `Simplex Prestige (variant version of AR637P/NI), France. AR 637 P fits standard fork ends, AR 637 NI every fork end with a gear hanger; 37T capacity (Holdsworthy 1976: 32T range, double-tension springs), 3-6 speed; levers 2950-2954. 246 g (Actual)`
+- **4599** `Simplex LJ2000 GT, France. Long-cage rear derailleur with offset upper body for short-chainstay frames, black anodised alloy, SP direct mount (Braun relay 3898 option), 14-36, 36x54, 40t, 298g; 280g (Actual)`
+- **4600** `Simplex LJ1000 T, France. Rear derailleur, T/SP, 30t capacity, max sprocket 30t. 257g (1975), 245g (1978, one figure for CP and T), 255g (1981).`
+- **4601** `Simplex LJ2000 T, France. Rear derailleur with offset (deporte) upper body for short-chainstay frames, black anodised alloy, chain guide, SP direct mount (Braun relay 3898 option), 14-30, 32t (26t / 14-24 with guide), 290g; 279g`
+- **4602** `Simplex LJ4000 CP (version 1), France. Lightweight Delrin rear derailleur, anodised alloy cage, chain guide, SP direct mount (Braun relay 1645L option), 14-26, 28t capacity (26t / 14-24 with guide), 173g; 173.5g (avg)`
+- **4603** `Simplex LJ4000 CP (version 2), France. Delrin and light alloy rear derailleur, CP/SP, 26t capacity, max sprocket 30t (1984). 177g (1978, one figure for CP and T), 170g (Sep 1981, 1984); velobase 183g (Spec).`
+- **4604** `Simplex LJ4000 CP (version 3), France, 181 grams (Spec)`
+- **4605** `Simplex LJ4000 T (version 3), France, 184 grams (Spec)`
+- **4610** `Simplex S005, Composit, France. Delrin rear derailleur for small-wheel cycles, Braun hanger via relay 2645 (9.5/10mm axle; 2645E for 8mm), 3-6 speed, 14-32 freewheel, 18t total capacity, 255g`
+- **4611** `Simplex S007 GT, France, 268 grams (Spec)`
+- **4613** `Simplex Selection Professionnel, France, 257 grams`
+- **4614** `Simplex SJ810 GT, France. Long-cage rear derailleur, 39t capacity, max sprocket 36t. GT/P 330g (1978), 332g (1981); GT/SP 296g (1981, printed as GT/P in 1984); 328.5g avg measured.`
+- **4615** `Simplex S0, France. Entry rear derailleur. 1978: S0/P 243g, 25t. 1979: S0/P (8mm axle option), S0/SP. Jan 1981: S0/P 246g, 26t, max 28t; S0/SP 216g; S0 E/P 246g, 15t, max 24t. Sep 1981: S0/P 250g, 28t.`
+- **4616** `Simplex S061 T, France. Double-sprung rear derailleur, 30t capacity, max sprocket 30t, 3-6 speed. T/P 287g (Sep 1981, 1982, 1984), T/SP 251g (Sep 1981).`
+- **4617** `Simplex SX810 T, France. Rear derailleur, Delrin/alloy cage, 30t capacity, max sprocket 30t. T/P 302g (1981); T/SP (no claw, for frames with a derailleur hanger) 266g (1981), matching velobase 266g (Spec).`
+- **4618** `Simplex SX100 GT, France. Delrin long-cage rear derailleur, Braun hanger via relay 3887 (SP direct-mount option), 3-6 speed, 14-36 freewheel, 36x54, 40t total capacity, 299g`
+- **4619** `Simplex SX200 T, France. Delrin rear derailleur, polished alloy outer link with decorative plate, chain guide, Braun relay 3887 (SP option), 14-30, 30t total capacity, 278g`
+- **4620** `Simplex SX410 GT, France. Long-cage rear derailleur, 39t capacity, max sprocket 36t. GT/P 336g (Sep 1981, 1984), GT/SP 300g (Sep 1981).`
+- **4621** `Simplex SX410 T, France. Rear derailleur, 30t capacity, max sprocket 30t. T/P 311g (1978), 315g (1981); T/SP 279g (Sep 1981, printed as T/P in 1984).`
+- **4622** `Simplex SX440 GT, France. Long-cage rear derailleur, alloy and steel, friction; 75 mm pulley centres; 287g measured. Early samples Z2 inside outer plate, later SIMPLEX outer (VeloBase v1-v3 merged). Peugeot GT/SP fitment 1986-89.`
+- **4625** `Simplex SX440 T, France. Short-cage rear derailleur, inline parallelogram, top normal, alloy and steel, max sprocket 28t, friction; 240-257g measured, 260g spec. Also all-white (city group with CLB, Nervar, Lyotard). VeloBase v1/v3 merged.`
+- **4629** `Simplex SX610 GT, France. Long-cage rear derailleur, 38t capacity, max sprocket 34t (36t in 1984). GT/P 332g (Sep 1981, 1982, 1984), GT/SP 296g (Sep 1981).`
+- **4631** `Simplex SX610 T, France. Rear derailleur, 28t capacity, max sprocket 28t. T/P 311g (Sep 1981, 1982), T/SP 275g (Sep 1981, printed as T/P in 1984).`
+- **4632** `Simplex SX630 GT, France, 297 grams (Spec), SX 630 GT/SPMB (Mountain Bike range), 300g, light alloy, 38t capacity, max sprocket 34t`
+- **4633** `Simplex SX630 T, France, 246 grams (avg), T/SP 217g, all light alloy, 28t capacity, max sprocket 28t`
+- **4634** `Simplex Tour de France (3 point star badge on pivot, SIMPLEX JUY Bte SGDG, plastic pulleys), France, 224 grams (Spec)`
+- **4636** `Simplex Tour de France (made in Germany), France, 223 grams (Actual)`
+- **4640** `Simplex Tour de France (SIMPLEX MADE IN FRANCE, steel pulleys), France, 227 grams (Spec)`
+- **4642** `Simplex Tour de France (wreath badge, SIMPLEX JUY Bte SGDG; plastic pulleys), France, 215 grams (Actual)`
+- **4643** `Simplex Tour de France (wreath badge, SIMPLEX, plastic pulleys), France, 368.5 grams (Spec)`
+- **4644** `Simplex Criterium, France. Prestige Criterium rear derailleur, grand luxe, for special dropouts (relay 2546 for standard ones): AR 537 NI in 1965 with 37T capacity, 3-5 speeds, 3/32in or 1/8in chain; AR 637 NI later`
+- **4645** `Simplex AR 637 NI, Criterium, France. Rear derailleur, professional racing series, 37-tooth capacity, for 3 to 6-speed freewheels and 3/32in or 1/8in chains, fits every fork end with a gear hanger; sold with clip-on levers 3005 / 3006 / 3007.`
+- **4646** `Simplex LJ1000 CP, France. Rear derailleur, CP/SP, 26t capacity, max sprocket 24t; won the 1975 Tour de France. 253g (1975), 245g (1978, one figure for CP and T), 240g (1981); 237g measured.`
+- **4647** `Simplex S001 T, Prestige, France. Rear derailleur, 30t capacity, max sprocket 30t. T/P 272g (1978, 1981), T/SP 236g for frames with a hanger (1981); 268g measured. Peugeot fitment to 1989 (1988 PH 8 SL / PH 18 SL / PH 50 S, 1989 Dauphine).`
+- **4648** `Simplex Selematic 5, France, 525 grams (Actual)`
+- **4650** `Simplex SLJ5000, France. Forged anodised alloy rear derailleur, SP direct mount (Braun relay 1645PL option), silver or gold; CP/SP 26t/24t, T/SP 30t/30t, GT/SP 39t/36t (1975 GT: 40t). CP 231g, T 235g, GT 238g (1975); 230g (1978)`
+- **4652** `Simplex SLJ5500 GT, France, 219 grams, merged with SLJ5500 (version 1), 1979-1984, 219 grams`
+- **4653** `Simplex SLJ6000 T, France. Super LJ for short-chainstay frames, offset upper body, anodised alloy, chain guide, 3-7 speed, 32t capacity / 14-30 (26t / 14-24 with chain guide); 241g (1975), T/SP 238g`
+- **4654** `Simplex SLJ6600 GT, France, 208 grams, GT/SP 208g, 39t capacity, max sprocket 36t`
+- **4655** `Simplex SLJ6600 T, France, 204 grams, T/SP 195g, 22t capacity, max sprocket 24t. Peugeot fitment to 1988 (PY 10 FC 1985, 1986, 1988).`
+- **4656** `Simplex SX300 T, France. Delrin rear derailleur, chromed LUXE finish, chain guide, Braun relay 3887 or SP direct mount, 14-30, 30t total capacity, 292g with hanger; 279g (Actual) direct-mount`
+- **4657** `Simplex SX100 T, France, 282 grams, T/P 282g, 30t capacity, max sprocket 30t, P only`
+- **4658** `Simplex SX110 T, France. Rear derailleur, 30t capacity, max sprocket 30t. T/P (integral claw, standard dropouts) 282g (1978), 283g measured; T/SP (no claw, for frames with a hanger) 246g (Sep 1981), approx. 248g measured.`
+- **4659** `Simplex SX2, France. Economy rear derailleur, Delrin pivot housings, all-black or all-white, 32t capacity, max sprocket 30t, 205g; matching model 32 front. 174g measured.`
+- **4660** `Simplex SX500 CP, France. Lightweight Delrin rear derailleur, anodised alloy cage, chain guide, SP direct mount (Braun relay 1645L option), 14-26, 28t capacity (26t / 14-24 with guide), 176g; 163g (Actual) without chain guide`
+- **5900** `Simplex (black & gold badge) variation 1, France, 337 grams (Actual)`
+- **5901** `Simplex SX 1500, France. Dural fluted seat post, 200mm, 26-27.2mm; 280g (1981), 283g (1984) in 26.6mm; velobase 268g.`
+- **5902** `Simplex (blue label), SLJ, France, 244 grams (Spec)`
+- **5904** `Simplex SLJ6164, France. All dural fluted seat post, 230mm, 25-27.2mm, 291g in 26mm (1984, 1989); 296g measured. Successor to SLJ4164.`
+- **6196** `Simplex (large plastic finger pads with cross-hatching), France, 84 grams (Actual), without bolt`
+- **6197** `Simplex single, France, 46.5 grams (avg). Variants: J. SIMPLEX on washer; SIMPLEX D on washer.`
+- **6200** `Simplex double (both levers on right), France, 70 grams (Spec)`
+- **6201** `Simplex double (both levers on right), France, 80 grams (Spec)`
+- **6203** `Simplex Cadet, France, 30 grams (Spec)`
+- **6204** `Simplex Cross Commande (friction), France, 82 grams`
+- **6207** `Simplex Click Shift Lever, France, 306 grams (Spec)`
+- **6209** `Simplex S3448, France. Delrin twin down-tube levers with square finger pads, clip 28/28.6mm (S3449 for 25.4mm), 71g (1984).`
+- **6210** `Simplex SJ (1st type), France, 71 grams (Spec)`
+- **6211** `Simplex SJ (3rd type), France, 65 grams (Spec)`
+- **6212** `Simplex SJ6311, France. Twin down-tube levers, clip 28-28.6mm, adjustable friction, 105.5g (1984); painted Zamac and steel (1984), chromed Zamac, ref 11353 (1989).`
+- **6216** `Simplex SXP 4506, France. Twin stem levers, clip 22mm (SXP 4504 for 20.7mm, 4505 for 21.2mm), 89g (1982), 86g (1984).`
+- **6217** `Simplex SXP (white), France, 70 grams`
+- **6218** `Simplex SXP-L (stem mount), France, 154 grams (Actual)`
+- **6219** `Simplex Alpha, France, 72 grams (Actual)`
+- **6222** `Simplex Criterium (2nd type with S wing logo and cable housing adjusters), France, 77 grams (Spec)`
+- **6223** `Simplex Criterium (3rd type with SIMPLEX wing logo), France, 70 grams (Spec)`
+- **6224** `Simplex Criterium (5th type with S logo), France, 104 grams (Spec)`
+- **6225** `Simplex Prestige (1st type, single), France, 31 grams (Spec)`
+- **6226** `Simplex Prestige (3rd type, stem mount), France, 62 grams (Spec)`
+- **6227** `Simplex Prestige (3rd type, single), France. 2335 right control (cable 2334 1.17m, sheath 594) and 2336 left control (cable 2338 0.70m, sheath 1786), 28mm clamp; Type, Luxe and Critérium versions. 36 grams (Spec)`
+- **6228** `Simplex Prestige (5th type with cable housing stop), France, 80 grams (Spec)`
+- **6229** `Simplex Prestige (6th type with cable housing adjusters), France, 82 grams (Spec)`
+- **6231** `Simplex MB2600, France. Mountain Bike thumb lever RH (MB2601 LH), painted Zamac, ratchet friction, bar clamp 22-23.8mm, 90g each (1984).`
+- **6234** `Simplex SLJ (1st type, double), France, 94 grams (Spec). Silver or gold anodised.`
+- **6238** `Simplex SLJ (3rd type, S logo on band), France, 71.67 grams (avg)`
+- **6239** `Simplex SLJ5057, France. Forged alloy retrofriction twin down-tube levers, clip 28/28.6mm, 88g (1984).`
+- **6240** `Simplex SLJ5057 (black anodized), France. Forged alloy retrofriction twin down-tube levers, clip 28/28.6mm (SLJ5047 for 25.4mm), 88g (Sep 1981, 1982).`
+- **6681** `Simplex Guidonstop, France, 496.1 grams (Spec)`
+- **7263** `Simplex SLJ A422, France. Double front derailleur, 14t, for brazed tunnel 4123 on 28/28.6mm tube; CX aero option (adapter 4580, boss 4587). 108g (Sep 1981, 1982, 1984). Peugeot fitment to 1986 (PRO 10).`
+- **7264** `Simplex SLJ A423, France. Triple version of SLJ A422, 24t, for brazed tunnel 4123 on 28/28.6mm tube, CX option (shim 4580). 119g (Sep 1981, 1982).`
+- **7266** `Simplex SXP 4557/4558, France, stem mount with ATAX lever supports, Delrin lever, simple friction, adjustable cable-housing stop (pair: 4557 left, 4558 right)`
+- **7267** `Simplex SXP 4555/4556, France, stem mount with ATAX lever supports, Delrin lever, simple friction, non-adjustable cable-housing stop (pair: 4555 left, 4556 right)`
+- **7268** `Simplex SXP L 4543/4542, France, stem mount with ATAX lever supports, light-alloy dressed lever, simple friction, non-adjustable cable-housing stop (pair: 4543 left, 4542 right)`
+- **7269** `Simplex SXP 4541/4540, France, stem mount with ATAX lever supports, light-alloy lever, simple friction, non-adjustable cable-housing stop (pair: 4541 left, 4540 right)`
+- **7277** `Simplex SLJ6000 GT, France. Super LJ for short-chainstay frames, offset upper body, long anodised alloy cage, 39t capacity (1975: 40t), 3-7 speed, max sprocket 36t; 244g (1975), GT/SP 250g`
+- **7278** `Simplex LJ4000 T (version 2), France. Delrin and light alloy rear derailleur, Delrin cage, T/SP, 30t capacity, max sprocket 30t, 3-7 speed. 177g (1978, one figure for CP and T), 179g (1981).`
+- **7279** `Simplex SX A23, France, 130 grams, Delrin housing, steel clip, double/triple, 24t inter-ring, clamp-on 28-28.6mm`
+- **7280** `Simplex SX A53, France, 142 grams, Delrin housing, steel clip, double/triple, 24t inter-ring, braze-on tunnel 4123 only`
+- **7282** `Simplex SLJ A503, France. Triple front derailleur (aka Super LJ 503), anodised light alloy housing and clip, silver or gold, 24t, clamp 28-28.6mm, 122.5g`
+- **7284** `Simplex SLJ A523, France. Triple front derailleur (aka Super LJ 523), anodised light alloy, silver or gold, 24t, bare cable only; brazed tunnel 4123 (1978-81), clamp 28-28.6mm (1984). 125g in all catalogues.`
+- **7285** `Simplex S3950, France, RH, clip fixing down tube 28/28.6mm (also 3953 for 25.4mm tube, 2953/2953G braze-on boss 599 RH/LH), Zytel lever, steel clip, adjustable friction, 47g`
+- **7286** `Simplex S3951, France, LH, twin clip fixing down tube 28/28.6mm (also 3955 for 25.4mm tube), Zytel lever, steel clip, adjustable friction, 51g`
+- **7287** `Simplex S3952, France, twin lever, clip fixing down tube 28/28.6mm (also 3954 for 25.4mm tube), Zytel lever, steel clip, adjustable friction, 80g; numbered 3962 (28/28.6mm) in 1975`
+- **7288** `Simplex S2954, France, LH lever, down tube, perforated clip, for frame with R/H lever boss already brazed-on, Zytel lever, adjustable friction, 44g`
+- **7289** `Simplex SP3510, France, RH lever, clip fixing to stem 22mm (also 3956 for 20.7mm, 3957 for 21.2mm), Zytel lever, adjustable friction, sold as S 3956 (20.7) / S 3957 (21.2) / S 3510 (22), Delrin, 48g`
+- **7290** `Simplex SP3511, France, twin levers, clip fixing to stem 22mm (also 3958 for 20.7mm, 3959 for 21.2mm (Jan 1981 poster misprint 3599)), Zytel lever, adjustable friction, sold as S 3958 (20.7) / S 3959 (21.2) / S 3511 (22), Delrin, 82g`
+- **7291** `Simplex SJ6010, France, RH, clip fixing down tube 28/28.6mm (also 6015 for 25.4mm tube), light alloy lever, 40g, adjustable friction`
+- **7292** `Simplex SJ6011, France, twin lever, clip fixing down tube 28/28.6mm (also 6016 for 25.4mm tube), light alloy lever, 65g, adjustable friction`
+- **7293** `Simplex SJ6013, France, braze-on boss 599 (french frames) RH (also 6014 LH; boss 4294 italian frames: 6020 RH, 6021 LH), light alloy lever, 23g, adjustable friction`
+- **7294** `Simplex LJ4010, France, RH, clip fixing down tube 28/28.6mm (also 4013 for 25.4mm tube), Delrin lever, 51g, retrofriction`
+- **7295** `Simplex LJ4012, France, twin lever, clip fixing down tube 28/28.6mm (also 4014 for 25.4mm tube), Delrin lever, 88g, retrofriction. A later Simplex catalogue gives 89g. VeloBase dates it 1975-83.`
+- **7296** `Simplex LJ4084, France, braze-on boss 599 (french frames) RH (also 4085 LH; boss 4294 italian frames: 4411 RH, 4412 LH), Delrin lever, 35g, retrofriction`
+- **7297** `Simplex SLJ5005, France, RH, clip fixing down tube 28/28.6mm (also 3939 for 25.4mm tube), forged light alloy anodized lever, 54g, retrofriction; the 2nd-type SLJ lever with a nub on the bottom of the barrel, 55g (Spec).`
+- **7298** `Simplex SLJ5007, France, twin lever, clip fixing down tube 28/28.6mm (also 3940 for 25.4mm tube), forged light alloy anodized lever, 94g, retrofriction; the 2nd-type SLJ lever with a nub on the bottom of the barrel, silver or gold, 95g (Spec).`
+- **7299** `Simplex SLJ5008, France, braze-on boss 599 (french frames) RH (also 5009 LH; boss 4294 italian frames: 5025 RH, 5026 LH), forged light alloy anodized lever, 38g, retrofriction`
+- **7300** `Simplex SXP 4189, France, RH lever, stem fitting 20.7-22mm, light alloy lever, Delrin housing, adjustable friction, without click`
+- **7301** `Simplex SXP 4190, France, twin lever, stem fitting 20.7-22mm, light alloy lever, Delrin housing, adjustable friction, without click`
+- **7302** `Simplex SXP-L 4191, France, RH lever, stem fitting 20.7-22mm, light alloy lever, Delrin housing, adjustable friction with clicking, luxe`
+- **7303** `Simplex SXP-L 4192, France, twin lever, stem fitting 20.7-22mm, light alloy lever, Delrin housing, adjustable friction with clicking, luxe`
+- **7304** `Simplex SLJ2615, France, handlebar control lever (Cross-Commande), RH fitting (also 2615G LH), light alloy, retrofriction, supplied with 3637L demultiplicator relay w/ LH tunnel, 82g each; 154g (Spec) pair`
+- **7305** `Simplex SLJ4164, France. All dural fluted anodised seat post, silver or gold, 25.5-27.2mm. 188mm, 193g (1978); 190mm, 196g in 26.6mm (1981); SLJ4164A 240mm. 1979 shafts 4163 195mm / 4163A 247mm.`
+- **7306** `Simplex DP210, France. Steel double chainwheel, 3 arms, detachable, 3/32in chain, 45-53t (1964, 1978: 45-52t). Rings 645-650, 1137, 999, 653; spider 992b for 5-arm cranks, elbow arm 998 for small-offset ones; riveted sets DP330 / 340 / 350. 430g (45x52).`
+- **7307** `Simplex DP211, France. Dural double chainwheel, 3 arms, detachable, 3/32in chain, 45-53t (1964, 1978: 45-52t). Rings 645b-650b, 1137b, 999b, 653b; spider 992b for 5-arm cranks, elbow arm 998 for small-offset ones. 235g (45x52).`
+- **7308** `Simplex SX1 T, France, Bronze range, T/P 200g, Delrin & steel, top pivot fixed/bottom sprung, 30t capacity, max sprocket 24t (30t via adjusting screw), also SP. Peugeot fitment 1986 (P 10 L, PH 20 M).`
+- **7309** `Simplex SLJ5500 CP, France, 1981 & 1984 catalogs: CP/SP 183g, forged light alloy, double-sprung, 26t capacity, max sprocket 30t, fitted to 1979 Peugeot PY 10 CP/LC; Peugeot fitment to 1986 (PRO 10, PY 10 M).`
+- **7310** `Simplex SLJ5500 T, France, 1981 & 1984 catalogs: T/SP 192g, forged light alloy, double-sprung, 30t capacity, max sprocket 30t`
+- **7311** `Simplex SLJ5500 GT/SP, France, 1981 & 1984 catalogs: GT/SP 201g, forged light alloy, double-sprung, 39t capacity, max sprocket 36t`
+- **7312** `Simplex SX A33, France. Triple version of SX A32, Delrin and steel, clamp 25.4/28/28.6mm, 132g; 24t capacity (1984), 20t (1989). 1989 refs: 10510 standard, 10520 black, 11405 grey, 10511 white.`
+- **7313** `Simplex SJ A103 MB, France, Mountain Bike range, 126g, light alloy & steel, for triple chainwheel, 24t capacity, clamp 28/28.6mm, with or without outer casing`
+- **7314** `Simplex S3445, France, 43g, RH clip down tube 28/28.6mm (S3447 for 25.4mm; braze-on S3443 RH / S3444 LH), Delrin, adjustable friction`
+- **7315** `Simplex SP2466, France, 44g, RH clip to stem 22mm (SP2467 for 20.7mm), Delrin, adjustable friction`
+- **7316** `Simplex SP2468, France, 75g, twin levers clip to stem 22mm (SP2469 for 20.7mm), Delrin, adjustable friction`
+- **7317** `Simplex SX8811, France. Delrin twin down-tube levers, clip 28/28.6mm, adjustable friction, 60g (1984); single RH SX8810.`
+- **7318** `Simplex SX8820, France, 19g, RH braze-on boss (also SX8821 LH, 19g), Delrin, adjustable friction`
+- **7319** `Simplex SJ6320, France. RH braze-on lever (SJ6321 LH), Zamac and steel, 42.5g. 1984: Silver Sport, painted, adjustable friction. 1989: chromed, simple friction, refs 11350/11351.`
+- **7320** `Simplex SJ6211, France, Silver Touring, 110g, twin levers clip down tube 28-28.6mm, painted Zamac lever & steel, rubber-covered, adjustable friction`
+- **7321** `Simplex SJ6220, France, Silver Touring, 46g, RH braze-on boss (also SJ6221 LH), painted Zamac lever & steel, rubber-covered, adjustable friction`
+- **7322** `Simplex SXP 4503, France. RH stem lever, clip 22mm (SXP 4501 for 20.7mm, 4502 for 21.2mm), Delrin and steel, adjustable housing stop, adjustable friction, 32g (1984).`
+- **7323** `Simplex SLJ5068, France. Forged alloy retrofriction RH braze-on lever (SLJ5069 LH) for Italian bosses 4294/4561, 35g (Sep 1981, 1984). 1989 refs 11015/11016.`
+- **7324** `Simplex SLJ5001 CP, France, 1979 parts book: CP/SP, shares body 3936 and pivot bolts with the SLJ5000 line (SLJ5500 uses body 4416)`
+- **7325** `Simplex SLJ5001 T, France, 1979 parts book: T/SP, shares body 3936 and pivot bolts with the SLJ5000 line (SLJ5500 uses body 4416)`
+- **7326** `Simplex SLJ5001 GT, France, 1979 parts book: GT/SP, shares body 3936 and pivot bolts with the SLJ5000 line (SLJ5500 uses body 4416)`
+- **7327** `Simplex SX A12, France. Push-rod front derailleur, double stops, hinged clip (1975: 25.4/28/28.6mm; 1978: 25.4mm only), 14t inter-ring (46t min big ring), large-capacity cage option 24t (50t min), 130g`
+- **7328** `Simplex SX A42, France, 14t double, 28-28.6mm tube (specify 25.4mm), 119g`
+- **7329** `Simplex SX A43, France, 24t triple, 28-28.6mm tube (specify 25.4mm), 119g`
+- **7330** `Simplex LJ A303, France, 24t triple, 28-28.6mm tube, 116g (triple version of LJ A302)`
+- **7331** `Simplex LJ A322, France, 14t double, 28-28.6mm tube, sideways action for tunnel 4123, 120g`
+- **7332** `Simplex LJ A323, France, 24t triple, 28-28.6mm tube, sideways action for tunnel 4123, 120g`
+- **7333** `Simplex SX3612, France, RH lever, clip down tube 28/28.6mm (SX4005 for 25.4mm, SX3008 braze-on RH), lever zamak (1975) / dural (1978), 60g`
+- **7334** `Simplex SX3613, France, twin lever, clip down tube 28/28.6mm (SX4007 for 25.4mm), lever zamak (1975) / dural (1978), 104g`
+- **7335** `Simplex SX3614, France, LH lever on double clip 28/28.6mm (SX4006 for 25.4mm, SX3008G braze-on LH), lever zamak (1975) / dural (1978), 64g`
+- **7336** `Simplex LJ4001, France, Delrin retrofriction lever LH on double clip 28/28.6mm (LJ4015 for 25.4mm, LJ4085 braze-on LH); numbered LJ4011 in 1975, 63g`
+- **7337** `Simplex SLJ5006, France, alloy retrofriction lever LH on double clip 28/28.6mm (SLJ3941 for 25.4mm, SLJ5009 braze-on LH), silver or gold, 67g`
+- **7338** `Simplex DP213, France, steel, double ring, 5-pin detachable, 28-50t, 3/32in chain, Touriste, sold as 213-214. Rings 694-696, 644, 643 (28-40t), 691-693, 1138 (44-50t); riveted sets DP400 48x36, DP410 48x38, DP420 48x40. 405g (28x50)`
+- **7339** `Simplex DP215, France, dural, double ring, 5-pin detachable, 28-50t, 3/32in chain, Touriste. Rings 694b-696b, 644b, 643b (28-40t), 691b-693b, 1138b (44-50t). 195g (28x50)`
+- **7340** `Simplex 4160, France, all dural seat pillar (not fluted), 188mm (4160A 240mm), 197g, 25.5 and 26-27.2mm`
+- **7341** `Simplex SLJ5055, France, retrofriction lever RH, clip down tube 28/28.6mm (SLJ 5045 for 25.4mm), forged anodised alloy, 51g; replaces SLJ5005`
+- **7342** `Simplex SLJ5058, France, retrofriction lever RH for braze-on boss 599 (SLJ 5059 LH), forged anodised alloy, 35g; replaces SLJ5008`
+- **7343** `Simplex SXP 4562, France, RH stem lever 22mm (4564 for 21.2mm, 4566 for 20.7mm), non-adjustable housing stop, light alloy lever, Delrin housing`
+- **7344** `Simplex SXP 4563, France, twin stem lever 22mm (4565 for 21.2mm, 4567 for 20.7mm), non-adjustable housing stop, light alloy lever, Delrin housing`
+- **7345** `Simplex FW200, France, 20in BMX front wheel, glass-fibre polyamide 6/6, light alloy hub, axle 125 or 132mm (92 or 96mm over locknuts), 1400g; pair PW200; yellow/red/blue/black/white`
+- **7346** `Simplex RW200, France, 20in BMX rear wheel, glass-fibre polyamide 6/6, light alloy hub, freewheel thread 34.7x1.00 ISO or 1.37x24 BSA, axle 150 or 156mm (110 or 120mm over locknuts), 1438g; pair PW200`
+- **7347** `Simplex FW201, France, 20in BMX front wheel with drum brake, glass-fibre polyamide 6/6, light alloy hub, axle 125 or 132mm (92 or 96mm over locknuts), 1596g; pair PW201; five colours`
+- **7348** `Simplex RW201, France, 20in BMX rear wheel with drum brake, glass-fibre polyamide 6/6, freewheel thread 34.7x1.00 ISO or 1.37x24 BSA, axle 150 or 156mm (110 or 120mm over locknuts), 1640g; pair PW201`
+- **7349** `Simplex SX650, France, Touring set, ref 11406, slant parallelogram, double-sprung, light alloy and steel, 300g, 38t, max 32t, indexed 5-6 / non-indexed 3-7`
+- **7350** `Simplex SX A202, France, Touring set, ref 11407, double, 14t, half-collar 28-28.6mm, light alloy and steel, 123g`
+- **7351** `Simplex SX A203, France, Touring set, ref 11408, triple, 20t, half-collar 28-28.6mm, light alloy and steel, 140g`
+- **7352** `Simplex SJ A303, France, Forêt set, ref 10599, triple, 20t, 28-28.6mm, anti-wear coated light alloy, 145g`
+- **7353** `Simplex SJ A Fun Bike, France, Fun Bike set, ref 11409, triple, 20t, 28-28.6mm, Tennifer-treated cage, 145g`
+- **7354** `Simplex SX5810, France, SX 58 series, RH clip 28mm (SX5822 LH), acetal resin, adjustable friction; black 11330/11334, white 11340/11344`
+- **7355** `Simplex SX5811, France, SX 58 series, twin clip 28mm, acetal resin, adjustable friction; black 11331, white 11341`
+- **7356** `Simplex SX5820, France, SX 58 series, RH braze-on (SX5821 LH), acetal resin, adjustable friction; black 11332/11333, white 11342/11343`
+- **7357** `Simplex SXP5803, France, SX 58 series, RH stem clip 22mm, acetal resin, adjustable friction; black 11312, white 11319`
+- **7358** `Simplex SXP5806, France, SX 58 series, twin stem clip 22mm, acetal resin, adjustable friction; black 11315, white 11322`
+- **7359** `Simplex SJ6310, France, SJ 63 series, RH clip 28mm (SJ6322 LH), chromed Zamac, simple friction; refs 11352/11354`
+- **7360** `Simplex MB2700, France, RH handlebar thumb lever (MB2701 LH), acetal resin; refs 11264/11265`
+- **7361** `Simplex SX Index, France, indexed push-pull levers, acetal resin, black/white/grey: RH braze-on 11450-2, RH clip 28mm 11430-2, RH 22mm 11410-2, twin 28mm 11440-2, twin 22mm 11420-2, LH braze-on 11333/11343/11455`
+- **7362** `Simplex IR8020, France, IR 80 indexed push-pull lever, RH braze-on (IR8021 LH), black; refs 11500/11505`
+- **7363** `Simplex ERGO 2900, France, ERGO 29 indexed push-pull lever under 22mm bar, RH (ERGO 2901 LH), aluminium and resin, adjustable position; refs 11510/11511`
+- **7364** `Simplex Free Style Mod 300, France, 20in freestyle wheel, glass-fibre polyamide 6/6, high-range hub`
+- **7365** `Simplex Free Style Mod 400, France, 20in freestyle wheel, glass-fibre polyamide 6/6, economical hub`
+- **7366** `Simplex 5/6-speed index freewheel, France, 5 or 6 speed, 14x24, 14x28 or 14x32, 5.45mm pitch for indexing`
+- **7367** `Simplex S002 GT, France, GT/SP ref 11403, double articulation, 270g, 38t capacity, max sprocket 32t, indexed 5-6 / non-indexed 3-7, hanger plate 5122/150 for stamped dropouts`
+- **8353** `Simplex SX200 GT, France. Delrin long-cage rear derailleur, polished alloy outer link with decorative plate, Braun relay 3887 (SP option), 14-36, 36x54, 40t total capacity, 286g`
+- **8354** `Simplex SX300 GT, France. Delrin long-cage rear derailleur, chromed LUXE finish, Braun relay 3887 (SP option), 14-36, 36x54, 40t total capacity, 300g`
+- **8355** `Simplex SX400 T, France. Rear derailleur with polished alloy body, chain guide, Braun relay 3887 (SP option), 14-30, 30t total capacity, 307g`
+- **8356** `Simplex SX400 GT, France. Long-cage rear derailleur with polished alloy body, Braun relay 3887 (SP option), 14-36, 36x54, 40t total capacity, 315g`
+- **8357** `Simplex SX500 T, France. Lightweight Delrin rear derailleur, anodised alloy cage, chain guide, SP direct mount (Braun relay 1645L option), 14-30, 30t total capacity, 179g`
+- **8358** `Simplex SX500 GT, France. Lightweight Delrin long-cage rear derailleur, anodised alloy cage, SP direct mount (Braun relay 1645L option), 14-36, 36x54, 40t total capacity, 182g`
+- **8359** `Simplex LJ1000 GT, France. Long-cage version of the LJ1000, polished alloy, SP direct mount (Braun relay 1645L option), 14-36, 36x54, 40t total capacity, 265g`
+- **8360** `Simplex LJ3000 T, France. Rear derailleur with polished alloy body, chain guide, SP direct mount (Braun relay 1645 option), 14-30, 30t total capacity, 284g`
+- **8361** `Simplex LJ3000 GT, France. Long-cage rear derailleur with polished alloy body, SP direct mount (Braun relay 1645 option), 14-36, 36x54, 40t total capacity, 292g`
+- **8362** `Simplex LJ4000 T (version 1), France. Lightweight Delrin rear derailleur, anodised alloy cage, chain guide, SP direct mount (Braun relay 1645L option), 14-30, 30t total capacity`
+- **8363** `Simplex LJ4000 GT (version 1), France. Lightweight Delrin long-cage rear derailleur, anodised alloy cage, chain guide, SP direct mount (Braun relay 1645L option), 14-36, 36x54, 40t total capacity, 184g`
+- **8368** `Simplex RS 3, France, chromed steel riveted double chainwheel, standard 3-arm fixing, 46x49, 46x50, 47x50, 45x52, 47x52 (1965: 46x49, 47x50, 47x52, sold as DP330 / 340 / 350 in 1964); 380g (46x50)`
+- **8369** `Simplex VS 3, France, chromed steel bolted double chainwheel, standard 3-arm fixing, 44x46 (1965: 46x49, 47x50, 47x52); 300g`
+- **8370** `Simplex RS 5, France, chromed steel riveted double chainwheel, standard 5-arm fixing, 36x45 to 47x52 (1965: 48x36, 48x38, 48x40, sold as DP400 / 410 / 420 in 1964); 445g (47x50)`
+- **8371** `Simplex 3 VS 3, France, chromed steel bolted triple chainwheel, standard 3-arm fixing, 44x47x50, 45x48x52, 46x49x53; 580g (45x48x52)`
+- **8375** `Simplex SLJ 3639, France, Super LJ light-alloy seat post, polished tube and cradle, forged chromed clamps, 188mm (3639A 240mm), 26 to 27.2mm, silver or gold, 244g (26.8mm); aka TS3640, black & gold badge`
+- **8793** `Simplex AR 513, Mini-Prestige, France. Rear derailleur, 13-tooth capacity, no front changer, for mini-cycles, play-bikes, hi-risers and juvenile cycles; fork-end bracket 3197 for 9.5mm hub axles, 3197 E for 8mm; Stick-shift levers 2960 / 3003`
+- **8794** `Simplex AV 3, Super-Competition, France. Front changer for double and triple rings in the professional racing series with the Criterium, 37-tooth capacity; clip-on levers 3005 / 3006 / 3007`
+- **8833** `Simplex 2337 / 2532, Prestige twin control, France. Coupled right and left controls (2532 A / 2532 C from 1965) on one double clamp, 28mm, cables 2334 / 2338, sheaths 594 / 1786; 1964 Luxe with tunnel clamp 2113, Criterium with 2343 relay`
+- **8834** `Simplex 2346 / 2540, Prestige brazed-on controls, France. Right 2346 (1964) / 2540 A and left 2346 G (1964) / 2540 GA brazed-on controls, on base 599; the left 2346 G uses parts 2323 G and 2281 B`
+- **8835** `Simplex T.S. 530, France. Seat post in seven diameters: 26, 26.2, 26.4, 26.6 (1965), 26.8, 27 and 27.2mm`
+- **8837** `Simplex 2530 / 2531, Prestige controls, France. Right 2530 A / C and left 2531 A / C clamp controls, 28mm (left 2541 A for 26-28mm); cables 2334 (117cm) and 2338 (70cm, 2330 on the 2541 A), sheaths 594 and 1786; C versions are grand luxe`
+- **8838** `Simplex VS 5, France, chromed steel bolted double chainwheel, standard 5-arm fixing, 46x49, 47x50, 47x52`
+- **9692** `Simplex AR 642 P, Maxi-Prestige, France. Long-cage, wide-range Prestige for 5/6-speed freewheels: 14-34T freewheel, 22T chainwheel difference, standard forkends only; 10 3/4 oz. Sold as "Simplex Maxi" on the 1973-76 Raleigh Gran Sport DL 160.`
+- **10052** `Simplex SX640 T, France. Racing rear derailleur, standard cage, max sprocket 28t, T/SP direct-mount version; concealed rear pivot, die-cast alloy housing, stainless-steel inner cage plate, Zytel pulleys, 7-speed. 263g measured.`
+- **10053** `Simplex SX640 GT, France. Long-arm (GT) version of the SX640 for triples, GT/SP direct-mount version; concealed rear pivot, die-cast alloy housing, stainless-steel inner cage plate, Zytel pulleys, 7-speed. 440 / 640 range 260-290g, 28-40t capacity.`
+- **10054** `Simplex SX2000, France. Seat post with black flutes and cradle support, 26.4 / 26.8 / 27.2mm, 220mm long, 290g.`
+
 ## Rigidex specimen identification — 2026-12-02
 
 Applied and validated the four Rigidex corrections on 2026-12-02. The specimen evidence resolves the identities left open in the 1953–54 and 1960 reviews. The update retained each recorded year range and switched 4553 to catalogue source 566. The photographed Rigidex 35 variants retain source 1.
