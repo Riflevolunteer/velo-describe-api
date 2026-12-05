@@ -6226,7 +6226,7 @@ were discarded after validation; provenance is retained above.
   Wolber Pro (vs 6923 Neo Pro, 1978); MAFAC Racer (velobase 1952-69 version); Sedis "Sedis /
   Peugeot" chain (vs 1398 Sedis Gold).
 
-## Bike Nashbar catalogue No. 27 — 1983 (archive.org) — transcribed 2026-12-05, not yet diffed
+## Bike Nashbar catalogue No. 27 — 1983 (archive.org)
 
 - Source: [Internet Archive `bike-nashbar-27`](https://archive.org/details/bike-nashbar-27), mirrored as [bikecatalogs.com document 6124](https://www.bikecatalogs.com/document/6124). 43-page PDF with an unusable OCR layer, so it was read visually. PDF p. 2 prints `Copyright 1983 Bike/Sports Nashbar`, and p. 3 says catalogue 27 goes out of date with catalogue 28. The archive record dates it c. 1982. Printed page numbers match PDF pages 2–37; PDF p. 38 is unnumbered and pp. 39–43 are printed f2–f6. Same retailer as Bike Warehouse No. 12, 16 and 21 (sources 246, 360, 315). Not registered in `data_source` yet.
 - Method: each page was rendered at 230 dpi in four tiles and transcribed by subagents in four page batches. The 322 entries cover 277 distinct brand and stock-number pairs; 45 items are printed on two pages. Readings are 277 high, 43 medium and 2 low confidence. PDF p. 20 was compared with its page overview and p. 25 was read directly at 230 dpi.
@@ -6237,7 +6237,34 @@ were discarded after validation; provenance is retained above.
 - Statements in the catalogue: the Sugino Aero Mighty `Replaces the Mity Compe & Custom` (p. 23); Super Champion rims are headed `NOW MADE BY WOLBER` (p. 28); Zeus parts are special order (p. 21).
 - Readings to confirm before use: the Super Record crankset stock number on p. 20 (CA-K-1048/A-X or 1049/A-X); Zeus braze-on levers ZU-20900 or 20800 on p. 21; Campagnolo track hub CA-1036/2-X on pp. 20 and 31; Dia-Compe DC-730G on p. 15; the Avocet prices on p. 14. The catalogue prints two prices for Zeus ZU-27000-X (pp. 15 and 21) and for the Super Record brakesets (pp. 15 and 20).
 - The SR block is recorded in the [SR notes](sakae-ringyo.md#brand-level-link-demand-and-source-search--2026-12-05-read-only). The Super Apex cranks, chainrings and bottom brackets appear on both pp. 22 and 25.
-- Status: listing only. No comparison with `component_detail`, no SQL and no database changes.
+- Transcribed 2026-12-05. Printed p. 28 spells the Wolber tubular `Touresta Renforce`; pp. 19, 24 and 28 were re-read at 150 dpi and agree with the transcription.
+
+### Comparison with `component_detail` — 2026-12-05, proposal prepared, not applied
+
+Compared 288 distinct items (the three groupset entries were left out) by maker and model: a script proposed candidate rows and each exception was then checked by hand against row titles, dates and descriptions. Most items already have a row whose dates include 1983, largely from the makers' own catalogues: every Shimano 600 EX, Dura-Ace EX, Dura-Ace AX and 600 AX part, the Campagnolo range apart from the two rows below, and SunTour apart from Superbe Tech S.
+
+Proposed changes, 26 rows, all with `source_ref` to a new `data_source` row `Bike Nashbar catalogue No. 27 (1983)`:
+
+| Change | Rows (current end year) |
+|---|---|
+| `year_to` to 1983 | SR 5859 Custom-P5A 190 mm, 7908 ASP, 7901 Apex stem, 2913 World Randonneur, 3929 SP-200, 7882 Super Apex bottom bracket (all 1982); Avocet hubs 3189 Model I (1981) and 3191 Model II low flange (1982); OMAS 97 Titanio bottom bracket and 3067 Superlight headset (both 1980); Zeus 4049 2000 pedals, 5946 Criterium seatpost, 9824 braze-on levers 20900 (all 1982); Campagnolo 1235 chainrings 753 (1980) and 5989 braze-on levers 1013/5, 1013/6 (1982); Super Champion 5189 Record du Monde (1981); Rigida 10015 Rigi-Alu (1981); Wolber 9023 Team Corsa (1982), 9027 Leader (1981), 9022 Touriste Renforce (1981), 6947 W20 (1982); Hutchinson 10010 Sprint Anticrevaison (1981); Specialized 6859 Commuter (1980); Cycle Pro 9097 National tubular (1981) |
+| `year_from` 1984 to 1983 | SunTour 4761 RD-4700 Superbe Tech (S), listed on p. 19 under a NEW Superbe Tech heading |
+| Dates NULL to 1983–1983 and description | KKT 3772 Pro Vic II, marked NEW on p. 24. Old description `KKT/Kyokuto Pro Vic II, Japan` |
+
+The OMAS rows are matched by description: the catalogue prints no model name, and its text repeats the 1980 wording of 97 and 3067. No bike generator override conflicts with these dates.
+
+Left unchanged, with reasons:
+
+- Several rows fit and the listing does not choose: Zeus 2000 crankset (2023, 2024, 2025); SR Swan stem (printed 230 mm, rows are 210, 135 and 165 mm) and All-Rounder bar; Dia-Compe `Gran Compe Pro-Superbe` sidepulls (9105 or NGC400 694); Ambrosio Montreal; National touring clincher; Avocet saddles printed as Mens and Womens Model I and II.
+- Printed name does not establish the row: Sugino `Aero Tour` against 1964 `AT`; Clement `Futura Invulnerable` (290 g, puncture-proof casing) against 9262 Futura (1985–88, kevlar, 320 g); Cycle Pro touring saddle marked NEW with a nylon shell against the 1981 leather saddle 10021; SunTour sealed small-flange hubs marked NEW against BH-4600 / BH-4700 (1984–85).
+- No model name printed: Araya aerodynamic clincher and tubular rims; the new Ambrosio clincher rim; Mafac dual-cable lever; Cinelli buffalo-hide saddle; Colnago-branded parts.
+- Regina 2168 `CX (6 speed)`, undated with four links, sits beside 2169 `CX/CX-S (6 speed)`, 1980–88. The catalogue marks the CX freewheel and chain NEW in 1983. This is a duplicate and start-date question for a Regina review.
+- The SunTour UltraLite and Campagnolo alloy freewheels are both transcribed at 161 g. Confirm the UltraLite figure on the scan before using it.
+
+Possible additions, each identified by this listing and with no existing row: Specialized Stumpjumper mountain tyre (p. 29), Specialized Channel-Seal sealed headset and steel headset (p. 10), SunTour UltraLite six-speed alloy freewheel (p. 18), Sugino Aero Maxy FE (p. 23), Michelin 50 (p. 29), Cycle Pro Maxima headset (p. 10) and small-flange hubs (p. 31), Zeus aluminium track cogs 28450 (p. 21). None is prepared.
+
+Link effect: a search of unlinked 1982–85 bike specs for the affected models found two. The 1983 Miyata `SR CT-P5A pillar` still has two length rows to choose from (5859, 5860). The 1983 Peugeot `Michelin Chevron gumwall 27 x 1 1/4` resembles the Michelin 50 entry (`Chevron tread`, 27 x 1 1/4) without naming it. The catalogue adds date evidence and no direct links.
+
 
 ## Bike Nashbar catalogue — Spring 1988 (Google Drive scan, data_source 422), 2026-11-16
 
