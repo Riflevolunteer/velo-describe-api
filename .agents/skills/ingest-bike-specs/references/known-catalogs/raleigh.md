@@ -645,7 +645,8 @@ Task-created original-panel download, SQL and comparison files removed.
   2526 front SIS, RD 4516, HP 3106, FH 3573, BR 7211, FC 1835, PD 3976); 105 =
   the 1050 SIS series (FD 2462, RD 4449, FC 1778 incl. Biopace, PD 3953, hubs
   FH-1050 3523 since every 105 bike lists a cassette; the 1987 load used HB-1050
-  3524); Deore = MT60 (FD 2496, RD 4487); Randonneur FC-M730 1810, Maillard
+  3524; since 2026-12-05 the four 1988 `Hubs` links use combined row 12949,
+  see [combined freehub rows](../../../ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#combined-freehub-rows-and-link-move--applied-2026-12-05)); Deore = MT60 (FD 2496, RD 4487); Randonneur FC-M730 1810, Maillard
   600 CX 3392 (only row, dated 1980), Brooks Professional pre-softened 5295;
   PD-T100 3952; Cinelli 64 80's 2802, Cinelli 1E 6490 (dated 1980-86, only
   row), Selle Italia Turbo Special 5519 (dated 1990, only row). Team
@@ -682,7 +683,8 @@ Task-created original-panel download, SQL and comparison files removed.
   added: Gemini 6 / Gemini 18 ("city bike styling", full mudguards and
   carrier: hybrid, as 1988) and the frame-only types 8901-8906 (framesets).
 - Overrides (1989 Raleigh block per category): 105 moves to the 1051 parts
-  for the 7-speed bikes (RD-1051 4450, FH-1051 7640, FC-1051-BP 7639; Delta
+  for the 7-speed bikes (RD-1051 4450, FH-1051 7640, moved 2026-12-05 to
+  combined row 12950 with the six-speed Royal, FC-1051-BP 7639; Delta
   pedals PD-1051 3954 via a bike-keyed 'shimano 105' entry); FD-1050 2462 and
   HP-1050 3083 stay (no 1051 rows). The 1988 'shimano 105 sis indexed' rear
   range was narrowed to 1987-88 + 1989 -> 4450. Santé rear -> RD-5001 4535 (the

@@ -1798,10 +1798,10 @@ const COMPONENT_OVERRIDES = {
     'sansin ce 60 qr retention snap': [{ bike: '100', from: 1987, to: 1987, id: 9007 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'sansin ce 60 qr': [{ bike: '112', from: 1987, to: 1987, id: 9007 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'sansin ce 60 sealed': [{ bike: '312', from: 1987, to: 1987, id: 9007 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano new 105 sealed': [{ bike: '712', from: 1987, to: 1987, id: 3523 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
+    'shimano new 105 sealed': [{ bike: '712', from: 1987, to: 1987, id: 3524 }], // 1987 Miyata 712: HB-1050-R / HB-1050-F pair; the chart prints a threaded Z-012 freewheel.
     'shimano new 600ex': [{ bike: 'Carbon Tech 1000', from: 1987, to: 1987, id: 3539 }, { bike: 'Omnium', from: 1987, to: 1987, id: 3539 }, { bike: '912', from: 1987, to: 1987, id: 3539 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour superbe pro': [{ bike: 'Aero Miyata', from: 1987, to: 1987, id: 3617 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano new dura ace': [{ bike: 'Carbon Tech 5000', from: 1987, to: 1987, id: 7207 }, { bike: 'Carbon Tech 3000', from: 1987, to: 1987, id: 7207 }, { bike: 'Team Miyata', from: 1987, to: 1987, id: 7207 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
+    'shimano new dura ace': [{ bike: 'Carbon Tech 5000', from: 1987, to: 1987, id: 12951 }, { bike: 'Carbon Tech 3000', from: 1987, to: 1987, id: 12951 }, { bike: 'Team Miyata', from: 1987, to: 1987, id: 12951 }], // 1987 Miyata: FH-7400-6/7 / HB-7400-F; see known-catalogs/miyata.md.
     'shimano 600 ex': [{ bike: '912', from: 1983, to: 1983, id: 3540 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'sunshine pro am': [{ bike: '1200', from: 1983, to: 1983, id: 8983 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour superbe': [{ bike: 'Pro Miyata', from: 1983, to: 1983, id: null }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
@@ -1884,8 +1884,8 @@ const COMPONENT_OVERRIDES = {
     'campagnolo victory': [{ from: 1984, to: 1987, id: 3281 }], // Rekord 920: Victory 422 (low flange), as 'campagnolo new victory'
     // 1989 Raleigh (UK Lightweights catalogue, issue Jan 89): Santé 5000, 600 Ultegra 6400, 105 = 1050 / 1051 (7-speed) parts, Sport LX A452, Exage Action A350,
     // Deore XT II M732, Deore II MT62, Mountain LX M452, Exage Trail M350, Deore MT60.
-    'shimano 105 q r': [{ from: 1989, to: 1989, id: 7640 }], // Quadra II / Royal: FH-1051-6/7 (cassette)
-    'shimano 105 q r colour': [{ from: 1989, to: 1989, id: 7640 }], // Delta: as above
+    'shimano 105 q r': [{ from: 1989, to: 1989, id: 12950 }], // Quadra II / Royal: FH-1051-6/7 / HB-1050-F (cassette)
+    'shimano 105 q r colour': [{ from: 1989, to: 1989, id: 12950 }], // Delta: as above
     'shimano ultegra q r': [{ from: 1988, to: 1991, id: 3534 }], // Road Ace Select: FH-6400 / HB-6400-F
     'shimano a450 alloy q r': 3573, // Elix (cassette): FH-A450
     'shimano deore xt ii q r': 3551, // Avanti: FH-M732 / HB-M730-F, Deore XT-II
@@ -1894,7 +1894,7 @@ const COMPONENT_OVERRIDES = {
     // 1988 Raleigh (UK Lightweights catalogue, issue Jan 88): 1988 group rows (Santé 5000, 600 Ultegra 6400, Exage Sport A450, 105 = the 1050 SIS series, Deore = MT60).
     'shimano santé': [{ from: 1988, to: 1989, id: 3580 }], // Record Ace Moderne: FH-5000 / HB-5000
     'shimano ultegra quick release': [{ from: 1988, to: 1991, id: 3534 }], // Road Ace Select: FH-6400 / HB-6400-F
-    'shimano 105 quick release': [{ from: 1987, to: 1989, id: 3523 }], // FH-1050 (every 1988 105 bike has a cassette; HB-1050 3524 is the screw-on pair)
+    'shimano 105 quick release': [{ from: 1987, to: 1989, id: 12949 }], // FH-1050 / HB-1050-F (every 1988 105 bike has a cassette; HB-1050 3524 is the screw-on pair)
     'exage a450 quick release': 3573, // Corsa (cassette): FH-A450, Exage Sport
     'maillard 600cx sealed bearing quick release': 3392, // Randonneur: Maillard 600 CX (only row, dated 1980)
     'shimano 6400 ultegra': [{ from: 1989, to: 1989, id: 3534 }], // 1989 Peugeot (FR) Galibier: FH-6400 / HB-6400-F

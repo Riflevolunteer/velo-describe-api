@@ -935,6 +935,10 @@ clear the 1000's Gearing value in the source CSV.
   runs 1983-1987; one Shimano entry covering four reaches, as for the 1984-86 links).
   The [912 review](#912-component-link-review--2026-11-30) corrected its
   aero levers to BL-6209 and recorded the unresolved rear assembly.
+  **2026-12-05:** the three Dura-Ace `Hubs` links moved from FH-7400 7207 to
+  combined row 12951, and the 712's `New 105 Sealed` hubs were corrected from
+  FH-1050 3523 to the threaded pair 3524 because its cluster is the Z-012
+  freewheel. See [combined freehub rows](../../../ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#combined-freehub-rows-and-link-move--applied-2026-12-05).
   Forced null: Aero's split disc / ADX-4 rim cell, XC-Sport IC
   shifter (integrated lever), DC-983D, SunTour "RD 2000".
 - Left unlinked at ingestion: Alpha 3000 SS / GX (see the Triton review below), TY 60,
