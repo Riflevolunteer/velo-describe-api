@@ -19,6 +19,10 @@ retain the maker as plain text and leave `component_id` NULL. Apply this rule
 to explicit overrides as well as automatic matches. Details and the live
 rows affected are in the [cross-catalogue audit](known-catalogs/cross-catalog-notes.md#maker-only-bike-spec-link-audit--2026-11-30).
 
+## 1983 Dutch Peugeot PSVN 10 hubs
+
+Keep hub spec **11817** as `Maillard Competition` with a NULL link. The term covers both hubs, and the catalogue identifies the Helicomatic rear system without giving the exact front and rear variants. The scoped generator override records the decision. [Fitment evidence and validation](known-catalogs/peugeot.md#psvn-10-hub-and-ph-15-front-derailleur-evidence--2026-12-05).
+
 ## Colnago-specific OEM specs
 
 The user declined catalogue-specific component records for the 1979 3ttt

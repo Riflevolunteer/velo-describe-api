@@ -1826,7 +1826,11 @@ const COMPONENT_OVERRIDES = {
     'maillard normandy dural low flange simplex sx quick release': [{ from: 1980, to: 1980, id: 8137 }], // 1980 Peugeot (NL) PK 65 lady: Normandy small flange Q/R, as the PKN / PFN / PBN 10
     'maillard competition qr': [{ from: 1984, to: 1984, id: 8136 }], // 1984 Raleigh Classic 15 / Record Ace 12: Normandy small flange de-luxe competition, as the 1984 Competition 12
     'maillard competition ground axle cones': [{ from: 1983, to: 1983, id: 3389 }], // 1983 Peugeot (NL) PVN 10: Luxe Competition (red, low flange), as the 1980 / 1982 PVN 10
-    'maillard competition': [{ from: 1983, to: 1983, id: 3389 }], // 1983 Peugeot (NL) PSVN 10: Luxe Competition, as the 1982 PSV 10 S
+    'maillard competition': [
+      // 1983 Dutch PSVN 10: the combined hub spec includes a Helicomatic rear.
+      { from: 1983, to: 1983, bike: 'PSVN 10', id: null },
+      { from: 1983, to: 1983, id: 3389 },
+    ],
     'atom alloy small flange front and rear qr': [{ from: 1986, to: 1986, id: 3183 }], // 1986 Peugeot (US) Avoriaz / Iseran: Atom low flange, as the 1986 Falcons (3183 year_to 1983 -> 1987)
     'atom alloy': [{ from: 1986, to: 1986, id: 3183 }], // 1986 Peugeot (US) Corbier, as the 1987 Corbier "Atom alloy, small flange"
     'sansin gyro master sealed qr': [{ from: 1986, to: 1986, id: 3601 }], // 1986 Miyata 710: Sunshine Gyro-Master, as the 1985 Raleigh Prestige
