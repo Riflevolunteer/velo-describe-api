@@ -4,6 +4,17 @@
 
 Handlebar spec **6890** `ITM Pro` was cleared from 2854 ITM ITALIA-Pro (black). The Signature 2 is a mountain bike, and 2854 is a road drop bar. The `itm pro` override now returns NULL. The Deore XT headset, brake, derailleur, pedal and cassette variants remain flagged. [Evidence, validation and reversal](cross-catalog-notes.md#road-ace-and-signature-2-corrections--applied-2026-12-05) · [Open variants](cross-catalog-notes.md#links-flagged-for-review--2026-12-05-second-round).
 
+## 1987 Brava rear hub attachment — verified 2026-12-06
+
+Hub spec **1294 → 3524**, the conventional HB-1050-R / HB-1050-F pair, is supported. No links changed.
+
+- The [1987 Bianchi US table, PDF p. 15](https://www.velobase.com/CatalogScans/1987Bianchi.pdf#page=15) prints `Shimano N105, Asahi stainless` under Hubset and spokes and `Shimano N105 silver 14-24T, Shimano UG-2` under Freewheel and chain, re-read in this pass.
+- Shimano's August 1986 catalogue (source 74, 1987 model year) lists the FH-1050-6 freehub on [scan 17](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1986_scan_17_main_image.jpg) with `Steel • Black Finish (Sprocket)` and three standard sets, 13–21T, 13–24T and 13–28T. A silver 14–24T cluster matches neither the finish nor a standard set.
+- [Scan 16](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1986_scan_16_main_image.jpg) prints for SL-1050 `Use SIS with RD-1050 Rear Derailleur/FH-1050 Freehub or MF-Z012 Freewheel`. MF-Z012 **7209** is recorded as brown or silver in 14–24T and 14–28T.
+- The same Bianchi table prints the parallel wording `Shimano N600 silver 24-24T` for the Squadra, whose hubs are Ofmega Nuovo Mondial. That cluster can only be a threaded freewheel.
+
+Freewheel spec **1296** stays unlinked: the table prints N105, not a freewheel code, and silver MF-6208-6 **2218** is not excluded. The same reasoning is a lead for the Limited hub spec **1254**, which prints `Shimano N600 silver 14-24T`; there the 600EX cassette is also silver, so finish does not separate FH-6208 from a threaded rear and the spec stays unlinked. See the [Limited and Squadra review](#limited-and-squadra-600-hubfreewheel-ambiguity--review-2026-11-27).
+
 ## 1990 Signature 2 portrait read — 2026-12-05
 
 The Signature 2 portrait is on PDF p. 9 of the [1990 Bianchi US catalogue](https://www.bikecatalogs.com/download/2797?download=1#page=9), a drive-side studio view. The page scan is 1275 × 1754 px, about 154 ppi. No links changed.
