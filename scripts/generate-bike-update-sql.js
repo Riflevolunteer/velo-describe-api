@@ -29,7 +29,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const mysql = require('mysql');
+const mysql = require('mysql2');
 const { buildBrandIndex } = require('../link-classify');
 
 const BIKE_SPECS_DIR = path.join(__dirname, '..', 'bike_specs');
@@ -7214,7 +7214,7 @@ async function main() {
   const config = require('../config');
   const files = listInputFiles(process.argv.slice(2));
   const conn = mysql.createConnection({
-    host: config.db.host, user: config.db.user, password: config.db.password,
+    host: config.db.host, user: config.db.user, password: config.db.password, ssl: config.db.ssl,
     database: config.db.name, connectTimeout: 15000,
   });
   let plan;

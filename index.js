@@ -1,5 +1,5 @@
 const express = require('express');
-const mysql = require('mysql');
+const mysql = require('mysql2');
 const EbayAuthToken = require('ebay-oauth-nodejs-client');
 const fetch = require('node-fetch');
 const loadEnv = require('./load-env');
@@ -18,6 +18,7 @@ const connection = mysql.createPool({
   host     : config.db.host,
   user     : config.db.user,
   password : config.db.password,
+  ssl      : config.db.ssl,
   database : config.db.name
 });
 

@@ -10,7 +10,7 @@
 
 const fs = require('fs');
 const path = require('path');
-const mysql = require('mysql');
+const mysql = require('mysql2');
 const config = require('../config');
 
 const args = process.argv.slice(2);
@@ -49,7 +49,7 @@ async function componentTitles(ids) {
   const conn = mysql.createConnection({
     host: config.db.host,
     user: config.db.user,
-    password: config.db.password,
+    password: config.db.password, ssl: config.db.ssl,
     database: config.db.name,
     connectTimeout: 15000,
   });

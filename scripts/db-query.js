@@ -7,7 +7,7 @@
 // Refuses anything that isn't a SELECT/SHOW/DESCRIBE/EXPLAIN — writes go
 // through scripts/load-sql.js so they leave an auditable .sql file behind.
 
-const mysql = require('mysql');
+const mysql = require('mysql2');
 const config = require('../config');
 
 const sql = (process.argv[2] || '').trim();
@@ -19,7 +19,7 @@ if (!/^(select|show|describe|explain)\b/i.test(sql)) {
 const conn = mysql.createConnection({
   host: config.db.host,
   user: config.db.user,
-  password: config.db.password,
+  password: config.db.password, ssl: config.db.ssl,
   database: config.db.name,
   connectTimeout: 15000,
 });

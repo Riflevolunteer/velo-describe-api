@@ -18,7 +18,7 @@ function report(rows, flags) {
   let ended = false
   vm.runInNewContext(script, {
     require(name) {
-      if (name === 'mysql') return { createConnection: () => ({
+      if (name === 'mysql2') return { createConnection: () => ({
         query: (_sql, callback) => callback(null, rows),
         end: () => { ended = true },
       }) }

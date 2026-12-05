@@ -65,12 +65,12 @@ async function main(args = process.argv.slice(2)) {
     return
   }
   // Load credentials only after validating flags; --help never connects.
-  const mysql = require('mysql')
+  const mysql = require('mysql2')
   // dotenv's startup banner would corrupt machine-readable stdout.
   process.env.DOTENV_CONFIG_QUIET = 'true'
   const config = require('../config')
   const conn = mysql.createConnection({
-    host: config.db.host, user: config.db.user, password: config.db.password,
+    host: config.db.host, user: config.db.user, password: config.db.password, ssl: config.db.ssl,
     database: config.db.name, connectTimeout: 15000,
   })
   const started_at = new Date().toISOString()

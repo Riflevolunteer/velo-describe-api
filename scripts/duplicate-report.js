@@ -20,7 +20,7 @@
 //
 // Same DB config as scripts/db-query.js.
 
-const mysql = require('mysql');
+const mysql = require('mysql2');
 const config = require('../config');
 const { buildGroups, MERGE_CANDIDATE, findNearPairs, findParenPairs } = require('../duplicate-classify');
 
@@ -38,7 +38,7 @@ if (unknown.length) {
 const conn = mysql.createConnection({
   host: config.db.host,
   user: config.db.user,
-  password: config.db.password,
+  password: config.db.password, ssl: config.db.ssl,
   database: config.db.name,
   connectTimeout: 15000,
 });

@@ -223,7 +223,7 @@ test('CLI emits parseable complete JSON, sets error status and closes on query f
         assert.equal(processMock.env.DOTENV_CONFIG_QUIET, 'true')
         return { db: {} }
       }
-      if (name === 'mysql') return { createConnection: () => ({
+      if (name === 'mysql2') return { createConnection: () => ({
         query(sql, callback) {
           const table = sql.match(/FROM `([^`]+)`/)
           callback(mode === 'failure' && table ? new Error('Fixture failure') : null, table ? data[table[1]] : [])

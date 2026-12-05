@@ -161,10 +161,10 @@ async function main(args = process.argv.slice(2)) {
   const files = listInputFiles(options.files)
   if (!files.length) throw new Error('No catalogue CSV files found')
   process.env.DOTENV_CONFIG_QUIET = 'true'
-  const mysql = require('mysql')
+  const mysql = require('mysql2')
   const config = require('../config')
   const conn = mysql.createConnection({
-    host: config.db.host, user: config.db.user, password: config.db.password,
+    host: config.db.host, user: config.db.user, password: config.db.password, ssl: config.db.ssl,
     database: config.db.name, connectTimeout: 15000,
   })
   const started_at = new Date().toISOString()

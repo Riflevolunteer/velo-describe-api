@@ -335,7 +335,7 @@ test('CLI JSON is complete and failure closes the connection without a partial r
         readComponentRecords: async () => [], readComponentBrandNames: async () => new Set(),
       }
       if (name === '../config') return { db: {} }
-      if (name === 'mysql') return { createConnection: () => ({
+      if (name === 'mysql2') return { createConnection: () => ({
         query(sql, cb) {
           const rows = sql.includes('FROM data_source') ? f.snapshot.sources : sql.includes('FROM bike b') ? f.snapshot.bikes : []
           cb(fail && sql.startsWith('SELECT') ? new Error('fixture failure') : null, rows)

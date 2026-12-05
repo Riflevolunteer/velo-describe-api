@@ -293,4 +293,7 @@ existing API country field; no database or API response changes were needed.
 The API and database scripts read `DB_PASSWORD` as the plain database
 password. Locally it comes from `.env`. In production `load-env.js` reads it
 from the SSM SecureString `/velo-describe-api/prod/DB_PASSWORD`, which
-`scripts/create-ssm-params.sh` sets from `.env`.
+`scripts/create-ssm-params.sh` sets from `.env`. Connections use the `mysql2`
+driver over TLS with its bundled Amazon RDS certificate profile; the database
+account signs in with `caching_sha2_password`, which the older `mysql` driver
+cannot use.
