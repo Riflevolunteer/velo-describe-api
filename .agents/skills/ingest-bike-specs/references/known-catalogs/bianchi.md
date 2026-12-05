@@ -1,5 +1,9 @@
 # Bianchi catalogs processed so far
 
+## 1990 Signature 2 handlebar — applied 2026-12-05
+
+Handlebar spec **6890** `ITM Pro` was cleared from 2854 ITM ITALIA-Pro (black). The Signature 2 is a mountain bike, and 2854 is a road drop bar. The `itm pro` override now returns NULL. The Deore XT headset, brake, derailleur, pedal and cassette variants remain flagged. [Evidence, validation and reversal](cross-catalog-notes.md#road-ace-and-signature-2-corrections--applied-2026-12-05) · [Open variants](cross-catalog-notes.md#links-flagged-for-review--2026-12-05-second-round).
+
 ## Linked/unlinked spec audit — applied 2026-11-30, user approved
 
 Audited every live Bianchi spec. Linked specs were checked for label/category

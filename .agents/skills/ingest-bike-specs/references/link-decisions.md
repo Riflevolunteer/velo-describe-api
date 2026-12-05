@@ -481,6 +481,7 @@ see the Raleigh catalogue notes for the decision and source.
 
 ## Handlebars
 
+- Leave 1990 Bianchi Signature 2 spec **6890** unlinked as `ITM Pro`. It is a mountain-bike bar, and the only candidate, 2854 ITM ITALIA-Pro (black), is a road drop bar. [Evidence](known-catalogs/cross-catalog-notes.md#road-ace-and-signature-2-corrections--applied-2026-12-05).
 - Leave 1979 French Peugeot PKN 10 spec **2681** unlinked as `Course, dural`. The edition shares the generic PK 10 bar specification. [Catalogue comparison](known-catalogs/peugeot.md#1979-pk-10-and-pkn-equipment-comparison--2026-12-05).
 
 - Proxima (c. 1994) handlebar 20244 prints the same Cinelli 1/E designation as stem 20245. Other period catalogues identify 1/E as a stem and list the bar separately. Leave the bar unlinked. [Proxima fitment review](known-catalogs/cinelli.md#proxima-component-link-proposal--2026-11-29).
@@ -614,6 +615,7 @@ see the Raleigh catalogue notes for the decision and source.
 
 ## Chains
 
+- Leave 1987 Raleigh Road Ace 12 spec **8717** unlinked as `Shimano Uniglide Black/Silver`. CN-6208 7232 and CN-6120 7473 both have black and silver plates, and the table does not say narrow. CN-UG20 7450 has brown pin plates. [Evidence](known-catalogs/cross-catalog-notes.md#road-ace-and-signature-2-corrections--applied-2026-12-05).
 - Applied and validated2026-11-21: ordinary named Sedisport fitments use
   **8765**; duplicate1402 was merged into it. Delta is a shared pin treatment,
   not another model. Cleared1980 Peugeot NL specs **10547/13376/13396/13414**

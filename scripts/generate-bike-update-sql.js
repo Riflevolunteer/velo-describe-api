@@ -3894,8 +3894,8 @@ const COMPONENT_OVERRIDES = {
     // c. 1994 Cinelli MTBs (source 378): exact 3ttt ATB bar names, rows extended to 1994.
     '3t extreme': [{ bike: 'Velociraptor', from: 1994, to: 1994, id: 8307 }], // 3ttt CEXT, Extreme
     '3t procompe': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 8331 }], // 3ttt CPRO, MTB Procompe
-    // 1990 Bianchi Signature 2: ITM ITALIA-Pro (black), 1980-90.
-    'itm pro': [{ from: 1980, to: 1990, id: 2854 }],
+    // 1990 Bianchi Signature 2 is a mountain bike: 'ITM Pro' is not the road ITALIA-Pro 2854 (cleared 2026-12-05).
+    'itm pro': null,
     'itm pista': [{ from: 1985, to: 1990, id: 9194 }], // 1990 Bianchi Pista: the only ITM track bar (1985-88)
     // 1984 Raleigh Corsa 12: Cinelli 65 Criterium, as the 1983 Gran Sport "Cinelli No. 65 engraved alloy bend".
     'cinelli engraved alloy bend': [{ from: 1975, to: 1988, id: 2804 }],
@@ -5425,7 +5425,10 @@ const COMPONENT_OVERRIDES = {
     'sun tour ultra 6 ½" x 3 32" narrow': 7820, // 1980 Superbe / Touring 14 / Super Course: Ultra-6 chain, as 1979
     'sun tour z silver black': 7821, // Gran Sport / Competition: SunTour TZ-6000, Z chain
     'sun tour z gold': 7821, // Rapide
-    'shimano uniglide black silver': 7450, // Road Ace: Shimano QA-200 / CN-UG20, Uniglide-II (1977-89)
+    'shimano uniglide black silver': [
+      { from: 1987, to: 1987, id: null }, // 1987 Road Ace: black/silver fits CN-6208 7232 or CN-6120 7473, not the black/brown CN-UG20 7450
+      { from: 1983, to: 1983, id: 7450 }, // 1983 Road Ace: existing CN-UG20 link kept pending the same colour review
+    ],
     'uniglide 1 2" x 3 32"': 7450, // Silhouette
     // 1982 Raleigh (UK "Racing Formula" lightweights).
     'sun tour ultra 6': 7820, // SunTour UC-6000, Ultra-6 chain (1978-85)
@@ -5733,7 +5736,7 @@ const COMPONENT_OVERRIDES = {
     'maillard normandy 14 16 18 20 23t': [{ from: 1977, to: 1978, id: 7240 }],
     'maillard normandy 14 17 20 24 28t': [{ from: 1977, to: 1978, id: 7240 }],
     // 1987 Raleigh (UK Lightweights catalogue): period rows for the 1987 range (105 = the 1987 "105" 1050 series, 600EX = the 1986-87 6208 SIS series).
-    'shimano 600ex cassette 13 14 15 17 19 21t silver': [{ from: 1987, to: 1987, id: 2218 }], // Road Ace: MF-6208-6 600EX SIS cassette (1986-89)
+    'shimano 600ex cassette 13 14 15 17 19 21t silver': [{ from: 1987, to: 1987, id: 7563 }], // Road Ace: CS-6208-6 600EX cassette for FH-6208 (row dated 1988); printed as a cassette, so not the threaded MF-6208-6 2218
     'sun tour ultra 6 13 24t': [{ from: 1979, to: 1985, id: 2240 }], // 1979 Raleigh Super Course: NW-6500 (13T top sprocket rules out US-6500), as the 1983 Clubman
     'sun tour ultra 6 14 28t': [{ bike: 'Super Course', from: 1980, to: 1980, id: null }], // Both US-6500 and NW-6500 allow these endpoints.
     'sun tour ultra 6': [{ from: 1979, to: 1985, id: 2240 }], // 1982 Raleigh's prose is resolved by the technical table in RALEIGH_NAMED_FITMENTS.

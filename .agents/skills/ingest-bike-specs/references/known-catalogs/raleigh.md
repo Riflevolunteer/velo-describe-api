@@ -1,6 +1,10 @@
 # Raleigh catalogs processed so far
 
 
+## 1987 Road Ace 12 cluster and chain — applied 2026-12-05
+
+Cluster spec **8718** moved from MF-6208-6 2218 to CS-6208-6 **7563**: p. 14 prints `Shimano 600EX Cassette`. Chain spec **8717** was cleared from CN-UG20 7450: the page prints `Black/Silver`, which fits CN-6208 7232 or CN-6120 7473. This supersedes the 2218 and 7450 picks in the 1987 section below. The 1983 Road Ace 12 chain spec 4660 keeps 7450 pending the same review. [Evidence, validation and reversal](cross-catalog-notes.md#road-ace-and-signature-2-corrections--applied-2026-12-05).
+
 ## Linked/unlinked spec audit — applied 2026-11-30, user approved
 
 Audited all live Raleigh specs (1970–89). Every link has the correct category.
