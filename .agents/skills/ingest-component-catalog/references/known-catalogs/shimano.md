@@ -2547,6 +2547,10 @@ This establishes a documented axle assembly revision within HB-6400-F. The facto
 
 **Parts follow-up, 2026-12-05.** A [cycle-parts retailer](https://cyclebasket.com/m9b0s418p2632/Shimano_214_0600_HB-6400_Seal_Ring) independently describes `214 0600` as the HB-6400 front cone seal, consistent with Shimano's drawing. It does not identify Brügelmann `80427-31DSV`; the retailer's description cannot establish which of the two Shimano parts that dealer supplied. A keyed dealer illustration or labelled packet remains necessary.
 
+**Brügelmann 1990 follow-up, 2026-12-05.** The recovered [1990 Brügelmann text](../source-hunts.md#brügelmann-missing-editions--2026-11-19-source-hunt) repeats the 1988 arrangement under new stock numbers. PDF p. 200 (printed p. 201) has a block headed `Staubschutzringe` with front and rear columns. Its `SHIMANO „Ultegra“` row reads `00427-01DSV` and `00438-01DSH` at 2 DM each, then `00426-01KSV` and `00428-01KSH` at 6,90 DM a pair. Separate rows cover 105-NEW, 600-NEW, DA-NEW and three Campagnolo groups. PDF p. 198 describes replacement axles as fitted with `2 Konen mit Staubringen (Staubringe sind demontierbar aufgesteckt)`.
+
+The one addition to the 1988 reading is that sentence, which uses `Staubring` for a removable ring pushed onto the cone. That usage fits the cone seal ring `214 0600` better than the shell dust cap `214 0400`. It describes replacement axle sets and not the Ultegra row, the text is machine-recognised and no Shimano number is printed, so the cross-reference stays unverified. The page scan has not been seen. No database changes.
+
 **Applied and validated 2026-12-04.** The 126 mm FH-6400-6/7 rear is now component **12931** in group **45**, alongside front 9712, seven-speed Hyperglide rear 7565 and eight-speed Hyperglide rear 3535. All seven generic hubset links read back on 3534. [Maker evidence and applied batch](cross-catalog-notes.md#shimano-600-ultegra-fh-6400-67).
 
 ## Shimano 1988 Bicycle System Components Dealer Catalog — January 1988 (Downloads/Shimano 88.pdf, 146 pages, scan, no text layer)

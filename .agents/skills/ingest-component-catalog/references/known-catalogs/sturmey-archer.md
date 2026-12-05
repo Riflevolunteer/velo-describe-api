@@ -101,6 +101,21 @@ The live bike mapping comparison across 24,866 specs returned the same 15
 pre-existing lost proposals and zero gained or changed mappings. To reverse,
 verify the applied values and restore the previous description and 1981 start.
 
+### 1984 and 1990 Brügelmann five-speed listings — 2026-12-05
+
+The recovered text of the 1984 and 1990 Brügelmann catalogues lists the five-speed hub in both editions. This is machine-recognised text from archived Velopedia pages. The page scans have not been seen, so every value below needs visual confirmation. [Recovery and text source](../source-hunts.md#brügelmann-missing-editions--2026-11-19-source-hunt).
+
+| Edition | Page | Hub stock | Parts-sheet stock | Recognised text |
+|---|---|---|---|---|
+| 1984 | PDF p. 81 | `44533-81NAB5`, 106,40 DM | `40188-81SA5G`, 5 DM | `5-Gang Nabe`. Top gear geared up 50%, bottom gear down 33%. Supplied with an 18T sprocket, with 13–22T sprockets except 15T and 21T under `49499-81SAKR`. No shell material. |
+| 1990 | PDF p. 251 (printed p. 252) | `06190-52NAB5`, 127,60 DM | `00221-52SA5G`, 5 DM | `5-Gang-Freilauf-Nabe`, `jetzt aus Alu — nur noch 950 Gramm!`, 18T sprocket. Ratios 1:0,66, 0,79, 1, 1,27 and 1,50. |
+
+With the [1985 and 1988 editions](#brügelmann-five-speed-hub-variants--2026-12-01), the stock runs `…4533…NAB5` with sheet `…0188…SA5G` in 1984 and 1985, then `…6190…NAB5` with sheet `…0221…SA5G` in 1988 and 1990. The first digit follows the edition year.
+
+The 1984 entry puts the earlier stock one edition before the 1985 illustration. It names no shell and prints no factory code, so S5/1 versus chrome S5/2 stays open. The 1990 entry repeats the stock, 950 g and 18T of the 1988 alloy offer, which would carry **12927** past its 1988 end date into an edition whose prices held until March 1991. The parts sheet changed stock number with the hub between 1985 and 1988. That fits a different sheet for the alloy hub, but it is an inference from the stock numbers and neither sheet has been read.
+
+The 1990 page also lists Elite three- and five-speed drum-brake hubs, `01691-52SA3G` and `01697-52TR5G`, described on printed p. 123. They have not been compared with existing rows. No database changes.
+
 ## S5/2 and Five Speed Alloy service sheet — review 2026-11-24
 
 The undated [five-page maker service sheet](https://hadland.wordpress.com/wp-content/uploads/2012/07/s52.pdf) gives five ratios (66.7/78.9/100/126.6/150%), 13–22T sprockets and two indicator rods (p.1). Page 4 identifies S5/2 chrome shell assemblies HSA 333/334 (28/36 holes), alloy shell HSA 337 (36 holes), and three axle lengths 149.2/155.6/161.9mm. It lists HSJ 776 as a complete alloy stem-mounted dual lever with cables, and HSJ 777 as a replacement cable assembly with 1346/1194mm cables. Page 5 identifies the indicator rods by axle length. Internal replacement parts, shells, sprockets, cables and clips are outside the catalogue's complete-component scope. No date is printed on the sheet; do not infer a dated availability from it.

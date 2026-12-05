@@ -239,6 +239,20 @@ The earlier Rival ATB range from the 1990 TOUR insert (source 539) and the Frenc
 
 The guarded load made 1 insert and 8 updates, then 0 on replay. Readback listed the eight members. None of them has bike links. The comparison stayed on its baseline (24855 unchanged; 15 known Huret losses), the quality report showed 0 errors and tests passed. To reverse, set group_id NULL on the eight members and delete group 335.
 
+## 1990 Brügelmann Sachs group listing — 2026-12-05
+
+The recovered text of the 1990 Brügelmann catalogue lists the Sachs ARIS groups on PDF pp. 250 and 256 (printed pp. 251 and 257). This is machine-recognised text from an archived Velopedia page. The page scans have not been seen, so the values need visual confirmation. Order codes are given as recognised, with the page element read as 51 or 57. [Recovery and text source](../source-hunts.md#brügelmann-missing-editions--2026-11-19-source-hunt).
+
+| Group | Rear | Front | Shifters |
+|---|---|---|---|
+| Rival Sport | `06151-51SCRI` | `06166-51UMRI`, band clamp | `06181-51GRRI`, braze-on, six-speed |
+| Rival Touring | `06152-51SCRT`, long cage | `06167-51UMRT`, band clamp | `06182-51GRRT`, handlebar thumb shifters, six-speed |
+| New Success | `06153-51SCNS` | `06168-51UMNS`, braze-on | `06183-51GRNS`, braze-on, seven-speed |
+| New Success Touring | `06154-51SCNT`, long cage | `06169-51UMNT`, band clamp | `06184-51GRNT`, handlebar thumb shifters, seven-speed |
+| MTB group | `06155-57FSMT`, long cage, slant parallelogram, sprockets to 34T | `06170-57FSUT`, band clamp for tubes to 30 mm, 26T capacity | `06185-57FSGT`, thumb shifters, `Neu! Jetzt mit 7fach ARIS-System!` |
+
+The page calls both road groups new. The MTB page's recognised text ends with `SACHS RIVAL ATZE`, presumably the Rival ATB mark. Its 34T maximum agrees with AR 41.4T **11704**, and the seven-speed thumb shifter described as new is a dated retail listing for **12438**. Every code here is a Brügelmann order code. The text prints no AR, AV or MA model code, so the maker code of 12438 and the Rival and New Success front identities stay open. No database changes.
+
 ## Classic 3000 Sport cage comparison — 2026-11-23
 
 The [1990 TOUR insert, PDF p. 4](https://www.rennrad-news.de/forum/attachments/sachs-komponenten-1990-pdf.297421/) shows a road rear under Classic 3000 Sport with a black-and-gold outer plate, silver knuckles, a low cable adjuster and a compact cage with an open crescent around the lower pulley. The [Bicyclist front](https://bicyclist.cc/wp-content/uploads/2021/08/Sachs-Huret-Aris-Classic-3000-rear-mech-3.jpg) and [reverse](https://bicyclist.cc/wp-content/uploads/2021/08/Sachs-Huret-Aris-Classic-3000-rear-mech-4.jpg) show that design. [A second specimen](https://www.ebay.co.uk/itm/314464805658) shows the same cage from both sides. The Bicyclist listing's [box label](https://bicyclist.cc/wp-content/uploads/2021/08/Sachs-Huret-Aris-Classic-3000-rear-mech-2.jpg) explicitly says “Long Cage”. The label's code cannot be assigned to the pictured Sport rear without a maker key or a matching short-cage label. The insert supplies the 1990 attestation. Maximum sprocket, total capacity and the exact maker code remain open.
