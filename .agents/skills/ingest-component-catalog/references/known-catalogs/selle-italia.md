@@ -1,5 +1,35 @@
 # Selle Italia catalogs processed so far
 
+## Description cleanup — 2026-12-05
+
+**Applied and validated on user approval, 2026-12-05.** Removed the repeated full title and `Italy` prefix from 15 Selle Italia descriptions under brand 570.
+
+- **Catalogue text kept verbatim, closing full stop added where missing:** 9084.
+- **Weight-only rows:** 5468, 5471, 5472, 5479, 5480, 5499, 5507, 5509, 5510, 5511, 5512. Each weight states its VeloBase basis, measured or specified, as in the earlier batches.
+- **Wording beyond the prefix:** 5483 keeps its catalogue text and now ends `336 g measured.` 5486 read `295 grams,As weighed by me` and is now `295 g measured.` Seat post 5875 keeps its size as written: `192 g, 27.2-200mm.`
+
+The 24 bare `Title, Italy` placeholders under brand 570 were left for catalogue text.
+
+The guarded SQL covered both brands in one file, each update keyed to the exact old description. It changed 29 rows and 0 on replay. Readback matched all 29. Titles, search text, years, sources, categories, groups and bike-link counts were identical before and after. The grouped, near and parenthetical duplicate reports for both brands were unchanged. The quality report was identical, with zero errors and no findings added or removed. The bike-link comparison across 24,876 specs was identical, with zero gained or changed mappings and the same 15 pre-existing lost proposals.
+
+Previous descriptions for restoration:
+
+- **5468** `Selle Italia 'Peugeot', Italy, 297 grams (Actual)`
+- **5471** `Selle Italia Nitrox, Italy, 222 grams (Actual)`
+- **5472** `Selle Italia Nitrox genuine gel, Italy, 245 grams (Actual)`
+- **5479** `Selle Italia Campionissimo Fausto Coppi edition, Italy, 374 grams (Actual)`
+- **5480** `Selle Italia Century, Italy, 235 grams (Actual)`
+- **5483** `Selle Italia Criterium (Buffalo Leather), Italy, 336 grams (Actual). Padded buffalo Criterium; 320 g listed, 120 g lighter than the comparable Unicanitor.`
+- **5486** `Selle Italia Daytona, Italy, 295 grams,As weighed by me`
+- **5499** `Selle Italia Novus Carbon, Italy, 224 grams (Actual)`
+- **5507** `Selle Italia TRiMatic, Italy, 340 grams (Actual)`
+- **5509** `Selle Italia Turbo (early version), Italy, 342 grams (Actual)`
+- **5510** `Selle Italia Turbo (perforated), Italy, 363 grams (Spec)`
+- **5511** `Selle Italia Turbo - Bernard Hinault, Italy, 352 grams (Actual)`
+- **5512** `Selle Italia Turbo - Bernard Hinault (v2), Italy, 372 grams (Actual)`
+- **5875** `Flite Carbon, Italy, 192 grams, 27.2-200mm`
+- **9084** `Selle Italia Superlight, Italy. Criterium saddle with an ergal rail instead of steel, 240 g, in smooth padded leather or padded buffalo; billed as the world's lightest saddle.`
+
 ## Aero II saddle — Bianchi fitments, 2026-11-27
 
 The [c.1983 Bianchi catalogue](https://bikalog.org/api/view/Bianchi/1983/bianchi-1983.pdf) names Selle Italia Aero II on the Professional; the [1985 Japan range sheet](https://ebykr.com/library/bianchi-1985-japan-range-sheet/), p.2, names it in the Speciale-II and Rekord 26 columns. The original 1985 table image was visually checked. These are bicycle-maker fitment sources, not Selle Italia technical sheets: neither establishes cover, rails, dimensions, weight or complete production dates. No existing Selle Italia Aero or Aero II saddle record was found in the live category.

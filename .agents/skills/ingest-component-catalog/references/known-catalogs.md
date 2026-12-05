@@ -55,7 +55,8 @@ file(s) relevant to the catalog you're ingesting**, not all of them:
 - [known-catalogs/irc.md](known-catalogs/irc.md) — IRC Polish-market 1999 catalogue, applied and validated (source 450)
 - [known-catalogs/ofmega.md](known-catalogs/ofmega.md) — Ofmega (1 entry)
 - [known-catalogs/sedis.md](known-catalogs/sedis.md) — Sedis (1 entry)
-- [known-catalogs/selle-italia.md](known-catalogs/selle-italia.md) — Selle Italia (1 entry)
+- [known-catalogs/selle-italia.md](known-catalogs/selle-italia.md) — Selle Italia (2 entries)
+- [known-catalogs/selle-royal.md](known-catalogs/selle-royal.md) — Selle Royal (1 entry)
 - [known-catalogs/selle-san-marco.md](known-catalogs/selle-san-marco.md) — Selle San Marco (1 entry)
 - [known-catalogs/pearl-izumi.md](known-catalogs/pearl-izumi.md) — Pearl Izumi Flolite 100/200/300 saddles, source 462; distinct from LF Pearl
 - [known-catalogs/vittoria.md](known-catalogs/vittoria.md) — Vittoria FET Kyokuto1985/1987 sections, sources487/488; applied and validated
