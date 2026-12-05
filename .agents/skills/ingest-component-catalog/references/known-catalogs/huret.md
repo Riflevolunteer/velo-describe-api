@@ -773,6 +773,8 @@ keeping 2441/2442 separate. Neither gallery establishes a photographed model
 code or a maker crosswalk. Listing dates and weights were not adopted as
 manufacturer specifications or exact availability bounds.
 
+**Code search, 2026-12-05.** A separate [used double-front listing](https://buythemojo.com/collections/vintage/products/sachs-huret-av-6210-double-ring-front-44237) calls its part `AV 62.10D`, whereas its heading drops the `D`; the seller gives no maker parts key or documented history. Its [eBay listing](https://www.ebay.com/itm/375776144237) is the same seller and item, not independent corroboration. VeloBase also uses `AV 62.10D` for Rival **8961**, while the earlier Avant **2442** entry uses `AV 62.10`. These text labels cannot establish whether the suffix or family name distinguishes the parts. Retain the open request for a coded specimen or maker drawing before changing either record.
+
 All **six** photos of the [Rider front gallery](https://www.velosaloon.com/products/sachs-huret-rider-clamp-on-front-derailleur-from-the-1980s)
 show a solid cage and cable-housing stop, but no readable double/Rider 2 model
 designation. It is not evidence identifying the four original double fitments;
