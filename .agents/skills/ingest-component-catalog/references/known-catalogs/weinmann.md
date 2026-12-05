@@ -17,10 +17,10 @@ The unlinked specs come from Peugeot (70), Raleigh (67), Motobécane (60) and Fa
 | Value as printed | Specs | Existing row | State |
 |---|---|---|---|
 | `Weinmann 501` side-pull, some with `recessed front nut` | 7, Motobécane 1980–85 (23858, 23963, 24423, 24760, 22708, 24947, 24965) | None; 500 is 8636 and 506 is 7764 | No maker source naming 501 is recorded in these notes |
-| `Weinmann S571` rim | 4, Motobécane 1980–85 (23888, 24096, 24432, 24954) | 7777 `571 S`, 1981–83, no links | The matcher misses the reversed code. Not reviewed as a link |
-| `Weinmann A256` rim | 3, Motobécane Super Mirage 1981–83 (24117, 24352, 24711) | 7928 `256 Alesa H.P.`, 1963–81 | The `A` prefix is not printed in any held Weinmann source |
-| `Weinmann 716E 700C alloy eyeletted` | 2, 1987 Raleigh (8748, 8771) | None | See Sutherland's below |
-| `Weinmann 425 X alloy, sealed` | 1, 1989 Peugeot Hudson (17404) | None | See Sutherland's below |
+| `Weinmann S571` rim | 4, Motobécane 1980–85 (23888, 24096, 24432, 24954) | 7777 `571 S` | Three linked in the rim review below; 24954 held |
+| `Weinmann A256` rim | 3, Motobécane Super Mirage 1981–83 (24117, 24352, 24711) | 7928 `256 Alesa H.P.` | Linked in the rim review below |
+| `Weinmann 716E 700C alloy eyeletted` | 2, 1987 Raleigh (8748, 8771) | 12947, added in the rim review below | Linked |
+| `Weinmann 425 X alloy, sealed` | 1, 1989 Peugeot Hudson (17404) | 12948, added in the rim review below | Linked |
 | `Weinmann Aero Alloy`, `hollow section 700C eyeletted` | 11, 1987–88 Raleigh | None by that name; 8649 is a 1981 hollow tubular | No model number printed |
 | `Weinmann 431 26x1.75` | 1, 1984 Motobécane (23191) | 7780 `431 BMX`, 1983 | Held unlinked in [link decisions](../../../ingest-bike-specs/references/link-decisions.md) |
 | `A 129 700 C/concave` | 1, 1986 Motobécane (25338) | 5208, 1978–84 | Finish and version hold recorded in link decisions |
@@ -31,11 +31,11 @@ Source search results:
 - **Weinmann Europa sheets, Disraeli Gears, dated `1989?` there.** [Europa RSA/RSD](https://disraeligears.co.uk/site/weinmann_europa_rsarsd.html) scan 2 is a keyed drawing listing `Alpha LT or Delta II caliper brakes` and `aero levers No. 188-2`. [Europa MTB](https://disraeligears.co.uk/site/weinmann_europa_mtb.html) scan 2 lists `Brakes NCL 620` and `ATB levers No. 1372`. Both carry the Singen and Schaffhausen addresses and no printed date. They name no rims, and no unlinked spec names these parts. Scan 1 of each and the [EDCO Tech Line](https://disraeligears.co.uk/site/weinmann_edco_tech_line.html) sheet were not read.
 - **Web searches** for a 1984–89 Weinmann or Alesa rim catalogue, a Weinmann catalogue naming 501, and a listing of 716E returned retailer and forum pages only. Bikecatalogs.com has no Weinmann or Alesa page. The South Salem Cycleworks [rim page](https://sscycleworks.com/components/rims-Weinmann.html) has no period document. The velo-pages [rim histography, 1961–1986](https://www.velo-pages.com/main.php?g2_itemId=32690) returned HTTP 500 and was not read.
 
-The held maker sources stop at the May 1983 catalogue, the c. 1985 French advert and the c. 1987 US leaflets, none of which lists rims after 1983. No database changes.
+The held maker sources stop at the May 1983 catalogue, the c. 1985 French advert and the c. 1987 US leaflets, none of which lists rims after 1983. The search itself made no database changes.
 
-### Rim identity review — 2026-12-05 (read-only, proposal awaiting a decision)
+### Rim identity review — 2026-12-05 (applied and validated)
 
-Checked the three rim questions against the Motobécane scans and Sutherland's page images. No database, generator or CSV changes.
+Checked the three rim questions against the Motobécane, Raleigh and Peugeot scans and Sutherland's page images. The proposals below were applied on user approval the same day; the result follows the evidence.
 
 **`S571` and row 7777 `571 S`.** The Motobécane US specification tables print the code with the letter first, the same way they print the Alesa rims:
 
@@ -47,11 +47,28 @@ Checked the three rim questions against the Motobécane scans and Sutherland's p
 
 The scans are about 1100 pixels wide; the codes are legible at native size. The 1978 table already prints A124 as `124 A` (spec 23072, linked to 7776), so the letter position varies in these catalogues. Weinmann's October 1981 parts catalogue, source 162, lists one 571 rim, `571 Model S`, an alloy rim for foldable clinchers in 27 x 1-1/4 or 700C. Sutherland's sixth edition, PDF p. 303, lists Weinmann `571 S` as a 14-622 alloy rim with single eyelets. The Motobécane fitments pair the rim with 27 x 1 tyres, including the folding Michelin Elan. Proposed: link 23888, 24096 and 24432 to 7777 by generator override and move 7777's start from 1981 to 1980 on the 1980 fitment. Spec 24954 is from the undated French Course-Training catalogue, loaded under a provisional 1985; linking it would need 7777's end date moved from 1983 on a date that is not printed.
 
-**`A256` and row 7928 `256 Alesa H.P.`.** The 1981 table (PDF p. 15) prints Super Mirage `WEINMANN A256 ALLOY RIMS WITH SPOKE PROTECTOR`, and the 1982 table (PDF p. 15) prints `WEINMANN A 256 alloy rims, spoke protector, MICHELIN BIB 25, 27 x 1 tires`, in the same style as `A 124` and `A 125`. The 1983 table was not re-read. The 1978 Super Mirage prints `WEINMANN 256 alloy` and is linked to 7928. Weinmann's October 1981 catalogue lists `256 Sport` in 27 x 1-1/4 or 700C without a prefix, and Sutherland's PDF p. 290 lists `(256)` as a 17-630 alloy rim. No Weinmann source prints `A-256`; the identity rests on Motobécane's own prefix habit and the same model's 1978 wording. Proposed: link 24117, 24352 and 24711 to 7928 and move 7928's end from 1981 to 1983 on the 1982 and 1983 fitments.
+**`A256` and row 7928 `256 Alesa H.P.`.** The 1981 table (PDF p. 15) prints Super Mirage `WEINMANN A256 ALLOY RIMS WITH SPOKE PROTECTOR`, and the 1982 table (PDF p. 15) prints `WEINMANN A 256 alloy rims, spoke protector, MICHELIN BIB 25, 27 x 1 tires`, in the same style as `A 124` and `A 125`. The [1983 table](https://www.bikecatalogs.com/download/3790), PDF p. 15, prints the same `WEINMANN A 256 alloy rims, spoke protector, MICHELIN BIB 25, 27 x 1 tires`. The 1978 Super Mirage prints `WEINMANN 256 alloy` and is linked to 7928. Weinmann's October 1981 catalogue lists `256 Sport` in 27 x 1-1/4 or 700C without a prefix, and Sutherland's PDF p. 290 lists `(256)` as a 17-630 alloy rim. No Weinmann source prints `A-256`; the identity rests on Motobécane's own prefix habit and the same model's 1978 wording. Proposed: link 24117, 24352 and 24711 to 7928 and move 7928's end from 1981 to 1983 on the 1982 and 1983 fitments.
 
-**`716E` and `425 X`.** Sutherland's page images confirm the text-layer reading. PDF p. 303 (700C) lists Weinmann alloy `2115 (716, 416, 116)` as 16-622, plain, with dimples and with single eyelets, under the heading `old reference numbers in parentheses`. PDF p. 321 (26 in MTB) lists `2225 (425X)` and `2225-1 (525X)` as 25-559 with single eyelets, and `525/431` as 25-559 with dimples or eyelets. The handbook groups 716, 416 and 116 as one entry and does not explain the `E` that Raleigh prints; Raleigh's own text says `eyeletted`. The handbook is dated 1995 and gives no production years. The [Alpha-5000 review](dia-compe.md#alpha-5000--applied-2026-11-19) is the precedent for a row identified by this handbook and dated by fitment. Proposed: two new rim rows citing source 489, `Weinmann 716` dated 1987 from the Raleigh fitments (8748, 8771) and `Weinmann 425X` dated 1989 from the Peugeot Hudson (17404), with those three specs linked. The Raleigh and Peugeot wording comes from the reviewed CSVs and was not re-read on the scans. An Ebykr transcription of the 1986 Raleigh catalogue also prints `Weinmann 716E 700C`; it was not checked against a scan.
+**`716E` and `425 X`.** Sutherland's page images confirm the text-layer reading. PDF p. 303 (700C) lists Weinmann alloy `2115 (716, 416, 116)` as 16-622, plain, with dimples and with single eyelets, under the heading `old reference numbers in parentheses`. PDF p. 321 (26 in MTB) lists `2225 (425X)` and `2225-1 (525X)` as 25-559 with single eyelets, and `525/431` as 25-559 with dimples or eyelets. The handbook groups 716, 416 and 116 as one entry and does not explain the `E` that Raleigh prints; Raleigh's own text says `eyeletted`. The handbook is dated 1995 and gives no production years. The [Alpha-5000 review](dia-compe.md#alpha-5000--applied-2026-11-19) is the precedent for a row identified by this handbook and dated by fitment. Proposed: two new rim rows citing source 489, `Weinmann 716` dated 1987 from the Raleigh fitments (8748, 8771) and `Weinmann 425X` dated 1989 from the Peugeot Hudson (17404), with those three specs linked. Both fitments were re-read on the scans. The [1987 Raleigh catalogue](https://labibleduvelocataloguesraleigh.blogspot.com/p/raleigh-1987_3.html), printed p. 14, prints `Rims — Weinmann 716E 700C Alloy Eyeletted` for Ventura 12 and Record Ace 12. The [Dutch 1989 Peugeot catalogue](https://labibleduvelocataloguespeugeot1.blogspot.com/p/peugeot-1989.html), printed p. 30, prints `Afgedichte alu Weinmann velgen 425 X` with 26 x 2.00 tyres for the Hudson. An Ebykr transcription of the 1986 Raleigh catalogue also prints `Weinmann 716E 700C`; it was not checked against a scan.
 
 The same handbook page gives `525/431` as a 25-559 rim, which matches the size of the 1984 Motobécane City-Becane `Weinmann 431 26x1.75 alloy` (23191) better than the title of 7780 `431 BMX` suggests. That hold is recorded in link decisions and was not reopened.
+
+**Applied and validated on user approval, 2026-12-05.**
+
+| Change | Detail |
+|---|---|
+| New row 12947 `Weinmann 716` | Rims, brand 105, 1987–1987, source 489. Description: `Alloy clincher rim, 16 mm inner width, listed in 27in, 700C, 26 x 1-1/4 and 26 x 1-3/8 sizes, plain, dimpled or with single eyelets. The 416 and 116 share the same service entry. Later reference 2115. Raleigh fitted the eyeletted 700C rim as 716E.` |
+| New row 12948 `Weinmann 425X` | Rims, brand 105, 1989–1989, source 489. Description: `Alloy 26in mountain-bike rim, 25 mm inner width (25-559), with single eyelets. Later reference 2225. Peugeot describes its 1989 fitment as sealed.` |
+| 7777 `571 S` | `year_from` 1981 to 1980, `source_ref` 162 to 456 |
+| 7928 `256 Alesa H.P.` | `year_to` 1981 to 1983, `source_ref` 162 to 459 |
+| Links to 7777 | 23888 (1980 Super Mirage), 24096 (1981 Mirage), 24432 (1982 Mirage Sport) |
+| Links to 7928 | 24117, 24352, 24711 (1981–83 Super Mirage) |
+| Links to 12947 | 8748 (1987 Ventura 12), 8771 (1987 Record Ace 12) |
+| Link to 12948 | 17404 (1989 Hudson) |
+
+The years on 12947 and 12948 are fitment attestations, not production dates. Alesa 116 (4877, linked from the 1986 Raleigh Record `Weinmann 116 alloy`) is a separate existing row and was left alone. Spec 24954, the French C231 `Weinmann S571`, stays NULL by user decision, with an explicit `null` override.
+
+The generator has year-ranged Rims overrides for the six Motobécane values and the Raleigh and Peugeot values, covered by `test/weinmann-rim-link.test.js`. Before the links were loaded the generator comparison proposed exactly these nine specs and no others. Readback showed the nine specs changed only in `component_id`. Replay of both SQL files affected zero rows. Afterwards the comparison showed 24,861 of 24,876 specs unchanged, none gained and the same 15 existing differences. All 14 test suites pass, the quality report has zero errors and 1,968 review findings, as before, and the Weinmann rim duplicate and near-pair reports show no pair involving the new rows. To reverse, set the nine links back to NULL, restore the two rows' dates and `source_ref`, delete 12947 and 12948 and remove the overrides and test.
 
 ## Carrera 400 / 600 reach-family review — 2026-11-27
 

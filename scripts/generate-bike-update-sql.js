@@ -6092,6 +6092,19 @@ const COMPONENT_OVERRIDES = {
     'rigida 13 20 alloy': [{"bike":"C153S Jubilé Sport","from":1986,"to":1986,"id":9895},{"bike":"C352E Super-Mirage","from":1986,"to":1986,"id":9895},{ from: 1978, to: 1978, id: 9894 }],
     'weinmann 124 a': [{ from: 1978, to: 1978, id: 7776 }],
     'weinmann 256 alloy': [{ from: 1978, to: 1978, id: 7928 }],
+    // 1980-82 Motobecane US tables print the 571 S letter-first, as they do A 124
+    // (1980 p.6 `S 571`, 1981 and 1982 p.15 `S571`); reviewed in weinmann.md.
+    'weinmann s571 alloy': [{ from: 1980, to: 1980, id: 7777 }],
+    'weinmann s571 alloy spoke protector': [{ from: 1981, to: 1981, id: 7777 }],
+    'weinmann s571 alloy 27x1 1 4 rims': [{ from: 1982, to: 1982, id: 7777 }],
+    'weinmann s571': null, // Undated French Course-Training C231, loaded as 1985: outside 7777's attested years.
+    // 1981-83 Motobecane US Super Mirage `A256` / `A 256`: the 256 with Motobecane's
+    // alloy prefix; the 1978 Super Mirage prints `256 alloy`.
+    'weinmann a256 alloy spoke protector': [{ from: 1981, to: 1981, id: 7928 }],
+    'weinmann a256 alloy rims spoke protector': [{ from: 1982, to: 1983, id: 7928 }],
+    // 1987 Raleigh p.14 and 1989 Peugeot (NL) p.30; rows identified by Sutherland's 6th ed.
+    'weinmann 716e 700c alloy eyeletted': [{ from: 1987, to: 1987, id: 12947 }],
+    'weinmann 425 x alloy sealed': [{ from: 1989, to: 1989, id: 12948 }],
     'bianchi speciale': [{ bike: 'X4', from: 1987, to: 1987, id: null }], // 1987 table: house rim; no maker/model identified
 
     // 1984 Motobecane UK distributor catalogue, PDF p.10; decisions in motobecane.md.
