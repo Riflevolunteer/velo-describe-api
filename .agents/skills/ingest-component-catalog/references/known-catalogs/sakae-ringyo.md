@@ -1,5 +1,52 @@
 # Sakae Ringyo (SR) catalogs processed so far
 
+## Brand-level link demand and source search — 2026-12-05 (read-only)
+
+A read-only pass listed every unlinked bike spec naming SR, Sakae or Ringyo and classified it with the `/linkCoverage` classifier. Counts are live figures for this date and exclude the values already in the reviewed-unlinked registry.
+
+| Measure | Count |
+|---|---|
+| SR component rows | 340 |
+| Linked specs (rows used) | 331 (59) |
+| Unlinked specs naming a model or code | 167 |
+| Unlinked specs naming the maker only | 174 |
+| Already in the reviewed-unlinked registry | 96 |
+
+The model-named specs split by label into Crankset 77, Seatpost 37, Handlebars 19, Pedals 19 and Stem 15, and by bike brand into Miyata 72, Raleigh 38, Motobécane 32, Bianchi 16 and Peugeot 9. By bike year they fall into three groups.
+
+| Bike years | Model-named specs | Held SR sources | Typical open values |
+|---|---|---|---|
+| 1977–82 | 58 | No. 17, P-5, No. 18, P-7 | Motobécane `SI 5SD2`, `SN5DX`, `SAX 5RG2`, `CTP5`; Miyata `Silstar 5DX`, `CTC-5DX`, `Custom P5` |
+| 1983–89 | 94 | September 1983 and mid-1980s fragments, Nashbar Spring 1988 | Cranks `SUC-310`, `SUC-T310`, `SAC 100`, `SAC T310`, `AXC T301` / `T310`, `FXC T301` / `T310` / `T350`, `CRC-100`, `CRC-T301`, `CXC-624`, `CXC 101`, `CTC 612`, `SCC-100`; seatposts `CR-E`, `SRE-100`, `MTE 110`, `Custom P5B` / `P6B`; bars `SC-713`, `Custom Alloy`, `CTR`; pedals `SP-513`, `SP-153`, `SP-518`, `SP 452`; stem `CPS-80` |
+| 1991–93 | 15 | 1993 catalogue, 1994 sales manual | 1991 Bianchi `Tall Cool One`, `Lowfat`, `Lowfat Pro`, `X-Cross`, `Power bulge` |
+
+Many 1977–82 values already carry a recorded hold in [link decisions](../../../ingest-bike-specs/references/link-decisions.md), such as SI5SD2 / AX5SD2 / SAX5RG2 and CTP5 without an explicit Laprade name. They still count here because those holds are not in the registry. The 1983–89 group is the source gap: it needs catalogue No. 19 to No. 23 or dated dealer listings that print the codes.
+
+Source search results:
+
+- **Bikecatalogs.com SR page.** Its P-5, P-7, No. 17, No. 18 and Light Alloy Pedals files are the held editions. [Document 5904, `SR Undated Brochure`](https://www.bikecatalogs.com/document/5904) is two pages numbered 16–17 from a distributor catalogue showing the Litage ATB frame set with a sterling price. It has no component content. Do not re-check. The SR Suntour page adds only 1997, 1999 and 2000 editions, later than any open spec.
+- **Bike Nashbar catalogue No. 27, 1983** ([Internet Archive `bike-nashbar-27`](https://archive.org/details/bike-nashbar-27), mirrored as [document 6124](https://www.bikecatalogs.com/document/6124); 43 pages; PDF p. 2 prints `Copyright 1983 Bike/Sports Nashbar`; the archive record says c. 1982). Not ingested. Printed p. 25, read visually at 230 dpi, has an SR Sakae block:
+
+  | Stock number | Entry |
+  |---|---|
+  | SR-P5-X | Custom P5 "Laprade" seatpost, melt-forged, 220 mm, 270 g, diameters 25.0 to 27.2 |
+  | SR-P5A-X | Custom P5A Aero seatpost, 190 mm, 250 g, diameters 25.8 to 27.2 |
+  | SR-ASP-X | ASP seat pillar, 230 mm |
+  | SR-AE-X | Aerox stem, forged Super Duralumin, 22.2 mm, extensions 85 / 95 / 105 / 115 mm, 135 mm length, 270–300 g |
+  | SR-SS-X | Swan stem, 50 mm extension, 230 mm length |
+  | SR-RY-X | Royal II stem, extensions 70 / 90 / 110 / 130 mm |
+  | SR-AX-X | Apex stem, extensions 60 / 80 / 100 mm |
+  | SR-WC-X, SR-WR, SR-AR | World Custom, World Randonneur and All-Rounder handlebars |
+  | SR-100AL-X, SR-100BL, SR-200BL | Silstar 100AL quill pedal, black version and black track version |
+  | SR-A5-X, SR-A5T-X | Super Apex-5 Touring crankset and triple, with chainrings, arms and Super Apex bottom bracket sets listed below |
+
+  Every entry corresponds to a model that already has a row. The page gives a dated 1983 retail attestation, which is later than the 1982 end date on rows such as Custom-P5A 5859, ASP 7908, Apex stem 7901, the Swan stems and SP-200 3929. It names none of the 1983–89 codes above. The rest of the catalogue covers other makers and was not read.
+- **Internet Archive.** Title and subject searches found no other Nashbar edition, no Sakae or SR catalogue and no 1983–89 mail-order parts catalogue beyond the held Bike Warehouse 16 and 21.
+- **Web searches.** English and Japanese searches for 1985–87 SR catalogues by code, a 1990–92 SR catalogue naming Low Fat, Tall Cool One or X-Cross, and a 1977–79 catalogue naming the SI and SAX codes returned seller listings and VeloBase pages only. [BMX Museum reference 6559](https://bmxmuseum.com/reference/6559), titled 1986–1987 SR, is an owner's question with pedal photographs. The [Room36 Sakae post](http://mtb36.blogspot.com/2015/08/sakae.html) shows specimens of MTP-100, SP-475 and SP-473 without catalogue pages. Do not re-check either.
+- **Sutherland's sixth edition, source 489.** The crank and bottom-bracket tables name SR series only (`RG series`, `5LA series`, `Custom 3`, `Apex`), with none of the 1983–89 codes.
+
+This agrees with the [mid-1980s review](#mid-1980s-source-gap-review--2026-11-15-read-only). No database changes.
+
 ## 1994 cranks, chainrings and bottom brackets — catalogue reconciliation, 2026-11-28
 
 The [1994 SR SunTour sales manual](https://www.bikecatalogs.com/download/2243), source 583, pairs SunTour and SR crank codes on printed p. 28 (PDF p. 30). Its [product lineup](https://www.bikecatalogs.com/download/2243#page=36), printed pp. 34–35, and [crank and BB compatibility chart](https://www.bikecatalogs.com/download/2243#page=39), printed p. 37, identify configurations and candidate fitments. Printed p. 33 (PDF p. 35) separately lists replacement chainrings, bottom-bracket cups and bare axles. New rows below record 1994 catalogue evidence. Compatibility-chart length figures describe the stated fitment.

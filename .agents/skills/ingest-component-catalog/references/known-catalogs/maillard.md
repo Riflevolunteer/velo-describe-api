@@ -1,5 +1,26 @@
 # Maillard catalogs processed so far
 
+## Brand-level link demand and source search — 2026-12-05 (read-only)
+
+A read-only pass grouped every unlinked, unreviewed bike spec by the maker it names (the `/linkCoverage` classifier) and compared that with each maker's component rows. Maillard, with Atom and Normandy, has the largest demand per component row of any major maker. Counts are live figures for this date.
+
+| Brand row | Component rows | Linked specs (rows used) | Unlinked specs naming a model | Unlinked specs naming the maker only |
+|---|---|---|---|---|
+| Maillard 273, including Normandy titles | 84 | 433 (37) | 85 | 139 |
+| Atom 66 | 32 | 80 (5) | 18 | 57 |
+
+A value naming both makers counts in both rows. The unlinked specs run from 1970 to 1989, mostly Peugeot and Motobécane, then Raleigh and MBK. The dated maker sources are 49 (1978 fittings), 104 (1979 R. J. Chicken), 103 (c. 1982 freewheels), 382 (CXC pedals), 515 (Série 700) and the May 1985 Motobécane dealer book 381. Named values with no matching dated row include hubs `500 CX` / `CX 500`, `Diabolo`, `Helico Sport`, `Trophy`, `Competition` and 1984–89 `700`; freewheels `700` seven-speed 1987–89, `Helicomatic 600H` and `Racing`; pedals `700` 1981–88, `600`, `650 alloy` and `700 SS`. Maker-only values such as `Maillard, 6 cogs` or `Atom, quick release` name no model and stay unlinked whatever source is found.
+
+Source search results:
+
+- English, French and German web searches for a 1983–89 Maillard or Sachs-Maillard hub, freewheel or pedal catalogue, and for a 1973–75 Normandy or Atom catalogue, returned retailer listings and histories only. The Bikalog index has no Maillard, Atom, Normandy or Sachs-Maillard entry.
+- **Velopedia document 1288, `Sachs Naben Katalog 1985`** (13 pages, printer mark `85 11 10`; [archived record](http://web.archive.org/web/20260609182611/https://www.velopedia.online/Document/Show/1288)). The recognised text covers Fichtel & Sachs's own Torpedo, Orbit and Galaxie hubs, drum-brake hubs and front hubs. It has no Maillard, Atom, Normandy or Helicomatic entry. No unlinked spec names Orbit, Galaxie or Torpedo. Do not re-check for Maillard.
+- **Velopedia document 1284, `Sachs Aris Kettenschaltungssystem Montagehinweise 1987`** ([archived record](http://web.archive.org/web/20260711120830/https://www.velopedia.online/Document/Show/1284)). The recognised text names the Sachs type sheets for the Sachs-Maillard parts: **900.1 DFE** New Success quick-release hub, **901.1 DFE** Rival hub and **902.1 DFE** Aris freewheel, with 508.1 and 509.1 DFE for the chainset and bottom bracket. The sheets themselves were not found. This is machine-recognised text and the page scan was not seen.
+- **Sutherland's sixth edition, source 489.** The text layer of the hub tables (PDF pp. 249–270) lists Maillard, Normandy and Atom hubs by flange size and fitting only, such as `Low Flange Q.R. sealed`, with no model names. The freewheel chart on PDF p. 141 names 600 SH, 700 SH (SHC body, six- and seven-speed narrow), Atom 77 B, 700 Course (MM body), 700 Compact (CC body) and Sachs-Huret Orbit, all of which have rows. Nothing new for hubs or pedals.
+- Secondary pages read, none with a period Maillard document: [Cycling UK thread 128616](https://forum.cyclinguk.org/viewtopic.php?t=128616) (page 1 of 8 only; date-stamp observations and a 1965 Sugino importer page already noted in [sugino.md](sugino.md)), the South Salem Cycleworks [Maillard hub](https://sscycleworks.com/components/hubs-maillard.html) and [Helicomatic](https://www.sscycleworks.com/components/hubs-maillard-helicomatic.html) pages, and [Classic Lightweights vol. 2 no. 42](https://www.classiclightweights.co.uk/vol-2-issue-42-november-december-2012/). The last names Diabolo and the 600 and 700 sealed series without dates from a period source.
+
+This agrees with the [earlier 1980s hunts](../source-hunts.md#log). No database changes.
+
 ## 600 SH sprocket interchange in Sutherland’s handbook — 2026-12-03
 
 The 1995 sixth edition of *Sutherland’s Handbook for Bicycle Mechanics*, PDF pp. 141–142, has separate service rows for five-speed and narrow six-speed 600 SH. The table labels the MG inner sprocket options 15–30T and 32T and the narrow six-speed outer positions MH 14–20T. Note A specifies that the wide-flange 700 fifth-position sprocket fits the five-speed 600 SH directly and is too wide for the six-speed. It calls for spacer 2261 to fit an MH outer sprocket to the five-speed. The 1990 fifth edition carries the same interchange note on printed p. 4-13. The Peugeot–Maillard workshop board corroborates the MG and MH families and spacer reference, with a shorter list of pictured tooth counts. [Sixth edition chart](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=141) · [Sixth edition note A](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=142) · [Fifth edition](https://pdfcoffee.com/sutherlands-handbook-5th-edition-5-pdf-free.html).
