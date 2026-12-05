@@ -46,6 +46,36 @@ The generator/live comparison across 118 catalogues and 24,870 specs matched the
 
 The other families remain in the worklist for their own component and bike evidence checks.
 
+### Next batch review — applied 2026-12-05
+
+Reviewed the Shimano 105, Dura-Ace 7400 and Deore XT rows against the August 1988 full-line catalogue, source **81**. Each entry below was read visually from the page scan. The catalogue was printed for the 1989 season. [105 spread](https://ebykr.com/wp-content/uploads/2026/11/ebykr-shimano-complete-line-catalog-1988-p10.webp) · [Dura-Ace spread](https://ebykr.com/wp-content/uploads/2026/11/ebykr-shimano-complete-line-catalog-1988-p06.webp) · [Deore XT II and Deore XT spread](https://ebykr.com/wp-content/uploads/2026/11/ebykr-shimano-complete-line-catalog-1988-p13.webp).
+
+| Catalogue entry | Printed specification |
+| --- | --- |
+| `HB-1050-F (Front Hub)`, listed under both `FH-1051-6/7` and `FH-1050-6` | 218 g, 100 mm O.L.D., 32H/36H, 14G, light alloy shell, resin dust cap |
+| `Rear Hub HB-1050-6 (Rear/6-speed)` | 327 g, sealed mechanism, 126 mm over locknuts, 32H/36H, 14G, light alloy shell, dark grey metallic resin dust cap |
+| `Hub HB-7400-R (Rear Hub)` with `HB-7400-F`, above `MF-7400-6` and `MF-7400-7` | 315 g rear and 228 g front, sealed, lubricating ports, forged light alloy anodised shell, black resin dust cap, quick release, rear six-speed 126 mm, 28H/32H/36H |
+| `FH-M732 (Rear, 6-speed/7-speed)` with `HB-M730-F` | 490 g rear without sprockets and 231 g front, 6 and 7-speed SIS, 7-speed Hyperglide compatible, one-piece forged body, bolt-secured freewheel, lip-type seals, lubricating port, rear 130/135 mm, 32H/36H rear and 28H/32H/36H front, 14G, buff finish with black available |
+
+The 105 threaded rear is printed as HB-1050-6 in this edition. Pair **3524** and Shimano's parts sheet name it HB-1050-R. The same page's `FH-7400-6/7` entry prints its drillings as `24H, 28H, 32H, 26H`, which reads as a misprint. Shimano's HB-1050-R sheet did not load for a second reading.
+
+A live title search found no standalone row for HB-1050-F, HB-1050-R, HB-7400-R or FH-M732. Each exists only inside a combined row: 3524, **3560** and **3551**. All existing bike links in these families use a generic `Hubs` label and a family name, so none can be assigned to one position and no relink is proposed.
+
+**Applied and validated on user approval, 2026-12-05.** Four additions with source 81, each in its family group and with zero links. Dates follow the combined row that already documents the same hub; only the 1988 listing was read in this pass.
+
+| New component | Group | Years | Source ID | Stored description |
+| --- | --- | --- | --- | --- |
+| 12935 Shimano HB-1050-F, 105 (front) | 42 | 1986–1989, as FH-1050 **3523** | `7c9cdf1b-fce8-41fe-8514-be7a32e2c526` | Front hub listed with the FH-1050-6 and FH-1051-6/7 freehubs and paired with the threaded HB-1050-R. Sealed, light alloy shell, resin dust cap. 100 mm over locknuts, 32/36H, 218 g. |
+| 12936 Shimano HB-1050-R, 105 (rear) | 42 | 1987–1989, as pair 3524 | `898508d5-718f-41c8-96c0-daa97b1ce168` | Threaded rear hub for a six-speed freewheel, printed as HB-1050-6 in the August 1988 catalogue. Sealed, light alloy shell, dark grey metallic resin dust cap. 126 mm over locknuts, 32/36H, 327 g. |
+| 12937 Shimano HB-7400-R, Dura-Ace (rear) | 51 | 1985–1991, as pair 3560 | `3a003cad-ee53-4988-a2ac-592209d699e2` | Threaded rear hub for the MF-7400 freewheel. Sealed, lubricating ports, forged alloy anodised shell, black resin dust cap, quick release. Six-speed 126 mm over locknuts, 28/32/36H, 315 g. |
+| 12938 Shimano FH-M732, Deore XT-II (rear) | 98 | 1989–1993, as set 3551 | `02ac501f-2cf1-43d9-941a-1fdf00ca42ce` | 6/7-speed SIS freehub, seven-speed Hyperglide compatible. One-piece forged body, bolt-secured freewheel, lip seals, lubricating port. 130/135 mm over locknuts, 32/36H, 490 g without sprockets. Buff finish, black available. |
+
+Fronts HB-7400-F **7208** and HB-M730 **3550** already exist and are reused. Rear-only rows 3523, **7640** and **7207** carry eleven generic `Hubs` links between them, although the wording names no position. Whether those belong on a combined row is a separate question from this batch.
+
+The load inserted four rows and replay affected zero. Readback matched every title, description, search text, group, date range and source, with zero links on the new rows. Live search returned each new row beside its combined row, and the group endpoints for 42, 51 and 98 list them. The grouped, near and parenthetical duplicate reports for Shimano hubs returned no pairs before or after. The quality report was identical, with zero errors and no findings added or removed. The bike-link comparison across 24,876 specs was identical, with zero gained or changed mappings and the same 15 pre-existing lost proposals. All 13 tests passed. To reverse, check for later references and links, then delete 12935–12938.
+
+**Left for later batches.** The 600EX front HB-6207-F and rears HB-6207-R and FH-6208 need the October 1983 brochure and the August 1986 catalogue read; scan 19 of the 1986 set is the Deore XT page, and the 105 and 600EX scans were not located. Dura-Ace FH-7403-HG needs the 1991 and 1993 tables. Campagnolo 1034/A, 1034/P, 1035/A and 1035/P need catalogue No. 17a, printed p. 23, and their sets carry 26 and 27 links. SunTour 12793 has zero links and an open OEM question, so splitting it adds nothing yet.
+
 ## Raleigh Competition GS Gran Sport cranksets — 2026-11-28
 
 The 1977 US Competition GS description explicitly names a three-pin alloy cotterless crankset with an alloy disc guard. The 1978 and 1979 US specifications name a Campagnolo Gran Sport 42/52T double with 170 mm cranks. Both catalogue portraits show three spider arms and three chainring attachment points. Campagnolo No. 17a, printed pp. 10–11 and 30, illustrates the three-pin Sport double as 3320. [1977 US catalogue](https://threespeedhub.com/wp-content/uploads/2013/04/Raleigh-Rampar-1977-US.pdf), [1978 US printed p. 4](https://sheldonbrown.com/retroraleighs/catalogs/Raleigh-Catalog-1978.pdf#page=4), [1979 US catalogue](https://labibleduvelocataloguesraleigh.blogspot.com/p/raleigh-1979.html), [1979 Competition GS portrait](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgQrHTcFN58RfHlVN6Q_TsGcLBk-wHvo-_JKFEAGkzPh72lW5bGoA8vF5o0L4157JbugLMakTsgWMzd0F-9PkHepaZKm1hpzZZ34Ar4y47WlKav3VKXT6Y8fw2pfHvmteYI4gYh4SNa4L7I/s1600/02_competition_touring.jpg), [Campagnolo No. 17a](https://www.campyonly.com/history/catalogs/catalog_17a.pdf).
