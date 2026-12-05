@@ -716,7 +716,8 @@ Task-created original-panel download, SQL and comparison files removed.
 - Source: https://www.retrobike.co.uk/archive/1982-raleigh-lightweights-racing-catalogue.993/
   (r.pdf, 9 pages, scan with no text layer; UK "The Raleigh Racing Formula"
   lightweights brochure, Spring 1982). Each model has a short paragraph
-  naming its parts plus a size / wheel list, no table. Transcribed by hand
+  naming its parts plus a size / wheel list. The Retrobike scan omits the
+  technical table available in the Ebykr scan below. Transcribed by hand
   from 400 dpi crops of pp. 3-5; `data_source` 132 citation names the scan.
   User approved this prose format (unlike the 1976 UK brochure) because the
   paragraphs name specific parts.
@@ -734,11 +735,30 @@ Task-created original-panel download, SQL and comparison files removed.
   chain -> 7820 (UC-6000), Weinmann 610 centre-pull -> 1138 (Raleigh 610,
   row dated 1970-80, ranged to 1982); "forged alloy" stem -> null (was
   hitting the 1950s GB Hiduminium).
-- Left unlinked: Campagnolo Gran Sport brakes (553 / 554 share dates),
-  Weinmann 605 / 500 (many variants), SunTour Ultra 6 freewheel (5
-  rows), SR Custom (~15 1982 variants), Nuovo Tipo hubs (flange not
+- At initial load, left unlinked: Campagnolo Gran Sport brakes (553 / 554 share dates),
+  Weinmann 605 / 500 (many variants), SunTour Ultra 6 freewheel (see review below),
+  SR Custom (~15 1982 variants), Nuovo Tipo hubs (flange not
   stated), Cinelli bars / stem (no model), Clement Ritmo. All loaded
   catalogs regenerate unchanged.
+
+### Ultra-6 freewheel fitment evidence — 2026-12-05
+
+The [Spring 1982 Raleigh Racers technical table, scan p. 7](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1982-raleigh-racers-catalog-p07.webp) covers the same six UK builds as source 132 and prints the complete sprocket sequence for each. Before the correction, four prose entries read `Sun Tour Ultra 6` and linked to NW-6500 (**2240**). Team Replica and Gran Sport had no freewheel spec. The table supplies the ratios missing from the prose.
+
+| 1982 model | Spec ID | Factory sequence | Component |
+| --- | --- | --- | --- |
+| Team Replica 12 | 26893 | Regina Oro 13–14–15–16–17–18 | Standard Oro six-speed **2194**, same sequence as the 1983/84 Team Replica |
+| Gran Sport 12 | 26894 | Sun Tour Ultra 6 Silver 13–14–15–17–19–21 | New Winner **2240** |
+| Record Ace 12 | 4560 | Sun Tour Ultra 6 Silver 14–16–18–21–24–28 | Perfect Ultra-6 **7812** |
+| Competition 12 | 4569 | Sun Tour Ultra 6 Silver 13–14–15–17–19–21 | New Winner **2240** |
+| Clubman 12 | 4578 | Sun Tour Ultra 6 Silver 13–14–15–18–21–24 | New Winner **2240**, same sequence as the 1983/84 Clubman |
+| Rapide 12 | 4591 | Sun Tour Ultra 6 Silver 13–14–15–18–21–24 | New Winner **2240**, same as the 1982 Clubman |
+
+- The [April 1979 SunTour catalogue, printed pp. 19 and 30](https://ebykr.com/library/suntour-1979-catalog/) gives the Record Ace's exact sequence as the standard US-6500 14–28T set at 498 g. The smallest sprocket for US-6500 in that table is 14T. Its NW-6500 table allows 13T or 14T first and lists 16–20T fourth. The exact Record Ace sequence recurs in Raleigh's 1983 and 1984 tables. [SunTour No. 59, printed p. 17](https://www.disraeligears.co.uk/site/suntour_catalog_no_59_-_page_17.html) confirms that both models were offered for 120 mm hubs for the 1982 model year. The [summer 1981 Bikecology table, printed p. 21](https://ebykr.com/library/bikecology-1981-catalog/) also lists a different NW-6500 combination with 21T fourth (13–15–18–21–26–32), so that tooth count alone cannot identify the body.
+- SunTour's April 1979 13–21T standard NW-6500 sequence is exactly the Gran Sport and Competition sequence. Bikecology repeats it under New Winner Ultra 6 (41-112-4). The Clubman and Rapide sequence fits the published NW-6500 sprocket table and starts below the Perfect body's 14T minimum in that edition. The earlier 1978 Winner US-6000 range also allows the 13T-led sequences, but the model is absent from the October 1981 range. The [1981 Holdsworthy parts catalogue, printed p. 16](https://ebykr.com/library/holdsworth-1981-aids-catalog/) lists the Team Replica's exact Oro 13–18 sequence and distinguishes the standard body from the 12T-start six-speed Scalare.
+- The [1980 Raleigh US table, printed p. 24](https://theheadbadge.com/wp-content/uploads/Raleigh-1980-US-24.jpg) gives Super Course spec **9108** as `Sun Tour Ultra 6 14-28T`. Both the Perfect US-6500 and New Winner NW-6500 allow those endpoints. The earlier Perfect override incorrectly excluded 14T starts on NW-6500. The same page gives the Superbe **9048** as 13–24T. An [undated US Raleigh/Rampar scan, p. 16](https://ebykr.com/library/raleigh-rampar-catalog-usa/) repeats the 13–24T Ultra 6 wording for the gold Tange Superbe. A build list or a published view of the body is still needed to distinguish NW-6500 from the 1978 US-6000. See the [period dealer comparison](../../../ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#winner-ultra-6-dealer-listings--2026-12-04).
+- **Applied and validated on user approval, 2026-12-05.** Updated four prose specs and inserted two freewheel specs, as shown above. Cleared **9108 → 7812** while preserving the text and source. Readback confirms **9048 → 2240** remains provisional. Updated the source 132 citation to include the technical table and corrected 7812's previous 14–26T description to include the documented standard 14–28T configuration. The guarded transaction affected nine rows and replay affected zero.
+- The maintained 1982 CSV changed in six freewheel cells. The generator recognizes the complete values and the four older prose entries, with insert guards for both forms. Live comparison covered 24,876 specs across 118 loaded catalogues. All 24,861 matches and the same 15 pre-existing Huret differences were accounted for. The quality report returned zero errors and the same 1,971 review findings. All 14 tests passed.
 
 ## 1983 Raleigh — `1983_raleigh_spec.csv` (21 bikes, 462 specs, 101 linked)
 
@@ -785,8 +805,9 @@ Task-created original-panel download, SQL and comparison files removed.
   600 AX; an override can point across categories) and Clubman "Ultra 6
   Silver 13-...-24T" -> 2240 NW-6500 (13T top sprocket rules out the
   14T-start Perfect US-6500; US-6000 is dated 1978 only). Record Ace's
-  14-28 Ultra 6 stays unlinked (no Ultra-6 row goes past 26T), as do the
-  bare 1982 "Sun Tour Ultra 6" values.
+  14-28 Ultra 6 was initially held unlinked, as were the bare 1982 values.
+  The [later maker-table comparison](#ultra-6-freewheel-fitment-evidence--2026-12-05)
+  documents the Perfect Ultra-6 14–28T set.
 
 - 2026-10-19 back-fill after the Freewheels / Cassettes / Shifters override
   merges: regenerated all 41 CSVs and diffed every generated link against the
@@ -1008,10 +1029,9 @@ gained 12 links, all via `COMPONENT_OVERRIDES`; no CSV or row changes.
 - Also loaded in the same run: the 1983 Clubman "Sun Tour Ultra 6 Silver
   13-...-24T" -> 2240 and Road Ace "Shimano 600AX Cassette" -> 1197
   overrides committed earlier that day (38d64d9) but never loaded.
-- Left unlinked on purpose: 1982 "Sun Tour Ultra 6" (Clubman / Competition
-  / Rapide / Record Ace 12) — the 1983 catalogue puts these same models on
-  three different blocks (New Winner, Perfect, 600AX), so the bare 1982
-  text is undecidable; "G.B. Maes Alloy Engraved/Embossed" (1973-75
+- Initially held on prose wording: 1982 "Sun Tour Ultra 6" (Clubman / Competition
+  / Rapide / Record Ace 12). The [1982 technical table](#ultra-6-freewheel-fitment-evidence--2026-12-05)
+  supplies the missing sprocket sequences. Also held: "G.B. Maes Alloy Engraved/Embossed" (1973-75
   Professional / Team Professional) — the two with-ferrule GB Maes rows
   differ only by ferrule shape (**superseded 2026-10-10**: linked to 2843
   "GB Maes (alloy, with ferrule)" via Handlebars overrides after the GB

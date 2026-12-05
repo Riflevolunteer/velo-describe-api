@@ -5737,11 +5737,9 @@ const COMPONENT_OVERRIDES = {
     // 1987 Raleigh (UK Lightweights catalogue): period rows for the 1987 range (105 = the 1987 "105" 1050 series, 600EX = the 1986-87 6208 SIS series).
     'shimano 600ex cassette 13 14 15 17 19 21t silver': [{ from: 1987, to: 1987, id: 2218 }], // Road Ace: MF-6208-6 600EX SIS cassette (1986-89)
     'sun tour ultra 6 13 24t': [{ from: 1979, to: 1985, id: 2240 }], // 1979 Raleigh Super Course: NW-6500 (13T top sprocket rules out US-6500), as the 1983 Clubman
-    // 1982 Raleigh Clubman 12 / Competition 12 / Rapide 12 / Record Ace 12 list "Sun Tour Ultra 6" alone. Two
-    // Ultra-6 rows are in range (NW-6500 1979-85, US-6500 1978-84); NW-6500 chosen as the common New Winner
-    // Ultra-6 of the period. Judgement, not proven by the spec text.
-    'sun tour ultra 6 14 28t': [{ from: 1980, to: 1980, id: 7812 }], // 1980 Raleigh Super Course: US-6500, Perfect Ultra-6 (14T start rules out NW-6500; 28T top is beyond the row's 14-26T, nearest fit, as the 1984 Record Ace)
-    'sun tour ultra 6': [{ from: 1979, to: 1985, id: 2240 }], // SunTour NW-6500, New Winner Ultra 6    // 1970 Peugeot (Dutch-market catalogue).
+    'sun tour ultra 6 14 28t': [{ bike: 'Super Course', from: 1980, to: 1980, id: null }], // Both US-6500 and NW-6500 allow these endpoints.
+    'sun tour ultra 6': [{ from: 1979, to: 1985, id: 2240 }], // 1982 Raleigh's prose is resolved by the technical table in RALEIGH_NAMED_FITMENTS.
+    // 1970 Peugeot (Dutch-market catalogue).
     'cyclo competition 5 speed 14 21t': 2088, // Cyclo Competition 64 (5 speed)
     // 1990 Bianchi US catalogue (retrobike archive 1676).
     'shimano hyperglide black 14 28t 6 speed': [{ from: 1990, to: 1993, id: 7603 }], // MF-HG20, 200GS (6sp HG)
@@ -5755,7 +5753,7 @@ const COMPONENT_OVERRIDES = {
     'suntour pn6000 14 15 17 19 21 24t': 7813, // Sirocco: SunTour PN-6000 / PS-6000, Perfect (6-speed); ebykr's transcription reads "Pro6000", the scan "PN6000"
     'suntour pn5000 14 17 20 24 28t': 2245, // Classic: SunTour 1100-1106 / PT-5000, Perfect (5-speed)
     'sun tour ultra 6 13 14 15 18 21 24t': 2240, // Clubman: SunTour NW-6500, New Winner Ultra 6 (same block as 1983)
-    'suntour ultra 6 silver 14 16 18 21 24 28t': 7812, // Record Ace: SunTour US-6500, Perfect Ultra-6 (14T start rules out NW-6500; 28T top is beyond the row's 14-26T, nearest fit)
+    'suntour ultra 6 silver 14 16 18 21 24 28t': 7812, // Record Ace: SunTour US-6500, Perfect Ultra-6 (matches SunTour's April 1979 standard six-sprocket set)
     'regina oro 13 14 15 16 17 18t': 2194, // Team Replica: Regina Oro (6 speed)
     'shimano 600 ax cassette 13 14 15 16 17 19 21t': 1197, // 1984 Road Ace: preserve printed text; p.5 gives six ratios matching 13-14-15-17-19-21T (extra 16T likely print error). Retain AX family link; reviewed 2026-11-15, raleigh.md.
     // 1978 Raleigh (US, ebykr scan).
@@ -5776,6 +5774,8 @@ const COMPONENT_OVERRIDES = {
     'sun tour perfect 6 speed gold 14 15 17 19 21 24t': 7813, // Record Sprint
     'sun tour perfect 6 speed 14 15 17 19 21 24t': 7813, // Europa / Supersport
     'uniglide 14 28t 5 speed with spoke protector disc': 7475, // Silhouette: Shimano MF-1500, Uniglide freewheel
+    'sun tour ultra 6 silver 13 14 15 17 19 21 teeth': [{ from: 1982, to: 1982, id: 2240 }], // Raleigh Gran Sport / Competition: SunTour's standard NW-6500 set.
+    'sun tour ultra 6 silver 13 14 15 18 21 24 teeth': [{ from: 1982, to: 1982, id: 2240 }], // Raleigh Clubman / Rapide: same set as the 1983 Clubman.
     'sun tour ultra 6 silver 13 14 15 18 21 24t': 2240, // Clubman: SunTour NW-6500, New Winner Ultra 6 (13T top rules out Perfect US-6500; US-6000 row is 1978 only)
     'sun tour ultra 6 silver 14 16 18 21 24 28 teeth': 7812, // Record Ace: SunTour US-6500, Perfect Ultra-6 (same block as 1984)
     'shimano 600 ax cassette 13 14 15 17 19 21 teeth': 1197, // Road Ace: Shimano AX, 600 AX (row is under Cassettes; the CSV label is Freewheel)
@@ -6664,6 +6664,10 @@ const RALEIGH_NAMED_FITMENTS = [
   ['1982 Raleigh catalogue', 'Handlebars', 'Cinelli alloy bend', 'Cinelli 65 Criterium alloy bend', 2804, ['Team Replica 12', 'Gran Sport 12']],
   ['1982 Raleigh catalogue', 'Rims', 'Weinmann concave section alloy', 'Weinmann A124 concave section alloy', 7776, ['Gran Sport 12']],
   ['1982 Raleigh catalogue', 'Stem', 'Cinelli alloy', 'Cinelli 1A alloy', 6489, ['Team Replica 12', 'Gran Sport 12']],
+  // The Spring 1982 technical table supplies the ratios omitted by the prose.
+  ['1982 Raleigh catalogue', 'Freewheel', 'Sun Tour Ultra 6', 'Sun Tour Ultra 6 Silver 14-16-18-21-24-28 Teeth', 7812, ['Record Ace 12']],
+  ['1982 Raleigh catalogue', 'Freewheel', 'Sun Tour Ultra 6', 'Sun Tour Ultra 6 Silver 13-14-15-17-19-21 Teeth', 2240, ['Competition 12']],
+  ['1982 Raleigh catalogue', 'Freewheel', 'Sun Tour Ultra 6', 'Sun Tour Ultra 6 Silver 13-14-15-18-21-24 Teeth', 2240, ['Clubman 12', 'Rapide 12']],
   ['1983 Raleigh catalogue', 'Freewheel', 'Sun Tour Wide Ratio 14-18-23-30-34T', 'SunTour Perfect wide ratio 14-18-23-30-34T', 2245, ['Royale 10', 'Royal 10']],
   ['1983 Raleigh catalogue', 'Seatpost', 'Campagnolo Strada', 'Campagnolo Record 1044 Strada', 5749, ['Team Replica 12']],
   ['1984 Raleigh catalogue', 'Front Derailleur', 'Huret ECO-S', 'Sachs Huret Club AS (Eco S set)', 8489, ['Stratos 10', 'Medale 5 & 10']],

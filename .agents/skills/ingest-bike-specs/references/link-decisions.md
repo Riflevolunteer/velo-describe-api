@@ -345,6 +345,8 @@ see the Raleigh catalogue notes for the decision and source.
 
 ## Freewheels / cassettes
 
+- **1980 Raleigh Super Course**, spec **9108**. The link to Perfect Ultra-6 **7812** was cleared on approval on 2026-12-05. Both the Perfect and New Winner Ultra-6 bodies accept the printed endpoints. The bike-scoped override leaves `Sun Tour Ultra 6 14-28T` unlinked. [Factory tables and validation](known-catalogs/raleigh.md#ultra-6-freewheel-fitment-evidence--2026-12-05).
+
 - Leave 1975 Motobécane Grand Record spec **3935** unlinked. The catalogue photo shows dark Atom cogs and leaves the body marking unresolved between the standard black Atom and Atom 66. [Catalogue and specimen comparison](known-catalogs/motobecane.md#1975-grand-record-atom-freewheel-finish--2026-12-05).
 
 - **1981 Bianchi Sprint/81 and Rekord Stradas**, specs **6547/6564/6581**. Retain the printed Regina Extra 14–28T five-speed and leave the link NULL. The ratio rules out Scalare 8171. Standard Extra/Corsa and Extra BX remain possible. [Catalogue evidence and applied correction](known-catalogs/cross-catalog-notes.md#bianchi-and-raleigh-guarded-corrections--applied-2026-12-02).
