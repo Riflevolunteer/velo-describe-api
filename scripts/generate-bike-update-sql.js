@@ -3891,9 +3891,9 @@ const COMPONENT_OVERRIDES = {
     'aluminium race bend cables routed through the bar': null,
     'aluminium race bike ribbon tape': null,
     "cinelli giro d'italia": 2801, // Cinelli 64 Giro D'Italia (70's model)
-    // c.1994 Cinelli Supercorsa / Unica: explicit 26mm clamp selects the later Giro d'Italia row.
-    'giro d’italia 26': [{ from: 1994, to: 1994, id: 2800 }],
-    // c. 1994 Cinelli MTBs (source 378), as the Giro d'Italia 26 / 1/E links: exact 3ttt ATB bar names, rows extended to 1994.
+    // c.1994 Cinelli prints 25 without identifying the clamp diameter.
+    'giro d’italia 25': null,
+    // c. 1994 Cinelli MTBs (source 378): exact 3ttt ATB bar names, rows extended to 1994.
     '3t extreme': [{ bike: 'Velociraptor', from: 1994, to: 1994, id: 8307 }], // 3ttt CEXT, Extreme
     '3t procompe': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 8331 }], // 3ttt CPRO, MTB Procompe
     // 1990 Bianchi Signature 2: ITM ITALIA-Pro (black), 1980-90.
@@ -6838,6 +6838,8 @@ for (const [catalogue, label, printed, value, id, bikes] of MBK_NAMED_FITMENTS) 
 
 // Cinelli generic wording: group-keyed cassettes named; the SL pedal is unlinked (1037/A SL vs 4021 Super Record).
 const CINELLI_NAMED_FITMENTS = [
+  // Accept older copies of the catalogue CSV that transcribed the suffix as 26.
+  ['1994 Cinelli catalogue', 'Handlebars', 'Giro d’Italia 26', 'Giro d’Italia 25', null, ['Supercorsa', 'Unica']],
   ['1986 Cinelli catalogue', 'Pedals', 'Campagnolo SL', 'Campagnolo SL', null, ['840 SLX Competition']],
   ['1994 Cinelli catalogue', 'Cassette', 'Campagnolo 13/23 8-speed', 'Campagnolo Exa-Drive CS-18RE 13/23 8-speed', 1186, ['Genius Strada', 'Supercorsa']],
   ['1994 Cinelli catalogue', 'Cassette', 'Shimano 11/28 7-speed', 'Shimano Alivio CS-HG50-C 11/28 7-speed', 8714, ['Velociraptor']],

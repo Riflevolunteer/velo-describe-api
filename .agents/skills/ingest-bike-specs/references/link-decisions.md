@@ -23,6 +23,10 @@ rows affected are in the [cross-catalogue audit](known-catalogs/cross-catalog-no
 
 Keep hub spec **11817** as `Maillard Competition` with a NULL link. The term covers both hubs, and the catalogue identifies the Helicomatic rear system without giving the exact front and rear variants. The scoped generator override records the decision. [Fitment evidence and validation](known-catalogs/peugeot.md#psvn-10-hub-and-ph-15-front-derailleur-evidence--2026-12-05).
 
+## c. 1994 Cinelli Giro d’Italia handlebars
+
+Keep Supercorsa and Unica specs **20208/20226** as `Giro d’Italia 25` with NULL links. The catalogue gives no size unit or key for `25`. The generator records the unlinked decision until a fitment source identifies the clamp. [Factory table and validation](known-catalogs/cinelli.md#giro-ditalia-correction-and-road-test--2026-12-05).
+
 ## Colnago-specific OEM specs
 
 The user declined catalogue-specific component records for the 1979 3ttt
