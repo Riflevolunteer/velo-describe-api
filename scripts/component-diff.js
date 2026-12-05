@@ -8,7 +8,6 @@
 // Read-only; same DB config as scripts/db-query.js.
 
 const mysql = require('mysql');
-const decrypt = require('../decrypt');
 const config = require('../config');
 
 const [pattern, brand] = process.argv.slice(2);
@@ -20,7 +19,7 @@ if (!pattern) {
 const conn = mysql.createConnection({
   host: config.db.host,
   user: config.db.user,
-  password: decrypt(config.db.password),
+  password: config.db.password,
   database: config.db.name,
   connectTimeout: 15000,
 });

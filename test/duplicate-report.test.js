@@ -22,7 +22,6 @@ function report(rows, flags) {
         query: (_sql, callback) => callback(null, rows),
         end: () => { ended = true },
       }) }
-      if (name === '../decrypt') return () => ''
       if (name === '../config') return { db: {} }
       if (name === '../duplicate-classify') return classifier
       throw new Error(`Unexpected require: ${name}`)

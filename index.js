@@ -9,8 +9,6 @@ const { buildBrandIndex, classifyValue, ACTIONABLE_CLASSES, CLASS_ORDER } = requ
 const { buildLinkPriority } = require('./link-priority');
 const { isReviewedUnlinked } = require('./link-decisions');
 
-const decrypt = require('./decrypt');
-
 async function main() {
 
 const config = require('./config');
@@ -19,7 +17,7 @@ const connection = mysql.createPool({
   connectionLimit: 100,
   host     : config.db.host,
   user     : config.db.user,
-  password : decrypt(config.db.password), // TODO encrypt
+  password : config.db.password,
   database : config.db.name
 });
 

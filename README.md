@@ -43,8 +43,8 @@ the load runs from your laptop (no SSH/SSM hop needed). Add your current IP
 (`curl https://checkip.amazonaws.com`) to security group `sg-0cebc796388f2a131`
 if the connection times out.
 
-`scripts/load-sql.js` runs .sql files using the app's own `.env` and password
-decryption, so no mysql client is required:
+`scripts/load-sql.js` runs .sql files using the app's own `.env` connection
+settings, so no mysql client is required:
 
 ```
 node scripts/load-sql.js --check   # connectivity + schema/row-count snapshot, no writes
@@ -290,5 +290,7 @@ for a brand/year span multiple markets. Shared helper
 listings and keeps navigation tied to each edition's bike ID. This uses the
 existing API country field; no database or API response changes were needed.
 
-Database password handling still calls `decrypt(config.db.password)` in the
-API and database scripts; the plaintext/SSM migration remains pending.
+The API and database scripts read `DB_PASSWORD` as the plain database
+password. Locally it comes from `.env`. In production `load-env.js` reads it
+from the SSM SecureString `/velo-describe-api/prod/DB_PASSWORD`, which
+`scripts/create-ssm-params.sh` sets from `.env`.

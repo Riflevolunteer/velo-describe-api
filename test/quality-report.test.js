@@ -219,7 +219,6 @@ test('CLI emits parseable complete JSON, sets error status and closes on query f
     const moduleMock = { exports: {} }
     const requireMock = name => {
       if (name === '../quality-report') return { TABLES, buildQualityReport }
-      if (name === '../decrypt') return () => 'fixture'
       if (name === '../config') {
         assert.equal(processMock.env.DOTENV_CONFIG_QUIET, 'true')
         return { db: {} }

@@ -1,6 +1,6 @@
 // Runs one read-only SQL statement against the configured database and
-// prints tab-separated rows (header first). Same config/.env + password
-// decryption as index.js and scripts/load-sql.js, so no mysql client needed.
+// prints tab-separated rows (header first). Same config/.env connection
+// settings as index.js and scripts/load-sql.js, so no mysql client needed.
 //
 //   node scripts/db-query.js "SELECT title FROM bike_spec_label ORDER BY sort_order"
 //
@@ -8,7 +8,6 @@
 // through scripts/load-sql.js so they leave an auditable .sql file behind.
 
 const mysql = require('mysql');
-const decrypt = require('../decrypt');
 const config = require('../config');
 
 const sql = (process.argv[2] || '').trim();
@@ -20,7 +19,7 @@ if (!/^(select|show|describe|explain)\b/i.test(sql)) {
 const conn = mysql.createConnection({
   host: config.db.host,
   user: config.db.user,
-  password: decrypt(config.db.password),
+  password: config.db.password,
   database: config.db.name,
   connectTimeout: 15000,
 });

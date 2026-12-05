@@ -1,5 +1,5 @@
 // Runs one or more .sql files against the configured database (same
-// config/.env + password decryption the app uses), so no mysql client install
+// config/.env connection settings the app uses), so no mysql client install
 // is needed. Statements are executed in file order, in batches, and a
 // per-table summary of affected rows is printed at the end.
 //
@@ -13,11 +13,9 @@
 const fs = require('fs');
 const path = require('path');
 const mysql = require('mysql');
-const decrypt = require('../decrypt');
 
 const config = require('../config');
 
-// Mirrors decrypt() in index.js.
 const BATCH_SIZE = 200;
 
 function splitStatements(sql) {
@@ -127,7 +125,7 @@ async function main() {
   const conn = mysql.createConnection({
     host: config.db.host,
     user: config.db.user,
-    password: decrypt(config.db.password),
+    password: config.db.password,
     database: config.db.name,
     multipleStatements: true,
     connectTimeout: 15000,

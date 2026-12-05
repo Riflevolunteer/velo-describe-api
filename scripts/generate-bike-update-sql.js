@@ -30,13 +30,11 @@
 const fs = require('fs');
 const path = require('path');
 const mysql = require('mysql');
-const decrypt = require('../decrypt');
 const { buildBrandIndex } = require('../link-classify');
 
 const BIKE_SPECS_DIR = path.join(__dirname, '..', 'bike_specs');
 const OUTPUT_SQL = path.join(__dirname, '..', 'bike-update.sql');
 
-// Mirrors decrypt() in index.js / scripts/load-sql.js.
 function query(conn, sql, params) {
   return new Promise((resolve, reject) => {
     conn.query(sql, params, (err, results) => (err ? reject(err) : resolve(results)));
@@ -7216,7 +7214,7 @@ async function main() {
   const config = require('../config');
   const files = listInputFiles(process.argv.slice(2));
   const conn = mysql.createConnection({
-    host: config.db.host, user: config.db.user, password: decrypt(config.db.password),
+    host: config.db.host, user: config.db.user, password: config.db.password,
     database: config.db.name, connectTimeout: 15000,
   });
   let plan;
