@@ -1,5 +1,155 @@
 # Mavic catalogs processed so far
 
+## Description cleanup — 2026-12-05
+
+**Applied and validated on user approval, 2026-12-05.** Removed the repeated title and `France` prefix from 133 descriptions under brand 31.
+
+- **Catalogue text kept verbatim, closing full stop added where missing:** 89 rows that read `Title, France. Text`.
+- **Leading weight moved behind the text:** 84, 85, 362, 365, 852, 1641, 1645, 3397, 3408, 4336, 4345, 4346, 5047, 5052, 5053, 5057, 5065, 5073, 5087, 5091, 5103, 5104, 5111, 5817, 6583, 6584, 6971, 9044. The weight states its basis as in the earlier batches: `measured`, `average measured`, `(specified)`, or `also recorded` where the text already gives a catalogue weight.
+- **Leading weight moved behind the text with its qualifier:** 360, 361, 1266, 3402, 3836, 5100, 6823, 6974. Where a note such as `pair`, `w/o rings` or `rear only` was joined to the weight, the two stay together, for example `224 g measured, pair.`
+- **Weight-only rows:** 1640, 4348, 5044, 5055, 5094, 5106, 5108, 6088. Each weight states its VeloBase basis where one was given.
+- **Other country kept:** 363 had `Italy` and now starts `Made in Italy.`
+
+The 22 bare `Title, Country` placeholders under brand 31 were left for catalogue text.
+
+One guarded SQL file covered Gipiemme, Mavic, Sugino, Weinmann and Zeus, with each update keyed to the exact old description. It changed 615 rows and 0 on replay. Readback matched all 133 rows for this brand, with the longest description at 231 characters. 18 of the rows carry bike links. Titles, search text, years, sources, categories, groups and bike-link counts were identical before and after. The grouped, near and parenthetical duplicate reports for the brand were unchanged. The quality report was identical, with zero errors and no findings added or removed. The bike-link comparison across 24,876 specs was identical, with zero gained or changed mappings and the same 15 pre-existing lost proposals. All 14 tests passed.
+
+Previous descriptions for restoration:
+
+- **84** `Mavic 600 RD, France, 333.33 grams (avg). Sealed cartridge BB screwed into the shell, adjustable for chainline. Metric 602 AM/603 AM/603 AML RD, BSA 602/603 A BSA RD, 603 A BSA LRD, Italian 602/603 A It. RD, 603 A It. LRD; 116/121/125 mm.`
+- **85** `Mavic 610 RD, France, 298.5 grams (avg). Threadless sealed BB held in a faced shell (tools 652/653), fits any frame thread; 611 RD track 112 mm 290 g, 612 RD 116 mm 300 g, 613 RD 121 mm 310 g, 613 LRD 125 mm 315 g, 615 RD MTB 134 mm 330 g.`
+- **360** `Mavic ?? (aka "Modolo Equipe KX90"), France, 224 grams (Actual), pair`
+- **361** `Mavic 410 type route, France, 204 grams the pair. Perforated brake lever, wholly anodised, 102 g each.`
+- **362** `Mavic 420, type Professionnel, France, 200 grams (Spec). Lever of the Pro 420 brake set, lightened and silver-anodised, gum hoods.`
+- **363** `Mavic 430, SSC, Italy. Lever of the Super Pro 430 brake set, black hard-anodised, white hoods.`
+- **364** `Mavic 440, SSC - aero version, France. Lever of the 440 brake set: centre-pull lever with internal (aero) cable passage, dural lever blade 440024 on body 440023.`
+- **365** `Mavic 451, France, 240 grams. Brake lever of the 451 set: comfortable straight pull with internal passage for cable and housing.`
+- **852** `Mavic 410 type route, France, 403 grams. Road side-pull: very rigid forged anodised calipers, lightened silver-anodised levers, chromed steel parts; 570 g the pair.`
+- **853** `Mavic Pro 420, France. Pro side-pull: forged calipers polished then silver-anodised, chromed pivots, lightened anodised levers, self-lubricating cable housing; 600 g the pair.`
+- **854** `Mavic Super Pro 430, SSC, France. Pro-team side-pull: hard-anodised forged calipers, tighter machining tolerances; 590 g the pair. Raced in 1983 before sale in the 1000 SSC group; all-weather shoes by 1986, internal-cable kit by 1988.`
+- **855** `Mavic 440 SSC (by Modolo), France. Super-rigid forged and anodised calipers, centre-pull levers with internal cable passage, composite pads for wet and dry; 784 g including cables.`
+- **1266** `Mavic 144BCD, France, 80.8 grams (Actual), 53 tooth`
+- **1637** `Mavic 600, France. Variants: inset engraved Mavic diamond; engraved Mavic diamond; stamped Mavic diamond.`
+- **1640** `Mavic 630 (block letter Mavic font), France, 615 grams (Spec)`
+- **1641** `Mavic 630 (narrow Mavic font), France, 525.5 grams (avg). Double: CNC-machined forged alloy arms, Zicral rings with cut teeth, polished and anodised; 41-54 rings, 170/172.5/175 mm, metric or BSA pedal thread, 575 g.`
+- **1642** `Mavic 635, France. Touring triple: forged alloy arms, Zicral rings with cut teeth, polished and silver-anodised; rings 32-54, 170/172.5/175 mm, 14 x 1.25 or 9/16 x 20 pedal thread, 670 g in 1984, 630 g in 1986-87.`
+- **1643** `Mavic 637 (MTB), France. ATB crankset: oval 26/28 small ring with five torque positions (round 24/26/28 available), 36/38 middle, 46/48 large, Zicral rings; 9/16 x 20; 170/175/180 mm, 660/680/700 g.`
+- **1644** `Mavic 636 Piste, France. Track crankset: forged alloy arms, CNC-machined, Zicral single ring with cut teeth 41-54, 165/170 mm, 14 x 1.25 or 9/16 x 20 pedal thread, 495 g (170, 48 t).`
+- **1645** `Mavic 631, France, 723 grams. Crankset with a patented internal ring-mounting star, one arm set for three builds: track 48-54 668 g, double 38-56 730 g, triple 30-38 + 38-56 835 g; 165-180 mm, 9/16 x 20, Zicral rings.`
+- **2405** `Mavic 810, France. Clamp-on front: polished and anodised dural body and links, case-hardened chromed steel cage, 100 g (102 g in 1979, 105 g in 1980).`
+- **2406** `Mavic 811 (French style braze-on), France. Braze-on front: polished and anodised dural body and links, case-hardened chromed steel cage, 100 g.`
+- **2861** `Mavic 350, France. Handlebar bend shaped to suit varied rider morphologies, sleeved centre for rigidity, silver-anodised; 40-44 cm centre to centre, 340-355 g in 1984, 320-340 g in 1986-87.`
+- **2862** `Mavic 351, France. Racing drop bar with a square-shaped bend, light alloy, silver anodised; 40/42/44 cm, 350/360/370 g.`
+- **3041** `Mavic 300, France. Headset in anodised dural throughout; 301 metric 25 x 100 or 302 BSA 25.4 x 24, 82 g.`
+- **3042** `Mavic 302, France. BSA-thread (25.4 x 24) version of the 300 headset, anodised dural, 82 g.`
+- **3043** `Mavic 310, France. Pro-team headset, same exterior as the 300, stainless-steel races and balls with specially shaped seats for smoothness and life; 311 metric 25 x 100 or 312 BSA 25.4 x 24, 102 g.`
+- **3044** `Mavic 311, France. Metric (25 x 100) version of the 310 headset, stainless-steel races and balls, 102 g.`
+- **3045** `Mavic 312, France. BSA (25.4 x 24) version of the 310 headset, stainless-steel races and balls, 102 g.`
+- **3397** `Mavic 500 RD, France, 462 grams. Forged polished-alloy body, alloy axle, adjustable sealed cartridge bearings. Steel/alloy QR: front 500 RD, 100 mm, 230/215 g; rear 506 RD, 126 mm, 280/260 g. A 121 mm 5-speed rear was also offered.`
+- **3400** `Mavic 510, France. OEM and training hub: sealed annular bearings, anodised forged body, interchangeable parts; 32/36h. Front 100 mm 210 g, rear 5-sp 121 mm 295 g, 6-sp 126 mm 305 g. Pairs 515 RD, 516 RD.`
+- **3401** `Mavic 520 Piste, France. Track hub of the 500 RD type (listed in 1980 as the 500 RD track hub), sealed annular bearings; front 100 mm 24-36h, rear 120 mm 24-40h; 186/247 g in 1980, 185/247 g in 1984, 175/225 g in 1986-87.`
+- **3402** `Mavic 531, France, 245 grams (Spec), front; 300 g rear (with skewers). ATB hub from the 500 series: rear flanges 45 mm apart for even 8-speed spoke tension, 135 mm rear axle reducible to 130 mm.`
+- **3403** `Mavic 571, France. Road freehub, raced in the 1991 Tour de France (RMO, Lotto, ONCE): tangential pawls and adjustable cartridge bearings (Mavic patents), ball and needle bearings; front 100 mm 220 g, rear 130 mm with 12/21 cogs 640 g; 28/32/36 holes.`
+- **3405** `Mavic 577, France. Mountain-bike version of the 571 freehub with the same parts, interchangeable: rear 135 mm, cog spacing 5.0 mm, front 100 mm; 28/32/36 holes.`
+- **3408** `Mavic 580 CX, France, 414 grams. Narrow-section front hub for an 80 mm cyclo-cross fork, 24-36h, 150 g (120 g at launch in 1980); the rear is the 500 RD rear, 126 mm, 24-40h, 261 g with dural QR.`
+- **3409** `Mavic 530 (Paris-Gao-Dakar), France. ATB hub derived from the 556 RD, Paris-Gao-Dakar decor and anodising; forged dural, alloy axle; front 100, rear 130 mm, 34.7 x 100 or 1.370 x 24, 28-36h, 14/15g spokes; 505 g the pair.`
+- **3836** `Mavic 645 LS, France, 466 grams (Actual), Pair. Look-system clipless pedal: anthracite alloy body, case-hardened axle, needle and sealed ball bearings, interchangeable parts; 6450 metric, 6451 BSA, 456 g the pair.`
+- **3837** `Mavic 640, France. Series 600 pedal: forged dural body and cage, needle bearing crank side, ring bearing outside, lip seal; 14 x 1.25, 167 g each (164 g in the c. 1979 leaflet). 641: track version in 1979, 9/16 x 20 version from 1986.`
+- **4336** `Mavic 800 (original), France, 175 grams. Wholly metal (except rollers) anodised light alloy rear, geometry for high rigidity; stop adjustable on tapped fork ends; chain tension adjustable in 8 positions; 12 to 32T. Succeeded by the 801.`
+- **4337** `Mavic 801 (1980), France. Rear with adjustable chain guide: loosening the lower pivot a quarter turn slides the jockey cage 25 mm, 12-32T; all anodised light alloy, 182 g.`
+- **4338** `Mavic 801 (1986), France. Fully dismountable rear, all anodised alloy, ball-bearing jockey wheels, adjustable chain guide for 12-30T freewheels, 165 g; still supported as the 801 PRO beside the 840 range c. 1990.`
+- **4339** `Mavic 803 (1986), France. Long-cage version of the 801 for triples and wide freewheels, same adjustable chain guide, all anodised alloy, ball-bearing jockeys, 170 g.`
+- **4342** `Mavic 851 (1984), France. Pro-team version of the 801: hard-anodised links, finer precision and finish, adjustable chain guide, 12-32T, 182 g.`
+- **4345** `Mavic 845, France, 273.5 grams (avg). ATB long-cage rear from the 840: forged alloy silver or C.N.D., needle-bearing jockeys, sealed pivots, stainless pivot axle; 6/7/8-speed, indexed with the 825, 250 g.`
+- **4346** `Mavic 851 (1986), SSC, France, 174 grams. Racing version of the 801 (1986): surface-hardened link rods, hard-anodised parallel plates, adjustable chain guide for 12-30T, 165 g; in the 1000 SSC group, still supported c. 1990.`
+- **4347** `Mavic 853, SSC, France. Long-cage version of the 851 for triples and wide freewheels, surface-hardened link rods, 170 g.`
+- **4348** `Mavic 800, France, 241 grams`
+- **5044** `Mavic (1960's?), France, 410 grams (Actual)`
+- **5047** `Mavic Demontable, France, 470 grams (Actual). Light-alloy clincher rim, 22 mm, for 650B, 26 x 1 3/8, 700C or 27 x 1 1/4 tyres; 32, 36 or 40 holes.`
+- **5049** `Mavic 190FB, France. Bright-anodised 700c clincher for 18-23 mm tyres, for sport-leisure bikes; single eyelet (double in the 1988 ad); 36 holes, 430 g.`
+- **5052** `Mavic Argent 10, France, 325.5 grams (avg). Satin silver-anodised 700c tubular, 20 mm, 1 mm walls, double eyelet, for top-range road racing; 24-36 holes; 310 g in 1984, 330 g in 1986-87.`
+- **5053** `Mavic Argent 7, France, 265 grams (avg). Extra-light anodised 700c tubular, 21.5 mm, double eyelet, 36-28-32 holes, 260 g; for time trials and smooth roads.`
+- **5054** `Mavic Argent 8, France. Extra-light anodised 700c tubular for time trials and hill climbs, also usable on good roads; 20 mm, 0.8 mm walls, double eyelet; 28/32/36 holes, 280 g.`
+- **5055** `Mavic Championnat du Monde Professionnel, France, 394 grams (Actual)`
+- **5057** `Mavic CX 18, France, 305 grams (avg). Hard-anodised 18 mm tubular for track and time trials, very rigid, 18-20 mm tyres only; double eyelet (stainless from 1988); 700c 24-40 holes 300 g (310 g from 1986), 650 295 g, 600 280 g.`
+- **5061** `Mavic CXP 25, France. Aero tear-drop tubular rim, alloy with a carbon fairing, double eyelet, for time trials with 18-20 mm tubulars only; 28 holes, 26 in (650) 400 g, 28 in (700) 425 g.`
+- **5065** `Mavic G 40, France, 445 grams (avg). Hard-anodised clincher for sport riders and racers on narrow racing tyres, used by several pro teams; 19.8 mm, double eyelet, 700c or 27 x 1 1/4, 32-40 holes, 430 g.`
+- **5073** `Mavic MA, France, 467 grams (Actual). Polished clincher for 19-25 mm tyres, single eyelet, for OEM use; 700c or 27 x 1 1/4, 36 holes, 410/415 g.`
+- **5080** `Mavic MA 50 Cr.D, France. Clincher for 19-25 mm tyres with a 50 micron hard-chrome coating that resists brake wear, polyurethane-painted inner face, stainless double eyelets; 700c, 28-32-36 holes, 430 g.`
+- **5084** `Mavic Module 3, France. Polished clincher for 25-28 mm tyres, single eyelet, for OEM use; 700c, 27 x 1 1/4, 650B, 650A, 36/40 holes, 510/515/470/475 g.`
+- **5087** `Mavic Module E, France, 410 grams. Polished clincher, 19.8 mm section, 700C / 27 x 1 1/4, drilled 36, single eyelet. Variants: Red Label; Red/Green Label.`
+- **5089** `Mavic Module E2, France. Polished clincher, 19.8 mm section, double eyelet; 700C or 27 x 1 1/4 in 32-36-40 holes, 430 g; the 650A (26 x 1 3/8) is 36 holes, 400 g.`
+- **5090** `Mavic Module E2 Argent, France. Silver-anodised clincher for top-range touring and sport cycles, 19.8 mm, double eyelet; 700c or 27 x 1 1/4, 32/36 holes, 430 g.`
+- **5091** `Mavic Montlhéry Légère, France, 330 grams (avg). Polished 700c tubular road-racing rim, 20 mm, double eyelet; 24-40 holes and 310 g in 1974, 24-36 holes and 310 g in 1984, 32/36 holes and 330 g in 1986-87.`
+- **5093** `Mavic Montlhéry Route, France. Polished 700c tubular rim, 21.5 mm, double eyelet; OEM, training and cyclo-cross use in hard conditions; 24-40 holes, 420 g.`
+- **5094** `Mavic Montlery Championnat du Monde, France, 410 grams`
+- **5100** `Mavic Open Pro SUP (Maxtal, 622x15), France, 888 grams (Actual), pair`
+- **5103** `Mavic OR 10, France, 320 grams (avg). The Argent 10 in gold anodising: 700c tubular, 20 mm, double eyelet; 24-36 holes, 310 g.`
+- **5104** `Mavic OR 7, France, 260 grams. The Argent 7 in gold anodising: extra-light 700c tubular, 21.5 mm, double eyelet, 36-28-32 holes.`
+- **5105** `Mavic Piste, France. Polished 700c track tubular rim, single eyelet; a longitudinal groove seats the tyre seam and the embossed bed holds the glue; 24-40 holes; 21.5 mm and 420 g in 1974, 370 g in 1979.`
+- **5106** `Mavic Record du Monde de l'Heure, France, 300.5 grams (avg)`
+- **5108** `Mavic Special Service Des Courses, France, 393.5 grams (avg)`
+- **5109** `Mavic Spéciale Sport, France. Polished 700c tubular rim, 21.5 mm, single eyelet, for original-equipment builds; 32 / 36 / 40 holes and 410 g in 1974, 32 / 36 holes and 400 g c. 1980 (40 again in 1984).`
+- **5111** `Mavic Sport Tubular, France, 390 grams. Polished 700C tubular, 21.5 mm, drilled 36, single eyelet, flat steel or elastic washers.`
+- **5112** `Mavic Paris-Roubaix, SSC, France. Special Service Courses tubular in selected alloys, surface-hardened for rigidity; 700c, 24-40 holes, 400 g. Variants: red label; yellow label.`
+- **5115** `Mavic SSC n° 4 Cr.D, France. The Paris-Roubaix SSC profile in hard chrome (50 microns), polyurethane-painted inner face, stainless double eyelets, gives a much harder braking surface; 700c, 24-40 holes, 400 g.`
+- **5817** `Mavic 330 dual piece model, France, 297.7 grams (Actual). Alloy seatpost hard-anodised black (C.N.D.) for grip in the seat tube, clear-anodised saddle clamp; 23-27.2 mm (330 090 to 330 140), 260-320 g.`
+- **5818** `Mavic 330 single piece model, France. Alloy seatpost hard-anodised black (C.N.D.) for grip in the seat tube, clear-anodised saddle clamp; 23-27.2 mm (330 090 to 330 140), 260-320 g.`
+- **6085** `Mavic 825, France. Under-bar ATB shifters: assisted left, indexed right, adjustable "swallowtail" levers, silver or cataphoresis-black alloy, rubber covers, cables and housing included; 160 g the pair.`
+- **6088** `Mavic ZAP, France, 78 grams`
+- **6582** `Mavic (flat, angled planes), France. Flat-section stem for round bars, 85-115 mm extension, 135 mm high, 260-295 g; polished, gold or silver anodised, or black enamel.`
+- **6583** `Mavic (grooved quill), France, 295 grams. Grooved round-section stem, 75-115 mm extension, 135 mm high, 270-320 g; polished, gold or silver anodised, or black enamel.`
+- **6584** `Mavic 360 (round quill), France, 300 grams. Traditional forged dural stem, silver-anodised; 75-115 mm extension, 21.95 or 22.2 mm quill, 135 mm high, 255-305 g.`
+- **6585** `Mavic 365 (aero style), France. Light forged-alloy stem, silver anodised, under-clamp bar bolt; 80-120 mm, 21.95 or 22.22 mm quill, 242-270 g; 130 mm (275 g) added by 1990.`
+- **6586** `Mavic 370, France. Stem with a dovetail half-collar, so the bar can be swapped without removing levers or tape; for 26.0 mm bars; 95/105/115/125 mm, 21.95 or 22.2 mm quill, 290-350 g in 1984, 315-345 g from 1986.`
+- **6823** `Mavic SSC Yksion Pro, SSC, France, 204 grams,700x23c on postal scale`
+- **6971** `Mavic Challenger, France, 2,450 grams. Light-alloy disc wheels with sealed-bearing hubs, for road time trials or, with the supplied parts, track; front 26 in (650) 2300 g, rear 28 in (700) 2600 g.`
+- **6973** `Mavic Comète ±, France. 700 rear composite disc whose weight can be varied: 12 rim pockets take steel weights, giving 8 versions from 1050 g (unweighted) to 1830 g (12 weights); road/track kit.`
+- **6974** `Mavic Ksyrium Elite (2002), France, 940 grams (Spec),rear without skewer`
+- **8149** `Mavic Mach 2 CD, France. Hard-anodised aero tubular, 19 mm, single stainless eyelet, for time trials and triathlon, in 24/26 in for low-profile bikes; 700 24-36 holes 400 g, 650 24/28 holes 370 g, 600 340 g.`
+- **8150** `Mavic Oxygen M6, France. Mountain-bike clincher for 44-55 mm tyres, 30 mm, double eyelet, rounded profile, bright anodised, easy tyre fitting; 26 in (559), 36 holes, 490 g.`
+- **8152** `Mavic Sport 600, France. Polished 24 in (600) tubular rim for children's cycles, flat steel washers; 28/32/36 holes, 300 g.`
+- **8153** `Mavic Bleu SSC, France. Special Service Course 700c tubular: top-quality alloy, deep blue anodising, 20 mm, double eyelet; 24-40 holes, 395 g.`
+- **8154** `Mavic Argent 12 SSC, France. Special Service Course 700c tubular: top-quality alloy, deep silver anodising, 20 mm, double eyelet; 24-40 holes, 395 g.`
+- **8155** `Mavic TTM 4, France. 20 in BMX competition rim, the first with a hollow profile, 26 mm, double eyelet, silver-anodised; 36 holes, 375 g.`
+- **8156** `Mavic TTM 4 CD, France. The TTM 4 hard-anodised in grey anthracite for extra rigidity; 20 in BMX, 36 holes, 375 g.`
+- **8157** `Mavic TTM 504, France. 20 in BMX wheels: TTM 4 rim on TTM 560 hubs, 36 spokes; front 730 g, rear 760 g.`
+- **8158** `Mavic TTM 504 CD, France. 20 in BMX wheels: TTM 4 CD rim on TTM 560 hubs, 36 spokes; front 730 g, rear 760 g.`
+- **8159** `Mavic 550 RD, France. The 500 RD modified for pro teams: anodised body and axle, freewheel-side bearing at the end of the body. Front 100 mm 230/210 g; rear 556 RD 126 mm 275/255 g, also 130 mm axle for 8-speed. Pair 511/462 g (1984).`
+- **8160** `Mavic 580 CX Piste, France. Track front hub for an 80 mm fork, 24-36h, 150 g in 1984 and 115 g in 1986-87 (120 g in 1980); paired with the 520 Piste rear (120 mm).`
+- **8161** `Mavic Sulky 540, France. 550 RD-based hub for harness (sulky) racing wheels with Module 3D Argent, Module 4 or M3 CD rims, sealed bearings; 36h, 120 mm, steel QR, 290 g in 1984, 275 g in 1986-87.`
+- **8162** `Mavic TTM 560, France. BMX hub derived from the 550 Service Course family, sealed bearings; 36h, front 100 mm 185 g, rear 115 mm 247 g.`
+- **8163** `Mavic 812, France. Front for an Italian-type braze-on mount: polished and anodised dural body and links, case-hardened chromed steel cage, 90 g.`
+- **8164** `Mavic 861, SSC, France. Service Course version of the 811: braze-on front, hard-anodised links, finer precision and finish, 100 g.`
+- **8165** `Mavic 820, France. Anodised down-tube shift levers with retrofriction, 70 g; fitted to the 1000 SSC, 1010, 1012 and 1013 groups in 1984 and the 1000 SSC and 1015 RS groups in 1986-89.`
+- **8178** `Mavic Rando M4, France. Hard-anodised anthracite mountain-bike clincher, 26 mm, double eyelet; 26 x 1.75 (559), 36 holes; tyres up to 44 mm and 500 g in 1986-89, 44-55 mm and 550 g in 1990-91.`
+- **8179** `Mavic Rando M5, France. Hard-anodised anthracite mountain-bike clincher, 32 mm, double eyelet, very rigid, for 44-55 mm tyres; 26 x 2.125 (559), 36 holes, 550 g.`
+- **8180** `Mavic 641, France. The 640 pedal with 9/16 x 20 (BSA) thread: forged anodised body, hard-anodised Zicral cage, needle and ball bearings, lip seal, 340 g.`
+- **8181** `Mavic Bulb'Air, France. Ultra-light lenticular front disc with maximum bulge, carbon fibre over honeycomb and Kevlar, sealed-bearing hub, 100 mm; 650 (26 in) 780 g in 1988-89; 650 900 g and 600 (24 in) 830 g in 1990-91.`
+- **8182** `Mavic M.R.L. 570, France. Freewheel hub: forged anodised body, needle and annular bearings, 3-pawl sealed freewheel body, alloy 12-28 sprockets on 12 x 6 splines; 126 mm (130 with washers); pair 771 g steel QR, 725 g dural.`
+- **8183** `Mavic 830, France. Triple version of the 810: clamp-on front, forged and anodised alloy, case-hardened matt-chromed cage, 110 g.`
+- **8184** `Mavic 831, France. Triple version of the 811: front for a braze-on with M5 nut, forged and anodised alloy, case-hardened matt-chromed cage, 110 g.`
+- **8185** `Mavic 832, France. Triple version of the 812: front for an Italian-type braze-on, forged and anodised alloy, case-hardened matt-chromed cage, 100 g.`
+- **8186** `Mavic 871, SSC, France. Racing triple front for a braze-on with M5 nut: the 861 with a triple cage, hard-anodised wear parts, 110 g.`
+- **8188** `Mavic Oxygen M6 CD, France. The Oxygen M6 with stainless exposed double eyelets and flash-bright plus 50 micron hard anodising (600 Vickers), for 44-55 mm tyres; 26 in (559), 36 holes, 490 g.`
+- **8189** `Mavic Energy M7 CD, France. Super-rigid tubular-section ATB clincher, 22 mm, maximum braking surface, stainless double eyelets, lowered centre for tyre fitting, flash-bright plus 50 micron hard anodising; 559, 32/36 holes, 580 g.`
+- **8190** `Mavic MA 40 MB, France. Very narrow ATB clincher for small-section tyres, 20.5 mm high, stainless double eyelets, hard-anodised; 26 in (559), 32/36 holes, 400 g.`
+- **8195** `Mavic 875, France. ATB front derailleur descended from the road 870: C.N.D. (hard-anodised black) wear parts, case-hardened matt-chromed cage, clamp 28 mm, 110 g.`
+- **9030** `Mavic 800 levers, France. Down-tube shift levers matching the Mavic 800 derailleurs, 68 g the pair. Succeeded by the 820.`
+- **9031** `Mavic 351, G.I. bend, France. Aluminium drop bar, 40/41/42/43/44 cm between centres, 340/340/350/350/355 g; polished, gold, black or silver anodised.`
+- **9032** `Mavic 352, F.B. bend, France. Aluminium drop bar, 40/41/42/43/44 cm between centres, 340/340/350/350/355 g; polished, gold, black or silver anodised.`
+- **9044** `Mavic Elan, France, 410 grams. Aluminium 27 x 1 clincher rim, 36 holes, 19.7 mm wide, serrated edge, dull finish; built like a tubular rim with ferrules, designed for the Michelin Elan ultra-narrow clincher.`
+- **9104** `Mavic Extra Légère, France. Light road tubular rim, gold anodised, 36 holes, 259-260 g; also sold as Golden Monthléry. 20 mm wide in the Mel Pinto binder (1970 to 1975), 21.5 mm in the 1980 Bikecology catalogue; "limited supply" in 1980.`
+- **9579** `Mavic Monthléry N, France. Lightweight tubular rim for racing cycles, 20 mm wide, 700C / 28 in, 24-28 / 32-36 / 40 holes, 395 g.`
+- **9969** `Mavic 641, Piste, France. Track (piste) version of the series 600 pedal 640, same specification: dural body and cage, needle bearing crank side, ring bearing outside.`
+- **9971** `Mavic M 281 CD, France. The M 281 P.S.P. profile hard-anodised (CD): 28 mm wide, 26 in, 36 holes, 520 g, for 44-55 mm tyres.`
+- **9972** `Mavic M 231 Ceramic, France. The M 231 P.S.P. ATB clincher with a ceramic-coated braking surface (less rim wear, better wet braking, less heating on long descents): 23 mm, 26 in, 32 / 36 holes, 410 g, tyres up to 37 mm.`
+- **9974** `Mavic 650, France. Chain of the ZMS 8000 road group.`
+- **9982** `Mavic T238, France. 700c double-wall anodised trekking rim with a large braking surface, 500 g, 36 holes, for 22-28 mm tyres; silver.`
+- **9987** `Mavic Cosmic Expert, France. Deep-section SUP UB Control rim with profiled eyelets and visible nipples, 18 front / 20 rear spokes, FTS hub; 700c tubular or clincher, HG or ED; 835 g front, 1060 g rear.`
+- **9988** `Mavic Cosmic Pro, France. Deep-section SUP UB Control alloy rim with integrated nipples, 16 flat spokes, FTS hub; 700c, HG or ED; tubular 890/1080 g, clincher 900/1090 g; wheel bag.`
+- **9989** `Mavic Crossland, France. MTB wheels: SUP double-wall double-eyelet UB Control rim, FTS hub, sealed cartridge bearings; front 26 spokes radial, 730 g; rear 28, crossed three drive side, 930 g. Rough cross-country.`
+
 ## French rim booklet 1996 — focused reconciliation applied 2026-11-20
 
 User approved with “apply”. The separate French-language booklet is now

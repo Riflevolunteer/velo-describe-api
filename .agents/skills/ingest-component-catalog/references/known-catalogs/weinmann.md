@@ -1,5 +1,131 @@
 # Weinmann catalogs processed so far
 
+## Description cleanup — 2026-12-05
+
+**Applied and validated on user approval, 2026-12-05.** Removed the repeated title and `Switzerland` prefix from 109 descriptions under brand 105.
+
+- **Catalogue text kept verbatim, closing full stop added where missing:** 37 rows that read `Title, Switzerland. Text`.
+- **Text joined to the prefix by a comma:** 66 rows that read `Title, Switzerland, text`. The text is unchanged apart from a capital on its first word and a closing full stop.
+- **Leading weight moved behind the text with its qualifier:** 489, 1155. Where a note such as `pair`, `w/o rings` or `rear only` was joined to the weight, the two stay together, for example `hoods.`
+- **Weight-only rows:** 497, 500, 1170, 5203. Each weight states its VeloBase basis where one was given.
+- **Other country kept:** 5208 had `Belgium` and now starts `Made in Belgium.`
+
+The 50 bare `Title, Country` placeholders under brand 105 were left for catalogue text.
+
+One guarded SQL file covered Gipiemme, Mavic, Sugino, Weinmann and Zeus, with each update keyed to the exact old description. It changed 615 rows and 0 on replay. Readback matched all 109 rows for this brand, with the longest description at 227 characters. 20 of the rows carry bike links. Titles, search text, years, sources, categories, groups and bike-link counts were identical before and after. The grouped, near and parenthetical duplicate reports for the brand were unchanged. The quality report was identical, with zero errors and no findings added or removed. The bike-link comparison across 24,876 specs was identical, with zero gained or changed mappings and the same 15 pre-existing lost proposals. All 14 tests passed.
+
+Previous descriptions for restoration:
+
+- **489** `Weinmann AG (drilled levers), Switzerland, 187 grams (Actual), incl. hoods`
+- **491** `Weinmann AG 405, Switzerland. Racing brake lever with gum hood, paired with the 405 side-pull`
+- **492** `Weinmann AG 605, Switzerland. Racing brake lever with gum hood, paired with the 605 side-pull`
+- **493** `Weinmann AG No. 185 (Carrera), Switzerland. Drilled racing brake lever with Para rubber hood 185.7-1 and universal clamp 22-24mm, for the Carrera 400 / 600 side-pulls`
+- **495** `Weinmann AG No. 157 (Junior Racing Lever), Switzerland, hooded junior racing lever with universal clamp, special short lever 157.3; with extension lever as 157/1690. 180 grams (Actual), pair incl. hoods`
+- **497** `Weinmann AG Type 730, Switzerland, 203 grams (Actual)`
+- **500** `Weinmann AG Vainqueur 999, Switzerland, 196 grams (Actual)`
+- **501** `Weinmann AG Carrera, Switzerland. Racing brake lever with drilled blade and rubber hood; also supplied on the Vainqueur 999 extra-racing brake set`
+- **1097** `Weinmann AG Delta Triathlon, Switzerland, white-lacquered Delta brake for triathlon: centre-pull action with internal-pull lever, self-centring, self-lubricating anti-corrosion lacquer, Semi Automatic adjuster; cheaper version: white centre only`
+- **1099** `Weinmann AG Dynamic 712 / 812, Switzerland. Side-pull with centre-pull action braking: 712 reach 2-1/8 to 2-3/4in, 812 2-1/2 to 3-1/8in; pairs with lever 144, 161 or 136; arms 1032.712 / 1034.812 (UK leaflet, c. 1970).`
+- **1101** `Weinmann AG Prestige, Switzerland, 570-range side-pull 43/57mm with cable adjuster and integrated Competition brake shoes with wheel guides, optional white lacquer`
+- **1107** `Weinmann AG Vainqueur 999 (3rd version, incised lettering, 2 springs, mounted pivots), Switzerland. Center-pull New Improved Model (since end 1962): 610 front / 750 rear, arms 1008-1011.610 / 750-8, springs 1047, QR 1256 (Jan 1963 cat. 107).`
+- **1112** `Weinmann AG Vainqueur 999 De Luxe (1st version, 2 springs, mounted pivots, red), Switzerland. Center-pull, 2-spring mounted-pivot New Improved Model (in use since end 1962), 610 front / 750 rear with hooded lever 57-W or 130-W and QR (Jan 1963 cat. 107).`
+- **1115** `Weinmann AG 1020, Switzerland. Long-reach side-pull caliper, 73.5-93.5mm (3 to 3-5/8in), Standard or De Luxe, sold 890 / 1020 or 1020 / 1020; arms 16.1020 / 17.1020.`
+- **1116** `Weinmann AG 1024, Switzerland, rear side-pull for middleweight and high-riser bicycles, with lever 97-W and cable 85-W`
+- **1117** `Weinmann AG 405, Switzerland. Side-pull caliper brake, sold with lever No. 185-100 / 405 levers (1981 Kalkhoff bikes; May 1983 Weinmann catalogue; still fitted on 1984 Raleigh and 1985-86 Peugeot).`
+- **1122** `Weinmann AG 500 (earlier, red center bolt washer, cap nut on center bolt), Switzerland. Short-reach side-pull, 1-3/4 to 2-1/4in, sold 500 / 500 or 500 front / 730 rear with lever 161; arms 8.500 / 9.500 (UK leaflet, c. 1970).`
+- **1129** `Weinmann AG 570, Switzerland, short-reach side-pull 43/57mm without cable adjuster or wheel guides; range made stiffer and lighter by a new production technique, extended by a long-reach 53/71 version`
+- **1130** `Weinmann AG 570 TOP, Switzerland, 570-range side-pull 43/57mm with cable adjuster and wheel guides, optional white lacquer. 198 grams (Actual), no pads`
+- **1146** `Weinmann AG 730 De Luxe, Switzerland. Side-pull, 52-72mm reach, silver-anodised lever and stirrup with red lettering, Weinmann-De Luxe trade mark disc 50.2. Variants: silver; red.`
+- **1147** `Weinmann AG 734 Super, Switzerland, side-pull, Super version of the 730, front or rear, with lever 97-W or 161-1 (universal clamp); rivetted self-supporting stirrup arms with parallel action, 53-72mm, semi-automatic adjusters, 144.1 levers (1979)`
+- **1148** `Weinmann AG 750 Vainqueur 999, Switzerland. Symmetric centre-pull, 750 reach 2-1/4 to 3in, sold as 610 front / 750 rear or 750 / 750 with lever 144, 161 or 162. 378g actual pair with yokes and pads. Variants: black label; red label.`
+- **1155** `Weinmann 810 (1st version, incised lettering), Switzerland, 112 grams (Actual), rear only`
+- **1157** `Weinmann AG 810, Switzerland. Side-pull caliper, reach 61-79mm (2-3/8 to 3-1/8in), Standard (polished, chromed bolts) or De Luxe (anodised, red lettering); 810 / 810 with racing lever 144 or 730 / 810 with tourist lever 136; arms 12.810 / 13.810.`
+- **1158** `Weinmann AG 810 De Luxe, Switzerland. Side-pull, 61-79mm reach, lever and stirrup anodised (guaranteed untarnishable) with red lettering, Weinmann-De Luxe trade mark disc 50.2.`
+- **1160** `Weinmann AG Vainqueur 900, Switzerland, centre-pull caliper brake, listed alongside the Vainqueur 610 / 750`
+- **1163** `Weinmann AG Aero 409, Switzerland. Aero side-pull caliper brake, shown with gum-hood racing lever No. 187 (May 1983 Weinmann catalogue). 294g measured.`
+- **1164** `Weinmann AG CC 420 cantilever, Switzerland. Cyclocross cantilever brake (also listed as Cyclocross 420).`
+- **1168** `Weinmann AG Carrera 400, Switzerland. Side-pull caliper brake, 41-52.5mm reach, cable anchor bolt with quick release 1717, cable adjuster 1652, lever No. 185, mounting wrenches 685 / 686; listed with the Carrera 600`
+- **1170** `Weinmann AG Talon, Switzerland, 240 grams`
+- **5203** `Weinmann AG tubulars (textured brake surface), Switzerland, 350 grams`
+- **5204** `Weinmann AG 210 H.P., Switzerland. High-pressure rim, knurled sides, dimpled spoke holes, 26in / 27 x 1-1/4in, 32 / 36 / 40 holes, 528 grams; 18 / 24.5mm in the c. 1975 US catalogue, 17 / 23.5mm as 210 Sport (also 700C) in 1981`
+- **5208** `Weinmann AG A129 Super Concave, Belgium, A-129 Super concave alloy rim, 16 / 22mm, 27 x 1-1/4in or 700C, anodized with reinforced eyelets (36 / 40 / 48 holes) or polished without (36); 580 grams in the 1981 catalogue, about 620g in 1979`
+- **7763** `Weinmann AG Carrera 600, Switzerland, side-pull caliper brake, 46-60mm reach, QR cable adjuster 1651 (Delrin lever), rear offset pivot bolt 1434.1 for 10mm extra reach, drilled gum-hood lever No. 185, mounting wrench 685`
+- **7764** `Weinmann AG 506, Switzerland, side-pull caliper brake, shown with No. 1664 quick-release (Schnellverschluss) and levers No. 186-100 / 186-101; on 1979 Peugeot and 1981 Kalkhoff bikes`
+- **7765** `Weinmann HP 2000, Switzerland, new rim brake: spindle with shoe holder pushed against the rim by a revolving lid and lever, constant leverage, likened to a car disc brake; shown chainstay-mounted, announced as new`
+- **7766** `Weinmann AG No. 185-100, Switzerland, racing brake lever with gum hood, shown with the 605 / 405 side-pulls`
+- **7767** `Weinmann AG No. 186-100 / No. 186-101, Switzerland, racing brake levers with gum hood, shown with the 506 side-pull; 186-101 drilled`
+- **7768** `Weinmann AG No. 187, Switzerland, racing brake lever with gum hood, shown with the Aero 409 side-pull`
+- **7769** `Weinmann AG No. 144 / No. 144-1, Professional, Switzerland. Hooded racing lever, band clip 22 / 23.5mm, hood 144.7 white or translucent, cables 86.x; 144-1 drilled, universal clamp, 147.7-1 gum hood, extension version 144-1/1690`
+- **7770** `Weinmann AG No. 180 / No. 180-1, Switzerland, racing brake handlever with extension (safety) lever, 180-1 drilled; the 180 combination is the 144 lever with the 180.1 extension`
+- **7771** `Weinmann AG No. 190, Switzerland, racing brake lever with black hood, for juvenile racing bicycles (fuer Jugend-Rennraeder)`
+- **7772** `Weinmann AG No. 191, Switzerland, racing brake lever with black hood and extension lever, for juvenile racing bicycles`
+- **7773** `Weinmann AG No. 146, Sport, Switzerland. Sport hooded racing lever with universal clamp, lever only 146.3 (1981); c. 1971 for Sport handlebars, hood 144.7, cables 82.x / 88.x. The 1983 brochure captions it a touring (Touren) lever`
+- **7774** `Weinmann AG No. 160-146.3, Switzerland, touring (Touren) brake lever with cable adjuster, flat-bar clamp`
+- **7775** `Weinmann 903 Carrera (AS), Switzerland, alloy bicycle rim (Fahrradfelge aus Aluminium), gold anodized shown`
+- **7776** `Weinmann A124 Super X, Switzerland, A-124 Super concave alloy rim, 14 / 20mm, 27 x 1-1/4in or 700C, 36 holes, about 580g, for 23-25mm tyres; anodized with reinforced eyelets or polished with or without eyelets, made by Alesa (Belgium)`
+- **7777** `Weinmann 571 S, Switzerland, 571 Model "S" alloy rim specially designed for foldable clinchers, 14 / 20mm, 27 x 1-1/4in or 700C, 36 holes`
+- **7778** `Weinmann A125 Sprint, Switzerland, A-125 (also A-122) Sprint alloy clincher rim, 16 / 22mm, stamped spoke holes, flat sides, 27 x 1-1/4in or 26 x 1-1/4in, 36 holes; on 1974 Motobecane bikes`
+- **7779** `Weinmann A106, Switzerland, alloy bicycle rim (A106 Weinmann)`
+- **7780** `Weinmann 431 BMX, Switzerland, alloy BMX rim, bicycle and motorcycle rim range`
+- **7781** `Weinmann 420, Switzerland, alloy or stainless rim, bicycle and motorcycle rim range`
+- **7782** `Weinmann 801 INOX 18/10, Switzerland, stainless steel (18/10) bicycle rim`
+- **7917** `Weinmann 812-A, Switzerland, middleweight side-pull, front / rear, with handlever 97-W or #133, hooded 130-W / 57-W, or hooded QR 161; QR #66; Schwinn 4842 / 4883 / 4801 (F), 4843 / 4878 / 4887 / 4888 (R)`
+- **7918** `Weinmann 812-Rear Vert., Switzerland, middleweight rear side-pull with vertical clamp fastening (imported lightweights), with handlever 97-W or 133-W; 44.12 rear bolt kit (44.121 clamp, 44.125 bolt, 44.126 nut)`
+- **7919** `Weinmann 1022-A, Switzerland, side-pull for middleweight and high-riser bikes, front / rear, handlever 97-W or #133; 6mm centre bolt (7mm on Schwinn until spring 1971), arms 16.1020.6 / 17.1020.6; Schwinn 4874 (F), 4873 / 4875 / 4876 (R)`
+- **7920** `Weinmann 890-A, Switzerland. Side-pull, reach 68-88mm (2-3/4 to 3-3/8in), Standard or De Luxe: rear with hooded handlever 130-W / 57-W, Schwinn 4802 (1963); 890 / 890 or 890 / 1020 pair, racing lever 144, arms 14.890 / 15.890.`
+- **7921** `Weinmann 97-W / 128-W tourist handlever, Switzerland, tourist brake lever: 97-W with 7/8in clamp 98-W, 128-W with 15/16in clamp 127-W, lever with bracket 102-W; supplied with 500 / 730 / 810 / 890 / 1020 / 1080 brakes (alternative #133)`
+- **7923** `Weinmann 130-W hooded handlever, Switzerland, hooded brake lever without QR, 15/16in clamp 132-W (No. 130: hoods 130.1 L / R, lever 132.12, cables 80.x); supplied with 730-A, 500-A, 890-A and Vainqueur 999 610 / 750 brakes (alternative 57-W)`
+- **7924** `Weinmann 57-W hooded handlever, Switzerland, hooded brake lever without quick release, 7/8in clamp 2-W, rubber cover 103-W white or natural; supplied with 730-A, 500-A, 890-A and Vainqueur 999 610 / 750 brakes (alternative 130-W)`
+- **7925** `Weinmann 270, Switzerland, light metal rim, wood inserted, 27in / 700-C, 0.7275 lb (330g), 36 holes`
+- **7926** `Weinmann 294, Switzerland. Light metal hollow rim with washers, 27in / 700-C, 22.5mm, 32/40 or 36 holes, 0.8377 lb (380g); UK leaflet c. 1970 gives 13 oz`
+- **7927** `Weinmann 230 Alesa, Switzerland, light metal rim, 21 / 27.5mm section, 26 x 1-3/8in (650-A) or 26 x 1-1/2in (650-B), 36 holes`
+- **7928** `Weinmann 256 Alesa H.P., Switzerland, high-pressure (narrow section) rim, 17 / 23.5mm, knurled sides, 26 x 1-1/4in or 27 x 1-1/4in, 32 / 36 / 40 holes; 1981 as 256 Sport, 27 x 1-1/4in or 700C, stamped or dimpled spoke holes`
+- **7929** `Weinmann AG Vainqueur 999 (610 / 750), Switzerland. Centre-pull Model 1966, 610 front (1-7/8 to 2-3/8in) / 750 rear (2-1/4 to 3in), Delrin bearings 1229, springs 1490.750; levers 144, 161, 162 or 164; 1983 also 900. Variants: red label lettering.`
+- **7930** `Weinmann AG 1080, Switzerland. Long-reach side-pull caliper, 84.5-108mm (3-3/8 to 4-1/8in), Standard or De Luxe, sold 1080 / 1080; arms 18.1080 / 19.1080.`
+- **7931** `Weinmann AG No. 160, Switzerland, UK leaflet c. 1970: racing lever hooded for 15/16in bar with cable adjuster 160.9, hood 160.1`
+- **7932** `Weinmann AG No. 161 / No. 161-1, Switzerland. Hooded racing lever with quick release (161.3); 161-1 universal clamp, extension version 161-1/1690. US c. 1975: 161 7/8in clamp, 164 15/16in; UK c. 1970: 161 for 15/16in bars`
+- **7933** `Weinmann AG No. 162 / No. 162-1, Switzerland. Hooded racing lever with QR and cable adjuster (160.1 / 160.9), translucent hoods; US c. 1975: 162 7/8in clamp, 165 15/16in; UK c. 1970: 162 for 15/16in; 1983: 162, 162-1, 162 with black hood 160.7-2`
+- **7934** `Weinmann 131 tourist lever (curved), Switzerland. Extra Small Span tourist lever, 131 L / R, curved for 7/8in bar, parts interchangeable with the 133 (clamp 132.22); barrel-nipple cables 80.x`
+- **7935** `Weinmann 135 / 135.16 tourist lever (hooded curved), Switzerland, UK leaflet c. 1970: hooded curved tourist lever for 7/8 or 15/16in bar; 135.16 with nylon lever stop bringing lever 14mm nearer to handlebar`
+- **7937** `Weinmann 151 / 154 junior tourist lever, Switzerland, UK leaflet c. 1970: junior tourist brake levers: 151 for 7/8in bar, 154 for 3/4in bar`
+- **7938** `Weinmann 293, Switzerland, 293 Racing hollow tubular (sprint) rim, 700C, recessed, built-in steel spoke ferrules, 36 holes, 12 oz; 22mm wide in the c. 1975 US catalogue, 20.5mm in 1979 and October 1981 (1979: extruded, ETRO circumference 1985.5mm, 370g)`
+- **7939** `Weinmann 430 / 431, Switzerland, UK leaflet c. 1970: handlebar stem, head forged light metal, steel stem: 430 3-1/2in extension, 431 2-3/4in extension`
+- **8338** `Weinmann AG CP (631 / 751), Switzerland, centre-pull caliper brake in 631 and 751 reach versions; model-level row`
+- **8339** `Weinmann AG Symetric (733 / 813 / 1023), Switzerland, side-pull caliper in 733, 813 and 1023 reach versions (733: 53-71mm), concealed gear mechanism for centre-pull-like action, riveted pivot; No. 1680 Semi-Automatic adjuster optional; 144 levers (1979)`
+- **8340** `Weinmann W 1020 (BMX), Switzerland, BMX caliper brake, anodised, various colours; shown with BMX lever 1340-20 / 1340-40`
+- **8341** `Weinmann BMX 1028, Switzerland, BMX caliper brake, anodised, various colours, with No. 1664 quick-release mechanism; shown with BMX lever 1390-20 / 1390-40`
+- **8342** `Weinmann 1340-20 / 1340-40 BMX lever, Switzerland, BMX brake lever, anodised, various colours, 20 or 40 degree bent`
+- **8343** `Weinmann 1390-20 / 1390-40 BMX lever, Switzerland, BMX brake lever, anodised, various colours, 20 or 40 degree bent`
+- **8344** `Weinmann AG No. 182 / No. 182-1, Switzerland, racing brake handlever with cable adjuster and extension (safety) lever, knurled (182) or drilled (182-1) extension`
+- **8345** `Weinmann 152 junior tourist lever, Switzerland, tourist brake lever for children`
+- **8346** `Weinmann 129 tourist lever, Switzerland, tourist brake lever`
+- **8636** `Weinmann AG 500, Switzerland. Short-reach side-pull, 43-57mm (1-3/4 to 2-1/4in), Standard or De Luxe, front or rear, sold 500 / 500 or 500 / 730; arms 8.500 / 9.500. Variants: hex-socket centre bolt (black, red, gold, silver); black washer, cap nut.`
+- **8637** `Weinmann AG 730, Switzerland. Side-pull, 52-72mm (2-1/8 to 2-3/4in), Standard or De Luxe, front or rear, sold 730 / 730, 730 / 810 or 500 / 730; arms 10.730 / 11.730. Variants: red or black washer with cap nut; hex socket centre nut.`
+- **8638** `Weinmann 132 touring handlebar lever, Switzerland. Hood with lever and nylon bush riveted (132.1 L / R), H/bar clip 22, 23.5 or 25mm, cable cup No. 92, cables 80.x; left and right sold separately`
+- **8639** `Weinmann 138 Parisien tourist lever, Switzerland. Hood with lever and nylon bush riveted, for the Parisien handlebar model; cable cup No. 94, lever adjusting socket 136.6, cables 80.x / 84.x`
+- **8640** `Weinmann 140 tourist lever (bolt fixing), Switzerland. Hood with lever and nylon bush riveted, fixed by an M5 x 35mm bolt through the handlebar, nuts for 22mm alloy (140.5) or steel (140.6) bars; cable cup No. 94`
+- **8641** `Weinmann 142 Parisien tourist lever (bolt fixing), Switzerland. Parisien-model hood with lever and nylon bush riveted, bolt fixing through the handlebar; cable cup No. 94, cables 80.x / 84.x`
+- **8643** `Weinmann AG 814 Super, Switzerland, side-pull, Super version of the 810, front or rear, with lever 97-W or 161-1 (universal clamp)`
+- **8644** `Weinmann AG No. 149-1, Switzerland, perforated and grooved hooded racing brake lever with rubber cover, sold with the 605 side-pull`
+- **8645** `Weinmann AG No. 1690 extension lever, Switzerland, extension (safety) lever L / R with pull-up stud mounted, for Weinmann hooded levers with oblong side holes; sold fitted to 157, 144-1, 161-1 and 162-1 (e.g. 161-1/1690)`
+- **8646** `Weinmann 121-W / 122-W parking lever, Switzerland, parking brake lever complete, 121-W with 7/8in clamp, 122-W with 15/16in clamp (printed 5/16in)`
+- **8647** `Weinmann 137-W / 138-W junior racing lever, Switzerland, junior racing lever complete, 137-W with 7/8in clamp, 138-W with 15/16in clamp, junior lever with bracket 137.1`
+- **8648** `Weinmann 155 / 156 junior racing lever, Switzerland, junior racing lever complete L / R with side clamp, 155 for 7/8in, 156 for 15/16in bars, junior lever with bracket 155.1`
+- **8649** `Weinmann Carrera hollow tubular, Switzerland, new special hardened anodized hollow tubular rim, 20.5mm, 700C (28 x 1-5/8), 36 holes`
+- **8650** `Weinmann 511 Junior, Switzerland, alloy rim, 17 / 23mm, 24 x 1-1/4in or 24 x 1-3/8in, 36 holes`
+- **8651** `Weinmann 831/ST INOX 18/10, Switzerland, stainless steel (18/10) rim, 17 / 23mm, dimpled spoke holes, knurled sides, 27 x 1-1/4in, 36 holes`
+- **8652** `Weinmann AG Delta 531, Switzerland. Delta brake: centrepull mechanical advantage with sidepull rigidity, actuated by a knee lever; integral cable hanger with static quick release and semi-automatic cable adjuster, 3mm Allen anchor bolt. Model-level row`
+- **8653** `Weinmann GRB 430, Geometric Response Brake, Switzerland. Cantilever with ultra-glide cable, spring tension adjustment, two-branch straddle cable, enclosed adjustable springs, 90 degree cable-to-arm angle, one-piece moulded shoes; GRL levers`
+- **8654** `Weinmann 590 SQ, Switzerland. Side-pull, cold-forged untwisted arms, QR with safety lock, reach 47-57mm, 168g, standard or recessed mounting; Standard (lever 7700 Q-WA), Primo / Corsa / White (7600-WA or 7100-WA) packs; also 490 SQ`
+- **8655** `Weinmann AG No. 188-2, Switzerland, black anodized aero brake lever with gum hood and universal clamp, for the Delta 531 Pro`
+- **8656** `Weinmann GRL 430 / 427 / 426 / 425, Switzerland, spring-loaded MTB brake levers with open clamp: 430 grip adjuster and spring retention, 427 spring retention only, 426 grip adjustment only, 425 neither; for the GRB 430`
+- **8657** `Weinmann 7700 Q-WA, Switzerland, racing brake lever with extension lever, quick release and gum hood; with the 590 SQ Standard`
+- **8658** `Weinmann 7600-WA, Switzerland, racing brake lever with gum hood; with the 590 SQ Primo, Corsa and White`
+- **8659** `Weinmann 7100-WA, Switzerland, new spring-loaded aero brake lever, option on the 590 SQ Primo and Corsa`
+- **8660** `Weinmann AG No. 149, Switzerland, new brake lever with a longer stroke, for city bikes`
+- **8773** `Weinmann AG No. 158, Junior Racing Lever with extension, Switzerland, the new 157 hooded junior / ladies racing lever combined with a 180.1 extension (safety) lever`
+- **8774** `Weinmann 139 tourist lever (hooded straight), Switzerland. Hooded straight tourist lever, 7/8in or 15/16in clip, with ball end and black pivot bolt; the 136 / 136.16 is the earlier hooded straight tourist lever`
+
 ## Brand-level link demand and source search — 2026-12-05 (read-only)
 
 A read-only pass listed every unlinked bike spec naming Weinmann and classified it with the `/linkCoverage` classifier. Counts are live figures for this date and exclude the values already in the reviewed-unlinked registry.

@@ -1,5 +1,137 @@
 # Sugino catalogs processed so far
 
+## Description cleanup — 2026-12-05
+
+**Applied and validated on user approval, 2026-12-05.** Removed the repeated title and `Japan` prefix from 114 descriptions under brand 55.
+
+- **Catalogue text kept verbatim, closing full stop added where missing:** 92 rows that read `Title, Japan. Text`.
+- **Shortened title repeat:** 8896, which repeated the title without its parenthetical.
+- **Leading weight moved behind the text:** 1943, 1960, 1963, 5924, 5925, 5930. The weight states its basis as in the earlier batches: `measured`, `average measured`, `(specified)`, or `also recorded` where the text already gives a catalogue weight.
+- **Leading weight moved behind the text with its qualifier:** 161, 163, 1920, 1923, 1939, 1946, 1971, 1976, 1977. Where a note such as `pair`, `w/o rings` or `rear only` was joined to the weight, the two stay together, for example `308 g, includes crank bolts & washers.`
+- **Weight-only rows:** 160, 1033, 1922, 1928, 1969, 5929. Each weight states its VeloBase basis where one was given.
+- **Reworded by hand:** 2597 `86 g (specified); the 1 1/8" clamp version weighs 92g.`
+
+The 30 bare `Title, Country` placeholders under brand 55 were left for catalogue text.
+
+One guarded SQL file covered Gipiemme, Mavic, Sugino, Weinmann and Zeus, with each update keyed to the exact old description. It changed 615 rows and 0 on replay. Readback matched all 114 rows for this brand, with the longest description at 212 characters. 9 of the rows carry bike links. Titles, search text, years, sources, categories, groups and bike-link counts were identical before and after. The grouped, near and parenthetical duplicate reports for the brand were unchanged. The quality report was identical, with zero errors and no findings added or removed. The bike-link comparison across 24,876 specs was identical, with zero gained or changed mappings and the same 15 pre-existing lost proposals. All 14 tests passed.
+
+Previous descriptions for restoration:
+
+- **160** `Sugino Guines, Japan, 201 grams (Spec)`
+- **161** `Sugino Mighty MW-68, Japan, 308 grams,includes crank bolts & washers. Double BB shaft (MW-68 / MW-70) of the Mighty and Super Mighty sets, 68mm; titanium MW-68 shaft set offered in 1973. Mighty BB set: Cr-Mo axle, Ni-Cr steel cup, 380g.`
+- **163** `Sugino MS-68 (NJS), Japan, 262 grams,298g w/bolts+sleeve. Single (track) BB shaft MS-68 of the Mighty and Super Mighty sets, 68mm`
+- **1033** `Sugino 75 Road, Japan, 179 grams (Spec)`
+- **1326** `Sugino Mighty Competition, Japan. Mighty Competition chainrings, single 40-54T and double 42-54T (55-62T on order), 1/2x3/32 or 1/8in pitch`
+- **1328** `Sugino Pro-D, Japan. Pro-dynamic chainrings (1965 on): 1973 outer 48-52T, inner 32-50T; 1978 René Herse-type sprocket, 32-54T, 1/2x3/32 pitch`
+- **1334** `Sugino Mighty/Super Mighty Competition Track Single Chainrings, Japan. Super Mighty track PCD 144mm (151mm on the Mighty Competition); 44-54T, 52T 125 g`
+- **1920** `Sugino Mighty Competition, Japan, 584 grams (Actual),weighed with 52/43 rings. Series MCS single, MCD double, MCC custom (also black), MCT triple; cranks 165-175mm, 1/2x3/32 or 1/8in pitch, single 40-54T, double 42-54T`
+- **1922** `Sugino AC110, Japan, 735 grams (Actual)`
+- **1923** `Sugino AC130, Japan, 780 grams (Actual),53-39, small ring steel. Light-weight chainwheel AC130 (D130JAC130 alloy rings, D130FAC130 steel), PCD 130, 170 / 175mm, 933g with steel rings (1995)`
+- **1924** `Sugino Aero Maxy, Japan. Aero Maxy crank MJAX-2A for normal tube, tear-drop section arms and crank, 170mm, 1/2 x 3/32 chainrings 42, 44, 45, 46, 48, 49, 50, 51, 52 or 53T, 690g (52 x 42 x 170).`
+- **1925** `Sugino Aero Mighty, Japan. Aero Mighty racing crank, road DAMC and track DAMG versions; DAMC tear-drop section arms, 165, 167.5, 170, 172.5, 175 or 180mm, 1/2 x 3/32 chainrings outer 50-54T, inner 42-47T, 610g (52 x 42 x 170).`
+- **1926** `Sugino Aero Mighty Techno, Japan. Aero Mighty racing crank under the Sugino Techno name (the company was renamed in 1982)`
+- **1928** `Sugino AP, Japan, 733 grams (Actual)`
+- **1931** `Sugino CT-BMX, Japan. BMX chainwheel crank CT-BMX, 175mm, 34-48T in 1/2 x 1/8 or 3/32, 740g (44T, 175mm).`
+- **1932** `Sugino AS, Japan. Racing crank AS (DAAS), 165 or 170mm, 1/2 x 3/32 chainrings outer 48-54T, inner 42-46T, 620g (52 x 42 x 170).`
+- **1933** `Sugino BT (double), Japan. Touring crank BT (DBT), gravity-cast light alloy, one-piece cotterless, 165, 170 or 175mm, 1/2 x 3/32 chainrings outer 46, 48, 50, 51, 52 or 53T, inner 34-45T, 690g (52 x 40 x 170), chainguard G5DP or G5D.`
+- **1934** `Sugino GS, Japan. Racing crank GS (DGS), 165 or 170mm, 1/2 x 3/32 chainrings outer 48-54T, inner 42, 44, 45 or 46T, 690g (52 x 42 x 170).`
+- **1935** `Sugino RT (double), Japan. Touring crank RT (DRT), gravity-cast light alloy, one-piece cotterless, 165, 170 or 175mm, 1/2 x 3/32 chainrings outer 50 or 52T, inner 34, 36, 39, 40, 42, 44 or 45T, 660g (52 x 40 x 170), Maxy-type axle.`
+- **1937** `Sugino GT, Japan. Touring and 10-speed double crank GT (DGT); the triple is the GT (triple) row (TGT)`
+- **1939** `Sugino GX130, Japan, 558 grams (Actual),175mm; w/o rings`
+- **1940** `Sugino Idol, Japan. Idol series, cast light-alloy cranks: NJi-I and NFi-I (N type), DJi-I and DFi-I (T type, 44-57T / 32-48T), SFi single 28-57T; duralumin sprockets, steel on the F models`
+- **1941** `Sugino Impel, Japan. MTB cranks IMPEL 700 / 500 (675g) and 350 / 300 (740 / 875g), 4-arm, Compact Super Shifter II, PCD 94 / 58 (1995)`
+- **1943** `Sugino Maxy (5-Arm), Japan, 935 grams. Maxy forged alloy cotterless 5-arm cranks, 32-57T, 1/2x3/32 or 1/8in: SJX single, DJX / DFX double, TJX triple; type 1 swaps the inner ring, type 2 inner and outer`
+- **1946** `Sugino Mighty (road), Japan, 560 grams (Actual),with drilled rings. Road Mighty Competition, the drilled MCC custom model (also in black)`
+- **1947** `Sugino Mighty Comp (pista), Japan. Track version of the Mighty Competition series (MCS single), 40-54T`
+- **1948** `Sugino Mighty Tour (double), Japan. MT Mighty Tour touring crank, 34-53T (1973: inner 34 / 36 / 40 / 42 / 44 / 45T, outer 48 / 50 / 52T), super duralumin, cranks 165-175mm, shares the Super Mighty BB set`
+- **1949** `Sugino Mighty Tour (triple), Japan. MT Mighty Tour touring crank, 34-53T (1973: inner 34-45T, outer 48-52T), triple possible, super duralumin, shares the Super Mighty BB set`
+- **1953** `Sugino No.6 FE-RB, Japan. Steel crank No. 6 FE-RB for touring and 10-speed bikes, 165 or 170mm, 1/2 x 3/32 chainrings outer 50 or 52T, inner 30-45T, 850g (52 x 40 x 170).`
+- **1954** `Sugino Pro Dynamic (Cottered), Japan. Cottered Pro-dynamic, advertised in August 1965 as the lightest crank in Japan; became cotterless in October 1965`
+- **1955** `Sugino Pro Dynamic, Japan. Pro-D crank (cotterless from October 1965; Dynamic Professional in 1973, formerly Pro-dai): forged super duralumin, "lightest in Japan" in 1965, single, double and triple; 1978: 32-54T, René Herse-type sprocket`
+- **1957** `Sugino PX, Japan. Touring and 10-speed crank PX (TPX); 1995 TPX (TPRO6PX): super duralumin, PCD 80mm, outer 46-52T, 610g`
+- **1960** `Sugino Super Maxy (144BCD), Japan, 778 grams (Actual). MCX-2l, uses the Mighty MC sprockets (144mm PCD), 40-54T`
+- **1961** `Sugino Super Maxy, Japan. Super Maxy series: duralumin cranks and sprockets, cranks 165-170mm, models MCX-2l, NJX-2d, DJX-2, NJX-1 and DJX-1, 1/2x3/32 pitch`
+- **1962** `Sugino Super Mighty Track, Japan. Track version of the Super Mighty series, PCD unified at 144mm (the Mighty Competition was 151mm)`
+- **1963** `Sugino Super Mighty Competition, Japan, 900 grams. Super Mighty series: super duralumin forged cranks and sprockets, MCS / MCD standard and MCC drilled, 42-54T, cranks 165-175mm, 1/2x3/32 pitch, PCD 144mm`
+- **1964** `Sugino AT, Japan. Touring and 10-speed triple crank AT (TAT), 170-180mm, 1/2 x 3/32 chainrings outer 46-53T, centre 36-46T, inner 24-40T, 710g (52 x 40 x 28 x 170); 732g (velobase).`
+- **1966** `Sugino BT (triple), Japan. Touring crank BT (TBT), gravity-cast light alloy, one-piece cotterless, 165, 170 or 175mm, 1/2 x 3/32 chainrings outer 46-53T, centre 42, 44, 45 or 46T, inner 24-40T, 780g (52 x 40 x 28 x 170), Maxy-type axle.`
+- **1968** `Sugino RT (triple), Japan. Touring crank RT (TRT), gravity-cast light alloy, one-piece cotterless, 165, 170 or 175mm, 1/2 x 3/32 chainrings outer 50 or 52T, centre 42, 44, 45 or 46T, inner 24-40T, 750g (52 x 40 x 28 x 170), Maxy-type axle.`
+- **1969** `Sugino VP, Japan, 260.5 grams (avg)`
+- **1971** `Sugino VP130 (triple), Japan, 571 grams (Actual),170mm, w/o rings`
+- **1976** `Sugino Super Maxy "fix chainring" (110BCD), Japan, 605 grams (Actual),w/o outer protection ring. NJX-1 / DJX-1: outer ring fixed, outer 44-57T, inner 32-48T`
+- **1977** `Sugino Super Maxy "loose chainring" (110BCD), Japan, 726 grams (Actual),w/ chainring guard, but w/o dustcaps`
+- **2597** `Sugino 75 Road (by SunTour, later version), Japan, 86 grams (Spec),1 1/8" clamp verion weighs 92g`
+- **3600** `Sugino Normandy, Japan. Sugino-badged Maillard Normandy hub (large flange alloy, 36 holes, 508g, for 3 to 5 sprockets), assembled in Japan from the knock-down production that began in June 1965`
+- **3997** `Sugino PD-MC, Aero Mighty, Japan. Tear-drop shaped pedal, toe clip size M or L, BC 9/16 x 20 (M14) thread, 6mm length and 2mm width adjustment, 426g per pair with toe clip.`
+- **5924** `Sugino Mighty, Japan, 241 grams (avg). Mighty seat post SP-1N 178mm 235g / SP-2N 200mm 247g, super duralumin, two side clamp bolts`
+- **5925** `Sugino Mighty (fluted), Japan, 233 grams (avg). Grooved Mighty seat post SP-1C 178mm 228g / SP-2C 200mm 238g, two side clamp bolts`
+- **5927** `Sugino SP-K, Japan. Melt-forged light alloy one-bolt seat pillar, 200mm, diameters 26.0, 26.2, 26.4, 26.6, 26.8, 27.0 or 27.2mm, saddle wire width 45mm, 225g.`
+- **5929** `Sugino SP-OC, Japan, 325 grams (Actual)`
+- **5930** `Sugino SP-K2 CF, Japan, 224 grams (Spec). Carbon-fibre light-alloy hybrid seat post SP-K2CF, 220 / 290mm, 220g / 255g (1995)`
+- **6690** `Sugino HP-GL, Japan. Aero Mighty stem, direct clamp in a tear-drop shape, extension 80, 105 or 120mm, column length 136mm, column 22.0 or 22.2mm, bar hole 25.0, 25.4 or 26.0mm, 310g (105mm).`
+- **6983** `Sugino ATB Tension Disc, Japan. MTB tension disc TD-AT3-ATR, 270g sheet, for 26in rims, Kevlar spokes`
+- **6984** `Sugino Tension Disc, Japan. Disc wheel with Kevlar spokes, road TD-700-32H / 36H (250g sheet) and MTB TD-32H-ATR / TD-AT3-ATR`
+- **8884** `Sugino Maxy Junior Sports, Japan. Junior sports crank, duralumin cranks and sprocket with chainguard, 42-44T, cranks 125 / 152mm`
+- **8885** `Sugino FC, Japan. Cycle-soccer crank, steel cotterless crank and 24T sprocket, 165mm`
+- **8886** `Sugino MCS Demi-fond, Japan. Super Mighty crank for demi-fond racing, 53-120T, cranks 165-175mm`
+- **8887** `Sugino MCS Cross-country, Japan. Super Mighty crank for cross-country racing, 48-52T, with chainguard, cranks 165-175mm`
+- **8888** `Sugino MW-70 / MT-68 / MT-70, Super Mighty BB sets, Japan. Bottom bracket shafts for the Super Mighty and Mighty Tour sets: MW-70 double, MT-68 and MT-70 triple; Ni-Cr-Mo or Cr-Mo shafts, hanger types Super Deluxe, Deluxe, H and L`
+- **8889** `Sugino Super Maxy BB sets (68-W / 70-W / 68-T / 70-T), Japan. Cr-Mo shaft BB sets for the Super Maxy cranks: 68-W and 70-W double, 68-T and 70-T triple, shaft lengths 120-125.5mm`
+- **8890** `Sugino MCV / MCV Black, Mighty Victory, Japan. Highest-grade Mighty crank of 1973 for racing, outer chainring 46-54T only, 1/2x3/32 or 1/8in pitch, offered with the titanium MW-68 shaft set; MCV Black in black`
+- **8891** `Sugino NJX-1 / NJX-2 / NJX-2AL, New Maxy, Japan. New Maxy cranks: NJX-1 (type 1) and NJX-2 / NJX-2AL (type 2), forged duralumin cranks with wide-range sprockets; the NJX-2 comes with an aluminium case`
+- **8892** `Sugino PW-68 / PW-70 / PT-68 / PT-70, Pro-D BB shafts, Japan. Bottom bracket shafts for the Pro-D (Dynamic Professional) cranks: PW-68 / PW-70 double, PT-68 / PT-70 triple, 116-121mm overall`
+- **8893** `Sugino AT-BMX, Japan. BMX chainwheel crank AT-BMX, forged alloy, 170-180mm, 34-48T in 1/2 x 1/8 or 3/32, 580g (44T, 170mm).`
+- **8894** `Sugino GT-BMX, Japan. BMX chainwheel crank GT-BMX, forged alloy, shown in gold, 165-177.5mm, 34-48T in 1/2 x 1/8 or 3/32, 620g (44T, 170mm).`
+- **8895** `Sugino Maxy Cross, Japan. BMX chainwheel crank Maxy Cross, forged alloy, shown in blue and gold, 170mm, 34-48T in 1/2 x 1/8 or 3/32, 595g (44T).`
+- **8896** `Sugino OPC-A5 + BJ / OPC-A4 + BJ, Japan. One-piece BMX chainwheel cranks, super duralumin anodised, 34-48T in 1/2 x 1/8 or 3/32: OPC-A5 + BJ 195g (44T), OPC-A4 + BJ 270g (44T); also in steel BF type.`
+- **8897** `Sugino OPC-XJ, Japan. One-piece BMX chainwheel crank OPC-XJ, with a black sprocket, 39-46T, 135g (44T).`
+- **8898** `Sugino No.5 FE-WB, Japan. Steel touring crank No. 5 FE-WB, chainguard type, steel sprocket, 165 or 170mm, 1/2 x 3/32 chainrings outer 46, 48, 50 or 52T, inner 30-45T, 880g (52 x 40 x 170).`
+- **8899** `Sugino HP-UFO / HP-G2 / HP-G3 / HP-G3A / HP-G4, BMX stems, Japan. Light-alloy BMX stems, 22.2mm bar: HP-UFO 20mm ext, 95mm column, 365g; HP-G3A 25mm, 115mm, 475g; HP-G3 25mm, 95mm, 435g; HP-G5 25mm, 115mm, 425g (Cr-Mo column).`
+- **8900** `Sugino High-Double I / II (DJ-1, DF-1, DJ-2A, DJ-2B), Japan. Double chainwheels: type I (DJ-1, DF-1) has the outer ring fixed to the crank and a swappable inner; type II (DJ-2A duralumin, DJ-2B iron) has both rings screwed on. Standard 48-40T / 48-36T`
+- **8901** `Sugino High-Triple I / II, TJ-1 / TJ-2A / TJ-2B, Japan. Touring triple chainwheels: type I swaps the centre and inner rings, type II all three. Standard 48-45-36T`
+- **8902** `Sugino Howard, HJ (4-ring), Japan. Front four-ring chainwheel (PAT. 75509), standard 51-48-45-36T, used with a longer hanger shaft; sold as "Howard" in Japan`
+- **8903** `Sugino Mighty 5, Japan. All-alloy racing crank with five broad arms (PAT. 436235), single and double, cottered and cotterless, cranks 165 / 168 / 171mm; sold with a Campagnolo BB shaft`
+- **8904** `Sugino Dynamic (Dyna-hollow), Japan. Hollow nickel-chrome-steel crank, single (track) and double (road), cranks 165 / 168 / 171mm`
+- **8905** `Sugino Atom hub / Atom Sport hub, Japan. Sugino-badged Maillard Atom small-flange alloy hubs, 36 holes, 3 to 5 sprockets, 410g; the Sport version has quick releases, 510g; knock-down production from June 1965`
+- **8906** `Sugino Normandy Sport hub, Japan. Sugino-badged Maillard Normandy large-flange alloy hub with quick releases, 590g, used at the Tokyo Olympics (per the leaflet)`
+- **8907** `Sugino MIGHTY 900 (TCSP2-MR), Japan. MTB top model, forged super duralumin cranks, Compact Super Shifter II rings 42-32-22T (44T, 20T optional), PCD 94 / 58mm, cranks 170-180mm, 600g, 24,500 yen`
+- **8908** `Sugino MIGHTY TRC (TCSP2-TRC), Japan. MTB top model, forged super duralumin, Compact Super Shifter II rings 42-32-22T, PCD 94 / 58mm, 615g`
+- **8909** `Sugino IMPEL 700 / 500 (TCSP2-MI), Japan. MTB top model, super low-profile 4-arm light alloy cranks, Compact Super Shifter II 42-32-22T, PCD 94 / 58mm, 675g; IMPEL 500 with the G4PP guard; 700 is 13,600 yen`
+- **8910** `Sugino IMPEL 350 / 300, Japan. MTB middle model, 4-arm light alloy, Compact Super Shifter II 42-32-22T, 740g (350) / 875g (300, black, centre and inner rings plated)`
+- **8911** `Sugino DINOS 200 / 100 / 50, Japan. MTB compact drive, low-profile light-alloy barrel cranks, Compact Super Shifter II 42-34-24T, 925g (200, PCD 74) / 920g (100) / 1,230g (50, steel cranks)`
+- **8912** `Sugino MIGHTY XP / TR (Team Pro), Japan. MTB top model, forged super duralumin, Super Shifter Team-Pro rings 46-36-26T, PCD 110 / 74mm, 650g; XP 17,000 yen. The 1993 Kona Explosif catalogue names the XP.`
+- **8913** `Sugino FUSE 500 (Pro), Japan. MTB middle model, super low-profile 4-arm design, Super Shifter Pro rings 46-36-26T, PCD 110 / 74mm, 685g, 12,300 yen`
+- **8914** `Sugino GENESIS 100 (EX), Japan. MTB, low-profile barrel steel black cranks, Super Shifter (EX) rings 46-36-26T, 960g`
+- **8915** `Sugino GRANDE 50 / 20 / 10, Japan. MTB steel cranks with Super Shifter or steel rings 48-38-28T: GRANDE 50 (EX) 970g, GRANDE 20 and 10 1,255g, with plastic spider arm and guard`
+- **8916** `Sugino DFM-Y / SZOFY, junior MTB, Japan. Junior MTB cranks with plastic guard (G5PM-44 / 40 / 36), steel black painted Y cranks 127-165mm, rings 36-46T; DFM-Y 988g`
+- **8917** `Sugino SFY / SCFP2B / SNJA-1 / SHJA-1 / SOJRA-1 / SOFRA-1, city chainwheels, Japan. City bike cranks, 1/2x1/8in single rings 36-48T, steel or light alloy, with guard variations; 480-805g`
+- **8918** `Sugino SFUYP, push-in pedal crank (PD-UYP), Japan. New 1995 push-in pedal crank: steel UYP cranks, 1/2x1/8in 36T ring, one-piece plastic pedal with push-in spindle; the pedal is also sold as PD-UYP`
+- **8919** `Sugino MIGHTY-DTR (DTRJ-DTR), Japan. Road crank designed by Tom Richey, forged super duralumin, PCD 110mm, rings 46-54T outer, 38-45T inner, cranks 165-180mm, 655g`
+- **8920** `Sugino SG-75 130 ROAD / SG-75 144 TRACK (NJS), Japan. SG-75 cranks, super duralumin anodised: road PCD 130mm, 690g, 29,400 yen; track (NJS) PCD 144mm, 1/2x1/8in 46-54T, 600g, 27,500 yen`
+- **8921** `Sugino NBS5-WR / SR / SRZ, NGM-SRZ, Japan. Light-weight chainwheels with guard: NBS5-WR (920g), NBS5-SR / SRZ (790g, 46 / 48 / 50T), NGM-SRZ (750g, 40T); light alloy cranks and guard`
+- **8922** `Sugino S3 (S-Cubic) chainrings, Japan. New 1995 super-smooth-surface chainrings with special coating; sets for MTB Team-Pro (46T), Compact Super Shifter (42T), SG-75 130 road (53T-38T) and track 144 (47-54T)`
+- **8923** `Sugino CSP2-44T / CSC-20T, Compact Super Shifter rings, Japan. Optional rings: CSP2-44T groove ring (light alloy, PCD 94mm, 1/2x3/32) and CSC-20T super hill climber (steel, PCD 58mm)`
+- **8924** `Sugino BB-SG75 (NJS) / BB-MXB / BB-MXN / BB-TIMA, Japan. Bottom brackets: BB-SG75 NJS Super Lap (Ni-Cr-Mo shaft, 265g); BB-MXB bolt-type Cr-Mo (185g); BB-MXN nut-type (218g); titanium BB-TIMA Maestro (148g, 17,000 yen)`
+- **8925** `Sugino SP-N (NJS), Japan. Forged duralumin seat post, two-bolt clamp, 200mm, 26.8-27.2mm, 245g, 5,200 yen`
+- **8926** `Sugino TD-700-32H / 36H, tension disc, Japan. Road, track and triathlon tension disc, 700C, 32H / 36H, 250g sheet, 68,000 yen`
+- **9080** `Sugino Mighty Custom, Japan. Complete crankset, silver or black, rings 42-55T, arms 165-175 mm; 885.5 g with bottom bracket. The Mighty Victory is the same with a ridged outer ring.`
+- **9123** `Sugino Super Mighty Custom, Japan. Super Mighty Competition with drilled and cut-out chainrings, drilled bottom bracket cups and an alloy lock ring; 170 mm, 42-54T; 900 g with bottom bracket.`
+- **9879** `Sugino HP-GE, Japan. Aero Maxy stem, aerodynamically placed clamp screw and tear-drop clamp, extension 80, 105 or 120mm, column length 136mm, column 22.0 or 22.2mm, bar hole 25.0, 25.4 or 26.0mm, 325g (105mm).`
+- **9880** `Sugino SP-N Aero, Japan. Tear-drop shape seat pillar to fit aerodynamic tubing, 200mm, 240g (Reynolds tube) or 232g (Vitus tube); SP-N and SP-C are the normal-tube versions.`
+- **9881** `Sugino No.66 FE-TR, Japan. Steel triple crank No. 66 FE-TR, melt-forged light alloy arms, black finish and face cut, suits 50T; 165 or 170mm, 1/2 x 3/32 chainrings outer 50T, centre 40 or 42T, inner 28 or 32T, 970g (50 x 40 x 28 x 170).`
+- **9882** `Sugino CT-A5, Japan. BMX chainwheel crank CT-A5, 175mm, 34-48T in 1/2 x 1/8 or 3/32, 945g (44T, 175mm).`
+- **9883** `Sugino BB-SC, Japan. Sealed-bearing BB set, Cr-Mo axle, duralumin (250g) or chrome-plated steel (300g) cups and nuts, 1.37 x 24 TPI R.L., 68 or 70mm shells; axle types MS, MW, SB, RB, RRB (MTB) by crank model.`
+- **9884** `Sugino Maxy BB set (bolt / nut), Japan. Bottom bracket set, steel cups, 1.37 x 24 TPI right and left; bolt-type Cr-Mo axle 395g, nut-type steel axle 455g.`
+- **9885** `Sugino CV-SC, Japan. Sealed-bearing BMX bottom bracket set, black Cr-Mo axle, anodised light alloy cups with 51.5mm force fit, 68mm shell, axle types MC, M, H and FT by crank model, 480g.`
+- **9886** `Sugino OPC-SC, Japan. Sealed-bearing bottom bracket cups for the US-type one-piece crank, anodised duralumin, 51.5mm force fit, 195g.`
+- **9887** `Sugino CV-LE-CR, Japan. BMX bottom bracket set, Cr-Mo axle, steel cup, 540g.`
+- **9888** `Sugino DZF02-1B, Japan. Cottered steel crank, forged, bolt-nut type, cold-rolled steel chainrings chrome plated, 165, 170 or 175mm, 1/2 x 3/32 outer 52T, inner 39, 40 or 42T, Maxy-type axle.`
+- **9889** `Sugino DZF02-1E, Japan. Cottered steel crank, forged, hexagon-head riveting type, chrome-plated rings, 165, 170 or 175mm, 1/2 x 3/32 outer 52T, inner 39, 40 or 42T, Maxy-type axle.`
+- **9890** `Sugino DZFO-1R, Japan. Cottered steel crank, forged, riveting type, chrome-plated rings, 165mm, 1/2 x 3/32 outer 52T, inner 39, 40 or 42T, Maxy-type axle.`
+- **9899** `Sugino Mighty Custom, Japan. Drilled chainring for the Mighty Custom crankset, 42-55T, silver or black anodised. 42T 53 g, 52T 88 g.`
+- **9900** `Sugino Mighty Victory, Japan. Drilled chainring with special shifting profile for the Mighty Victory crankset, 46-54T, silver or black anodised. 52T 88 g.`
+- **9902** `Sugino Mighty Custom/Victory bottom bracket, Japan. Non-sealed set with drilled cups, 315 g complete.`
+
 ## Super Mighty Victory description and provenance review — 2026-12-01
 
 Sugino's c. 1978 parts catalogue, p. 4 (source **210**), identifies the

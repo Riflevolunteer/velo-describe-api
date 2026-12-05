@@ -1,5 +1,111 @@
 # Zeus catalogs processed so far
 
+## Description cleanup — 2026-12-05
+
+**Applied and validated on user approval, 2026-12-05.** Removed the repeated title and `Spain` prefix from 88 descriptions under brand 60.
+
+- **Catalogue text kept verbatim, closing full stop added where missing:** 59 rows that read `Title, Spain. Text`.
+- **Leading weight moved behind the text:** 188, 1178, 2265, 4049, 4052, 4860. The weight states its basis as in the earlier batches: `measured`, `average measured`, `(specified)`, or `also recorded` where the text already gives a catalogue weight.
+- **Leading weight moved behind the text with its qualifier:** 1177, 2022, 2027, 2264, 2686, 4053, 5946. Where a note such as `pair`, `w/o rings` or `rear only` was joined to the weight, the two stay together, for example `150 g (specified), quoted weight from Zeus catalog per caliper.`
+- **Duplicate leading weight dropped:** 2266, 2680, 5947. The unbased or specified weight repeated a figure already in the catalogue text.
+- **Weight-only rows:** 190, 2023, 2025, 2029, 2685, 4859, 4862, 4872, 6334, 6335. Each weight states its VeloBase basis where one was given.
+- **Reworded by hand:** 2030 `Ref. 34 chainwheel set in 1977, Duralumin S, 36-56T. Zeus catalogue weight 856 g with double chainrings; 13400.00 in 1980, 856 g again.` · 3654 `QR hub set w/ patented auto-adjusting clutch skewer ("blocaje de cierre automático"). Zeus catalogue weight 530 g per pair; Ref.81, 530g again in 1977; 28200.00 in 1980, 530 g.` · 4050 `300 g measured; Zeus specification 320 g.`
+
+The 35 bare `Title, Country` placeholders under brand 60 were left for catalogue text.
+
+One guarded SQL file covered Gipiemme, Mavic, Sugino, Weinmann and Zeus, with each update keyed to the exact old description. It changed 615 rows and 0 on replay. Readback matched all 88 rows for this brand, with the longest description at 230 characters. 17 of the rows carry bike links. Titles, search text, years, sources, categories, groups and bike-link counts were identical before and after. The grouped, near and parenthetical duplicate reports for the brand were unchanged. The quality report was identical, with zero errors and no findings added or removed. The bike-link comparison across 24,876 specs was identical, with zero gained or changed mappings and the same 15 pre-existing lost proposals. All 14 tests passed.
+
+Previous descriptions for restoration:
+
+- **184** `Zeus 2000 Titanium (Pista), Spain. 23030.00 Zeus 2000 Titanox track bottom bracket set`
+- **185** `Zeus 2000 Titanium (Strada), Spain. 23000.00 Zeus 2000 Titanox road bottom bracket set (7/32 balls), 255g`
+- **187** `Zeus Pista, Spain. Juego Pedalier Pista BB set, steel 12CD4, cemented/tempered, track-length axle (Ref.350), shares cups w/ Criterium BB. Ref.33.3`
+- **188** `Zeus Ref.33, Criterium, Spain, 270 grams. Steel 12CD4 BB set, cemented/tempered 60-64Rc, rectified races, BSC ø35x1 (alt BSA); Ref.33.1-33.3 longer axles. 23100 from 1982, sold as Supercronos 23100 in 1984 (257g).`
+- **190** `Zeus ref. 34, Gran Sport (cottered), Spain, 260 grams (Spec)`
+- **502** `Zeus 2000, Spain. Brake lever of the Zeus-2000 brake set (27200.00), 37201.00, 100 g. Variants: anodized.`
+- **1177** `Zeus 2000, Spain, 150 grams (Spec),Quoted weight from Zeus catalog per caliper`
+- **1178** `Zeus 2001, Spain, 332 grams (Actual). Side-pull brake set from 1977 (Ref. 70.1, 672g); 27000 from 1982, reach 47-56mm, Allen or standard bolts; Supercronos 27000 in 1984: aero shoes, QR on upper arm, reach 40-50 or 46-56mm, 654g.`
+- **1180** `Zeus New Racer (ZEUS on caliper arm), Spain. 27400 New Racer side-pull brake set: quick release on the caliper arm, standard or 5mm Allen mount bolts, Teflon-lined cables, reach 46-56mm. 650 g set.`
+- **1181** `Zeus Super Alfa 71, Spain. Center-pull caliper, Super-Earlumin II forged+treated, independent recovery springs, part of Juego de Frenos Super-Alfa 71 (full set 830g). Ref.76: 190g (Catálogo 101, 1970); 177g (Catálogo 102, 1973).`
+- **1340** `Zeus 2000, Spain. Drilled lightweight chainring, 36-54T, fits all Zeus cranksets`
+- **2022** `Zeus Competition, Spain, 910 grams (Spec), 1970 Catalog`
+- **2023** `Zeus 2000 (early model), Spain, 525 grams (Actual)`
+- **2025** `Zeus 2000 (partially drilled arms), Spain, 631.5 grams (avg)`
+- **2026** `Zeus Criterium (triple), Spain. Movimiento Central Triple, forged Super-Earlumin crank+triple ring, 36-56T, BSC ø35x1. Ref.31.1: 997g (Catálogo 101, 1970), 990g (Catálogo 102, 1973) avg net; still listed in 1977.`
+- **2027** `Zeus Criterium w/ "Ciclo-Cross" Chaingaurd, Spain, 848 grams,Quoted weight from Zeus catalog with double chainrings. Ref. 31 chainwheel set in 1977, Earlumin, 36-56T`
+- **2028** `Zeus Criterium, Spain. Forged Super-Earlumin crank and double ring, fluted arms and spider, 36-56T, 170mm (150-177.5mm), BSC 35x1; Ref. 31 (887 g avg, 1973), 13100.00 in 1980 (Earlumin, 848 g). 758.33 grams (avg)`
+- **2029** `Zeus Gran Sport (fluted version), Spain, 582 grams (Actual)`
+- **2030** `Zeus Gran Sport w/ "Ciclo-Cross" Chainguard, Spain, 856 grams (Spec),Quoted weight from Zeus catalog with double chainrings. Ref. 34 chainwheel set in 1977, Duralumin S, 36-56T; 13400.00 in 1980, 856 g again.`
+- **2032** `Zeus Supercronos (circle Z & ZEUS on crankarm), Spain. 13100.00 road chainwheel set, new for 1984: Super Earlumin II, smooth unfluted arms, drilled 36-56T rings, 170 mm, 863 g (42/50). Reuses the fluted Criterium crank's ref.`
+- **2033** `Zeus Supercronos (circle Z on crankarm), Spain. 13100.00 road chainwheel set, new for 1984: Super Earlumin II, smooth unfluted arms, drilled 36-56T rings, 170 mm, 863 g (42/50); arm marked with the circle Z only.`
+- **2034** `Zeus Supercronos (triple), Spain. 13110.00 triple chainwheel set, new for 1984: Super Earlumin II, smooth unfluted arms, drilled rings, square taper, 150-177.5 mm; cyclo-cross 13120.00 and track 13130.00 also listed.`
+- **2264** `Zeus 2000 (7V), Spain, 230 grams (255 g in 1980). 29000 Z-2000 7-speed alloy freewheel, patented lateral coupling, fits 6-speed hubs, narrow chain, 13-30T`
+- **2265** `Zeus 2000 Ref. 90, 29100.06, (6V), Spain, 250 grams. Patented multi-channel drum alloy freewheel, tool-free sprocket swap, 13-30T, silver or black anodised. 225g avg vs Regina 383g (-35%)`
+- **2266** `Zeus 2000 Ref.90.1, 29100.05 (5V), Spain, 210 grams. Same drum system as 6V, standard width, 14-30T, silver or black anodised (29150 in 1982). 210g avg vs Shimano 350g (-40%)`
+- **2680** `Zeus 2000 (2-hole style; post-CSPC), Spain, 90 grams (Spec). Zeus-2000 front derailleur, Super Earlumin II: Ref. 26 in 1977 (98g), 22500 from 1982; sold as Supercronos 22500 in 1984 (hinged frame clip, 90g).`
+- **2681** `Zeus Criterium 69, Spain. Patented parallelogram front/central derailleur, usable to 36T chainrings, fits triple. Ref.22: 140g (Catálogo 101, 1970), 130g (Catálogo 102, 1973) net. 106 grams (Spec), Ref. 27 in 1977`
+- **2682** `Zeus Alfa 65, Spain. Patented front/central derailleur, rocker ("balancín") system. Ref.24, 175g net`
+- **2685** `Zeus Criterium (solid outer plate), Spain, 109 grams`
+- **2686** `Zeus Gran Sport, Spain, 115 grams (Spec),Quoted weight from Zeus catalog. Ref. 28 front derailleur in 1977, 22700.00 in 1980.`
+- **3167** `Zeus New Racer, Spain. New Racer headset (26300), British, Italian or metric, 180g; replaced the Gran Sport headset.`
+- **3168** `Zeus 2000, Spain. Ref. 60 head set, Super Earlumin II, 140g, 5/32in balls; 26000 from 1982, sold as Supercronos 26000 in 1984 (138g). Satin anodized.`
+- **3170** `Zeus Criterium, Spain. Ref. 61 head set in 1977, Super Earlumin II, 180g, 3/16in balls`
+- **3171** `Zeus Gran Sport, Spain. Gran Sport headset, 180g`
+- **3651** `Zeus Gigante road, Spain. 28300.00 Gigante large-flange QR hubs: duralumin shells, steel axles, 24-36 holes, 572g pair`
+- **3652** `Zeus Pista, Spain. 28400.00 Pista large-flange hubs with solid spindle for track and fixed wheel, 24-40 holes, 546g pair`
+- **3653** `Zeus Criterium, Spain. Ref. 80.1 hub set in 1977, Super Earlumin II, 520g, 24-40 holes`
+- **3654** `Zeus Gran Sport, Spain, 530 grams (Spec) for pair. QR hub set w/ patented auto-adjusting clutch skewer ("blocaje de cierre automático"). Ref.81, 530g again in 1977; 28200.00 in 1980, 530 g.`
+- **3655** `Zeus New Racer, Spain. 28500.00 New Racer QR small-flange hubs: one-piece dural diabolo-shape bodies, 120mm rear / 100mm front, 24-40 holes, 5 or 6-speed, 550g pair; 28600 solid-axle version`
+- **4049** `Zeus 2000 strada titanium (later model), Spain, 340 grams. Ref. 43 road pedal set (24001 from 1982, Titanox), threads 14x1.25 or 9/16x20F.`
+- **4050** `Zeus 2000 strada titanium (earlier model), Spain, 300 grams (Actual),320g zeus specification`
+- **4052** `Zeus 2000 track titanium (later model), Spain, 310 grams (Spec). Ref. 44 track pedal set (24003 from 1982: Titanox axle and cage, sealed needle inner and roller outer bearings), 14x1.25 or 9/16x20F.`
+- **4053** `Zeus Cosmos, Spain, 402 grams (Actual),with toeclips and hardware`
+- **4054** `Zeus Criterium, Spain. Criterium road pedals (24101.00), Super Earlumin II diabolo frame, steel axle, 360g`
+- **4055** `Zeus Criterium Track, Spain. Criterium track pedals (24103.00), single-sided track plate, 320g. Cro-moly axle, alloy cage and body`
+- **4056** `Zeus Pista, Spain. Cage pedal, same construction as Gran Sport. Ref.42: 410g (Catálogo 101, 1970), 320g (Catálogo 102, 1973) net; 380 grams (Spec) per earlier note, Ref.48 380g in 1977.`
+- **4057** `Zeus Gran Sport, Spain. Cage pedal, Duralinox shells, Duraluminio frame, BSC ø14x1.25 (alt BSA 9/16x20). 440g (Catálogo 101, 1970); 340g (Catálogo 102, 1973); Ref.47 420g in 1977.`
+- **4058** `Zeus New Racer, Spain. New Racer pedals, duralumin diabolo frame with steel axle and cage, silver or black: road 420g (24301.00), track 368g (24303.00)`
+- **4059** `Zeus Supercronos, Spain. 24000.00 Supercronos semi-platform road pedal in Super Earlumin II: black anodised rear plate, front platform for Christophe Palette toe clip, 390g`
+- **4859** `Zeus 2000 (Version 1), Spain, 190 grams (Actual)`
+- **4860** `Zeus 2000, Spain, 184 grams. Zeus-2000 titanium rear derailleur: Ref. 20 in 1977 (185g), 22000 Titanox from 1982, capacity to 26T, silver or black / gold anodised; sold as Supercronos 22000 in 1984 (187g, black pivot housings).`
+- **4862** `Zeus Alfa, Spain, 239 grams (Actual)`
+- **4863** `Zeus "Especial Alfa 72", Spain. Patented rear derailleur, "balancín Alfa" rocker system, 6V. Ref.25, 260g net`
+- **4864** `Zeus Alfa Junior, Spain. Patented rear derailleur, chain tension adjustable via double-effect spring, 6V. Ref.23, 240g net`
+- **4870** `Zeus Criterium 69, Spain. Patented parallelogram rear derailleur, 13-36T capacity, chain tension via double-effect spring, 6V. Ref.21: 240g (Catálogo 101, 1970), 220g (Catálogo 102, 1973) net. 227.5 grams (avg)`
+- **4872** `Zeus Gran Sport (v2), Spain, 200 grams`
+- **4873** `Zeus New Racer (metal knuckles), Spain. New Racer rear derailleur, duralumin and steel, 22300, for 12-28T freewheels.`
+- **5708** `Zeus Leather, Spain. Leather saddle, R.510, sold as the Zeus 2000 leather saddle.`
+- **5710** `Zeus 2000, Spain. Ref. 55 saddle, 470 grams`
+- **5946** `Zeus Criterium, Spain, 302 grams (Spec) — matches Catálogo 101 (1970) net weight exactly. Swan-neck seatpost, double micrometric adjustment, for rod-rail saddles, ø26.20-27.40mm. Ref.52, 180mm; 340g avg net per Catálogo 102 (1973); Ref.51 260g in 1977.`
+- **5947** `Zeus Gran Sport, Spain, 310 grams. Ref. 52 seat post in 1977, Earlumin; 25200.00 in 1980, 310 g.`
+- **5951** `Zeus New Racer, Spain. 25300.00 New Racer seat pillar: grooved duralumin, two-bolt micro-adjusting clamp, 25.0-27.2mm, 285g; replaced the Gran Sport seat post.`
+- **6334** `Zeus Single Lever, Spain, 45.4 grams (Actual)`
+- **6335** `Zeus Gran Sport, Spain, 253.67 grams (avg)`
+- **6336** `Zeus New Racer, Spain. New Racer clip-on shift levers, duralumin and steel with ring adjusters, cables included: double 21300.00 (80g), single 21303.00 (50g). Braze-on version 21301`
+- **6392** `Zeus Alloy Track Cog, Spain. 28450.00 Pista alloy track cog, 13-19T, 1/8in only`
+- **8144** `Zeus Pista, Spain. Movimiento Central Pista, forged Super-Earlumin single-ring crankset, 36-56T rings (alt 1/8" option), BSC ø35x1. Ref.31.3, 670g avg net (1973); still listed in 1977`
+- **8145** `Zeus Alfa, Spain. Doble Plato Alfa Acero, steel double chainring set, 46/47/49/50/52T. Ref.36, 410-440 grams net`
+- **8146** `Zeus Standard, Spain. Hub set, Super-Earlumin shells, screw-on (nutted) axle, universal 36h flanges (alt 24/28/32/40), BSC ø34.7x1 (alt BSA). Ref.80: 530g (Catálogo 101, 1970), 480g (Catálogo 102, 1973) net.`
+- **8147** `Zeus Super Alfa, Spain. Brake lever, clamp+bolt to bar, Super-Earlumin II treated 45kg/mm². Ref.73, 110 grams net`
+- **8148** `Zeus 2000 Imperforable, Spain. Tubular tyre, puncture-resistant ("imperforable") construction. R.850, 190 grams`
+- **8151** `Zeus Ideale, Spain. Swan-neck seatpost, double micrometric adjustment, for rim-rail saddles ("sillines de llanta"). Ref.54, 180mm, 282g net`
+- **8853** `Zeus Ref. 10, Zeus-2000 double control lever, Spain. Zeus-2000 double derailleur lever, 110g; 21000 from 1982, cables included; Supercronos 21000 clip-on (60g) / 21001 braze-on (36g) in 1984. 20900 is the 1982 braze-on Zeus-2001 lever.`
+- **8854** `Zeus Ref. 11, Gran Sport single control lever, Spain. Single derailleur control lever of the Gran Sport set, 65g; 21201.00 in 1980.`
+- **8855** `Zeus Ref. 12, Criterium double control lever, Spain. Double derailleur control lever of the Criterium set, 115g; 21100 from 1982, cables included.`
+- **8856** `Zeus Ref. 24, Gran Sport, Spain. Gran Sport rear derailleur of the Gran Sport sets 08 and 09, 225g; 22200.00 in 1980.`
+- **8857** `Zeus Ref. 80, Zeus-2000 hub set, Spain. Titanium QR hub set, 470g, 34.7x1 / 1.370x24F / 35x24F, 24-40 holes; 28000 from 1982; Supercronos 28000 in 1984: Super Earlumin II diabolo shells, 28/32/36 holes, 490g pair.`
+- **8858** `Zeus Ref. 72.1, Zeus-2001 brake lever, Spain. Anatomical drilled lever with rubber hood for the Zeus-2001 side-pull set, 106g; 37001 from 1982, sold as Supercronos 37001 in 1984.`
+- **8859** `Zeus Ref. 56, Criterium leather saddle, Spain. Leather racing saddle, 380g`
+- **8860** `Zeus Ref. 57, Gran Sport saddle, Spain. Gran Sport racing saddle, 320g`
+- **9358** `Zeus 23200.00, New Racer, Spain. Road double bottom bracket set, 268g; British, Italian or metric threading.`
+- **9361** `Zeus 25000.00, Supercronos, Spain. Grooved light alloy micro-adjusting seat pillar in Super Earlumin II, single-bolt clamp, 25.0-27.2mm, 235g`
+- **9363** `Zeus 22800.00, New Racer, Spain. Classic parallelogram front derailleur in duralumin and steel, 95g.`
+- **9364** `Zeus 29200.05 / 29200.06, Criterium, Spain. 5 or 6-speed freewheel: the alloy 2000 body with steel sprockets, 13-26T (5-speed 14-26T), 265g; 1982 numbers 29250 / 29200`
+- **10038** `Zeus 22400.00, Amateur, Spain. Steel rear derailleur of the Amateur range, 200 g.`
+- **10039** `Zeus 22900.00, Amateur, Spain. Steel front derailleur of the Amateur range, multi-hole cage, 125 g.`
+- **10040** `Zeus 13400.00, Amateur, Spain. Road chainwheel set in Duralumin K, 170 mm, 36-56T, rings marked ARREGUI, 880 g; metric, English or Italian threads. Reuses the 1980 Gran Sport set's ref.`
+- **10041** `Zeus 28700.00, Amateur, Spain. Quick-release hub set in Duralumin S, 530 g; for 5 or 6 / 7-speed on demand, standard fixing screw to order.`
+
 ## Zeus Cyclery Corp. 1982 Catalog (US importer) — disraeligears, 24 pages, data_source id 286
 
 - `data_source` 286, label "Zeus Cyclery Corp. 1982 Catalog (1982)", country US. Source:

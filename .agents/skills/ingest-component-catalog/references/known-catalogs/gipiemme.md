@@ -1,5 +1,194 @@
 # Gipiemme catalogs processed so far
 
+## Description cleanup — 2026-12-05
+
+**Applied and validated on user approval, 2026-12-05.** Removed the repeated title and `Italy` prefix from 171 descriptions under brand 21.
+
+- **Catalogue text kept verbatim, closing full stop added where missing:** 132 rows that read `Title, Italy. Text`.
+- **Leading weight moved behind the text:** 64, 765, 1589, 1591, 1596, 2105, 2369, 2849, 3006, 3007, 3008, 3353, 3745, 3753, 4258, 4259, 4264, 5788, 5789, 6047, 9513, 9520. The weight states its basis as in the earlier batches: `measured`, `average measured`, `(specified)`, or `also recorded` where the text already gives a catalogue weight.
+- **Leading weight moved behind the text with its qualifier:** 766, 1597, 2106, 2367, 3351, 3750, 3751, 5790. Where a note such as `pair`, `w/o rings` or `rear only` was joined to the weight, the two stay together, for example `336 g measured, pair.`
+- **Duplicate leading weight dropped:** 3004. The unbased or specified weight repeated a figure already in the catalogue text.
+- **Weight-only rows:** 325, 769, 1261, 1586, 1599, 3005, 4256, 5784. Each weight states its VeloBase basis where one was given.
+- **Other country kept:** 6047 had `France` and now starts `Made in France.`
+
+The 31 bare `Title, Country` placeholders under brand 21 were left for catalogue text.
+
+One guarded SQL file covered Gipiemme, Mavic, Sugino, Weinmann and Zeus, with each update keyed to the exact old description. It changed 615 rows and 0 on replay. Readback matched all 171 rows for this brand, with the longest description at 225 characters. 29 of the rows carry bike links. Titles, search text, years, sources, categories, groups and bike-link counts were identical before and after. The grouped, near and parenthetical duplicate reports for the brand were unchanged. The quality report was identical, with zero errors and no findings added or removed. The bike-link comparison across 24,876 specs was identical, with zero gained or changed mappings and the same 15 pre-existing lost proposals. All 14 tests passed.
+
+Previous descriptions for restoration:
+
+- **63** `Gipiemme Azzurro SB 200, Italy. Road bottom bracket of the Azzurro group, 70mm axle, Italian, English or French (36x24) threads.`
+- **64** `Gipiemme Crono Special, Italy, 320 grams. Steel bottom bracket 200BB of the Cronospecial and Special road groups, axle on ball races; numbered 200AB in the later catalogue.`
+- **65** `Gipiemme Sprint, Italy. Crankpin assembly 700120 of the Dual-Sprint line: 70mm casing, cups 36x24F or 35x1 / 1.370x24 BSC, 1/4in No. 22 balls (11+11).`
+- **66** `Gipiemme Special (Strada), Italy. Crankpin assembly 600120: 70mm casing (68mm on order), cups 36x24F or 35x1 / 1.370x24 BSC, 1/4in grade A balls (11+11).`
+- **319** `Gipiemme Azzurro SB 704, Italy. Aero road brake levers of the Azzurro group, internal cable routing; probably 833260 in the c. 1991 ISCA catalogue.`
+- **320** `Gipiemme Bagarre BA 704, Italy. Aluminium aero brake levers of the Bagarre group, internal cable routing, with quick release; probably 833270 in the c. 1991 ISCA catalogue.`
+- **325** `Gipiemme Crono Sprint White Laser, Italy, 158 grams (Actual)`
+- **761** `Gipiemme Azzurro SB 700, Italy. Aluminium side-pull road brakes of the Azzurro group.`
+- **762** `Gipiemme Bagarre BA 700, Italy. Aluminium side-pull brakes of the Bagarre professional road group; probably the forged quick-release 811997 in the c. 1991 ISCA catalogue.`
+- **764** `Gipiemme Cronospecial, Italy. Variants: nut on centerbolt; hex socket on centerbolt.`
+- **765** `Gipiemme Crono Sprint 700CC, Italy, 310 grams (Actual). Side-pull brakes 700CC of the Cronosprint Aero group, with quick release; front bolt 28-40mm, rear 13-25mm.`
+- **766** `Gipiemme Special (acorn nuts), Italy, 336 grams (Actual), pair. Also with hex bolts.`
+- **768** `Gipiemme Sprint 700SA, Italy. Light alloy side-pull brakes with levers; front bolt 28-40mm, rear bolt 13-25mm.`
+- **769** `Gipiemme Crono Sprint White Laser, Italy, 340 grams (Actual)`
+- **1261** `Gipiemme Crono Special / Crono Sprint Triple, Italy, 57 grams`
+- **1368** `Gipiemme Crono Sprint, Italy. Race chain; CS 950 in 1988, 1/2 x 3/32, 6-speed.`
+- **1585** `Gipiemme Azzurro SB 100, Italy. Alloy road crankset of the Azzurro group, 170mm cranks, chainrings 42 / 52T; X 100SB 4252 in the c. 1991 ISCA catalogue.`
+- **1586** `Gipiemme Crono Special (fully milled spider), Italy, 635 grams (Actual)`
+- **1587** `Gipiemme Crono Special 100 AA, Italy. Road crankset 100AA of the Cronospecial (AA) and Special (BB) groups: five-arm alloy cranks 165-175mm, pedal thread 9/16x20F or M14x1.25, outer ring 50-54T, inner 41-49T.`
+- **1588** `Gipiemme Crono Special 100A1 (Pista), Italy. Light alloy track crankset, cranks 165-175mm, single chainring 44-53T; AP 100 "Pista" in 1988, 165 or 167.5mm.`
+- **1589** `Gipiemme Crono Sprint 100 CC, Italy, 584 grams. Road crankset 100CC of the Cronosprint Aero group: alloy cranks 165-175mm and chainrings 41-54T in Oct 1984, 170mm cranks and 52-53 / 42T rings in the later catalogue, pedal thread 9/16x20F or M14x1.25.`
+- **1590** `Gipiemme Bagarre BA 100, Italy. Light alloy road crankset of the Bagarre group, 170mm cranks; chainrings 41-54T in the 1988 catalogue, 52-53 / 42T as Cronosprint 100BA in the c. 1986-87 one.`
+- **1591** `Gipiemme Crono Sprint 100CE (Economy), Italy, 597 grams. Light alloy road crankset 100CE of the Cronosprint Economy group, 170mm cranks, rings 52-53 / 42T; listed as Sprint 100SB in the later catalogue.`
+- **1592** `Gipiemme Dual Sprint, Italy. Road crankset with BB (700100): double chainring Z 42/52 for 1/2 x 3/32in chain, 170mm crank, 9/16x20F pedal thread, 36x24F cups, 70mm casing (68mm on order).`
+- **1593** `Gipiemme Special 600101 (Pista), Italy. Track crankset with BB (600101): single chainring Z 44-54 for 1/2 x 1/8in chain, 170mm crank (165-175 on order), 9/16x20F pedal thread, bearing cups 36x24F, 70mm casing.`
+- **1595** `Gipiemme Special 600100 (Strada), Italy. Road crankset with BB (600100): double chainring Z 42-52 or 42-54 for 1/2 x 3/32in chain, 170mm crank (165 / 167.5 / 172.5 / 175 on order), pedal thread 9/16x20F, bearing cups 36x24F, 70mm casing (68mm on order).`
+- **1596** `Gipiemme Special 600100/M (Strada), Italy, 580 grams. Pantographed road crankset with BB (600100/M): double chainring Z 42/52 with pantographed spokes, 170mm crank, 9/16x20F pedal thread, 70mm casing; sprocket-wheels Z 43-44-53 on order.`
+- **1597** `Gipiemme Special Los Angeles 1984, Italy, 588 grams (Actual), 52/42`
+- **1598** `Gipiemme Special Triplo (Strada Triple), Italy. Triple road crankset 600100/3, old standard, 170mm arms and 36/42/52T chainrings, complete with the triple bottom bracket (600122).`
+- **1599** `Gipiemme Crono Sprint White Laser, Italy, 600 grams (Actual)`
+- **2105** `Gipiemme Crono Special (906AS), Italy, 203 grams. 6-speed light-alloy freewheel 906 AS: sprockets 13-20 / 14-20 / 16-28T, spacer 944, for narrow racing chains (max 7.2mm).`
+- **2106** `Gipiemme Crono Special (907AS), Italy, 195 grams (Actual), for a 12/19t example. 7-speed light-alloy freewheel 907 AS: sprockets 12-18 / 13-19 / 14-20 / 16-28T, spacer 944, narrow chains (max 7.2mm). AA 907 in 1988.`
+- **2107** `Gipiemme Crono Sprint, Italy. Variants: gold; silver.`
+- **2366** `Gipiemme Bagarre BA 803, Italy. Professional aluminium front derailleur of the Bagarre group, braze-on or clamp-on.`
+- **2367** `Gipiemme Cronospecial, Italy, 116 grams, clamp-on or braze-on. Front derailleur of the 800AS set (front, rear, shifters) of the Cronospecial and Special groups.`
+- **2369** `Gipiemme Crono Sprint 802 DD, Italy, 100 grams. Universal clamp-on front derailleur of the 800CC set; also listed in the Sprint line.`
+- **2849** `Gipiemme Special (Strada), Italy, 338 grams. Light alloy road handlebar, 26mm clamp, widths 38-44cm; Cronospecial AA in the later catalogue.`
+- **3004** `Gipiemme Crono Sprint 500CE (Economy), Italy, 150 grams. Light alloy headset of the Cronosprint Economy group, ball bearings; Sprint 500CE in c. 1986-87, Sprint 150 g with caged balls in the 1988 guide.`
+- **3005** `Gipiemme Azzurra, Italy, 161 grams (Actual)`
+- **3006** `Gipiemme Crono Sprint 500 BP, Italy, 137 grams. Light alloy headset 500BP with Teflon sealing washers.`
+- **3007** `Gipiemme Crono Sprint, Italy, 180 grams. Cronosprint Classic headset 500CC, ball bearings with Teflon sealing washers; the 500CC set is also fitted to the Cronosprint Aero group.`
+- **3008** `Gipiemme Special (Pista), Italy, 165 grams. Track headset 500B1 with caged balls; AP 500 in 1988, 25.4x24.`
+- **3010** `Gipiemme 'Special' Strada, Italy. Road headset 600168: chrome-plated special steel, thread 25.4x24F (25x1 or 1in x 24 BSC on order), ground races, 5/32in balls (25+25); 97 grams (Actual).`
+- **3012** `Gipiemme Sprint, Italy. Sprint headset on the 1982 Battaglin Marostica, no part number; possibly the forerunner of the Economy / Sprint 500CE.`
+- **3013** `Gipiemme Crono Sprint White Laser, Italy. Special alloy headset with caged balls and inserted steel races`
+- **3347** `Gipiemme Azzurro SB 400, Italy. Road quick-release hub set of the Azzurro group, 36 holes, 1.370x24 thread.`
+- **3348** `Gipiemme Cronospecial, Italy. Road hubs 400BB of the Cronospecial and Special groups, front and rear, quick release; 28, 32 or 36 holes, thread 35x24F, 37.1x1 or 1.370x24.`
+- **3350** `Gipiemme Dual Sprint, Italy. Road hubs 700160 (front 700160/A, rear 700160/P): lightweight alloy, small built-in flanges, 32 holes (36 on order), 100 / 125mm, thread 35x24F, quick releases 482 / 483.`
+- **3351** `Gipiemme Special Pista, Italy, 490 grams (pair). Track hubs 400B1 of the Special (Pista) group, 28, 32 or 36 holes. Cronospecial Pista in the c. 1986-87 catalogue; AP 400 in 1988, large flange, 32 holes.`
+- **3352** `Gipiemme Special, Italy. Road hubs 600160 (Cronospecial hub in 1983): lightweight alloy, low built-in flanges, 28, 32 (36 on order) or 36 holes, 5 or 6 speed, front 100mm / rear 125mm, thread 35x24F (34.7x1 or 1.370x24 BSC), quick releases 480 / 481.`
+- **3353** `Gipiemme Sprint 400SA, Italy, 525 grams (Actual). Road hub set 400SA, quick release, 36 holes; Sprint Strada 535 g, 32-36 holes in the 1985 guide, Sprint 540 g in the 1988 guide.`
+- **3745** `Gipiemme Block BL 300, Italy, 245 grams. Self-balancing clipless road pedal with about 5 degrees of float, aluminium alloy body, Ni-Cr-Mo steel axle on ball bearings.`
+- **3747** `Gipiemme Cronospecial 300AA, Italy. Road / track pedal set, monoblock alloy body with black platform, shortened spindle (leans 15% more), toe clips and straps; 500154 in 1983, AA 300 professional track pedal in 1988.`
+- **3748** `Gipiemme Cronospecial Multiasse, Italy. Road and track pedal set 300AX with patented eccentric pivot axle adjustable 0-5mm (+/-2.5mm) by a micrometric cam, so two pedal sizes cover 165-175mm cranks. Announced as a 1983 novelty, not yet on sale.`
+- **3749** `Gipiemme Cronosprint 300DD, Italy. Light alloy road pedal set, quill type with black cage, of the Cronosprint Economy CE group (Oct 1984); Cronosprint 300DD in c. 1986-87, DD 300 Sprint race pedal in 1988.`
+- **3750** `Gipiemme Dual Sprint, Italy, 350 grams (Actual), without cages. Dual-Sprint pedals: 700156 steel road, 700157 steel track (alloy body, chrome-plated steel skirt), 700158 / 700158/A road with white / black anodised aluminium skirt; 9/16x20F axle.`
+- **3751** `Gipiemme Special (Pista), Italy, 335 grams (Actual), per pair. Superlight track pedals 600155: lightweight alloy body with black anodised Ergal skirt, 9/16x20F axle.`
+- **3752** `Gipiemme Special, Italy. Superlight road pedals 600154: lightweight alloy body with black anodised Ergal skirt, 9/16x20F axle, special 5/32in bearing balls (12+12); M14x1.25 axle on order.`
+- **3753** `Gipiemme Sprint 300SA, Italy, 351 grams (avg). Light alloy road pedal set, quill type with black cage; 350 g in the 1985 guide.`
+- **4256** `Gipiemme Sprint (Simplex SX440 T/GT, version 3), Italy, 260 grams (Spec)`
+- **4258** `Gipiemme Bagarre BA 801, Italy, 240 grams (Actual). Professional aluminium rear derailleur of the Bagarre group, claw mount for the fork end.`
+- **4259** `Gipiemme Cronospecial, Italy, 195 grams. Rear derailleur of the 800AS set (front, rear, shifters) of the Cronospecial and Special groups.`
+- **4260** `Gipiemme Crono Sprint 801 CC, Italy. Rear derailleur of the 800CC set (801CC rear, 802DD front, 870DS levers).`
+- **4261** `Gipiemme Crono Sprint 800DS, Italy. Rear derailleur of the 800DS set (front, rear and shifters) of the Cronosprint Economy group.`
+- **4264** `Gipiemme Special, Italy, 219 grams. Still fitted to the 1987 Bianchi Super Leggera.`
+- **5784** `Gipiemme (smooth; 29.8mm), Italy, 335 grams`
+- **5786** `Gipiemme Crono Special, Italy. Seat post 600BB of the Cronospecial, Special and Special Pista groups, diameters 25-27.2mm; numbered 600AA in the later catalogue (25 / 26.6 / 26.8 / 27 / 27.2mm).`
+- **5788** `Gipiemme Crono Sprint 600DD, Italy, 239 grams (avg). Seat post 600DD of the Cronosprint Economy group, diameters 25-27.2mm; DD 600 "Sprint" in 1988.`
+- **5789** `Gipiemme Crono Sprint 600BA (fluted), Italy, 210 grams. Forged light alloy seat post, diameters 25 / 26.6 / 26.8 / 27 / 27.2mm; BA 600 "Cronobagarre" of the Bagarre group in 1988, X60CA72 in the c. 1991 ISCA catalogue.`
+- **5790** `Gipiemme Crono Sprint 600CA Aero, Italy, 248 grams (Actual), for 26,8mm. Aero-profile seat post 600CA of the Cronosprint Aero group, diameters 25-27.2mm. Also offered in the white White Laser finish.`
+- **5791** `Gipiemme Special, Italy. Lightweight alloy seat post 700116/2: pressed alloy body with rocker, u-clamp and cross element, 180mm stem, diameters 25 / 26 / 26.2 / 26.4 / 26.6 / 26.8 / 27 / 27.2mm.`
+- **6047** `Gipiemme 4012 (Simplex LJ4012), France, 89 grams. Simplex LJ4012 Delrin retro-friction twin down-tube levers with gold Gipiemme lever plates (VeloBase photo); Simplex licensed Gipiemme to sell Super LJ parts.`
+- **6050** `Gipiemme Crono Sprint 870 DS, Italy. Levers of the 800CC set (801CC rear, 802DD front, 870DS levers).`
+- **6051** `Gipiemme Crono Sprint 870 BC / BA 870 (retro-friction), Italy. Alloy down-tube shift levers with retro-friction (backward movement) mechanism; BA 870 of the Bagarre group in 1988.`
+- **8825** `Gipiemme Special 600100/C (Ciclocross), Italy. Cyclo-cross crankset with BB: single chainring Z 44 (42-54 on order) with inner and outer side plates 185 / 197 / 210 / 220mm, 170mm crank, 9/16x20F pedal thread, 70mm casing.`
+- **8826** `Gipiemme Dual Sprint 700135 (Mini), Italy. Children's crankset with BB: double chainring Z 35/42 (36-45 on order) for 1/2 x 3/32in chain, 145mm crank, 9/16x20F pedal thread, 70mm casing.`
+- **8827** `Gipiemme Crono Special 906 A, Italy. 6-speed light-alloy freewheel: sprockets 12-18 / 13-19 / 14-22 / 16-28T, spacers 943 / 941 / 942; the 15T needs spacer 943 before it. 906AA in the c. 1986-87 catalogue, AA 906 in 1988.`
+- **8828** `Gipiemme Crono Special 905 A, Italy. 5-speed light-alloy freewheel: sprockets 13-20 / 14-22 / 16-28T, spacers 943 / 941 / 942. Alloy 5/6-speed: 906AA-907AA in the later catalogue.`
+- **8829** `Gipiemme Crono Sprint 907 CS, Italy. 7-speed steel freewheel for narrow racing chains (max 7.2mm): sprockets 12-18 / 13-19 / 14-22 / 16-30T, spacers 944 / 945.`
+- **8830** `Gipiemme Crono Sprint 906 CS, Italy. 6-speed steel freewheel for narrow racing chains (max 7.2mm): sprockets 13-20 / 14-22 / 16-30T, spacers 946 / 944 / 945.`
+- **8831** `Gipiemme Crono Sprint 906 C, Italy. 6-speed steel freewheel: sprockets 12-18 / 13-19 / 14-22 / 16-30T, spacers 943 / 941 / 942. Steel 5/6-speed: 906CC-907CC in the later catalogue.`
+- **8832** `Gipiemme Crono Sprint 905 C, Italy. 5-speed steel freewheel: sprockets 13-20 / 14-22 / 16-30T, spacers 943 / 941 / 942. Steel 5/6-speed: 906CC-907CC in the later catalogue.`
+- **9125** `Gipiemme Special Triplo, Italy. Alloy clamp-on front derailleur for triple chainsets, 125g`
+- **9126** `Gipiemme Crono Sprint Minisprint Strada, Italy. Alloy road crankset 100DM for small riders: 1st ring 41-46, 2nd 35-40, cranks 115-145mm, 430g`
+- **9127** `Gipiemme Crono Special Cross, Italy. Cyclo-cross crankset 100A4, alloy, rings 42-52, cranks 165-175mm, 713g`
+- **9128** `Gipiemme Crono Special Tandem Strada, Italy. Road tandem crankset, alloy, 1st ring 50-54, 2nd 41-49, cranks 165-175mm, 1327g`
+- **9129** `Gipiemme Crono Special Tandem Pista, Italy. Track tandem crankset, alloy, ring 44-53, cranks 165-175mm, 1279g`
+- **9130** `Gipiemme Crono Special 100AT, Triplo, Italy. Alloy triple crankset: 1st ring 50-54, 2nd 41-49, 3rd 28-36, cranks 165-175mm, 670g`
+- **9131** `Gipiemme Crono Sprint Triplo, Italy. Alloy triple crankset 100CT, 170mm cranks, 676g; rings 52-53 / 42 / 28-36 in the c. 1986-87 catalogue, CT 100 in 1988 with 41-54 outer and middle, 28-32-36 inner.`
+- **9133** `Gipiemme 200 CC, Italy. Steel bottom bracket 200CC of the Cronosprint Aero and Economy groups, axle on ball races, 337g.`
+- **9134** `Gipiemme 200 BT, Italy. Steel triple bottom bracket 200BT, axle on ball races, 330g; numbered 200AT in the later catalogue.`
+- **9135** `Gipiemme 200 CT, Italy. Steel bottom bracket for the Cronosprint Triplo crankset, axle on ball races, 330g; CT 200 in 1988, with an oversize 70mm axle.`
+- **9136** `Gipiemme 200 B1, Italy. Steel track bottom bracket 200B1, 68mm, axle on ball races, 315g; numbered 200A1 in the c. 1986-87 catalogue and AP 200 in 1988.`
+- **9137** `Gipiemme Crono Special, Italy. Alloy headset 500AA of the Cronospecial and Special road groups, ball bearings with mechanical labyrinth seal, 140g; 25.4x24F, M25x1 or 1"x24.`
+- **9138** `Gipiemme Crono Special, Italy. Steel narrow chain, 114 links, 325g; AS 950 in 1988, 1/2 x 3/32, 7-speed narrow, road and MTB.`
+- **9139** `Gipiemme Special (Strada), Italy. Alloy stem, 270g, 60-120mm`
+- **9140** `Gipiemme Sprint, Italy. Alloy stem, 320g, 50-110mm`
+- **9141** `Gipiemme Special (Pista), Italy. Alloy track bar, 26mm centre, 38-44cm, 257g`
+- **9142** `Gipiemme Crono Special, Italy. Alloy down-tube shift levers, 65g`
+- **9143** `Gipiemme Sprint, Italy. Alloy down-tube shift levers, 50g`
+- **9469** `Gipiemme Crono Special, Italy. Alloy stem, 60-120mm, 270g`
+- **9509** `Gipiemme 400DD, Crono Sprint, Italy. Road hubs 400DD of the Cronosprint Aero and Economy groups, front and rear, quick release; 28, 32 or 36 holes, thread 35x24F, 37.1x1 or 1.370x24.`
+- **9510** `Gipiemme 700CE, Crono Sprint Economy, Italy. Side-pull brakes 700CE of the Cronosprint Economy group, black enamelled calipers, with quick release.`
+- **9512** `Gipiemme Crono Special 300B1 (Pista), Italy. Light alloy track pedal set; in the Special Pista B1 group in Oct 1984, AP 300 "Specialpista" in 1988.`
+- **9513** `Gipiemme Crono Special 400B2 (Pista), Italy, 545 grams. Light alloy track hub set with large flanges; 28, 32 or 36 holes.`
+- **9514** `Gipiemme Crono Sprint 700CA, Italy. Light alloy side-pull brakes with levers; front bolt 28-40mm, rear bolt 13-25mm.`
+- **9515** `Gipiemme Crono Special 801 AE, Italy. Rear derailleur of the 800AE set (801AE rear, 802AE front, 870SE Selectron levers).`
+- **9516** `Gipiemme Crono Special 802 AE, Italy. Front derailleur of the 800AE set (801AE rear, 802AE front, 870SE Selectron levers).`
+- **9517** `Gipiemme Crono Special 870 SE, Italy. Selectron levers of the 800AE set (801AE rear, 802AE front, 870SE levers).`
+- **9518** `Gipiemme Crono Sprint 906 CE, Italy. Steel 6-speed freewheel; CE 906 in 1988, sold as an index MTB freewheel, 14-28T.`
+- **9519** `Gipiemme Crono Sprint CC, Italy. Light alloy handlebar, 26mm clamp, widths 38 / 40 / 42 / 44cm.`
+- **9520** `Gipiemme Sprint DD, Italy, 355 grams. Light alloy handlebar, 25.7mm clamp, widths 38 / 40 / 42 / 44cm.`
+- **9521** `Gipiemme Sprint 200DS, Italy. Road bottom bracket 200DS, 68-70mm, black axle on ball races.`
+- **9522** `Gipiemme Crono Sprint 400CA, Italy. Light alloy road hub set, 32 or 36 holes.`
+- **9834** `Gipiemme Road SR 100, Italy. Road crankset, 170mm cranks, steel chainrings 38 / 48T.`
+- **9835** `Gipiemme K2 MK 100, Italy. MTB triple crankset of the K2 group, 172.5mm cranks, steel chainrings 28-38-48T.`
+- **9836** `Gipiemme MP 100, Italy. MTB triple crankset with plastic chainring guard, 172.5mm cranks, steel chainrings 28-38-48T.`
+- **9837** `Gipiemme carbon fibre crankset, Italy. Road crank arms of unidirectional carbon fibre (19,500 kg/cm2 modulus, 66% carbon, 34% resin), vacuum-bagged and autoclaved, with alloy pedal inserts.`
+- **9838** `Gipiemme Bagarre BA 200, Italy. Professional road bottom bracket of the Bagarre group, 70mm axle, ground races, Italian, English or French threads.`
+- **9839** `Gipiemme K2 MK 200, Italy. MTB bottom bracket of the K2 group, 70mm axle, Italian or English threads.`
+- **9840** `Gipiemme Bagarre BA 300, Italy. Professional road pedals of the Bagarre group.`
+- **9841** `Gipiemme Azzurro SB 300, Italy. Road pedals of the Azzurro group. Also sold as Azzurra, with packaging marked "serie azzurra".`
+- **9842** `Gipiemme K2 MK 300, Italy. MTB pedals of the K2 group.`
+- **9843** `Gipiemme Bagarre BA 400 (Cronobagarre), Italy. Cronobagarre professional road quick-release hub set of the Bagarre group, 32 or 36 holes, 1.370x24 thread.`
+- **9844** `Gipiemme MT 400 (MTB), Italy. MTB quick-release hub set of the K2 group, 36 holes, 1.370x24 thread.`
+- **9845** `Gipiemme Bagarre BA 500, Italy. Professional aluminium road headset of the Bagarre group, 25.4x24 thread.`
+- **9846** `Gipiemme Azzurro SB 500, Italy. Aluminium road headset of the Azzurro group, 25.4x24 thread.`
+- **9847** `Gipiemme K2 MK 500, Italy. MTB headset of the K2 group, 25.4x24 thread.`
+- **9848** `Gipiemme Azzurro SB 600, Italy. Road seat post of the Azzurro group, diameters 25.2-27.2mm. Also sold as Azzurra; packaging marked "serie azzurra".`
+- **9849** `Gipiemme MT 600 (MTB), Italy. MTB seat post of the K2 group, diameters 25-27.2mm, oversize 28.6-31.8mm.`
+- **9850** `Gipiemme K2 MK 700, Italy. Black steel MTB cantilever brakes of the K2 group.`
+- **9851** `Gipiemme K2 MK 704, Italy. Black resin MTB brake levers of the K2 group.`
+- **9852** `Gipiemme Azzurro SB 801, Italy. Aluminium road rear derailleur of the Azzurro group, claw mount for the fork end.`
+- **9853** `Gipiemme MT 801 (MTB), Italy. Aluminium MTB rear derailleur of the K2 group, claw mount for the fork end.`
+- **9854** `Gipiemme Azzurro SB 802, Italy. Road front derailleur of the Azzurro group, clamp-on.`
+- **9855** `Gipiemme MT 802 (MTB), Italy. Aluminium MTB front derailleur of the K2 group, clamp-on.`
+- **9856** `Gipiemme Azzurro SB 870, Italy. Aluminium down-tube shift levers of the Azzurro group.`
+- **9857** `Gipiemme CI 870, Italy. Indexed road down-tube shift levers.`
+- **9858** `Gipiemme MT 876 (MTB), Italy. Indexed 6-speed MTB shift levers of the K2 group.`
+- **9859** `Gipiemme MT 950 (MTB), Italy. MTB chain, 1/2 x 3/32, 6-speed.`
+- **9861** `Gipiemme X120B6, Bagarre Tandem, Italy. Bagarre tandem crank set ("gruppo centrale tandem Bagarre"): front and rear drive cranks with timing chainrings and bottom bracket parts.`
+- **9862** `Gipiemme 892711, titanium, Italy. Bottom bracket with titanium axle and sealed cartridge-style cups.`
+- **9863** `Gipiemme 82294, Mod. 402, Italy. Ultralight cromoly seat post Mod. 402, 300mm long, in all sizes including oversize.`
+- **9864** `Gipiemme 8129102, Italy. Quick-release (clipless) road pedals with Look-type cleats.`
+- **9865** `Gipiemme 825502, Italy. Aluminium headset, 1-1/8in.`
+- **9866** `Gipiemme 825501, Italy. Aluminium headset, 1-1/4in.`
+- **9867** `Gipiemme 815590, MTB 7-speed index, Italy. Aluminium MTB rear derailleur, 7-speed index, claw mount for the fork end.`
+- **9868** `Gipiemme 815515 LN, MTB 6-speed index, Italy. Steel MTB rear derailleur, 6-speed index.`
+- **9870** `Gipiemme 815570, road 6-speed index, Italy. Aluminium road rear derailleur, 6-speed index, claw mount for the fork end.`
+- **9871** `Gipiemme 846481, MTB 31.8mm, Italy. Aluminium MTB front derailleur, band clamp for 31.8mm seat tubes.`
+- **9872** `Gipiemme 846482, MTB 34.9mm, Italy. Aluminium MTB front derailleur, band clamp for 34.9mm seat tubes.`
+- **9873** `Gipiemme 841205, MTB 6-speed index, Italy. MTB thumb shifters, 6-speed index, cables included.`
+- **9874** `Gipiemme 841209, MTB 7-speed index, Italy. MTB thumb shifters, 7-speed index, cables included.`
+- **9875** `Gipiemme 841125, 6-speed index, Italy. Aluminium down-tube shift levers, 6-speed index.`
+- **9876** `Gipiemme 841127, 7-speed index, Italy. Aluminium down-tube shift levers, 7-speed index.`
+- **9877** `Gipiemme 811R002, ABS system (silver), Italy. Aluminium MTB cantilever brakes, "ABS system", silver, sold as a set.`
+- **9878** `Gipiemme 811R004, ABS system (black), Italy. Aluminium MTB cantilever brakes, "ABS system", black, sold as a set.`
+- **10816** `Gipiemme Special 600140 (Strada), Italy. Road bottom bracket with precision instrument bearings shielded from the elements, hardened spindle and aluminium adjustable cups; English, Italian or French threads. Sold with the 800100 Cronosprint crankset.`
+- **10817** `Gipiemme Special 600122 (Triplo), Italy. Triple bottom bracket: hardened spindle rolling in matching steel cups, 1/4in balls in retainer cages; English, Italian or French threads.`
+- **10818** `Gipiemme Special 600121 (Pista), Italy. Track bottom bracket: precision ground, hardened spindle rolling in matching steel cups, 1/4in balls in retainer cages; English, Italian or French threads.`
+- **10819** `Gipiemme Crono Special 600180, Italy. Cronospecial headset, high tensile aluminium body anodised silver, pressed-in precision ground hardened steel races, balls in plastic retainer cages.`
+- **10820** `Gipiemme Crono Sprint 800100, Italy. Cronosprint aero crankset with a long-web spider that reduces arm deflection and chainring wobble; sold complete with the 600140 bottom bracket and 42/52T chainrings.`
+- **10821** `Gipiemme Special 600100/T (Tandem Triple), Italy. Triple crankset for tandems, 170mm arms, 36/42/52T chainrings, complete with a triple bottom bracket in English, Italian or French threading.`
+- **10822** `Gipiemme Special 600103, Italy. Special chainrings in 28, 30, 32 and 36 teeth.`
+- **10823** `Gipiemme Special 600108, Italy. Special chainrings in 42, 43, 44, 45, 46, 47, 48 and 49 teeth.`
+- **10824** `Gipiemme Special 600107, Italy. Special chainrings in 50, 51, 52, 53 and 54 teeth.`
+- **10825** `Gipiemme Special 600114 (Pista), Italy. Track chainring in 44 to 54 teeth (every size).`
+- **10826** `Gipiemme Crono Sprint 600116, Italy. Cronosprint superlight chainrings in 52 and 53 teeth.`
+- **10827** `Gipiemme Special 600162 (Pista), Italy. Track hub set with precision ground races; 28, 32 or 36 holes, English, French or Italian threads.`
+- **10966** `Gipiemme Special 300BB, Italy. Light alloy road pedal set, quill type with black cage, of the Special BB group (Oct 1984); sold as Cronospecial 300BB in the Cronospecial AA group in c. 1986-87.`
+- **10967** `Gipiemme Cronosprint 300CA, Italy. Light alloy road and track pedal set, monoblock body, toe clips and straps, of the Cronosprint Aero CA group (Oct 1984); still listed in c. 1986-87.`
+
 ## Battaglin Sprint model cross-reference — 2026-12-03
 
 Gipiemme's October 1984 catalogue G5 pictures the deep-fluted 600DD seatpost. Printed p. 11 of the 1988 catalogue calls the same configuration DD 600 Sprint and shows the deep rounded flutes, short black neck and black clamp. The c. 1986–87 seatpost plate distinguishes the smooth 600SS Sprint. The 1988 BA 600 and the earlier shallow-fluted 600BA also give comparison shapes. This distinguishes the catalogue portraits of the three 1982 Battaglin bikes that print `Gipiemme Sprint` by name. The three seatpost specs are now linked to the existing **5788** row. [1984 G5](https://www.disraeligears.co.uk/site/00_main_images/gipiemme_catalogue_1984_-_page_g5_main_image.jpg) · [1988 p. 11](https://www.disraeligears.co.uk/site/00_main_images/gipiemme_catalogue_1988_-_page_011_main_image.jpg) · [c. 1986–87 scan 7](https://www.disraeligears.co.uk/site/00_main_images/catalogo_gipiemme_-_8_times_world_champions_scan_007_main_image.jpg).
