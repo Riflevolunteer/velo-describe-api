@@ -532,6 +532,8 @@ Leave the 1981 Rekord 748 stem and front/rear derailleurs (6525/6527/6528) and t
 
 ## Tyres
 
+- **1986 German Bianchi Specialissima X4, spec 18313.** Keep `Vittoria Corsa CC tubulars` unlinked. The German sheet prints CC and no existing tyre identifies that suffix. The former link to Corsa 9247 discarded it. [X4 catalogue check](known-catalogs/bianchi.md#specialissima-x4-corsa-cc-tyre-6-december-2026).
+
 - **Applied and validated (2026-11-20):** scoped Miyata model/weight mappings for
   Corsa-CG240g specs21081/21421→9428, Modiale290g21102→6891 and
   Pista-CS150g21461→9433. [Vittoria inventory, evidence and validation](../../ingest-component-catalog/references/known-catalogs/vittoria.md#bike-link-follow-through-and-validation).

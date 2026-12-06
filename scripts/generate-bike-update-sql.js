@@ -6082,6 +6082,7 @@ const COMPONENT_OVERRIDES = {
     'vittoria cg': 6877, // Vittoria Corsa CG Seta
     'vittoria giro del mondo': 6889, // Vittoria Giro del Mundo
     // 1993 Bianchi (ambiguous between Servizio Corse and Squadre Prof).
+    'vittoria corsa cc tubulars': [{ bike: 'Specialissima X4', from: 1986, to: 1986, id: null }], // German p. 3 prints CC. Generic Corsa 9247 has no CC identification.
     'vittoria corsa cx': 6880, // Vittoria Corsa CX Servizio Corse
     // FET Kyokuto 1985/1987 Vittoria reconciliation: explicit model and weight;
     // "Modiale" is the 1984 Miyata spelling of Mondiale. See known-catalogs/vittoria.md.

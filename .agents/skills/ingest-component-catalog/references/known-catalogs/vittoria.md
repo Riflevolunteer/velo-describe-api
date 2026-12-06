@@ -99,6 +99,7 @@ Seta9248 or another coded Corsa row. They remain unassigned; no duplicate
 component is inserted. Existing1986 Bianchi Corsa CC link18313→9247 is not
 validated by a CM label; its existing1985-only row/date ambiguity remains a
 separate fitment question. No retitle, merge or date extension was made for it.
+The [6 December 2026 X4 review](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#specialissima-x4-corsa-cc-tyre-6-december-2026) supersedes that link. The German sheet prints CC and spec 18313 now retains the wording with a NULL component ID.
 The1985 Pista photograph appears to readCL while its listing saysCS; the
 150g/140g printed CS and Seta CS offerings reconcile with9433/9434, without
 redating the distinct CL specimens. Pro L Slick's exact name/slick photo matches

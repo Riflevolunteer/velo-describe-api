@@ -1400,6 +1400,10 @@ test files pass. Task-created SQL, scan downloads and comparisons removed.
 - New overrides: Victory Special RD -> 4168 G010-SM (to 1986); Victory 42/52T crank -> 1516; Victory hubs -> 3281 low flange (1984-87; also filled the 1985 Japan Campione hub, 81 -> 82); Regina CX 6-speed -> 2168 (the CX/CX-S row ends 1985); "Regina Silver" chain -> 1386 Extra "Silver BX" (1985-87, judgement: pairs with the BX Silver freewheel); Mavic GL 330 -> 5067; "Italia S. Turbo" -> 5503 Super Turbo; "Leather, S. Mundialita" -> 5497 Selle Italia Mundialita.
 - Initially left unlinked: ITM bars and seat post, GPM headset, 3ttt Aero CCA bar and stem, plain alloy stem, spokes, frame and fork. The German X4 handlebar spec 18302 now links to 8302. [CCA catalogue crosswalk](../../../ingest-component-catalog/references/known-catalogs/3ttt.md#cca-catalogue-crosswalk--2026-11-28).
 
+### Specialissima X4 Corsa CC tyre, 6 December 2026
+
+The German sheet, printed p. 3, order 1B2, reads “Bereifung: Schlauchreifen Vittoria »Corsa CC«”. The CSV transcribes the suffix correctly. Component 9247 describes a specific 240 g, 21.5 mm Makò cotton Corsa. Neither its source nor the other Corsa records identify that tyre as CC. Cleared the 18313 → 9247 link and scoped the generator decision to the 1986 Specialissima X4 and its exact tyre wording. Readback confirmed the printed value and source 324 with a NULL link. Replaying the correction changed zero rows. The all-catalogue comparison returned to the previous 14 unrelated differences across 25,261 specifications. The linked-tyre date check returned zero conflicts. [German X4 catalogue, p. 3](https://labibleduvelocataloguesbianchi.blogspot.com/p/bianchi-1986.html) · [Vittoria tubular table, scan 41](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1985_november_-_i_componenti_da_corsa_scan_41_main_image.jpg).
+
 ## 1989 Bianchi — `1989_bianchi_spec.csv` (19 bikes, 398 specs, 167 linked)
 
 - **984D links applied and validated, 2026-11-21:** rechecked the original

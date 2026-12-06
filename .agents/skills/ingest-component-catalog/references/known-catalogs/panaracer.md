@@ -1,5 +1,9 @@
 # Panaracer catalogs processed so far
 
+## Description cleanup, 6 December 2026
+
+Removed the full component title and the following comma and space from Record P-27RD (6841), Tecnova (6842), Tour Guard (6843), Ultima (12488) and Rapide (12489). Readback gave `Japan` for the first two, Japan and 220 grams (average) for Tour Guard, and the existing Japanese origin, 18 mm section, 150 g (5.3 oz) weight and track or short time-trial usage for both tubulars. The source IDs in row order are 1, 425, 1, 550 and 550. The guarded update affected five rows and its replay affected zero. To reconstruct an earlier description, prepend the corresponding title and comma-space to its verified suffix.
+
 ## Rivendell No.4, 1998 — applied and validated 2026-11-22
 
 Added Pasela 12258 from the retailer's 700x35 and 26x1.25 offerings, source
@@ -91,6 +95,8 @@ The Kuwahara label and specification resolve the model-family question in the De
 Diamond Back's 1992 Overdrive portrait has a separately captioned tyre-and-rim inset. The catalogue names and pictures the 700×45C Smoke, with the rim beside it, as original equipment. The *Rivendell Reader* Atlantis article confirms the nominal size and mentions recent discontinuation. It lists a price for the Atlantis frame and a build kit. MOMBAT lists a 700×45 Smoke on its 1995 Mountain Goat Route 66 specimen. The evidence establishes the tyre's identity and supports a focused search for a replacement-part listing or standalone technical source. Live readback found no 700×45C Smoke record. [Diamond Back p. 25](https://www.rideandrepair.co.uk/Retrobike/DiamondBack92_Catalogue_RB.pdf#page=25) · [Rivendell Reader no. 18, p. 12](https://notfine.com/rivreader/RR18.pdf#page=12) · [MOMBAT specimen](https://mombatbicycles.com/MOMBAT/Bikes/1995_Mountain_Goat_Route66.html).
 
 **Measured fitment, 2026-12-06.** In his Overdrive Comp road test for *Crosswords*, reposted by the author on 9 July 1992, Mark Chandler identifies the original 700×45C Smoke and measures it at 45 mm across the knobs and 41.5 mm across the casing on the test bike. He compares its tread to the 26-inch Smoke Lite. This provides a contemporary measurement for comparing future parts-list finds. The test supplies fitment evidence, and the standalone parts source is still needed. Live readback confirmed that both 1993 Bianchi Project tyre specs **1759/1776** remain NULL. [Author’s repost of the test](https://groups.google.com/g/rec.bicycles/c/yHbDsKejObY).
+
+The Overdrive specification sheet names Western States Inc. as distributor and lists the 700×45 Smoke. This identifies a distributor to look for on a 1992–93 replacement-parts sheet. The component listings checked cover the 26-inch Smoke. The Bianchi Project specifications 1759 and 1776 still await a standalone source for the 700C tyre. [Overdrive specifications](https://jimlangley.net/bicycle_spec/92_93/response.html) · [MOMBAT parts listing](https://mombatbicycles.com/MOMBAT/PartsForSalePages/tires.html).
 
 ## Panaracer USA tyre and rim brochure (1997) — applied and validated 2026-11-17
 
