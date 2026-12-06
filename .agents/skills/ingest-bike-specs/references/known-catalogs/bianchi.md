@@ -2,7 +2,7 @@
 
 ## 1990 Signature 2 handlebar — applied 2026-12-05
 
-Handlebar spec **6890** `ITM Pro` was cleared from 2854 ITM ITALIA-Pro (black). The Signature 2 is a mountain bike, and 2854 is a road drop bar. The `itm pro` override now returns NULL. The Deore XT headset, brake, derailleur, pedal and cassette variants remain flagged. [Evidence, validation and reversal](cross-catalog-notes.md#road-ace-and-signature-2-corrections--applied-2026-12-05) · [Open variants](cross-catalog-notes.md#links-flagged-for-review--2026-12-05-second-round).
+Handlebar spec **6890** `ITM Pro` was cleared from 2854 ITM ITALIA-Pro (black). The Signature 2 is a mountain bike, and 2854 is a road drop bar. The `itm pro` override now returns NULL. [Evidence, validation and reversal](cross-catalog-notes.md#road-ace-and-signature-2-corrections--applied-2026-12-05) · [Later fitment review](#1990-signature-2-rapidfire-drivetrain--2026-12-06).
 
 ## 1987 Brava rear hub attachment — verified 2026-12-06
 
@@ -21,7 +21,15 @@ The Signature 2 portrait is on PDF p. 9 of the [1990 Bianchi US catalogue](https
 
 - **Rear derailleur 6895 → 4493, verified.** The table prints `48/38/26T` chainrings and a `12-28T` cassette, a 38-tooth total. RD-M735-SGS **4493** is rated for 38 teeth and the SS cage **4494** for 28. The portrait shows a long cage, about 105 mm from knuckle to lower pulley when scaled against the 26 × 2.0 wheel.
 - **Brakes 6892 → 983, front verified.** The front brake cable runs from the stem to a straddle hanger above the tyre, and a black arm sits on the fork leg at the rim. That is a cantilever, as BR-M732. The rear brake is mounted on the upper stay behind the seat tube. Its arm shape is unreadable at this resolution, so a rear U-II BR-M733 **984** is not excluded.
-- **Unresolved from the portrait.** The headset size, front derailleur model, pedal model and cassette code cannot be read at this resolution. Their candidates are unchanged in the [second-round flags](cross-catalog-notes.md#links-flagged-for-review--2026-12-05-second-round).
+- The portrait leaves the headset size, front derailleur model, pedal model and cassette code unreadable. See the [drivetrain review](#1990-signature-2-rapidfire-drivetrain--2026-12-06) for the subsequent catalogue comparison.
+
+## 1990 Signature 2 Rapidfire drivetrain — 2026-12-06
+
+The US Signature 2 (bike **384**, source **168**) is catalogued as a 21-speed Deore XT Hyperglide build. Its tables specify two-finger XT controls, Rapidfire, Superglide chainrings, a silver 12–28T seven-speed Hyperglide cassette and a CN-HG90 chain. Those details identify the 1990 XT STI configuration in Shimano’s dealer manual (source **77**, dated August 1989). The codes below come from that configuration. [Bianchi portrait](https://www.bikecatalogs.com/download/2797?download=1#page=9) · [Bianchi spec tables, PDF pp. 21–22](https://www.bikecatalogs.com/download/2797?download=1#page=21) · [Shimano manual, p. 38](https://www.disraeligears.co.uk/site/00_main_images/shimano_-_dealers_1990_product_manual_page_38_main_image.jpg).
+
+- **Front derailleur 6894 → 2501 (FD-M735).** Shimano pairs FD-M735 with the ST-M091 two-finger control, FC-M730-SG chainrings and CN-HG90 chain. Its STI retrofit also specifies FD-M735 for the front shift, distinguishing it from the preceding FD-M730 and FD-M732. Live readback matched the existing link. [Shimano manual, p. 40](https://www.disraeligears.co.uk/site/00_main_images/shimano_-_dealers_1990_product_manual_page_40_main_image.jpg).
+- **Cassette 6899 → 1202 (CS-HG90).** The 1990 XT STI table specifies a chrome-plated CS-HG90, with group E listed as 12/14/16/18/21/24/28T. The earlier XT-II CS-M732 **7641** also has a silver 12–28T set, so the range alone is ambiguous. Bianchi’s Rapidfire and Superglide build identifies the later group and supports the existing link and the expanded `CS-HG90` code in the stored value. [Shimano manual, p. 38](https://www.disraeligears.co.uk/site/00_main_images/shimano_-_dealers_1990_product_manual_page_38_main_image.jpg) · [1989 XT-II brochure](https://labibleduvelocataloguesshimano.blogspot.com/p/shimano-1989.html).
+- **Still open.** The alternate scan (1352 × 1928 px) and Gringineer’s photograph show the rear brake on the upper stay but leave its pivot and arm geometry unclear. Shimano lists both BR-M732 **983** and U-II BR-M733 **984** as Linear Response compatible, with a black BR-M732 option. Shimano also lists all three headset diameters (HP-M735 1″, HP-M736 1⅛″ and HP-M737 1¼″) and both PD-M730 **3967** and PD-M735 **3968** pedals. The side view does not resolve the headset diameter or the pedal cage and clip attachment. [Alternate portrait, PDF p. 6](https://cdn.shopify.com/s/files/1/0786/6705/5385/files/1990_Bianchi_catalog_USA.pdf?v=1698072940#page=6) · [Gringineer portrait](https://cdn.shopify.com/s/files/1/0661/0501/6425/files/img-2495-2.jpg?v=1764982832) · [Shimano manual, p. 39](https://www.disraeligears.co.uk/site/00_main_images/shimano_-_dealers_1990_product_manual_page_39_main_image.jpg).
 
 ## Linked/unlinked spec audit — applied 2026-11-30, user approved
 
