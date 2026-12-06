@@ -310,6 +310,7 @@ const REVIEWED_NOT_DUPLICATES = [
   [10476, 10478], // Gipiemme Tecno 416 road vs M 416 MTB
   [10476, 10518], // Gipiemme Tecno 416 alloy vs C 416 carbon rim
   [33, 40], // different part: Campagnolo Record Pista / Campagnolo 1046, Record Pista
+  [681, 10977], // Dia-Compe DC400N and the longer DC-N calipers have opposite cable-stop arms.
   [660, 691], // different part: Dia-Compe 980 / Dia-Compe Gran Compe GC980
   [692, 9107], // different part: Dia-Compe Gran-Compe / Dia-Compe Gran Compe 710
   [1098, 8652], // different part: Weinmann AG Delta 531 Pro / Weinmann AG Delta 531
