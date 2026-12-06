@@ -165,9 +165,20 @@ test('generic 1980-83 Super Record rear specs cannot select the atypical PAT. 80
       }
       assert.equal(matchComponent(value, records, null, 'Rear Derailleur', 1979, 'Other').component_id, 4148)
       assert.equal(matchComponent(value, records, null, 'Rear Derailleur', 1984, 'Other').component_id, 4152)
-      assert.equal(matchComponent(value, [], null, 'Front Derailleur', 1981, 'Other').component_id, 2313)
+      assert.equal(matchComponent(value, [], null, 'Front Derailleur', 1982, 'Other').component_id, 2313)
     }
   }
+})
+
+test('early Super Record front specs require a catalogue-supported variant', () => {
+  const value = 'Campagnolo Super Record'
+  for (const bike of ['Mexico Oro', 'Mexico']) {
+    assert.equal(matchComponent(value, [], null, 'Front Derailleur', 1979, bike).component_id, 2295)
+  }
+  assert.equal(matchComponent(value, [], null, 'Front Derailleur', 1979, 'Other'), null)
+  assert.equal(matchComponent(value, [], null, 'Front Derailleur', 1981, 'Professional 13 S'), null)
+  assert.equal(matchComponent('Campagnolo Super Rekord', [], null, 'Front Derailleur', 1981, 'Super Corsa'), null)
+  assert.equal(matchComponent(value, [], null, 'Front Derailleur', 1982, 'Super Corsa').component_id, 2313)
 })
 
 test('1987 Bianchi C-Record cranks require generation evidence even with a unique candidate', () => {

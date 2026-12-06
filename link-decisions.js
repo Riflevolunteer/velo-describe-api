@@ -132,7 +132,7 @@ const REVIEWED_UNLINKED = [
   { label: 'Front Derailleur', value: 'Suntour MT Tech', ...y(1986), reason: 'FD-2700 v1/v2, both dated 1984-85', ref: at('front-derailleurs') },
   { label: 'Front Derailleur', value: 'SunTour GPX', ...y(1989), reason: 'GP00-SSB braze-on or -SSH clamp', ref: at('front-derailleurs') },
   { label: 'Front Derailleur', value: 'SUNTOUR Sprint', ...y(1986), reason: 'FD-3900 Sprint starts 1987', ref: at('front-derailleurs') },
-  { label: 'Front Derailleur', value: 'Campagnolo Super Nuovo Record, 12 speed', ...y(1974), reason: '1052/SR 2313 starts 1975', ref: at('front-derailleurs') },
+  { label: 'Front Derailleur', value: 'Campagnolo Super Nuovo Record, 12 speed', ...y(1974), reason: 'catalogue wording leaves the exact front derailleur variant unverified', ref: at('front-derailleurs') },
   { label: 'Front Derailleur', value: "Shimano 'Z' series G5", ...y(1986), reason: 'Z202/Z204/Z206 all fit', ref: at('front-derailleurs') },
   { label: 'Front Derailleur', value: 'Shimano AL 11 SIS', ...y(1988), reason: 'later indexed version, no row', ref: at('front-derailleurs') },
   { label: 'Front Derailleur', value: 'Shimano Deore', ...y(1986), reason: 'DE10 or M700', ref: at('front-derailleurs') },

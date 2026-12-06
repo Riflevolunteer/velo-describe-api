@@ -1082,8 +1082,7 @@ const COMPONENT_OVERRIDES = {
     'huret jubilee 5 or 10 speed': [{ to: 1976, id: 2396 }],
     'new huret challenger alloy 10 speed': 2388, // Huret Challenger 950 / 951
     'simplex prestige 10 speed': 2583, // Simplex Prestige Criterium AV 223
-    // 1975 Raleigh (US) spec table. Super Record front left unlinked: the DB's
-    // Super Record fronts start 1979, before that the group used the 1052/1.
+    // 1975–76 Raleigh (US) spec tables.
     'huret jubilee 10 speed': [{ to: 1976, id: 2396 }], // Huret Jubilee 500 (5-hole cage)
     'huret challenger 10 speed': 2388, // Huret Challenger 950 / 951
     'huret challenger deluxe 10 speed': 2388,
@@ -1097,8 +1096,17 @@ const COMPONENT_OVERRIDES = {
     'huret challenger': [{"bike":"TT21","from":1985,"to":1985,"id":null},{"bike":"Grand Touring","from":1983,"to":1983,"id":null},{"bike":"Grand Touring","from":1982,"to":1982,"id":null}, {id: 2388}], // Huret Challenger 950 / 951 (hinged clamping band)
     // 1981 Kalkhoff. Shimano rows are titled "Shimano FD-7200, Dura-Ace EX"
     // (part number between brand and group), so substring never fires.
-    'campagnolo super record': 2313, // Campagnolo 1052/SR (0104010), Super Record (clip-on)
-    'campagnolo super record 12 speed': [{ bike: 'Team Professional DL 185', from: 1975, to: 1976, id: 2297 }, { from: 1975, to: 1988, id: 2313 }], // Raleigh 1975/76 catalogue p.3 shows the solid-cage 1052/1; later Super Record fitments retain their existing rule.
+    'campagnolo super record': [
+      { bike: 'Mexico Oro', from: 1979, to: 1979, id: 2295 },
+      { bike: 'Mexico', from: 1979, to: 1979, id: 2295 },
+      { bike: 'Specialissima Barcellona (00.4.02)', from: 1978, to: 1978, id: null },
+      { bike: 'Prestige', from: 1979, to: 1979, id: null },
+      { bike: 'Super Record', from: 1979, to: 1979, id: null },
+      { bike: 'Professional 13 S', from: 1981, to: 1981, id: null },
+      { bike: 'Super Corsa', from: 1981, to: 1981, id: null },
+      { from: 1982, id: 2313 },
+    ], // Colnago's Mexico sheets show the fourth cage opening. The other early portraits leave the variant unresolved.
+    'campagnolo super record 12 speed': [{ bike: 'Team Professional DL 185', from: 1975, to: 1976, id: 2297 }, { from: 1982, to: 1988, id: 2313 }], // Raleigh 1975/76 catalogue p.3 shows the solid-cage 1052/1.
     'dura ace ex': [{ bike: 'Team Miyata', from: 1983, to: 1983, id: null }, { id: 2518 }], // Shimano FD-7200, Dura-Ace EX (clamp)
     'shimano 600 ax': 2476, // Shimano FD-6300, 600 AX (clamp)
     // 1983 Bianchi: the 80s (Nuovo) Gran Sport is the 3600/NT. The early-70s
