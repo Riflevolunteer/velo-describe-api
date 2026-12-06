@@ -5909,7 +5909,7 @@ const COMPONENT_OVERRIDES = {
     'suntour ultra 6 14 16 18 21 24 28t': [{ from: 1987, to: 1987, id: 7870 }], // 1987 Raleigh Maverick 18 Pro: Mountech bike, so the Winner WT-6500 not the Winner Pro
     'maillard 700 6 speed light alloy hard steel core to choice': 2123, // 1978 Peugeot PY 10 CP
     // 1983 Peugeot PX 14 / PY 14: 7-speed 700; hubs are 700 racer, not Helicomatic, so not the 700 SH 8133.
-    'maillard 700 13 14 15 16 17 18 19': [{ from: 1980, to: 1984, id: 2124 }], // Maillard 700 Compact Super (7 speed), row 1980-82
+    'maillard 700 13 14 15 16 17 18 19': [{ from: 1980, to: 1984, id: 2124 }], // 1983 Peugeot PY 14 Professionnel and PX 14 Super Competition.
     'normandy 14 17 20 24 28': [{ from: 1979, to: 1983, id: 8125 }], // 1983 Peugeot UO 9: Normandy (5-speed), row 1979-82, a year early
     'atom 14 24': [{ from: 1978, to: 1982, id: 7239 }], // 1982 Peugeot PH 10 S: Maillard Atom (5-speed); the 1982 catalogue lists 13-24T
     // The Maillard-brand 7239 starts in 1978. Preserve the earlier silver-cog mapping outside the reviewed Grand Record.
