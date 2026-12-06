@@ -93,6 +93,10 @@ Subsequent Tre Cime photo review supports front 25888→2313, approved/applied a
 validated on 2026-11-20; the brake was subsequently linked at family level as
 above. The rear, crank and other holds remain; see [photo evidence and validation](known-catalogs/pinarello.md#tre-cime-photolink-follow-up--2026-11-20-applied-and-validated).
 
+## 1987 US Peugeot Comete — 2026-12-06
+
+Keep the catalogue values and leave the component links NULL for the two Rival derailleurs (**15743/15744**), six-speed Maillard Helicomatic (**15740**) and Mondia Italia saddle (**15750**). Use a published close-up or coded listing for this US build to distinguish the exact parts before assigning an ID. [Catalogue evidence and live readback](known-catalogs/peugeot.md#1987-us-comete-catalogue-comparison--2026-12-06).
+
 ## MBK Catalogue 1988 (FR) — applied link review, 2026-11-20
 
 The [applied 2026-11-29 catalogue-wide review](known-catalogs/motobecane.md#mbk-1988-catalogue-wide-component-link-review--2026-11-29)

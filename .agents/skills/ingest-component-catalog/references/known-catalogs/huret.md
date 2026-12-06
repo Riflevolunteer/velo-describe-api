@@ -2057,7 +2057,8 @@ and `/tmp/rival-specimen-0.jpg` through `-2.jpg`.
 
 The later **1987 US Ventoux detail recovered** section below supersedes the
 "no supported replacement" finding for spec 15762 only; its photo-supported
-correction is applied and validated, user approved. The other fifteen fits remain unresolved.
+correction is applied and validated, user approved. The [1987 US Comete comparison](../../../ingest-bike-specs/references/known-catalogs/peugeot.md#1987-us-comete-catalogue-comparison--2026-12-06)
+subsequently cleared **15744** on user approval. The other fourteen fits remain unresolved.
 
 Follow-up 2026-11-17: checked stored crank/cluster text for all 16 remaining
 generic Rival rears on 4401. Ten provide both tooth ranges; calculated required
@@ -2091,6 +2092,10 @@ Before correction, the generic links were:
 | 1988 Peugeot FR | 16412, 16584, 16604, 16624, 16662, 16963 |
 
 **PXR 80 specimen follow-up, 2026-11-24:** A [forum example](https://www.bikeforums.net/touring/605036-peugeot-pxr80.html) is described by its owner as a PXR80 bought in Germany in 1985 or 1986 with a Sachs Huret Duopar-Eco; its year, market and original fitment are not confirmed for the 1988 French catalogue. A [separate bicycle initially compared with the 1988 catalogue](https://www.bikeforums.net/classic-vintage/1218660-peugeot-id-help-please.html) is explicitly described as having a replacement Shimano drivetrain. Neither identifies the 1988 catalogue Rival as AR 41.1T. Keep spec 16963 unlinked pending a coded original fitment or parts list. No database changes.
+
+#### PXR 80 French and German catalogue comparison — 2026-12-06
+
+The German Sport brochure names the silver **PXR 80 Normandie**, specifies 15-speed Sachs-Huret Rival and gives the full **14/17/20/24/28T** Helicomatic sequence with a **50/40/30T Stronglight 99**. Its portrait shows an elongated rear pulley cage. The French p. 18 portrait also shows an elongated cage, and the p. 20 table gives the same 34T total capacity requirement, but specifies **Stronglight 100** and shows a different finish and build. The French caption and table name only Huret Rival. The December 1985 fiche identifies the slotted friction **AR 41.1 T** (**12417**). The later ARIS technical table documents **AR 41.3 T** (**12418**) with a 40T rating, so gearing alone cannot select the model. Neither catalogue portrait resolves the distinctive outer-cage slot, barrel adjuster or model marking of the French build. Live readback confirmed spec **16963** remains unlinked with the printed `Huret Rival` value. A French-market side view showing the slotted cage and adjuster, or a coded fitment list, is the remaining evidence needed. [German Sport brochure, PXR 80 panel](https://bikeboompeugeot.com/Brochures%20Germany/Peugeot%201988%20Germany%20Brochure/Peugeot%201988%20Germany%20Sport%20Brochure%20P18,PX80,%20PXR80.jpg) · [French catalogue, printed pp. 18 and 20](https://labibleduvelocataloguespeugeot1.blogspot.com/p/peugeot-1988.html) · [December 1985 fiche 2-104/A](https://www.rennrad-news.de/forum/attachments/06-rival-jpg.297402/) · [Rival Touring ARIS technical table](https://www.rennrad-news.de/forum/attachments/12-jpg.297418/).
 
 **Capacity evidence: 1988 Peugeot PXR 80, spec 16963, bike 1000, source 319.**
 The [original French catalogue](https://labibleduvelocataloguespeugeot1.blogspot.com/p/peugeot-1988.html)

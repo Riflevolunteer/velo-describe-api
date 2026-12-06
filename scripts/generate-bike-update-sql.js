@@ -922,9 +922,16 @@ const COMPONENT_OVERRIDES = {
     'huret eco 5': 8489, // 1987 Peugeot (US) Corbier P4 / P14: printed 'ECO 5' = the Eco S of the 1986 Corbier; the Eco S set's front is the Club AS (Huret new 82 leaflet)
     'shimano z 501 stem shifters': 2542, // 1987 Peugeot (US) Avoriaz / Iseran: Z-Series group cell; front as the 1986 FD-Z202
     'shimano z501 stem shifters': 2542, // 1987 Peugeot (US): as above
-    // 1987 Peugeot FR table / US Comete group cells: front as the 1986 'Huret Rival, front' 8488. Bike-keyed: the 1987
-    // Raleigh Huret Rival fronts were left unlinked on purpose.
-    'huret rival': [{"bike":"C441","from":1985,"to":1985,"id":null},{ bike: "A 400A W 'Comète'", id: 8488 }, { bike: "PH 501 'Ventoux'", id: 8488 }, { bike: 'PXR 80', id: 8488 }, { bike: 'Comete', id: 8488 }, { bike: 'Zenith 10', id: 8488 }, { bike: 'Granada 10', id: 8488 }], // + 1987 Raleigh Zenith / Granada 10
+    'huret rival': [
+      { bike: 'C441', from: 1985, to: 1985, id: null },
+      { bike: "A 400A W 'Comète'", id: 8488 },
+      { bike: "PH 501 'Ventoux'", id: 8488 },
+      { bike: 'PXR 80', id: 8488 },
+      { bike: 'Comete', from: 1987, to: 1987, id: null }, // US p. 9 leaves the front cage and cable anchor indistinct.
+      { bike: 'Comete', id: 8488 },
+      { bike: 'Zenith 10', id: 8488 },
+      { bike: 'Granada 10', id: 8488 },
+    ],
     'huret club': [{"bike":"C331","from":1985,"to":1985,"id":2379},{"bike":"C231","from":1985,"to":1985,"id":2379},{"bike":"C221","from":1985,"to":1985,"id":2379},{"bike":"C150","from":1985,"to":1985,"id":2379},{"bike":"C150DA","from":1985,"to":1985,"id":2379},{"bike":"BC121","from":1985,"to":1985,"id":2379},{"bike":"BC111","from":1985,"to":1985,"id":2379},{"bike":"D21","from":1985,"to":1985,"id":2379},{"bike":"DM21","from":1985,"to":1985,"id":2379},{"bike":"BD10","from":1985,"to":1985,"id":2379},{"bike":"BM10","from":1985,"to":1985,"id":2379},{"bike":"CT2","from":1985,"to":1985,"id":2379},{"bike":"CTM2","from":1985,"to":1985,"id":2379}, {id: 2379}], // 1983 Peugeot UO 5 Club: Huret Club II 1000-01 / 1001-01 (1978-87; July 1981 catalogue, merged with the 1984 Sachs Huret Club 1000-01 row 2026-10-30)
     'huret club 2': 2379, // 1986-87 Peugeot (FR) Avoriaz / Aubisque / Lavandou: Club II
     'huret club brazed on': 10008, // 1984 Raleigh Record Sprint / Quasar / Pulsar / Team Cadet: Huret 3040-01, Club S braze-on (Huret new 82 leaflet)
@@ -1414,6 +1421,7 @@ const COMPONENT_OVERRIDES = {
     ],
     'huret rival': [{"bike":"C441","from":1985,"to":1985,"id":null},{"bike":"C331","from":1985,"to":1985,"id":null},
       { bike: 'PXR 80', from: 1988, to: 1988, id: null }, // Spec 16963: 50/40/30 + 14-28 needs 34T; 4401 and short-cage 8957 are rated 28T. Cage/generation unresolved (huret.md, 2026-11-15).
+      { bike: 'Comete', from: 1987, to: 1987, id: null }, // US p. 9 names Rival without showing the limit screws.
       { id: undefined }, // Preserve normal matching for other bikes/years; an unmatched override range would instead force NULL.
     ],
     'shimano rd 105': [{ from: 1987, to: 1989, id: 4449 }], // 1987 Peugeot (FR) Aspin: RD-1050, 105 SIS
@@ -3632,7 +3640,10 @@ const COMPONENT_OVERRIDES = {
     'mondia lita white': 5497,
     'mondia lita skai': 5497,
     'mondia lita black skai': 5497,
-    'mondia italia': [{ from: 1987, to: 1987, id: 5497 }], // 1987 Peugeot Comète: read as a misprint of Mondialita (judgement call 2026-11-02)
+    'mondia italia': [
+      { bike: 'Comete', from: 1987, to: 1987, id: null }, // US p. 9 prints Mondia Italia; the saddle label is indistinct.
+      { from: 1987, to: 1987, id: 5497 },
+    ],
     'leather super turbo': [{ from: 1987, to: 1987, id: 5503 }], // 1987 Peugeot Triathlon: Selle Italia Super Turbo (maker not printed)
     'gti white leather': [{ from: 1987, to: 1989, id: 5461 }], // 1987 / 1989 Peugeot: Reydel GTi (5461 year_to 1980 -> 1989; judgement call 2026-11-02)
     // 1988 Raleigh (UK Lightweights catalogue, issue Jan 88): 1988 group rows (Santé 5000, 600 Ultegra 6400, Exage Sport A450, 105 = the 1050 SIS series, Deore = MT60).
@@ -5710,7 +5721,10 @@ const COMPONENT_OVERRIDES = {
     '6 speed maillard 700 13x21': [{ from: 1987, to: 1988, id: 2114 }], // 1987 Peugeot (FR) Chorus: straight 6-speed 700 Course, as the 1984 GB pick
     '6 speed maillard 700 13x18': [{ from: 1987, to: 1988, id: 2114 }], // 1987 Peugeot (FR) Perthus: as above
     '6 speed helicomatic 13 x 15 x 17 x 19 x 21 x 24t': [{ from: 1980, to: 1987, id: 8131 }], // 1987 Peugeot (US): bare Helicomatic = 600 SH, as 1986
-    '6 speed helico maillard': [{ from: 1980, to: 1987, id: 8131 }], // 1987 Peugeot (US) Ventoux
+    '6 speed helico maillard': [
+      { bike: 'Comete', from: 1987, to: 1987, id: null }, // US p. 9 specifies six speeds without a 600 SH or 700 SH identifier.
+      { from: 1980, to: 1987, id: 8131 },
+    ],
     'helicomatic 5 speed 13 x 14 x 15 x 17 x 19 x 21t silver': [{ from: 1980, to: 1987, id: 8130 }], // 1987 Peugeot (US) Mont Cenis: 600 SH 5-speed
     // 1978 Bianchi (Italian catalogue, labibleduvelocataloguesbianchi).
     'regina extra oro 5 speed': [{ from: 1970, to: 1978, id: 2182 }], // Rekord/748
