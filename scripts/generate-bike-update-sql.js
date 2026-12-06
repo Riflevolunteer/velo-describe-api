@@ -691,9 +691,25 @@ function mbk1991Links(bikes, id) {
 const mbk1991SuperSprints = ['C127 Super Sprint', 'C127D Super Sprint'];
 const mbk1991Trainers = ['C207 Trainer', 'C207D Trainer'];
 const MIYATA_FREEHUB_CLUSTERS = {
-  '1979_miyata_spec.csv': '6 speed for shimano 600ex freehub 13 28 teeth',
-  '1980_miyata_spec.csv': 'shimano 6 speed for 600ex freehub 13 28 teeth',
-  '1981_miyata_spec.csv': 'shimano 600 ex freehub silver 13 15 17 19 21 24 teeth',
+  '1979_miyata_spec.csv': {
+    '912': '6 speed for shimano 600ex freehub 13 28 teeth',
+  },
+  '1980_miyata_spec.csv': {
+    '912': 'shimano 6 speed for 600ex freehub 13 28 teeth',
+  },
+  '1981_miyata_spec.csv': {
+    '912': 'shimano 600 ex freehub silver 13 15 17 19 21 24 teeth',
+    'Team Miyata': 'shimano dura ace ex freehub gold 13 14 16 18 20 22 teeth',
+  },
+  '1982_miyata_spec.csv': {
+    'Team Miyata': 'shimano dura ace ex ug freehub gold 13 14 16 18 20 22 teeth',
+  },
+  '1983_miyata_spec.csv': {
+    'Team Miyata': 'dura ace ex ug gold 13 22 teeth',
+  },
+  '1984_miyata_spec.csv': {
+    'Team Miyata': 'shimano dura ace ex cassette ug 6 speed 13 22 teeth',
+  },
 };
 
 const mbk1991Cassettes = [
@@ -5474,6 +5490,11 @@ const COMPONENT_OVERRIDES = {
     '6 speed for shimano 600ex freehub 13 28 teeth': [{ bike: '912', from: 1979, to: 1979, id: 1200 }, { id: undefined }],
     'shimano 6 speed for 600ex freehub 13 28 teeth': [{ bike: '912', from: 1980, to: 1980, id: 1200 }, { id: undefined }],
     'shimano 600 ex freehub silver 13 15 17 19 21 24 teeth': [{ bike: '912', from: 1981, to: 1981, id: 1200 }, { id: undefined }],
+    // The Team Miyata catalogues identify a Dura-Ace EX Freehub or cassette.
+    'shimano dura ace ex freehub gold 13 14 16 18 20 22 teeth': [{ bike: 'Team Miyata', from: 1981, to: 1981, id: 1210 }],
+    'shimano dura ace ex ug freehub gold 13 14 16 18 20 22 teeth': [{ bike: 'Team Miyata', from: 1982, to: 1982, id: 1210 }],
+    'dura ace ex ug gold 13 22 teeth': [{ bike: 'Team Miyata', from: 1983, to: 1983, id: 1210 }],
+    'shimano dura ace ex cassette ug 6 speed 13 22 teeth': [{ bike: 'Team Miyata', from: 1984, to: 1984, id: 1210 }],
     'shimano 600 ax cassette six speed 14 21t': [{ bike: 'Professional 10 S', from: 1981, to: 1981, id: 1197 }, { id: undefined }], // 600 AX family. Only the endpoints and sprocket count are printed.
     'dura ace ex cassette six speed 14 21t': null, // Existing Dura-Ace EX specimen is 13–23T.
     'shimano 11 28 7 speed': [{ bike: 'Velociraptor', from: 1994, to: 1994, id: 8714 }, { id: undefined }], // SI-R110B specifies CS-HG50-C for Alivio.
@@ -5622,7 +5643,6 @@ const COMPONENT_OVERRIDES = {
     'suntour pt6s 14 28 teeth': null, // 1983 Miyata 110 and 90: PT-series code, not PN-6000 / PS-6000 7813 (SunTour No. 61 lists PT-5000 Perfect 5-speed and PT-6100/6200/6300 as separate models; no PT-6000). Unlinked 2026-12-04; see known-catalogs/miyata.md.
     'suntour pt5s 14 32 teeth': [{ bike: '210', from: 1983, to: 1983, id: 2245 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano 600ug silver 13 24 teeth': [{ bike: '912', from: 1983, to: 1983, id: 1200 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
-    'dura ace ex ug gold 13 22 teeth': [{ bike: 'Team Miyata', from: 1983, to: 1983, id: 1210 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'dura ace ex ug gold 13 20 teeth': [{ bike: 'Aero Miyata', from: 1983, to: 1983, id: 1210 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new 600 ex 6 speed 14 32 teeth': [{ bike: 'Terra Runner OR', from: 1985, to: 1985, id: 2217 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new 600ex 5 speed 14 28 teeth sealed': [{ bike: '1000', from: 1985, to: 1985, id: 2217 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
@@ -5633,13 +5653,10 @@ const COMPONENT_OVERRIDES = {
     'suntour new winner gold 6 speed 13 28 teeth': [{ bike: '710', from: 1984, to: 1984, id: 2238 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano 600 ug 6 speed 13 24 teeth': [{ bike: '912', from: 1984, to: 1984, id: 2217 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour new winner 6 speed 13 22 teeth': [{ bike: 'Team Miyata-SL', from: 1984, to: 1984, id: 2238 }, { bike: 'Pro Miyata', from: 1984, to: 1984, id: 2238 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano dura ace ex cassette ug 6 speed 13 22 teeth': [{ bike: 'Team Miyata', from: 1984, to: 1984, id: 1210 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
     'sun tour new winner gold 13 15 18 21 24 28 teeth': [{ bike: '710', from: 1982, to: 1982, id: 2238 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano 600 ug silver 13 15 17 19 21 24 teeth': [{ bike: '912', from: 1982, to: 1982, id: 1200 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano dura ace ex ug freehub gold 13 14 16 18 20 22 teeth': [{ bike: 'Team Miyata', from: 1982, to: 1982, id: 1210 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano dura ace ex ug gold 13 14 15 16 17 18 20 teeth': [{ bike: 'Aero Miyata', from: 1982, to: 1982, id: null }], // The 1982 Miyata catalogue lists all seven sprockets and the AX Freehub pairing.
     'shimano 600 ex freehub silver 13 14 16 18 20 22 teeth': [{ bike: 'Pro Miyata', from: 1981, to: 1981, id: 1200 }], // 1981 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano dura ace ex freehub gold 13 14 16 18 20 22 teeth': [{ bike: 'Team Miyata', from: 1981, to: 1981, id: 1210 }], // 1981 Miyata: printed component; see known-catalogs/miyata.md.
     'sun tour pro compe 14 28 teeth gold': [{ bike: '1000', from: 1979, to: 1980, id: 2242 }], // Miyata 1000: five-speed rear cluster in both model pages.
     'shimano dura ace 14 18 teeth gold': [{ bike: '1200', from: 1979, to: 1979, id: 2219 }, { id: undefined }], // 1979 Miyata: provisional FA-100 gold family.
     // Six-speed Ultegra cassette, attested in Shimano R-3 (Nov 1987) and S-1 (Sep 1988); Peugeot retains its Freewheel spec label.
@@ -7021,8 +7038,8 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
               mbk1991Cassettes.some(({ bike }) => bike === title)) {
               spec.label = 'Cassette';
               spec.rawLabel = 'Roue libre';
-            } else if (title === '912' && label === 'Freewheel' &&
-              normalizeForMatch(part.valueText) === MIYATA_FREEHUB_CLUSTERS[filename]) {
+            } else if (label === 'Freewheel' &&
+              normalizeForMatch(part.valueText) === MIYATA_FREEHUB_CLUSTERS[filename]?.[title]) {
               spec.label = 'Cassette';
               spec.rawLabel = 'Cluster';
             }
