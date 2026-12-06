@@ -26,6 +26,7 @@ const y = (year) => ({ from: year, to: year })
 const MBK88 = 'mbk-catalogue-1988-fr--applied-link-review-2026-11-20'
 const colnagoOem = { reason: 'User declined a catalogue-specific Colnago component record', ref: at('colnago-specific-oem-specs') }
 const REVIEWED_UNLINKED = [
+  { label: 'Brakes', value: 'Universal ART. 130/131', bike: 'Super Turismo', ...y(1981), reason: '130 and 131 identify alternative front calipers', ref: at('1981-bianchi-universal-brake-codes-reviewed-2026-11-17') },
   { label: 'Handlebars', value: '3ttt special mod. Colnago', ...y(1979), ...colnagoOem },
   { label: 'Stem', value: '3ttt special mod. Colnago', ...y(1979), ...colnagoOem },
   ...['Fantastic 91 Oversize', 'Superlativ 91 Oversize'].flatMap(bike => [

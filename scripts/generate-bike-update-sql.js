@@ -1091,6 +1091,7 @@ const COMPONENT_OVERRIDES = {
     // The 1052/1 for 70s catalogs (Raleigh/Motobecane); the 0104007 three-hole
     // band for 80s ones (Bianchi). 1978-81 had the 1052/NT, not yet needed.
     'campagnolo nuovo record': [
+      { bike: 'Rekord 748', from: 1981, to: 1981, id: null },
       { to: 1977, id: 2297 }, // Campagnolo 1052/1, Record (second body, 1970-1977)
       { from: 1978, to: 1981, id: 2299 }, // Campagnolo 1052/NT, Record (3-hole narrow band)
       { from: 1982, id: 2300 }, // Campagnolo 0104007, Nuovo Record (clip-on, 3-hole standard band)
@@ -1644,6 +1645,7 @@ const COMPONENT_OVERRIDES = {
     // Five 1020/A versions in the DB; ranges follow the DB's own year_from/
     // year_to for each row: v3 1970-1981, v4 1982-1984, v5 1985-1987.
     'campagnolo nuovo record': [
+      { bike: 'Rekord 748', from: 1981, to: 1981, id: null },
       { to: 1981, id: 4125 }, // Nuovo Record v3 (w/ spring, solid rivets)
       { from: 1982, to: 1984, id: 4126 }, // Nuovo Record v4 (w/ spring, hollow rivets)
       { from: 1985, id: 4127 }, // Nuovo Record v5 (w/hollow rivets, w/o spring fixing bolt)
@@ -3468,7 +3470,10 @@ const COMPONENT_OVERRIDES = {
     'campagnolo gran sport triple': 1475, // Campagnolo 0306, (Nuovo) Gran Sport (116 BCD Triple)
     'campagnolo record pista gruppo': 1505, // Campagnolo 1051, Record Pista (144bcd)
     'gipiemme pista gruppo': 1593, // Gipiemme Special 600101 (Pista)
-    'sugino supermighty': 1963, // Sugino Super Mighty Competition
+    'sugino supermighty': [
+      { bike: 'Professional', from: 1983, to: 1983, id: null }, // Bianchi gives no Compe or Custom identifier.
+      { id: 1963 },
+    ],
     // 1984 Bianchi. Bare "Record Pista" substring-hits the "non-fluted" row;
     // align with the 1983 pick. Gran Sport crank: DB has a Bianchi-labelled row.
     'campagnolo record pista': 1505, // Campagnolo 1051, Record Pista (144bcd)
@@ -4114,10 +4119,13 @@ const COMPONENT_OVERRIDES = {
       { bike: 'Professional Track DL 175', id: 6420 }, // 3ttt Mod. 2, Record Pista (64 degree)
       { to: 1974, id: 6417 }, // 3ttt Mod. 1 Record Strada (first version)
     ],
-    // 1981 Bianchi Super Turismo / Rekord 748 "T.T.T. Rekord": the AR Record (1980-91), as the 1983-84
+    // 1981 Bianchi Super Turismo "T.T.T. Rekord": the AR Record (1980-91), as the 1983-84
     // bare-"TTT" rule; the same catalogue names the Mod. 78 separately.
     '3ttt record': [{ to: 1974, id: 6417 }, { from: 1980, to: 1991, id: 6404 }],
-    '3ttt record specific sizes': [{ from: 1980, to: 1991, id: 6404 }],
+    '3ttt record specific sizes': [
+      { bike: 'Rekord 748', from: 1981, to: 1981, id: null },
+      { from: 1980, to: 1991, id: 6404 },
+    ],
     '3ttt record lightweight alloy': [{ to: 1974, id: 6417 }],
     'new 3ttt record': [{ bike: 'Professional Track DL 175', id: 6420 }],
     // 1972-73 Raleigh Professional Track DL 175: the 1974-76 specs on the same model link the Mod. 2 Record Pista.
@@ -5653,6 +5661,7 @@ const COMPONENT_OVERRIDES = {
     'dura ace ex ug gold 13 20 teeth': [{ bike: 'Aero Miyata', from: 1983, to: 1983, id: 1210 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new 600 ex 6 speed 14 32 teeth': [{ bike: 'Terra Runner OR', from: 1985, to: 1985, id: 2217 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new 600ex 5 speed 14 28 teeth sealed': [{ bike: '1000', from: 1985, to: 1985, id: 2217 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
+    'new winner 6 speed': [{ bike: 'Professional', from: 1983, to: 1983, id: null }], // Standard or Ultra spacing.
     'suntour new winner 6 speed 13 21 teeth': [{ bike: 'Pro Miyata', from: 1985, to: 1985, id: 2238 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour perfect 5 speed 14 28 teeth': [{ bike: 'Sport-10', from: 1984, to: 1984, id: 2245 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour new winner 6 speed 14 32 teeth': [{ bike: 'Ridge Runner', from: 1984, to: 1984, id: 2238 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.

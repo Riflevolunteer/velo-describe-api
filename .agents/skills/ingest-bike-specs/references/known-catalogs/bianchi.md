@@ -1,5 +1,13 @@
 # Bianchi catalogs processed so far
 
+## Professional and Rekord 748 component review — 2026-12-06
+
+The US 1981 Rekord 748 table on PDF p. 4 names the Rekord stem and Nuovo Rekord derailleurs. The model portrait on p. 3 leaves the stem revision, front band and rear spring and rivets indistinct. The separate derailleur close-up on that page belongs to the top model according to its caption. Cleared the links on stem 6525 (6404), front 6527 (2299) and rear 6528 (4125), preserving the catalogue wording. A Rekord 748 parts list or a published detail view showing those features could settle the variants. [Bianchi US brochure, pp. 3–4](https://bikalog.org/api/view/Bianchi/1981/bianchi-1981.pdf#page=3).
+
+The Professional page in the catalogue attributed to 1983 names Sugino SuperMighty. Its photograph shows a relieved ring but leaves the bottom-bracket cups and bolt covers indistinct. The Bikecology Compe illustration also shows a relieved ring. Cleared spec 924’s link to Super Mighty Competition 1963. A coded Professional build sheet or a published view of the cups and covers could distinguish Compe from Custom 9123. The same catalogue page explicitly lists a New Winner six-speed freewheel, previously missing from the CSV and database. Added `Freewheel` / `New Winner 6-speed` as spec 26896, source 42. The source gives no chain or hub spacing to distinguish standard NW-6000 (2238) from Ultra NW-6500 (2240). [Professional, p. 3](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1983-bianchi-catalog-p03.jpg) · [Bikecology crank comparison, p. 17](https://ebykr.com/wp-content/uploads/2026/11/ebykr-1981-bikecology-catalog-p17.webp).
+
+The model- and year-specific generator rules reproduce all five unlinked decisions. Live readback verified their text and sources. Replay updated and inserted zero rows. The full comparison covered 24,878 specs across 118 catalogues and reproduced the same 14 pre-existing differences. Super Turismo brake spec 6595 was already NULL. Its existing alternative-front-caliper decision now also appears in the reviewed-unlinked registry. [Brake-code evidence](../link-decisions.md#1981-bianchi-universal-brake-codes-reviewed-2026-11-17).
+
 ## 1990 Signature 2 handlebar — applied 2026-12-05
 
 Handlebar spec **6890** `ITM Pro` was cleared from 2854 ITM ITALIA-Pro (black). The Signature 2 is a mountain bike, and 2854 is a road drop bar. The `itm pro` override now returns NULL. [Evidence, validation and reversal](cross-catalog-notes.md#road-ace-and-signature-2-corrections--applied-2026-12-05) · [Later fitment review](#1990-signature-2-rapidfire-drivetrain--2026-12-06).

@@ -288,6 +288,10 @@ see the Raleigh catalogue notes for the decision and source.
   NULL guards prevent that substring match. No separate 81-L row or speculative
   split is needed for this review. See known-catalogs/miyata.md for source URLs.
 
+## Bianchi Rekord 748 and Professional — 2026-12-06
+
+Leave the 1981 Rekord 748 stem and front/rear derailleurs (6525/6527/6528) and the c. 1983 Professional crankset and six-speed New Winner freewheel (924/26896) unlinked. Each catalogue identifies the family. The linked review records the features needed for an exact match and the four former component IDs. [Catalogue pages and validation](known-catalogs/bianchi.md#professional-and-rekord-748-component-review--2026-12-06).
+
 ## 1981 Bianchi Universal brake codes (reviewed 2026-11-17)
 
 - Super Turismo spec **6595**, `Universal ART. 130/131`, remains NULL. The
