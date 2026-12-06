@@ -6902,6 +6902,7 @@ for (const [catalogue, label, printed, value, id, bikes] of MBK_NAMED_FITMENTS) 
 const CINELLI_NAMED_FITMENTS = [
   // Accept older copies of the catalogue CSV that transcribed the suffix as 26.
   ['1994 Cinelli catalogue', 'Handlebars', 'Giro d’Italia 26', 'Giro d’Italia 25', null, ['Supercorsa', 'Unica']],
+  ['1994 Cinelli catalogue', 'Rims', 'Campagnolo Omega', 'Campagnolo Omega', null, ['Supercorsa']], // Two Omega profiles accept the specified tubular tyre.
   ['1986 Cinelli catalogue', 'Pedals', 'Campagnolo SL', 'Campagnolo SL', null, ['840 SLX Competition']],
   ['1994 Cinelli catalogue', 'Cassette', 'Campagnolo 13/23 8-speed', 'Campagnolo Exa-Drive CS-18RE 13/23 8-speed', 1186, ['Genius Strada', 'Supercorsa']],
   ['1994 Cinelli catalogue', 'Cassette', 'Shimano 11/28 7-speed', 'Shimano Alivio CS-HG50-C 11/28 7-speed', 8714, ['Velociraptor']],
