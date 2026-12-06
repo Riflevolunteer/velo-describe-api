@@ -506,7 +506,7 @@ see the Raleigh catalogue notes for the decision and source.
 - Leave unlinked: "3ttt / TTT Competizione" (1987, 1991-92 Bianchi; three bends), 1991-92 Bianchi "ITM Mondiale" (3; 9198 Mondial 90/A ends 1990 and names a model the cell does not), 1994 Cinelli "3T Pro Light" (2; no row), 1981 Bianchi "T.T.T. Rekord".
 - Decided 2026-11-30: a linked spec must name its part. Where evidence identifies the part, the generic catalogue value is rewritten to name it (the printed CSV value is kept and mapped through `<BRAND>_NAMED_FITMENTS` in the generator). Otherwise the link is cleared. All catalogues were reviewed on 2026-11-30: [Falcon](known-catalogs/falcon.md#generic-wording-named-from-evidence--applied-2026-11-30), [Peugeot](known-catalogs/peugeot.md#generic-linked-wording--named-or-unlinked-applied-2026-11-30), [Raleigh](known-catalogs/raleigh.md#generic-linked-wording--named-or-unlinked-applied-2026-11-30), [Miyata](known-catalogs/miyata.md#generic-linked-wording-review--2026-11-30-no-changes), [Motobecane and MBK](known-catalogs/motobecane.md#generic-linked-wording--named-or-unlinked-applied-2026-11-30), [Bianchi](known-catalogs/bianchi.md#generic-linked-wording--named-or-unlinked-applied-2026-11-30), [Colnago](known-catalogs/colnago.md#generic-linked-wording--named-applied-2026-11-30), [Battaglin](known-catalogs/battaglin.md#generic-linked-wording-review--2026-11-30-no-changes), [Cinelli](known-catalogs/cinelli.md#generic-linked-wording--named-or-unlinked-applied-2026-11-30), [Pinarello](known-catalogs/pinarello.md#generic-linked-wording-review--2026-11-30-no-changes), [Kalkhoff](known-catalogs/kalkhoff.md#generic-linked-wording--named-applied-2026-11-30) and [De Rosa](known-catalogs/derosa.md#generic-linked-wording--named-applied-2026-11-30).
 - Decided 2026-11-30: unbranded Peugeot "Course" / "Course type" / "Dural course" / "Aluminium race bend" bars are unlinked unless a sister edition of the same model names the bar; see [Peugeot generic linked wording](known-catalogs/peugeot.md#generic-linked-wording--named-or-unlinked-applied-2026-11-30).
-- Decided 2026-12-04: leave `Helvetia type` on the 1984 French Peugeot PH 18 M (spec **13788**) unlinked. The French catalogue gives the bend, and the maker-named ATAX fitment in the 1984 Dutch catalogue applies to the PX 18 M. [Catalogue comparison and scoped override](known-catalogs/peugeot.md#1984-ph-18-m-helvétia-handlebar-evidence--2026-12-04).
+- Keep the French Peugeot Helvétia handlebar wording unlinked for 1980 **13344/13355/13365**, 1981 **13483/13492/13504**, 1984 **13788** and 1985 **14208**. The French catalogues identify the bend. The Dutch PX 18 M specs **13402/13609** name the ATAX bar and retain their links. [Catalogue comparison and scoped decisions](known-catalogs/peugeot.md#french-helvétia-fitments-across-model-years--2026-12-06).
 - Decided 2026-10-30, leave unlinked: "Racing bend" / "Racing bend, light alloy", 1970-76 Peugeot x13 [7368 7507 7571 9539 9567 9698 9670 7274 7258 7314 7299 7448 7433] (no maker printed; 2901 Franco Belge 354 starts 1979); T.T.T. Record Competizione, 1978 Bianchi Campione del Mondo CX [12513] (DB splits it by bend: 2752 Gimondi / 2750 Merckx / 2777 TdF; none printed).
 
 ## Tyres
@@ -566,9 +566,10 @@ see the Raleigh catalogue notes for the decision and source.
   [Exact applied set](../../ingest-component-catalog/references/known-catalogs/maillard.md#maillard-700-colour-merge-reconciliation--2026-11-18-applied-and-validated).
   [New primary evidence and exact source lead](../../ingest-component-catalog/references/known-catalogs/maillard.md#spidel-700-stc-codematerial-review--2026-11-18-read-only).
 
-- Rechecked 2026-11-22: Peugeot 1981 PRO 10/PY 10 S `Spidel 700`
-  (**10671/10691**) stays unlinked until the original cage or code is
-  identified. Peugeot 1982 **11032/11053** explicitly name the natural-finish
+- Peugeot 1981 PRO 10/PY 10 S `Spidel 700` (**10671/10691**) stays unlinked.
+  The racing table gives the family and the range text says dural, which
+  fits natural RA and black RN. The 1981 generator decision preserves both
+  NULL links. Peugeot 1982 **11032/11053** explicitly name the natural-finish
   aluminium 700 RA and now link to **12238**. Candidate silver specimen **3827**
   retains its provisional identity. The previously recorded explicit-dural
   links to **3833** remain in place.

@@ -261,6 +261,8 @@ A [seller-described original 1981 PY10/S](https://www.vintageveloberlin.de/shop/
 
 The [1981 Reynolds 753R PRO 10 restoration thread](https://www.velovintageagogo.com/t16225-peugeot-pro10-reynolds-753r-1981) describes gathering a Spidel group during the rebuild and names the pedals only as Maillard 700. The rebuild supplies no original cage or suffix evidence for specs 10671/10691. Reviewed 2026-12-02.
 
+**Catalogue recheck, 2026-12-06.** The French racing table names Spidel 700 for both PRO 10 and PY 10 S. The range prose specifies dural pedals, and the PRO 10 portrait leaves the cage markings unreadable. RA and RN remain possible. The scoped generator decisions keep both 1981 rows unlinked. The live comparison confirmed those NULL links and the two explicit 1982 RA links to **12238**. A published fitment that resolves the cage or gives the suffix would support a change. [1981 racing table](https://www.bikeboompeugeot.com/Brochures%20France/Peugeot%201981%20France%20Brochures/Peugeot%201981%20France%20Sport%20Course%20Brochure%20Model%20Tableau.jpg) · [1981 racing range text](https://www.bikeboompeugeot.com/Brochures%20France/Peugeot%201981%20France%20Brochures/Peugeot%201981%20France%20Sport%20Course%20Brochure%20Course.jpg) · [PRO 10 portrait](https://www.bikeboompeugeot.com/Brochures%20France/Peugeot%201981%20France%20Brochures/Peugeot%201981%20France%20Sport%20Course%20Brochure%20PRO10%20PSV10.jpg).
+
 ### Applied 1982 reconciliation — 2026-11-22
 
 User approved a separate catalogue-backed **Maillard 700 RA (Spidel)**,

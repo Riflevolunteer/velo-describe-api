@@ -3946,13 +3946,11 @@ const COMPONENT_OVERRIDES = {
     'course dural': null,
     'dural course': null,
     'steel course': null,
-    // 1984 French Peugeot PH 18 M: the catalogue specifies a bend without a maker.
-    'helvetia type': [{ bike: 'PH 18 M', from: 1984, to: 1984, id: null }, { id: 8502 }],
+    'helvetia type': 8502,
     'sport helvetia type': 8502,
     'sport dural helvetia type': 8502,
     // 1980 Peugeot (NL) PX 18 M: the 430 mm Helvetia bend is the row's own width.
     'atax helvetia demi course 430 mm': [{ from: 1979, to: 1982, id: 8502 }],
-    // 1981 Peugeot (FR) "Sport dames" PX 18 M / PL 18 M / PH 18 M: bare "Guidon Helvétia", as the 1980 rows.
     helvetia: [{ from: 1979, to: 1982, id: 8502 }],
     'dural helvetia type': [{ from: 1979, to: 1982, id: 8502 }], // 1982 Peugeot (FR) PX 18 S
     'randonneur bend': 8500, // Philippe Randonneur 355
@@ -6615,6 +6613,8 @@ const PEUGEOT_NAMED_FITMENTS = [
   ['1980 Peugeot catalogue', 'Handlebars', 'Course type', 'Atax Philippe Franco Belge 354 course type', 2901, ['PX 8 M', 'PL 8 M']],
   ['1980 Peugeot catalogue', 'Handlebars', 'Course type, dural', 'Course type, dural', null, ['PF 65']],
   ['1980 Peugeot catalogue', 'Handlebars', 'Course, steel bend', 'Course, steel bend', null, ['PH 10']],
+  ['1980 Peugeot catalogue', 'Handlebars', 'Helvetia type', 'Helvetia type', null, ['PL 18 M', 'PH 18 M']],
+  ['1980 Peugeot catalogue', 'Handlebars', 'Sport, Helvetia type', 'Sport, Helvetia type', null, ['PX 18 M']],
   ['1980 Peugeot catalogue', 'Rims', 'Super Champion dural 700C tubular', 'Super Champion dural 700C tubular', null, ['PY 10 S']],
   ['1980 Peugeot catalogue', 'Rims', 'Super Champion dural, 32 hole, stainless spokes', 'Super Champion dural, 32 hole, stainless spokes', null, ['PRO 10']],
   ['1980 Peugeot catalogue', 'Seatpost', 'Spidel fluted dural', 'Spidel SLJ 4164 fluted dural', 5905, ['PRO 10']],
@@ -6624,6 +6624,8 @@ const PEUGEOT_NAMED_FITMENTS = [
   ['1981 Peugeot catalogue', 'Handlebars', 'Course', 'Course', null, ['PH 10', 'PH 8 S', 'PH 8 M', 'PH 8 M 5V', 'PH 15']],
   ['1981 Peugeot catalogue', 'Handlebars', 'Course', 'Atax Philippe Franco Belge 354 course', 2901, ['PX 8 M', 'PL 8 M']],
   ['1981 Peugeot catalogue', 'Handlebars', 'Course dural', 'Course dural', null, ['PF 60', 'P 60 M', 'PF 65', 'P 65 M']],
+  ['1981 Peugeot catalogue', 'Handlebars', 'Helvetia', 'Helvetia', null, ['PX 18 M', 'PL 18 M', 'PH 18 M']],
+  ['1981 Peugeot catalogue', 'Pedals', 'Spidel 700', 'Spidel 700', null, ['PRO 10', 'PY 10 S']],
   ['1981 Peugeot catalogue', 'Rear Derailleur', 'Spidel SLJ', 'Spidel SLJ 5500 CP', 7309, ['PRO 10', 'PY 10 S']],
   ['1981 Peugeot catalogue', 'Seatpost', 'Spidel fluted', 'Spidel SLJ 4164 fluted', 5905, ['PRO 10', 'PY 10 S']],
   ['1982 Peugeot (NL) catalogue', 'Brake Levers', 'Mafac Dural Promotion', 'Mafac Course 130, dural Promotion', 355, ['PBN 10']],
@@ -6642,8 +6644,10 @@ const PEUGEOT_NAMED_FITMENTS = [
   ['1984 Peugeot catalogue', 'Handlebars', 'Course type', 'Course type', null, ['PH 8 S', 'PH 8 M', 'P 8 L']],
   ['1984 Peugeot catalogue', 'Seatpost', 'Simplex aluminium', 'Simplex SLJ 6164 aluminium', 5904, ['PRO 10', 'PY 10 LS']],
   ['1984 Peugeot catalogue', 'Seatpost', 'Simplex aluminium', 'Simplex SX 1500 aluminium', 5901, ['PX 10 DU']],
+  ['1984 Peugeot catalogue', 'Handlebars', 'Helvetia type', 'Helvetia type', null, ['PH 18 M']],
   ['1984 Peugeot catalogue', 'Seatpost', 'Simplex dural', 'Simplex SLJ 6164 dural', 5904, ['PY 10 FC']],
   ['1985 Peugeot catalogue', 'Handlebars', 'Course type', 'Course type', null, ['PH 8 M', 'P 8 L']],
+  ['1985 Peugeot catalogue', 'Handlebars', 'Helvetia type', 'Helvetia type', null, ['PH 18 M']],
   ['1985 Peugeot catalogue', 'Seatpost', 'Simplex alloy, expander binder', 'Simplex SLJ 6164 alloy, expander binder', 5904, ['PY 10 FC', 'PRO 10']],
   ['1986 Peugeot (US) catalogue', 'Front Derailleur', 'Huret Eco S, satin finish', 'Sachs Huret Club AS (Eco S set), satin finish', 8489, ['P 4 Corbier', 'P 14 Corbier']],
   ['1986 Peugeot catalogue', 'Headset', 'Shimano B 10', 'Stronglight B10', 3114, ['PSV 10 M']],
