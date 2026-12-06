@@ -208,6 +208,7 @@ const BRAND_FAMILIES = [
 // as [lower id, higher id]. findNearPairs leaves them out unless asked; drop a
 // line here to see a pair again.
 const REVIEWED_NOT_DUPLICATES = [
+  [9695, 12524], // Canetti Olympic: 111 has a 210–230 g cotton casing. The 180 g Olympic has a silk casing.
   [6752, 9903], // Ribbed Clément Elvezia and the redesigned Elvezia 75 both carry Tipo 24.
   [7640, 12950], // Shimano 105 rear-only FH-1051-6/7 versus the combined freehub-and-front row that carries the generic Hubs links.
   [12737, 12738], // Idéale Maxi-Mousse 03: maker lists plain and quilted Skai finishes separately.
