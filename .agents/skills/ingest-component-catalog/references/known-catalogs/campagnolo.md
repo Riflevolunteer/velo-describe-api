@@ -1,5 +1,48 @@
 # Campagnolo catalogs processed so far
 
+## Bottom bracket description cleanup — 2026-12-06
+
+Removed the leading full title and its comma-space separator from the descriptions below. The exact previous description for each ID was the listed title followed by `, ` and the listed description. The live readback matched all eight titles, descriptions and source references. The first transaction updated eight rows and the replay updated zero.
+
+| ID | Title | Resulting description | Source |
+| --- | --- | --- | --- |
+| 18 | Campagnolo BB-01VL / BB-03VL, Veloce (cartridge; also Stratos) | Italy. Sealed cartridge, 111 mm symmetric axle, techno-plastic cups; Italian and BSC. 1993 Product Range. | 357 |
+| 29 | Campagnolo 1047, Gran Sport | Italy, 158 grams. Cottered bottom bracket, axles 127 or 128mm (road), 117 or 124.5mm (track). | 562 |
+| 31 | Campagnolo 744/1, Nuovo Record Triple | Italy, 266 grams (Actual) | 1 |
+| 33 | Campagnolo Record Pista | Italy. 1950s track bottom bracket, before the 1046 numbering. | 1 |
+| 34 | Campagnolo 1046, Record - First Type | Italy, 158 grams. Cotterless bottom bracket, axles 118 or 120mm. | 297 |
+| 38 | Campagnolo Record (con sfere da 3/16, 70 and 74 mm) | Italy. 1950s Record bottom bracket with 3/16 in balls, sold for 70 and 74 mm shells. | 1 |
+| 41 | Campagnolo 4131, Super Record Pista v1 (first-gen, hollow TI axle) | Italy. Titanium track spindle 4132, offered in all track spindle sizes. | 342 |
+| 42 | Campagnolo 4131, Super Record Pista v2 (second-gen, solid TI axle) | Italy. Titanium track spindle 4132, offered in all track spindle sizes. | 342 |
+
+The remaining full-title prefixes in this category were removed in a second transaction. For IDs 32, 35, 40, 43, 44, 45, 46, 7048, 7080, 7085, restore the old description by prefixing the verified result with the title and comma-space. For the eight entries with catalogue or measurement wording edited for readability, the old text after the same prefix and the new description are recorded below.
+
+| ID | Previous text after title and comma-space | New description |
+| --- | --- | --- |
+| 20 | Italy, 304 grams (Actual),italian 70-SS-120. Sold as the Sport bottom bracket (3330 set with the 3320 Sport crankset) in the Supplement to Catalogue No. 16 (November 1971). | Italy. Measured weight 304 g. Italian 70-SS-120. The November 1971 supplement to Catalogue No. 16 lists the Sport bottom bracket in set 3330 with the 3320 Sport crankset. |
+| 22 | Italy, 282 grams Athena brochure (Apr 1988): confirmed. DPC88: confirmed, 68/70 SS axle, IT/FR/BSC. | Italy. 282 g. The April 1988 Athena brochure and the 1988 dealer parts catalogue list this assembly. The dealer catalogue specifies a 68/70 SS axle and Italian, French or BSC threading. |
+| 23 | Italy, 230 grams (Actual),Includes races and sleeve. Record brochure (Nov 1987): A0H0P. DPC88: A0H0P. | Italy. Measured weight 230 g. The set includes races and sleeve. The November 1987 Record brochure and 1988 dealer parts catalogue give code A0H0P. |
+| 24 | Italy Centaur brochure (Apr 1989): 124 or 132 mm axle, 68/70 shell, bellows sleeve, IT/FR/BSC. | Italy. The April 1989 Centaur brochure lists a 124 or 132 mm axle, a bellows sleeve, 68/70 mm shells and Italian, French or BSC threading. |
+| 25 | Italy Chorus brochure (Apr 1988): 703/101. DPC88: C0H0. | Italy. The April 1988 Chorus brochure lists 703/101. The 1988 dealer parts catalogue gives C0H0. |
+| 26 | Italy 1992 Road Range: BB-03CH English; 111 mm, 1/4 in balls. | Italy. The 1992 Road Range lists BB-03CH for English threading, a 111 mm axle and 1/4 in balls. |
+| 27 | Italy Croce brochure (Mar 1988): B0H0, case-hardened axle and cups, IT/BSC/FR. DPC88: B0H0, steel cups. | Italy. The March 1988 Croce brochure lists B0H0 with a case-hardened axle and cups and Italian, BSC or French threading. The 1988 dealer parts catalogue also lists B0H0 with steel cups. |
+| 28 | Italy Euclid brochure (Sep 1988): 132 mm symmetric; 136 mm (+4 right) and 140 mm options; hollow axle for grease injection. | Italy. The September 1988 Euclid brochure lists a symmetric 132 mm axle, a 136 mm option with 4 mm extra on the right, and a 140 mm option. The hollow axle allows grease injection. |
+
+The second transaction updated 18 rows and the replay updated zero. Readback across all 42 Campagnolo bottom brackets matched the expected IDs, titles, descriptions and source references. Zero descriptions still begin with their full title. The database edits touched only the description column.
+
+The shortened-title review removed redundant model wording from eight more descriptions. Each title retains the model or variant. Descriptions retain their distinct technical and catalogue information, including the qualified interpretation of the Keirin axle width. The remaining entries use terms such as “cartridge” to introduce construction, specifications or compatibility. The update affected eight rows, its replay affected zero, and final live readback of all 42 rows matched the expected values.
+
+| ID | Previous description | New description |
+| --- | --- | --- |
+| 19 | Campagnolo 4031, Super Record first-generation bottom bracket, Italy, 195 grams. Titanium spindle 4032 in 68-SS-120 or 70-SS-120 only, cups 4033/4034. | Italy, 195 g. Titanium spindle 4032 in 68-SS-120 or 70-SS-120 only, with cups 4033/4034. |
+| 21 | Campagnolo CART 111 BB-03AT, Athena, Italy | Italy. |
+| 30 | Nuovo Record Strada cup-and-cone BB;heat-treated steel spindle/cups with precision hardened races;British,French or Italian threads. 315g listed;legacy measured average299g. | Cup-and-cone assembly with heat-treated steel spindle and cups and precision-hardened races. British, French or Italian threading. Listed weight 315 g. Earlier measurements averaged 299 g. |
+| 7008 | Campagnolo 1046/3 Record bottom bracket set for the 1049/3, 1049/4 and 1049/5 triple and cyclocross chainsets, 68 or 70 mm, English, French or Italian, Italy. Campagnolo USA catalog (1982). | Italy. For the 1049/3, 1049/4 and 1049/5 triple and cyclocross chainsets. Fits 68 or 70 mm shells with English, French or Italian threading. Listed in the 1982 Campagnolo USA catalogue. |
+| 7009 | Campagnolo 5031/00 Gran Sport Touring triple bottom bracket for the 0306 chainset, 68 or 70 mm, English, French or Italian, Italy. Campagnolo USA catalog (1982). | Italy. For the 0306 chainset. Fits 68 or 70 mm shells with English, French or Italian threading. Listed in the 1982 Campagnolo USA catalogue. |
+| 7013 | Record cyclocross bottom bracket set 1046/4. Axle 744/2, marked 68-C or 70-C, 115.5 mm in the December 1986 catalogue. Italy. | Italy. The December 1986 catalogue lists axle 744/2, marked 68-C or 70-C, with a length of 115.5 mm. |
+| 7014 | 303/101 C-Record road bottom bracket, A0H0; heat-treated steel axle 303001, alloy cups 4033/4034, retained chrome-steel balls and polythene sleeve 2110. Road set with braze-on boss. | Road assembly A0H0 with a braze-on boss. Heat-treated steel axle 303001, alloy cups 4033/4034, retained chrome-steel balls and polythene sleeve 2110. |
+| 7020 | A0H0K Record Keirin NJS-approved track bottom bracket; BSC thread, 68mm shell, 111mm axle (dealer diagram). The parts list calls axle 7281177 68 P, width 120; earlier Campagnolo code legend suggests 120 denotes rear hub width. | NJS-approved for track use. BSC thread, 68 mm shell and 111 mm axle in the dealer diagram. The parts list gives axle 7281177 as 68 P, width 120. An earlier Campagnolo code legend suggests 120 refers to rear hub width. |
+
 ## Early Super Record front fitments and dates — 2026-12-06
 
 The Mexico Oro and Mexico catalogue chainwheel insets show three openings along the cage and a fourth beside the pivot, beyond the winged-wheel logo. This is the four-hole **0104007** pattern on **2295**, even though both sheets name the Super Record group. The linked Colnago edition is filed as 1979 in the database and is undated on the sheets. Ebykr attributes the same material to c. 1980. [Mexico Oro, p. 4](https://ebykr.com/wp-content/uploads/2026/10/ebykr-colnago-catalog-sheets-via-cavour-11-p04.jpg) · [Mexico, p. 7](https://ebykr.com/wp-content/uploads/2026/10/ebykr-colnago-catalog-sheets-via-cavour-11-p07.jpg) · [Campagnolo 0104007 parts plate](https://ebykr.com/wp-content/uploads/2026/10/ebykr-campagnolo-parts-sheets-vicenza-1980-p05-scaled.webp).

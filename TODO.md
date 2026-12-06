@@ -25,7 +25,7 @@ Verify bike-spec links using text or identifiable visual evidence in a catalogue
 ## Data quality
 
 - **Standing bike-spec audit.** For each round, randomly select 10 bikes with linked specs and verify every component link against qualifying text or identifiable visual evidence for the exact model and version. Record the sample, sources and findings in the catalogue notes, add follow-ups for unsupported or incorrect links, and keep this item for the next round. [Bike-spec link evidence](.agents/skills/audit-data-quality/SKILL.md#evidence-required-to-verify-a-bike-spec-link).
-- **Component title and description cleanup.** Review in small batches by brand. In descriptions, start with repeated full titles, then check shortened repeats. In titles, remove generic wording that duplicates the assigned category. Keep category wording when it is part of the documented name or distinguishes a variant, and check catalogue evidence when in doubt. Preserve model codes, variant details and useful specifications. Use guarded updates and verify each batch, including search results and bike-spec mappings for title changes.
+- **Component title and description cleanup.** Review full-title and shortened repeats by brand, starting with Edco Competition bottom brackets 53 and 54. In titles, remove redundant category wording while preserving documented names, variant distinctions and model codes. Preserve specifications, check uncertain cases against catalogues and use guarded updates. Verify search results and bike-spec mappings after title changes.
 
 ## Waiting for distinguishing evidence
 
