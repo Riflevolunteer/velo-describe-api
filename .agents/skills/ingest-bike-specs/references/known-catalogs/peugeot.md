@@ -309,7 +309,7 @@ alter CSVs, database records or the prior country decision.
   '27 x 1 1 4' -> null (the bare size otherwise matched 6786 Continental Cyclocross 27 x 1
   1/4 by substring, the only place it happened). The Lyotard 45 CA pedals are written as in
   1974 so the existing 3811 override applies (reflectors dropped from the text).
-- Rear 'simplex prestige' -> 4583 (row dated 1971-74) and front -> 2583 (1964-75) are the
+- Rear 'simplex prestige' -> 4583 (then dated 1971-74) and front -> 2583 (then dated 1964-75) are the
   same picks as 1974 and one year outside 4583's range.
 - Left unlinked: Mafac Competition brakes (825-827 variants), bare Philippe bars, Simplex
   Competition seatpost, Maillard 700 hubs (3393 / 3394 flange not stated), Wolber
@@ -557,7 +557,8 @@ alter CSVs, database records or the prior country decision.
   Vitus 172); NL p. 6 PX 18 MC / PX 18 M (mixte PX 8 M; race bar or 430 mm Atax Helvetia), p. 19 PH 18 MC
   (mixte lugless PH 8 M), p. 20 PH 15 (spaced twin-tube ladies' racer, a different bike from the FR PH 15).
   9 bikes, 135 specs, 21 linked; new override 'dural helvetia type' -> 8502. "Simplex Prestige" fronts on the
-  1982 NL bikes link to 2583 (dated 1964-75) through an unranged override: pre-existing, see TODO.
+  1982 NL bikes link provisionally to 2583 through an unranged override. See the
+  [later catalogue comparison](#dutch-prestige-front-derailleur-comparison--2026-12-06).
 - Not loaded: Town FR VX 45 MF, VX 40 MF, VL 25 M / VL 45 M / VL 40 M, PRP 20 M, PNS 55 S, NS 640 / NS 540, PX
   45 S, PH 45 M, PH 35 S, P 25, PH 40 M, PH 22 M; NL PH 46 M, PH 41 M, PX 18 MF, PX 41 MF (also the
   lugless PH 41 M / PH 46 M) and the "Tradition" sport range (pp. 8-11). Cross, children's, BMX, clothing.
@@ -1075,6 +1076,12 @@ The Dutch PL 8 M page prints one derailleur line, `derailleur vóór: Simplex Pr
 On the user's decision the line is read as covering both mechanisms. This supersedes the transcription note that the PL 8 M rear derailleur is not named. The CSV row gained `Simplex Prestige` under Rear Derailleur, and the generator's existing 1980–87 rear mapping produced one insert: spec **26895** on bike **595**, label **17**, `Simplex Prestige`, source **250**, linked to **4647**. Front spec **10549 → 2583** is unchanged and stays provisional with the other Prestige fronts. Replay affected zero rows. The scoped generator comparison shows 176 unchanged mappings, the integrity report has zero errors and no finding on 26895, and all 14 tests pass. To reverse, delete 26895 guarded by that bike, label, value and link, and blank the CSV cell.
 
 The French 1980 table, as loaded, names the PBN 10 front `Simplex SA 12`, where the Dutch page says `Simplex Prestige` with a 14-tooth capacity. SA12 **2586** is a 14-tooth double front. This is a lead for the open [Prestige front question](#psvn-10-hub-and-ph-15-front-derailleur-evidence--2026-12-05), which also covers Dutch specs 10549, 10565 and 11447.
+
+### Dutch Prestige front derailleur comparison — 2026-12-06
+
+The 1980 Dutch PBN 10 page gives 45 × 52T, a five-sprocket freewheel and 14T front capacity. Its 1982 Dutch successor keeps the same chainrings and Prestige wording while changing to a six-sprocket freewheel and a different frame finish. The separate German PBN 10/D uses a 42 × 52T Stronglight TS and names only Simplex front and rear. The French SA12 listing also applies to a 42 × 52T build. January 1981 Simplex gives 14T to both SA02 and SA12, so the Dutch capacity cannot distinguish them. The PBN portraits leave the cable stop orientation and second adjustment screw indistinct. [1980 Dutch p. 28](https://www.peugeotshow.com/1980nl/1980nl_28.jpg) · [1982 Dutch p. 14](https://www.peugeotshow.com/1982nl/1982nl_14.jpg) · [German PBN 10/D panel](https://www.bikeboompeugeot.com/Brochures%20Germany/Peugeot%201979-1980%20Germany%20Brochure/Peugeot%201979%201980%20Germany%20Brochure%20PF10,%20PFN10,%20PBN10.jpg) · [Simplex January 1981, PDF p. 12](https://bulgier.net/pics/bike/catalogs/Simplex-81/Catalog_Jan_1981_R.pdf#page=12).
+
+Dutch p. 7 explicitly labels the photograph as PX 8 M and lists the PL 8 M as unpictured. The PL 8 M paragraph gives `Simplex Prestige` under its differences from the PX 8 M, whose separate entry explicitly names SA12. The German PL 8 M/D panel gives a cottered crank and describes its equipment by reference to the German PX 8 M/D. Live readback confirmed eight Dutch 1980/82 front links to **2583** (10549/10565/11447/11482/11593/11608/11623/13634). Those links follow the earlier user decision to retain the Prestige row provisionally. Its live date range is 1964–1982. That range does not identify the individual builds. A Dutch parts list or a published close-up showing the adjustment screws and cable stop would allow more specific identification. [1982 Dutch p. 7](https://www.peugeotshow.com/1982nl/1982nl_07.jpg) · [1980 Dutch p. 11](https://www.peugeotshow.com/1980nl/1980nl_11.jpg) · [German PL 8 M/D panel](https://www.bikeboompeugeot.com/Brochures%20Germany/Peugeot%201979-1980%20Germany%20Brochure/Peugeot%201979%201980%20Germany%20Brochure%20PL8%20J8.jpg) · [Prestige link decision](../../../ingest-component-catalog/references/known-catalogs/simplex.md#prestige-front-override-decision--2026-10-28).
 
 ## Generic linked wording — named or unlinked, applied 2026-11-30
 

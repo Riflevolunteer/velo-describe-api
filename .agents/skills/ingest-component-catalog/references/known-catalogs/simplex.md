@@ -388,10 +388,19 @@ Compared the numbered LJ1000/LJ4000/SLJ5000, SX A52, SLJ A500 and S3952 families
 ## Prestige front override decision — 2026-10-28
 
 The user retained the unranged `simplex prestige: 2583` front override, including
-1970-82 specs beyond row 2583's 1964-75 dates; no later Prestige front row was
-identified. This is a recorded exception, not evidence to widen the component's
-dates. The rear override remains limited to bikes through 1979; it does not
-identify the 1980s rear specs.
+1970–82 specifications that ran beyond the date range recorded at the time.
+Live readback on 2026-12-06 gives 1964–1982. The date range alone cannot identify
+the later fronts. See the [Dutch fitment comparison](../../../ingest-bike-specs/references/known-catalogs/peugeot.md#dutch-prestige-front-derailleur-comparison--2026-12-06) and the [applied 1980 rear decision](../../../ingest-bike-specs/references/known-catalogs/peugeot.md#1980-dutch-pl-8-m-derailleur-line--applied-2026-12-06).
+
+### AV.223 chain guards and triple parts — 2026-12-06
+
+The 1964 maker catalogue, printed p. 2, specifies a 28 mm clamp for the changer and calls **C 252** and **C 253** optional chain guards (`carter`), respectively clamped and brazed to the frame. The 1970 Evian–Simplex trade catalogue repeats the triple-conversion parts on pp. 16 and 23. The exploded drawing labels the alternative screw **24** and traverse shaft **1922.T**, replacing **1928** and **1922**. The fitting sheet's reference to screw 24 is an adjustment instruction for the triple model. The 1970 parts diagram identifies both conversion parts. These are description corrections for **2583**, independent of the later Dutch fitment question. [1964 maker p. 2](https://cyclespeugeot.web.fc2.com/catalog/simplex64/1964_simplex_03l.jpg) · [1970 p. 16](https://ebykr.com/wp-content/uploads/2026/11/ebykr-simplex-1970-catalog-evian-simplex-catalogue-no-70-p18.webp) · [1970 p. 23](https://ebykr.com/wp-content/uploads/2026/11/ebykr-simplex-1970-catalog-evian-simplex-catalogue-no-70-p25.webp) · [Fitting sheet](https://ebykr.com/library/simplex-prestige-637-instructions/).
+
+**Applied and validated on 2026-12-06.** Registered [Evian-Simplex Catalogue No. 70 (March 1970)](https://ebykr.com/library/simplex-1970-catalog-evian-simplex-catalogue-no-70/) as source **623** and updated **2583** from source **204** to **623**. The revised description reads `AV 223 double and AV 323 triple for 28 mm seat tubes. Optional chain guards C 252 (clamp-on) and C 253 (braze-on). The 1970 triple conversion uses screw 24 and shaft 1922.T in place of 1928 and 1922. 144 g measured.`
+
+The transaction inserted one source and updated one component. A replay affected zero rows. Live readback confirmed the 1964–1982 date range and the same 53 linked bike-spec IDs. The quality report had zero errors. The link comparison reproduced the 14 pre-existing Huret proposals across 24,877 specs, with no new differences. All 14 tests passed.
+
+To reverse the component change, guard on **2583**, source **623** and the exact revised description, then restore source **204** and `AV 223 double ring and AV 323 triple ring front changers for 28mm tubes (clamp housing C 252, brazed-on C 253); screw 1928 replaced by 24 converts a 223 into a 323. 144 grams (Actual).`
 
 ## Simplex "Dérailleurs - spécialités" catalogue (24 images, September 1981, via disraeligears.co.uk)
 
@@ -1004,7 +1013,7 @@ identify the 1980s rear specs.
   / 691-693 / 1138 as the 1975 sheets; descriptions gain the 998 elbow arm and
   the riveted sets DP330 / 340 / 350 (46x49, 47x50, 47x52) and DP400 / 410 /
   420 (48x36, 48x38, 48x40)); 2583 Prestige Criterium AV 223 (description:
-  clamp housing C 252, brazed-on C 253); 6227 Prestige 3rd type single
+  clamp housing C 252, brazed-on C 253, superseded by the [later parts correction](#av223-chain-guards-and-triple-parts--2026-12-06)); 6227 Prestige 3rd type single
   (description: 2335 right and 2336 left controls with cables / sheaths; **a
   judgement** that the 36 g single is these two); 4578 retitled **"Simplex
   Prestige Criterium (later version)" -> "Simplex AR 532, Prestige Criterium
