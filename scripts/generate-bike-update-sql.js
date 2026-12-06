@@ -110,6 +110,11 @@ const LE_CYCLE_1985_MBK = {
 // catalogue"); files without one keep the original label so loaded rows still match.
 // Separate same-year brochures without inventing another bike brand or market.
 const CATALOGUE_EDITIONS = new Map([
+  ['1985_bianchi_us_spec.csv', {
+    label: '1985 Bianchi (US) catalogue',
+    citation: '1985_bianchi_us_spec.csv; https://www.bikeforums.net/classic-vintage/1320968-mid-1980s-bianchi-models-geometry-components.html#post23748332; paired US spec pages, Centenario to Stelvio. CPSC note and 1985 tubing text; exact printing unknown.',
+    country: 'US',
+  }],
   ['1991_bianchi_us_spec.csv', {
     label: '1991 Bianchi (US) catalogue',
     citation: '1991_bianchi_us_spec.csv; https://www.bikecatalogs.com/download/2798; 1991 cover p. 1, US-market footer p. 19, build specifications pp. 12–19.',
@@ -6882,6 +6887,49 @@ const BIANCHI_NAMED_FITMENTS = [
 ];
 for (const [catalogue, label, printed, value, id, bikes] of BIANCHI_NAMED_FITMENTS) {
   for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
+}
+
+// The US spread uses several of the same names as the Japanese range sheet.
+// Apply its model identifications and variant holds only to the US edition.
+const BIANCHI_1985_US_FITMENTS = [
+  ['Brakes', 'Campagnolo Record', null, ['Centenario']],
+  ['Crankset', 'Campagnolo Record', null, ['Centenario']],
+  ['Front Derailleur', 'Campagnolo Record', null, ['Centenario']],
+  ['Rear Derailleur', 'Campagnolo Record', null, ['Centenario']],
+  ['Headset', 'Campagnolo Record', null, ['Centenario']],
+  ['Hubs', 'Campagnolo Record', null, ['Centenario']],
+  ['Pedals', 'Campagnolo Record', null, ['Centenario']],
+  ['Shifters', 'Campagnolo Record', null, ['Centenario']],
+  ['Hubs', 'Campagnolo Nuovo Record', null, ['Mondiale']],
+  ['Hubs', 'Campagnolo Victory', null, ['Campione', 'Vittoria']],
+  ['Front Derailleur', 'Campagnolo Nuovo Record', null, ['Campione', 'Nuovo Alloro']],
+  ['Front Derailleur', 'Campagnolo Super Record', null, ['Mondiale']],
+  ['Front Derailleur', 'Suntour Superbe Pro', null, ['Trofeo']],
+  ['Rear Derailleur', 'Campagnolo Nuovo Record', null, ['Campione', 'Nuovo Alloro']],
+  ['Rear Derailleur', 'Campagnolo Super Record', null, ['Mondiale']],
+  ['Rear Derailleur', 'Campagnolo Victory', null, ['Vittoria']],
+  ['Rear Derailleur', 'Campagnolo Triomphe', null, ['Veloce', 'Stelvio']],
+  ['Pedals', 'Gipiemme Special', null, ['Trofeo']],
+  ['Freewheel', 'Regina CX 13-23T', null, ['Trofeo']],
+  ['Brake Levers', 'Modolo Stratos levers and anatomic hoods', 386, ['Trofeo']],
+  ['Brakes', 'Modolo Black Speedy', 886, ['Trofeo']],
+  ['Brakes', 'Modolo America with anatomic hoods', 866, ['Nuovo Alloro']],
+  ['Crankset', 'Campagnolo Triomphe 52/42T', 1515, ['Veloce']],
+  ['Headset', 'Campagnolo Victory', 2971, ['Campione', 'Vittoria']],
+  ['Headset', 'Ofmega Competition', 3060, ['Nuovo Alloro']],
+  ['Pedals', 'Campagnolo Super Leggera', 3709, ['Mondiale']],
+  ['Pedals', 'Lyotard Mod. 82 alloy', 3820, ['Stelvio']],
+  ['Rims', 'Mavic GP4 rims, hard anodized', 5069, ['Mondiale', 'Campione']],
+  ['Rims', 'Mavic G40 rims, hard anodized', 5065, ['Vittoria', 'Trofeo']],
+  ['Stem', 'ITM 200 black engraved stem', 9202, ['Trofeo']],
+  ['Stem', 'ITM 200 forged alloy stem', 9202, ['Veloce', 'Nuovo Alloro', 'Limited', 'Stelvio']],
+  ['Headset', 'Shimano 600 EX', 3090, ['Limited']],
+  ['Shifters', 'Shimano 600 EX braze-on', 6148, ['Limited']],
+];
+for (const [label, printed, id, bikes] of BIANCHI_1985_US_FITMENTS) {
+  for (const bikeTitle of bikes) {
+    (MAKER_SPEC_IDENTIFICATIONS['1985 Bianchi (US) catalogue'] ||= []).push({ bikeTitle, label, printed, value: printed, id });
+  }
 }
 
 // Colnago generic wording named from the approved fitment evidence in known-catalogs/colnago.md.

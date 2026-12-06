@@ -577,6 +577,12 @@ The left-hand text dates the Bianchi Special tubing to the 1985 Centenario progr
 
 The live 1985 source **144** is the separate Piaggio Japan range sheet. Preserve it and prepare a distinct US edition for any future load. Both original screenshots and the higher-resolution right half are kept locally in the gitignored `bike_specs/_sources/bianchi-1985-usa/` with URL provenance in `sources.tsv`. No CSV or database rows were written.
 
+**US edition loaded and verified, 2026-12-06 (source 624).** The maintained CSV `bike_specs/1985_bianchi_us_spec.csv` covers all ten named rows in the paired spread. The SQL uses the distinct US catalogue label even for Centenario and Campione, which also appear under Japanese source 144. Each weight is approximate. The spread gives no Centenario chain and gives only “TTT” in Alloro’s combined handlebar and stem cell. Its CPSC reflector note applies to asterisked models and the recovered pages do not show which of these ten are marked. The Strada Jr. note alone does not establish a complete build.
+
+The load added 10 bikes and 192 specifications across 21 existing labels, with 66 component links. The Centenario’s “Record” equipment does not establish the particular generation or mounting. The US spread also leaves Record and Victory hub flanges, several front changer mounts and rear changer versions unresolved. The Limited’s Shimano 600 EX hub and six-speed cluster remain plain text because the spread gives no mounting detail. Its 600 EX headset and braze-on shift levers agree with the period 6207 range. [Shimano New 600 EX brochure](https://www.disraeligears.co.uk/site/shimano_new_600_ex_-_brochure.html).
+
+The Trofeo explicitly combines black Speedy brakes and Stratos levers, supporting 886 and 386. The hard-anodised tubular GP4 supports Mavic 5069 for Mondiale and Campione. The hard-anodised G40 with 700×20C clinchers supports 5065 for Vittoria and Trofeo despite its recorded 1984 end date. The spread establishes 1985 bicycle fitment only. Module E2 finish, Europa bar bend and 3ttt Competizione bend remain unspecified. Live readback matched every bike field checked (model, category, size, colour and weight) and all 192 reviewed spec values and link decisions. All ten bikes and their specs reference US source 624. The identical 515-statement rerun affected zero rows.
+
 ### Early and 1997 source follow-up — 2026-11-22
 
 The [Ruko of Canada catalogue, PDF p. 94 / printed p. 97](https://www.berettaweb.com/Beretta%20Catalogs/Catalogs/1974_Ruko_%26_Beretta_Catalog.pdf#page=94)
