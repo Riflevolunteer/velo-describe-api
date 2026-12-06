@@ -172,6 +172,8 @@ The 11 February 2021 capture of Velo-Pages album 32690 lists catalogue extracts 
 
 These scans attest the unsuffixed 716 under the Alesa name on two wheel sizes, earlier and later than the recorded UK Raleigh 716E fitments. Neither table specifies eyelets. The March 1985 annotation and the Fuji archive attribution date the copies approximately. Production endpoints still require maker evidence. Live readback on 6 December gave 1986–87 for Weinmann 716 (12947) and 1989 for 425X (12948), both citing Sutherland's (489). No database edits.
 
+**Documented dates applied, 6 December.** Sutherland’s 27-inch table directs readers from Alesa to the old Weinmann reference numbers (PDF p. 287). Pages 290 and 303 list 716 under 2115 for the 630 and 622 mm sizes. Both bicycle catalogues above name 716 specifically. The dated fitments on model 12947 therefore span approximately 1985–1990, superseding 1986–87. The narrower Raleigh 716E evidence still covers 1986–87. The endpoints are catalogue attributions and the production dates remain open. Readback confirmed source 489 and the two existing Raleigh links (8748 and 8771). Replaying the date update affected zero rows. [Sutherland’s, PDF pp. 287, 290 and 303](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=287)
+
 ### Rim identity review — 2026-12-05 (applied and validated)
 
 Checked the three rim questions against the Motobécane, Raleigh and Peugeot scans and Sutherland's page images. The proposals below were applied on user approval the same day; the result follows the evidence.

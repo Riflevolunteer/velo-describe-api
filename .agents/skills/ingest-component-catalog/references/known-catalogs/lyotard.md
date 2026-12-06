@@ -44,4 +44,17 @@ Page 2 of the export catalogue identifies Ref. 136 R as a racing pedal, pictures
 
 The nine Dutch links moved from 3801 to 12956. The two US links moved from NULL to 12956 on verification of the automatic matches. The 1977–82 fields record documented fitments, with an approximate earliest year. Readback confirmed all eleven links. Both SQL replays affected zero rows. All 14 test suites passed. Comparison across 120 loaded catalogues and 25,261 specs reproduced the baseline exactly, including 14 existing differences. The database quality report returned zero errors.
 
-Nine older assignments to 3801 outside these editions still require separate source review before changing them: 1978 Dutch Peugeot (9931, 9949, 10098, 10117), 1983 Canadian Peugeot (11717, 11739, 13665), and 1989 Dutch Peugeot (17259, 17311).
+### Remaining Peugeot Type 1 links and 1979 Motobécane fitments — 2026-12-06
+
+| Edition | Evidence | Spec IDs |
+|---|---|---|
+| 1978 Peugeot NL | Scan 2 lists the 136 Race with reflector and Christophe toe clips and straps for PA 10 LE and PAN 10 LE. Scan 8 repeats the pedal for PR 60 Gentleman and lists the PA 60 differences, which concern other equipment. [Dutch brochure, scans 2 and 8](https://www.bikeboompeugeot.com/Brochures%20Netherlands/Peugeot%201978%20Nederland%20Brochure/Peugeot%201978%20Nederland%20Brochure.htm) | 9931, 9949, 10117, 10098 |
+| 1983 Peugeot CA | The bilingual panels for UO 9 Super Sport (408), UO 16C Sport (405) and PA 60 Nomade (474) each explicitly specify 136R with reflectors. [Canadian catalogue, images 5–7](https://labibleduvelocataloguespeugeot1.blogspot.com/p/peugeot-1983.html) | 11717, 13665, 11739 |
+| 1989 Peugeot NL | The pedal column specifies Lyotard 136 on both bikes. The mint Avoriaz and the Monaco portraits show amber reflectors on the pedal cages. Together the code and photographs support the reflector model. The cage ends shown do not identify a specimen type. [Specification table](https://www.peugeotshow.com/1989nl/1989nl_30.jpg) · [Avoriaz, p. 7](https://www.peugeotshow.com/1989nl/1989nl_07.jpg) · [Monaco, p. 11](https://www.peugeotshow.com/1989nl/1989nl_11.jpg) | 17259, 17311 |
+| 1979 Motobécane US | The Mirage and Inter Club columns each specify chrome-plated 136 R pedals with reflectors. [PDF pp. 13–14](https://www.bikecatalogs.com/download/3786#page=13) | 23679, 23761 |
+
+Moved all nine Peugeot links from specimen 3801 to model 12956 and linked the two Motobécane specs from NULL. The four 1978 Dutch values changed from `Lyotard 136 Race with toe clips and straps` to `Lyotard 136 Race with reflector and Christophe toe clips and straps` in the CSV and the live rows. Both versions of the CSV generate the corrected wording and links. The 1989 source text remains `Lyotard 136`.
+
+The latest documented fitment on 12956 moved from 1982 to 1989. The nine Peugeot links supersede earlier Type 1 decisions. The two specimen rows now have no bike links. VeloBase dates 3801 only to the 1970s–1980s. Its stored 1970–89 interval includes an earlier extension based on Peugeot, and 1989 should no longer be cited as a Type 1 fitment. [Type 1 specimen](https://velobase.com/Pages/ViewComponent.aspx?id=61204437-f59e-4010-beaf-5d0b20a4a6e0)
+
+Live readback confirmed 22 links to 12956. The guarded replay changed zero rows. The comparison across 25,261 specs reproduced the 14 existing differences. All 14 test suites passed and the whole-database integrity report returned zero errors.

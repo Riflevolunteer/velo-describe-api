@@ -4984,7 +4984,11 @@ const COMPONENT_OVERRIDES = {
     'lyotard 136 race with reflectors': [{ from: 1980, to: 1982, id: 12956 }],
     'lyotard 136 with reflectors': [{ from: 1982, to: 1982, id: 12956 }],
     'lyotard 136 race with reflectors toe clips and straps': [{ from: 1980, to: 1982, id: 12956 }],
-    'lyotard 136': [{ from: 1989, to: 1989, id: 3801 }], // 1989 Peugeot: 3801 year_to 1983 -> 1989 (judgement call)
+    'lyotard 136': [ // The 1989 Dutch table omits the suffix. Both model portraits show pedal reflectors.
+      { bike: 'Avoriaz', from: 1989, to: 1989, id: 12956 },
+      { bike: 'Monaco', from: 1989, to: 1989, id: 12956 },
+    ],
+    'lyotard 136 r chrome plated with reflectors': [{ from: 1979, to: 1979, id: 12956 }],
     'lyotard 79r lightweight with reflector christophe toe clips and straps': [{ from: 1982, to: 1982, id: 3819 }], // 1982 Peugeot: Lyotard 79 (1970-84); "R" unexplained (judgement call)
     // 2026-11-12: Lyotard 77R (10979), from the Tonton Velo Lyotard catalogue (data_source 380).
     'lyotard 77 r': [{ from: 1982, to: 1983, id: 10979 }], // 1982 Peugeot
@@ -5009,10 +5013,10 @@ const COMPONENT_OVERRIDES = {
     'sr sp100 alloy quill': 3922, // 1986 Raleigh Portage: same quill, row ends 1982 (a judgement)
     'sakae sp 150': 3925, // 1982 Peugeot PX 10 DU / PX 10 S / PSV 10 S: SP-150 (row 1970-80, the only SP-150 row)
     'lyotard 36 rcm with reflector christophe toe clips and straps': [{ from: 1980, to: 1980, id: 3808 }], // 1980 Peugeot (NL) PBN 10: Lyotard 36 (1950-87), as the 1986-87 "Lyotard 36, RCM type" (null reversed 2026-11-06, user's call)
-    'lyotard 136r with reflectors': 3801, // 1983 Peugeot (CA) UO 9 / PA 60: Lyotard 136R (type 1), as 1978-82
+    'lyotard 136r with reflectors': [{ from: 1983, to: 1983, id: 12956 }], // Canadian Peugeot models 405, 408 and 474.
     'spidel 700 dural cage christophe toe clips and lapize straps': 3833, // 1980 Peugeot PRO 10 / PY 10 S: dural cage, as the 1979 'spidel 700 dural course'
     'lyotard 45 ca or atom 600 dural steel cage with christophe toe clips and lapize toe straps': null, // 1977 Peugeot (DE) PS 10/E, PSN 10/E: either / or; the matcher finds 9085 Lyotard 45, but the 45 CA is a different row (3811)
-    'lyotard 136 race with toe clips and straps': 3801, // 1978 Peugeot (NL): Lyotard 136R
+    'lyotard 136 race with reflector and christophe toe clips and straps': [{ from: 1978, to: 1978, id: 12956 }],
     'lyotard 36 rcm with christophe toe clips and lapize toe straps': [{ from: 1977, to: 1977, id: 3808 }], // 1977 Peugeot (DE): Lyotard 36 (1950-87), as the 1986-87 "Lyotard 36, RCM type" (null reversed 2026-11-06, user's call)
     'lyotard 45 ca dural with christophe toe clips and lapize toe straps': 3811, // 1977 Peugeot (DE) PX 10/LE, PXN 10/E: Lyotard 45CA, as 1974
     'sr sp 250': [{ from: 1986, to: 1986, id: 3930 }], // 1986 Raleigh Grand Prix / Supercourse / Technium 480: Sakae/Ringyo SP-250 (undated)
@@ -6657,6 +6661,7 @@ const PEUGEOT_NAMED_FITMENTS = [
   ['1976 Peugeot catalogue', 'Rear Derailleur', 'Simplex Super LJ', 'Simplex Super LJ 5000', 4650, ['PY 10']],
   ['1977 Peugeot (DE) catalogue', 'Seatpost', 'San Marco, dural, 26.6mm', 'San Marco, dural, 26.6mm', null, ['PS 10/E', 'PSN 10/E']],
   ['1978 Peugeot catalogue', 'Seatpost', 'San Marco, lightweight', 'San Marco, lightweight', null, ['PS 10', 'PSN 10']],
+  ['1978 Peugeot catalogue', 'Pedals', 'Lyotard 136 Race with toe clips and straps', 'Lyotard 136 Race with reflector and Christophe toe clips and straps', 12956, ['PA 10 LE', 'PAN 10 LE', 'PA 60', 'PR 60 Gentleman']],
   ['1979 Peugeot catalogue', 'Freewheel', 'Maillard 6-speed 13-14-15-17-19-21', 'Maillard 700 6-speed 13-14-15-17-19-21', 2123, ['PX 10 C']],
   ['1979 Peugeot catalogue', 'Handlebars', 'Atax course, dural', 'Atax Philippe Franco Belge 354 course, dural', 2901, ['PX 10 C']],
   ['1979 Peugeot catalogue', 'Handlebars', 'Course', 'Course', null, ['PBN 10 Course']],
