@@ -608,6 +608,8 @@ The public searches in Bike Catalogs, Ebykr, VeloBase and La Bottega della Bici 
 
 The full 1974 factory range remains unverified. Museo Storico Bianchi in Treviglio states that it preserves historical company documents and lists `infomuseo@bianchi.com`. A dated factory catalogue, dealer price list or specification sheet would settle whether there was a separate 1974 edition and establish which models it covered. [Museo Storico Bianchi](https://www.bianchi.com/museo-storico-bianchi/).
 
+**Alternate scans checked, 2026-12-06.** The Vélo Vintage @ Gogo thread headed “Catalogue Bianchi - 1974” reproduces the Specialissima Professionale/Special and Rekord 74/Rekord Strada spreads from PDF pp. 2–3 of the edition loaded as 1973, source **35**. The layouts, model codes, build photos and punched holes match. The 80velo image captioned “Bianchi catalog 1975” is byte-identical to image 5 of the 1978 scans loaded under source **263**. It shows the Specialissima Super-Leggera/Professionale and Campione del Mondo CX with the same model codes and specification text. Either year still requires independently dated factory or dealer material. [Forum scans](https://www.velovintageagogo.com/t6767-catalogue-bianchi-1974) · [Loaded 1973 scan](https://www.bikecatalogs.com/download/5651#page=2) · [80velo page](https://www.80velo.com/bianchi-campione-del-mondo-1975) · [Loaded 1978 scans](https://labibleduvelocataloguesbianchi.blogspot.com/p/bianchi-1978.html).
+
 ### 1976–77 Italian factory catalogue photographs — 2026-12-04
 
 The cover in MotoManuali's gallery prints **1976–77**, lists Corsa, Sport, Viaggio, Pieghevoli and Cross, and bears the F.I.V. Edoardo Bianchi Treviglio imprint. The seller describes a 14-page booklet. The gallery shows the cover and six spreads. Its road spread gives specifications for **Rekord Strada 00.5.08** and **Rekord 28-inch tubolari “Sprint” 00.4.24**, with Strada/Eco 00.5.19 and Europa 00.5.50 listed as derived models. The Sprint entry specifies Universal brakes, Nisi rims and Campagnolo Valentino gearing. Obtain the full booklet and check whether a separate Corsa sheet documents additional racing builds. The photos establish a distinct Italian edition, with the complete range still to be confirmed. [Catalogue listing and gallery](https://www.motomanuali.it/index.php/it/shop/bianchibiciclettecorsa-cross-pieghevolidepliantanni70originale31129-detail) · [Dated cover](https://www.motomanuali.it/immagini/prodotti/20260130_145824.jpg) · [Road specification spread](https://www.motomanuali.it/immagini/prodotti/20260130_145835.jpg).
@@ -1331,6 +1333,10 @@ Shimano 600 candidates include 3539 FH-6208 rear/HB-6207 front and 7551 conventi
   Regina chains (resolved below), Regina Extra Oro 6-speed (subsequently linked
   to existing 2194; the old no-row claim is superseded), Campagnolo "Sport"
   headset, Bianchi / Gipiemme house parts.
+
+### 1978 Barcellona front derailleur source check — 2026-12-06
+
+Image 2 of the factory scan served at 960 px even via the larger image URL. The drivetrain inset shows the band around the seat tube. The cage openings and the arm finish are indistinct at this resolution, so **12484** stays unlinked. The BDC-MAG attachment labelled `Bianchi Catalog 1978.pdf` returned HTTP 403 and remains an unverified lead. Bianchi's 8 May 1978 *l’Unità* advertisement documents the Rekord 748, with a Campagnolo GS rear derailleur, Universal 77 brakes and Regina Extra Oro chain/freewheel. Its illustration and text concern the Rekord, so the Barcellona still needs an independently legible published close-up or parts list. [Catalogue scans](https://labibleduvelocataloguesbianchi.blogspot.com/p/bianchi-1978.html) · [Forum attachment lead](https://www.bdc-mag.com/forum/t/produzione-bianchi-anni-70.173498/) · [*l’Unità*, p. 12](https://archivio.unita.news/assets/main/1978/05/08/page_012.pdf).
 
 ## 1978 Regina chain identities — 2026-11-17, applied and validated
 
