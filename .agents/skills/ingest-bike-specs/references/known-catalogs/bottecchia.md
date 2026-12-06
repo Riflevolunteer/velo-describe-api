@@ -1,5 +1,36 @@
 # Bottecchia catalogs processed so far
 
+## Italian catalogue, March 1991 — The Professional Bike
+
+Ingested from the [six-page Ebykr edition](https://ebykr.com/library/bottecchia-1991-catalog/) and checked against [Brian Hovey's original page scans](https://bhovey.com/Masi/Scans/Catalogs/Bottecchia/index.htm). The Italian-language back cover carries the Carnielli imprint 3/91. Team 92 and Europa 95 are printed model names. Page 1 is the cover. Page 2 offers framesets, geometry and team clothing. Its Maximum frameset has different article numbers and sizes from the complete bike. The frameset offerings (including the lugged Maximum and monochrome Equipe 2 options) are excluded.
+
+| Scan | Complete bicycle | Article | Specs | Linked | Linked component IDs |
+|---|---|---|---:|---:|---|
+| 3 | Maximum | 0539 500 | 16 | 4 | 12900 shifters, 5097 rims, 2874 bars, 5478 saddle |
+| 3 | Team 92 | 0516 500 | 17 | 2 | 5226 rims, 5250 saddle |
+| 4 | Tour | 0529 530 | 16 | 7 | 4108 rear derailleur, 565 brakes, 1487 crank, 3700 pedals, 5077 rims, 6835 tyres, 5524 saddle |
+| 4 | Champion du Monde | 0537 500 | 16 | 6 | 4173 rear derailleur, 591 brakes, 1518 crank, 3721 pedals, 4951 rims, 6835 tyres |
+| 5 | Competizione | 0538 505 | 16 | 7 | 2467 and 4455 derailleurs, 6133 shifters, 960 brakes, 1782 crank, 3527 hubs, 9498 tyres |
+| 5 | Europa 95 | 0538 600 | 15 | 5 | 2634 and 4745 derailleurs, 1039 brakes, 4004 pedals, 9498 tyres |
+| 6 | Giro d’Italia | 0532 510 | 13 | 1 | 9499 tyres |
+
+Maintained input: `bike_specs/1991_bottecchia_it_spec.csv`. Sizes and weights come from the individual panels. Colours describe the pictured builds. Model Reference retains the leading zeros and spacing of each article number. The named group is transcribed for the listed shifting, braking, crank, sprocket, hub and pedal equipment on pp. 3–5. Team 92 has separate Time pedals and an Elite bottle and cage. The Europa 95 panel omits spoke material. The Giro d’Italia specifies only the rear gear under *cambio* and assigns its other equipment individually.
+
+The Maximum's Record double and illustrated down-tube controls with 16 total speeds support the 8-speed Syncro family 12900. Page 3 prints Open CD 4, corresponding to Mavic Open 4 CD. Tour shows a silver short-cage Chorus rear, Monoplaner calipers and strapped pedals. The Champion's Lamda spelling corresponds to the Lambda road rim family, and the period Xenon rear is F010. Competizione's printed 105,5 group, seven rear sprockets implied by its 14-speed double, down-tube controls and photos support the 105SC double configuration. Its front derailleur link covers both mounts. Europa 95 shows GPX road mechs, side-pulls and toe-clip pedals. [Campagnolo January 1991 range](../../../ingest-component-catalog/references/known-catalogs/campagnolo.md#campagnolo-range-brochure-gb-edition--january-1991-campy1991_groups-16-thumbnails) · [Shimano 1991 brochure](https://vintagecannondale.com/cannondale/shimano/Shimano91e.pdf) · [SunTour 1991 catalogue](https://sscycleworks.com/galleries/bike-museum/SunTour-91-catalog-compressed.pdf).
+
+Source **629** contains bikes **1570–1576** in the table order above. Live readback matched every bike field and all **109 specifications**, including the original labels, values, source and **32 component links**. Replaying all 303 SQL statements changed zero rows. The link comparison covered 121 catalogues and reproduced the 14 pre-existing findings. All 14 test files passed.
+
+The March 1991 specifications extend four component records through 1991. This is the latest documented fitment in this edition. The previous end year was 1988 in all four cases. Each record now cites source 629.
+
+| Component | Bike and catalogue page | Spec ID | Previous source |
+|---|---|---|---:|
+| 5226 Wolber TX Profil Aero | Team 92, p. 3 (printed TX Profil) | 27307 | 472 |
+| 5524 Selle Royal CX | Tour, p. 4 | 27328 | 262 |
+| 9498 Michelin Hi-Lite Road | Competizione and Europa 95, p. 5 | 27358, 27373 | 310 |
+| 9499 Michelin Super Elan | Giro d’Italia, p. 6 | 27386 | 309 |
+
+Live readback confirmed all four date ranges and five fitments. Replay affected zero rows. The whole-database audit cleared exactly these five date conflicts and reported zero errors. The generated-link comparison reproduced the prior findings across 121 catalogues.
+
 ## US edition III, September 1972 — loaded 2026-11-17
 
 - [Archive album 27995](https://web.archive.org/web/20110522004035/http://velo-pages.com/main.php?g2_itemId=27995) is labelled 1973, but p.8 prints `BOTT. USA III - 50.000-9/72`: publication September 1972, US market; model year unspecified. Five serial-2 display images: 27998 / 28003 / 28006 / 28009 / 28012 (cover, pp.2–3/4–5/6–7/8). [2velo’s 1972 copy](https://2velo.com/bicycle-catalogs/bottecchia-bicycles-catalogs/) prints USA II, February 1972 and differs in equipment; do not combine editions.

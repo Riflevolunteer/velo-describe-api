@@ -195,3 +195,7 @@ Source465, printed p.15, explicitly fits Michelin Elan700x23C to C352E Super-Mir
   rims" (the leaflet's spelling). Typo fix only, source_ref left at 259.
 - Not changed: the "France" velobase prefix in the descriptions, although
   these British editions were made in Stoke-on-Trent.
+
+## March 1991 Bottecchia fitments
+
+Page 5 lists the Hi-Lite Road on Competizione and Europa 95 (specs 27358 and 27373). Page 6 lists the Super Elan on Giro d’Italia (spec 27386). Components 9498 and 9499 now span 1986–1991, previously 1986–1988. Their sources change from 310 and 309 respectively to 629. [Catalogue and verification](../../../ingest-bike-specs/references/known-catalogs/bottecchia.md#italian-catalogue-march-1991--the-professional-bike).

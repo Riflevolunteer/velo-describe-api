@@ -149,3 +149,7 @@ T430 rim listing shows explicit T430 and Chrome Magnesium markings.
 The decal configurations differ. The relationship between the two
 extrusions remains open. The Wolber duplicate reports returned no
 candidates involving 12926. [T430 advertisement](https://www.velosaloon.com/products/new-wolber-t430-alpine-clincher-single-rim-700c-622mm-with-32-holes-from-the-1980s-nos)
+
+## March 1991 Bottecchia fitments
+
+Page 3 lists the TX Profil rim on Team 92 (spec 27307). Component 5226, Wolber TX Profil Aero, previously appeared under the shorter TX Profil title. Its recorded range extends from 1988–1988 to 1988–1991 and its source changes from 472 to 629. [Catalogue and verification](../../../ingest-bike-specs/references/known-catalogs/bottecchia.md#italian-catalogue-march-1991--the-professional-bike).

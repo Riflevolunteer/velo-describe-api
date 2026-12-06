@@ -30,3 +30,7 @@ Previous descriptions for restoration:
 - **9289** `Selle Royal Comfort, Italy. Leather-covered saddle, 398g`
 - **9290** `Selle Royal 6270, Italy. Royalskin-covered saddle, 470g`
 - **9291** `Selle Royal Aeroyal, Italy. Nylon saddle, 480g`
+
+## March 1991 Bottecchia fitments
+
+Page 4 lists the CX saddle on the Tour (spec 27328). Component 5524 now spans 1980–1991, previously 1980–1988. Its source changes from 262 to 629. [Catalogue and verification](../../../ingest-bike-specs/references/known-catalogs/bottecchia.md#italian-catalogue-march-1991--the-professional-bike).

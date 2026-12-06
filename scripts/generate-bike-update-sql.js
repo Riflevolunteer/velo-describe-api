@@ -201,6 +201,11 @@ const CATALOGUE_EDITIONS = new Map([
     citation: '1973_motobecane_us_spec.csv; https://www.bikecatalogs.com/download/3780; archive attribution c.1973, no printed year established; US dealer stamp PDF p.8; specifications p.8, portraits pp.4-7. Grand Touring portrait/table conflict on saddle and rear derailleur preserved.',
     country: 'US',
   }],
+  ['1991_bottecchia_it_spec.csv', {
+    label: '1991 Bottecchia (IT) catalogue',
+    citation: 'The Professional Bike, Teodoro Carnielli & C., Italian edition, imprint 3/91. Complete bicycle specifications pp. 3-6. https://ebykr.com/library/bottecchia-1991-catalog/',
+    country: 'IT',
+  }],
   ['1972_bottecchia_us_spec.csv', {
     label: 'Bottecchia US catalogue (September 1972)',
     citation: 'https://web.archive.org/web/20110522004035/http://velo-pages.com/main.php?g2_itemId=27995 (archive: 1973; printed BOTT. USA III - 50.000-9/72)',
@@ -7059,6 +7064,37 @@ const PINARELLO_NAMED_FITMENTS = [
 for (const [catalogue, label, printed, value, id, bikes] of PINARELLO_NAMED_FITMENTS) {
   for (const bikeTitle of bikes) (MAKER_SPEC_IDENTIFICATIONS[catalogue] ||= []).push({ bikeTitle, label, printed, value, id });
 }
+
+// Complete-bike panels, Bottecchia 3/91. Group lines permit several builds;
+// the photos and period group charts resolve only the entries named below.
+const BOTTECCHIA_1991_FITMENTS = [
+  ['Maximum', 'Shifters', 'Campagnolo Record', 'Campagnolo Record 8-speed Syncro', 12900],
+  ['Maximum', 'Brakes', 'Campagnolo Record', 'Campagnolo Record', null],
+  ['Maximum', 'Crankset', 'Campagnolo Record', 'Campagnolo Record', null],
+  ['Maximum', 'Pedals', 'Campagnolo Record', 'Campagnolo Record', null],
+  ['Maximum', 'Hubs', 'Campagnolo Record', 'Campagnolo Record', null],
+  ['Maximum', 'Rims', 'Mavic Open CD 4', 'Mavic Open 4 CD (printed Open CD 4)', 5097],
+  ['Team 92', 'Front Derailleur', 'Sachs New Success', 'Sachs New Success', null],
+  ['Team 92', 'Crankset', 'Sachs New Success', 'Sachs New Success', null],
+  ['Tour', 'Front Derailleur', 'Campagnolo Chorus', 'Campagnolo Chorus', null],
+  ['Tour', 'Shifters', 'Campagnolo Chorus', 'Campagnolo Chorus', null],
+  ['Tour', 'Hubs', 'Campagnolo Chorus', 'Campagnolo Chorus', null],
+  ['Champion du Monde', 'Rear Derailleur', 'Campagnolo Xenon', 'Campagnolo Xenon F010', 4173],
+  ['Champion du Monde', 'Rims', 'Campagnolo Lamda', 'Campagnolo Lambda Strada (printed Lamda)', 4951],
+  ['Competizione', 'Front Derailleur', 'Shimano 105,5', 'Shimano 105SC FD-1055', 2467],
+  ['Competizione', 'Rear Derailleur', 'Shimano 105,5', 'Shimano 105SC RD-1055', 4455],
+  ['Competizione', 'Shifters', 'Shimano 105,5', 'Shimano 105SC SL-1055, 7-speed down-tube', 6133],
+  ['Competizione', 'Brakes', 'Shimano 105,5', 'Shimano 105SC BR-1055', 960],
+  ['Competizione', 'Crankset', 'Shimano 105,5', 'Shimano 105SC FC-1055-SG double', 1782],
+  ['Competizione', 'Hubs', 'Shimano 105,5', 'Shimano 105SC HB-1055-F / FH-1055-HG, 7-speed', 3527],
+  ['Europa 95', 'Front Derailleur', 'SunTour GPX', 'SunTour GPX FD-GP00', 2634],
+  ['Europa 95', 'Rear Derailleur', 'SunTour GPX', 'SunTour GPX RD-GP00-SSB', 4745],
+  ['Europa 95', 'Brakes', 'SunTour GPX', 'SunTour GPX BA-GP00-S', 1039],
+  ['Europa 95', 'Pedals', 'SunTour GPX', 'SunTour GPX PL-GP00', 4004],
+];
+MAKER_SPEC_IDENTIFICATIONS['1991 Bottecchia (IT) catalogue'] = BOTTECCHIA_1991_FITMENTS.map(
+  ([bikeTitle, label, printed, value, id]) => ({ bikeTitle, label, printed, value, id })
+);
 
 // Shared by SQL generation and the read-only live-DB comparison.
 function buildCataloguePlan(files, componentRecords, brandNames) {

@@ -11,7 +11,7 @@ that touched more than one brand) live separately:
 
 - [known-catalogs/bianchi.md](known-catalogs/bianchi.md) — Bianchi (13 entries)
 - [known-catalogs/battaglin.md](known-catalogs/battaglin.md) — Battaglin (1 entry)
-- [known-catalogs/bottecchia.md](known-catalogs/bottecchia.md) — US September 1972
+- [known-catalogs/bottecchia.md](known-catalogs/bottecchia.md) — US September 1972 and Italian March 1991
 - [known-catalogs/raleigh.md](known-catalogs/raleigh.md) — Raleigh (8 entries)
 - [known-catalogs/motobecane.md](known-catalogs/motobecane.md) — Motobecane and MBK (including the partial MBK 1986/87 road edition and later source leads)
 - [known-catalogs/kalkhoff.md](known-catalogs/kalkhoff.md) — Kalkhoff (1 entry)

@@ -952,3 +952,7 @@ For the Carbon Tech 5000, Carbon Tech 3000 and Team Miyata, retain the catalogue
 ### Pinarello Victory, Bianchi Brava and Dutch Peugeot fitments reviewed on 2026-12-06
 
 Keep the catalogue text with an empty component link for the 1985 Triathalon Victory brakes and stem, 1987 Brava stem, 1982 Dutch PX 18 MC hubs and handlebars, and 1980 Dutch PL 8 M handlebars. Revisit an individual fitment if a published illustration or parts list distinguishes its variant. [Catalogue evidence and exact decisions](known-catalogs/cross-catalog-notes.md#six-exact-fitments-reviewed-on-2026-12-06).
+
+## Bottecchia Italian catalogue, March 1991
+
+Use the group designation for each category the complete-bike panel lists. On Maximum, eight-speed down-tube Record levers identify the Syncro family. The group wording cannot select the individual brake body, crank finish, pedal mechanism or hub body material. On Tour, the Chorus lever internals, front derailleur mount and hub configuration remain unresolved. Team 92's New Success components overlap ARIS and other road versions. The published photo and unqualified Time pedal text do not resolve the individual models. Keep Modolo T-Eit and QT-Exe under their printed categories. T-Eit on the bars cannot identify a particular stem. The plain Supercomp tyre entry omits the H.D. marking. Retain Blaze at the printed family level on the Giro d’Italia. [Model-by-model source and fitments](known-catalogs/bottecchia.md#italian-catalogue-march-1991--the-professional-bike).
