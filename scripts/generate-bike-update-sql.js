@@ -712,10 +712,8 @@ const MIYATA_FREEHUB_CLUSTERS = {
   },
 };
 
-const mbk1991Cassettes = [
-  ...mbk1991Links(mbk1991Trainers, 1195), // Exage 300EX, CS-HG50 group I
-  ...mbk1991Links(['C227 Mirage', 'C387 Mirage Pro'], 7567), // RX100 / 105SC, CS-HG70 group I
-];
+// The Course table gives only the seven-speed count and 13–23T endpoints.
+const mbk1991Cassettes = mbk1991Links([...mbk1991Trainers, 'C227 Mirage', 'C387 Mirage Pro'], null);
 
 // Keep the reviewed scopes when fitment-only component records were retired.
 // Explicit nulls preserve their catalogue specs and prevent fallback to a different part.
@@ -4398,7 +4396,7 @@ const COMPONENT_OVERRIDES = {
     'suntour cyclone 7000 barcon': null, // 1987 Volpe (non-road skip): no Cyclone 7000 bar-con row; 6280 was a down-tube SL-CL10-B, merged into 7851
     'suntour sprint down tube': [{ from: 1985, to: 1985, id: 7849 }], // 1985 Raleigh Competition: LD-4850 (VeloBase 6294 merged into 7849)
     // 1993 Bianchi (down-tube and thumb shifters).
-    'campagnolo chorus 8 speed downtube shift levers': 5976, // Campagnolo Chorus Friction - Graphite finish
+    'campagnolo chorus 8 speed downtube shift levers': [{ bike: 'Krono / Chorus', from: 1993, to: 1993, id: null }, { id: undefined }],
     'shimano rx100 gs sis': 6189, // Shimano SL-A550, RX100
     'deore xt thumb shifters': 6160, // Shimano SL-M732, Deore XT M730
     // 1993 Bianchi Volpe: SunTour's only AccuShift Plus bar-end lever in the 1992 catalogue; year_to extended to 1993 on this bike.
@@ -5763,7 +5761,10 @@ const COMPONENT_OVERRIDES = {
     'maillard normandy 14 17 20 24 28t': [{ from: 1977, to: 1978, id: 7240 }],
     // 1987 Raleigh (UK Lightweights catalogue): period rows for the 1987 range (105 = the 1987 "105" 1050 series, 600EX = the 1986-87 6208 SIS series).
     'shimano 600ex cassette 13 14 15 17 19 21t silver': [{ from: 1987, to: 1987, id: 7563 }], // Road Ace: CS-6208-6 600EX cassette for FH-6208 (the Aug 1986 FH-6208-R entry lists this set); printed as a cassette, so not the threaded MF-6208-6 2218
-    'sun tour ultra 6 13 24t': [{ from: 1979, to: 1985, id: 2240 }], // 1979 Raleigh Super Course: NW-6500 (13T top sprocket rules out US-6500), as the 1983 Clubman
+    'sun tour ultra 6 13 24t': [
+      { bike: 'Superbe', from: 1980, to: 1980, id: null }, // The US table does not distinguish NW-6500 from US-6000.
+      { from: 1979, to: 1985, id: 2240 },
+    ],
     'sun tour ultra 6 14 28t': [{ bike: 'Super Course', from: 1980, to: 1980, id: null }], // Both US-6500 and NW-6500 allow these endpoints.
     'sun tour ultra 6': [{ from: 1979, to: 1985, id: 2240 }], // 1982 Raleigh's prose is resolved by the technical table in RALEIGH_NAMED_FITMENTS.
     // 1970 Peugeot (Dutch-market catalogue).
@@ -6869,8 +6870,6 @@ for (const [catalogue, label, printed, value, id, bikes] of COLNAGO_NAMED_FITMEN
 
 // c.1991 MBK generic table wording named from the fitment evidence in known-catalogs/motobecane.md.
 const MBK_NAMED_FITMENTS = [
-  ['MBK Course catalogue (c.1991)', 'Cassette', '7-speed 13-23T', 'Shimano CS-HG50 7-speed 13-23T', 1195, ['C207 Trainer', 'C207D Trainer']],
-  ['MBK Course catalogue (c.1991)', 'Cassette', '7-speed 13-23T', 'Shimano CS-HG70 7-speed 13-23T', 7567, ['C227 Mirage', 'C387 Mirage Pro']],
   ['MBK Course catalogue (c.1991)', 'Crankset', 'Alloy 42/52T, 170 mm cranks', 'SunTour RT CW-RT00 alloy 42/52T, 170 mm cranks', 8011, ['C127 Super Sprint', 'C127D Super Sprint']],
   ['MBK Course catalogue (c.1991)', 'Freewheel', '6-speed 14-24T', 'Shimano Tourney MF-Z012 6-speed 14-24T', 7209, ['C117 Sprint']],
   ['MBK Course catalogue (c.1991)', 'Pedals', '300 EX with toe clips', 'Shimano 300 EX PD-A550 with toe clips', 3977, ['C207 Trainer', 'C207D Trainer']],

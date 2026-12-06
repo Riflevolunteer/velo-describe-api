@@ -774,6 +774,8 @@ The [Spring 1982 Raleigh Racers technical table, scan p. 7](https://ebykr.com/wp
 - **Applied and validated on user approval, 2026-12-05.** Updated four prose specs and inserted two freewheel specs, as shown above. Cleared **9108 → 7812** while preserving the text and source. Readback confirms **9048 → 2240** remains provisional. Updated the source 132 citation to include the technical table and corrected 7812's previous 14–26T description to include the documented standard 14–28T configuration. The guarded transaction affected nine rows and replay affected zero.
 - The maintained 1982 CSV changed in six freewheel cells. The generator recognizes the complete values and the four older prose entries, with insert guards for both forms. Live comparison covered 24,876 specs across 118 loaded catalogues. All 24,861 matches and the same 15 pre-existing Huret differences were accounted for. The quality report returned zero errors and the same 1,971 review findings. All 14 tests passed.
 
+- **2026-12-06 follow-up.** The provisional Superbe link 9048 → 2240 was cleared with its text retained. [Catalogue evidence and validation](cross-catalog-notes.md#catalogue-wording-for-the-superbe-krono-and-mbk-clusters--applied-2026-12-06).
+
 ## 1983 Raleigh — `1983_raleigh_spec.csv` (21 bikes, 462 specs, 101 linked)
 
 - Source: https://www.retrobike.co.uk/archive/1983-raleigh-racers-catalogue.1133/

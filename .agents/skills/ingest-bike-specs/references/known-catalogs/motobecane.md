@@ -189,6 +189,8 @@ codes on the reversed Mirage/Mirage Pro text layout.
 | C977 Record Max pedal **26468** | **3703** Campagnolo Croce d'Aune B620 pedal family | Table names Croce d'Aune with toe clips. The photo shows the matching aero platform/clip outline. Campagnolo prints B620-L alloy, B620-A steel and B620-R Multi-Size clip options. Updated the existing record to identify the family, retaining the B620-A reference specimen. The clip material is unresolved. |
 | C977 saddle **26473** | **5514** Selle Italia Turbo Gel family | The portrait shows Turbo and Gel marks and a conspicuous recessed yellow shell that matches the reference Turbo Gel specimen's construction. The MBK entry prints Astral, and the reference specimen has different trim. Keep the full MBK wording and the component's existing dates. |
 
+**2026-12-06 follow-up.** Restored the printed gear count and tooth range and cleared all four provisional cassette links. [Catalogue evidence and validation](cross-catalog-notes.md#catalogue-wording-for-the-superbe-krono-and-mbk-clusters--applied-2026-12-06).
+
 The four provisional Shimano cassette links use the existing Cassette
 label **48** and the printed `Roue libre` raw label. The old label was
 **36**, Freewheel, with raw label `Freewheel`. Unassigned clusters retain

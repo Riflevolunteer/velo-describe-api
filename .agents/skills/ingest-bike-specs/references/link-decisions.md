@@ -349,6 +349,8 @@ see the Raleigh catalogue notes for the decision and source.
 
 ## Freewheels / cassettes
 
+- **1980 Raleigh Superbe 9048** and **c. 1991 MBK Trainer/Mirage 26389/26405/26421/26437**. Keep the printed six-speed 13–24T Ultra 6 and seven-speed 13–23T cluster values unlinked. The Raleigh page leaves the body unidentified, and MBK gives no cassette model. Reopen with a bike-specific coded specification or an identifiable original published fitment. [Catalogue evidence and applied corrections](known-catalogs/cross-catalog-notes.md#catalogue-wording-for-the-superbe-krono-and-mbk-clusters--applied-2026-12-06).
+
 - **1980 Raleigh Super Course**, spec **9108**. The link to Perfect Ultra-6 **7812** was cleared on approval on 2026-12-05. Both the Perfect and New Winner Ultra-6 bodies accept the printed endpoints. The bike-scoped override leaves `Sun Tour Ultra 6 14-28T` unlinked. [Factory tables and validation](known-catalogs/raleigh.md#ultra-6-freewheel-fitment-evidence--2026-12-05).
 
 - Leave 1975 Motobécane Grand Record spec **3935** unlinked. The catalogue photo shows dark Atom cogs and leaves the body marking unresolved between the standard black Atom and Atom 66. [Catalogue and specimen comparison](known-catalogs/motobecane.md#1975-grand-record-atom-freewheel-finish--2026-12-05).
@@ -576,6 +578,8 @@ see the Raleigh catalogue notes for the decision and source.
 - Leave unlinked (several rows fit or either / or): 1972 Raleigh "Campagnolo Pista" (3711 / 3715, both 1971+); 1980 Raleigh "Sun Tour Superbe" (PL-1000 Custom or PL-4000 Pro); 1981 Peugeot "Atom 450" x2 (450RA or 450RN); Bianchi "Ofmega Pista" (Master or Mistral Pista). 1987 Bianchi Pista hubs 1174 "Ofmega Competizione Pista" and 1990 / 1991 US Pista hubs 7128 / 26820 "Ofmega Pista 36H" unlinked from 3445 on 2026-11-30 (maker + "Pista" only; 3445 has no catalogue evidence). The 1985 Bianchi Competizione pedal specs 5749/5800 link to Ofmega 9600 (8783), verified against the [November 1985 Italian buyer's guide](../../ingest-component-catalog/references/known-catalogs/ofmega.md#competizione-9600-model-code-verified--2026-12-01). The 1982 Battaglin Arena 12922, Giro d'Italia 12903 and Super Pista 12976 "Gipiemme Cronospecial / Special" specs link 3747 by user selection; 3747 Cronospecial and 3752 Special are distinct alternatives.
 
 ## Shifters
+
+- **1993 Bianchi Krono / Chorus 1460.** Keep the printed Chorus drivetrain and downtube lever wording unlinked. The photo shows lever position. A coded build sheet or identifiable original published close-up is needed to assign an indexed or friction model. [Catalogue evidence and applied correction](known-catalogs/cross-catalog-notes.md#catalogue-wording-for-the-superbe-krono-and-mbk-clusters--applied-2026-12-06).
 
 - Sachs Rival ATB brochure review, 2026-11-19: added 11706 MA82.8G is explicitly
   a six-speed handlebar indexed lever, MA82.9G its left friction control and
