@@ -2276,6 +2276,8 @@ The October 1993 **9310-1371B** sheet for the 1994 RD-MC31-CH gives the same 32T
 
 **Applied and verified on user approval, 2026-12-02.** Moved 1843 and 4537 from 1993–95 to **1994–95** and registered parts sheets 1462A and 1466B as sources **614** and **615** respectively. Readback verified the new dates and sources, the crank’s chain-guard option and the rear derailleur’s SGS cage and 299 g weight. The existing c. 1994 Cinelli links 20160 → 1843 and 20159 → 4537 fall within the revised dates and the original fitments still need verification. SQL replay affected zero rows. To reverse, guard on the new values and restore `year_from = 1993`, source 174 and the respective descriptions below. Check for other references before removing sources 614 and 615.
 
+**Cinelli fitment update, 2026-12-06.** The Argento Vivo links now follow Shimano’s Special Edition plate and Cinelli’s individual component labels. The controls link to **12309**, the derailleur to **12307** and the crank to **12311**. The MC32 date corrections above stand independently on the dated parts sheets. [Factory table, plate and verified spec IDs](../../../ingest-bike-specs/references/known-catalogs/cinelli.md#argento-vivo-stx-fitment-comparison--2026-12-02).
+
 | ID | Previous description |
 | --- | --- |
 | 1843 | `STX triple crankset, 42/32/22T, 94/58mm bolt circles, 170/175mm arms; IG compatible, HyperDrive-C with SGX-II chainrings.` |

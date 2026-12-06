@@ -19,6 +19,10 @@ retain the maker as plain text and leave `component_id` NULL. Apply this rule
 to explicit overrides as well as automatic matches. Details and the live
 rows affected are in the [cross-catalogue audit](known-catalogs/cross-catalog-notes.md#maker-only-bike-spec-link-audit--2026-11-30).
 
+## Bianchi Signature 2 brakes, headset and pedals
+
+On the 1990 US Signature 2, keep rear brake **26897**, headset **6889** and pedals **6898** unlinked. Shimano offered two rear brakes compatible with Linear Response, three XT headset sizes and two XT pedal models. The front cantilever is visible in the catalogue and links to BR-M732 on **6892**. Revisit the rear with a view of its arms and pivots, the headset with a steerer measurement or code, and the pedals with a view of the cage and clip mount, or use a factory parts list giving those codes. [Catalogue photographs, model alternatives and live validation](known-catalogs/bianchi.md#1990-signature-2-rapidfire-drivetrain--2026-12-06).
+
 ## 1983 Dutch Peugeot PSVN 10 hubs
 
 Keep hub spec **11817** as `Maillard Competition` with a NULL link. The term covers both hubs, and the catalogue identifies the Helicomatic rear system without giving the exact front and rear variants. The scoped generator override records the decision. [Fitment evidence and validation](known-catalogs/peugeot.md#psvn-10-hub-and-ph-15-front-derailleur-evidence--2026-12-05).

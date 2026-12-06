@@ -1310,7 +1310,10 @@ const COMPONENT_OVERRIDES = {
       { bike: '200', from: 1979, to: 1979, id: 4756 },
     ],
     // c. 1994 Cinelli: named table components; null blocks ambiguous or wrong-era matches.
-    'shimano stx se': [{ from: 1994, to: 1994, id: 4537 }],
+    'shimano stx se': [
+      { bike: 'Argento Vivo', from: 1994, to: 1994, id: 12307 }, // 1994 Special Edition plate.
+      { from: 1994, to: 1994, id: 4537 },
+    ],
     // 1991 Colnago group defaults; unnumbered/ambiguous controls stay unlinked.
     'shimano dura ace 8v': [{ from: 1991, to: 1991, id: 4505 }],
     'shimano dura ace 8v sti': [{ from: 1991, to: 1991, id: 4505 }],
@@ -2865,7 +2868,7 @@ const COMPONENT_OVERRIDES = {
     'shimano new 105': [{ from: 1987, to: 1987, id: 3083 }, { from: 1988, to: 1988, id: 3083 }], // Competition / Triathlon headset: HP-1050 105
     'shimano 600ex light alloy sealed mechanism': [{ from: 1987, to: 1987, id: 3090 }], // Road Ace: HP-6207 600EX (1983-87)
     // 1990 Bianchi US catalogue (retrobike archive 1676).
-    'shimano deore xt': [{ from: 1988, to: 1989, id: 7227 }, { from: 1990, to: 1993, id: 7579 }], // 1989 Peugeot (NL) Europe Express: HP-M730; HP-M735 / M737
+    'shimano deore xt': [{ bike: 'Signature 2', from: 1990, to: 1990, id: null }, { from: 1988, to: 1989, id: 7227 }, { from: 1990, to: 1993, id: 7579 }], // 1989 Peugeot (NL) Europe Express: HP-M730; HP-M735 / M737
     'shimano r500': [{ from: 1990, to: 1993, id: 7569 }], // HP-R500
     'ritchey logic': [{ from: 1990, to: 1992, id: 3078 }], // Ritchey Logic Headset
     // 1981 Bianchi (Vespa of America, US spec table; values spelled "Rekord").
@@ -3147,7 +3150,10 @@ const COMPONENT_OVERRIDES = {
     'campagnolo stratos': [{ bike: 'Proxima', from: 1994, to: 1994, id: 7073 }], // FC-01ST in the 1994 parts book.
     'campagnolo veloce': [{ from: 1994, to: 1994, id: 7062 }],
     'shimano deore xt': [{ from: 1994, to: 1994, id: 8669 }],
-    'shimano stx se': [{ from: 1994, to: 1994, id: 1843 }],
+    'shimano stx se': [
+      { bike: 'Argento Vivo', from: 1994, to: 1994, id: 12311 }, // 1994 Special Edition plate.
+      { from: 1994, to: 1994, id: 1843 },
+    ],
     'shimano ultegra': [{ bike: 'Superpiù Ultegra', from: 1991, to: 1991, id: 1789 }, { bike: 'Conic SLX 91 Ultegra', from: 1991, to: 1991, id: 1789 }],
     // 1991 Colnago group defaults; unnumbered/ambiguous controls stay unlinked.
     'shimano dura ace 8v': [{ from: 1991, to: 1991, id: 1820 }],
@@ -4466,7 +4472,10 @@ const COMPONENT_OVERRIDES = {
     ],
     'campagnolo veloce ergopower': [{ from: 1994, to: 1994, id: 6349 }],
     'campagnolo stratos ergopower': [{ bike: 'Proxima', from: 1994, to: 1994, id: 7072 }], // EC-02ST.
-    'shimano stx se': [{ from: 1994, to: 1994, id: 6369 }],
+    'shimano stx se': [
+      { bike: 'Argento Vivo', from: 1994, to: 1994, id: 12309 }, // 1994 Special Edition plate.
+      { from: 1994, to: 1994, id: 6369 },
+    ],
     'shimano alivio': [{ bike: 'Velociraptor', from: 1994, to: 1994, id: null }, { id: undefined }], // ST-MC10 and ST-MC11 are both possible.
     // 1991 Colnago group defaults; unnumbered/ambiguous controls stay unlinked.
     'shimano dura ace 8v sti': [{ from: 1991, to: 1991, id: 6365 }],
@@ -4993,7 +5002,7 @@ const COMPONENT_OVERRIDES = {
     // 1990 Bianchi US catalogue (retrobike archive 1676).
     'shimano dura ace clipless': [{ from: 1987, to: 1993, id: 3971 }], // PD-7401; Dec 1987 introduction and Branford 1987 availability
     'shimano 105 clipless': [{ from: 1990, to: 1995, id: 3955 }], // PD-1055, 105SC
-    'shimano deore xt': [{ from: 1987, to: 1989, id: 3967 }, { from: 1990, to: 1995, id: 3968 }], // 1989 Peugeot (NL) Europe Express: PD-M730; PD-M735
+    'shimano deore xt': [{ bike: 'Signature 2', from: 1990, to: 1990, id: null }, { from: 1987, to: 1989, id: 3967 }, { from: 1990, to: 1995, id: 3968 }], // 1989 Peugeot (NL) Europe Express: PD-M730; PD-M735
     'shimano deore dx': [{ from: 1990, to: 1993, id: 3964 }], // PD-M650
     'shimano deore lx': [{ from: 1990, to: 1993, id: 7584 }], // PD-M550
     'suntour xc pro': [{ from: 1990, to: 1992, id: 4019 }], // PL-XP01 / XP02 (Grease Guard)
@@ -7028,6 +7037,16 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
               rowSpecs.push(
                 { ...source, label: 'Front Brake', matched: { component_id: 981 } },
                 { ...source, label: 'Rear Brake', matched: { component_id: 982 } }
+              );
+              continue;
+            }
+            if (catalogue === '1990 Bianchi catalogue' && title === 'Signature 2' &&
+              label === 'Brakes' && normalizeForMatch(part.valueText) === 'shimano deore xt linear response') {
+              // Bianchi p. 9 shows the front cantilever. The rear arm and pivot are indistinct.
+              const source = { rawLabel: labels[i], valueText: part.valueText };
+              rowSpecs.push(
+                { ...source, label: 'Front Brake', matched: { component_id: 983 } },
+                { ...source, label: 'Rear Brake', matched: null }
               );
               continue;
             }
