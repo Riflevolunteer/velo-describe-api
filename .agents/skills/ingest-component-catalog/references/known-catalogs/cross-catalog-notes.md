@@ -490,7 +490,7 @@ Remaining identity holds, because the listing does not establish identity:
 - Staral rims (no brand or model row).
 - The Roval 24-spoke time-trial wheelset, a road design with small-flange hubs and a 6-speed rear, against undated "Roval (24 spoke track)" 6980.
 - Lyotard 65 and 45CA (held conflicts above).
-- Clement N. 9 versus undated Seta specimen 6735: the specimen's Tipo 3/9 number is disputed; see the [later specimen review](clement.md#seta-specimen-number-review--2026-11-24).
+- The Seta specimen's sidewall identifies Tipo 3. Specimen 6735 was merged into 8970. [Stamp and catalogue comparison](clement.md#elvezia-generations-and-seta-tipo-3-specimen--2026-12-07).
 - Worthy Green/Blue/Red Label covers: house-brand tyres, per the house-brand tyre policy.
 
 **Wolber merge, applied and validated 2026-11-24:** Steel-belted clincher 9124 duplicated W23 Invulnerable 9427: both are Wolber stainless-mesh HP covers, 700C or 27 × 1in. It was deleted at the user's request. 9124 was 1981–1981, source 248 (Palo Alto 1981/82), source_id `07c6328e-cd8e-11f1-a2df-02fea3763e8d`, title `Wolber steel-belted clincher`, description `Wolber steel-belted clincher, France. Fine stainless steel mesh between tread and cotton casing to stop sharp objects; mixed tread, 23 mm section for narrow rims; 700C x 23 or 27 x 1in.` It had no bike links, generator overrides or note references. Its mixed tread, 23mm section and 700C × 23 size were folded into 9427. 9427's previous description is the Holdsworthy-batch value above, ending `against flints, thorns and glass; 27 x 1in or 700C, 500g`. If a later source or crawl reintroduces a generic steel-belted Wolber clincher, match it to 9427. Rerun affected zero rows; quality, generator comparison and Wolber near-duplicate reports were unchanged. Scratch transcriptions, scans and diffs for this edition were deleted after validation.
@@ -583,7 +583,7 @@ Held without change, because the listing does not establish identity:
 - Clement No 9 cotton and MEC ribbed cotton (no live Tipo match), Regina Super Course versus 1376, and unnamed Renold, DID and track chains.
 - Weinmann Alesa 26/27in variants, already covered by 7927/7928 dates.
 - Lyotard "AL" long-thread options: the DB records thread variants within model rows.
-- Remaining earlier holds: TA CY207/CY208, Super Record 4041 titanium cups, Lyotard 3814/3815, Super Champion HP, Fiamme Ergal 4992 and Clement Elvezia 6752/9903. Weinmann 136 7936 and TA 204 were subsequently reviewed above.
+- Remaining earlier holds: TA CY207/CY208, Super Record 4041 titanium cups, Lyotard 3814/3815, Super Champion HP and Fiamme Ergal 4992. Weinmann 136 7936 and TA 204 were subsequently reviewed above. The sample card and maker leaflet distinguish the two [Elvezia generations](clement.md#elvezia-generations-and-seta-tipo-3-specimen--2026-12-07).
 
 Scratch transcriptions and scans for this edition were deleted after validation; the public scan above is the source.
 
