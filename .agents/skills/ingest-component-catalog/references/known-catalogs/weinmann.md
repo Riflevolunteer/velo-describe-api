@@ -159,6 +159,12 @@ Source search results:
 
 The held maker sources stop at the May 1983 catalogue, the c. 1985 French advert and the c. 1987 US leaflets, none of which lists rims after 1983. The search itself made no database changes.
 
+### Raleigh 716E fitment and Velo-Pages dealer index — 2026-12-06
+
+Page 15 of the 1986 UK *Racer and Lightweight* catalogue confirms the earlier transcription. In the lower table, the Wheels entries for both Ventura 12 and Record Ace 12 specify `Weinmann 716E 700C`. Both list 700 × 25C gumwall tyres. The adjacent Road Ace 12 column specifies 513E. The 1986 page gives no eyelet description for the 716E, while the 1987 table explicitly calls it eyeletted. This extends documented 716E fitment to 1986–87. The start and end of production remain unknown. Live component 12947 still reads 1987–1987, with 1987 specs 8748 and 8771 linked. Review its earliest documented year against this scan. [1986 catalogue](https://ebykr.com/library/raleigh-1986-racer-lightweight-catalog/) · [Specification table, p. 15](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1986-raleigh-racer-lightweight-catalog-p15-scaled.webp).
+
+The 11 February 2021 capture of Velo-Pages album 32690 lists catalogue extracts by publisher and year. Its later dealer entries include Ochsner International 1984 (item 32725), Euro-Asia Imports 1985 (40714) and Nashbar 1986 (40715). The index does not identify the rims on those pages. Archive replay returned 404 for all three child albums. The HTTP availability lookup also returned no capture for Ochsner or Nashbar. A readable copy of any of these dealer pages would allow a model check. [Archived rim index](https://web.archive.org/web/20210211083705/https://www.velo-pages.com/main.php?g2_itemId=32690).
+
 ### Rim identity review — 2026-12-05 (applied and validated)
 
 Checked the three rim questions against the Motobécane, Raleigh and Peugeot scans and Sutherland's page images. The proposals below were applied on user approval the same day; the result follows the evidence.
