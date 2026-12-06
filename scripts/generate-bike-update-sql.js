@@ -110,6 +110,11 @@ const LE_CYCLE_1985_MBK = {
 // catalogue"); files without one keep the original label so loaded rows still match.
 // Separate same-year brochures without inventing another bike brand or market.
 const CATALOGUE_EDITIONS = new Map([
+  ['1971_schwinn_us_spec.csv', {
+    label: '1971 Schwinn (US) catalogue',
+    citation: '1971_schwinn_us_spec.csv; Schwinn US Hawaii catalogue, pp. 4-19, https://fleetvelo.com/SchwinnCat/flschwinn_1971_1980/; lightweight supplement pp. 2-3, 7-8 and 1971 dealer sheets for P13-9 and Sports Tourer. See CSV page references and catalogue notes.',
+    country: 'US',
+  }],
   ['1985_bianchi_us_spec.csv', {
     label: '1985 Bianchi (US) catalogue',
     citation: '1985_bianchi_us_spec.csv; https://www.bikeforums.net/classic-vintage/1320968-mid-1980s-bianchi-models-geometry-components.html#post23748332; paired US spec pages, Centenario to Stelvio. CPSC note and 1985 tubing text; exact printing unknown.',
@@ -6558,6 +6563,19 @@ function isGeniusStrada(catalogue, bikeTitle) {
 // The CSV retains the catalogue cell. These scoped identifications add the
 // documented model to the stored spec without changing the printed source.
 const MAKER_SPEC_IDENTIFICATIONS = {
+  '1971 Schwinn (US) catalogue': [
+    // The lightweight sheets distinguish the standard road hubs and gearing.
+    ...['Professional Road Racing Paramount (P13-9)', 'Deluxe Paramount (P15-9)'].flatMap(bikeTitle => [
+      { bikeTitle, label: 'Hubs', printed: 'Campagnolo Record large-flange road hubs, quick release', value: 'Campagnolo Record 1035 large-flange road hubs, quick release', id: 3260 },
+      { bikeTitle, label: 'Saddle', printed: 'Brooks Professional leather, factory broken-in (Unica-Nitor nylon optional)', value: 'Brooks Professional leather, factory broken-in (Unica-Nitor nylon optional)', id: null },
+      { bikeTitle, label: 'Front Derailleur', printed: 'Campagnolo Record', value: 'Campagnolo Record', id: null },
+    ]),
+    { bikeTitle: 'Deluxe Paramount (P15-9)', label: 'Rear Derailleur', printed: 'Campagnolo Gran Turismo', value: 'Campagnolo Gran Turismo 2270', id: 4120 },
+    { bikeTitle: 'Sports Tourer', label: 'Rear Derailleur', printed: 'Campagnolo Gran Turismo (Schwinn 23 175, mfg. 3878)', value: 'Campagnolo Gran Turismo 2270 (Schwinn 23 175, mfg. 3878)', id: 4120 },
+    { bikeTitle: 'Professional Road Racing Paramount (P13-9)', label: 'Rear Derailleur', printed: 'Campagnolo Nuovo Record', value: 'Campagnolo Nuovo Record', id: null },
+    { bikeTitle: 'Professional Road Racing Paramount (P13-9)', label: 'Crankset', printed: 'Campagnolo Nuovo Record double, 170 mm alloy arms, 49/52T (42/52T or 45/52T optional)', value: 'Campagnolo Nuovo Record 1049 double, 170 mm alloy arms, 49/52T (42/52T or 45/52T optional)', id: 1496 },
+    { bikeTitle: 'Professional Road Racing Paramount (P13-9)', label: 'Tyres', printed: 'Clément No. 50 sew-up, 27 × 1 in. (Schwinn 68 020)', value: 'Clément No. 50 sew-up, 27 × 1 in. (Schwinn 68 020)', id: 6731 },
+  ],
   '1970 Falcon catalogue': [
     // Falcon's parts catalogue p. 10 pairs the 1A with the pictured Giro d'Italia bar.
     { bikeTitle: 'San Remo Model 76', label: 'Stem', printed: 'Cinelli', value: 'Cinelli 1A (early version)', id: 6488 },

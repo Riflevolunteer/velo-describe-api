@@ -21,6 +21,7 @@ that touched more than one brand) live separately:
 - [known-catalogs/falcon.md](known-catalogs/falcon.md) — Falcon, including Eddy Merckx c.1973 (source 445)
 - [known-catalogs/peugeot.md](known-catalogs/peugeot.md) — Peugeot (5 entries)
 - [known-catalogs/zeus.md](known-catalogs/zeus.md) — Zeus (1 entry)
+- [known-catalogs/schwinn.md](known-catalogs/schwinn.md) — 1971 US Hawaii catalogue and factory equipment sheets
 - [known-catalogs/nishiki.md](known-catalogs/nishiki.md) — US 1987 catalogue assessed; ingestion pending
 - [known-catalogs/pinarello.md](known-catalogs/pinarello.md) — c.1979, c.1982 and 1985 GITA loaded; 1970–1990 sources
 - [known-catalogs/miyata.md](known-catalogs/miyata.md) — Miyata (9 entries)
