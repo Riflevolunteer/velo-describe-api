@@ -1,5 +1,11 @@
 # Weinmann catalogs processed so far
 
+## Vainqueur 999 intermediate specimen 1106 — 2026-12-06
+
+The original entry explicitly attributes 1962 and a single spring on mounted pivots to this specimen. Its account of the 1969 *Handbook of Cycl-ology* describes one spring on screw-in pivots and two springs on mounted pivots. Those two combinations differ from the claimed intermediate assembly. The rear photograph shows square pivot ends and wire by the pivots. The carrier obscures the middle of the spring. The source’s single-year attribution remains the basis for the existing date. Independent verification still needs a dated drawing or original fitment with the continuous spring visible between the mounted pivots. [Specimen listing](https://velobase.com/Pages/ViewComponent.aspx?AbsPos=1107&Enum=117&ID=E6B65FF0-AE82-4040-92BD-9C682355FB65) · [Rear photograph](https://www.velobase.com/CompImages/Brakes/4FDDF76E-1BAD-433B-8D36-4CF879626DA4.jpeg).
+
+Previous description: `Weinmann AG Vainqueur 999 (2nd version, incised lettering, 1 spring, mounted pivots), Switzerland`. Applied: `Swiss centre-pull caliper with incised lettering and mounted pivots. The specimen listing describes an intermediate single-spring version and dates it to 1962. The rear photo partly obscures the spring between the pivots.`. Exact readback confirmed source 1, 1962 and zero bike links. Replay changed zero rows.
+
 ## Description cleanup — 2026-12-05
 
 **Applied and validated on user approval, 2026-12-05.** Removed the repeated title and `Switzerland` prefix from 109 descriptions under brand 105.
