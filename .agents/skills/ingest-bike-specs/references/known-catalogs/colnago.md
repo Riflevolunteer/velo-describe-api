@@ -919,6 +919,14 @@ returned the same 15 unrelated pre-existing findings with zero gains or
 changes. The integrity report found zero errors, and all 14 test files passed.
 The catalogue-wide review below supersedes the brake and Extras decisions.
 
+### C35 Gold and Master Ibex Smeraldo fitments — 2026-12-06
+
+The C35 Competition page lists both the gold C-Record Syncro build and the Dura-Ace 8V option. Its photograph shows the silver Shimano build with wire wheels. The quick-release pedal wording belongs to the Shimano option. The facing Collection photograph shows a gold pedal on the five-spoke build. Neither image establishes a 305/501 toe-clip pedal on the Competition Gold. On bike **1165**, pedal **19786** therefore moved from **3693** to NULL. Its brake **19784** and the Collection shifters **19747**, bars **19755** and stem **19756** retain their reviewed NULL links. The Collection pedal **19754** retains its separate SGR-1 link. [1991 catalogue, spread 02](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgpxgd5cvQeJ3HdYUIKPg9DoUh05YlxhggHwejNITGqe6OX_c2BxiKvql133c6uxBCnhQLdgwDzRG7Ip8rlJYb2AquCldpNfeFAjFOsCsH5Rj2TGSp13p7MHpJZWugRgOXBsrRw_a_7OjbJ/s1600/Colnago+catalog+1991+%25282%2529.png)
+
+Colnago uses a single photograph for the Zaffiro DX, Smeraldo XT and Topazio Centaur. The text specifies XT-STI and cantilevers for the Smeraldo. It supplies no cage length, sprocket range, brake code or pedal model. On bike **1181**, the rear derailleur **20032** moved from **4493** (RD-M735-SGS) to NULL, brakes **20035** from **985** (BR-M734 family) to NULL and pedals **20037** from **3968** (PD-M735) to NULL. The photograph cannot settle those choices for the XT version. The printed group wording and source **377** remain on all four corrected specs. [1991 catalogue, spread 09](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjjAsvR1UH6URZFnVdd9GUqctT1yN7YCXLguqr6-EA50GPySgkcd8MKQoBu3GfqYG13Nu8G2-LS2w2P5v3E5STa_DIpNsvj1Jjf5kctJHFB_sZq2Gc-arCmZ-ipAZI6DqWckoghatPvIQkU/s1600/Colnago+catalog+1991+%25289%2529.png) · [Component alternatives from the earlier audit](cross-catalog-notes.md#links-flagged-for-review--2026-12-05)
+
+Live readback verified the four corrections and the retained C35 decisions. The transaction with the Raleigh corrections changed zero rows on replay. The importer comparison across 118 catalogues reproduced the 14 baseline differences. The database integrity report found zero errors.
+
 ### 1991 catalogue-wide component link review — 2026-11-29
 
 Source **377**, bikes **1163–1184**. Live baseline was 157 links across 351
@@ -994,8 +1002,7 @@ Added Cobalto Gold **12899** (1989–91, source 377), road Syncro 8-speed
 **12900** (1990–91, source 113), Chorus C021 **12901** (1988–91, source 110),
 Bullet ATB 8-speed **12902** (1990–91, source 113) and Ambrosio–Colnago MTB
 rim **12903** (1991, source 377). The scope was 36 new links, three
-replacements and one cleared link. Competition Gold pedals **19786** retain
-**3693** as the group default pending original-fitment evidence.
+replacements and one cleared link. Competition Gold pedals **19786** provisionally retained **3693** at that point. The [December fitment review](#c35-gold-and-master-ibex-smeraldo-fitments--2026-12-06) cleared the link.
 
 Spec **19773** moved from Rims label 30 to Wheelset label 53 and retained
 its raw label and value. Updated eight source-text rows, removed the

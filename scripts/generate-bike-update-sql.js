@@ -878,7 +878,10 @@ const COMPONENT_OVERRIDES = {
     'shimano ultegra sis indexed': 2478, // Road Ace Select: FD-6400, 600 Ultegra
     'shimano 105 sis indexed': [{ from: 1987, to: 1989, id: 2462 }], // Team Competition / Quadra / Triathlon: FD-1050, 105
     'exage a450 front and rear sis indexed': 2526, // Corsa: FD-A451-B, the front-SIS Exage Sport
-    'shimano deore sis indexed': [{ from: 1987, to: 1989, id: 2496 }], // Randonneur: FD-MT60, Deore (SIS)
+    'shimano deore sis indexed': [
+      { bike: 'Randonneur', from: 1988, to: 1988, id: null }, // The UK table names only the indexed derailleur.
+      { from: 1987, to: 1989, id: 2496 },
+    ],
     'shimano deore sis indexed handlebar control': [{ from: 1987, to: 1989, id: 2496 }], // Avanti: as above
     'shimano 6400 ultegra': [{ from: 1989, to: 1989, id: 2478 }], // 1989 Peugeot (FR) Galibier: FD-6400, 600 Ultegra
     'shimano sport lx a 450': [{ from: 1989, to: 1989, id: 7184 }], // 1989 Peugeot (FR) Aspin: FD-A450, Exage Sport (printed "A 450")
@@ -1323,7 +1326,10 @@ const COMPONENT_OVERRIDES = {
     'campagnolo olympus 8v': [{ from: 1991, to: 1991, id: 4128 }],
     'campagnolo centaur 8v': [{ from: 1991, to: 1991, id: 4104 }],
     'shimano deore dx sti': [{ from: 1991, to: 1991, id: 4480 }],
-    'shimano deore xt sti': [{ from: 1991, to: 1991, id: 4493 }],
+    'shimano deore xt sti': [
+      { bike: 'Master Ibex Smeraldo 91', from: 1991, to: 1991, id: null },
+      { from: 1991, to: 1991, id: 4493 },
+    ],
     // 1992 Colnago: contemporary triple-chainset group versions.
     'shimano xt sti': [{ bike: 'Superlativ', from: 1992, to: 1992, id: 4493 }],
     'shimano dx sti': [{ bike: 'Fantastic', from: 1992, to: 1992, id: 4480 }],
@@ -2355,7 +2361,10 @@ const COMPONENT_OVERRIDES = {
     'campagnolo olympus 8v': [{ from: 1991, to: 1991, id: 577 }],
     'campagnolo centaur 8v': [{ from: 1991, to: 1991, id: 564 }],
     'shimano deore dx sti': [{ from: 1991, to: 1991, id: 7660 }],
-    'shimano deore xt sti': [{ from: 1991, to: 1991, id: 985 }],
+    'shimano deore xt sti': [
+      { bike: 'Master Ibex Smeraldo 91', from: 1991, to: 1991, id: null },
+      { from: 1991, to: 1991, id: 985 },
+    ],
     // 1974-76 Raleigh Super Tourer: the model-level Symetric family, rather
     // than either colour-label variant. The bike catalogues attest it in 1974.
     'weinmann symetric side pull alloy': [{ from: 1974, to: 1976, id: 8339 }],
@@ -4835,13 +4844,17 @@ const COMPONENT_OVERRIDES = {
     'campagnolo c record 8v syncro': [{ from: 1991, to: 1991, id: 3693 }],
     'campagnolo c record syncro gold plated': [
       { bike: C35_COLLECTION_GOLD, from: 1991, to: 1991, id: 3694 }, // Pictured SGR-1 clipless pedal, provisionally identified.
+      { bike: C35_COMPETITION_GOLD, from: 1991, to: 1991, id: null }, // Only the Shimano Competition is pictured.
       { from: 1991, to: 1991, id: 3693 },
     ],
     'campagnolo chorus 8v syncro': [{ from: 1991, to: 1991, id: 3700 }],
     'campagnolo olympus 8v': [{ from: 1991, to: 1991, id: null }],
     'campagnolo centaur 8v': [{ from: 1991, to: 1991, id: null }],
     'shimano deore dx sti': [{ from: 1991, to: 1991, id: 3964 }],
-    'shimano deore xt sti': [{ from: 1991, to: 1991, id: 3968 }],
+    'shimano deore xt sti': [
+      { bike: 'Master Ibex Smeraldo 91', from: 1991, to: 1991, id: null },
+      { from: 1991, to: 1991, id: 3968 },
+    ],
     // 1992 Colnago: same group defaults as the contemporary Bianchi
     // entries; the brochure gives no pedal code or SPD claim.
     'shimano xt sti': [{ bike: 'Superlativ', from: 1992, to: 1992, id: 3968 }],
@@ -7047,6 +7060,16 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
               rowSpecs.push(
                 { ...source, label: 'Front Brake', matched: { component_id: 983 } },
                 { ...source, label: 'Rear Brake', matched: null }
+              );
+              continue;
+            }
+            if (filename === '1989_raleigh_spec.csv' && title === 'Royal' &&
+              label === 'Hubs' && normalizeForMatch(part.valueText) === 'shimano 105 q r') {
+              // Both six-speed 105 freehubs use the same HB-1050-F front.
+              const source = { rawLabel: labels[i], valueText: part.valueText };
+              rowSpecs.push(
+                { ...source, label: 'Front Hub', matched: { component_id: 12935 } },
+                { ...source, label: 'Rear Hub', matched: null }
               );
               continue;
             }
