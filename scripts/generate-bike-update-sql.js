@@ -1303,7 +1303,7 @@ const COMPONENT_OVERRIDES = {
     'shimano new 600 ex': [
       ...mbk1988Links(['C656 Super Record II'], 4471), // MBK portrait explicitly describes indexed shifting
       { bike: '912', from: 1984, to: 1985, id: 4470 }, // Miyata friction derailleur
-      { bike: '912', from: 1986, to: 1986, id: 4471 }, // The original 912 photo shows Shimano 600 SIS.
+      { bike: '912', from: 1986, to: 1986, id: null }, // The catalogue portrait does not resolve the 600EX version.
     ],
     'sun tour 7': [{ bike: '110', from: 1982, to: 1982, id: 4756 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
     'sun tour bl gt': [{ bike: '710', from: 1982, to: 1982, id: 4731 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
@@ -1850,7 +1850,7 @@ const COMPONENT_OVERRIDES = {
     'sansin ce 60 qr': [{ bike: '112', from: 1987, to: 1987, id: 9007 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'sansin ce 60 sealed': [{ bike: '312', from: 1987, to: 1987, id: 9007 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new 105 sealed': [{ bike: '712', from: 1987, to: 1987, id: 3524 }], // 1987 Miyata 712: HB-1050-R / HB-1050-F pair; the chart prints a threaded Z-012 freewheel.
-    'shimano new 600ex': [{ bike: 'Carbon Tech 1000', from: 1987, to: 1987, id: 3539 }, { bike: 'Omnium', from: 1987, to: 1987, id: 3539 }, { bike: '912', from: 1987, to: 1987, id: 3539 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
+    'shimano new 600ex': [{ bike: 'Carbon Tech 1000', from: 1987, to: 1987, id: null }, { bike: 'Omnium', from: 1987, to: 1987, id: null }, { bike: '912', from: 1987, to: 1987, id: null }], // The 600EX cluster and hub entries do not identify the rear mount.
     'suntour superbe pro': [{ bike: 'Aero Miyata', from: 1987, to: 1987, id: 3617 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano 600 ex': [{ bike: '912', from: 1983, to: 1983, id: 3540 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'sunshine pro am': [{ bike: '1200', from: 1983, to: 1983, id: 8983 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
@@ -1925,7 +1925,7 @@ const COMPONENT_OVERRIDES = {
     'campagnolo large flange quick release': [{ from: 1960, to: 1988, id: 3260 }],
     // 1986 Miyata (US catalogue): New Dura-Ace = 7400, New 600 EX = 6207, Deore XT = M700, Z-series / Light Action L-52x, New Cyclone = 1985 RD-6000 / FD-3300.
     'shimano new dura ace qr': [{ from: 1986, to: 1986, id: 3560 }], // HB-7400 freewheel hub (Team Miyata runs an MF-7400 freewheel)
-    'shimano new 600 ex sealed qr': [{ from: 1986, to: 1986, id: 7551 }], // HB-6207F / R
+    'shimano new 600 ex sealed qr': [{ bike: '912', from: 1986, to: 1986, id: null }, { from: 1986, to: 1986, id: 7551 }], // HB-6207F / R
     'suntour sprint sealed qr': [{ from: 1986, to: 1986, id: 7808 }], // BH-2000, Sprint road
     'suntour sprint track': [{ bike: 'Pista', from: 1985, to: 1985, id: 3612 }, { from: 1986, to: 1986, id: 3612 }], // RH-4400, Sprint track
     'sansin re 60 36x40 sealed qr': [{ from: 1986, to: 1986, id: 9003 }], // RE-60, Sportif small flange
@@ -4257,7 +4257,7 @@ const COMPONENT_OVERRIDES = {
     'a 105 top mount shifter': [{ bike: '310', from: 1983, to: 1983, id: 6132 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano at 50 shifter': [{ bike: 'Terra Runner OR', from: 1985, to: 1985, id: 7192 }, { bike: 'Street Runner', from: 1985, to: 1985, id: 7192 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new 600ex top mount shifter': [{ bike: '912', from: 1985, to: 1985, id: 6148 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano gmg side mount shifter': [{ bike: '912', from: 1986, to: 1986, id: 6149 }, { id: undefined }], // Original 912 photo shows the SIS selector.
+    'shimano gmg side mount shifter': [{ bike: '912', from: 1986, to: 1986, id: null }, { id: undefined }], // GMG side mount does not identify the selector.
     'shimano new dura ace shifter': [{ bike: 'Team Miyata', from: 1985, to: 1985, id: 6164 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour ub 10 shifter': [{ bike: '100', from: 1984, to: 1984, id: 6288 }, { bike: '90', from: 1984, to: 1984, id: 6288 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano slz 401 top mount shifter': [{ bike: '110', from: 1984, to: 1984, id: 6194 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
@@ -5687,7 +5687,7 @@ const COMPONENT_OVERRIDES = {
     'shimano z 012 brown 6 speed 14 30t': [{ bike: 'Trail Runner', from: 1987, to: 1987, id: 7209 }, { bike: 'Valley Runner', from: 1987, to: 1987, id: 7209 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano z 012 brown 6 speed 14 28t': [{ bike: '512', from: 1987, to: 1987, id: 7209 }, { bike: '312', from: 1987, to: 1987, id: 7209 }, { bike: '215 ST', from: 1987, to: 1987, id: 7209 }, { bike: '112', from: 1987, to: 1987, id: 7209 }, { bike: '100', from: 1987, to: 1987, id: 7209 }, { bike: 'Nimbus', from: 1987, to: 1987, id: 7209 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano z 012 silver 6 speed 13 24t': [{ bike: '712', from: 1987, to: 1987, id: 7209 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano new 600ex 6 speed 13 24t': [{ bike: 'Carbon Tech 1000', from: 1987, to: 1987, id: 2218 }, { bike: 'Omnium', from: 1987, to: 1987, id: 2218 }, { bike: '912', from: 1987, to: 1987, id: 2218 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
+    'shimano new 600ex 6 speed 13 24t': [{ bike: 'Carbon Tech 1000', from: 1987, to: 1987, id: null }, { bike: 'Omnium', from: 1987, to: 1987, id: null }, { bike: '912', from: 1987, to: 1987, id: null }], // The 600EX cluster and hub entries do not identify the rear mount.
     'shimano new dura ace 6 speed 13 21t': [{ bike: 'Aero Miyata', from: 1987, to: 1987, id: 2221 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new dura ace 7 speed 13 21t': [{ bike: 'Carbon Tech 5000', from: 1987, to: 1987, id: null }, { bike: 'Carbon Tech 3000', from: 1987, to: 1987, id: null }, { bike: 'Team Miyata', from: 1987, to: 1987, id: null }], // Miyata specifies the gearing only. Both mounting systems fit.
     'suntour pt6s 14 32 teeth': null, // 1983 Miyata 100: PT-series code, not PN-6000 / PS-6000 7813 (SunTour No. 61 lists PT-5000 Perfect 5-speed and PT-6100/6200/6300 as separate models; no PT-6000). Unlinked 2026-12-04; see known-catalogs/miyata.md.
@@ -5728,7 +5728,7 @@ const COMPONENT_OVERRIDES = {
     'suntour accushift plus 12 28t 7 speed': [{ bike: 'Grizzly', from: 1991, to: 1991, id: 1222 }], // US Grizzly: XC-Pro 12–28T CS-AP00-S7, SunTour 1991 p. 6.
     // 2026-11-02 freewheel pass.
     'shimano new 600 ex 6 speed 13 24 teeth': [{ from: 1986, to: 1986, id: 2217 }], // 1986 Miyata: MF-6207-6, 600EX (New 600 EX = 6207, as below)
-    'shimano new 600 ex 6 speed 13 24 teeth sealed': [{ bike: '912', from: 1985, to: 1985, id: 2217 }, { from: 1986, to: 1986, id: 2217 }],
+    'shimano new 600 ex 6 speed 13 24 teeth sealed': [{ bike: '912', from: 1985, to: 1985, id: 2217 }, { bike: '912', from: 1986, to: 1986, id: null }, { from: 1986, to: 1986, id: 2217 }],
     'shimano new 600 ex 6 speed 14 28 teeth sealed': [{ from: 1986, to: 1986, id: 2217 }],
     'shimano new 600 ex 6 speed 14 32 teeth sealed': [{ from: 1986, to: 1986, id: 2217 }],
     '7 speed 13x24 shimano 5000': [{ from: 1987, to: 1987, id: 7562 }], // 1987 Peugeot Santé: CS-5000 cassette (hub is the FH-5000 freehub; 7562 year_from 1988 -> 1987)

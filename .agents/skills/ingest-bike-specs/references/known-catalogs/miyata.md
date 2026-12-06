@@ -34,6 +34,21 @@ Z-204 GS) or a dated group (600 EX Arabesque 1979–83, New 600 EX = 6207
 family row **3602** `Sunshine/Sansin (low flange)`, which is the same
 description. No links or values changed.
 
+## New 600EX drivetrain fitments, 6 December 2026
+
+The 1986 US 912 portrait on printed p. 7 shows a short cage, a dark outer plate and a side-mounted lever. A detail from the 300 dpi scan leaves the derailleur lettering and the right lever’s selector markings unreadable. Page 22 gives New 600 EX, GMG side mount, a sealed six-speed 13–24T cluster and sealed quick-release hubs. The detail identifies neither the rear sprocket attachment nor the indexing version. The December 1 owner photos show SIS hardware on that bicycle. They cannot establish the specification of the catalogue build. [Miyata 1986 portrait, p. 7](https://velobase.com/CatalogScans/Miyata1986_01-12.pdf#page=7) · [Specification table, p. 22](https://velobase.com/CatalogScans/Miyata1986_13-24.pdf#page=10) · [Shimano friction set, instruction N26](https://www.renette.dk/wp-content/uploads/2018/09/RD-FD-SL-6207-install.pdf).
+
+The 1987 table explicitly specifies SIS shifters for the Carbon Tech 1000, Omnium and 912. All three share the same six-speed 13–24T cluster and New 600EX hub wording. Shimano’s P-1A instructions list both MF-6208 and FH-6208 as alternatives for indexed shifting. The former is a screw-on freewheel. The latter takes cassette sprockets. Each of the three bikes had links to both systems on the same wheel. The catalogue supports retaining the SIS controls and recording the cluster and hub wording without an exact component link. A model-specific published parts list or an identifiable mounting detail would justify revisiting the wheel assembly. [Miyata 1987, p. 26](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2087.pdf#page=26) · [Shimano P-1A](https://si.shimano.com/en/pdfs/si/P-1A/SI-P-1A-000-00-ENG.pdf) · [FH-6208 assembly](https://si.shimano.com/en/pdfs/si/N-92/SI-N-92-000-00-ENG.pdf).
+
+| Catalogue bike | Spec IDs, with former component IDs in parentheses |
+| --- | --- |
+| 1986 912 | Rear derailleur 18803 (4471), shifters 18804 (6149), cluster 18806 (2217), hubs 18813 (7551) |
+| 1987 Carbon Tech 1000 | Cluster 22092 (2218), hubs 22100 (3539) |
+| 1987 Omnium | Cluster 22157 (2218), hubs 22164 (3539) |
+| 1987 912 | Cluster 22178 (2218), hubs 22186 (3539) |
+
+The guarded correction cleared these ten component IDs. Live readback verified the values, sources 349 and 407, and the six retained 1987 SIS links. Replay affected zero rows. Before the write, the generator proposed exactly these ten removals across the two catalogues. After the write, the comparison across 120 catalogues and 25,261 specifications returned to its baseline of 14 unrelated differences.
+
 ## 912 component link review — 2026-11-30
 
 Reviewed the nine loaded Miyata 912s, model years 1979–87, across sources
@@ -90,14 +105,7 @@ both new records.
   original hub markings or the bare mount before relabelling 20909 or
   21851. The 1979–81 Miyata wording explicitly identifies the Freehub.
   [Miyata 1982 pp. 6 and 14](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1982%20Miyata%20Catalog.pdf), [Miyata 1983 p. 9](https://ebykr.com/library/miyata-catalog-1983/), [Shimano 1982 component catalogue](https://ebykr.com/library/shimano-catalog-1982/)
-- The **1987 rear assembly links are incompatible as a pair**. 22178
-  links to screw-on MF-6208-6 (2218), and 22186 links to cassette-type
-  FH-6208 (3539). The 1987 chart confirms SIS indexing, six speeds and
-  13–24T. Shimano's SIS instructions allow either MF-6208 or FH-6208.
-  Obtain an original drive-side hub or sprocket-mount view to resolve
-  the pair together. The 1987 indexing links to RD-6208 and SL-6208
-  are supported independently of the rear wheel architecture.
-  [Miyata p. 26](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2087.pdf#page=26), [Shimano P-2A](https://si.shimano.com/en/pdfs/si/P-2A/SI-P-2A-000-00-ENG_FRA_GER.pdf), [Shimano N-92](https://si.shimano.com/en/pdfs/si/N-92/SI-N-92-000-00-ENG.pdf)
+- The [December 6 drivetrain review](#new-600ex-drivetrain-fitments-6-december-2026) cleared the incompatible 1987 cluster and freehub links and retained the indexed controls.
 - The 1986 p. 22 table calls the shifter `GMG side mount` on the 912
   and also uses `GMG` for the 310's shifter and rims. The model photo
   and the group-only brake and derailleur text do not distinguish the
@@ -116,6 +124,8 @@ both new records.
   fitments and unprinted separate lever specs as recorded.
 
 ### 912 original part photo follow-up — 2026-12-01
+
+The [December 6 catalogue review](#new-600ex-drivetrain-fitments-6-december-2026) supersedes the two 1986 SIS links and the later assessment of the 1986/87 rear assemblies below.
 
 Applied and validated three links from previously unlinked specs. The
 catalogue text, labels, spec IDs and bike source references were preserved.
