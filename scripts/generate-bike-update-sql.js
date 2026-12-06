@@ -6829,6 +6829,7 @@ const BIANCHI_NAMED_FITMENTS = [
   ['1991 Bianchi (US) catalogue', 'Hubs', 'Shimano Hyperglide 20 36H', 'Shimano Hyperglide 20 36H', 3528, ['Premio']],
   ['1991 Bianchi (US) catalogue', 'Shifters', 'Campagnolo Record Syncro 2, Century finish', 'Campagnolo Record Syncro 2, Century finish', 12900, ['Proto']],
   ['1991 Bianchi (US) catalogue', 'Shifters', 'Hyperglide thumb shifters', 'Hyperglide thumb shifters', 6183, ['Osprey']],
+  ['1991 Bianchi (US) catalogue', 'Brake Levers', 'Shimano Linear Response 2 finger lever', 'Shimano Linear Response 2 finger lever', null, ['Osprey']],
   ['1991 Bianchi (US) catalogue', 'Shifters', 'Accushift Plus Express', 'SunTour X-Press SL-XL10 Accushift Plus', 7970, ['Ibex']],
   ['1991 Bianchi (US) catalogue', 'Shifters', 'Accushift Plus Express', 'SunTour X-Press SL-XM10 Accushift Plus', 7972, ['Nyala', 'Ocelot']],
   ['1991 Bianchi catalogue', 'Cassette', 'Shimano HG 12-28T 7-speed', 'Shimano CS-HG70 HG 12-28T 7-speed', 7567, ['Peregrine']],

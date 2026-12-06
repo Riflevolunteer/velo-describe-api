@@ -610,6 +610,8 @@ see the Raleigh catalogue notes for the decision and source.
 
 ## Brake Levers
 
+- Keep 1991 US Bianchi Osprey spec **26732** unlinked. The catalogue identifies a Shimano two-finger SLR lever. BL-M451-A is a candidate from the LX dealer manual, and Shimano also offered BL-MT63 and BL-M733 two-finger levers. The catalogue photo gives no distinguishing marking. The generator preserves the printed text and NULL link for this model and edition. Revisit if a published parts list names the lever or a published view distinguishes the blade or clamp. [Catalogue, dealer manual and specimen comparison](known-catalogs/bianchi.md#osprey-brake-lever-clamp-comparison--2026-12-04).
+
 - Leave the 1988 Colnago Super Krono Santé brake lever spec **12596** unlinked. The catalogue names `Shimano Santé`, and the shared portrait gives no lever marking or reach that distinguishes BL-5001 from BL-5002. [Fitment evidence and scoped override](known-catalogs/colnago.md#1988-super-krono-santé-brake-lever-evidence--2026-12-04).
 - Genius Strada (c. 1994) brake lever spec 20194 was combined with shifter spec 20192 under Shifting Brake Levers. The combined row links to the Record Ergopower assembly 6346. [Cinelli fitment review](known-catalogs/cinelli.md#integrated-record-controls--2026-11-29).
 - Proxima (c. 1994) brake lever spec 20248 was combined with shifter spec 20246 under Shifting Brake Levers. The combined row links to the EC-02ST Stratos Ergopower assembly 7072. [Cinelli fitment review](known-catalogs/cinelli.md#proxima-shifting-brake-levers-review--2026-11-29).
