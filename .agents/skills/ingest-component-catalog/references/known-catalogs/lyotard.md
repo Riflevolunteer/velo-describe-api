@@ -31,3 +31,17 @@
   3817 5R, 3822 99 and 3800 MB 23TF have no years; this catalogue could
   date them c. 1977-81. PL 200 may or may not be 3823 "LA PL 2000" (1980).
   Lyotard 90 (spec 12407, 1984) is not in this catalogue.
+
+## 136R pedal fitments — 2026-12-06
+
+Page 2 of the export catalogue identifies Ref. 136 R as a racing pedal, pictures a cage-mounted reflector and lists four thread options. The catalogue assigns one model reference. Component 12956 represents that model and cites source 380. The specimen records 3801 and 3802 retain their Type 1 and Type 2 descriptions. The Dutch photographs and specification lines identify the reflector pedal at model level. [Lyotard export catalogue, PDF p. 2](https://forum.tontonvelo.com/download/file.php?id=143859#page=2)
+
+| Edition | Models and evidence | Applied spec IDs |
+|---|---|---|
+| 1980 Peugeot NL | PX 18 MC and its PX 18 M cockpit variant share the 136 race reflector pedal. PL 8 M adds toe clips and straps. [p. 7](https://www.peugeotshow.com/1980nl/1980nl_07.jpg) · [p. 11](https://www.peugeotshow.com/1980nl/1980nl_11.jpg) | 13386, 13405, 10554 |
+| 1982 Peugeot NL | PX 18 MC and PX 18 M share the 136 race pedal. PX 8 M and PL 8 M list toe clips and straps. PH 8 M and PH 18 MC each specify 136 with reflectors. [p. 6](https://www.peugeotshow.com/1982nl/1982nl_06.jpg) · [p. 7](https://www.peugeotshow.com/1982nl/1982nl_07.jpg) · [p. 19](https://www.peugeotshow.com/1982nl/1982nl_19.jpg) | 13593, 13612, 11437, 11453, 11585, 13625 |
+| c. 1977 Motobécane US | Mirage and Super Mirage each specify a steel Lyotard 136R with reflectors. The edition date follows the archive and the handwritten cover annotation. [PDF pp. 10–11](https://www.bikecatalogs.com/download/3784#page=10) | 23500, 23519 |
+
+The nine Dutch links moved from 3801 to 12956. The two US links moved from NULL to 12956 on verification of the automatic matches. The 1977–82 fields record documented fitments, with an approximate earliest year. Readback confirmed all eleven links. Both SQL replays affected zero rows. All 14 test suites passed. Comparison across 120 loaded catalogues and 25,261 specs reproduced the baseline exactly, including 14 existing differences. The database quality report returned zero errors.
+
+Nine older assignments to 3801 outside these editions still require separate source review before changing them: 1978 Dutch Peugeot (9931, 9949, 10098, 10117), 1983 Canadian Peugeot (11717, 11739, 13665), and 1989 Dutch Peugeot (17259, 17311).
