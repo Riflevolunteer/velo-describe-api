@@ -946,3 +946,7 @@ code. No speculative component creation or date edits. See [validated catalogue 
 ### 1987 Miyata Dura-Ace rear hubs and clusters
 
 For the Carbon Tech 5000, Carbon Tech 3000 and Team Miyata, retain the catalogue wording for the rear hub and 13–21T cluster with no component assignment in the generator. Shimano offered that exact gearing on both FH-7400-7 and MF-7400-7. Revisit these six assignments if a model-specific parts list or published view identifies the rear mounting system. [Model chart, maker comparison and live correction status](known-catalogs/miyata.md#seven-speed-dura-ace-on-the-1987-carbon-tech-and-team-bikes)
+
+### Pinarello Victory, Bianchi Brava and Dutch Peugeot fitments reviewed on 2026-12-06
+
+Keep the catalogue text with an empty component link for the 1985 Triathalon Victory brakes and stem, 1987 Brava stem, 1982 Dutch PX 18 MC hubs and handlebars, and 1980 Dutch PL 8 M handlebars. Revisit an individual fitment if a published illustration or parts list distinguishes its variant. [Catalogue evidence and exact decisions](known-catalogs/cross-catalog-notes.md#six-exact-fitments-reviewed-on-2026-12-06).

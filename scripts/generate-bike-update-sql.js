@@ -6676,7 +6676,8 @@ const PEUGEOT_NAMED_FITMENTS = [
   ['1979 Peugeot catalogue', 'Hubs', 'Maillard large flange quick release', 'Maillard large flange quick release', null, ['P 60 M', 'P 65 M', 'PX 8 M Sport Hommes', 'PX 50 M Randonneurs']],
   ['1979 Peugeot catalogue', 'Rims', 'Super Champion 700C dural', 'Super Champion 700C dural', null, ['PY 10 CP Prestige Peugeot', 'PY 10 LC Super Competition']],
   ['1980 Peugeot (NL) catalogue', 'Brake Levers', 'Mafac Dural Promotion', 'Mafac Course 130, dural Promotion', 355, ['PBN 10']],
-  ['1980 Peugeot (NL) catalogue', 'Handlebars', 'Atax race bend, 420 mm', 'Atax Philippe Franco Belge 354 race bend, 420 mm', 2901, ['PL 8 M', 'PX 18 MC']],
+  ['1980 Peugeot (NL) catalogue', 'Handlebars', 'Atax race bend, 420 mm', 'Atax Philippe Franco Belge 354 race bend, 420 mm', 2901, ['PX 18 MC']],
+  ['1980 Peugeot (NL) catalogue', 'Handlebars', 'Atax race bend, 420 mm', 'Atax race bend, 420 mm', null, ['PL 8 M']],
   ['1980 Peugeot (NL) catalogue', 'Shifters', 'Simplex SLJ', 'Simplex SLJ', null, ['PY 10 LC']],
   ['1980 Peugeot catalogue', 'Handlebars', 'Atax course dural', 'Atax Philippe Franco Belge 354 course dural', 2901, ['PX 10 S']],
   ['1980 Peugeot catalogue', 'Handlebars', 'Course', 'Course', null, ['PV 10', 'PK 10', 'PKN 13', 'PF 10', 'PBN 10']],
@@ -6702,8 +6703,10 @@ const PEUGEOT_NAMED_FITMENTS = [
   ['1981 Peugeot catalogue', 'Rear Derailleur', 'Spidel SLJ', 'Spidel SLJ 5500 CP', 7309, ['PRO 10', 'PY 10 S']],
   ['1981 Peugeot catalogue', 'Seatpost', 'Spidel fluted', 'Spidel SLJ 4164 fluted', 5905, ['PRO 10', 'PY 10 S']],
   ['1982 Peugeot (NL) catalogue', 'Brake Levers', 'Mafac Dural Promotion', 'Mafac Course 130, dural Promotion', 355, ['PBN 10']],
+  ['1982 Peugeot (NL) catalogue', 'Hubs', 'Maillard Normandy dural high flange, quick release', 'Maillard Normandy dural high flange, quick release', null, ['PX 18 MC']],
   ['1982 Peugeot (NL) catalogue', 'Handlebars', 'Aluminium race bend, cables routed through the bar', 'Aluminium race bend, cables routed through the bar', null, ['PH 12']],
-  ['1982 Peugeot (NL) catalogue', 'Handlebars', 'Atax race bend, 420 mm', 'Atax Philippe Franco Belge 354 race bend, 420 mm', 2901, ['PX 8 M', 'PL 8 M', 'PX 18 MC']],
+  ['1982 Peugeot (NL) catalogue', 'Handlebars', 'Atax race bend, 420 mm', 'Atax Philippe Franco Belge 354 race bend, 420 mm', 2901, ['PX 8 M', 'PL 8 M']],
+  ['1982 Peugeot (NL) catalogue', 'Handlebars', 'Atax race bend, 420 mm', 'Atax race bend, 420 mm', null, ['PX 18 MC']],
   ['1982 Peugeot catalogue', 'Handlebars', 'Course dural', 'Course dural', null, ['PF 60', 'PF 65']],
   ['1982 Peugeot catalogue', 'Handlebars', 'Course type', 'Course type', null, ['PH 8 S', 'PH 8 M', 'PH 8M 5V', 'P 8', 'PH 15']],
   ['1982 Peugeot catalogue', 'Headset', 'Spidel 57', 'Spidel S7', 3123, ['PY 10 S']],
@@ -6861,6 +6864,7 @@ const BIANCHI_NAMED_FITMENTS = [
   ['1982 Bianchi catalogue', 'Crankset', 'Gipiemme triple', 'Gipiemme Special 600100/3 triple', 1598, ['Nuovo Touring']],
   ['1982 Bianchi catalogue', 'Stem', 'T.T.T. track', 'T.T.T. track', null, ['Super Pista']],
   ['1985 Bianchi catalogue', 'Pedals', 'Ofmega Competizione', 'Ofmega Competizione 9600 quill', 8783, ['Speciale-II', 'Rekord 26']],
+  ['1987 Bianchi catalogue', 'Stem', 'SR Custom', 'SR Custom', null, ['Brava']],
   ['1987 Bianchi catalogue', 'Brakes', 'Shimano 600', 'Shimano 600', null, ['Limited']],
   ['1987 Bianchi catalogue', 'Hubs', 'Ofmega Competizione Pista', 'Ofmega Competizione Pista', null, ['Pista']],
   ['1989 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide silver 12-28T 7-speed', 'Shimano CS-M732 Hyperglide silver 12-28T 7-speed', 7641, ['Equinox']],
@@ -7041,6 +7045,8 @@ for (const [catalogue, label, printed, value, id, bikes] of DE_ROSA_NAMED_FITMEN
 
 // Pinarello group wording named from the approved fitment evidence in known-catalogs/pinarello.md.
 const PINARELLO_NAMED_FITMENTS = [
+  ['1985 Pinarello catalogue', 'Brakes', 'Campagnolo Victory', 'Campagnolo Victory', null, ['Triathalon Victory']],
+  ['1985 Pinarello catalogue', 'Stem', 'TTT Record Pantograph', 'TTT Record Pantograph', null, ['Triathalon Victory']],
   // c. 1990: A0R2 180 mm is the standard C-Record post (Campagnolo Jan 1991 p. 6), as the 1989 De Rosa.
   ['Pinarello catalogue (c.1990)', 'Seatpost', 'Campagnolo C Record', 'Campagnolo C Record A0R2 aero seatpost', 5738, ['Montello Record', 'Montello Record Noir']],
 ];
