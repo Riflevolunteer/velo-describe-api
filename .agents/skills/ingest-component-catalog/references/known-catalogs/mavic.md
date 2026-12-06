@@ -1,5 +1,39 @@
 # Mavic catalogs processed so far
 
+## 2002 Technical Manual — component reconciliation, 2026-12-07
+
+**Applied and validated, source 628.** The complete [English manual](https://www.birota.ru/manuals/mavic/roadracing/ksyrium-elite/KsyEliteSpokeReplacement.pdf) has 28 PDF pages. Printed pp. 4 and 14 identify the current wheel and rim ranges. The product sheets on pp. 5–8, 15 and 22 identify configurations, specifications and service references. Pp. 9–13 give wheel service procedures, pp. 16–21 cover rim use and assembly, and pp. 23–28 cover tools, service and contacts. Loose spare parts and tools fall outside the component categories. The edition is an update to previous manuals. Omission from it supplies no production end date.
+
+| Pages | Applied changes |
+|---|---|
+| 4, 8 | Extend 12113, 12117, 12131–12133 and 12147–12152 through the 2002 range. P. 8 identifies the included M10 cassette spacers and the separately ordered kits for 12154. |
+| 5 | Update Elite 6974. Front M24500 weighs 755 g without skewer. The 940 g rear is ED10 M24502, and the M10 M24501 is 960 g. |
+| 6 | Add the black Ksyrium SSC SL generation. Clincher M24600/01/02 and tubular M24610/11/12 use self-locking Zicral spokes. Front/M10/ED10 weigh 690/840/820 g clincher and 680/830/810 g tubular. Silver inter-spoke milling on the black rim identifies the 2002–03 generation. The previously photographed silver spokes on undated 6975 do not establish that specimen's year. [Distributor identification chart](https://www.groupesportif.com/mavic/id_ksirium_sl.html) |
+| 7 | Enrich Comète 6972 with the 2002 road versions. M9 uses first-generation FTS at 1300 g and ED10 uses FTS-L at 1260 g. The bodies are incompatible. Both tyre formats are listed. |
+| 14 | Extend 5081, 12119–12122, 12136, 12137 and 12153 to 2002. Confirm the F519 designation on 12137. Record CXP 23 on 12639 from 2002. Open Pro and CXP 33 already span 2002. The tubular Reflex heading gives no finish to assign to individual rows. Add OEM CXP 21, X139, X225 and X223 Disc. The 2003 table distinguishes X139 from X139 Disc. The 2004 tables document X225 and X223 Disc alongside XM 117 and XM 117 Disc. [2003 manual, p. 31](https://racingdepot.no/userfiles/image/MSC/MTech%202003.pdf) · [2004 manual, pp. 33–34](https://racingdepot.no/userfiles/image/MSC/MTech%202004.pdf) |
+| 15 | Apply T520 to A 719 (12642), X3.1 UST Disc to XM 819 Disc (12648), and F219 Disc through XM 321 Disc to EN 321 Disc (12659). The 2007 rename retained the XM 321 technical features. Record T224 separately from double-eyelet A 319 (12644). The 2002 T224 and 2004 A 319 are single-eyelet 530 g rims. Mavic identifies the double-eyelet A 319 as a new 2005 profile. [2004 manual, p. 35](https://racingdepot.no/userfiles/image/MSC/MTech%202004.pdf) · [2005 manual, pp. 31–32](https://racingdepot.no/userfiles/image/MSC/MTech%202005.pdf) · [2007 manual, pp. 25–26](https://racingdepot.no/userfiles/image/MSC/MTech%202007.pdf) |
+| 22 | SSC brake pair M70037 is specified at 314 g. Keep the earlier 298 g catalogue figure on 12143 with its basis. |
+
+New component IDs are 12957 Ksyrium SSC SL (2002 black), 12958 T224, 12959 CXP 21, 12960 X139, 12961 X225 and 12962 X223 Disc. The English edition is registered as a catalogue with unspecified market. Live readback matched the approved descriptions, dates, categories and groups of all 33 records and the six new UUIDs and search texts. Replay changed zero rows.
+
+Bike-link comparison matched the baseline across 120 catalogues and 25,261 specifications, including the same 14 prior findings. None of the 33 records had a bike link. The four unlinked SSC mentions (22615, 24551, 24571, 24886) supply no identification for these products. The quality report still had zero errors and the same 1,963 review findings. The 17 grouped duplicate cases were the same. The near-name comparison paired silver-spoked specimen 6975 with black 2002–03 wheel 12957. They were recorded as distinct, leaving two unrelated hub pairs in the near report. The parenthetical-name check found no pairs.
+
+### Previous values for the 2002 manual changes
+
+- 12113, 12117, 12131, 12132, 12133, 12147, 12148, 12149, 12150, 12151, 12152, 5081, 12119, 12120, 12121, 12122, 12136, 12153 previously ended in 2001 and cited source 479. Only the end date and source changed.
+
+| ID | Previous years | Previous source | Previous description |
+|---|---|---|---|
+| 12137 | 2000–2001 | 479 | 26in freeride/cross-country MTB rim: wide Maxtal SUP profile, eyeleted, UB Control; 460 g, 32/36 holes, for 1.5-2.2in tyres; silver or black. Logo first letter partly hidden by the panel bar. |
+| 12639 | 2009–2009 | 568 | Road aero 480g; black 32 holes. |
+| 6974 | 2002–2005 | 1 | 940 g (specified), rear without skewer. |
+| 6972 | 1985–2009 | 568 | Lenticular disc: 1985-91 front 650 950 g, rear 700 1140 g; 1994 tubular 18 mm rim, 990 g without hub. 1997-2001 SUP, road FTS/UB 1300 g, track screw-on 980 g; clincher or tubular. 2009 road HM carbon 1150 g ED10, track 980 g. |
+| 12154 | 2001–2001 | 479 | Cassette for Mavic M10 freehubs, as 9-speed (yellow spacers) or 10-speed (black spacers). Kits 11-23, 12-25, 13-27, 14-25 build 9-speed 11/21-14/25 or 10-speed 11/23, 12/23, 12/25, 13/25, 13/26, 13/27, 14/25. |
+| 12143 | 2000–2001 | 479 | SSC double-pivot road calipers: R3 leaf-spring return, Permaglide anti-friction bushings, triangular arm design, pads optimised for Mavic rims; 298 g. |
+| 12642 | 2009–2009 | 568 | Asphalt, 567g; black 32/36/40, silver 36. |
+| 12648 | 2009–2009 | 568 | Cross-country UST tubeless disc, Fore, 450g; black 32. |
+| 12659 | 2009–2009 | 568 | Enduro, 570g; black 32/36. |
+
 ## Description cleanup — 2026-12-05
 
 **Applied and validated on user approval, 2026-12-05.** Removed the repeated title and `France` prefix from 133 descriptions under brand 31.
