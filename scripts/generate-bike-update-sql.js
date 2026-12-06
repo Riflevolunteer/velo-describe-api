@@ -1318,7 +1318,7 @@ const COMPONENT_OVERRIDES = {
       { bike: '210', from: 1980, to: 1980, id: 4756 },
       { bike: '110', from: 1980, to: 1980, id: 4756 },
       { bike: '110L', from: 1980, to: 1980, id: 4756 },
-      // The 1979 Miyata photos and SunTour listing favor RD-1900 provisionally.
+      // Miyata lists the plain Seven on both bikes. RD-1900 covers both period weights.
       { bike: '310', from: 1979, to: 1979, id: 4756 },
       { bike: '200', from: 1979, to: 1979, id: 4756 },
     ],
