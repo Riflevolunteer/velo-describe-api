@@ -230,7 +230,7 @@ and MKS QR-K1 pedals 20387 as unlinked catalogue text.
 
 Keep the 1986 912 rear derailleur, shifters, cluster and hubs unlinked (18803, 18804, 18806, 18813). The owner photographs document one bicycle. The catalogue leaves the control version and rear attachment unresolved. For the 1987 Carbon Tech 1000, Omnium and 912, retain the explicitly specified SIS controls and leave the cluster/hub pairs 22092/22100, 22157/22164 and 22178/22186 unlinked. Revisit on a coded published build sheet or a distinguishing published view. [Catalogue evidence and previous links](known-catalogs/miyata.md#new-600ex-drivetrain-fitments-6-december-2026).
 
-Keep 18812 open pending an original caliper stamp or coded build sheet. Require rear hub or sprocket-mount evidence before changing the 1982/83 cluster labels. The early CT-P5 variants (20500/20689/20920) still need distinguishing evidence.
+Keep 18812 open pending an original caliper stamp or coded build sheet. The 1983 912 cluster 21851 is a 600 EX cassette (1200). Keep the exact hub 21859 unlinked pending rear-flange evidence. Keep the 1982 912 cluster 20909 and hub 20917 unlinked pending evidence of the rear mount. [912 catalogue comparison](known-catalogs/miyata.md#1982-and-1983-912-rear-assemblies). The early CT-P5 variants (20500/20689/20920) still need distinguishing evidence.
 The 1987 912 rim 22183 links to the independently advertised Wolber Super
 Champion Alpine 700C (12926) on a photographed decal match. The T430-marked rim has a
 different decal. [Catalogue and maker evidence](known-catalogs/miyata.md#fitments-to-hold)

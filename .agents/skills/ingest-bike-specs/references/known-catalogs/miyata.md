@@ -97,14 +97,7 @@ both new records.
 
 ### Fitments to hold
 
-- The 1982/83 catalogue photos do not show the sprocket mount. The 1982
-  table gives `600 UG` and small-flange Shimano 600 hubs. The 1983 strip
-  gives `600UG` and `600-EX` hubs. Shimano sold both Uniglide cassette
-  sprockets (1200) and a silver six-speed threaded Uniglide freewheel
-  (7474). Treat the existing 1200/3540 pairs as tentative and wait for
-  original hub markings or the bare mount before relabelling 20909 or
-  21851. The 1979–81 Miyata wording explicitly identifies the Freehub.
-  [Miyata 1982 pp. 6 and 14](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1982%20Miyata%20Catalog.pdf), [Miyata 1983 p. 9](https://ebykr.com/library/miyata-catalog-1983/), [Shimano 1982 component catalogue](https://ebykr.com/library/shimano-catalog-1982/)
+- The 1983 912 uses a Shimano 600 EX Uniglide cassette. The 1982 cluster attachment and the exact rear hubs for both years remain unidentified. [1982 and 1983 912 rear assemblies](#1982-and-1983-912-rear-assemblies)
 - The [December 6 drivetrain review](#new-600ex-drivetrain-fitments-6-december-2026) cleared the incompatible 1987 cluster and freehub links and retained the indexed controls.
 - The 1986 p. 22 table calls the shifter `GMG side mount` on the 912
   and also uses `GMG` for the 310's shifter and rims. The model photo
@@ -618,6 +611,16 @@ labels on 20322, and revert the corresponding generator changes.
   CR-2 / 33, SunTour Oval Black pedals; Ariake saddles; SR / CT / Royal /
   AEROX stems; Nitto B92, SR SC-713 bars (no rows).
 - Regression: all 91 other CSVs regenerate byte-identical.
+
+### 1982 and 1983 912 rear assemblies
+
+The April 1983 US 912 specification names 600-EX hubs, a 600EX-LD crankset and a silver 600UG 13–24T cluster. Shimano's contemporary system chart assigns the FH-62xx Freehubs to 600 EX and lists conventional hubs and threaded freewheels under plain 600. This identifies the cassette family on the 1983 build. Shimano lists two six-speed silver EX options, the small-flange FH-6261 and large-flange FH-6263. Miyata's photograph leaves the rear flange obscured. A legible model code or a published view of the rear flange would distinguish them. [1983 Miyata 912, printed p. 7](https://ebykr.com/wp-content/uploads/2026/11/ebykr-miyata-catalogue-1983-p09-scaled.webp) · [April 1983 imprint](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2083.pdf#page=20) · [Shimano system chart, p. 39](https://ebykr.com/wp-content/uploads/2026/11/ebykr-shimano-catalog-1982-p40.webp) · [Shimano 600 EX hub variants, p. 24](https://ebykr.com/wp-content/uploads/2026/11/ebykr-shimano-catalog-1982-p25.webp).
+
+The 1982 table gives small-flange Shimano 600 quick-release hubs and a silver 600 UG cluster with 13/15/17/19/21/24 teeth. Shimano offered a silver threaded six-speed MF-6161 (7474), while Miyata expressly listed a Freehub with this same tooth sequence on the 1981 912. The 1982 wording and mounted-wheel photo leave the attachment unresolved. A coded build sheet or a published view of the bare rear mount would justify revisiting the two links. [1982 Miyata table, p. 14](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1982%20Miyata%20Catalog.pdf#page=14) · [1982 portrait, p. 6](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1982%20Miyata%20Catalog.pdf#page=6) · [1981 Miyata table, p. 10](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/1981%20Miyata%20Catalog.pdf#page=10) · [Shimano 600 freewheels](https://ebykr.com/wp-content/uploads/2026/11/ebykr-shimano-catalog-1982-p31.webp).
+
+Applied 6 December 2026. The 1982 cluster 20909 (formerly 1200) and hub 20917 (formerly 3540) are unlinked. The 1983 cluster 21851 retains cassette family 1200 and moved from Freewheel (36) to Cassette (48). Hub 21859 lost the small-flange link 3540. Both cluster rows now use the printed raw heading `Cluster` in place of `Freewheel`. The 1982 cluster keeps its existing display label (36). All four rows retain their original IDs, values and catalogue sources (403 and 406). The generator reproduces the changes.
+
+Readback confirmed all four rows and the 1981 control 20678. Replay affected zero rows. The generator agreed on all 524 specs in the two editions. The comparison across 120 catalogues retained its 14 pre-existing differences. The integrity report found zero errors and all 14 tests passed.
 
 ### Team Miyata rear spacing and cassette classification — 2026-12-06
 

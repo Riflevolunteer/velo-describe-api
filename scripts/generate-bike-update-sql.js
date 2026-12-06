@@ -715,6 +715,7 @@ const MIYATA_FREEHUB_CLUSTERS = {
     'Team Miyata': 'shimano dura ace ex ug freehub gold 13 14 16 18 20 22 teeth',
   },
   '1983_miyata_spec.csv': {
+    '912': 'shimano 600ug silver 13 24 teeth',
     'Team Miyata': 'dura ace ex ug gold 13 22 teeth',
   },
   '1984_miyata_spec.csv': {
@@ -1852,7 +1853,7 @@ const COMPONENT_OVERRIDES = {
     'shimano new 105 sealed': [{ bike: '712', from: 1987, to: 1987, id: 3524 }], // 1987 Miyata 712: HB-1050-R / HB-1050-F pair; the chart prints a threaded Z-012 freewheel.
     'shimano new 600ex': [{ bike: 'Carbon Tech 1000', from: 1987, to: 1987, id: null }, { bike: 'Omnium', from: 1987, to: 1987, id: null }, { bike: '912', from: 1987, to: 1987, id: null }], // The 600EX cluster and hub entries do not identify the rear mount.
     'suntour superbe pro': [{ bike: 'Aero Miyata', from: 1987, to: 1987, id: 3617 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano 600 ex': [{ bike: '912', from: 1983, to: 1983, id: 3540 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
+    'shimano 600 ex': [{ bike: '912', from: 1983, to: 1983, id: null }], // Shimano offered both small- and large-flange 600 EX freehubs.
     'sunshine pro am': [{ bike: '1200', from: 1983, to: 1983, id: 8983 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour superbe': [{ bike: 'Pro Miyata', from: 1983, to: 1983, id: null }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'dura ace ex freehub': [{ bike: 'Team Miyata', from: 1983, to: 1983, id: 3569 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
@@ -1862,7 +1863,7 @@ const COMPONENT_OVERRIDES = {
     'shimano new dura ace w qr': [{ bike: 'Team Miyata', from: 1985, to: 1985, id: 3560 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour sprint': [{ bike: 'Pro Miyata', from: 1984, to: 1984, id: 7808 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano dura ace ex freehub': [{ bike: 'Team Miyata', from: 1984, to: 1984, id: 3569 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano 600 small flange with quick release': [{ bike: '912', from: 1982, to: 1982, id: 3540 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
+    'shimano 600 small flange with quick release': [{ bike: '912', from: 1982, to: 1982, id: null }], // The catalogue omits the rear sprocket attachment.
     'sunshine pro am small flange with quick release': [{ bike: '1200', from: 1982, to: 1982, id: 8983 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour superbe small flange with quick release': [{ bike: 'Pro Miyata', from: 1982, to: 1982, id: 8262 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano dura ace ax freehub': [{ bike: 'Aero Miyata', from: 1982, to: 1982, id: 3567 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
@@ -5541,6 +5542,7 @@ const COMPONENT_OVERRIDES = {
     '6 speed for shimano 600ex freehub 13 28 teeth': [{ bike: '912', from: 1979, to: 1979, id: 1200 }, { id: undefined }],
     'shimano 6 speed for 600ex freehub 13 28 teeth': [{ bike: '912', from: 1980, to: 1980, id: 1200 }, { id: undefined }],
     'shimano 600 ex freehub silver 13 15 17 19 21 24 teeth': [{ bike: '912', from: 1981, to: 1981, id: 1200 }, { id: undefined }],
+    'shimano 600ug silver 13 24 teeth': [{ bike: '912', from: 1983, to: 1983, id: 1200 }, { id: undefined }], // Miyata specifies the first-generation 600 EX hubs.
     // The Team Miyata catalogues identify a Dura-Ace EX Freehub or cassette.
     'shimano dura ace ex freehub gold 13 14 16 18 20 22 teeth': [{ bike: 'Team Miyata', from: 1981, to: 1981, id: 1210 }],
     'shimano dura ace ex ug freehub gold 13 14 16 18 20 22 teeth': [{ bike: 'Team Miyata', from: 1982, to: 1982, id: 1210 }],
@@ -5693,7 +5695,6 @@ const COMPONENT_OVERRIDES = {
     'suntour pt6s 14 32 teeth': null, // 1983 Miyata 100: PT-series code, not PN-6000 / PS-6000 7813 (SunTour No. 61 lists PT-5000 Perfect 5-speed and PT-6100/6200/6300 as separate models; no PT-6000). Unlinked 2026-12-04; see known-catalogs/miyata.md.
     'suntour pt6s 14 28 teeth': null, // 1983 Miyata 110 and 90: PT-series code, not PN-6000 / PS-6000 7813 (SunTour No. 61 lists PT-5000 Perfect 5-speed and PT-6100/6200/6300 as separate models; no PT-6000). Unlinked 2026-12-04; see known-catalogs/miyata.md.
     'suntour pt5s 14 32 teeth': [{ bike: '210', from: 1983, to: 1983, id: 2245 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano 600ug silver 13 24 teeth': [{ bike: '912', from: 1983, to: 1983, id: 1200 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'dura ace ex ug gold 13 20 teeth': [{ bike: 'Aero Miyata', from: 1983, to: 1983, id: 1210 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new 600 ex 6 speed 14 32 teeth': [{ bike: 'Terra Runner OR', from: 1985, to: 1985, id: 2217 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new 600ex 5 speed 14 28 teeth sealed': [{ bike: '1000', from: 1985, to: 1985, id: 2217 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
@@ -5706,7 +5707,7 @@ const COMPONENT_OVERRIDES = {
     'shimano 600 ug 6 speed 13 24 teeth': [{ bike: '912', from: 1984, to: 1984, id: 2217 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour new winner 6 speed 13 22 teeth': [{ bike: 'Team Miyata-SL', from: 1984, to: 1984, id: 2238 }, { bike: 'Pro Miyata', from: 1984, to: 1984, id: 2238 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
     'sun tour new winner gold 13 15 18 21 24 28 teeth': [{ bike: '710', from: 1982, to: 1982, id: 2238 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano 600 ug silver 13 15 17 19 21 24 teeth': [{ bike: '912', from: 1982, to: 1982, id: 1200 }], // 1982 Miyata: printed component; see known-catalogs/miyata.md.
+    'shimano 600 ug silver 13 15 17 19 21 24 teeth': [{ bike: '912', from: 1982, to: 1982, id: null }], // Tooth counts alone do not identify the mounting.
     'shimano dura ace ex ug gold 13 14 15 16 17 18 20 teeth': [{ bike: 'Aero Miyata', from: 1982, to: 1982, id: null }], // The 1982 Miyata catalogue lists all seven sprockets and the AX Freehub pairing.
     'shimano 600 ex freehub silver 13 14 16 18 20 22 teeth': [{ bike: 'Pro Miyata', from: 1981, to: 1981, id: 1200 }], // 1981 Miyata: printed component; see known-catalogs/miyata.md.
     'sun tour pro compe 14 28 teeth gold': [{ bike: '1000', from: 1979, to: 1980, id: 2242 }], // Miyata 1000: five-speed rear cluster in both model pages.
@@ -7200,6 +7201,8 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
             } else if (label === 'Freewheel' &&
               normalizeForMatch(part.valueText) === MIYATA_FREEHUB_CLUSTERS[filename]?.[title]) {
               spec.label = 'Cassette';
+              spec.rawLabel = 'Cluster';
+            } else if (filename === '1982_miyata_spec.csv' && title === '912' && label === 'Freewheel') {
               spec.rawLabel = 'Cluster';
             }
             if (catalogue === '1970 Falcon catalogue' && title === 'San Remo Model 76' &&
