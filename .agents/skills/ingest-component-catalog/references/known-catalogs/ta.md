@@ -1,5 +1,27 @@
 # Spécialités TA catalogs processed so far
 
+## Description cleanup — 2026-12-06
+
+Removed the repeated full title from nine descriptions under brand 52 after user approval. Each description retains the country and existing specifications. The Cyclotouriste 1856 and Tevano Strada 1863 descriptions state their measured weights with the original measurement conditions. The descriptions draw on the existing source records 261 (1984 Ron Kitching), 294 (Palo Alto c. 1983–84) and 297 (1960 Ron Kitching excerpts).
+
+The guarded update affected nine rows and its replay affected zero. Exact readback confirmed every description, with a maximum length of 230 characters. Titles, search text, categories, groups, dates, source references, UUIDs and bike links matched the baseline. Bike spec 17687 still links to component 1856. Search returned the same component IDs and showed the revised Cyclotouriste description.
+
+Link coverage, the brand duplicate reports and the quality report matched the baseline. The quality report found zero errors. The comparison across 24,877 bike specs retained the same 15 pre-existing lost proposals and found zero gained or changed mappings. All 14 tests passed.
+
+To restore an old description, verify the component ID and guard on the exact new text before replacing it.
+
+| ID | Previous description | Applied description |
+|---|---|---|
+| 1303 | `Spécialités TA 173, Professionnel adapter (3-arm), France. Road adapter for 3-arm cranks carrying chainrings 104 / 106; sets 1692/2173 double and 1692/3173 triple` | `France. Road adapter for 3-arm cranks carrying chainrings 104 / 106; sets 1692/2173 double and 1692/3173 triple.` |
+| 1304 | `Spécialités TA 175, Professionnel adapter (5-bolt), France. Road adapter for 5-bolt cranks carrying chainrings 104 / 106; sets 1690/2175 double and 1690/3175 triple` | `France. Road adapter for 5-bolt cranks carrying chainrings 104 / 106; sets 1690/2175 double and 1690/3175 triple.` |
+| 1312 | `Spécialités TA ref:r208 Cyclotourist reinforced inner, France. Cyclotouriste inner chainring 208 for 1/2x3/32in chain` | `France. Cyclotouriste inner chainring 208 for 1/2x3/32in chain.` |
+| 1856 | `Spécialités TA Cyclotouriste, France, 611 grams (Actual),for double version (52/42) with dustcaps. 5-bolt crankset, drilled chainring CY 205 and inner ring 208 for 3/32in chain, cranks 515/625, arms 165-180mm, inner rings 26-50T, outer 40-55T` | `France. 611 g measured for the double version (52/42) with dustcaps. 5-bolt crankset, drilled chainring CY 205 and inner ring 208 for 3/32in chain, cranks 515/625, arms 165-180mm, inner rings 26-50T, outer 40-55T.` |
+| 1858 | `Spécialités TA 1690, Professionnel 5 vis (later version), France. 5-bolt crankset, chainrings 43-68T, cranks 150-185mm (515 right, 625 left), anodised on request, also in track version; sets 1690/2 double and 1690/3 triple for 3/32in chain` | `France. 5-bolt crankset, chainrings 43-68T, cranks 150-185mm (515 right, 625 left), anodised on request, also in track version; sets 1690/2 double and 1690/3 triple for 3/32in chain.` |
+| 1859 | `Spécialités TA 1693, Professionnel 3 attaches, France. Anodised 3-arm crankset, chainrings 36-68T, cranks 150-185mm (513 right, 625 AN left; 170mm as standard); sets 1693/1 track single, 1693/2 road double, 1693/3 road triple, 3/32in or 1/8in chain` | `France. Anodised 3-arm crankset, chainrings 36-68T, cranks 150-185mm (513 right, 625 AN left; 170mm as standard); sets 1693/1 track single, 1693/2 road double, 1693/3 road triple, 3/32in or 1/8in chain.` |
+| 1861 | `Spécialités TA Professional Track, France. Track Professionnel cranksets (3-arm set 1693/1 and 5-bolt; the 755 Track in 1960, with axle, cups, lockring and Allen key), chainrings P 203 / P 205, cranks 150-185mm` | `France. Track Professionnel cranksets (3-arm set 1693/1 and 5-bolt; the 755 Track in 1960, with axle, cups, lockring and Allen key), chainrings P 203 / P 205, cranks 150-185mm.` |
+| 1863 | `Spécialités TA Tevano Strada, France, 575 grams (Actual), 51/42 with steel chainring bolts. Tevano AX5000 road crankset made by TA: forged 5-arm alloy cranks, Campagnolo-pattern rings 42-56T, 170mm standard, steel BB with sleeve, 815g double with BB` | `France. 575 g measured with 51/42 chainrings and steel chainring bolts. Tevano AX5000 road crankset made by TA: forged 5-arm alloy cranks, Campagnolo-pattern rings 42-56T, 170mm standard, steel BB with sleeve, 815g double with BB.` |
+| 9901 | `Spécialités TA bottom bracket (non-sealed), France. Complete set with spindle, cups, lockring, bolts, washers and bearings, double or triple; 292 g.` | `France. Complete set with spindle, cups, lockring, bolts, washers and bearings, double or triple; 292 g.` |
+
 ## Spécialités T.A. product catalogue (28 pages, undated c. 1975, Reminiscence Part 53) — data_source id 206
 
 - `data_source` 206, label "Spécialités TA catalogue (c. 1975)". Source:
