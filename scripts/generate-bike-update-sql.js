@@ -5671,9 +5671,9 @@ const COMPONENT_OVERRIDES = {
     // 1986 Bianchi (DE catalogue pages): Specialissima X4 (C Record) and Rekord 920 (Victory).
     'regina cx 6 speed 13 23t': 2168, // Specialissima X4: Regina CX (6 speed); the CX/CX-S row ends 1985
     'shimano 7 speed cassette 13x24': [{ bike: "C 531 SB Z 'Galibier'", from: 1989, to: 1989, id: 1199 }], // 1989 Peugeot (FR) Galibier: CS-6400-7 (Cassettes row; the Freewheel label resolves in Freewheels); the Aspin (Sport LX) cassette has no row
-    'sachs huret aris rival 6 speed 13x24': [{ from: 1989, to: 1989, id: 2121 }], // 1989 Peugeot (FR) Mont-Blanc: Sachs-Maillard Aris (1989)
+    'sachs huret aris rival 6 speed 13x24': [{ from: 1989, to: 1989, id: null }], // 1989 Peugeot (FR) Mont-Blanc: exact six-speed variant unverified.
     'campagnolo 13 14 15 17 19 21 24': [{ from: 1988, to: 1991, id: 2075 }], // 1989 Peugeot (NL) Galibier (14-speed): Campagnolo 7 speed narrow
-    'sachs aris 14 15 17 19 21 24': [{ from: 1989, to: 1989, id: 2121 }], // 1989 Peugeot (NL) Mont Blanc / Champagne: Sachs-Maillard Aris (1989)
+    'sachs aris 14 15 17 19 21 24': [{ from: 1989, to: 1989, id: null }], // 1989 Peugeot (NL) Mont Blanc / Champagne: exact six-speed variant unverified.
     'helicomatic 13 14 15 17 19 21 24': [{ bike: 'Cosmic', from: 1989, to: 1989, id: null }], // 1989 Peugeot (NL): seven listed sprockets conflict with the stated 12 speeds and double crank
     'helicomatic 14 15 17 19 21 24': [{ from: 1989, to: 1989, id: 8131 }], // 1989 Peugeot (NL) Aubisque
     'helicomatic 13 15 17 21 24 28': [{ from: 1989, to: 1989, id: 8131 }], // 1989 Peugeot (NL) Anjou

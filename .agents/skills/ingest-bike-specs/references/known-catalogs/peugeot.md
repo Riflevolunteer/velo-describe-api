@@ -962,7 +962,7 @@ The US brochure's [Triathlon p. 6](https://www.bikeboompeugeot.com/Brochures%20U
   the existing 1990+ keys, a duplicate key would silently win); Sachs Rival -> ARIS Rival (FD 2440, RD 4417 dated 1990);
   Suntour XCM -> FD-XM02 2665 / RD-XM02 4793 (matcher had 4795, dated 1980); AX-55 -> 2459; R-552 -> 7605; Galibier bare
   Campagnolo hubs -> D300 Athena 3236 and seatpost -> C0R2 5742 (bike-keyed); Campagnolo 7 speed narrow 2075; Sachs-Maillard
-  Aris 2121; 1989 Helicomatic wordings except the Cosmic -> 8131; Hi-Lite Competition -> 6835; Mavic Oxygen -> M6 8150; "Turbo, white" -> 5508;
+  Aris (initially 2121, cleared for six-speed specs 17210 and 17286 on 2026-12-06); 1989 Helicomatic wordings except the Cosmic -> 8131; Hi-Lite Competition -> 6835; Mavic Oxygen -> M6 8150; "Turbo, white" -> 5508;
   Atax Philippe Tour de France -> 2902. Null: "Aero levers" (matcher hit Gipiemme), bare "Sachs-Huret" (Avoriaz), Monaco
   "Shimano Positron" (only row dated 1980-83).
 - Left unlinked at ingestion (later resolutions recorded separately): Mavic 190 NE, Maillard CX 550, Lyotard 136 (two variants), CLB GL 47-60 (three specimen variants; Cosmic later linked to family 612), Simplex SX 640,
@@ -1018,7 +1018,7 @@ or spares source for the later 600 SH variants.
 - Overrides (1989-ranged unless noted): Galibier 6400 Ultegra -> FD 2478, RD 4466, BR 966, FC 1790, HP 3087, hubs 3534, PD
   3958, SL-6400 6144, cassette CS-6400-7 1199 (bike-keyed, in Freewheels: the Freewheel label resolves there); Aspin Sport
   LX A 450 / A 452 -> A450 rows (FD 7184, RD 4516, hubs 3573, BR 7211, FC 1835, HP 3106, PD 3976); Savoie New Success ->
-  FD 2439, RD 4412 1st Gen., shifters 6110, Modolo Mach 1 877; Mont-Blanc 62-1-D -> 8961, Aris Rival freewheel -> 2121;
+  FD 2439, RD 4412 1st Gen., shifters 6110, Modolo Mach 1 877; Mont-Blanc 62-1-D -> 8961, Aris Rival 6-speed freewheel (initially 2121, cleared for spec 17575 on 2026-12-06);
   Dolomites Athena RL hubs -> 3236; SXA 32 / 33 -> 2578 / 7312; Foret rear -> SX Foret GT 4565; Dauphine "SO 01 T" -> S001
   T 4647 (as 1988); Sachs-Huret Eco SP -> 4399 (matcher hit Huret Eco 1980-86); Strong-Light A9 / A9H -> 3112; Mavic 630
   -> 1641; Mavic MA 40 -> 5077; "Turbo, white leather" -> 5508; Anjou "SX 440 GR/SP" reuses the 1987 misprint key (4622).

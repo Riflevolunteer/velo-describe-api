@@ -115,9 +115,13 @@ overrides in the generator. Reviewed and deliberately left unlinked:
   the triple AV 62.1 T: NULL, as for the 1987 Manosque.
 - **Stronglight 100, 30-40-50** (Grand Touring): 11311 ST100T or 1875 100 LX
   (the Peugeot 1986-88 triples use 1875). **Huret Duopar Eco**: 4276 or 4400.
-- **Aris Rival / Aris New Success freewheels**: 2211 and 2121 are both bare
-  Sachs-Maillard Aris rows. **3TTT Grand Prix** bars: CGP 2768, Grand Prix 2nd
-  version 2761 or Record Grand Prix 2769.
+- **Aris Rival / Aris New Success freewheels**. Identify the speed and range
+  from the exact fitment. The pictured 2211 is six-speed with a 13T top cog and
+  2121 is seven-speed. For the 1989 Dutch Peugeot 14–24T stacks (17210 and 17286)
+  and the French Mont-Blanc 13–24T stack (17575), retain the catalogue spec
+  without a component link. [Specimen evidence and applied corrections](../../ingest-component-catalog/references/known-catalogs/huret.md#sachs-maillard-aris-six--and-seven-speed-freewheels--2026-12-06).
+- **3TTT Grand Prix** bars: CGP 2768, Grand Prix 2nd version 2761 or Record
+  Grand Prix 2769.
 - **Wolber Corsa tubulars** (Pro Racer): 6911 is the specific Corsa 80.
   **Helicosport** hubs: as the 1986/87 JO392 hold. **Shimano Deore XT** brakes:
   BR-M730 or M731. Hubs: no M730 pair row; 3551 is the 1989 M732. **Shimano 600**
