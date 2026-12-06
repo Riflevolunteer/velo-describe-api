@@ -67,6 +67,14 @@ Previous descriptions for restoration:
 - **9070** `Maillard 700 (5 speed), France. Dural cogs, electrolytically hardened; 6.4 oz average, the lightest cluster made. English thread, smallest cog 14T (5-speed), none above 26T.`
 - **10985** `Maillard Atom 500RA, France, dural racing pedal, 9/16" x 20 (BSC), without reflectors`
 
+## 600 CX drilling and Raleigh fitment — 2026-12-06
+
+Raleigh's 1987 *Handbuilt Lightweights* catalogue, source **224**, names Maillard 600 CX sealed quick-release hubs on the Randonneur on printed p. 13. Its p. 15 technical table names the same model as Randonneur 18 and lists 36-hole Maillard 600 sealed-bearing hubs. The pages together identify the 36-hole configuration and support the existing component **3392** for hub spec **8860**. The 1988 and 1989 UK catalogues also specify 600 CX sealed quick-release hubs. These are fitment attestations. The surviving Raleigh text leaves the hub internals, rear interface and production start open. The IceniCAM blue-cover *Cycle Fittings* scan is the already catalogued 1978-attributed source **49**. [Raleigh p. 13](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1987-raleigh-handbuilt-lightweights-catalog-p13.webp) · [Raleigh p. 15](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1987-raleigh-handbuilt-lightweights-catalog-p15.webp) · [Maillard catalogue scan](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_catalogue.pdf).
+
+The live baseline has spec 8860 on bike **497** with `Maillard 600 sealed bearing 36H`, source 224 and a NULL component. Component 3392 has source **323**, dates 1980–1989 and description `Raleigh specifies sealed quick-release 600 CX hubs on the 1989 Randonneur.` The guarded proposal updates the description to `Sealed-bearing front and rear quick-release hubs, documented in a 36-hole configuration.`, changes the component source to 224, and links 8860 to 3392. This evidence supersedes the earlier decision to wait for a Maillard catalogue before improving the description. The wider Maillard catalogue search can establish details beyond the specification of this build.
+
+A read-only preview checked a year-, bike- and value-scoped Hubs override against 24,877 loaded specs. The only additional proposal was **8860 → 3392**, and the 15 pre-existing findings matched the baseline. Maillard near and parenthetical duplicate reports returned zero candidates.
+
 ## Brand-level link demand and source search — 2026-12-05 (read-only)
 
 A read-only pass grouped every unlinked, unreviewed bike spec by the maker it names (the `/linkCoverage` classifier) and compared that with each maker's component rows. Maillard, with Atom and Normandy, has the largest demand per component row of any major maker. Counts are live figures for this date.

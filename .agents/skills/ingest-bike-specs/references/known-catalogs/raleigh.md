@@ -669,6 +669,12 @@ Task-created original-panel download, SQL and comparison files removed.
   Unique headsets, Nitto bars / stem.
 - Regression: all other CSVs regenerate with unchanged link counts.
 
+### *Radfahren* Randonneur comparison — 2026-12-06
+
+The 1988 *Radfahren Extra* issue 1 touring survey, PDF p. 5, explicitly lists Shimano Deore SIS under both front (`v`) and rear (`h`) derailleurs for its grey-metallic Raleigh Randonneur. It lists a five-speed 14–28T cluster, gives the Biopace rings as 28/44/48 and names the hubs as Maillard 600. The January 1988 UK Raleigh table on printed p. 11 instead lists six speeds, 48/38/28 rings and 600 CX hubs. The German survey's front-derailleur marking is unreadable, and Shimano's FD-MT60 service sheet identifies the Deore family without connecting the German bike to the UK configuration. Live readback confirmed UK spec **18061** still reads `Shimano Deore SIS Indexed` and links to **2496**. The UK link still needs a model-specific source or identifying view. [*Radfahren Extra*, PDF p. 5](https://www.rennrad-news.de/forum/attachments/1988-markt%C3%BCbersicht-radfahren-extra-1-88-pdf.1005728/#page=5) · [Raleigh UK pp. 10–11](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1988-raleigh-lightweights-catalog-p06-2100px.webp) · [Shimano FD-MT60 service sheet](https://si.shimano.com/en/pdfs/si/P-43/SI-P-43-000-00-ENG.pdf).
+
+The separate *Randonneur & Royal* leaflet at IceniCAM describes Reynolds 708 frames, a Deore LX eight-speed Randonneur (PDF p. 2) and an Alivio seven-speed Royal with Parallax hubs (PDF p. 4). These specifications identify later builds. The 1989 UK Royal still needs part-level evidence to distinguish the two Shimano 105 freehubs for spec **18267**. [Raleigh leaflet](https://www.icenicam.org.uk/library/Raleigh/Randonneur_and_Royal_leaflet.pdf).
+
 ## 1989 Raleigh (UK) — `1989_raleigh_spec.csv` (13 bikes, 230 specs, 74 linked)
 
 - Source: https://labibleduvelocataloguesraleigh.blogspot.com/p/raleigh-1989.html
