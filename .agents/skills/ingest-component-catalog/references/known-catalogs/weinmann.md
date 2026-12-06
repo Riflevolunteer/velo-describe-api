@@ -165,6 +165,13 @@ Page 15 of the 1986 UK *Racer and Lightweight* catalogue confirms the earlier tr
 
 The 11 February 2021 capture of Velo-Pages album 32690 lists catalogue extracts by publisher and year. Its later dealer entries include Ochsner International 1984 (item 32725), Euro-Asia Imports 1985 (40714) and Nashbar 1986 (40715). The index does not identify the rims on those pages. Archive replay returned 404 for all three child albums. The HTTP availability lookup also returned no capture for Ochsner or Nashbar. A readable copy of any of these dealer pages would allow a model check. [Archived rim index](https://web.archive.org/web/20210211083705/https://www.velo-pages.com/main.php?g2_itemId=32690).
 
+#### Alesa 716 fitment on Claud Butler and Fuji — 2026-12-06
+
+- Claud Butler's UK *For All Seasons* foldout lists the 27 × 1¼-inch Alesa 716 alloy rim for both Majestic and Majestique. The Cadet and Sierra columns alongside them specify 116. PDF sheet 1 shows the specification panel and a handwritten March 1985 date on the cover. The archive assigns the catalogue to 1985. [Foldout scan, sheet 1](https://nkilgariff.com/CB%20Model%20Cataogs/Claud%20Butler%20Catalog%201985.PDF)
+- Fuji's US catalogue, edition 20, specifies a polished silver Alesa #716 for the Saratoga, 700 × 28C with 36 holes front and 40 rear. The same table assigns #116 to the Absolute and Arcadia. Classic Fuji dates the edition to 1990. The specifications and US back cover carry no printed year. [Original specifications, scan 23](https://phaven-prod.s3.amazonaws.com/files/image_part/asset/2403669/wryaS2gVkLvOmgaUDrqcMiBmx6o/1990_23__Model_Specifications_3.jpg) · [Classic Fuji catalogue](https://classicfuji.posthaven.com/1990-fuji-catalog-no-20-edition)
+
+These scans attest the unsuffixed 716 under the Alesa name on two wheel sizes, earlier and later than the recorded UK Raleigh 716E fitments. Neither table specifies eyelets. The March 1985 annotation and the Fuji archive attribution date the copies approximately. Production endpoints still require maker evidence. Live readback on 6 December gave 1986–87 for Weinmann 716 (12947) and 1989 for 425X (12948), both citing Sutherland's (489). No database edits.
+
 ### Rim identity review — 2026-12-05 (applied and validated)
 
 Checked the three rim questions against the Motobécane, Raleigh and Peugeot scans and Sutherland's page images. The proposals below were applied on user approval the same day; the result follows the evidence.
