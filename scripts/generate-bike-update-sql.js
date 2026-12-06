@@ -1882,6 +1882,7 @@ const COMPONENT_OVERRIDES = {
     'shimano hb aq11 sealed qr': [{ from: 1986, to: 1986, id: 7137 }], // HC-210 / HB-AQ11
     // 1986 Bianchi (DE catalogue pages): Specialissima X4 (C Record) and Rekord 920 (Victory).
     'campagnolo victory': [{ from: 1984, to: 1987, id: 3281 }], // Rekord 920: Victory 422 (low flange), as 'campagnolo new victory'
+    'maillard 600 sealed bearing 36h': [{ bike: 'Randonneur 18', from: 1987, to: 1987, id: 3392 }], // Raleigh pp. 13 and 15 identify the 36-hole 600 CX.
     // 1989 Raleigh (UK Lightweights catalogue, issue Jan 89): Santé 5000, 600 Ultegra 6400, 105 = 1050 / 1051 (7-speed) parts, Sport LX A452, Exage Action A350,
     // Deore XT II M732, Deore II MT62, Mountain LX M452, Exage Trail M350, Deore MT60.
     'shimano 105 q r': [{ from: 1989, to: 1989, id: 12950 }], // Quadra II / Royal: FH-1051-6/7 / HB-1050-F (cassette)

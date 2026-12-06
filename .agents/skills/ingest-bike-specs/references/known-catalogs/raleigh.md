@@ -619,10 +619,12 @@ Task-created original-panel download, SQL and comparison files removed.
   rear (RD-6207 ends 1986, 6208 is SIS only), Competition "new 105 SLR
   calipers" (49 vs 57 not stated), the 105 / 600EX cassettes and 105
   friction shifters, Huret Rival / New Success fronts, Weinmann 570 / 610 /
-  733, Maillard hubs, Sakae stems and seat pins, Sedisport / Sedisport Black,
+  733, other Maillard hubs, Sakae stems and seat pins, Sedisport / Sedisport Black,
   MKS pedals, Brooks / ISCA / Selle Italia saddles, Sugino TPX, SunTour Z,
   Nitto MT1, tyres other than Select.
 - Regression: all 40 other CSVs regenerate with unchanged link counts.
+
+- **Randonneur 18 hub follow-up, 2026-12-06:** linked spec **8860** to Maillard 600 CX **3392**. The catalogue's p. 13 model description names 600 CX and p. 15 gives the matching 36-hole specification. The stored spec keeps the p. 15 wording. [Evidence and application](../../../ingest-component-catalog/references/known-catalogs/maillard.md#600-cx-drilling-and-raleigh-fitment--2026-12-06).
 
 ## 1988 Raleigh (UK) — `1988_raleigh_spec.csv` (11 bikes, 198 specs, 60 linked)
 
