@@ -942,3 +942,7 @@ NewCarrera/Turbo/TurbogelAstral saddles, SR crank and alloy parts lack sufficien
 model/configuration evidence. Uncoded clusters remain under literal Freewheel
 header with NULL links; Shimano freehub matching does not establish a cassette
 code. No speculative component creation or date edits. See [validated catalogue evidence](known-catalogs/motobecane.md#mbk-course-c1991--applied-and-validated-2026-11-20).
+
+### 1987 Miyata Dura-Ace rear hubs and clusters
+
+For the Carbon Tech 5000, Carbon Tech 3000 and Team Miyata, retain the catalogue wording for the rear hub and 13–21T cluster with no component assignment in the generator. Shimano offered that exact gearing on both FH-7400-7 and MF-7400-7. Revisit these six assignments if a model-specific parts list or published view identifies the rear mounting system. [Model chart, maker comparison and live correction status](known-catalogs/miyata.md#seven-speed-dura-ace-on-the-1987-carbon-tech-and-team-bikes)

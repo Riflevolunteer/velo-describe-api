@@ -1366,7 +1366,7 @@ const COMPONENT_OVERRIDES = {
     'sun tour alloy vx': [{ from: 1981, to: 1981, id: 4774 }], // 1981 Raleigh: RD-2200, VX (front FD-1600 VX)
     'suntour "hr"': [{ from: 1985, to: 1985, id: 4702 }], // 1985 Raleigh: quoted spelling of 'suntour hr' (RD-1100 Honor)
     // 1986 Miyata (US catalogue): New Dura-Ace = 7400, New 600 EX = 6207, Deore XT = M700, Z-series / Light Action L-52x, New Cyclone = 1985 RD-6000 / FD-3300.
-    'shimano new dura ace': [{ bike: 'Carbon Tech 5000', from: 1987, to: 1987, id: 4503 }, { bike: 'Carbon Tech 3000', from: 1987, to: 1987, id: 4503 }, { bike: 'Aero Miyata', from: 1987, to: 1987, id: 4503 }, { bike: 'Team Miyata', from: 1987, to: 1987, id: 4503 }, { bike: 'Team Miyata', from: 1985, to: 1985, id: 4503 }, { bike: '1200', from: 1979, to: 1979, id: 7427 }, { from: 1986, to: 1986, id: 4503 }], // RD-7400 (6sp)
+    'shimano new dura ace': [{ bike: 'Carbon Tech 5000', from: 1987, to: 1987, id: 4504 }, { bike: 'Carbon Tech 3000', from: 1987, to: 1987, id: 4504 }, { bike: 'Aero Miyata', from: 1987, to: 1987, id: 4503 }, { bike: 'Team Miyata', from: 1987, to: 1987, id: 4504 }, { bike: 'Team Miyata', from: 1985, to: 1985, id: 4503 }, { bike: '1200', from: 1979, to: 1979, id: 7427 }, { from: 1986, to: 1986, id: 4503 }], // RD-7401 on the seven-speed 1987 builds.
     'shimano deore xt sp': [{ bike: '1000', from: 1985, to: 1985, id: 4489 }, { from: 1986, to: 1986, id: 4489 }], // RD-M700-SP, Superplate (matcher picked the 1994 "Deore XT" row)
     'shimano l 522 sgs': [{ from: 1986, to: 1986, id: 7553 }], // RD-L522-SGS
     'shimano l 523 ss': [{ from: 1986, to: 1986, id: 4518 }], // RD-L523-SS
@@ -1852,7 +1852,6 @@ const COMPONENT_OVERRIDES = {
     'shimano new 105 sealed': [{ bike: '712', from: 1987, to: 1987, id: 3524 }], // 1987 Miyata 712: HB-1050-R / HB-1050-F pair; the chart prints a threaded Z-012 freewheel.
     'shimano new 600ex': [{ bike: 'Carbon Tech 1000', from: 1987, to: 1987, id: 3539 }, { bike: 'Omnium', from: 1987, to: 1987, id: 3539 }, { bike: '912', from: 1987, to: 1987, id: 3539 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour superbe pro': [{ bike: 'Aero Miyata', from: 1987, to: 1987, id: 3617 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano new dura ace': [{ bike: 'Carbon Tech 5000', from: 1987, to: 1987, id: 12951 }, { bike: 'Carbon Tech 3000', from: 1987, to: 1987, id: 12951 }, { bike: 'Team Miyata', from: 1987, to: 1987, id: 12951 }], // 1987 Miyata: FH-7400-6/7 / HB-7400-F; see known-catalogs/miyata.md.
     'shimano 600 ex': [{ bike: '912', from: 1983, to: 1983, id: 3540 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'sunshine pro am': [{ bike: '1200', from: 1983, to: 1983, id: 8983 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour superbe': [{ bike: 'Pro Miyata', from: 1983, to: 1983, id: null }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
@@ -4251,7 +4250,7 @@ const COMPONENT_OVERRIDES = {
     'shimano new 105 sis shifter': [{ bike: '712', from: 1987, to: 1987, id: 6130 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new 600ex sis shifter': [{ bike: 'Carbon Tech 1000', from: 1987, to: 1987, id: 6149 }, { bike: 'Omnium', from: 1987, to: 1987, id: 6149 }, { bike: '912', from: 1987, to: 1987, id: 6149 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new dura ace 6 speed sis shifter': [{ bike: 'Aero Miyata', from: 1987, to: 1987, id: 6164 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano new dura ace 7 speed sis shifter': [{ bike: 'Carbon Tech 5000', from: 1987, to: 1987, id: 6164 }, { bike: 'Carbon Tech 3000', from: 1987, to: 1987, id: 6164 }, { bike: 'Team Miyata', from: 1987, to: 1987, id: 6164 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
+    'shimano new dura ace 7 speed sis shifter': [{ bike: 'Carbon Tech 5000', from: 1987, to: 1987, id: 6165 }, { bike: 'Carbon Tech 3000', from: 1987, to: 1987, id: 6165 }, { bike: 'Team Miyata', from: 1987, to: 1987, id: 6165 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour thumb shifter': [{ bike: 'Ridge Runner', from: 1983, to: 1983, id: 6307 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour ld 1000 shifter': [{ bike: '90', from: 1983, to: 1983, id: 6283 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour pdl m shifter': [{ bike: '610', from: 1983, to: 1983, id: 6264 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
@@ -5571,7 +5570,7 @@ const COMPONENT_OVERRIDES = {
     'shimano silver 13 24t 7 speed': [{ bike: 'Sport SX', from: 1989, to: 1989, id: null }],
     "shimano 105 new cassette 6 speed 14 15 17 19 21 24t": [{ bike: "C153S Jubilé Sport", from: 1986, to: 1986, id: null }], // 1050 family known; cassette text does not identify a separate loaded cassette model. German 1986 p.13.
     'shimano new deore xt 6 speed 13 30t': [{ bike: 'Ridge Runner', from: 1987, to: 1987, id: 1201 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano new dura ace 7 speed 13 21t': [{ bike: 'Carbon Tech 5000', from: 1987, to: 1987, id: 1204 }, { bike: 'Carbon Tech 3000', from: 1987, to: 1987, id: 1204 }, { bike: 'Team Miyata', from: 1987, to: 1987, id: 1204 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
+    'shimano new dura ace 7 speed 13 21t': [{ bike: 'Carbon Tech 5000', from: 1987, to: 1987, id: null }, { bike: 'Carbon Tech 3000', from: 1987, to: 1987, id: null }, { bike: 'Team Miyata', from: 1987, to: 1987, id: null }], // Miyata specifies the gearing only. Both mounting systems fit.
     // 2026-11-06 group-matched cassettes: bike-keyed by the rear-derailleur group.
     'shimano hg 12 28t 7 speed': [{ bike: 'Peregrine', from: 1991, to: 1991, id: 7567 }], // 1991 Bianchi Peregrine, Deore DX: CS-HG70, as the 1990 / 1993 Peregrine
     'suntour 13 28t 7 speed': [{ bike: 'Axis', from: 1989, to: 1989, id: 1224 }, { bike: 'Tangent', from: 1989, to: 1989, id: 11414 }], // Tangent: printed cassette/XC-9010 hub, Edition No.89 p.25 FH-HC10-U7, 13-28T; Axis keeps its existing decision.
@@ -5685,7 +5684,7 @@ const COMPONENT_OVERRIDES = {
     'shimano z 012 silver 6 speed 13 24t': [{ bike: '712', from: 1987, to: 1987, id: 7209 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new 600ex 6 speed 13 24t': [{ bike: 'Carbon Tech 1000', from: 1987, to: 1987, id: 2218 }, { bike: 'Omnium', from: 1987, to: 1987, id: 2218 }, { bike: '912', from: 1987, to: 1987, id: 2218 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new dura ace 6 speed 13 21t': [{ bike: 'Aero Miyata', from: 1987, to: 1987, id: 2221 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
-    'shimano new dura ace 7 speed 13 21t': [{ bike: 'Carbon Tech 5000', from: 1987, to: 1987, id: 1204 }, { bike: 'Carbon Tech 3000', from: 1987, to: 1987, id: 1204 }, { bike: 'Team Miyata', from: 1987, to: 1987, id: 1204 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
+    'shimano new dura ace 7 speed 13 21t': [{ bike: 'Carbon Tech 5000', from: 1987, to: 1987, id: null }, { bike: 'Carbon Tech 3000', from: 1987, to: 1987, id: null }, { bike: 'Team Miyata', from: 1987, to: 1987, id: null }], // Miyata specifies the gearing only. Both mounting systems fit.
     'suntour pt6s 14 32 teeth': null, // 1983 Miyata 100: PT-series code, not PN-6000 / PS-6000 7813 (SunTour No. 61 lists PT-5000 Perfect 5-speed and PT-6100/6200/6300 as separate models; no PT-6000). Unlinked 2026-12-04; see known-catalogs/miyata.md.
     'suntour pt6s 14 28 teeth': null, // 1983 Miyata 110 and 90: PT-series code, not PN-6000 / PS-6000 7813 (SunTour No. 61 lists PT-5000 Perfect 5-speed and PT-6100/6200/6300 as separate models; no PT-6000). Unlinked 2026-12-04; see known-catalogs/miyata.md.
     'suntour pt5s 14 32 teeth': [{ bike: '210', from: 1983, to: 1983, id: 2245 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
@@ -7126,6 +7125,17 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
               rowSpecs.push(
                 { ...source, label: 'Front Brake', matched: { component_id: 983 } },
                 { ...source, label: 'Rear Brake', matched: null }
+              );
+              continue;
+            }
+            if (filename === '1987_miyata_spec.csv' && label === 'Hubs' &&
+              ['Carbon Tech 5000', 'Carbon Tech 3000', 'Team Miyata'].includes(title) &&
+              normalizeForMatch(part.valueText) === 'shimano new dura ace') {
+              // Both seven-speed Dura-Ace rear assemblies share the HB-7400-F front.
+              const source = { rawLabel: labels[i], valueText: part.valueText };
+              rowSpecs.push(
+                { ...source, label: 'Front Hub', matched: { component_id: 7208 } },
+                { ...source, label: 'Rear Hub', matched: null }
               );
               continue;
             }

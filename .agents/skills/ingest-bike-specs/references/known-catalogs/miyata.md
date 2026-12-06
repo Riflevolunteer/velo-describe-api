@@ -1117,3 +1117,16 @@ are preserved; component fields/dates remain unchanged. This supersedes the prio
 no global F-suffix stripping or B105/Mod. 55 equivalence. The F suffix itself is
 not decoded by the reviewed sources; the scoped matching judgement was part of
 user approval. [Original pages, exact IDs and validation](../../../ingest-component-catalog/references/known-catalogs/nitto.md#miyata-mod-55-linking-follow-through--2026-11-20-applied-and-validated).
+
+### Seven-speed Dura-Ace on the 1987 Carbon Tech and Team bikes
+
+The 1987 US chart, source 407, specifies seven-speed New Dura-Ace SIS for the Carbon Tech 5000, Carbon Tech 3000 and Team Miyata. The neighbouring Aero Miyata column specifies six speeds. In its seven-speed Dura-Ace table Shimano lists RD-7401 and SL-7401. Both rear assemblies in that table use HB-7400-F at the front. Both offer exactly 13–14–15–16–17–19–21 teeth, so even the complete sprocket sequence would leave the rear mounting system unresolved. [Miyata model chart, PDF p. 26](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2087.pdf#page=26) · [Shimano, August 1986, scan 8](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1986_scan_08_main_image.jpg)
+
+| Specs in model order (5000, 3000, Team) | Verified live before correction | Prepared change |
+| --- | --- | --- |
+| 22046, 22068, 22134 | RD-7400 (4503) | RD-7401 (4504) |
+| 22047, 22069, 22135 | SL-7400 (6164) | SL-7401 (6165), covering all four mounting variants |
+| 22048, 22070, 22136 | CS-7400-7 (1204) | Clear the link and retain the printed gearing |
+| 22056, 22078, 22143 | Combined cassette hub pair (12951) | Keep these IDs for the HB-7400-F front (7208) and add an unlinked rear spec with the same raw label, text and source |
+
+The generator comparison across 120 loaded catalogues isolated the six changed control links, three cleared cluster links and three hub splits to these bikes. All 14 tests passed. The live correction awaits approval.
