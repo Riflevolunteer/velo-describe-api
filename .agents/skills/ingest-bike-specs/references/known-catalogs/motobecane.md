@@ -1842,6 +1842,21 @@ Live readback confirmed that **23025** still links to **4705** under the wording
   SunTour V-GT Luxe bikes (Tandem, Mirage, Grand Touring) — see 1974 note.
   208 -> 205 specs.
 
+### 1975 Grand Touring and Grand Jubilé Weinmann H.P. rims — 2026-12-06
+
+The specification table prints the same `WHEELS` cell for the Grand Touring and Grand Jubilé: `WEINMANN H. P. alloy, knurled sides 27" x 1¼", MICHELIN high pressure tires`. Read from the scan. Specs **4001** (bike 50) and **4003** (bike 51) link to **5204**, Weinmann 210 H.P. [Specification table](https://ebykr.com/wp-content/uploads/2026/11/ebykr-motobecane-catalog-about-1975-p15-scaled.webp).
+
+Weinmann's US importer catalogue of the period, printed p. 11, lists two high-pressure rims in 27 × 1¼ inch. Read from the scan:
+
+| Entry | Printed name | Section | Other printed detail |
+| --- | --- | --- | --- |
+| 210 | `210 H. P.` | 18 / 24,5 mm | `Dimpled countersunk Spoke Holes`, `Knurled sides`, 32, 36 and 40 holes |
+| 256 | `256 Alesa H. P.` | 17 / 23,5 mm | 32, 36 and 40 holes |
+
+`Knurled sides` appears on the 210 entry only, and the 210 is the entry named `H. P.` without `Alesa`. Motobécane's cell repeats the 210 entry's name, size and surface wording. Other US tables word the 256 differently: Raleigh's 1974–76 tables print `Narrow Section Alesa High Pressure Alloy` on the specs linked to it, and Motobécane's own 1978 tables print `WEINMANN 256 alloy`. The two links to 5204 are verified at the level of the catalogue wording. [Weinmann US catalogue, p. 11](https://labibleduvelocataloguesweinmann.blogspot.com/p/weinmann-1975.html).
+
+Limits. The Motobécane table prints no rim number or width. The printed p. 7 portrait and its drivetrain inset are too coarse to show the spoke bed. The record for **7928** also carries `knurled sides`. That wording does not come from this catalogue's 256 entry; its origin was not traced here, and the January 1963 listing was not re-read. A printed rim number or width for either 1975 model would supersede this reading. No database change. [Grand Touring page](https://ebykr.com/wp-content/uploads/2026/11/ebykr-motobecane-catalog-about-1975-p09-scaled.webp).
+
 ### 1975 Grand Record Atom freewheel finish — 2026-12-05
 
 The Grand Record specification table prints `ATOM 14-26`. On printed p. 9, the full-bike photograph and the inset both show dark sprockets next to a bright Nuovo Record derailleur. The inset gives a clear finish comparison. The freewheel face is partly hidden by the dropout and chainstay. Raleigh's 1973 US parts list, H-18, gives a period Atom five-speed with these endpoints, 14/16/19/22/26T under stock 134692 and part reference `532/926`. The Raleigh listing identifies a retail combination. Motobécane gives only the endpoints in its table. [Grand Record photo, PDF p. 11](https://velobase.com/CatalogScans/Motobecane/1975_Motobecane_catalog.pdf#page=11) · [Motobécane specification table, PDF p. 15](https://velobase.com/CatalogScans/Motobecane/1975_Motobecane_catalog.pdf#page=15) · [Raleigh H-18](https://threespeedhub.com/wp-content/uploads/2013/06/Raleigh-Parts-and-Accessories-1973-US.pdf#page=111).

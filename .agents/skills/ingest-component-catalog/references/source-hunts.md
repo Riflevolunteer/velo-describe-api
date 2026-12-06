@@ -1245,6 +1245,20 @@ Task-owned downloads/renders removed after recording their source URLs.
 
 **Gipiemme follow-up, 2026-12-03.** The [Battaglin model sheets and portrait comparison](../../ingest-bike-specs/references/known-catalogs/battaglin.md#gipiemme-sprint-seatposts-and-marostica-rear-derailleur--2026-12-03) resolve the brake-versus-derailleur reading and support preparing links from the three photographed Sprint seatposts to 600DD and from the Marostica rear derailleur to 800DS. [Numbered Gipiemme references](known-catalogs/gipiemme.md#battaglin-sprint-model-cross-reference--2026-12-03).
 
+### Ebykr archive sweep for held identities — 2026-12-06
+
+Checked previously unused Ebykr library documents against held items, from the archive's transcriptions unless a scan is cited in the linked notes. The archive's maker filter, `https://ebykr.com/catalog-archive/?em=<maker>`, lists period advertisements that the main index omits. Results:
+
+- **Sturmey-Archer KB-4 2730 / KS5 2731:** the transcriptions of the September 1931 `K` and `K.C.` hub catalogue and the catalogue attributed to about 1939 give no legend for the `KB-4` or `KS5` markings.
+- **Cinelli `Giro d'Italia 25`:** the Manubri folder, the two catalogues attributed to about 1975 and the Laser catalogue attributed to about 1988 list the Giro d'Italia bend by model number and width. None keys a `25` suffix.
+- **Idéale Elaedy/Nortex crosswalks:** the Tron & Berthet spare-parts tariff prices rails, crescents, tension parts and chariots. It lists no saddle model numbers.
+- **CLB Course CS1/CS2:** the October 1955 *L'Officiel du cycle* advertisement labels a small outline lever drawing `COURSE C.S 2`; the same label is broken in the November 1954 printing. The 1950, 1952, 1953 and 1957 advertisements show no coded lever.
+- **Super Champion Course 4800/4801:** the 1934, 1935, 1938, 1949 and 1951 advertisements name Professionnel, Grand Sport, Mondial, Sport, Tour de France and O.E. types. None is a drawing labelled Standard Course.
+- **Simplex Rigidex 35:** the November 1953 and November 1954 *L'Officiel du cycle* advertisements name no Rigidex model. See also the [British price list check](known-catalogs/simplex.md#rigidex-fitment-and-specimen-follow-up--2026-12-02).
+- **Huret 600 2382 and Svelto 4294:** the October 1966 *Le Cycle* advertisement draws the Allvit and Svelto rears only; the 1961 and 1957 items show no 600 front.
+- **1988 Raleigh Randonneur 18061:** the archive transcribes the 1988 Lightweights specification table as illegible at its scan size.
+- **1983 Team Miyata 21800:** the archive's 1983 Miyata catalogue text gives no speed count for the model.
+
 ## Brügelmann missing editions — 2026-11-19 source hunt
 
 **1990 and 1984 text recovered, 2026-12-05.** The Wayback Machine holds the old Velopedia pages for both of Heinz Fingerhut's Brügelmann scans, and each archived page embeds the catalogue's complete recognised text. The scans themselves were not recovered.
