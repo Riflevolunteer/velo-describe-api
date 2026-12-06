@@ -1,5 +1,11 @@
 # Sakae Ringyo (SR) catalogs processed so far
 
+## D-5SP axle lengths — 2026-12-07
+
+SR catalogue No. 18 gives 123 mm for the Super Apex D-5SP. The 1994 SR replacement-axle table gives 127.5 mm. Sutherland’s 70 mm shell table specifies 55 mm between the shoulders and 37.5 mm at the right end. The double asterisk on the D-5SP row explicitly flags conflicting manufacturer figures for the left end, 30.5 or 35 mm. These yield 123 and 127.5 mm respectively. This reconciles the published dimensions. It does not establish production dates for two physical variants. [SR No. 18, Super Apex](https://equusbicycle.com/bike/sakae/catalog18/pdf/sakaecatalog18_%204.pdf) · [1994 SR manual, printed p. 33](https://www.bikecatalogs.com/download/2243#page=35) · [Sutherland’s Handbook, sixth edition, D-5SP row and footnote](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=68)
+
+Updated 12874 to retain the 1994 D-5H (116 mm) and D-5SP (127.5 mm) listing and identify the 123 mm No. 18 figure and the conflicting left-end dimensions. Live readback confirmed the description, original source and zero bike links. The guarded update changed zero rows on replay. For the other 1994 fitments, the handbook uses the nut-type markings 3L and 3U. Its separate D-3U footnote concerns a bolt-type axle. A keyed SR drawing or marked N-3L and N-3U specimens are still needed to establish the exact fits. [68 mm spindle tables](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=66)
+
 ## Brand-level link demand and source search — 2026-12-05 (read-only)
 
 A read-only pass listed every unlinked bike spec naming SR, Sakae or Ringyo and classified it with the `/linkCoverage` classifier. Counts are live figures for this date and exclude the values already in the reviewed-unlinked registry.

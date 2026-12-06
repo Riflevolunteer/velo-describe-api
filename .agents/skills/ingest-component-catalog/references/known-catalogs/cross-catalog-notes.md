@@ -3133,6 +3133,21 @@ and validated. Only 5145's physical/model evidence remains missing. Huret
 and is not a newly recovered scan. Manual Belleri/Pelissier/Weinmann
 candidates still require comparable measurements/model evidence.
 
+## Belleri handlebar markings and Pélissier hub dates — 2026-12-07
+
+The two silver Belleri bars share a shield in a wreath on one side. The BF monogram on the opposite side distinguishes the photographed stamps. The previous descriptions of all six specimens below consisted of the component title followed by “, France”.
+
+| Component | Evidence recorded in the live description |
+| --- | --- |
+| 2791 | Polished alloy, listed at 40 cm wide with a 25 mm clamp. The BF monogram is in a diamond. The opposite side has the shield in a wreath beside an oval decal. [Both markings](https://www.velobase.com/CompImages/Handlebars/6BA46899-FCDF-42DE-8BEE-95E46C2A0643.jpeg) |
+| 2792 | Anodised alloy, listed in 39 and 42 cm widths with a 25 mm clamp. The BF monogram itself is in a wreath, with a separate shield in a wreath on the opposite side. [BF monogram](https://www.velobase.com/CompImages/Handlebars/28AB2DE7-1A1D-4812-94CC-7D8044089FFB.jpeg) · [Shield](https://www.velobase.com/CompImages/Handlebars/EC3C85EE-C5FC-4F74-B928-9EA4B93D9CD3.jpeg) |
+| 2793 | Black anodised alloy, listed at 40 cm. The faint shield and oval Belleri decal are visible. Clamp diameter and bend dimensions are unknown. [Markings](https://www.velobase.com/CompImages/Handlebars/FCB79649-ABDE-4674-871E-31FFDD68299A.jpeg) |
+| 3457 | Steel low-flange front and threaded rear pair, twin birds over CP on the shell, listed without oil holes. [Shell stamp](https://www.velobase.com/CompImages/Hubs/292AA0C4-7AFC-488C-A26E-A9B2AEF6B5CB.jpeg) |
+| 3458 | Oil holes with retaining clips, listed as 36-hole with 115 mm rear spacing and a three- or four-speed freewheel. The source gives 1909 into the 1940s. Kept the 1909 start, cleared the exact 1940 end and retained the decade in prose. [Specimen listing](https://www.velobase.com/Pages/ViewComponent.aspx?ID=85C489AE-1AB4-4B65-A261-7034D1DA4602) |
+| 3459 | Steel 36-hole pair. The source attributes it to the early 1930s, with no precise endpoints. Cleared both 1930 fields and retained the attribution in prose. Its shell bears the Pélissier name under the birds. CP appears on the box, which describes an extra-light steel racing hub. [Listing](https://www.velobase.com/Pages/ViewComponent.aspx?ID=36C772EF-237C-4DAF-9EC7-C2F7A25CC9AF) · [Shell](https://www.velobase.com/CompImages/Hubs/BD456869-8759-4B55-93BC-BF7368ED84EA.jpeg) · [Box](https://www.velobase.com/CompImages/Hubs/A87E62C7-5418-4BFA-9C02-B27F612E95FC.jpeg) |
+
+Different BF stamps establish a marking difference. A common model or bend still requires comparable geometry or a maker cross-reference. Pélissier 3457 and 3459 still lack comparable shell, flange and cone measurements or a model key. The six guarded updates affected six rows and zero on replay. Readback confirmed the descriptions, dates and source IDs. All six had zero bike-spec links. The before/after comparison of 25,261 bike specs across 120 catalogues was identical.
+
 ## Manual duplicate additional-photo review — 2026-11-19
 
 User requested a fresh look at the remaining Belleri, Pelissier and Weinmann
