@@ -1,5 +1,18 @@
 # EDCO catalogue reconciliation
 
+## Competition bottom bracket specimens 53 and 54 — 2026-12-06
+
+| ID | Previous description | Verified replacement |
+| --- | --- | --- |
+| 53 | Edco Competition, Switzerland, 291 grams | Swiss-made, adjustable on both sides. The specimen listing reports a 122 mm steel ISO square-taper spindle, a cup marked 34.8 x 24 and a weight of 291 g. |
+| 54 | Edco Competition (triple), Switzerland, 291 grams | Swiss-made triple, listed as model 65543 with a steel ISO square-taper spindle and a cup marked 36 x 24. The listing gives 291 g. The original box specifies sealed ball bearings. |
+
+The two specimen listings report different adjustable-cup markings. The triple listing identifies model 65543, and the instruction inside its original box specifies greased, sealed precision ball bearings. The photo shows the box interior. The model number comes from the listing. The triple page repeats the other entry’s 122 mm wording, so the new description attributes that length only to the specimen in 53. [53 specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=0a807b4c-e642-40fd-bd4a-f621acb2b1e5) · [54 specimen](https://velobase.com/Pages/ViewComponent.aspx?Enum=119&ID=e136e4d5-dc2f-4a85-8050-b8d1c02fc695) · [54 box photograph](https://www.velobase.com/CompImages/BottomBrackets/1924F4CD-A32E-4CDA-9656-F17387EA1680.jpeg).
+
+Sutherland’s table lists a 116 mm double and a 120 mm triple for 68 mm shells. It gives no Edco order code for either. The 1994 brochure’s 114 mm offering and the handbook lengths remain separate from the two specimens. [Sutherland’s, PDF p. 97](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=97).
+
+Two guarded description updates applied. Replay affected zero rows. Live readback matched both replacements and confirmed the original titles, specimen source identifiers, source 1, open dates and zero bike links. To reverse, guard on the verified replacements and restore the previous descriptions above.
+
 ## Coded Competition headset configurations — applied and validated 2026-11-21
 
 Re-read the manufacturer photographs linked in the specimen review below.

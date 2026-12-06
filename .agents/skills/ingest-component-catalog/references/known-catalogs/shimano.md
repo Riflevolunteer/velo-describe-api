@@ -3836,6 +3836,8 @@ The two VeloBase records behind **3537** "FH-6207, 600EX (Cassette hub)" and **3
 
 ## Black 14–34T Uniglide spares — 2026-11-22
 
+**Active-list review, 2026-12-06.** The source gallery for 1196 still contains only the assembled cassette photo cited below. The owner reports five speeds, 14–34T and 3.3 mm spacers. Live readback confirms that the description attributes the measurements, both dates are open and no bike spec links to this row. Retain it as a five-speed Uniglide specimen. Reopen the service-part comparison if original packaging, a readable sprocket stamp or a distinguishing disassembled view surfaces. [Specimen record](https://www.velobase.com/Pages/ViewComponent.aspx?ID=F0C65E0F-8C6A-4209-B74E-AB469ABC4A41).
+
 The [FH-6207-5 parts sheet](https://si.shimano.com/de/pdfs/ev/FH-6207-5-0606/EV-FH-6207-5-0606A.pdf)
 dated 16 November 1984 (`8411-U606A`) lists black threaded 14T **357 1410**
 and black 34T **357 3432-1** for New 600EX five-speed. Its spacer A/B codes
