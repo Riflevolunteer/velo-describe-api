@@ -74,6 +74,7 @@ const REVIEWED_UNLINKED = [
   { label: 'Stem', value: 'Sakae RY, 80 mm (510) / 90 mm (530, 550)', ...y(1985), reason: 'only 1974 RY-70/90/110 and 1982 RY2 rows', ref: at('stems') },
   { label: 'Stem', value: 'TTT Grand Prix', from: 1970, to: 1971, reason: 'only 1960/1964/undated Gran Prix Special rows', ref: at('stems') },
   // Handlebars
+  { label: 'Handlebars', value: 'SR SC-713 (Northroad for Mixte)', bike: '90', ...y(1983), reason: 'the frame styles use different handlebar bends', ref: at('handlebars') },
   { label: 'Handlebars', value: 'SR CTSD', bike: '100', ...y(1986), reason: 'nearest 7888 CTD is a different code', ref: at('handlebars') },
   { label: 'Handlebars', value: 'Franco Italia, blue Benotto tape', ...y(1989), reason: 'Philippe 2897 (1970-82) or Milremo 2868 (1984)', ref: at('handlebars') },
   { label: 'Handlebars', value: 'CTA alloy randonneur bars, white Bike Ribbon tape', ...y(1989), reason: '2782 ATAX CTA is a racing bend', ref: at('handlebars') },

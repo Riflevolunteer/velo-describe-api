@@ -3940,6 +3940,10 @@ const COMPONENT_OVERRIDES = {
     'cinelli alloy bend': [{ from: 1982, to: 1982, id: 2804 }], // Team Replica 12 / Gran Sport 12: Cinelli 65 Criterium
     'shimano dura ace alloy engraved': 2917, // Road Ace (600 AX bike): Shimano HD-7300, Dura-Ace AX
     'sr ctsd': [{ bike: '100', from: 1986, to: 1986, id: null }, { bike: '112', from: 1987, to: 1987, id: null }], // Miyata specifications; CTSD is distinct from CTD.
+    // Miyata lists the SR Special by code. The 1983 90 specifies a different bend for the mixte.
+    'sr sc 713': [{ from: 1983, to: 1983, id: 7893 }],
+    'sr sc 713 steel': [{ from: 1984, to: 1984, id: 7893 }],
+    'sr sc 713 northroad for mixte': [{ bike: '90', from: 1983, to: 1983, id: null }],
     'sr ctd': 7888, // Sakae/Ringyo (SR) CTD, Custom Double Tube (SR No. 18; 1987 Bianchi)
     // Ambiguous between "Cinelli 67 Pista" and "Cinelli 67 Pista (old
     // logo)"; a 1973 catalog predates the logo change.

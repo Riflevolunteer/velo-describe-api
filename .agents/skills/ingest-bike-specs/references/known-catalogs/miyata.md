@@ -550,7 +550,7 @@ labels on 20322, and revert the corresponding generator changes.
   CTC-5SD2 / SNS-5SG cranks; Dia-Compe DC-980 / DC-981 / GX-500N / DC-730,
   NGC-200 / 200H, PN-157 / 161 / 280 / 281, 165 levers; Araya 16A3 / 18;
   SR P5 / P5B / P6B posts; Tange Levin Sealed / Tange-ST; SR
-  Randonneur / Custom / SC-713 / MTB bars, Nitto B-902; MKS AR-Road /
+  Randonneur / Custom / MTB bars, Nitto B-902; MKS AR-Road /
   AR-Road 2 / PT-7, SR SP-513; Ariake saddles (no rows). CR-2 / Model-33
   linked 2026-11-16 after the MKS rows were widened (see mks.md).
 - Regression: all 89 other CSVs regenerate byte-identical.
@@ -609,7 +609,7 @@ labels on 20322, and revert the corresponding generator changes.
   161 / 165 / 280 levers; Dia-Compe 500; SR CT-P5 / P5A / P5B / P6B posts;
   SR CTC-5SD2 (row is 5SD2AH); Sugino TAT; RH-4600 hub; MKS AR Road /
   CR-2 / 33, SunTour Oval Black pedals; Ariake saddles; SR / CT / Royal /
-  AEROX stems; Nitto B92, SR SC-713 bars (no rows).
+  AEROX stems; Nitto B92 bars (no rows).
 - Regression: all 91 other CSVs regenerate byte-identical.
 
 ### 1982 and 1983 912 rear assemblies
@@ -631,6 +631,12 @@ The 1981 and 1982 Team Miyata specification tables expressly list Dura-Ace EX Fr
 **Applied and validated on approval.** Specs **20636**, **20846**, **21793** and **21098**, from sources **402**, **403**, **406** and **404** respectively, changed from display label **36** (Freewheel) and raw label `Freewheel` to **48** (Cassette) and `Cluster`. All retain the spec IDs, printed values, sources and Dura-Ace EX cassette-family link **1210**, whose description records a separate 13–23T specimen. The existing CSVs use Freewheel, and the generator corrects the label for the exact model, file and cluster wording.
 
 The update changed four rows and replay changed zero. Database readback and the local `/bikedetail` responses verified one linked Cassette per bike. Across 118 loaded catalogues and 24,877 specs, the generator comparison matched the baseline, including the same 15 existing proposed link removals. The integrity check found zero errors and cleared exactly four Freewheel-label review flags. All 14 test suites passed. To reverse, verify the current labels, printed values, component and source IDs before restoring label 36 and raw label `Freewheel`, then revert the four rules in the generator.
+
+### SC-713 handlebar fitments — 2026-12-07
+
+The US 1983 handlebar tables for the 110 and 100 name SR SC-713. The Canadian 1984 table lists SC-713 Steel for the 100, 90 and Sport-10. These match the existing SR Special, component **7893**. Set 1983 specs **21981 / 22001** and 1984 specs **21366 / 21387 / 21408** from NULL to 7893. The 1983 Model 90 table specifies a different bend for the mixte, so **22021** retains both printed fitments and a NULL link. [1983 tables, PDF pp. 15–17](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2083.pdf#page=15) · [1984 table, PDF p. 25](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2084.pdf#page=25) · [SR model and dates](../../../ingest-component-catalog/references/known-catalogs/sakae-ringyo.md#sc-713-special-handlebar--2026-12-07).
+
+Readback confirmed the five links, the compound NULL and the 1980–1986 range on 7893. Replay affected zero rows. Across 120 catalogues the preview gained just those five links. After loading, only the 14 pre-existing differences remained. The integrity report returned zero errors.
 
 ### 90 brake lever 164 and 164G evidence — 2026-12-04
 

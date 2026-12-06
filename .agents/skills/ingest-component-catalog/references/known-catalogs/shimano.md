@@ -1,5 +1,13 @@
 # Shimano catalogs processed so far
 
+## Bottom bracket description cleanup — 2026-12-07
+
+Removed the full title and its following comma-space from 30 descriptions. The remaining text begins with `Japan` in every case. To reconstruct each previous description, prefix the verified description with its title and comma-space.
+
+Component IDs: 122, 123, 126, 127, 128, 133, 7144, 7145, 7150, 7178, 7196, 7197, 7446, 7469, 7471, 7503, 7504, 7505, 7506, 7524, 7525, 7528, 7543, 7583, 7663, 7677, 7678, 7679, 7683, 7725.
+
+The guarded update affected 30 rows and replay affected zero. Exact readback verified every description suffix, title, brand, category, date range, source reference and search-text checksum. Spec 818 still links to bottom bracket 126, the only bike-spec link in this batch.
+
 ## CS-6208-6 start year from the August 1986 FH-6208-R listing — applied 2026-12-06
 
 Shimano's August 1986 catalogue (source 74, 1987 model year) lists the six-speed sprockets inside the `FH-6208-R (Rear Hub) / HB-6207-F (Front Hub)` entry on [scan 13](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1986_scan_13_main_image.jpg). It prints `Teeth: Threaded Sprocket; 12 ~ 26T., Spline Sprocket; 28T., 30T., 32T., 34T.` and four standard six-speed combinations: `12, 13, 14, 15, 16, 17T`, `12, 13, 15, 17, 19, 21T`, `13, 14, 15, 16, 17, 18T` and `13, 14, 15, 17, 19, 21T`. The entry gives no CS code. The December 1987 catalogue (source 76) is the first to name CS-6208-6. The last combination is the one Raleigh prints for the 1987 Road Ace 12, spec **8718**.

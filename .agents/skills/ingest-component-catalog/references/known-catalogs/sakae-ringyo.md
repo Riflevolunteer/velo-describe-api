@@ -1,5 +1,9 @@
 # Sakae Ringyo (SR) catalogs processed so far
 
+## SC-713 Special handlebar — 2026-12-07
+
+SR's August 1980 P-5 and September 1982 P-7 list the Special SC-713, the 530 g steel drop bar recorded as SC in component **7893**. The 1986 Bridgestone catalogue identifies the SC-713 on the 200 and 100. Extended `year_to` from 1982 to 1986 on that evidence, retaining the 1980 start and maker source 123. The later year records documented fitment. [P-5 catalogue](http://cyclespeugeot.web.fc2.com/reminiscence/sakae80.html) · [Bridgestone 1986, printed pp. 19–20](https://ebykr.com/library/bridgestone-bicycle-catalogue-1986/) · [Five Miyata fitments and validation](../../../ingest-bike-specs/references/known-catalogs/miyata.md#sc-713-handlebar-fitments--2026-12-07).
+
 ## D-5SP axle lengths — 2026-12-07
 
 SR catalogue No. 18 gives 123 mm for the Super Apex D-5SP. The 1994 SR replacement-axle table gives 127.5 mm. Sutherland’s 70 mm shell table specifies 55 mm between the shoulders and 37.5 mm at the right end. The double asterisk on the D-5SP row explicitly flags conflicting manufacturer figures for the left end, 30.5 or 35 mm. These yield 123 and 127.5 mm respectively. This reconciles the published dimensions. It does not establish production dates for two physical variants. [SR No. 18, Super Apex](https://equusbicycle.com/bike/sakae/catalog18/pdf/sakaecatalog18_%204.pdf) · [1994 SR manual, printed p. 33](https://www.bikecatalogs.com/download/2243#page=35) · [Sutherland’s Handbook, sixth edition, D-5SP row and footnote](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=68)
