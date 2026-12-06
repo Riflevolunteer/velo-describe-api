@@ -1277,6 +1277,17 @@ Checked previously unused Ebykr library documents against held items, from the a
 
 ## Brügelmann missing editions — 2026-11-19 source hunt
 
+**1990 component page map, 2026-12-07.** The [archived Velopedia record](https://web.archive.org/web/20260615024457/https://www.velopedia.online/Document/Show/2280) yielded 589 page blocks. The following are one-based scan positions sampled from the recognised text, for locating component listings when the images surface.
+
+| Component section | Sample scan positions |
+|---|---|
+| Wheels, tyres and rims | 65 (wheels), 70 (Continental Grand Prix), 80 (Michelin Hi-Lite Road), 150 (Mavic tubular rims) |
+| Brakes, chains and bars | 120 (Weinmann Alpha), 160 (D.I.D. Sport chain), 180 (DH Bar) |
+| Hubs and saddles | 195–196 (hubs), 200 (hub parts, printed p. 201), 235 (Idéale saddles) |
+| Shifting and drivetrain | 250 (Sachs Rival and New Success), 251 (Sturmey-Archer five-speed, printed p. 252), 255 (Bullet shifter), 285 (triple cranks), 306 (Helicomatic clusters, printed p. 307) |
+
+On scan 306 the OCR gives a six-sprocket progression with 13 twice and a decrease from 20 to 13. The printed tooth counts, stock codes and table alignment still need the images. The archived record embeds the text and links to a separate public preview. The [Rennrad-Geschichten download collection](https://www.rennrad-geschichten.de/google81f6dbe480740ded-html/alte-kataloge/br%C3%BCgelmann/) stops at 1982. No 1990 interior images were recovered or component changes applied in this pass.
+
 **1990 and 1984 text recovered, 2026-12-05.** The Wayback Machine holds the old Velopedia pages for both of Heinz Fingerhut's Brügelmann scans, and each archived page embeds the catalogue's complete recognised text. The scans themselves were not recovered.
 
 | Edition | Archived page | Velopedia record | Cover |
