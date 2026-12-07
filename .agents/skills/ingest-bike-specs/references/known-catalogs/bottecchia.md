@@ -10,7 +10,7 @@ Ingested from the [six-page Ebykr edition](https://ebykr.com/library/bottecchia-
 | 3 | Team 92 | 0516 500 | 17 | 2 | 5226 rims, 5250 saddle |
 | 4 | Tour | 0529 530 | 16 | 7 | 4108 rear derailleur, 565 brakes, 1487 crank, 3700 pedals, 5077 rims, 6835 tyres, 5524 saddle |
 | 4 | Champion du Monde | 0537 500 | 16 | 6 | 4173 rear derailleur, 591 brakes, 1518 crank, 3721 pedals, 4951 rims, 6835 tyres |
-| 5 | Competizione | 0538 505 | 16 | 7 | 2467 and 4455 derailleurs, 6133 shifters, 960 brakes, 1782 crank, 3527 hubs, 9498 tyres |
+| 5 | Competizione | 0538 505 | 16 | 9 | 2467 and 4455 derailleurs, 6133 shifters, 960 brakes, 1782 crank, 7567 cassette, 3527 hubs, 3955 pedals, 9498 tyres |
 | 5 | Europa 95 | 0538 600 | 15 | 5 | 2634 and 4745 derailleurs, 1039 brakes, 4004 pedals, 9498 tyres |
 | 6 | Giro d’Italia | 0532 510 | 13 | 1 | 9499 tyres |
 
@@ -18,7 +18,7 @@ Maintained input: `bike_specs/1991_bottecchia_it_spec.csv`. Sizes and weights co
 
 The Maximum's Record double and illustrated down-tube controls with 16 total speeds support the 8-speed Syncro family 12900. Page 3 prints Open CD 4, corresponding to Mavic Open 4 CD. Tour shows a silver short-cage Chorus rear, Monoplaner calipers and strapped pedals. The Champion's Lamda spelling corresponds to the Lambda road rim family, and the period Xenon rear is F010. Competizione's printed 105,5 group, seven rear sprockets implied by its 14-speed double, down-tube controls and photos support the 105SC double configuration. Its front derailleur link covers both mounts. Europa 95 shows GPX road mechs, side-pulls and toe-clip pedals. [Campagnolo January 1991 range](../../../ingest-component-catalog/references/known-catalogs/campagnolo.md#campagnolo-range-brochure-gb-edition--january-1991-campy1991_groups-16-thumbnails) · [Shimano 1991 brochure](https://vintagecannondale.com/cannondale/shimano/Shimano91e.pdf) · [SunTour 1991 catalogue](https://sscycleworks.com/galleries/bike-museum/SunTour-91-catalog-compressed.pdf).
 
-Source **629** contains bikes **1570–1576** in the table order above. Live readback matched every bike field and all **109 specifications**, including the original labels, values, source and **32 component links**. Replaying all 303 SQL statements changed zero rows. The link comparison covered 121 catalogues and reproduced the 14 pre-existing findings. All 14 test files passed.
+Source **629** contains bikes **1570–1576** in the table order above. Initial live readback matched every bike field and all **109 specifications**, including the original labels, values, source and **32 component links**. Replaying all 303 SQL statements changed zero rows. The link comparison covered 121 catalogues and reproduced the 14 pre-existing findings. All 14 test files passed.
 
 The March 1991 specifications extend four component records through 1991. This is the latest documented fitment in this edition. The previous end year was 1988 in all four cases. Each record now cites source 629.
 
@@ -30,6 +30,31 @@ The March 1991 specifications extend four component records through 1991. This i
 | 9499 Michelin Super Elan | Giro d’Italia, p. 6 | 27386 | 309 |
 
 Live readback confirmed all four date ranges and five fitments. Replay affected zero rows. The whole-database audit cleared exactly these five date conflicts and reported zero errors. The generated-link comparison reproduced the prior findings across 121 catalogues.
+
+### Competizione cassette and pedals — 2026-12-07
+
+The black-and-green Competizione (article `0538 505`, bike **1574**,
+source **629**) has `Shimano 105,5 14 V` printed across the group line,
+including `ruota libera`, hubs and pedals. The photograph shows two
+chainrings and toe clips with straps. Shimano's 1991 105SC chart pairs the
+seven-speed FH-1055 freehub with the seven-speed **CS-HG70** (**7567**).
+The same column lists **PD-1055** (**3955**) and clipless **PD-1056**,
+which the photographed toe clips distinguish. The cassette's tooth
+combination remains unverified. [Bottecchia catalogue, p. 5](https://ebykr.com/library/bottecchia-1991-catalog/#p5) ·
+[Shimano 1991 chart, PDF p. 26](https://vintagecannondale.com/cannondale/shimano/Shimano91e.pdf#page=26).
+
+**Applied on user approval, 2026-12-07.** Linked spec **27353** to **7567**
+and moved it from Freewheel to Cassette in place. Its raw label is
+`Ruota libera` and its value is `Shimano 105SC CS-HG70, 7-speed Hyperglide`.
+Linked pedal spec **27355** to **3955** with value
+`Shimano 105SC PD-1055 with toe clips and straps`. Both rows previously
+had value `Shimano 105,5` and a NULL component ID. Live readback verified
+the original spec IDs and source 629, the correct component categories
+and one row per label. The SQL updated two rows and replay changed zero.
+The live mapping comparison reproduced the baseline findings across 121
+catalogues and 25,363 specs. All 14 test files passed with the generator change.
+To reverse, first verify the applied fields, then restore the previous
+values and NULL links and set 27353's label and raw label to `Freewheel`.
 
 ## US edition III, September 1972 — loaded 2026-11-17
 

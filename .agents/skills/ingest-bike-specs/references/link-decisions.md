@@ -963,4 +963,6 @@ Keep the catalogue text with an empty component link for the 1985 Triathalon Vic
 
 ## Bottecchia Italian catalogue, March 1991
 
+- Competizione uses the seven-speed CS-HG70 cassette (**27353 → 7567**) and toe-clip PD-1055 pedals (**27355 → 3955**). Preserve `Ruota libera` as the cassette's raw label. [Fitment evidence](known-catalogs/bottecchia.md#competizione-cassette-and-pedals--2026-12-07).
+
 Use the group designation for each category the complete-bike panel lists. On Maximum, eight-speed down-tube Record levers identify the Syncro family. The group wording cannot select the individual brake body, crank finish, pedal mechanism or hub body material. On Tour, the Chorus lever internals, front derailleur mount and hub configuration remain unresolved. Team 92's New Success components overlap ARIS and other road versions. The published photo and unqualified Time pedal text do not resolve the individual models. Keep Modolo T-Eit and QT-Exe under their printed categories. T-Eit on the bars cannot identify a particular stem. The plain Supercomp tyre entry omits the H.D. marking. Retain Blaze at the printed family level on the Giro d’Italia. [Model-by-model source and fitments](known-catalogs/bottecchia.md#italian-catalogue-march-1991--the-professional-bike).

@@ -7101,7 +7101,9 @@ const BOTTECCHIA_1991_FITMENTS = [
   ['Competizione', 'Shifters', 'Shimano 105,5', 'Shimano 105SC SL-1055, 7-speed down-tube', 6133],
   ['Competizione', 'Brakes', 'Shimano 105,5', 'Shimano 105SC BR-1055', 960],
   ['Competizione', 'Crankset', 'Shimano 105,5', 'Shimano 105SC FC-1055-SG double', 1782],
+  ['Competizione', 'Cassette', 'Shimano 105,5', 'Shimano 105SC CS-HG70, 7-speed Hyperglide', 7567],
   ['Competizione', 'Hubs', 'Shimano 105,5', 'Shimano 105SC HB-1055-F / FH-1055-HG, 7-speed', 3527],
+  ['Competizione', 'Pedals', 'Shimano 105,5', 'Shimano 105SC PD-1055 with toe clips and straps', 3955],
   ['Europa 95', 'Front Derailleur', 'SunTour GPX', 'SunTour GPX FD-GP00', 2634],
   ['Europa 95', 'Rear Derailleur', 'SunTour GPX', 'SunTour GPX RD-GP00-SSB', 4745],
   ['Europa 95', 'Brakes', 'SunTour GPX', 'SunTour GPX BA-GP00-S', 1039],
@@ -7253,6 +7255,11 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
               mbk1991Cassettes.some(({ bike }) => bike === title)) {
               spec.label = 'Cassette';
               spec.rawLabel = 'Roue libre';
+            } else if (catalogue === '1991 Bottecchia (IT) catalogue' && title === 'Competizione' &&
+              label === 'Freewheel' && part.valueText === 'Shimano 105,5') {
+              // Shimano's 1991 group chart pairs the seven-speed 105SC freehub with CS-HG70.
+              spec.label = 'Cassette';
+              spec.rawLabel = 'Ruota libera';
             } else if (label === 'Freewheel' &&
               normalizeForMatch(part.valueText) === MIYATA_FREEHUB_CLUSTERS[filename]?.[title]) {
               spec.label = 'Cassette';
