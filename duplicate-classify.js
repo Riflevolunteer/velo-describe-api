@@ -208,6 +208,8 @@ const BRAND_FAMILIES = [
 // as [lower id, higher id]. findNearPairs leaves them out unless asked; drop a
 // line here to see a pair again.
 const REVIEWED_NOT_DUPLICATES = [
+  [5607, 12965], // Idéale 303: the 1939 dealer lists the leather and Dunlop tops as 4537 and 4540.
+  [12706, 12963], // Idéale 103: dealer stock 4532 has the Dunlop top and 4531 has leather.
   [6975, 12957], // Ksyrium SSC SL: undated silver-spoked specimen and the 2002–03 black wheel with silver inter-spoke milling.
   [9695, 12524], // Canetti Olympic: 111 has a 210–230 g cotton casing. The 180 g Olympic has a silk casing.
   [6752, 9903], // Ribbed Clément Elvezia and the redesigned Elvezia 75 both carry Tipo 24.
