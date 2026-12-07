@@ -611,6 +611,28 @@ Printed p.7 pictures ten named Milremo tubulars: Training 4.315, Amatore 4.318, 
 
 The other selected pages are primarily third-party Huret, Simplex, Shimano, Campagnolo, Stronglight, Mafac, Universal, Philippe and Atax illustrations, plus saddle, handlebar/stem and seatpost drawings with seller stock numbers; clothing, tools, bottles, clips, frame fittings and pumps have no component category. Page 45 illustrates Milremo quilted saddles 25281/25283: specimen 5430 resembles 25281 but a visual resemblance alone does not establish the stock-number crosswalk; 5431 is a separately named Professional saddle and is not conclusively pictured. No saddle update was made. The source is partial, so missing catalogue pages cannot establish absence or dropped models. The Milremo near-duplicate report was empty before and after ingestion; the regular report included existing hub/configuration candidates but no proposed tyre duplicate. One existing bike spec says only `Milremo` (7848, unlinked), insufficient to choose a component. The guarded SQL was rerun without further changes; readback confirmed the six records and source. Generator/live comparison remained at 118 loaded catalogues, 24,829 specs, 15 pre-existing lost proposals and no gains or changed mappings. The quality report showed no structural errors; its six additional review findings are the new records’ unknown dates.
 
+### Canetti tyre descriptions — 2026-12-07
+
+Reviewed all 13 Canetti titles and descriptions. Removed the repeated title prefix from the nine descriptions below. The weights distinguish even the two training and sport tubulars with the same tread and casing. The four descriptions already giving specifications directly (9344, 9346, 9347 and 12524) needed no edit. The [Olympic casing evidence](#canetti-olympic-casings-and-1968-tyre-dates--2026-12-07) identifies the cotton and silk offerings separately.
+
+Canetti’s October 1966 advertisement lists a hand-glued silk Olympic at 200 g among three new offerings. Its road-tyre tables give numerical references for other models, while the Olympic entry gives only its name. The 1968 advertisement identifies the later 180 g silk offering by name as well. The earlier weight and the cotton 111 listing therefore provide no basis for assigning a number to the 180 g tyre. [1966 maker advertisement, PDF p. 22](https://cyclememory.org/doc/B-1-0000000505/B-1-0000000505.pdf#page=22) · [1968 maker advertisement, printed p. 10](https://pandor.ube.fr/archives-en-ligne/functions/ead/detached/MIRC/MIRC_1968_06-07_n101.pdf#page=11).
+
+For restoration, the previous description was the row's title followed by `, France. ` and the exact text below.
+
+| Component | Previous text after the prefix |
+| --- | --- |
+| 9345 | `Light smooth moulded-band tubular for track and short time trials, 6 1/2oz (184g)` |
+| 9348 | `Heavier-base-tape tubular, ribbed black tread strip with puncture-proof band, open sides, 9oz (255g)` |
+| 9349 | `Training tubular, 100 threads per inch cotton, 12oz (340g)` |
+| 9350 | `Extra-heavy cyclo-cross tubular with knobbly tread, 13oz (369g)` |
+| 9694 | `Very light handmade racing tubular, resistant tergal casing, black ribbed and file tread, 200/220 g.` |
+| 9695 | `Very light handmade racing tubular, cotton casing, black ribbed and file tread, 210/230 g.` |
+| 9696 | `Vulcanised tubular for training and sport, cotton casing, black ribbed and file tread, 270/290 g.` |
+| 9697 | `Vulcanised tubular for training and sport, cotton casing, black ribbed and file tread, 330/350 g.` |
+| 9698 | `Fine vulcanised tubular for sport and training, cotton casing, black ribbed tread, 250/270 g.` |
+
+Live readback matched all nine replacements and the four retained descriptions. All other component fields matched the baseline across the 13 rows, including titles, search text, dates and source references. No bike specs referenced these components before or after the edit. Replaying the guarded update affected zero rows.
+
 ### Milremo description cleanup — 2026-12-07
 
 Reviewed all 85 Milremo records (brand 155). Removed repeated names from the 66 descriptions that also contained specifications. Exact live readback matched every intended description. All other component fields matched the snapshots, including titles, search text, dates and source references. The 66 components had zero linked bike specs before and after. Each of the two guarded batches changed zero rows on replay.
