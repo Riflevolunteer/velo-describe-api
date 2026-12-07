@@ -3,9 +3,9 @@
 ## Shamal Pista spoke-count evidence — 2026-12-07
 
 - The March 1996 Italian guide explicitly specifies **12 spokes on each
-  track wheel**, with 100/120 mm spacing and 850/940 g front/rear. This
-  matches the live **10513** description (source 357, 1996, no linked bike
-  specs). The maker's 1996 range corroborates the spacing and weights.
+  track wheel**, with 100/120 mm spacing and 850/940 g front/rear. The guide
+  supplied the original description of **10513** (source 357). The maker's
+  1996 range corroborates the spacing and weights.
   [Guide, printed p. 148, lower right](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_96_-_componenti_scan_45_main_image.jpg) ·
   [Guide, printed p. 149, upper left](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_96_-_componenti_scan_46_main_image.jpg) ·
   [1996 maker wheel table](https://ebykr.com/library/campagnolo-catalog-1996/#p32).
@@ -47,11 +47,26 @@ pp. 148–149. The 1996 factory range groups the 850/940 g track pair under
 the Shamal 12-HPW heading and gives no separate spoke count for those
 two entries. The 1994 range already gives the same spacing and weights
 for its 28-inch track pair, so these figures cannot distinguish a
-12-spoke version. Retain the guide's claim as conflicting evidence for
-**10513** pending an identified 12-spoke track specimen or a
-model-specific factory listing. [Factory wheel manual, printed pp. 64–66](https://manualzz.com/doc/en/8344085/ruote98) ·
+12-spoke version. A dated, identifiable 12-spoke track wheel would establish
+whether the guide describes a separate variant. [Factory wheel manual, printed pp. 64–66](https://manualzz.com/doc/en/8344085/ruote98) ·
 [1994 range and specifications, PDF pp. 13 and 18](https://www.goatsurfer.com/assets/campagnolo_1994.pdf#page=18) ·
 [1996 factory wheel table](https://ebykr.com/library/campagnolo-catalog-1996/#p32).
+
+The 1997 parts book labels the 28-inch tubular `R-SH106` front and
+`R-SH204` rear **Shamal 16-Track** and gives rim `WH-009SH` on both. The
+1997 range puts the same codes under its **Shamal 12-HPW** heading and gives
+920/1,010 g at the same 100/120 mm spacing. This confirms that the range
+heading also covers 16-spoke track wheels. The 1998 range explicitly gives
+16 spokes for each of those complete-wheel codes.
+The 1998 service plate instead lists `R-SH107` for the track front and
+`WH-026SH` for both rims, as the 1999 parts book does. Record the 1998
+front-code disagreement when identifying a specimen from a single edition.
+The 1997 catalogue weight and the 1996 manual's different front spoke length
+leave the 1997 complete-wheel codes unverified for the 1996 pair.
+[1997 parts book, printed pp. 75–76](https://www.bikeschematics.com/wp-content/uploads/schematics/Campagnolo/Campagnolo%20Spare%20Parts%201997%20-%20Part%20C.pdf#page=14) ·
+[1997 range wheel table, scan 22](https://ebykr.com/library/campagnolo-catalog-1997/#p22) ·
+[1998 range, printed p. 41](https://ebykr.com/library/campagnolo-catalog-1998/#p21) ·
+[1998 parts book, printed p. 89](https://www.campagnolo-sirer.cz/img/cms/Katalogy_nahradnich_dilu/Katalog%20nahradnich_dilu%20Campagnolo%201998.pdf#page=93).
 
 The manual's 1996–1998 tables cover earlier hardware with different
 spoke lengths from the WH00 pair. The [CampyBike instruction archive for
@@ -59,9 +74,18 @@ spoke lengths from the WH00 pair. The [CampyBike instruction archive for
 2002 wheel manual and a later Pista manual dated November 2003. Its file
 list has no Shamal Pista wheel instructions for 2000–2001. The hub drawings
 still support 16/16 for the WH00 pair and the production count remains
-open. The live readback confirmed that **10513** still carries the
-guide-derived 12-spoke claim (source 357) and has zero bike-spec links.
-This evidence review made no database changes.
+open.
+
+**Applied and validated 2026-12-07.** Renamed **10513** from `Campagnolo
+Shamal 12 (track)` to `Campagnolo Shamal Track` and corrected the description
+from `12 spokes` to `16 spokes per wheel`. Set the search text from
+`Campagnolo Shamal 12` to `Campagnolo Shamal Track` and moved provenance from
+the guide (357) to the factory wheel owner's manual (635), printed p. 64,
+Table B. The row describes the 1996 wheelset with 28-inch tubular rims,
+100/120 mm spacing and 850/940 g front/rear. Live readback confirmed the
+updated fields, one row with the new title and zero bike-spec links. The SQL
+rerun affected zero rows. The before/after generator comparison returned
+identical findings across 121 loaded catalogues and 25,363 compared specs.
 
 ### Comparison with the 2002 Pista
 
@@ -87,9 +111,8 @@ no specification tied to either WH00 track code. The 2002 comparison
 strengthens the distinction from the later Pista, while 16/16 for the
 2000–2001 Shamal Pista still rests on the hub drawings and uncoded
 specimens. Recheck when a coded wheel, drilling specification or factory
-wheel manual becomes available. The read-only title search returned only
-**10513** with an explicitly track-specific Shamal title. Its 12-spoke
-description is subject to the [1996 source conflict](#factory-wheel-manual-and-the-1996-spoke-count-conflict).
+wheel manual becomes available. **10513** represents the 1996 pair documented
+in the [1996 spoke table](#factory-wheel-manual-and-the-1996-spoke-count-conflict).
 [2000 consumer catalogue](https://www.scribd.com/document/674355848/2000-Campagnolo-Catalog) ·
 [2000 parts catalogue notice about wheel manuals, PDF p. 2](https://bikalog.org/api/view/Campagnolo/2000/campagnolo-2000sp.pdf#page=2).
 
