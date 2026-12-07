@@ -1141,6 +1141,22 @@ The approved seven-speed rear hubs were added as 12521 FH-M NS 00 (`2c8a843a-7bf
 
 Held for identity review: MH-2101 may overlap bare 3x7 hubs 2698 and 3507; the New Success and 7000 front hubs may overlap 11426 and 3512. The catalogue alone does not identify those older ambiguous specimens. The SL-TS 80/50 thumb-control code assignments are inferred from a grouped heading; compare with 12438 before inserting. The catalogue scan is available at the source URL above.
 
+### 1994 Sachs front hubs and disc hub order numbers
+
+The 7 December 2026 review closes the 7000 front hub comparison with **3512**. Sachs lists a polished Rival 7000 with ground ball races in the German brochure. The 36-hole specimen has ten 3/16-inch balls per side. The 1994 **FB-M 7000** has a painted alloy shell and sealed cartridge bearings. Both front hubs measure 100 mm and offer quick-release or solid axles. The bearing and finish distinctions justify separate records. [Rival table, PDF p. 9](https://www.mtb-kataloge.de/sonstiges/Sachs.pdf#page=9) · [3512 specimen bearing count](https://velobase.com/Pages/ViewComponent.aspx?ID=5C6E9EEC-76CD-46C5-878A-2E74D7E3ADF9) · [1994 catalogue, printed p. 19](https://sscycleworks.com/galleries/bike-museum/Sachs-1994-catalog.pdf#page=20).
+
+| Component | Verified catalogue configuration | Database change |
+| --- | --- | --- |
+| **12973**, FB-M 7000 | 100 mm front, M9 × 1 axle thread. Sachs quotes 626 g for the pair with the FH-M 7000 rear (12522). | Added under source 552. |
+| **12974**, FB-M NSH0 disc front | January list gives FB-MNSH0-AQ, 100 mm, 36 holes, quick release, order 40 4500 408 401. | Added under source 622. |
+| **12523**, FH-M NSH0 disc rear | January list gives FH-MNSH0-AZ7Q, 135 mm, 36 holes, seven speeds, quick release, order 40 4500 404 407. The English catalogue also offers 130 mm spacing. | Added the 135 mm retail code, drilling and order number to the description. Source 552 → 622. |
+
+Page 17 lists the standard New Success FB-M NS 00 and separately specifies the FB-M NSH0 for the hydraulic disc system. The 1996 guide lists New Success front hub **11426** at 100 mm with 18/28/32/36 holes and cartridge bearings, without a model code. Its relationship to the standard 1994 hub remains open. [1994 catalogue, printed p. 17](https://sscycleworks.com/galleries/bike-museum/Sachs-1994-catalog.pdf#page=18) · [January 1994 price list, printed p. 8](https://www.mtb-news.de/forum/attachments/sachs-1994-zubehoer-preisliste-08-jpg.1743298/) · [1996 guide, printed p. 137](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_96_-_componenti_scan_34_main_image.jpg).
+
+Live readback verified both additions and the rear update with 1994 catalogue bounds and zero bike links on all three. The New Success hub specs 17495 and 27305 omit the model code and disc configuration. All generator findings matched the baseline across 25,363 bike specs, including the same 14 lost proposals. The Sachs near-name report returned zero pairs and the quality report found zero errors with identical review findings. Replaying the SQL affected zero rows.
+
+For restoration, check for later references before removing 12973 (UUID `7af2afc7-024d-4afe-b476-1576d25c4350`) and 12974 (`6265e4f2-eeda-4aef-88f2-044264bda7e4`) and their reviewed pairs. The previous description of 12523 under source 552 was `Polished alloy seven-speed cassette rear hub for hydraulic disc brake, sealed cartridge bearings, quick release and 130/135mm spacing.`
+
 ### CS-50 3x7 gearing follow-up — 2026-11-28
 
 The subsequent [14–32T readback and description update](#cs-50-1432t-and-sachs-geared-hub-categories--2026-11-28) superseded this review's provisional tooth range and the earlier hold on specifying a range.

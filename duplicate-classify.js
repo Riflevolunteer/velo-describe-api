@@ -221,6 +221,8 @@ const REVIEWED_NOT_DUPLICATES = [
   [5583, 5610], // Franceix and Idéale No. 4: separately badged specimens with the same loop-spring layout.
   // Sachs MTB brochure reconciliation. See known-catalogs/huret.md.
   [3512, 12440], // Rival 7000 and earlier Rival ATB front hubs have distinct maker markings.
+  [3512, 12973], // Polished Rival 7000 with ground ball races vs painted FB-M 7000 with cartridge bearings.
+  [12523, 12974], // The 1994 price list gives separate order numbers for the rear and front disc hubs.
   [12439, 12453], // Rival ATB oval rings versus Rival 7000 ATB round rings.
   [12441, 12455], // Earlier Rival ATB rear hub versus the separately specified Rival 7000 ATB rear hub.
   // Simplex 1949–50 parts-book reconciliation. See known-catalogs/simplex.md.
