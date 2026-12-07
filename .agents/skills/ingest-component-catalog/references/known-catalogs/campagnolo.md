@@ -116,6 +116,40 @@ in the [1996 spoke table](#factory-wheel-manual-and-the-1996-spoke-count-conflic
 [2000 consumer catalogue](https://www.scribd.com/document/674355848/2000-Campagnolo-Catalog) ·
 [2000 parts catalogue notice about wheel manuals, PDF p. 2](https://bikalog.org/api/view/Campagnolo/2000/campagnolo-2000sp.pdf#page=2).
 
+### Factory manual and hub hardware follow-up — 2026-12-08
+
+Campagnolo's 1999 wheel manual, p. 107, Table B, gives the road Shamal
+tubular and clincher 14 front and 8 + 8 rear, with 283 mm spokes in all
+three positions. Its table omits Shamal Pista. The 2000–2001 parts books
+specify 278 mm front and 282 mm right / 283 mm left for the coded track
+pair. The complete three-position measurement can help identify a candidate
+pair. A single 283 mm rear spoke also fits the road specification, and the
+2002 track front shares the 278 mm length.
+[1999 wheel manual, printed p. 107](https://ebykr.com/library/campagnolo-wheel-use-and-maintenance-manual-1999/#p107) ·
+[2000 parts book, printed p. 75](https://bikalog.org/api/view/Campagnolo/2000/campagnolo-2000sp.pdf#page=81) ·
+[2002 parts book, printed p. 75](https://www.campagnolo-sirer.cz/img/cms/Katalogy_nahradnich_dilu/Katalog%20nahradnich%20dilu%20Campagnolo%202002.pdf#page=153).
+
+The 1997 Shamal 16-Track and the WH00 hub plates share the `HB-PI001`
+front axle, `RH-PI001` rear axle and `RH-PI002` rear lockring. These
+codes identify service hardware that spans the generations. The later
+plates give no replacement codes for the drilled hub shells. The shared
+axle and lockring codes leave the production spoke count and specimen
+date unverified. The drawings still support 16 spokes per wheel.
+[1997 parts book, printed pp. 75–76](https://www.campagnolo-sirer.cz/img/cms/Katalogy_nahradnich_dilu/Katalog%20nahradnich%20dilu%20Campagnolo%201997.pdf#page=76) ·
+[2000 parts book, printed pp. 76–77](https://bikalog.org/api/view/Campagnolo/2000/campagnolo-2000sp.pdf#page=82).
+
+The 2000 parts book's inside cover names the factory site's Products &
+Technology section as the original download location for the wheel manuals.
+The 1999 manual and the uncoded black wheelset listings reviewed in this
+pass yielded no production count tied to the WH00 codes. Reopen on a
+2000–2001 factory wheel manual, a drilling specification keyed to
+`WH-126SM` / `WH-127SM`, or a full-view specimen with identifiable original
+wheel or rim codes. Live readback found **10513**, the 1996 pair, with 16
+spokes per wheel, source 635 and no linked bike specs.
+[Factory download notice, PDF p. 2](https://bikalog.org/api/view/Campagnolo/2000/campagnolo-2000sp.pdf#page=2) ·
+[Kuromori sold listing](https://kuromoribikeco.com/collections/wheelsets/campagnolo-shamal-track) ·
+[Archived tubular listing](https://www.fixedgearfrenzy.com/products/campagnolo-shamal-pista-track-tubular-wheelset-new/).
+
 ## Barcelona and Montreal rim profiles — 2026-12-07
 
 The [1996 range, scans 28 and 30](https://ebykr.com/library/campagnolo-catalog-1996/#p28)

@@ -745,6 +745,47 @@ The older Bike ReCyclery listing for SKU 15024 contains the photos missing from 
 
 The Japanese No. 63 catalogue, printed p. 4, captions the same caliper photos and reach diagrams used in the December 1984 English No. 62 catalogue. No. 63 identifies the calipers as **CB-3600** (39–49 mm, 330 g/pair) and **CB-4100** (47–57 mm, 346 g/pair). No. 62 identifies the complete caliper-and-lever sets as **CB-3500** and **CB-4000**. These pages supply a direct catalogue cross-reference between the set and caliper codes. The 1979 Japanese catalogue, printed p. 8, gives **CB-3000 / CB-3100** at 40–50 mm and **CB-4000 / CB-4100** at 47–57 mm. The seller's label and arm stamp are insufficient to resolve the 39–49 mm pair's code or date. The photo behind **1051** can be traced to the maker's CB-4100 illustration, while a dated, code-labelled rear view is still needed to compare its spring assembly with **1046**. [No. 63, printed p. 4](https://cyclespeugeot.web.fc2.com/catalog/suntour85/1985suntour03l.jpg) · [No. 62, printed p. 4](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_no_62_-_page_4.html) · [1979 Japanese catalogue](https://ebykr.com/library/suntour-1979-catalog/).
 
+#### Superbe recessed mounts and spring comparison — 2026-12-08
+
+The unboxed Bike ReCyclery pair (SKU 15025) shows recessed mounting
+nuts, conical centre fasteners and exposed twin-loop return springs.
+Its rear views match the spring layout of the recessed pair pictured
+with the **CB-2000** box in **1050**. The box face reads CB-2000 and
+identifies a complete brake set. The unboxed pair has no legible caliper
+code or date stamp in the gallery. It supplies an independent construction
+match. The seller's CB-3600 attribution still needs a maker cross-reference
+or a separately code-labelled specimen.
+[SKU 15025 gallery](https://bikerecyclery.com/nos-suntour-superbe-pro-brakeset-cb-3600-short-reach-recessed-nuts-front-rear/) ·
+[SKU 15025 rear](https://cdn11.bigcommerce.com/s-1rmgckn/images/stencil/1280x1280/products/14071/171834/IMG_2187__90402.1724891595.jpg) ·
+[CB-2000 box](https://velobase.com/CompImages/Brakes/CC2F00A1-94BE-4807-A7EC-9EE673F71BEF.jpeg) ·
+[CB-2000 specimen rear](https://velobase.com/CompImages/Brakes/31762251-B402-469A-AA5E-D5F6E619A125.jpeg).
+
+October 1981 No. 59, p. 10, and September 1983 No. 61, p. 9, both
+explicitly list CB-3100 in the 40–50 mm CB-3000 set and CB-4100 in the
+47–57 mm CB-4000 set. Both offer a 5 mm Allen-key locknut for each reach.
+The Allen-key mounting option therefore spans both reach classes and
+predates the dated CB-3600 listing. The code-labelled front views leave
+the return spring unverified. Palo Alto's 1984 catalogue independently
+gives the same two reach ranges with shop codes 24-402 (short) and
+24-401 (normal). Its front-view photo and shop codes
+leave the factory code of the pictured pair open.
+[No. 59, printed p. 10](https://www.disraeligears.co.uk/site/suntour_catalog_no_59_-_page_10.html) ·
+[No. 61, printed p. 9](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_no_61_-_page_9.html) ·
+[Palo Alto 1984, PDF p. 26](https://velobase.com/CatalogScans/Palo%20Alto%20Shop%20Catalogs/palo_alto_1984.pdf#page=26).
+
+A photographed box marked **BA-SB01-S** accompanies calipers with
+Superbe Pro arm lettering and round SunTour quick-release caps. Its front
+view corroborates the 1992 catalogue photo but leaves the rear-facing
+spring and pivot parts out of view. Comparing the SB00 and SB01
+mechanisms still requires coded rear views or a parts drawing.
+[BA-SB01-S box and calipers](https://i.ebayimg.com/images/g/JqAAAeSwH2Vn317h/s-l1600.jpg) ·
+[1992 catalogue](https://www.equusbicycle.com/bike/suntour/catalog92/pdf/Suntour1992%20-%200012.pdf#page=1).
+
+Live readback confirmed the four records **1045**, **1046**, **1050**
+and **1051** with zero bike-spec links. The evidence leaves the exact
+caliper code of the photographed CB-2000 contents and the dated
+CB-4100 spring construction open.
+
 #### Superbe Pro caliper description cleanup — 2026-12-06
 
 Applied on approval. Removed repeated titles from the CB-3100, CB-3600 and CB-4100 descriptions. The descriptions retain the reach ranges, mounting options, set codes and weights documented above. Sources 128, 90 and 128 respectively, titles, search terms, dates and bike links match the pre-update records.

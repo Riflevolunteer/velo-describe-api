@@ -8,6 +8,38 @@ The [VeloBase geared-hub index](https://velobase.com/Pages/ListComponents.aspx?G
 
 A readable shell stamp can establish each specimen's date. GH6 **3598** already has blank year fields, and its description records the contributor's December 1948 reading. [GH6 specimen record and maker drawing](#gh6-mk1-and-s5-control-parts--2026-11-28).
 
+### Flange markings and original GH6 photos — 2026-12-08
+
+The brake-side flange on **2730** is stamped **40** between spoke holes.
+This matches the 40-hole drilling in Jim Gill's examined KB hubs,
+including the two 1934 KB4 examples. The brake plate and external
+actuating arm also match the KB family illustration. The visible
+barrel emblem and adjacent marks are too faint to read the K-series
+model and year together. For **2731**, the one archived oblique
+view gives no legible `KS5` stamp. The 1935 Raleigh catalogue lists
+**KS** for its close-ratio hub, and Gill's date key puts the year digit
+after the model letters. A confirmed `KS5` on this barrel would date
+the shell to 1935.
+[2730 flange](https://velobase.com/CompImages/GearedHub/43479EDD-0A3A-4559-AB64-81343041B0AD.jpeg) ·
+[2730 barrel](https://velobase.com/CompImages/GearedHub/D1C5A3AF-2CC6-44F5-A4DC-CCE5FA73AD8C.jpeg) ·
+[Gill's KB comparisons](https://hadland.wordpress.com/wp-content/uploads/2012/07/type-kb-1937.pdf#page=1) ·
+[KB illustration](https://onlinebicyclemuseum.co.uk/wp-content/uploads/2014/11/1936-Golden-Sunbeam-57-sturmey-archer-KB-3-speed-internal-expanding-brake.jpg) ·
+[2731 photograph](https://velobase.com/CompImages/GearedHub/49788793-56BF-41A8-98D9-0C56B728CC64.jpeg) ·
+[1935 Raleigh catalogue, PDF p. 29](https://threespeedhub.com/wp-content/uploads/2013/04/Raleigh-Catalog-1935-UK.pdf#page=29).
+
+Recovered the VeloBase contributor's larger copies of both **3598**
+photos. The background, hub orientation and wear match the archived
+photos. The terminal-side original clearly shows **36** stamped on the
+lower edge of the perforated flange, corroborating the 36-hole drilling.
+The captions on both originals give `48 12`. Both photographs show the
+same two angles as VeloBase and leave that reported date out of view.
+The next evidence needed is a new shell-side close-up of this exact hub.
+Live readback confirmed blank year fields and zero bike-spec links for
+all three specimens. **3598** cites the factory drawing (source 597).
+[Flickr terminal-side photo](https://www.flickr.com/photos/21499296@N08/4164217735/) ·
+[Full-size flange view](https://live.staticflickr.com/2788/4164217735_26cc235b95_o.jpg) ·
+[Flickr oblique view](https://www.flickr.com/photos/21499296@N08/4164975326/).
+
 ## Windowed three- and four-speed triggers — 2026-12-06
 
 The 1949 export spare-parts list distinguishes early GC3/GC4, with a fixed cable guide and exposed pawl spring, from the shared GC2 labelled `3 OR 4 SPEED`. The 1951 service manual shows those same generations and says the GC2 gained a small gear-letter window at the end of 1949. The 1956 service text says the dedicated GC3A and GC4A controls were supplied from 1953 and distinguishes them by the speed marked on the face and the ratchet steps. It separately describes the later numbered GC4A face and the smaller GC3B. The October 1955 factory price insert lists both complete controls at 10 shillings each and gives **GA244A** and **GA246A** for the corresponding trigger units at 7 shillings each. These are dated manufacturer attestations for 1953–1955. [1949 parts list, pp. 19](https://www.sturmey-archerheritage.com/images/photos/pic-75.20.jpg) [and 20](https://www.sturmey-archerheritage.com/images/photos/pic-75.21.jpg) · [1951 service manual](https://hadland.wordpress.com/wp-content/uploads/2012/07/6triggers1.pdf#page=6) · [1956 service text](https://hadland.wordpress.com/wp-content/uploads/2012/07/6triggers1.pdf#page=7) · [October 1955 prices](https://www.icenicam.org.uk/library/Sturmey-Archer/Hub_parts_list_1955-10.pdf#page=25).
