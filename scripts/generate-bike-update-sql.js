@@ -2273,7 +2273,10 @@ const COMPONENT_OVERRIDES = {
     "mafac competition with front recessed nut and self adjusting cable stop": [{"bike":"Grand Jubile","from":1981,"to":1981,"id":825}], // 1981 Motobecane US, pp.14-15; brand notes.
     // 1980 Motobecane US, tables pp.6-7; scoped decisions and Criterium date evidence in brand notes.
     "campagnolo super record4061 hidden nuts": [{"bike":"Team Champion","from":1980,"to":1980,"id":582}],
-    "weinmann501 side pull with quick release": [{"bike":"Mirage","from":1980,"to":1980,"id":null},{"bike":"Grand Sprint","from":1980,"to":1980,"id":null}],
+    "weinmann501 side pull with quick release": [
+      { bike: "Mirage", from: 1980, to: 1980, id: 12977 },
+      { bike: "Grand Sprint", from: 1980, to: 1980, id: 12977 },
+    ], // The 1980 US tables name the 501 on both bikes.
     "weinmann vainqueur with quick release": [{"bike":"Super Mirage","from":1980,"to":1980,"id":null},{"bike":"Grand Touring","from":1980,"to":1980,"id":null},{"bike":"Super Touring","from":1980,"to":1980,"id":null},{"bike":"Grand Jubile","from":1980,"to":1980,"id":null}],
     "shimano600ex": [{"bike":"Grand Record","from":1980,"to":1980,"id":null}],
     "campagnolo grand sport": [{"bike":"Le Champion","from":1980,"to":1980,"id":null}],
