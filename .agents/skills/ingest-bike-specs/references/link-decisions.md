@@ -788,6 +788,8 @@ Leave the 1981 Rekord 748 stem and front/rear derailleurs (6525/6527/6528) and t
   [Rival evidence review](../../ingest-component-catalog/references/known-catalogs/huret.md#rival-fronts-1086-00--av621d--2026-11-16-evidence-review).
 - Sachs Huret audit 2026-11-16: retain the four Rider-double NULL guards
   (15470, 17763, 17782, 17858); AV 62.1 T 8962 is the triple configuration.
+  The 1990 service chart supports AV 69/2 **12978** as a candidate for the
+  Peugeot doubles. Exact fitment remains unverified. [Rider double service code](../../ingest-component-catalog/references/known-catalogs/huret.md#rider-double-service-code--2026-12-07).
   The six 1988 Rival front links on 8488 remain identity reviews, not evidence
   to widen dates automatically; see the [brand audit](../../ingest-component-catalog/references/known-catalogs/huret.md#sachs-huret-brand-quality-audit--2026-11-16-read-only).
 - Leave: bare "Simplex" (1979-89 Peugeot), other brand-only text, "None" / fixed gear and prose ("Huret or Simplex parallelogram", "Wide Ratio, indexed shift", "Shimano SIS indexed"): leave.

@@ -803,6 +803,48 @@ indexes from this pass were removed after recording the URLs and findings;
 the ATB brochure was retained for the subsequent comparison/application above
 and removed once that follow-up was validated.
 
+### Rider double service code — 2026-12-07
+
+Sutherland's 1990 fifth edition lists **AV 69/2** for Rider, Eco and
+Commander in its Sachs-Huret front derailleur table. It specifies a 16T
+maximum chainring difference, half-step configuration and 28–29 or 30 mm clamp.
+The 1995 sixth edition repeats that entry. Both editions separately give
+**AV 69/3** for the 26T Alpine Rider/Eco and **AV 62.4 D** for the 16T
+Rider Sport ARIS. The 1990 chart is the earliest verified AV 69/2 code
+attestation in this review. The 1995 edition repeats service data and
+supplies no production endpoint.
+[Fifth edition, Sachs-Huret front derailleur table](https://pdfcoffee.com/sutherlands-handbook-5th-edition-5-pdf-free.html) ·
+[Sixth edition, PDF p. 191](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=191).
+
+The French W-edition specifications, now dated 1988, print `AV: RIDER`
+for Manosque **15470** and `AV: RIDER 3 PL` for the triple Saint-Bernard
+on the same page. The French 1989 table prints `AV: RIDER` for Avoriaz
+**17763** and `AV: RIDER 2` for Lautaret **17782** and Lavandou **17858**.
+All four target lines show 42/52T doubles. AV 69/2 is a candidate for
+these fitments, especially the two Rider 2 entries. The Peugeot tables
+give names and chainrings, with the exact Rider 2 to AV 69/2 cross-reference
+still open. The 16T capacity alone also fits the separately listed Rider
+Sport ARIS. [1988 W-edition table](https://www.bikeboompeugeot.com/Brochures%20France/Peugeot%201987%20France%20Brochure/Peugeot_1987_French_Brochure_Specifications2_BikeBoomPeugeot.JPG) ·
+[1989 French table, spec 3](https://www.peugeotshow.com/1989fr/1989fr_spec3.jpg).
+
+The pre-load front-derailleur search returned Rider/Duopar triple **8962**
+and Huret Eco **8796** under its earlier 1000-01/1001-01 codes. It found no
+AV 69-series or Commander front under the searched codes and names.
+
+**Applied and validated on user approval, 2026-12-07.** Added **12978**,
+`Sachs Huret AV 69/2, Rider`, with UUID
+`6bc68884-16fd-4842-9e32-45404a34cc8f` and handbook source **636**. Live
+readback verified the Front Derailleurs category, 16T half-step
+specification (12T with oval rings), 28–29 or 30 mm clamps, search text
+`Sachs Huret AV 69/2 Rider`, 1990 first attestation and a blank end year.
+The code search returned one match. The SQL inserted one source and one
+component and replay inserted zero. Comparing the generator with and
+without the live row gave identical findings across 121 loaded catalogues
+and 25,363 specs. All four Peugeot spec links remain NULL pending exact
+fitment evidence, and 12978 has no bike links. To reverse the load, verify
+the recorded UUID and references before removing 12978, then check that
+source 636 is unreferenced before removing it.
+
 ## 1978 Motobecane Eco attestation — applied 2026-11-17, user approved
 
 - [1978 US Motobecane catalogue](https://www.flickr.com/photos/stronglight/albums/72157714839758201/),
@@ -2358,9 +2400,9 @@ and `/tmp/elysee-sheet-18.jpg`, `-21.jpg`, `-22.jpg`, `-23.jpg`, `-24.jpg`,
   (old value 8962): 15470 1987 Peugeot P 15C W Manosque "Huret Rider" (Solida 52D 42x52, 10-speed), 17763 1989 P 10 S Z
   Avoriaz "Sachs-Huret Rider" (42x52, 12-speed), 17782 P 10 SA Z Lautaret and 17858 P 15 Z Lavandou "Sachs-Huret Rider
   2" (42x52, 10-speed). Scoped null overrides keep them unlinked ('sachs huret rider 2' 1989; bike-scoped Avoriaz and
-  Manosque entries on 'sachs huret rider' / 'huret rider'). No double Rider front row exists (front 2437 "Rider" was
-  merged into 8962 on 2026-11-02); "Rider 2" probably names the double. Source gap: a 1987-89 Sachs-Huret catalogue
-  listing the Rider double front.
+  Manosque entries on 'sachs huret rider' / 'huret rider'). Front 2437 "Rider" was
+  merged into 8962 on 2026-11-02. The subsequently added AV 69/2 record is a
+  candidate for "Rider 2". [Rider double service code](#rider-double-service-code--2026-12-07).
 - Dates from explicit Peugeot prints (fitment evidence; descriptions unchanged): 8961 AV 62.1 D Rival `year_to` 1986 ->
   1989 (1987-89 Peugeot print "AV: 62-1D" / "62-1-D"); 8962 AV 62.1 T `year_to` 1986 -> 1989 (genuine triples: 1987
   Saint-Bernard "Rider 3 PL" 30x40x50, 1988 VTT Fun, 1989 Fun Star / US Express 28x38x48); 2379 Club II `year_to` 1987
