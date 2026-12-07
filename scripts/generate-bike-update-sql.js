@@ -6681,6 +6681,7 @@ const PEUGEOT_NAMED_FITMENTS = [
   ['1976 Peugeot catalogue', 'Handlebars', 'Philippe Dural', 'Philippe Dural', null, ['PX 60']],
   ['1976 Peugeot catalogue', 'Rear Derailleur', 'Simplex Super LJ', 'Simplex Super LJ 5000', 4650, ['PY 10']],
   ['1977 Peugeot (DE) catalogue', 'Seatpost', 'San Marco, dural, 26.6mm', 'San Marco, dural, 26.6mm', null, ['PS 10/E', 'PSN 10/E']],
+  ['1977 Peugeot (DE) catalogue', 'Freewheel', 'Maillard Normandy 5-speed, 14-17-19-21-24T', 'Maillard Normandy 5-speed, 14-17-19-21-24T', null, ['PR 60/L']],
   ['1978 Peugeot catalogue', 'Seatpost', 'San Marco, lightweight', 'San Marco, lightweight', null, ['PS 10', 'PSN 10']],
   ['1978 Peugeot catalogue', 'Pedals', 'Lyotard 136 Race with toe clips and straps', 'Lyotard 136 Race with reflector and Christophe toe clips and straps', 12956, ['PA 10 LE', 'PAN 10 LE', 'PA 60', 'PR 60 Gentleman']],
   ['1979 Peugeot catalogue', 'Freewheel', 'Maillard 6-speed 13-14-15-17-19-21', 'Maillard 700 6-speed 13-14-15-17-19-21', 2123, ['PX 10 C']],
@@ -6746,6 +6747,8 @@ const PEUGEOT_NAMED_FITMENTS = [
   ['1985 Peugeot catalogue', 'Handlebars', 'Course type', 'Course type', null, ['PH 8 M', 'P 8 L']],
   ['1985 Peugeot catalogue', 'Handlebars', 'Helvetia type', 'Helvetia type', null, ['PH 18 M']],
   ['1985 Peugeot catalogue', 'Seatpost', 'Simplex alloy, expander binder', 'Simplex SLJ 6164 alloy, expander binder', 5904, ['PY 10 FC', 'PRO 10']],
+  // Galibier p. 6 names 200 Deluxe. The spec table supplies the gearing.
+  ['1986 Peugeot (US) catalogue', 'Crankset', 'Stronglight 200, 42 x 52', 'Stronglight 200, 42 x 52', 1889, ['PGN 10 Galibier']],
   ['1986 Peugeot (US) catalogue', 'Front Derailleur', 'Huret Eco S, satin finish', 'Sachs Huret Club AS (Eco S set), satin finish', 8489, ['P 4 Corbier', 'P 14 Corbier']],
   ['1986 Peugeot catalogue', 'Headset', 'Shimano B 10', 'Stronglight B10', 3114, ['PSV 10 M']],
   ['1987 Peugeot (US) catalogue', 'Front Derailleur', 'Huret ECO 5', 'Sachs Huret Club AS (Eco S set)', 8489, ['P4 Corbier', 'P14 Corbier']],
@@ -6995,6 +6998,8 @@ const COLNAGO_NAMED_FITMENTS = [
   ['1987 Colnago catalogue', 'Crankset', 'Shimano AL 11', 'Shimano FC-B124 Biopace triple (AL 11)', 1776, ['Super Mountain Bike']],
   ['1987 Colnago catalogue', 'Front Derailleur', 'Shimano 600 SIS', 'Shimano 600EX FD-6207 (600 SIS)', 2481, ['Junior SIS 600']],
   ['1987 Colnago catalogue', 'Pedals', 'Shimano 600 SIS', 'Shimano 600EX PD-6207 (600 SIS)', 3961, ['Junior SIS 600']],
+  // Campagnolo No. 18, p. 6 specifies 1037/A for the standard Super Record group.
+  ['1987 Colnago catalogue', 'Pedals', 'Campagnolo Super Record', 'Campagnolo Super Record', 3709, ['Superissimo SLX S.R.']],
   ['1987 Colnago catalogue', 'Seatpost', 'Shimano 600 SIS', 'Shimano 600EX SP-6207 (600 SIS)', 5891, ['Junior SIS 600']],
   ['1988 Colnago catalogue', 'Crankset', 'Shimano AL 11 SIS', 'Shimano FC-B124 Biopace triple (AL 11 SIS)', 1776, ['Master Mountainbike AL 11 SIS']],
   ['1988 Colnago catalogue', 'Shifters', 'Campagnolo Croce d\'Aune', 'Campagnolo C-Record Doppler (Croce d\'Aune)', 5970, ['Masterpiù Croce d\'Aune']],

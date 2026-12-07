@@ -42,6 +42,7 @@ const REVIEWED_UNLINKED = [
   { label: 'Brake Levers', value: 'Mafac Promotion', ...y(1982), reason: 'four Promotion variants', ref: at('mixed-calls-2026-10-30') },
   { label: 'Chain', value: 'Sedisport 270 black', ...y(1990), reason: 'no Sedisport 270 row', ref: at('mixed-calls-2026-10-30') },
   // Freewheels / cassettes
+  { label: 'Freewheel', value: 'Maillard Normandy 5-speed, 14-17-19-21-24T', bike: 'PR 60/L', ...y(1977), reason: 'the German catalogue gives the Normandy gearing but does not identify the sealed-bearing variant', ref: at('freewheels--cassettes') },
   { label: 'Freewheel', value: 'Regina CXS 7-speed', bike: '860 Record Corsa', ...y(1986), reason: '2169 is the 6-speed only', ref: at('freewheels--cassettes') },
   // Seatposts
   { label: 'Seatpost', value: 'Suntour QR-120', ...y(1986), reason: 'a seat bolt, not a post', ref: at('seatposts') },

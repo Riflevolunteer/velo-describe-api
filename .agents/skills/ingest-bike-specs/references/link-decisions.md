@@ -371,6 +371,8 @@ Leave the 1981 Rekord 748 stem and front/rear derailleurs (6525/6527/6528) and t
 
 ## Freewheels / cassettes
 
+- Keep the 1977 German Peugeot PR 60/L freewheel spec **9910** as plain text. The inherited specification gives the Normandy five-speed and 14–17–19–21–24T ratios. The standard and Sport listings share that combination and the catalogue gives no evidence for the shield and sealed bearings on **7240**. [Catalogue review](known-catalogs/cross-catalog-notes.md#links-flagged-for-review--2026-12-07).
+
 - **1980 Raleigh Superbe 9048** and **c. 1991 MBK Trainer/Mirage 26389/26405/26421/26437**. Keep the printed six-speed 13–24T Ultra 6 and seven-speed 13–23T cluster values unlinked. The Raleigh page leaves the body unidentified, and MBK gives no cassette model. Reopen with a bike-specific coded specification or an identifiable original published fitment. [Catalogue evidence and applied corrections](known-catalogs/cross-catalog-notes.md#catalogue-wording-for-the-superbe-krono-and-mbk-clusters--applied-2026-12-06).
 
 - **1980 Raleigh Super Course**, spec **9108**. The link to Perfect Ultra-6 **7812** was cleared on approval on 2026-12-05. Both the Perfect and New Winner Ultra-6 bodies accept the printed endpoints. The bike-scoped override leaves `Sun Tour Ultra 6 14-28T` unlinked. [Factory tables and validation](known-catalogs/raleigh.md#ultra-6-freewheel-fitment-evidence--2026-12-05).
