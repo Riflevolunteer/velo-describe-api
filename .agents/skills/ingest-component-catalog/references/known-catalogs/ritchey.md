@@ -1,5 +1,76 @@
 # Ritchey catalogs processed so far
 
+## ForceLite, FD, SuperLogic and Vector follow-up — 2026-12-07
+
+- **ForceLite Road.** The [1991–92 maker catalogue, printed p. 9](https://www.equusbicycle.com/bike/ritchey/catalog1991/ritcheycat915.pdf)
+  identifies the two road quills in its lower photo as Comp and FD, refining
+  the earlier comparison using the 1991 edition. The FD weighs 270 g at 110 mm.
+  The [1994 catalogue p. 5](https://www.bikecatalogs.com/download/4032#page=5)
+  and [1996 scan 5](https://ritchey.vintagebicycledatabase.com/catalogs/ritchey/1996/ritcheycomponents1996_05.jpg)
+  reuse the later ForceLite image. It shares the FD's general profile and
+  lengths and the 1996 maker text specifies butting in both the extension and
+  quill. The FD photo does not show wall thickness or a matching model code.
+  The [May 1994 BOBcat close-out, printed p. 12](https://notfine.com/rivreader/BOB-Gazette/BOB%20Gazette%206.pdf#page=21)
+  gives only Force Road, 26.0 mm, 90° and 80/90/100 mm. Those details do
+  not identify the 260 g ForceLite or establish a rename from **8402**.
+- **FD and Comp seatposts.** The [1994 maker catalogue p. 8](https://www.bikecatalogs.com/download/4032#page=8)
+  pictures a satin Comp and a black Expert with the RT crest on both. The
+  [1996 maker scan 11](https://ritchey.vintagebicycledatabase.com/catalogs/ritchey/1996/ritcheycomponents1996_11.jpg)
+  reuses the Expert photo and specifies a 40 mm cradle, mountain lengths up to
+  350 mm and the same standard and oversize diameter ranges as the earlier
+  Expert. The overlapping 250 g standard size still leaves the early untiered
+  FD Mountain **8407** ambiguous. The Comp Mountain **12044** has a narrower
+  diameter range in the 1994 table. [Guida '96 p. 116](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_96_-_componenti_scan_13_main_image.jpg)
+  confirms **10638** Comp at 230 mm and 210 g, beside **10169** Expert Road
+  at 240 mm and 220 g. The [2000 maker p. 24 / PDF p. 10](https://bikalog.org/api/view/Ritchey/2000/ritchey00.pdf#page=10)
+  gives Comp Road 27.0/27.2 mm, 250 mm and 250 g at 27.0 mm. The range copy
+  describes 3D forging and a recessed CrMo bolt, while the pictured post is
+  stamped Pro. A labelled Comp head or part code is still needed to trace
+  the later Comp to the 230/240 mm listings or the untiered FD Road **8408**.
+  Live readback found four links to **8407** and none to **8408**, **10638**,
+  **10169** or **12044**.
+- **SuperLogic Pro bottom bracket, 10295.** The [1997 maker catalogue p. 24 / PDF p. 25](https://ritchey.vintagebicycledatabase.com/catalogs/ritchey/1997/1997RitcheyComponents.pdf#page=25)
+  describes sealed combined bearing/cup assemblies and distinguishes the Pro
+  hollow nickel-chromium spindle from the Comp chromoly and WCS titanium
+  spindles. [Guida '99 p. 120](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_99_-_componenti_scan_29_main_image.jpg)
+  lists the same three tiers and material distinctions. Its Pro alone has a
+  hollow Ni-Cr-Mo steel spindle and is listed at 195 g with a 103 mm spindle
+  and 7075-T6 cups. A [photographed 103 mm specimen](https://i.ebayimg.com/images/g/XRcAAeSwNw1p7Qqn/s-l1600.webp)
+  shows `103-68` on the spindle and `SUPER LOGIC` and `1.37×24 TPI` on the
+  bearing seals. The inner splines and notched adjustable cup match the maker
+  page. The [owner disassembly of another steel 103 mm SuperLogic](https://teamdochnoch.de/MIXED/Die_Bikes/ritchey.html)
+  shows the ball assembly inside the cup and reports 214 g. Neither specimen
+  identifies its tier by an external mark, so the Pro attribution comes from
+  the maker and guide's matching three-tier descriptions. The 214 g figure
+  belongs to the owner's specimen and does not replace the guide's figure.
+  The 1996 SuperLogic announcement dates the family, while the 1997 page
+  first names Pro and the guide dates the 103 mm Pro specification to 1999.
+- **Vector Comp, 10649.** The [1994 maker p. 9](https://www.bikecatalogs.com/download/4032#page=9)
+  shows a plain `VECTOR` side mark, and [1996 scan 10](https://ritchey.vintagebicycledatabase.com/catalogs/ritchey/1996/ritcheycomponents1996_10.jpg)
+  describes the later Plus Rail assembly. Both list the steel Vector at
+  280 g. The [1996 guide p. 152](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_96_-_componenti_scan_49_main_image.jpg)
+  calls its 280 g steel model Vector Comp. The [Bike Recyclery specimen](https://bikerecyclery.com/vintage-ritchey-vector-plus-rail-saddle-1990s/)
+  is listed as chromoly and does not identify the earlier plain-Vector shell.
+  The missing comparison is an identified underside of the earlier 280 g
+  steel model showing both rail anchors or a shell mould code.
+
+The approved update applied to **10295** on 2026-12-07. The title and search
+text changed from `Ritchey Pro` to `Ritchey SuperLogic Pro`, the model's range
+from 1999–1999 to 1997–1999, and the source from **353** to **517**. The new
+description records the sealed bearing and cup units for a 68 mm shell and
+preserves the 103 mm spindle, 7075-T6 cups and 195 g as the 1999 specifications.
+The 1994 steel ProLite remains unassigned against 10295.
+
+Live readback verified the title, search text, description, range, source and
+zero bike links. The first run affected one row and the identical retry
+affected zero. The before-and-after generator comparison agreed across 121
+loaded catalogues and 25,363 specs. The near-duplicate report found no Ritchey
+bottom bracket pairs before or after.
+
+For restoration, guard on component ID **10295**, specimen UUID
+`77b06ce6-85c9-4c4b-8c53-f91338ce18b0` and the applied values above. The
+previous description was `Ni-Cr-Mo steel axle hollow, 7075-T6 alloy cups; axle 103; 195g`.
+
 ## Rivendell No.4, 1998 — applied and validated 2026-11-22
 
 The retailer's Logic triple crank and Cross-Bite tyre extended the observed
@@ -160,7 +231,9 @@ four existing-row corrections.
 - **Pro bottom bracket and Vector saddle.** The 1996 SuperLogic table on
   scan 16 lists 103 mm in titanium only. The 1997 Pro is nickel-chromium
   steel with no stated length. The 103 mm steel **10295** therefore still
-  needs an identified bearing and cup assembly. The 1996 cover shows a
+  needed an identified bearing and cup assembly at this stage. The
+  [December follow-up](#forcelite-fd-superlogic-and-vector-follow-up--2026-12-07)
+  records that identification. The 1996 cover shows a
   Vector Plus Rail underside without a rail material label, and the 1997
   saddle page groups Vector and ProLite under the same series. Guida '96
   p. 152 gives **10649** as Vector Comp with steel rails, 280 g, without a
@@ -251,6 +324,9 @@ The next useful evidence is a maker/importer drawing, packaging or service
 parts key identifying the103mm Pro's bearing/cup arrangement and explicitly
 connecting it to SuperLogic or ProLite. This narrows the earlier general
 rename/generation question. No merge, new duplicate row or date proposal.
+
+The [December follow-up](#forcelite-fd-superlogic-and-vector-follow-up--2026-12-07)
+identifies 10295 as SuperLogic Pro and records the applied catalogue correction.
 
 ### Vector: concurrent source names, rather than a demonstrated later rename
 
