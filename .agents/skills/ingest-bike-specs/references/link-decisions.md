@@ -277,6 +277,13 @@ code or photo identifying the post.
   D as an alias. This supersedes the NULL hold above. Full comparison and
   quality checks passed; rerun zero changes. [Applied change and validation](../../ingest-component-catalog/references/known-catalogs/dia-compe.md#984d-maker-identity-and-bianchi-links--2026-11-21-applied-and-validated).
 
+## 1991 Bottecchia Champion du Monde
+
+Keep Xenon sprocket and hub specs **27337–27338** unlinked. The 14-speed
+double accepts either of the seven-speed Xenon rear wheel configurations,
+and the published photo leaves the sprocket interface unidentified.
+[Catalogue comparison](known-catalogs/bottecchia.md#champion-du-monde-xenon-fitments--2026-12-07).
+
 ## 1991 Bottecchia Europa 95
 
 Keep the GPX crank, sprocket and hub specs **27368–27370** unlinked. The

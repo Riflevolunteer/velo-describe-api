@@ -9,7 +9,7 @@ Ingested from the [six-page Ebykr edition](https://ebykr.com/library/bottecchia-
 | 3 | Maximum | 0539 500 | 16 | 4 | 12900 shifters, 5097 rims, 2874 bars, 5478 saddle |
 | 3 | Team 92 | 0516 500 | 17 | 2 | 5226 rims, 5250 saddle |
 | 4 | Tour | 0529 530 | 16 | 7 | 4108 rear derailleur, 565 brakes, 1487 crank, 3700 pedals, 5077 rims, 6835 tyres, 5524 saddle |
-| 4 | Champion du Monde | 0537 500 | 16 | 6 | 4173 rear derailleur, 591 brakes, 1518 crank, 3721 pedals, 4951 rims, 6835 tyres |
+| 4 | Champion du Monde | 0537 500 | 16 | 8 | 12979 front derailleur, 4173 rear derailleur, 12980 shifters, 591 brakes, 1518 crank, 3721 pedals, 4951 rims, 6835 tyres |
 | 5 | Competizione | 0538 505 | 16 | 9 | 2467 and 4455 derailleurs, 6133 shifters, 960 brakes, 1782 crank, 7567 cassette, 3527 hubs, 3955 pedals, 9498 tyres |
 | 5 | Europa 95 | 0538 600 | 15 | 5 | 2634 and 4745 derailleurs, 1039 brakes, 4004 pedals, 9498 tyres |
 | 6 | Giro d’Italia | 0532 510 | 13 | 1 | 9499 tyres |
@@ -30,6 +30,58 @@ The March 1991 specifications extend four component records through 1991. This i
 | 9499 Michelin Super Elan | Giro d’Italia, p. 6 | 27386 | 309 |
 
 Live readback confirmed all four date ranges and five fitments. Replay affected zero rows. The whole-database audit cleared exactly these five date conflicts and reported zero errors. The generated-link comparison reproduced the prior findings across 121 catalogues.
+
+### Champion du Monde Xenon fitments — 2026-12-07
+
+The violet-and-yellow Champion du Monde (article `0537 500`, bike **1573**,
+source **629**) lists `Campagnolo Xenon 14 V` across the groupset. The photo
+shows two chainrings, down-tube controls and a silver front changer with a
+visible clamp band. Live readback found **27332** front derailleur, **27334**
+shifters, **27337** Freewheel and **27338** hubs all stored as `Campagnolo Xenon`
+with NULL links. The rear derailleur **4173**, brakes **591**, crank **1518**
+and pedals **3721** were linked. [Bottecchia p. 4](https://ebykr.com/library/bottecchia-1991-catalog/#p4).
+
+- **Front derailleur.** Campagnolo's June 1989 Xenon brochure shows the
+  family and codes F021 braze-on and F022 fixed 28.5 mm clip-on. January 1991
+  also lists an adjustable clip-on option. The bike photo supports a Xenon
+  clip-on without distinguishing the clamp mechanism, so the link is at
+  family level. No pre-existing row was found by group,
+  category or code. [1989 brochure, scans 3 and 7](https://www.disraeligears.co.uk/site/campagnolo_-_xenon.html) ·
+  [January 1991 catalogue, p. 2](https://ebykr.com/library/campagnolo-catalog-1991/#p2).
+- **Shifters.** The photographed right-hand lever has the dark indexing
+  collar and silver D-ring shown in the June 1989 brochure's Xenon Syncro
+  photo. Its order table identifies F221 as the braze-on set with six- or
+  seven-speed inserts. The 1991 Xenon table lists seven-speed Syncro, and
+  the bike's double and 14 ratios support that setting. No F221 row
+  existed. Syncro II **5971** covers catalogue codes 0221–0223, with
+  no verified F221 cross-reference. [1989 brochure, scans 3 and 7](https://www.disraeligears.co.uk/site/campagnolo_-_xenon.html) ·
+  [January 1991 catalogue, p. 2](https://ebykr.com/library/campagnolo-catalog-1991/#p2).
+- **Hubs and sprockets.** June 1989 identifies F300 as the small-flange
+  threaded hub set, absent from the database. January 1991 offers a
+  small-flange seven-speed cassette hub as well. The bike photo lacks an
+  identifying view of the rear hub or sprocket interface. Bottecchia also
+  uses `ruota libera` for the Competizione's cassette. Tentative cassette
+  record **1183** needs independent identification before use. A coded
+  Bottecchia build list or published rear-hub and sprocket close-up would
+  distinguish the options. [1989 brochure, scans 6 and 7](https://www.disraeligears.co.uk/site/campagnolo_-_xenon.html) ·
+  [January 1991 catalogue, p. 2](https://ebykr.com/library/campagnolo-catalog-1991/#p2).
+
+**Applied on user approval, 2026-12-07.** Registered the June 1989 US
+Xenon brochure as source **637**. Added the **12979** Xenon front
+derailleur family and **12980** F221 Syncro levers. Spec **27332** now
+reads `Campagnolo Xenon front derailleur` and links to **12979**. Spec
+**27334** reads `Campagnolo Xenon F221 Syncro, 7-speed` and links to
+**12980**. The original spec IDs, labels and source **629** were
+verified in live readback. The catalogue-specific generator mappings
+preserve both links and leave the sprocket and hub specs as printed.
+
+SQL replay affected zero rows. The four specs had one row per label and
+no dangling or out-of-period links. The Campagnolo near-duplicate report
+found no candidates for the new components. The comparison across 121
+catalogues and 25,363 specs reproduced the 14 baseline findings. All
+14 test files passed. To reverse the fitments, verify the applied
+values and restore the two specs to `Campagnolo Xenon` with NULL links,
+then remove their generator mappings.
 
 ### Competizione cassette and pedals — 2026-12-07
 

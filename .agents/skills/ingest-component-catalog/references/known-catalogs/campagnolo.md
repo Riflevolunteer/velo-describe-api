@@ -1626,6 +1626,12 @@ PDF pp. 7–8 list D0D0 as Athena's standard headset and no headset substitute; 
 
 - The 1991 Bianchi US Proto documents Century Delta brakes and both Century derailleurs. Extended components 11813–11815 through 1991 with source 508 and verified the scoped Proto links on 2026-11-28. [Fitments, prior sources and validation](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#us-proto-century-fitment-review--2026-11-28).
 
+- Added Xenon front derailleur family **12979** and F221 Syncro levers
+  **12980** on 2026-12-07. The [June 1989 US brochure](https://www.disraeligears.co.uk/site/campagnolo_-_xenon.html)
+  (source **637**, scans 3 and 7) gives the codes. January 1991 p. 2
+  confirms the mount options and seven-speed Syncro offering.
+  [Champion du Monde fitments and validation](../../../ingest-bike-specs/references/known-catalogs/bottecchia.md#champion-du-monde-xenon-fitments--2026-12-07).
+
 ### Record Century eight-speed Syncro — 2026-12-01
 
 Visually checked the Record page in the January 1991 maker brochure (source
