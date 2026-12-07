@@ -277,6 +277,13 @@ code or photo identifying the post.
   D as an alias. This supersedes the NULL hold above. Full comparison and
   quality checks passed; rerun zero changes. [Applied change and validation](../../ingest-component-catalog/references/known-catalogs/dia-compe.md#984d-maker-identity-and-bianchi-links--2026-11-21-applied-and-validated).
 
+## 1991 Bottecchia Europa 95
+
+Keep the GPX crank, sprocket and hub specs **27368–27370** unlinked. The
+published bike photo supports a GPX double with seven rear sprockets.
+The available views leave the crank generation and the rear sprocket
+interface unresolved. [Catalogue comparison](known-catalogs/bottecchia.md#europa-95-gpx-crankset-sprockets-and-hubs--2026-12-07).
+
 ## Bottecchia US September 1972
 
 - Keep generic Simplex/Unica and unnamed equipment unlinked. [Source and applied mappings](known-catalogs/bottecchia.md).

@@ -56,6 +56,35 @@ catalogues and 25,363 specs. All 14 test files passed with the generator change.
 To reverse, first verify the applied fields, then restore the previous
 values and NULL links and set 27353's label and raw label to `Freewheel`.
 
+### Europa 95 GPX crankset, sprockets and hubs — 2026-12-07
+
+The Europa 95 (article `0538 600`, bike **1575**, source **629**) lists
+`SunTour GPX 14 V` across the crankset, sprockets and hubs. The photo shows
+a silver five-arm crank with two dark rings, supporting a 2×7 GPX build.
+Live readback found `SunTour GPX` with NULL links on crankset **27368**,
+Freewheel **27369** and hubs **27370**.
+[Bottecchia p. 5](https://bhovey.com/Masi/Scans/Catalogs/Bottecchia/pages/05.htm).
+
+- **Crankset.** SunTour introduced the CW-GP10 PoweRing double (**11099**) in
+  its 1990 catalogue and lists it again for GPX in 1991. It is the period
+  candidate. The bicycle photo also resembles the earlier dark-ring
+  CW-GP00 (**1984**). The PoweRing marking and part number are illegible,
+  so the photographed crank supports the GPX double family only.
+  [SunTour 1989 p. 13](https://www.equusbicycle.com/bike/suntour/Suntour-GPX-page-1.jpg) ·
+  [SunTour 1990 p. 25](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1990_-_page_25.html) ·
+  [SunTour 1990 p. 26](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1990_-_page_26.html).
+- **Sprockets and hubs.** SunTour's 1991 GPX page offers both the
+  HB-GP00-F/R threaded hub pair (**3607**) with black FW-AL10-K7 freewheel
+  (stock 15079703, 13–24T, 415 g) and the FH-GP00-7 freehub with black
+  CS-AP00-K7 cassette. The same four freehub stock numbers appear under
+  FH-GP00-7U in 1990 (**11101**, currently dated 1990 only). The bike
+  photo hides the sprocket interface. Bottecchia also uses `ruota libera`
+  for the cassette-equipped Competizione on this page. The seven-speed
+  count fits both configurations. Freewheel record **7994** carries the
+  FW-AL10-K7 code and describes the 13–28/30T variants.
+  [SunTour 1991 p. 20](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1991_-_page_20.html) ·
+  [SunTour 1990 p. 26](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1990_-_page_26.html).
+
 ## US edition III, September 1972 — loaded 2026-11-17
 
 - [Archive album 27995](https://web.archive.org/web/20110522004035/http://velo-pages.com/main.php?g2_itemId=27995) is labelled 1973, but p.8 prints `BOTT. USA III - 50.000-9/72`: publication September 1972, US market; model year unspecified. Five serial-2 display images: 27998 / 28003 / 28006 / 28009 / 28012 (cover, pp.2–3/4–5/6–7/8). [2velo’s 1972 copy](https://2velo.com/bicycle-catalogs/bottecchia-bicycles-catalogs/) prints USA II, February 1972 and differs in equipment; do not combine editions.
