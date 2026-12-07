@@ -36,8 +36,32 @@
   [2000 presentation, slides 53–55](https://www.disraeligears.co.uk/site/campagnolo_-_2000_range_presentation.html) ·
   [2001 range wheel table](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2001_Campagnolo%20product%20catalogue.pdf#page=38).
 
-Keep the 1996 Shamal 12 distinct from the later WH00-coded pair for
-catalogue reconciliation. This evidence review made no database changes.
+### Factory wheel manual and the 1996 spoke-count conflict
+
+Campagnolo's wheel owner's manual, printed p. 64, Table B, gives **16 front
+and 8 + 8 rear** for the 1996 28-inch tubular Shamal Track. The front spokes
+are 277 mm and the rear uses 277 and 274 mm. Tables C and D retain 16 per
+wheel for 1997 and 1998. The table prints 12 per wheel for the 1996 road
+Shamal. The March 1996 guide names and specifies a 12-spoke track pair on
+pp. 148–149. The 1996 factory range groups the 850/940 g track pair under
+the Shamal 12-HPW heading and gives no separate spoke count for those
+two entries. The 1994 range already gives the same spacing and weights
+for its 28-inch track pair, so these figures cannot distinguish a
+12-spoke version. Retain the guide's claim as conflicting evidence for
+**10513** pending an identified 12-spoke track specimen or a
+model-specific factory listing. [Factory wheel manual, printed pp. 64–66](https://manualzz.com/doc/en/8344085/ruote98) ·
+[1994 range and specifications, PDF pp. 13 and 18](https://www.goatsurfer.com/assets/campagnolo_1994.pdf#page=18) ·
+[1996 factory wheel table](https://ebykr.com/library/campagnolo-catalog-1996/#p32).
+
+The manual's 1996–1998 tables cover earlier hardware with different
+spoke lengths from the WH00 pair. The [CampyBike instruction archive for
+2000–2009](https://mail.prestacycle.co.uk/campybike/) contains a general
+2002 wheel manual and a later Pista manual dated November 2003. Its file
+list has no Shamal Pista wheel instructions for 2000–2001. The hub drawings
+still support 16/16 for the WH00 pair and the production count remains
+open. The live readback confirmed that **10513** still carries the
+guide-derived 12-spoke claim (source 357) and has zero bike-spec links.
+This evidence review made no database changes.
 
 ### Comparison with the 2002 Pista
 
@@ -63,9 +87,9 @@ no specification tied to either WH00 track code. The 2002 comparison
 strengthens the distinction from the later Pista, while 16/16 for the
 2000–2001 Shamal Pista still rests on the hub drawings and uncoded
 specimens. Recheck when a coded wheel, drilling specification or factory
-wheel manual becomes available. The live row **10513** was verified as the
-1996 12-spoke model, source 357, with zero bike-spec references. The
-read-only title search returned no other Shamal track or Pista record.
+wheel manual becomes available. The read-only title search returned only
+**10513** with an explicitly track-specific Shamal title. Its 12-spoke
+description is subject to the [1996 source conflict](#factory-wheel-manual-and-the-1996-spoke-count-conflict).
 [2000 consumer catalogue](https://www.scribd.com/document/674355848/2000-Campagnolo-Catalog) ·
 [2000 parts catalogue notice about wheel manuals, PDF p. 2](https://bikalog.org/api/view/Campagnolo/2000/campagnolo-2000sp.pdf#page=2).
 
@@ -2056,7 +2080,7 @@ Dates/titles/sources are in the preceding table. The original categories were un
 | 54 | Record MK2 Titanium 9-speed | 1187, 1188 | Printed as a separate family from standard Record MK2. Do not fold it into 1188 titanium/steel; 1187 describes the original 1997 titanium version, so MK1/MK2 continuity remains unproven. |
 | 58 | ED-C 9-speed (ED-Z compatible) | 10122, 10123, 10124 | Loose-sprocket combination table is not explicitly assigned to one retail group. Do not map by tooth ranges or manufacture a model identity. |
 | 59 | CS99-RE0823 / RE0833 / RE0836, Record 8-speed | 1186 | Three complete 8-speed set codes printed; relationship to older uncoded Record Exa-Drive 8-speed row is not established by speed/ranges alone. |
-| 75 | WH00-SMPTF / WH00-SMPTR, Shamal Pista | 10513 | Complete 28-inch tubular track wheels. See the [later comparison](#shamal-pista-spoke-count-evidence--2026-12-07) for the distinction from the 1996 Shamal 12 and the open production-count check. |
+| 75 | WH00-SMPTF / WH00-SMPTR, Shamal Pista | 10513 | Complete 28-inch tubular track wheels. See the [later comparison](#shamal-pista-spoke-count-evidence--2026-12-07) for the distinct WH00 rim and spoke specifications, the 1996 source conflict and the open production-count check. |
 
 ### Validation before and after application
 
@@ -2884,7 +2908,7 @@ and validation are recorded there.
 | Veloce / Mirage double and Mirage Triple fronts | 2317, 2294, 10505 | Whole assemblies are uncoded. Repair body/cage numbers and the new Mirage black-chromed finish do not identify an earlier complete specimen. |
 | BR01-MI Mirage brakes | 10115 | Compare the uncoded 1999 390g assembly with the newly styled 2001 380g offering before assigning BR01-MI or inserting a possible duplicate. |
 | BR00-RE traditional Record brakes | 578 | The 2001 book repeats BR00-RE, but provides no positive crosswalk to the earlier specifically coded BR-14RE specimen. |
-| WH00-SMPTF / SMPTR Shamal Pista | 10513 | Complete codes continue. The [hub and specimen comparison](#shamal-pista-spoke-count-evidence--2026-12-07) supports 16/16 and distinguishes the 1996 pair. Verify the production count from a coded complete wheel or rim drilling. |
+| WH00-SMPTF / SMPTR Shamal Pista | 10513 | Complete codes continue. The [hub and specimen comparison](#shamal-pista-spoke-count-evidence--2026-12-07) supports 16/16. Distinguish the WH00 pair using the rim codes and spoke lengths. Verify the production count from a coded complete wheel or rim drilling. |
 | Record rear hub | 3268 | The earlier Exa-Drive nine-speed specimen already spans 1999–2006. A service-family heading does not prove the same physical version. |
 | Record Pista hubs | 3242, 3243, 3270, 3271 | No complete assembly codes. The 240/331g, 100/120mm high-flange specification alone does not distinguish the older specimens. |
 | Record eight-speed CS99 sets | 1186 | CS99-RE0823/0833/0836 repeat the 2000 codes. The 2001 262g 12–23T offering is not a demonstrated crosswalk to the older uncoded 240g 13–21T row. |
