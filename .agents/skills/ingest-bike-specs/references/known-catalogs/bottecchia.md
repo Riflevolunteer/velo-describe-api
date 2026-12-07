@@ -8,7 +8,7 @@ Ingested from the [six-page Ebykr edition](https://ebykr.com/library/bottecchia-
 |---|---|---|---:|---:|---|
 | 3 | Maximum | 0539 500 | 16 | 4 | 12900 shifters, 5097 rims, 2874 bars, 5478 saddle |
 | 3 | Team 92 | 0516 500 | 17 | 2 | 5226 rims, 5250 saddle |
-| 4 | Tour | 0529 530 | 16 | 7 | 4108 rear derailleur, 565 brakes, 1487 crank, 3700 pedals, 5077 rims, 6835 tyres, 5524 saddle |
+| 4 | Tour | 0529 530 | 16 | 8 | 4108 rear derailleur, 565 brakes, 1487 crank, 3249 hubs, 3700 pedals, 5077 rims, 6835 tyres, 5524 saddle |
 | 4 | Champion du Monde | 0537 500 | 16 | 8 | 12979 front derailleur, 4173 rear derailleur, 12980 shifters, 591 brakes, 1518 crank, 3721 pedals, 4951 rims, 6835 tyres |
 | 5 | Competizione | 0538 505 | 16 | 9 | 2467 and 4455 derailleurs, 6133 shifters, 960 brakes, 1782 crank, 7567 cassette, 3527 hubs, 3955 pedals, 9498 tyres |
 | 5 | Europa 95 | 0538 600 | 15 | 5 | 2634 and 4745 derailleurs, 1039 brakes, 4004 pedals, 9498 tyres |
@@ -30,6 +30,51 @@ The March 1991 specifications extend four component records through 1991. This i
 | 9499 Michelin Super Elan | Giro d’Italia, p. 6 | 27386 | 309 |
 
 Live readback confirmed all four date ranges and five fitments. Replay affected zero rows. The whole-database audit cleared exactly these five date conflicts and reported zero errors. The generated-link comparison reproduced the prior findings across 121 catalogues.
+
+### Tour Chorus fitments — 2026-12-07
+
+The red-and-white Tour (article `0529 530`, bike **1572**, source **629**)
+lists `Campagnolo Chorus 14 V` and shows two chainrings. Live readback
+found four unlinked Chorus specs. The rear derailleur **4108**, brakes
+**565**, crank **1487** and pedals **3700** were linked.
+[Bottecchia p. 4](https://ebykr.com/library/bottecchia-1991-catalog/#p4).
+
+- **Hubs 27322.** Campagnolo's January 1991 Chorus table pairs the
+  seven-speed configuration with standard small-flange threaded hubs
+  and lists the cassette configuration with eight sprockets. The April
+  1988 Chorus brochure codes the threaded pair **722/101** (**3249**,
+  also C300 in the dealer parts catalogue). The 2×7 build and printed
+  Chorus hubs support the link at hubset level. Rear spacing, drilling
+  and thread standard are unspecified.
+  [1991 Chorus table, scan 4](https://ebykr.com/library/campagnolo-catalog-1991/#p4) ·
+  [1988 Chorus brochure, scan 11](https://ebykr.com/library/campagnolo-chorus-brochure-april-1988/#p11).
+- **Front derailleur 27316.** The silver changer fits the period Chorus
+  family. Its attachment is obscured in the photo. The maker lists C021
+  braze-on (**12901**), C022 fixed clip-on (**2286**, also carrying the
+  later code) and C023 adjustable clip-on (**2287**, also carrying the
+  later code). [Maker parts catalogue, scan 10](https://ebykr.com/library/campagnolo-dealer-parts-catalog-1988/#p10).
+- **Shifters 27318.** The silver down-tube levers are visible. The photo
+  leaves the selector and indexing insert unidentified. The 1991 table
+  lists both friction and Syncro for seven speeds. Row **7027** cites
+  several early Chorus lever codes and the group name leaves the
+  mechanism open. [1991 Chorus table, scan 4](https://ebykr.com/library/campagnolo-catalog-1991/#p4) ·
+  [1988 Chorus brochure, scans 5 and 11](https://ebykr.com/library/campagnolo-chorus-brochure-april-1988/#p5).
+- **Freewheel 27321.** The threaded hub evidence supports a seven-speed
+  screw-on cluster. The catalogue and photo give no readable body
+  markings or ratio to identify a model such as Campagnolo alloy
+  **2073** or Servizio Corsa Compact **2075**.
+  [Bottecchia p. 4](https://ebykr.com/library/bottecchia-1991-catalog/#p4).
+
+**Applied on user approval, 2026-12-07.** Updated hub spec **27322** from
+`Campagnolo Chorus` and a NULL link to
+`Campagnolo Chorus 722/101, small-flange threaded hubset` and component
+**3249**. The catalogue-specific generator mapping reproduces the update.
+Live readback confirmed the original spec ID, label, source **629** and one
+row per affected label. SQL replay changed zero rows. The comparison
+across 121 catalogues and 25,363 specs reproduced the 14 baseline
+findings. All 14 test files passed. To reverse, guard on the applied
+values, restore the prior spec value and NULL link, and restore the
+generator's previous NULL mapping.
 
 ### Champion du Monde Xenon fitments — 2026-12-07
 

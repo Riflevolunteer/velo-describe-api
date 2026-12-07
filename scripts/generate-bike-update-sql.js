@@ -7093,7 +7093,7 @@ const BOTTECCHIA_1991_FITMENTS = [
   ['Team 92', 'Crankset', 'Sachs New Success', 'Sachs New Success', null],
   ['Tour', 'Front Derailleur', 'Campagnolo Chorus', 'Campagnolo Chorus', null],
   ['Tour', 'Shifters', 'Campagnolo Chorus', 'Campagnolo Chorus', null],
-  ['Tour', 'Hubs', 'Campagnolo Chorus', 'Campagnolo Chorus', null],
+  ['Tour', 'Hubs', 'Campagnolo Chorus', 'Campagnolo Chorus 722/101, small-flange threaded hubset', 3249],
   ['Champion du Monde', 'Front Derailleur', 'Campagnolo Xenon', 'Campagnolo Xenon front derailleur', 12979],
   ['Champion du Monde', 'Rear Derailleur', 'Campagnolo Xenon', 'Campagnolo Xenon F010', 4173],
   ['Champion du Monde', 'Shifters', 'Campagnolo Xenon', 'Campagnolo Xenon F221 Syncro, 7-speed', 12980],
