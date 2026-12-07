@@ -1116,6 +1116,8 @@ To reverse the component change, guard on **2583**, source **623** and the exact
   year_from 1989 -> 1987. The 1987 Peugeot (FR) catalogue prints "Simplex Alpha
   T/P" on Bretagne / P 18SA W / Touraine / P 8SA W, which is the row's own T/P
   10071 ref. source_ref stays 59; the description notes the 1987 fitment.
+  **Superseded 2026-12-07:** that catalogue is the 1988 range, so 4561 now starts in 1988 and its description says
+  1988. 4655 and 4647 descriptions follow the corrected years. [Bounds review](../../../ingest-bike-specs/references/known-catalogs/peugeot.md#component-bounds-review--2026-12-07).
 
 ## Rear derailleur audit fixes — 2026-11-15 (user approved; audit items 1, 3, 4)
 

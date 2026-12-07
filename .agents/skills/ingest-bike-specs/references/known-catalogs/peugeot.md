@@ -915,17 +915,42 @@ Applied changes:
 
 Validation: both SQL files changed the expected 76 and 12 rows and zero on replay. Readback confirmed the years, labels and all twelve specs. The generator matches live links across 121 catalogues and 25,370 specs except the 14 existing Rival 4401 differences, the same eight as before in these two catalogues. The quality report has zero errors and 1,939 review findings, down from 1,963. All 14 test suites pass.
 
-Remaining date flags on the two editions: 2114, 2314, 2963, 5764, 8130, 8131 and 8488 end before 1988 on the W edition. 3114 (ends 1986) and 5384 (1988 only) flag on the 1987 edition.
-
-Component bounds still to review, none changed here:
-
-- 4108 Chorus short cage was moved 1988 → 1987 with source 112 → 311 on this edition alone. 7562 CS-5000 was moved 1988 → 1987 for the Santé. 966 BR-6400 and 1008 BR-5000-49 carry 1987 with source 311.
-- 5384 Iscaselle Triathlon (1988–1988) rests only on spec 16553, now a 1987 bike.
-- 1888, 8507 and 1168 end in 1988 with source 319. The W edition still attests 1988, so their source should become 311.
-- The UK 1988 p. 5 carbon build lists Simplex SLJA 522 / SLJ 6600, Stronglight 107, Weinmann Carrera 400 and Maillard 700, which supports the 1988 ends on 7283, 4655, 1883 and 1168.
-- 8508 ATAX PSC, 10988 CXC 700, 12225 Tandem 99 and 6836 Hi-Lite Pro end in 1988 with no remaining 1988 link.
+Remaining date flags on the two editions: 2114, 2314, 2963, 5764, 8130, 8131 and 8488 end before 1988 on the W edition. 3114 (ends 1986) flags on the 1987 edition.
 
 To restore, set source 311 bikes back to 1987 and source 319 bikes to 1988, restore the old labels and citations, exchange the CSV filenames again, revert the generator and test changes, and return the twelve specs to the old IDs given in item 3.
+
+#### Component bounds review — 2026-12-07
+
+Every component linked from either edition was checked for a bound, source reference or description that rested on the old years. **Applied and validated on user approval, 2026-12-07:** 17 rows, one per component below.
+
+| Component | Old | Applied | Basis |
+| --- | --- | --- | --- |
+| 4108 Chorus short cage | 1987–1991, source 311 | 1988–1991, source 112 | The [2026-11-15 move](../../../ingest-component-catalog/references/known-catalogs/campagnolo.md) from 1988 and source 112 rested on the PY CA W 'Chorus' alone. Restores both values. |
+| 565 Chorus Monoplaner | 1987–1993 | 1988–1993 | The April 1988 Chorus brochure set 1988. The row later carried 1987 with source 311, so the move came from the W edition. Source 471 stays. |
+| 966 BR-6400-49 / -57 | 1987–1993, source 311 | 1988–1993, source 79 | The October 1987 600 Ultegra brochure launches 6400 for 1988, and the other 6400 rows start in 1988. Source 79 is the brochure the description cites, as on RD 4466 and FD 2478. The row's source before 311 is not recorded. |
+| 1008 BR-5000-49 | 1987–1989, source 311 | 1988–1989, source 81 | The December 1986 Santé launch brochure has no brake. BR-5000 first appears in the December 1987 Complete Line, marked new. Source 81 matches the other second-series Santé rows. The earlier source is not recorded. |
+| 7562 CS-5000 | 1987–1989 | 1988–1989 | Created as 1988 from the 1988 catalogues and moved to 1987 for the W Santé. FH-5000 is also new in December 1987. |
+| 4561 Simplex Alpha T | 1987–1995 | 1988–1995 | The [2026-11-14 move](../../../ingest-component-catalog/references/known-catalogs/simplex.md) from 1989 rested on the Bretagne, P 18SA W, Touraine and P 8SA W. Description `1987 Peugeot bikes` → `1988 Peugeot bikes`. |
+| 5384 Iscaselle Triathlon | 1988–1988 | 1987–1987 | Spec 16553 on the PG 10 T is the only dated evidence. |
+| 8508 ATAX PSC | 1982–1988 | 1982–1987 | The 1988 end came from the `PSC BF` on the Saint-Bernard and Tourmalet (16737, 16754). |
+| 10988 Maillard CXC 700 | 1984–1988 | 1984–1987 | The 1988 end came from the PY 10 FC (16459). |
+| 12225 Stronglight Serie Tandem 99 | 1982–1988 | 1982–1987 | The 1988 end came from the TM 9 G (16983). |
+| 1168 Carrera 400, 1888 Stronglight 190, 8507 ATAX ASC | source 319 | source 311 | The 1988 ends stand on W edition specs 15025; 15238, 15276, 15295; and 15004, 15024, 15045. Dates unchanged. |
+| 4655 SLJ6600 T | `PY 10 FC 1985, 1986, 1988` | `PY 10 FC 1985-87 France, 1988 UK` | Description only. The 1988 end stands on the [UK 1988 p. 5](https://www.peugeotshow.com/1988gb/1988gb_05.jpg) carbon build, which lists SLJ 6600. |
+| 4647 S001 T | `1988 PH 8 SL / PH 18 SL / PH 50 S, 1989 Dauphine` | `1987 PH 8 SL / PH 18 SL / PH 50 S, 1988-89 Dauphine` | Description only. |
+| 6826 Michelin Select | `700 x 23C on 1987-88 Peugeot … and 1988 Peugeot` | `700 x 23C on 1987 Peugeot … and 1987 Peugeot` | Description only. The Tennis Club and PH 8 SL / PH 18 SL are 1987 bikes. |
+| 2439 ARIS New Success | `Dated from 1987-89 Peugeot fitment only` | `Dated from 1988-89 Peugeot fitment and the 1987 Raleigh Randonneur` | Description only. The 1987 start now rests on Raleigh spec 8851, whose exact front variant is unresolved. |
+
+Reviewed and left unchanged:
+
+- **6836 Hi-Lite Pro** ends in 1988 on La Bicicletta Guida '88, its source before the [Michelin review](../../../ingest-component-catalog/references/known-catalogs/michelin.md).
+- **7283 SLJ A522** keeps `Peugeot fitment 1977-88` on the UK 1988 p. 5 build. **1883 Stronglight 107** has a 1988 MBK link.
+- **10971 CS-6400-6** starts in 1987 on Shimano's November 1987 R-3 service instructions. **2533 FD-5000** and **4534 RD-5000** start in 1987 on the December 1986 Santé brochure.
+- **2286, 3249 and 5742** (Chorus front, hubs and seat post) start in 1987 and now have no link before 1988. No record ties those starts to either edition, so they are left alone.
+- **8957 AR 41.1 D** keeps 1988 on W edition links and has source 537.
+- The date flags listed above are existing open questions, not products of the re-dating. The [Huret notes](../../../ingest-component-catalog/references/known-catalogs/huret.md) hold 8488 at 1987, and the 600 SH end is the open Helicomatic question.
+
+Validation: the guarded SQL changed 17 rows and zero on replay, and a before/after readback matched the table. The generator comparison is unchanged: 121 catalogues, 25,370 specs, zero gained or changed, and the same 14 Rival 4401 differences. The quality report has zero errors and 1,938 review findings, one fewer because 5384 no longer flags. All 14 test suites pass. Three generator comments on 7562, 8507 and 8508 now state the current bounds. To restore, return each row to its Old column; the four description edits reverse by exchanging the quoted phrases.
 
 ### 1987 US Comete catalogue comparison — 2026-12-06
 

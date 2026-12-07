@@ -26,7 +26,6 @@ Verify bike-spec links using text or identifiable visual evidence in a catalogue
 
 - **Standing bike-spec audit.** For each round, randomly select 10 bikes with linked specs and verify every component link against qualifying text or identifiable visual evidence for the exact model and version. Record the sample, sources and findings in the catalogue notes, add follow-ups for unsupported or incorrect links, and keep this item for the next round. [Bike-spec link evidence](.agents/skills/audit-data-quality/SKILL.md#evidence-required-to-verify-a-bike-spec-link).
 - **Component title and description cleanup.** Review remaining full-title and shortened repeats by brand, using the catalogue notes to skip verified batches. In titles, remove redundant category wording while preserving documented names, variant distinctions and model codes. Preserve specifications, check uncertain cases against catalogues and use guarded updates. Verify search results and bike-spec mappings after title changes.
-- **Component bounds after the French Peugeot 1987/1988 re-dating.** Review the date bounds and source references that were set from the two editions under their old years: 4108, 7562, 966, 1008, 5384, 1888, 8507, 1168, 8508, 10988, 12225 and 6836. Prepare guarded updates for those the corrected years no longer support. [Bounds list and evidence](.agents/skills/ingest-bike-specs/references/known-catalogs/peugeot.md#french-w-suffix-and-no-suffix-edition-dating--2026-12-07).
 
 ## Waiting for distinguishing evidence
 

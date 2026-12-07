@@ -4086,12 +4086,12 @@ const COMPONENT_OVERRIDES = {
     'cta alloy': [{ from: 1989, to: 1989, id: 6452 }], // Mont Blanc / Aubisque / Anjou
     'dural cta': [{ from: 1987, to: 1987, id: 6452 }], // 1988 A 400 'Comète'
     'alloy racing aero cta': [{ from: 1989, to: 1989, id: 6452 }], // 1989 P SIS B Z 'Aspin'
-    // ATAX PSC Course stem (8508, 60-120 mm; year_to 1982 -> 1988). "BF" on the 1988 Tourmalet / Saint-Bernard is unexplained (judgement call 2026-11-02).
+    // ATAX PSC Course stem (8508, 60-120 mm; year_to 1982 -> 1987). "BF" on the 1987 Tourmalet / Saint-Bernard is unexplained (judgement call 2026-11-02).
     'atax psc 90': [{ from: 1987, to: 1987, id: 8508 }], // 1987 Peugeot Comète
     'atax psc bf': [{ from: 1987, to: 1987, id: 8508 }],
     // 1986 Falcon K2: SR MTS-101 (1980-90), as the 1986 Raleigh Elkhorn below.
     'sr mts 101': [{ from: 1986, to: 1986, id: 6661 }],
-    'atax asc dural': 8507, // 1988 Peugeot (FR) Santé: ATAX ASC, Aerodynamic (row widened to 1987)
+    'atax asc dural': 8507, // 1988 Peugeot (FR) Santé: ATAX ASC, Aerodynamic (row ends 1988)
     'atax asc h dural': 8507, // 1988 Peugeot (FR) Chorus / Perthus: ASC H, taken as an ASC version
     'alloy ah': null, // 1985 Raleigh Pursuit: no maker printed
     'atax asc anodised': 8507, // 1986 Peugeot (FR) PY 10 FC: ATAX ASC, Aerodynamic
@@ -5742,7 +5742,7 @@ const COMPONENT_OVERRIDES = {
     'shimano new 600 ex 6 speed 13 24 teeth sealed': [{ bike: '912', from: 1985, to: 1985, id: 2217 }, { bike: '912', from: 1986, to: 1986, id: null }, { from: 1986, to: 1986, id: 2217 }],
     'shimano new 600 ex 6 speed 14 28 teeth sealed': [{ from: 1986, to: 1986, id: 2217 }],
     'shimano new 600 ex 6 speed 14 32 teeth sealed': [{ from: 1986, to: 1986, id: 2217 }],
-    '7 speed 13x24 shimano 5000': [{ from: 1988, to: 1988, id: 7562 }], // 1988 Peugeot (FR, W edition) Santé: CS-5000 cassette (hub is the FH-5000 freehub; 7562 year_from 1988 -> 1987)
+    '7 speed 13x24 shimano 5000': [{ from: 1988, to: 1988, id: 7562 }], // 1988 Peugeot (FR, W edition) Santé: CS-5000 cassette (hub is the FH-5000 freehub; 7562 starts 1988)
     'suntour winner pro 7 speed 13 21 teeth': [{ from: 1986, to: 1986, id: 7867 }], // 1986 Pro Miyata: WP-7000, Winner Pro Ultra 7 (year_from 1987 -> 1986; judgement call)
     // 1986 Miyata (US catalogue): New Dura-Ace = 7400, New 600 EX = 6207, Deore XT = M700, Z-series / Light Action L-52x, New Cyclone = 1985 RD-6000 / FD-3300.
     'shimano new dura ace 6 speed 13 18 teeth': [{ bike: 'Team Miyata', from: 1985, to: 1985, id: 2221 }, { from: 1986, to: 1986, id: 2221 }], // MF-7400-6

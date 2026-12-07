@@ -220,7 +220,7 @@ Applied inventory:
 
 | Category | ID/title | Evidence and bounds | Change |
 | --- | --- | --- | --- |
-| Cranksets |12225 Stronglight Serie Tandem99 (stored title `Stronglight Serie Tandem 99`) | No.27p.7 plus Peugeot1988pp.19–20;1982–1988 are positive attested catalogue bounds, not a manufacturing start/end claim | One new tandem configuration;16983 changed1906→12225 |
+| Cranksets |12225 Stronglight Serie Tandem99 (stored title `Stronglight Serie Tandem 99`) | No.27p.7 plus Peugeot1988pp.19–20;1982–1988 are positive attested catalogue bounds, not a manufacturing start/end claim. Superseded 2026-12-07: that Peugeot edition is 1987, so the row ends in 1987 ([bounds review](../../../ingest-bike-specs/references/known-catalogs/peugeot.md#component-bounds-review--2026-12-07)) | One new tandem configuration;16983 changed1906→12225 |
 
 Brand54, category7, groupNULL, primary source267; UUID
 `a32de027-623d-4ad2-9fa3-fbec9f05b071`. Description233characters:

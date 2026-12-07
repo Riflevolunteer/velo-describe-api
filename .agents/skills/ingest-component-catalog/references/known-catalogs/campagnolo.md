@@ -2000,6 +2000,8 @@ All new rows have the catalogue-attested range 2000–2000 (availability, not pr
 
 - 4108 Chorus (short cage): `year_from` 1988 -> 1987, `source_ref` 112 -> 311 (1987 Peugeot catalogue: PY CA W 'Chorus'
   lists the full Chorus group, rear derailleur included; spec 14999 already linked). Matches 2286 FD-01FCH (1987-91).
+  **Superseded 2026-12-07:** that catalogue is the 1988 range, so 4108 is back at 1988 / source 112 and 565 starts in
+  1988. [Bounds review](../../../ingest-bike-specs/references/known-catalogs/peugeot.md#component-bounds-review--2026-12-07).
 - 4112 Croce d' Aune (Short Cage): `year_to` 1991 -> 1992, `source_ref` 113 -> 359 (1992 Bianchi catalogue, Mondiale
   page https://2velo.com/wp-content/uploads/2014/03/1992-catalog-p1911.jpg, as for brake 567 on 2026-11-07); fitment
   evidence, not a 1992 range claim. Spec 19636 (1992 Mondiale rear) NULL -> 4112; rear override now 1988-1992.
