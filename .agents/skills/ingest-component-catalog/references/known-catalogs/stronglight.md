@@ -364,6 +364,57 @@ The headset close-ups show a domed locknut with wrench flats, flats on the adjus
 
 Peugeot's earlier W-suffix French road table also prints **A9H** for PS 10B W Savoie, PG 10B W Aravis, PG 10 W Galibier, A 500A W Galaxie and A 400A W Comète. The five separate rows establish repeated use of the designation and give other specimens to look for. The edition year remains disputed. Stronglight's period leaflet uses **JD A9** and gives no A9H code. Read-only database verification found eleven Peugeot specs with the exact A9H spelling variants across sources **311**, **319** and **321**, all linked to **3112**. Both 1989 links (**17504**, **17693**) remain provisional against 3112's 1982–1988 date range. The locknut and the meaning of H still need direct evidence. [W-suffix table](https://www.peugeotshow.com/1988fr/1988fr_19.jpg) · [Peugeot edition evidence](../../../ingest-bike-specs/references/known-catalogs/peugeot.md#1987-peugeot--1987_peugeot_speccsv-fr-data_source-311-33-bikes-651-specs-152-linked-and-1987_peugeot_us_speccsv-us-data_source-312-18-bikes-340-specs-108-linked) · [Stronglight leaflet, PDF p. 8](https://velobase.com/CatalogScans/Stronglight/Stronglight_1980s.pdf#page=8).
 
+### Galibier A9 and PGN 10 M B10 comparison — 2026-12-08
+
+The 1986 US PGN 10 Galibier table specifies an alloy Stronglight A9.
+The `PGN Brake` close-up on printed p. 6 shows the lower headset cup
+in silver. The full-bike portrait leaves the upper locknut lettering
+unreadable. The French *Gamme Course* table attributed to 1986 specifies
+Stronglight B10 and Simplex derailleurs on the PGN 10 M, with Gold
+listed as a finish variant. The 1985 Paris Salon report separately
+names a black B10 on Gold Spécial. These sources distinguish the
+documented US A9 build from the French B10 listing.
+[US spec table](https://www.peugeotshow.com/1986us/1986us_16.jpg) ·
+[US brochure, printed p. 6](https://www.bikeboompeugeot.com/Brochures%20USA/Peugeot%201986%20USA%20Brochure/Peugeot%201986%20USA%20Brochure%20Page%206.jpg) ·
+[French *Gamme Course*, spec table 2](https://bikeboompeugeot.com/Brochures%20France/Peugeot%201986_1987%20France%20Brochure/Peugeot_France_Gamme_Course_Brochure_Specs2_BikeBoomPeugeot.JPG) ·
+[*Le Cycle*, Paris Salon preview, printed p. 9](https://img1.wsimg.com/blobby/go/008b0b29-a35a-400f-b4a0-6bc53e2d3076/downloads/nouveaut%C3%A9s%20v%C3%A9lo%20course%20Le%20Cycle%2010-85.pdf?ver=1698322479952#page=3).
+
+Stronglight catalogue no. 27, p. 9, shows silver anodised alloy on
+the A9 and grained black Delrin with alloy threaded parts on the B10.
+Both drawings give the locknut **903** and bearing assemblies **909**.
+The September 1986 catalogue's **JDA9** photo shows `STRONGLIGHT`
+legible on the facing part of the shoulder. The reverse side is out of
+view. A Spidel stamp alone leaves the model open. The 1983 Trek 720 and
+760 specifications list Stronglight Spidel alloy headsets, and the
+June 1983 *Bicycling* 720 test confirms the Spidel roller-bearing
+construction without giving a model code.
+[Stronglight catalogue no. 27, p. 9](#delta-158-and-a9-3112-description-and-evidence-review--2026-12-01) ·
+[September 1986 maker catalogue, scan 13](#delta-158-and-a9-3112-description-and-evidence-review--2026-12-01) ·
+[Trek 1983, Part II, specifications](https://www.smontanaro.net/vintage-trek/images/trek/83brochurePart2.pdf#page=8) ·
+[*Bicycling*, June 1983, printed p. 144](https://www.smontanaro.net/vintage-trek/images/trek/Bicycling720June83.pdf#page=4).
+
+A modern burgundy PGN specimen labelled `PGN10M58` on the frame
+has black cups and a silver locknut with `SPIDEL` visible, consistent
+with a B10. The photos leave the cup material unverified. The owner
+lists a different crank and rear derailleur from the US spec, and
+the original build and market are undocumented.
+The similar burgundy bicycle in the Sussmann gallery also shows black
+cups, with no legible shoulder stamp. The specimen photos guide the
+search for a marked original. For US spec **14765**, seek a
+contemporary published or traceably original view showing both the
+cup and the locknut shoulder.
+[PGN10M58 frame label](https://www.pedalroom.com/p/1986-peugeot-pgn-10-51696_12.jpg) ·
+[Spidel shoulder and cups](https://www.pedalroom.com/p/1986-peugeot-pgn-10-51696_6.jpg) ·
+[Sussmann cockpit](https://chrissussmann.com/wp-content/uploads/2013/04/bar.png).
+
+Live readback confirmed **14765**, Savoie **17504** and Cyclo **17693**
+still link to **3112**. The France-marked **3112** and Spidel-marked
+**3113** A9 records are distinct, as is the Spidel-marked B10 **3114**.
+The US catalogue establishes the A9 model but leaves the locknut
+variant unverified. No source in this pass expands the A9H suffix or
+identifies the 1989 locknuts. The generator comment's expansion of
+`H` as `Headset` remains unverified. Read-only review.
+
 ## Stronglight "Les voies de la performance / The road to performance" brochure (12 pages, c. 1985-89, VeloBase archive)
 
 - `data_source` 194, label `Stronglight "Les voies de la performance"

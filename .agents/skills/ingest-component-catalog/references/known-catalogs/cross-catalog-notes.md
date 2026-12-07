@@ -5503,8 +5503,11 @@ that work has its own current action. No Mavic DB change followed this review.
 
 ## Palo Alto Bicycles catalogue — c. 1983-84 (VeloBase `palo_alto_1984.pdf`, 52-page scan with noisy OCR), 2026-10-30
 
-- `data_source` label "Palo Alto Bicycles catalogue (c. 1983-84)", country US. **Undated**: no printed year; it lists "The Fabulous World of
-  Cycling-1983" and 1982-83 Tour de France stories, so it is late 1983 or 1984 (file name says 1984). Hence `year_to` was extended only to
+- The cover prints **1984/85 Catalog**, as verified in the
+  [Ambrosio follow-up](#ambrosio-off-road-durex-and-california-comparison--2026-12-08).
+  The original pass registered source **294** as "Palo Alto Bicycles catalogue
+  (c. 1983-84)", country US. Its date estimate relied on the cycling books
+  and Tour de France reports listed inside. Hence `year_to` was extended only to
   1983 (the floor) and new rows are 1983-1984. Printed page = PDF page - 2: saddles / seat posts 10-11, hubs 16, wheels 17, rims 18,
   bars / stems / headsets 19, pedals 20, toe clips 21, brakes 24, mountain bike parts 25-27, cranksets 28, bottom brackets 29, freewheels 30,
   chains 31, derailleurs and shift levers 32, tyres 36-38. Four Sonnet transcription agents (196 records), four group agents (111 match,
@@ -5520,8 +5523,7 @@ that work has its own current action. No Mavic DB change followed this review.
   2026-11-17 review above resolves ordinary Oro chain 1382 and explicitly named
   Gentleman 5183 / Model 58 5178 on p.18. The 2026-11-22 profile comparison
   identifies the earlier retail clinchers. The Oro construction comparison
-  above identifies the freewheel family, with this edition still approximately
-  dated. Cyclone generation variants remain held. This edition has no Maxy II.
+  above identifies the freewheel family. Cyclone generation variants remain held. This edition has no Maxy II.
 
 ## Dedupe 2026-10-30: Cambio Rino Aereo crankset
 
@@ -7492,3 +7494,47 @@ The 1983 Ten Speed Drive Imports scan, printed p. 15 (source 279), lists Off Roa
 Applied and verified on 2026-12-01. California **12686** now uses technical source **489** in place of Colnago source **142**. Its previous description was `Rim listed as original equipment on Colnago mountain bikes.` The new description is `Alloy 26-inch MTB clincher, ISO 30-559. Rim spoke-end diameter 547 mm, spoke-length correction -27 mm. Listed as original equipment on 1986-88 Colnago mountain bikes.` To reverse, verify the new values, then restore the previous description and source 142.
 
 Readback confirmed the 1986–88 fitment dates and links for specs 5626, 12825, 12838, 13207 and 13223. Off Road Durex **9771** retained source 294 and zero bike links. The guarded SQL updated one row and replay updated zero. The database quality report returned zero errors and the Ambrosio rim near-duplicate report returned zero pairs.
+
+### Ambrosio Off Road Durex and California comparison — 2026-12-08
+
+Palo Alto's cover explicitly prints **1984/85 Catalog**. Printed p. 25
+lists the grey Ambrosio Durex 26 × 1.75 clincher at 495 g as stock
+**25-403**, names it on the Ritchey Team Comp and photographs the
+loose rim as item A. The photo leaves the section and dimensions
+unreadable. Ten Speed Drive Imports names the 36-hole grey Off Road
+Durex in 1983. The c. 1984 Moots Mountaineer folder independently
+offers Ambrosio Durex 26 × 1.75 for the 70M and 90M.
+[Palo Alto cover](https://velobase.com/CatalogScans/Palo%20Alto%20Shop%20Catalogs/palo_alto_1984.pdf#page=1) ·
+[Palo Alto, printed p. 25](https://velobase.com/CatalogScans/Palo%20Alto%20Shop%20Catalogs/palo_alto_1984.pdf#page=27) ·
+[Ten Speed Drive Imports, printed p. 15](https://ebykr.com/wp-content/uploads/2026/11/ebykr-ten-speed-drive-imports-catalog-1983-p15-scaled.webp) ·
+[Moots folder, scan 11](https://ebykr.com/wp-content/uploads/2026/11/ebykr-moots-cycles-folder-about-1984-p11-scaled.webp).
+
+Ten Speed Drive Imports describes the Elite and Elite Durex as
+sharing a section. Berto identifies Durex as Ambrosio's designation
+for hard anodising. The 1988 Colnago catalogue specifies California
+on both the AL 11 SIS and Deore XT SIS models, with silver rims
+pictured on the former and red rims on the latter. The photos leave
+the rim decals and sections unreadable. A 1988 Rossin advertisement
+names an MTB application for Aerea Durex. The grey Brick Lane rim
+carries `Off Road Competition`, `Durex` and `Aero dynamic` decals
+together. Its reported 25 mm width lacks a measurement convention
+and the decals leave its connection to Palo Alto stock 25-403 open.
+Colour and the Durex label leave the relationship between **9771**
+and **12686** unresolved. Match a period rim to the listing before
+comparing its bead-seat width, spoke-end diameter and section with
+the California's **30-559 / 547 mm** technical listing.
+[Berto, printed p. 222](https://notfine.com/bikes/books/Bicycling%20magazine%27s%20complete%20guide%20to%20upg%20-%20Berto%2C%20Frank%20J.pdf#page=236) ·
+[Colnago AL 11 SIS](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1988-colnago-catalog-p27.jpg) ·
+[Colnago Deore XT SIS](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1988-colnago-catalog-p28.jpg) ·
+[Rossin ad, *Pro Velo* no. 13, PDF p. 26](https://provelo.fahrradzukunft.de/pdf/pro-velo-13.pdf#page=26) ·
+[Brick Lane decal photo](https://www.bricklanebikes.eu/media/catalog/product/0/0/0038497_0.jpeg) ·
+[Sutherland's, PDF p. 316](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=316).
+
+Live readback found **9771** dated 1983–1983 with source **294**
+and zero bike links, and **12686** dated 1986–1988 with source
+**489** and five links. The label on source **294** still gives
+c. 1983–84, and its citation calls the scan undated. The source
+is cited by 28 component records. Proposed for review. Correct the
+source label and citation to the printed 1984/85 edition and extend
+**9771** to **1983–1985** as catalogue coverage through the end of
+the confirmed edition. This review used read-only database access.
