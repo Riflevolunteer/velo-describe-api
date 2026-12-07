@@ -1,5 +1,88 @@
 # Campagnolo catalogs processed so far
 
+## Barcelona and Montreal rim profiles — 2026-12-07
+
+The [1996 range, scans 28 and 30](https://ebykr.com/library/campagnolo-catalog-1996/#p28)
+and [1998 range, printed p. 54](https://ebykr.com/wp-content/uploads/2026/12/ebykr-campagnolo-catalog-1998-p28-scaled.webp)
+show the earlier rim sections. Barcelona 92 is 11.6 mm deep and 22 mm wide,
+with a shallow rounded profile, 7000-T6 alloy and a 410 g figure in both
+editions. The VeloBase specimen underlying **4946** also measures
+[11.6 × 22 mm](https://velobase.com/Pages/ViewComponent.aspx?ID=698ECB49-7F90-4C50-BB74-DE7A28BFBA61).
+The legacy high-profile description is incorrect. Montreal 76 is 16.6 mm
+deep and 19 mm wide, with 6000-T6 alloy and a 415 g figure for the 622 mm
+version. The 1996 range also lists 571 mm at 385 g. The 1998 Hardox codes are
+`C-BA11HA` and `C-MO02HA`. These are 32/36-hole listings with stainless steel
+eyelets. The measured 826 g per pair on **4953** is consistent with the
+earlier 622 mm catalogue figure.
+
+The [1999 range, printed p. 55](https://ebykr.com/wp-content/uploads/2026/12/ebykr-campagnolo-catalog-1999-p28-scaled.webp)
+shows a different polygonal cross-section for each name. The codes change
+to `C-BA01SA` and `C-MO11SA`, the sections measure 15 × 20 mm and
+19 × 20 mm, and both use 6082-T6, 28/32/36 drillings, eyelets, satin finish
+and machined sidewalls. The [2001 range, printed p. 63 / PDF p. 32](https://bikalog.org/api/view/Campagnolo/2001/campagnolo-2001.pdf#page=32)
+repeats the redesigned profiles and codes. It gives 395/420 g compared with
+402/447 g in 1999 and qualifies the nominal weights as indicative. The
+catalogues establish distinct earlier and later rim identities under the
+reused names. This resolves the two rim questions in the 2001 hold table.
+
+The approved transaction registered the 1998 English range catalogue as
+source **632** and updated both earlier rims through their observed 1998
+listing. The inherited 1990 starts remain estimates. It added two 1999–2001
+records using catalogue source **441**, with both editions' weights in each
+description.
+
+| Record | Previous fields for restoration or new UUID | Applied name and range |
+| --- | --- | --- |
+| 4946 | `Campagnolo Barcelona 92 (high profile)`, search `Campagnolo Barcelona 92`, description `Campagnolo Barcelona 92 (high profile), Italy, 410 grams. High-profile aero rim of the early 1990s.`, 1990–1996, source 357 | `Campagnolo Barcelona 92 (11.6 mm profile)`, 1990–1998 |
+| 4953 | `Campagnolo Montreal 76`, search `Campagnolo Montreal 76`, description `Campagnolo Montreal 76, Italy, 826 grams (Actual), Per Pair`, 1990–1996, source 357 | `Campagnolo Montreal 76 (16.6 mm profile)`, 1990–1998 |
+| 12975 | UUID `ae0e4ed3-3bfc-4b89-93dd-bef5707bdc5a` | `Campagnolo C-BA01SA, Barcelona`, 1999–2001 |
+| 12976 | UUID `5c71744a-9b7e-494e-849d-56afcc185e56` | `Campagnolo C-MO11SA, Montreal`, 1999–2001 |
+
+The live load affected one source and four component rows, and the identical
+retry affected zero rows. Exact readback verified the catalogue sources,
+names, descriptions, search text, date ranges and zero bike links on all
+four rims. The generator simulation and the live before-and-after comparison
+matched the baseline across 121 loaded catalogues and 25,363 specs. The
+Campagnolo rim report returned zero near-duplicate pairs before and after.
+The deployed API searches for each name returned both corresponding profiles.
+To restore the older rows, guard on IDs 4946 and 4953, the specimen UUIDs and
+the applied values. Check incoming references before removing the two new
+component rows or source 632.
+
+## Other Campagnolo identity evidence — 2026-12-07
+
+- **Early 151 mm 1049.** [Holdsworthy 1964–65, printed pp. 37 and 44](https://ebykr.com/library/holdsworth-1964-65-aids-catalog/#p46)
+  distinguishes the original crank from a then-current flatter arm and gives
+  `68 SL (or S) 120` versus `68 SS 120` for their respective bottom bracket
+  axles. This independently attests the flatter arm by the 1964–65 edition.
+  The seller of the [reported 1961 Olmo take-off](https://bicyclecampagnolorecord.com/2024/07/rare-early-1960s-campagnolo-1049-crankset-151-bcd-with-46-51t-chainrings/)
+  shows a raised pedal-eye lip and open rear eyes, consistent with **1502**.
+  The detached arms and listing do not establish original fitment. This
+  supports the construction sequence, while exact change dates for
+  **1501–1503** remain unverified. The black **1511** and green **1514**
+  builds still need rear views or identifying codes.
+- **Shamal Pista.** The [1998 range, printed p. 41](https://ebykr.com/library/campagnolo-catalog-1998/#p21)
+  specifies 16 spokes front and rear for `R-SH106` and `R-SH204`. The
+  [1999 parts book, printed p. 90 / PDF p. 95](https://www.campagnolo-sirer.cz/img/cms/Katalogy_nahradnich_dilu/Katalog%20nahradnich%20dilu%20Campagnolo%201999.pdf#page=95)
+  lists `R-SH107` and `R-SH204` with rim `WH-026SH` on both wheels. The
+  [2000 parts book, printed p. 75 / PDF p. 81](https://bikalog.org/api/view/Campagnolo/2000/campagnolo-2000sp.pdf#page=81)
+  changes the complete codes to `WH00-SMPTF` and `WH00-SMPTR`, the rims to
+  `WH-126SM` and `WH-127SM`, and the front/right/left spoke lengths from
+  276/277/274 to 278/282/283 mm. The catalogue distinguishes the 1999 and
+  2000 wheel assemblies independently of the service kit counts. A full
+  2000/2001 wheel view, drilling key or built-wheel count would settle its
+  spoke specification and comparison with **10513**.
+- **Record 9-speed chain and brake comparator.** The [1999 range specifications](https://ebykr.com/library/campagnolo-catalog-1999/#p30)
+  name `CN-19RE`, with chrome-nickel-Teflon finish, 114 links, Floating Link
+  Action and 300 g. This gives a maker code for the period configuration
+  described on **10126**. The [2001 range](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2001_Campagnolo%20product%20catalogue.pdf#page=18)
+  names Record Ultra-Drive C9. Seek packaging or a maker reference joining
+  the two names before assigning the later generation to the earlier row.
+  The [1999 Record brake parts plate](https://www.campagnolo-sirer.cz/img/cms/Katalogy_nahradnich_dilu/Katalog%20nahradnich%20dilu%20Campagnolo%201999.pdf#page=49)
+  names `BR-44RE` and retains `BR-RE102` and `BR-RE026`. The [2000 BR00-RE plate](https://bikalog.org/api/view/Campagnolo/2000/campagnolo-2000sp.pdf#page=38)
+  uses different pad numbers and front and rear assembly references. These
+  pages supply discriminators for further comparison with **578**.
+
 ## Bottom bracket description cleanup — 2026-12-06
 
 Removed the leading full title and its comma-space separator from the descriptions below. The exact previous description for each ID was the listed title followed by `, ` and the listed description. The live readback matched all eight titles, descriptions and source references. The first transaction updated eight rows and the replay updated zero.
@@ -2721,6 +2804,10 @@ Previous and replacement descriptions for all description rewrites (other old fi
 
 Earlier 2000 holds remain unless explicitly resolved above, including SP00-CH272, BB99 Pista, RD99-MI309, EP00-CH09 and the older MK2 Titanium/ED-C cassette crosswalks. Seek a coded specimen or independent maker crosswalk for the following additional or continuing questions.
 
+The [December rim comparison](#barcelona-and-montreal-rim-profiles--2026-12-07)
+resolved the Barcelona and Montreal identities. The applied database changes
+and validation are recorded there.
+
 | Subject | Existing candidates | Evidence / remaining distinction |
 | --- | --- | --- |
 | AC-H 111 / 115.5mm | 10103, 10509 | The dimensions and cartridge materials do not yet identify an uncoded Athena/Racing Triple specimen. A group/code or physical crosswalk is needed. |
@@ -2733,8 +2820,6 @@ Earlier 2000 holds remain unless explicitly resolved above, including SP00-CH272
 | Record Pista hubs | 3242, 3243, 3270, 3271 | No complete assembly codes. The 240/331g, 100/120mm high-flange specification alone does not distinguish the older specimens. |
 | Record eight-speed CS99 sets | 1186 | CS99-RE0823/0833/0836 repeat the 2000 codes. The 2001 262g 12–23T offering is not a demonstrated crosswalk to the older uncoded 240g 13–21T row. |
 | Record C9 Ultra-Drive chain | 10126 | The earlier nickel-chrome/PTFE Record nine-speed chain may overlap the 2001 C9, 114-link/300g model. An explicit earlier code or construction crosswalk is needed before a rename or separate generation. |
-| C-BA01SA Barcelona tubular rim | 4946 | 2001 specifies 15mm profile, 395g and polygonal 6082-T6 construction. The older high-profile claim is thin legacy evidence; compare profile/code before deciding whether this is continuity or a new version. |
-| C-MO11SA Montreal clincher rim | 4953 | 2001 specifies 19mm profile, 420g and 622x20 construction. The earlier Montreal 76 row has 826g measured per pair. Name suffixes and weight alone do not identify another generation. |
 | Ghibli road / track wheels | 6956, 6957, 6958, 7016, 7017 | No complete assembly crosswalk; road 995g and nine-cog/ten-speed spacing may differ from the earlier seven-speed wheel. Resolve the 130mm narrative versus 132mm table OLD; track 120mm/995g is not unique identity proof. Dedicated sprockets 11246 are recorded separately. |
 
 ### Validation and cleanup
