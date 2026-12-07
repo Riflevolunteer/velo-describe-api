@@ -19,7 +19,7 @@ file(s) relevant to the catalog you're ingesting**, not all of them:
 - [known-catalogs/barelli.md](known-catalogs/barelli.md) — Barelli Supreme pedals, Velo-Pages adverts and flyer (sources 439/440)
 - [known-catalogs/weinmann.md](known-catalogs/weinmann.md) — Weinmann (8 entries)
 - [known-catalogs/maillard.md](known-catalogs/maillard.md) — Maillard (4 entries)
-- [known-catalogs/huret.md](known-catalogs/huret.md) — Huret / Sachs-Huret (4 entries)
+- [known-catalogs/huret.md](known-catalogs/huret.md) — Huret / Sachs-Huret and Sachs, including the [1995 Dutch Programma ’95](known-catalogs/huret.md#sachs-programma-95-dutchbenelux-edition--applied-and-validated-2026-12-07) (source 638)
 - [known-catalogs/le-cyclo.md](known-catalogs/le-cyclo.md) — Le Cyclo (3 entries)
 - [known-catalogs/cyclo-gear-company.md](known-catalogs/cyclo-gear-company.md) — British Cyclo Gear Company and Benelux (No. 609, August 1960, source 523)
 - [known-catalogs/sturmey-archer.md](known-catalogs/sturmey-archer.md) — 1971 British trade catalogue and early hub production records

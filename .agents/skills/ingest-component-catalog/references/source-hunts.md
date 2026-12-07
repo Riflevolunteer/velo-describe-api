@@ -2,6 +2,12 @@
 
 What has been searched for missing catalogues and evidence, with dead ends, site methods and leads, moved from TODO.md on 2026-11-15. Check here before searching again: do not repeat a logged search without a new lead. Add new hunts here, or to the brand's `known-catalogs/<brand>.md` when they concern one brand; TODO.md keeps only what is still wanted and the next lead.
 
+## SRAM 1999 drivetrain catalogue coverage — 2026-12-07
+
+The live source registry has no SRAM or Grip Shift maker catalogue. SRAM brand 753 has the Plasma rear derailleur (11836) and five PC chains (11842–11846), all from La Bicicletta Guida '99 (source 353). Grip Shift brand 726 has the Pro shifter (11800) from the 1990 Branford Bike catalogue.
+
+Disraeli Gears hosts the August 1998 [Dealer Technical Manual 1999](https://www.disraeligears.co.uk/site/sram_-_dealer_technical_manual_1999.html) and the separate [Spare Parts List 1999](https://www.disraeligears.co.uk/site/sram_-_spare_parts_list_1999.html). The manual's index includes ESP 9.0/9.0SL, Centera, Neos, Plasma and Quarz. The parts list indexes the rear derailleur range at scans 8–19 and includes models from the Sachs range. The user deprioritised SRAM catalogue work. The live check found zero bike specs linked to SRAM or Grip Shift brand records and zero naming SRAM or Grip Shift in their spec text.
+
 ## Rear-derailleur source triage — 2026-11-26, read-only
 
 Live database baseline: label `Rear Derailleur`, 1,296 specs, 289 NULL links. Text-based buckets, not component identities: Simplex 107, Huret/Sachs 56, Shimano 42, SunTour 31, Campagnolo 25, other/no maker 28; mixed-maker alternatives are counted once by first matching bucket. These include 75 bare `Simplex` and 18 values explicitly indicating none, fixed gear or not applicable. Counts are spec rows, not distinct bicycles or promised links. Existing decisions in `ingest-bike-specs/references/link-decisions.md#rear-derailleurs` hold generic values, variant ambiguities and conflicting original descriptions; do not infer a model from a maker name.
