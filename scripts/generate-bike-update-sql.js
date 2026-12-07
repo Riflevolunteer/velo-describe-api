@@ -1864,7 +1864,7 @@ const COMPONENT_OVERRIDES = {
     'shimano 600 ex': [{ bike: '912', from: 1983, to: 1983, id: null }], // Shimano offered both small- and large-flange 600 EX freehubs.
     'sunshine pro am': [{ bike: '1200', from: 1983, to: 1983, id: 8983 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour superbe': [{ bike: 'Pro Miyata', from: 1983, to: 1983, id: null }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
-    'dura ace ex freehub': [{ bike: 'Team Miyata', from: 1983, to: 1983, id: 3569 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
+    'dura ace ex freehub': [{ bike: 'Team Miyata', from: 1983, to: 1983, id: null }], // Both FH-7260 and Direction FH-7261 fit the printed specification.
     'dura ace ax freehub': [{ bike: 'Aero Miyata', from: 1983, to: 1983, id: 3567 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new 600 ex sealed w qr': [{ bike: '912', from: 1985, to: 1985, id: 7551 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
     'suntour new cyclone sealed w qr': [{ bike: 'Pro Miyata', from: 1985, to: 1985, id: 3606 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
@@ -2201,7 +2201,11 @@ const COMPONENT_OVERRIDES = {
     'fichtel & sachs torpedo duomatic': [{ from: 1964, to: 1973, id: 2700 }], // Torpedo Duomatic Model 102 & 101 (DA / RA 40 E)
   },
   Brakes: {
-    'shimano new 600 ex': [{ bike: '912', from: 1984, to: 1985, id: 970 }, { id: undefined }], // Miyata 912: BR-6207, provisional for 1985.
+    'shimano new 600 ex': [
+      { bike: '912', from: 1984, to: 1985, id: 970 }, // BR-6207, provisional for 1985.
+      { bike: '912', from: 1986, to: 1986, id: null }, // The catalogue leaves BR-6207 and BR-6208 possible.
+      { id: undefined },
+    ],
     'dia compe #610 center pull': [
       { bike: '610', from: 1980, to: 1980, id: 656 },
       { bike: '210', from: 1980, to: 1980, id: 656 },
@@ -4593,7 +4597,7 @@ const COMPONENT_OVERRIDES = {
     'shimano bl z325b': [{ bike: '312', from: 1987, to: 1987, id: 7225 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new 600ex aero levers': [{ bike: 'Carbon Tech 1000', from: 1987, to: 1987, id: 421 }, { bike: '912', from: 1987, to: 1987, id: 422 }], // 1987 Miyata 912: BL-6209, Shimano P-23A.
     'shimano new dura ace aero levers': [{ bike: 'Carbon Tech 5000', from: 1987, to: 1987, id: 434 }, { bike: 'Carbon Tech 3000', from: 1987, to: 1987, id: 434 }, { bike: 'Aero Miyata', from: 1987, to: 1987, id: 434 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
-    'dia compe 164 hooded lever': [{ bike: '90', from: 1983, to: 1983, id: 8873 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
+    'dia compe 164 hooded lever': [{ bike: '90', from: 1983, to: 1983, id: null }], // The shared 90/90M table does not identify the 164G main blade.
     'dia compe agc250 levers': [{ bike: 'Pro Miyata', from: 1983, to: 1983, id: 279 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'dia compe 164 levers': [{ bike: '100', from: 1985, to: 1985, id: 8873 }, { bike: '100', from: 1984, to: 1984, id: 8873 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano blz 304 levers': [{ bike: '110', from: 1984, to: 1984, id: 7181 }, { bike: '90', from: 1984, to: 1984, id: 7181 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.

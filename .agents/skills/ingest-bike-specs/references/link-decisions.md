@@ -230,11 +230,15 @@ and MKS QR-K1 pedals 20387 as unlinked catalogue text.
 
 Keep the 1986 912 rear derailleur, shifters, cluster and hubs unlinked (18803, 18804, 18806, 18813). The owner photographs document one bicycle. The catalogue leaves the control version and rear attachment unresolved. For the 1987 Carbon Tech 1000, Omnium and 912, retain the explicitly specified SIS controls and leave the cluster/hub pairs 22092/22100, 22157/22164 and 22178/22186 unlinked. Revisit on a coded published build sheet or a distinguishing published view. [Catalogue evidence and previous links](known-catalogs/miyata.md#new-600ex-drivetrain-fitments-6-december-2026).
 
-Keep 18812 open pending an original caliper stamp or coded build sheet. The 1983 912 cluster 21851 is a 600 EX cassette (1200). Keep the exact hub 21859 unlinked pending rear-flange evidence. Keep the 1982 912 cluster 20909 and hub 20917 unlinked pending evidence of the rear mount. [912 catalogue comparison](known-catalogs/miyata.md#1982-and-1983-912-rear-assemblies). The early CT-P5 variants (20500/20689/20920) still need distinguishing evidence.
+Keep the 1986 912 brakes (18812) unlinked. The printed New 600 EX designation covers multiple calipers. The 1983 912 cluster 21851 is a 600 EX cassette (1200). Keep the exact hub 21859 unlinked pending rear-flange evidence. Keep the 1982 912 cluster 20909 and hub 20917 unlinked pending evidence of the rear mount. [912 catalogue comparison](known-catalogs/miyata.md#1982-and-1983-912-rear-assemblies). The early CT-P5 variants (20500/20689/20920) still need distinguishing evidence.
 The 1987 912 rim 22183 links to the independently advertised Wolber Super
 Champion Alpine 700C (12926) on a photographed decal match. The T430-marked rim has a
 different decal. [Catalogue and maker evidence](known-catalogs/miyata.md#fitments-to-hold)
 · [Original-part photos and validated links](known-catalogs/miyata.md#912-original-part-photo-follow-up--2026-12-01).
+
+## Miyata Team hub, Model 90 lever and Sport 10 freewheel
+
+Leave the 1983 Team Miyata hub (21800) and Model 90 lever (22017) unlinked. A published view of the rear flange or a published identification of the main lever on the specific bar configuration would distinguish the variants. Retain the 1986 Sport 10 freewheel (19113) on the Perfect 6-Speed family (7813). Keep the PT-coded specs 21970, 21990, 22010 and 22310 unlinked pending a manufacturer or dealer cross-reference. [Fitment decisions and sources](known-catalogs/miyata.md#us-team-90-912-and-sport-10-fitment-decisions--2026-12-07).
 
 ## 1986 Peugeot Orient Express Rocky II stem
 
