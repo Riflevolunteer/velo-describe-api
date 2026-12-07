@@ -1,5 +1,50 @@
 # 3ttt catalogs processed so far
 
+## Title and description review — 2026-12-07
+
+Reviewed all 146 items under brand 61. Removed repeated model names from 90 descriptions, including shortened repeats on the Record Competizione bends, AR84N and Cobra 234. Preserved distinguishing bends, catalogue codes and edition-specific specifications. Reviewed titles for category wording that forms part of a catalogue name or distinguishes a variant. Bare name-and-country entries still need technical sources for enrichment.
+
+The guarded transaction updated 90 rows and replay updated zero. Exact live readback matched all 146 records, including titles, search text, source references, dates, categories, groups and link counts. The longest replacement was 225 characters. The generator comparison across 121 catalogues and 25,363 bike specs reproduced the same 14 pre-existing lost proposals, with zero gained or changed mappings. The 3ttt near-duplicate report returned zero pairs in both runs. The quality report returned zero errors and the same review totals.
+
+For restoration, verify the current value. In the grouped edits below, remove the final full stop or the final `. Italy.` for an Italy prefix. Restore the initial case and final punctuation shown, and prepend the title and the indicated text. The quoted prefixes include their spaces.
+
+| Previous text immediately after title | Initial case | Final full stop | IDs |
+| --- | --- | --- | --- |
+| ', Italy, ' | As now | No | 2741, 2748, 2754, 2758, 2761, 2763, 2771, 2774, 2775, 2776, 5713, 5714, 6393, 6398, 6399, 6405, 6407, 6408, 6421, 6427 |
+| ' bar. ' | As now | No | 2743, 8308, 8328 |
+| ', Italy. ' | As now | No | 2745, 6416, 8844, 8845, 8846, 8847, 8848, 8849, 8852, 9173, 9174 |
+| ' ' | Lowercase | No | 2762, 2764, 8299, 8305, 8306, 8309, 8312, 8315, 8316, 8323, 8324, 8325, 8326, 8327 |
+| '. ' | As now | No | 2767, 5719, 6403, 8297, 8298 |
+| ', Italy. ' | As now | Yes | 2773 |
+| ' seat post. ' | As now | No | 5718 |
+| ' stem. ' | As now | No | 6401, 6404, 8310, 8311, 8313 |
+| ' ' | As now | No | 8307, 8314, 8317, 8319, 8320, 8321, 8329, 8330, 8331, 8332 |
+
+The table gives the exact previous descriptions for the remaining edits.
+
+| ID | Previous description |
+| --- | --- |
+| 2746 | `3ttt CRH, Record Dell'Ora (hour record) low-profile time-trial bar, sold in 1989 as the Moser Low Profile. Al 7000 T6, 26mm centre, 42/44cm, 250 grams, 267 grams (avg). Italy` |
+| 2750 | `3ttt CC, Record Competizione, Merckx bend. T6 heat-treated, double-butted centre, 275 grams. 1989: 7000 alloy, polished or gun-metal, printed position marks, 330 grams. c. 1991 CCG: Al 7000 T6, 26mm centre, 40-45cm, 280 grams. Italy` |
+| 2752 | `3ttt CC, Record Competizione, Gimondi bend. T6 heat-treated, double-butted centre, 346 grams. 1989: 7000 alloy, polished or gun-metal, printed position marks, 330 grams. c. 1991 CCG: Al 7000 T6, 26mm centre, 40-45cm, 280 grams. Italy` |
+| 2753 | `3ttt Record Competizione Track (Pista) (300/3; set 250/5), from No. 250 competition tubing: 40-41cm, 275 grams, R 30-38 kg/mm2, H 100-120 kg/mm2 (c. 1975). c. 1991 CCP Pista: Al 7000 T6, 26mm centre, 40-42cm, 280 grams. Italy` |
+| 2768 | `3ttt CGP, Curva Record Grand Prix (300/1; set 100/1/2/3). TdF / Merckx / Gimondi, 24mm, 26mm centre, 120mm notched external sleeve, not heat-treated. 320 grams (1986), 315 grams (1970s). c. 1991 CGPS: Al 5000, 40-44cm, 330 grams. Italy` |
+| 2777 | `3ttt CC, Record Competizione, TdF bend. T6 heat-treated, 295 grams (Spec). 1989: 7000 alloy, polished or gun-metal, printed position marks, 330 grams. c. 1991 CCG: Al 7000 T6, 26mm centre, 40-45cm, 280 grams, silver on request. Italy` |
+| 5230 | `3ttt 50/9, Criterium Competizione (also Criterium 78), Italy. Racing saddle with fawn-skin cover and microcellular open-pore padding, steel or superleggero models, 385 grams (Actual)` |
+| 6406 | `3ttt Record Regolabile (adjustable version 1). Adjustable Record stem (art. 250/3), sold with expander and wrench, forged and pressed light alloy, 340 grams. Italy` |
+| 6414 | `3ttt Touriste, Italy. AT1 / AT2 Touriste alloy stem, 70-110mm` |
+| 6417 | `3ttt Mod. 1 Record Strada (first version), Italy, 260 grams (Actual),for 85 mm length` |
+| 6420 | `3ttt ARP2, Mod. 2 Record Pista track stem, 64 degree (art. 250/5). Hand/die-forged light alloy, 110/120mm. Italy` |
+| 6422 | `3ttt ARP3, Mod. 3 Record Pista track stem, 58 degree (art. 250/5). Hand/die-forged light alloy, 110/120mm. Italy` |
+| 6424 | `3ttt AR84, Mod. 84 (Record 84), polished/silver. Forged Al 6082 T6, 80-140mm, 26mm clamp, 22/22.2mm quill, 270 grams (c. 1991), 280 grams (1986), 286 grams (avg). Recessed Allen tightener. Expander EXP, bolt BR84, cap TEX84. Italy` |
+| 6426 | `3ttt Mutant quill stem, Italy, aluminium, 25.8 mm bar clamp, 22.2 mm quill; the 1" threadless version is a separate row` |
+| 8296 | `3ttt AR84N, Mod. 84, black anodised version of AR84. Forged 6000 alloy, T6, 80-140mm, 26mm clamp, 22/22.2mm quill, 280 grams. Patented recessed Allen tightener. Expander EXP, bolt BR84, screw GRFIL, cap TEX84. Italy` |
+| 8303 | `3ttt CSL, Racing Team SL (1989: "Superleggera Race Team Service"). Heat-treated Al 7000 T6, 26mm centre, TdF (64 Round) / Merckx (66 Square) / Gimondi (65 Sloping), 40-45cm, polished or gun metal, 250 grams. Italy` |
+| 8304 | `3ttt Carbonair one-piece bend and stem, seagull shape with adjustable rotating grips, 22-30mm reach, road or chronometer versions. Carbon fibre, fibre or grey resin finish, 42cm, central expander bolt. RJC cat. B990. Italy` |
+| 8318 | `3ttt Cobra 234 ATB stem. CrMo, TIG welded, 108 deg, 25.4mm clamp, 120-140mm, 355 grams. Quill 25.4mm (AOS2), 28.6mm (AOS3) or 31.8mm (AOS4). Italy` |
+| 8322 | `3ttt ADG, Doppio Girevole (double swivel) adjustable stem; sold as Record Doppio Girevole 250/4 in c. 1978, forged and pressed light alloy with expander. Italy` |
+| 8333 | `3ttt CSTY, Stayer (motor-paced) track bar. Italy` |
+
 ## Seatpost and coded saddle wording review — 2026-12-04
 
 **Applied and verified on user approval, 2026-12-04.** Updated five descriptions. The Mod. Record edit retains the separate weights and Bianchi's fitment wording. Scan 9 gives distinct item numbers for 500/1 and 50/1. Their titles keep `Reggisella` and the 50/1 construction and use wording for search. Scan 10 shows `Reggisella Criterium` as the heading of a named model. [3ttt c. 1978 catalogue, scan 9](https://cyclespeugeot.web.fc2.com/catalog/3ttt78/3ttt_09s.jpg) · [Scan 10](https://cyclespeugeot.web.fc2.com/catalog/3ttt78/3ttt_10s.jpg) · [Bicycle Parts Pacific catalogue, PDF p. 6](https://bulgier.net/pics/bike/Catalogs/3T/3TTT%20Catalog%201975.pdf#page=6).

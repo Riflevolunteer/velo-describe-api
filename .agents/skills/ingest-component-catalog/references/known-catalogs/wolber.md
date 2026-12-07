@@ -109,6 +109,16 @@ explains how the two width figures could describe the same profile. The
 measurement convention, diameter and exact 1976 retail configuration still
 need a contemporary cross-reference before assigning the 16 oz claim to 5178.
 
+**1982 Holdsworth build table, checked 2026-12-07.** The original scan lists
+Model 58 H.P. in 700C for the Avanti and in 27-inch for both the Mistral and
+Lady Mistral. The same table names a 700C Gentleman H.P. for the Elan. This
+confirms Holdsworth used both Model 58 diameters and distinguished the
+Gentleman by name. The older 1976 catalogue supplies an uncoded
+17 mm, 16 oz listing. Keep that figure as a 1976 retail observation pending
+a coded page from that edition. Live readback confirmed Model 58 record 5178
+already documents both diameters and the separate Gentleman records 5183 and
+5184. [1982 catalogue, bicycle data table, PDF p. 3](https://nkilgariff.com/Holdsworth%20Model%20Catalogs/Holdsworth%20Catalogue%201982.PDF#page=3) · [1976 Aids, folio 68](https://ebykr.com/library/holdsworth-1976-aids-catalog/#p47).
+
 **Applied and validated on user approval, 2026-12-03.** Updated **5178**
 from 1960–1985 to 1960–1988 for Nashbar's retail attestation and moved the
 latest source from 295 (1985 Zeus catalogue, [spread 8](https://www.equusbicycle.com/bike/zeus/zeus85/pdf/zeuscatalog1985%20-%200008.pdf#page=1))
