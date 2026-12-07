@@ -6463,9 +6463,12 @@ The applied description of 3772 reads: `Forged aluminium body, tempered steel ax
   sealed hubs; Vittoria Pro L tubular (vs 6899 Pro L Slick).
 - **Link pass, 2026-11-16 (user-approved):** 27 bike specs linked by guarded per-spec UPDATE, not the
   whole-catalogue back-fill. Generator overrides were added under "Bike Nashbar Spring 1988 rows".
-  The later [1986 US Miyata evidence review](../../../ingest-bike-specs/references/known-catalogs/miyata.md#1986-us-1000-freewheel-and-saddle-evidence--2026-12-07)
-  found that the 1000's split-leather Crosta specification does not verify the smooth-leather
-  VA-225 fitment or its use as a 1986 date attestation for **11337**.
+  The [Miyata and Peugeot follow-up](../../../ingest-bike-specs/references/known-catalogs/miyata.md#vetta-maxi-saddle-links-and-date-evidence--2026-12-08)
+  found that all four Crosta links to **11337** lack a Vetta series or stock-code match.
+  Peugeot names the Maxi Anatomic in 1987 without a cover specification. Nashbar p. 50 attests
+  the smooth-leather VA-225 in 1988. The approved 2026-12-08 correction cleared the four
+  Crosta links and moved the start year of 11337 to 1987 at model level. The date range below
+  records the original link pass.
   - Rows widened from dated bike-catalogue fitment (source_ref kept at 422): 11337 Vetta Maxi
     Anatomic 1986-1988 (1986-87 Miyata 1000 / Ridge Runner "VETTA MAXI Crosta", where crosta is the
     split-leather cover; 1987 Peugeot US Alpine Express); 11338 Vetta Anatomic 1987-1988 (1987 Miyata

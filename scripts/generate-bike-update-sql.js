@@ -3649,7 +3649,7 @@ const COMPONENT_OVERRIDES = {
     'ideale 80 special (treated)': [{ bike: 'Grand Jubile', from: 1976, to: 1977, id: 5652 }],
     // Bike Nashbar Spring 1988 rows (source 422, 2026-11-16); see known-catalogs/cross-catalog-notes.md.
     'vetta maxi anatomic': 11337, // 1987 Peugeot Alpine Express
-    'vetta maxi crosta': 11337, // 1986-87 Miyata 1000 / Ridge Runner (crosta = split-leather cover)
+    'vetta maxi crosta': null, // 1986-87 Miyata 1000 / Ridge Runner: split leather, exact Vetta series unresolved.
     'selle italia mundialita suede': [{ bike: '710', from: 1985, to: 1985, id: 5497 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
     'ariake jaguar ii 77 is padded': [{ bike: '1000', from: 1980, to: 1980, id: 5234 }], // 1980 Miyata: printed component; see known-catalogs/miyata.md.
     'ariake jaguar ii 77cdx padded': [{ bike: '912', from: 1980, to: 1980, id: 5234 }, { bike: '800', from: 1979, to: 1979, id: 5234 }], // 1979 Miyata: printed component; see catalogue review notes.

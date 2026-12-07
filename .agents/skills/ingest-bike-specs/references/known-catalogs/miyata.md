@@ -37,6 +37,55 @@ read-only review. [Portrait, PDF p. 9](https://velobase.com/CatalogScans/Miyata1
   [Berto's saddle table, PDF p. 298](https://notfine.com/bikes/books/Bicycling%20magazine%27s%20complete%20guide%20to%20upg%20-%20Berto%2C%20Frank%20J.pdf#page=298) ·
   [Nashbar reconciliation](../../../ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#bike-nashbar-catalogue--spring-1988-google-drive-scan-data_source-422-2026-11-16).
 
+### Vetta Maxi saddle links and date evidence — 2026-12-08
+
+Live readback found five saddle specs linked to **11337**, the Vetta Maxi
+Anatomic with a smooth leather cover, dated 1986–1988 and sourced to Bike
+Nashbar (422).
+
+| Spec IDs | Catalogue evidence |
+| --- | --- |
+| 18902, 18969 | The 1986 Miyata 1000 and Ridge Runner both print `VETTA MAXI Crosta`. [1000, PDF p. 22](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2086.pdf#page=22) · [Ridge Runner, PDF p. 23](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2086.pdf#page=23) |
+| 22276, 22422 | The 1987 Ridge Runner prints `VETTA MAXI crosta`. The 1987 1000 has the full Crosta wording in the maintained CSV and live spec. The available scan clips that cell after `VETTA MAXI C`. The BikeCatalogs mirror has the same crop. [Miyata, PDF p. 28](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2087.pdf#page=28) · [Maintained CSV](../../../../../bike_specs/1987_miyata_spec.csv) |
+| 15920 | The 1987 US Peugeot Alpine Express prints `Vetta Maxi anatomic`, with no cover finish or stock code given. This is the earliest exact model name verified in this review. [Peugeot, printed p. 18](https://www.bikeboompeugeot.com/Brochures%20USA/Peugeot%201987%20USA%20Brochure/Peugeot%201987%20USA%20Brochure%20Page%2018.jpg) |
+
+Spring 1988 Nashbar p. 50 specifies smooth leather in black or grey for
+Maxi Anatomic stock VA-225. The same page lists Smooth Anatomic VA-205
+and Suede Anatomic VA-215 under separate stock codes, each without the
+Maxi name. The Crosta wording describes the inner split of a hide.
+Split leather can be given different finishes, so the word alone leaves
+both the finish and the Vetta series open. The 1987 Nishiki catalogue
+also lists distinct Leather Maxi and Ultra Suede Maxi builds without
+identifying the Miyata saddle. [Nashbar, printed p. 50](https://drive.google.com/file/d/1a93988JbJO2Sn9v8pOBZB5U4Z4plTAdh/view) ·
+[UNIC, leather splitting and finishing](https://unic.it/conceria-italiana/processo-produttivo/) ·
+[Nishiki, PDF p. 32](https://bikalog.org/api/view/Nishiki/1987/nishiki-1987.pdf#page=32).
+
+Applied 2026-12-08 with user approval. Cleared 18902 and 18969
+(source 349) and 22276 and 22422 (source 407) from 11337, retaining
+their original text and provenance. The generator's explicit
+`vetta maxi crosta` override leaves these values unlinked. Retained
+the named Peugeot fitment 15920 and moved 11337 from 1986–1988 to
+1987–1988 at model level, retaining Nashbar source 422. The explicit
+smooth-leather VA-225 attestation is from 1988. Identifying the
+Crosta variant still requires a Vetta order key or a published
+series marking.
+
+The guarded transaction cleared four links and changed one date. A
+replay affected zero rows. Live readback confirmed the five spec
+values, sources, links and new date. The generator/live comparison over
+121 loaded catalogues and 25,363 specs returned to its baseline of 14
+pre-existing differences, and the integrity report found no errors.
+All 14 test files passed. To restore the old state, match the four
+spec IDs, their catalogue sources and Crosta wording with NULL links
+before restoring 11337, then guard its date reversal on source 422
+and the 1987–1988 range and restore the previous override.
+
+The 1986 Dutch Koga-Miyata Adventure and Adventure Lady specifications
+name a silver six-speed MF-6207 with 13/15/18/21/24/28 teeth. This
+confirms a same-year MF-6207 application with a 28T largest sprocket.
+The US 1000's 14–28T cluster (18892) still needs a model code or an
+extractor-interface view. [Koga-Miyata 1986, PDF p. 16](https://www.koga.com/files/7/0/4/Koga_Brochure_1986.pdf#page=16).
+
 ## Linked/unlinked spec audit — applied 2026-11-30, user approved
 
 Audited all live Miyata specs (1979–87). Every link has the correct category.
