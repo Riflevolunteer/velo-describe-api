@@ -1,5 +1,41 @@
 # Miyata catalogs processed so far
 
+## 1986 US 1000 freewheel and saddle evidence — 2026-12-07
+
+The catalogue portrait shows a silver rear cluster and a black saddle
+marked `VETTA`. The rear dropout and skewer obscure the freewheel's
+extractor interface, and the saddle is shown in profile with no series
+marking visible. The spec table gives a sealed six-speed Shimano New
+600 EX 14–28T cluster and a Vetta Maxi Crosta saddle. Live readback for
+bike **1102** confirmed **18892 → 2217** and **18902 → 11337**. This was a
+read-only review. [Portrait, PDF p. 9](https://velobase.com/CatalogScans/Miyata1986_01-12.pdf#page=9) ·
+[Spec table, PDF p. 22](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2086.pdf#page=22).
+
+- **Freewheel 18892.** Sutherland's distinguishes the two-notch
+  MF-6207 interface from the splined MF-6208. Shimano's August 1986
+  catalogue shows the splines and names the sealed MF-6208-6. Its
+  standard six-speed assortment starts each combination at 13T,
+  including the 13–28T combination. A dealer-listed specimen
+  identified as MF-6208 demonstrates a 14–28T configuration outside
+  that assortment. The 1983 Shimano brochure attests the earlier
+  MF-6207-6. The 14–28T wording leaves the exact fitted model open.
+  Seek a Miyata parts key or a published view showing the extractor
+  interface or model marking. [Sutherland's fifth edition, printed pp. 4-6–4-7](https://pdfcoffee.com/sutherlands-handbook-5th-edition-5-pdf-free.html) ·
+  [Shimano 1983, scan 6](https://www.disraeligears.co.uk/site/shimano_new_600_ex_-_brochure_scan_6.html) ·
+  [Shimano August 1986, scan 13](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_1986_scan_13_main_image.jpg) ·
+  [14–28T specimen listing](https://www.velowizard.com/shop/parts/freewheel/shimano-freewheel/shimano-600-ex-mf-6208-freewheel-6s-14-28/).
+- **Saddle 18902.** On one page in 1986, Trek distinguishes Vetta Maxi
+  Suede on the 830 from Vetta Maxi Leather on the 850. These are
+  independent examples of the Maxi name spanning different covers.
+  Berto's chart lists a leather-covered Anatomic Maxi. The 1988 Nashbar
+  listing for VA-225 specifies smooth leather, which is also the
+  description on **11337**. Miyata's Crosta wording identifies split
+  leather and gives no Anatomic series or order code. The current
+  smooth-leather link is unsupported by the available fitment evidence.
+  A Vetta order key or a published view of the saddle's series marking
+  could identify the Crosta version. [1986 Trek, PDF p. 24](https://bikalog.org/api/view/Trek/1986/trek-1986.pdf#page=24) ·
+  [Berto's saddle table, PDF p. 298](https://notfine.com/bikes/books/Bicycling%20magazine%27s%20complete%20guide%20to%20upg%20-%20Berto%2C%20Frank%20J.pdf#page=298) ·
+  [Nashbar reconciliation](../../../ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#bike-nashbar-catalogue--spring-1988-google-drive-scan-data_source-422-2026-11-16).
 
 ## Linked/unlinked spec audit — applied 2026-11-30, user approved
 

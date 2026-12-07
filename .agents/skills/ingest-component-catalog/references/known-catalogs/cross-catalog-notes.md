@@ -6460,6 +6460,9 @@ The applied description of 3772 reads: `Forged aluminium body, tempered steel ax
   sealed hubs; Vittoria Pro L tubular (vs 6899 Pro L Slick).
 - **Link pass, 2026-11-16 (user-approved):** 27 bike specs linked by guarded per-spec UPDATE, not the
   whole-catalogue back-fill. Generator overrides were added under "Bike Nashbar Spring 1988 rows".
+  The later [1986 US Miyata evidence review](../../../ingest-bike-specs/references/known-catalogs/miyata.md#1986-us-1000-freewheel-and-saddle-evidence--2026-12-07)
+  found that the 1000's split-leather Crosta specification does not verify the smooth-leather
+  VA-225 fitment or its use as a 1986 date attestation for **11337**.
   - Rows widened from dated bike-catalogue fitment (source_ref kept at 422): 11337 Vetta Maxi
     Anatomic 1986-1988 (1986-87 Miyata 1000 / Ridge Runner "VETTA MAXI Crosta", where crosta is the
     split-leather cover; 1987 Peugeot US Alpine Express); 11338 Vetta Anatomic 1987-1988 (1987 Miyata
