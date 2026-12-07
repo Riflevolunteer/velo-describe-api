@@ -617,6 +617,8 @@ Reviewed all 13 Canetti titles and descriptions. Removed the repeated title pref
 
 Canetti’s October 1966 advertisement lists a hand-glued silk Olympic at 200 g among three new offerings. Its road-tyre tables give numerical references for other models, while the Olympic entry gives only its name. The 1968 advertisement identifies the later 180 g silk offering by name as well. The earlier weight and the cotton 111 listing therefore provide no basis for assigning a number to the 180 g tyre. [1966 maker advertisement, PDF p. 22](https://cyclememory.org/doc/B-1-0000000505/B-1-0000000505.pdf#page=22) · [1968 maker advertisement, printed p. 10](https://pandor.ube.fr/archives-en-ligne/functions/ead/detached/MIRC/MIRC_1968_06-07_n101.pdf#page=11).
 
+The June and July 1969 *Miroir du cyclisme* issues carry a revised Canetti advertisement. The advertised new models changed to Cyclone and Paris–Tours, while the silk Olympic still appears at 180 g by name. Holdsworthy’s 1976 listing also uses the name and casing. Keep **12524** as the silk Olympic under its documented name. A numbered maker sheet or an original label that identifies the 180 g configuration could add a reference if one surfaces. Live readback confirmed the existing 1968–1976 dates, source 627 and zero bike links. [June 1969, no. 115, PDF p. 38](https://pandor.ube.fr/archives-en-ligne/functions/ead/detached/MIRC/MIRC_1969_06_n115.pdf#page=38) · [July 1969, no. 116, PDF p. 26](https://pandor.u-bourgogne.fr/fr/archives-en-ligne/functions/ead/detached/MIRC/MIRC_1969_07_n116.pdf#page=26).
+
 For restoration, the previous description was the row's title followed by `, France. ` and the exact text below.
 
 | Component | Previous text after the prefix |

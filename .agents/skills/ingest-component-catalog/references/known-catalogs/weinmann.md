@@ -6,6 +6,8 @@ The original entry explicitly attributes 1962 and a single spring on mounted piv
 
 Previous description: `Weinmann AG Vainqueur 999 (2nd version, incised lettering, 1 spring, mounted pivots), Switzerland`. Applied: `Swiss centre-pull caliper with incised lettering and mounted pivots. The specimen listing describes an intermediate single-spring version and dates it to 1962. The rear photo partly obscures the spring between the pivots.`. Exact readback confirmed source 1, 1962 and zero bike links. Replay changed zero rows.
 
+On 2026-12-07, checked the 1964–65 and 1966–67 Holdsworthy listings. Both describe pivots on a carrier and independently operating arms. Neither gives the Vainqueur spring count. The adjacent rear drawing and two-spring text in the 1966–67 spread describe the G.B. Coureur ’66, a separate brake. Live readback confirmed 1106 still cites the specimen listing, dates it to 1962 and carries zero bike links. Keep the year and spring arrangement as the listing contributor’s attribution. Revisit if a dated rear view or parts drawing shows a continuous spring on the mounted pivots. [Holdsworthy 1964–65, folio 42](https://ebykr.com/library/holdsworth-1964-65-aids-catalog/#p44) · [Holdsworthy 1966–67, folios 40–41](https://ebykr.com/library/holdsworth-1966-67-aids-catalog/#p22).
+
 ## Description cleanup — 2026-12-05
 
 **Applied and validated on user approval, 2026-12-05.** Removed the repeated title and `Switzerland` prefix from 109 descriptions under brand 105.
