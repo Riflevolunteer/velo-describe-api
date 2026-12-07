@@ -257,8 +257,9 @@ const CATALOGUE_COUNTRY = new Map([
   ['1982|peugeot', 'FR'], // "Peugeot 1982. Une bonne odeur de velo."; the Dutch Peugeotboek is 1982_peugeot_nl_spec.csv
   ['1984|peugeot', 'FR'], // "Peugeot Bicyclettes 1984"; the UK brochure is 1984_peugeot_gb_spec.csv
   ['1985|peugeot', 'FR'], // "Bicyclettes Peugeot 1985"; the UK brochure has blurbs only and is not loaded
-  ['1986|peugeot', 'FR'], ['1987|peugeot', 'FR'], // "Gamme Course" + sport / ville pages (bikeboompeugeot.com); the US "1986 Brochure" is 1986_peugeot_us_spec.csv
-  ['1988|peugeot', 'FR'], // "Peugeot 1988" (bikeboompeugeot.com), French text: Alu / Course / Demi-Course / Ville-Tourisme / VTT
+  ['1986|peugeot', 'FR'], // "Gamme Course" + sport / ville pages (bikeboompeugeot.com); the US "1986 Brochure" is 1986_peugeot_us_spec.csv
+  ['1987|peugeot', 'FR'], // undated "Collection Bicyclettes, Gamme Adulte" (no-suffix codes; bikeboompeugeot.com files it under 1988): Alu / Course / Demi-Course / Ville-Tourisme / VTT
+  ['1988|peugeot', 'FR'], // undated W-suffix edition (bikeboompeugeot.com files it under 1987); both dated from the cover-dated UK 1987 / 1988 collections, see known-catalogs/peugeot.md
   ['1989|peugeot', 'NL'], // "Peugeot Cycles 1989", Vanderhulst Nederland B.V. (Veenendaal), Dutch text, guilder prices
   ['1983|peugeot', 'CA'], // Velo Sport (1982) Inc., Quebec, bilingual "Pleasure that lasts"; the Dutch kollektie is 1983_peugeot_nl_spec.csv
   ['1981|kalkhoff', 'DE'], // VeloBase "1981 Kalkhoff Catalog" (kalhoff_prospekt_81.pdf), German text; market not stated
@@ -913,7 +914,7 @@ const COMPONENT_OVERRIDES = {
     'sachs huret': [{ from: 1989, to: 1989, id: null }], // 1989 Peugeot (NL) Avoriaz: bare brand; the matcher hit the 1980 brand row
     'shimano ax 55': [{ from: 1983, to: 1990, id: 2459 }], // 1989 Peugeot (NL) Hudson: FD-AX50 / FD-AX55
     'suntour xcm': [{ from: 1989, to: 1989, id: 11411 }, { from: 1990, to: 1992, id: 2665 }], // 1989 Peugeot (NL) VTT Express: FD-XM34-GXH, XCM 3040 (SunTour Edition No. 89, the 1989 line); FD-XM00 / XM02 from 1990
-    // 1988 Peugeot (FR): the 1988 range, "Shimano 105 NEW" = the 1050 series, "Shimano New 600" = 6400 600 Ultegra.
+    // 1987 Peugeot (FR), no-suffix edition: "Shimano 105 NEW" = the 1050 series, "Shimano New 600" = New 600EX SIS.
     'huret rival 62 1 d white': 8961, // PHE 20 Mont-Blanc: Sachs Huret AV 62.1 D, Rival (part number printed)
     'huret rival pilot finish': 8488, // A 400 Comète: Rival 1086-00, as the 1987 Comète
     'simplex slj a 522': 7283, // PY 10 FC: Simplex SLJ A522
@@ -928,14 +929,14 @@ const COMPONENT_OVERRIDES = {
     'suntour xc sport front': 2660, // 1986 Peugeot (US): FD-XS00, XC Sport 7000
     'sun tour sl alloy': 2605, // 1981 Raleigh: SunTour FD-1700, NSL (New SL)
     'simplex sa 02': 2585, // 1982 Peugeot: Simplex SA02, Serie SA (1975-82) (Simplex spacing links 2026-10-30)
-    'huret rider 3 pl': 8962, // 1987 Peugeot (FR) Saint-Bernard: Sachs Huret Rider / Duopar triple front (// linkCoverage pass 2026-10-30)
+    'huret rider 3 pl': 8962, // 1988 Peugeot (FR) Saint-Bernard: Sachs Huret Rider / Duopar triple front (// linkCoverage pass 2026-10-30)
     'suntour lepree': 2637, // 1986 Raleigh Technium 480: SunTour FD-3400, LePree
-    'huret rival av: 62 1d': 8961, // 1987 Peugeot (FR) table: Sachs Huret AV 62.1 D, Rival (part number printed)
-    'huret rival white av: 62 1d': 8961, // 1987 Peugeot (FR) table Triathlon: as above
-    'shimano fd 105': [{ from: 1987, to: 1989, id: 2462 }], // 1987 Peugeot (FR) Aspin: FD-1050 (SIS 105), not the 1985-86 Golden Arrow A105
-    'shimano deore fd mt 60 ag': 2496, // 1987 Peugeot (FR) Normandie: FD-MT60, Deore
-    'simplex white sx a32': 2578, // 1987 Peugeot (FR) table: SX A32 in white
-    'shimano 6400': [{ from: 1987, to: 1991, id: 2478 }], // 1987 Peugeot (FR) Puymorens: FD-6400, 600 Ultegra (row from 1988; the catalogue dates it 1987)
+    'huret rival av: 62 1d': 8961, // 1988 Peugeot (FR) table: Sachs Huret AV 62.1 D, Rival (part number printed)
+    'huret rival white av: 62 1d': 8961, // 1988 Peugeot (FR) table Triathlon: as above
+    'shimano fd 105': [{ from: 1987, to: 1989, id: 2462 }], // 1988 Peugeot (FR) Aspin: FD-1050 (SIS 105), not the 1985-86 Golden Arrow A105
+    'shimano deore fd mt 60 ag': 2496, // 1988 Peugeot (FR) Normandie: FD-MT60, Deore
+    'simplex white sx a32': 2578, // 1988 Peugeot (FR) table: SX A32 in white
+    'shimano 6400': [{ from: 1988, to: 1991, id: 2478 }], // 1988 Peugeot (FR, W edition) Puymorens: FD-6400, 600 Ultegra
     'shimano sis 105 fd1050': 2462, // 1987 Peugeot (US) Galaxie / Comete: FD-1050, 105
     'shimano new deore xt sis fd m730': 2499, // 1987 Peugeot (US) Cannon Ball Express: FD-M730, Deore XT
     'huret eco 5': 8489, // 1987 Peugeot (US) Corbier P4 / P14: printed 'ECO 5' = the Eco S of the 1986 Corbier; the Eco S set's front is the Club AS (Huret new 82 leaflet)
@@ -1012,7 +1013,7 @@ const COMPONENT_OVERRIDES = {
     'shimano 600ex': [{"bike":"Grand Record","from":1981,"to":1981,"id":2480},{ bike: '912', from: 1983, to: 1983, id: 2480 }, { bike: '912', from: 1982, to: 1982, id: 2480 }, { bike: '912', from: 1980, to: 1980, id: 2480 }, { bike: '912', from: 1979, to: 1979, id: 2480 }, { from: 1987, to: 1987, id: 2481 }], // Road Ace / Record Ace: FD-6207 600EX (1984-87)
     'sachs huret rider 2': [{ from: 1989, to: 1989, id: null }], // 1989 Peugeot Lautaret / Lavandou: 42x52 doubles; 8962 is the triple AV 62.1 T and no double Rider front row exists (unlinked 2026-11-15)
     'sachs huret rider': [{ bike: "P 10 S Z 'Avoriaz'", from: 1989, to: 1989, id: null }, { id: 8962 }], // 1989 Peugeot Fun Star / US Express (triples): AV 62.1 T Rider / Duopar; Avoriaz is a 42x52 double (unlinked 2026-11-15)
-    'huret rider': [{ bike: 'C354 Super Mirage', from: 1988, to: 1988, id: null }, { bike: "P 15C W 'Manosque'", from: 1987, to: 1987, id: null }, { id: 8962 }], // 1986-88 Peugeot / Raleigh Teton triples: as above; 1987 Manosque is a 42x52 double (unlinked 2026-11-15)
+    'huret rider': [{ bike: 'C354 Super Mirage', from: 1988, to: 1988, id: null }, { bike: "P 15C W 'Manosque'", from: 1988, to: 1988, id: null }, { id: 8962 }], // 1986-88 Peugeot / Raleigh Teton triples: as above; 1987 Manosque is a 42x52 double (unlinked 2026-11-15)
     'shimano 600 ex': [{"bike":"Grand Record","from":1979,"to":1979,"id":2480}, { from: 1981, to: 1981, id: 2480 }, { from: 1987, to: 1987, id: 2481 }], // 1981 Criterium: EC-630 / FD-6200 Arabesque (1978-84; FD-6207 is 1984-87) // Road Ace: FD-6207 600EX (1984-87)
     'sun tour spirt': 2601, // 1981 Royale: SunTour 3700 / FD-1000 Spirt (1973-85)
     'sun tour spirt pub': 2601, // 1981 Record: as Royale
@@ -1062,7 +1063,7 @@ const COMPONENT_OVERRIDES = {
     // 1981 Bianchi Super Turismo: "Nuovo Gran Sport" = the 1974-85 3500 rear and its 3600/NT front (as 1983 Bianchi Gran Sport).
     'campagnolo nuovo gran sport': 2276, // Campagnolo 3600/NT, Gran Sport
     // 1984 Raleigh (UK "Racers" catalogue, ebykr scan).
-    'shimano 105': [{ bike: "A 500A W 'Galaxie'", from: 1987, to: 1987, id: 2462 }, { bike: 'Junior 105', from: 1987, to: 1987, id: 2462 }, { bike: 'Sirocco 12', from: 1987, to: 1987, id: 2462 }, { bike: 'Ventura 12', from: 1987, to: 1987, id: 2462 }, { to: 1988, id: 2466 }, { from: 1989, to: 1989, id: 2462 }, { from: 1990, to: 1992, id: 2467 }], // Corsa: FD-A105, 105 Golden Arrow (1983-85) / 1989 Bianchi Krono: FD-1050 / 1990 Bianchi: FD-1055 105SC / 1987 Peugeot (FR) Galaxie: FD-1050 (SIS)
+    'shimano 105': [{ bike: "A 500A W 'Galaxie'", from: 1988, to: 1988, id: 2462 }, { bike: 'Junior 105', from: 1987, to: 1987, id: 2462 }, { bike: 'Sirocco 12', from: 1987, to: 1987, id: 2462 }, { bike: 'Ventura 12', from: 1987, to: 1987, id: 2462 }, { to: 1988, id: 2466 }, { from: 1989, to: 1989, id: 2462 }, { from: 1990, to: 1992, id: 2467 }], // Corsa: FD-A105, 105 Golden Arrow (1983-85) / 1989 Bianchi Krono: FD-1050 / 1990 Bianchi: FD-1055 105SC / 1988 Peugeot (FR) Galaxie: FD-1050 (SIS)
     'suntour ar': 2620, // Sirocco: SunTour FD-2500, AR (1982-85)
     'sun tour ar': 2620, // Quasar / Zenith
     'sun tour arx': 2621, // Clubman: SunTour FD-2600, ARX (same row as the 'suntour arx' key)
@@ -1365,7 +1366,7 @@ const COMPONENT_OVERRIDES = {
     'shimano 105sc (1055)': 4455, // RD-1055
     'suntour xc ltd': 4784, // RD-XL00-GXB
     // 2026-11-02 rear derailleur pass.
-    'simplex sx 440 gt': [{ from: 1988, to: 1988, id: 4622 }], // 1988 Peugeot: SX440 GT (VeloBase v1-v3 merged into 4622, 2026-11-15)
+    'simplex sx 440 gt': [{ from: 1987, to: 1987, id: 4622 }], // 1988 Peugeot (FR): SX440 GT (VeloBase v1-v3 merged into 4622, 2026-11-15)
     'sachs huret rider': [{ from: 1989, to: 1989, id: 8958 }], // 1989 Peugeot: AR 46.1 T Rider (1986-89), the only dated Rider rear, as 'huret rider' (judgement call)
     'shimano fd al 11': [{ from: 1986, to: 1986, id: 4446 }], // 1986 Colnago: RD column prints "FD. AL 11"; RD-AL11, as the 1986-87 'shimano al 11'
     'simplex spidel': [{ from: 1981, to: 1981, id: 7309 }], // 1981 Peugeot (CH) PY 10 S: SLJ5500 CP, as the 1981 PY 10 S "Spidel SLJ" (judgement call)
@@ -1417,12 +1418,12 @@ const COMPONENT_OVERRIDES = {
     'sachs rival': [{ from: 1989, to: 1990, id: 4417 }], // 1989 Peugeot (NL) Mont Blanc: Sachs Huret ARIS Rival (1989-90)
     'shimano r 552 0s': [{ from: 1989, to: 1990, id: 7605 }], // 1989 Peugeot (NL) Hudson, printed "R-552-0s": RD-R552-GS / SS
     'suntour xcm': [{ bike: 'Nyala', from: 1991, to: 1991, id: 4794 }, { from: 1989, to: 1989, id: 4795 }, { from: 1990, to: 1992, id: 4793 }], // 1989 Peugeot (NL) VTT Express "Suntour XCM Index": RD-XM34-GXB, XCM 3040 (Edition No. 89); RD-XM00 / XM02 from 1990
-    // 1988 Peugeot (FR): the 1988 range, "Shimano 105 NEW" = the 1050 series, "Shimano New 600" = 6400 600 Ultegra.
+    // 1987 Peugeot (FR), no-suffix edition: "Shimano 105 NEW" = the 1050 series, "Shimano New 600" = New 600EX SIS.
     'huret rival 41 1 d white': 8957, // PHE 20 Mont-Blanc: Sachs Huret AR 41.1 D, Rival (part number printed)
     'simplex slj 66': 4655, // PY 10 FC: printed truncated "SLJ 66", the SLJ 6600 as the 1984-85 PY 10 FC
     'shimano 105 new': [{ bike: 'C153S Jubilé Sport', from: 1986, to: 1986, id: 4449 }, { from: 1987, to: 1989, id: 4449 }], // German 1986 p.13 / Shimano Aug 1986 scan 16: RD-1050; later A 500 Galaxie unchanged.
-    'shimano new 600': [{ from: 1988, to: 1991, id: 4466 }], // PX SIS Puymorens: RD-6400, 600 Ultegra
-    'shimano new 600 sis': [{ from: 1988, to: 1991, id: 4466 }], // PG SIS: RD-6400, 600 Ultegra
+    'shimano new 600': [{ from: 1987, to: 1987, id: 4471 }], // PX SIS Puymorens: RD-6208, New 600EX SIS (as the 1987 Miyata)
+    'shimano new 600 sis': [{ from: 1987, to: 1987, id: 4471 }], // PG SIS: RD-6208, New 600EX SIS
     'huret duopar': [{"bike":"TT21","from":1985,"to":1985,"id":null},{ from: 1986, to: 1986, id: 8959 }], // 1986 Falcon Cotswold: Sachs Huret AR 40.1 T, Duopar (1986)
     'sun tour 7gt': 7788, // 1980 Raleigh: SunTour RD-2000, Seven GT (SunTour linking pass 2026-10-30)
     'raleigh sun tour 7gt': 7788, // 1980 Raleigh: RD-2000, Seven GT
@@ -1437,25 +1438,25 @@ const COMPONENT_OVERRIDES = {
     'shimano light action l522gs': 7553, // 1986 Raleigh: Shimano RD-L522, Light Action (Shimano exact-model links 2026-10-30)
     'shimano light action l523': 4518, // 1986 Raleigh: Shimano RD-L523, Light Action
     'huret rider': 8958, // 1986 Raleigh Teton: Sachs Huret AR 46.1 T, Rider, the only dated Rider rear (// linkCoverage pass 2026-10-30)
-    'huret rider gt sp': 8958, // 1987 Peugeot (FR) Saint-Bernard
+    'huret rider gt sp': 8958, // 1988 Peugeot (FR) Saint-Bernard
     'shimano z501': 4544, // 1986 Raleigh Pursuit: Shimano RD-Z501, Z-Series
-    'huret rival ar: 41 1d': 8957, // 1987 Peugeot (FR) table: Sachs Huret AR 41.1 D, Rival (part number printed)
-    'huret rival white ar: 41 1d': 8957, // 1987 Peugeot (FR) table Triathlon: as above
+    'huret rival ar: 41 1d': 8957, // 1988 Peugeot (FR) table: Sachs Huret AR 41.1 D, Rival (part number printed)
+    'huret rival white ar: 41 1d': 8957, // 1988 Peugeot (FR) table Triathlon: as above
     'huret rival white': [
       { bike: 'PH 501 Ventoux', from: 1987, to: 1987, id: 8957 }, // US p.11 derailleur close-up: lower limit screws, revised AR 41.1 D body; spec 15762.
       { id: undefined }, // Other generic/finish-only Rival fits remain unresolved.
     ],
     'huret rival': [{"bike":"C441","from":1985,"to":1985,"id":null},{"bike":"C331","from":1985,"to":1985,"id":null},
-      { bike: 'PXR 80', from: 1988, to: 1988, id: null }, // Spec 16963: 50/40/30 + 14-28 needs 34T; 4401 and short-cage 8957 are rated 28T. Cage/generation unresolved (huret.md, 2026-11-15).
+      { bike: 'PXR 80', from: 1987, to: 1987, id: null }, // Spec 16963 (no-suffix edition, 1987): 50/40/30 + 14-28 needs 34T; 4401 and short-cage 8957 are rated 28T. Cage/generation unresolved (huret.md, 2026-11-15).
       { bike: 'Comete', from: 1987, to: 1987, id: null }, // US p. 9 names Rival without showing the limit screws.
       { id: undefined }, // Preserve normal matching for other bikes/years; an unmatched override range would instead force NULL.
     ],
-    'shimano rd 105': [{ from: 1987, to: 1989, id: 4449 }], // 1987 Peugeot (FR) Aspin: RD-1050, 105 SIS
-    'shimano deore rd mt60sp sis gt': 4487, // 1987 Peugeot (FR) Normandie: RD-MT60, Deore
-    'simplex sx 440 gt sp': 4622, // 1987 Peugeot (FR) table: as 'sx440 gt sp'
-    'simplex sx 440 gr sp': 4622, // 1987 Peugeot (FR) table: GR/SP misprint of GT/SP; 1989 Peugeot (FR) Anjou prints it again
-    'shimano 6400': [{ from: 1987, to: 1991, id: 4466 }], // 1987 Peugeot (FR) Puymorens: RD-6400, 600 Ultegra
-    'campagnolo victory indexed': 4169, // 1987 Peugeot (FR) Dolomites: Victory S3 (the indexed 1987-88 version)
+    'shimano rd 105': [{ from: 1987, to: 1989, id: 4449 }], // 1988 Peugeot (FR) Aspin: RD-1050, 105 SIS
+    'shimano deore rd mt60sp sis gt': 4487, // 1988 Peugeot (FR) Normandie: RD-MT60, Deore
+    'simplex sx 440 gt sp': 4622, // 1988 Peugeot (FR) table: as 'sx440 gt sp'
+    'simplex sx 440 gr sp': 4622, // 1988 Peugeot (FR) table: GR/SP misprint of GT/SP; 1989 Peugeot (FR) Anjou prints it again
+    'shimano 6400': [{ from: 1988, to: 1991, id: 4466 }], // 1988 Peugeot (FR) Puymorens: RD-6400, 600 Ultegra
+    'campagnolo victory indexed': 4169, // 1988 Peugeot (FR) Dolomites: Victory S3 (the indexed 1987-88 version)
     'huret eco': 4399, // Sachs Huret Eco 2490-01 (1980-90); Huret-badged Eco 4301 merged into it 2026-11-02
     'shimano sis 105 rd1050': 4449, // 1987 Peugeot (US) Galaxie / Comete: RD-1050, 105
     'shimano new deore xt sis rd m730': 4491, // 1987 Peugeot (US) Cannon Ball Express: RD-M730, Deore XT
@@ -1582,7 +1583,7 @@ const COMPONENT_OVERRIDES = {
     // 1981 Bianchi Super Turismo: "Nuovo Gran Sport" = the 1974-85 3500 rear and its 3600/NT front (as 1983 Bianchi Gran Sport).
     'campagnolo nuovo gran sport': 4085, // Campagnolo 3500, Nuovo Gran Sport
     // 1984 Raleigh (UK "Racers" catalogue, ebykr scan).
-    'shimano 105': [{ bike: "A 500A W 'Galaxie'", from: 1987, to: 1987, id: 4449 }, { bike: 'Junior 105', from: 1987, to: 1987, id: 4449 }, { bike: 'Sirocco 12', from: 1987, to: 1987, id: 4449 }, { bike: 'Ventura 12', from: 1987, to: 1987, id: 4449 }, { to: 1988, id: 4452 }, { from: 1989, to: 1989, id: 4449 }, { from: 1990, to: 1992, id: 4455 }], // Corsa / Record Sprint: RD-A105, 105 Golden Arrow (1983-85) / 1989 Bianchi Krono: RD-1050 / 1990 Bianchi: RD-1055 105SC / 1987 Peugeot (FR) Galaxie: RD-1050 (SIS)
+    'shimano 105': [{ bike: "A 500A W 'Galaxie'", from: 1988, to: 1988, id: 4449 }, { bike: 'Junior 105', from: 1987, to: 1987, id: 4449 }, { bike: 'Sirocco 12', from: 1987, to: 1987, id: 4449 }, { bike: 'Ventura 12', from: 1987, to: 1987, id: 4449 }, { to: 1988, id: 4452 }, { from: 1989, to: 1989, id: 4449 }, { from: 1990, to: 1992, id: 4455 }], // Corsa / Record Sprint: RD-A105, 105 Golden Arrow (1983-85) / 1989 Bianchi Krono: RD-1050 / 1990 Bianchi: RD-1055 105SC / 1988 Peugeot (FR) Galaxie: RD-1050 (SIS)
     'suntour cyclone ii': 4742, // Competition: SunTour RD-3500, Cyclone Mark-II (1981-85)
     'sun tour cyclone ii gt wide ratio': 4743, // Royal: SunTour RD-3700, Cyclone Mark-II (GT)
     'suntour ar': 4725, // Sirocco: SunTour RD-4200, AR (aR II) (1982-86)
@@ -1916,7 +1917,7 @@ const COMPONENT_OVERRIDES = {
     'gipiemme bianchi special alloy normal flange 32 hole': [{ from: 1978, to: 1978, id: 3352 }], // 1978 Bianchi Rekord/748: Gipiemme Special 600160
     // Retain the early 126 mm specimen (3509); later 1996 front/rear hubs
     // 11426/11427 are separate configurations. See huret.md's hub review.
-    'huret new success': [{ from: 1987, to: 1987, id: 3509 }], // 1987 Peugeot Savoie: Sachs-Maillard New Success
+    'huret new success': [{ from: 1988, to: 1988, id: 3509 }], // 1988 Peugeot (FR, W edition) Savoie: Sachs-Maillard New Success
     'sachs huret "new success"': [{ from: 1989, to: 1989, id: 3509 }], // 1989 Peugeot (FR) Savoie
     'sanshin ax 20 sealed alloy small flange': [{ from: 1986, to: 1986, id: 9015 }], // 1986 Peugeot (US) Canyon Express: Sansin AX-20 Off-Roader nut type (9015 year_from 1987 -> 1986)
     'suntour ce 60': [{ from: 1989, to: 1989, id: 9007 }], // 1989 Bianchi Brava: Sansin CE-60 C Series, SunTour-sold (9007 year_to 1987 -> 1989)
@@ -1961,7 +1962,7 @@ const COMPONENT_OVERRIDES = {
     'shimano deore xt quick release': [{ from: 1987, to: 1989, id: 3550 }], // 1989 Peugeot (NL) Europe Express: HB-M730, Deore XT M730
     'helicomatic quick release': [{ from: 1980, to: 1989, id: 3387 }], // 1989 Peugeot (NL) Anjou: Maillard Helicomatic
     'campagnolo': null,
-    'shimano new 600': [{ from: 1988, to: 1991, id: 3534 }], // 1988 Peugeot (FR) PX SIS: FH-6400 / HB-6400-F, 600 Ultegra
+    'shimano new 600': [{ from: 1987, to: 1987, id: null }], // 1988 Peugeot (FR) PX SIS: New 600EX; FH-6208 freehub versus threaded rear not stated (unlinked 2026-12-07)
     'atom alloy small flange': 3183, // 1986 Falcon: Atom (low flange aluminum), as the Raleigh Atom small-flange keys
     'atom alloy small flange quick release': [
       { bike: 'Challenger 12', from: 1986, to: 1986, id: 7243 },
@@ -1983,8 +1984,8 @@ const COMPONENT_OVERRIDES = {
     'campagnolo triomphe small flange quick release': 3277, // 1986 Falcon Triomphe 12: 922/000, Triomphe (low flange; 921/000 is the high flange)
     'sun tour road vx large flange qr 36 hole': 8263, // 1980 Raleigh: SunTour RH-2500, VX (large flange) (SunTour linking pass 2026-10-30)
     'sun tour superbe small flange qr 36 hole': 8262, // 1980 Raleigh: SunTour RH-1000, Superbe (small flange)
-    'shimano 6400': [{ from: 1987, to: 1991, id: 3534 }], // 1987 Peugeot (FR) Puymorens: FH-6400 / HB-6400-F, 600 Ultegra
-    'shimano 5000': 3580, // 1987 Peugeot (FR) Santé: FH-5000 / HB-5000
+    'shimano 6400': [{ from: 1988, to: 1991, id: 3534 }], // 1988 Peugeot (FR) Puymorens: FH-6400 / HB-6400-F, 600 Ultegra
+    'shimano 5000': 3580, // 1988 Peugeot (FR) Santé: FH-5000 / HB-5000
     'shimano new 600 ex': [...mbk1988Links(mbkNew600ExBikes, null), { id: 7551 }], // MBK hub interface unresolved; 1986 Peugeot PG 10 SH retains HB-6207F/R
     'shimano new 600 ex; quick release': 7551, // 1986 Peugeot (FR) table PX 10 SH
     // 1982 Battaglin: Gipiemme Pista Special hub = Special Pista (1985 row; the 1982 sheet is earlier).
@@ -2152,7 +2153,7 @@ const COMPONENT_OVERRIDES = {
     'shimano dura ace': [{ bike: 'Team Pista', from: 1985, to: 1985, id: null }, { from: 1984, to: 1989, id: 3560 }, { from: 1990, id: 3562 }], // HB-7400-R/F freewheel hub / FH-7403-HG Hyperglide
     'shimano 105': [{ to: 1989, id: 3524 }, { from: 1990, to: 1992, id: 3527 }, { from: 1993, id: 7761 }], // HB-1050 / FH-1055-HG 105SC / FH-1056-HG 8-speed (1993 Bianchi Virata)
     // 1993 Bianchi (spoke counts stripped from the CSV).
-    'campagnolo chorus': [{ bike: 'C910 Kevlight', from: 1988, to: 1988, id: 3249 }, { from: 1987, to: 1987, id: 3249 }, { id: 3250 }], // Campagnolo FH-00CH / HB-00CH, Chorus; 1987 Peugeot (FR) Chorus: 722/101 (1987-91)
+    'campagnolo chorus': [{ bike: 'C910 Kevlight', from: 1988, to: 1988, id: 3249 }, { bike: "PY CA W 'Chorus'", from: 1988, to: 1988, id: 3249 }, { id: 3250 }], // Campagnolo FH-00CH / HB-00CH, Chorus; 1988 Peugeot W-edition Chorus: 722/101
     'campagnolo veloce': 3279, // Campagnolo HB-00VL / HF-00VL, Veloce
     'shimano ultegra': [{ to: 1991, id: 3534 }, { from: 1992, id: 3535 }], // FH-6400-6/7 / FH-6402-HG 8-speed, 600 Ultegra
     'shimano rx100': 3579, // Shimano FH-A550 / HB-A550-F, RX100
@@ -2406,10 +2407,10 @@ const COMPONENT_OVERRIDES = {
     'suntour xc pro': 1056, // CT-XP00 / CT-XP20 cantilever
     // 2026-11-02 brake pass. Weinmann 500 / 570 on 1986-88 Peugeots, as the other years (8636 dated 1963-89, 1129 1985-89 from this pass).
     'weinmann 500 dural side pull': [{ from: 1986, to: 1986, id: 8636 }],
-    'alu weinmann 500': [{ from: 1988, to: 1988, id: 8636 }],
-    'alu weinmann 500 side pull': [{ from: 1988, to: 1988, id: 8636 }],
-    'weinmann 500 alu': [{ from: 1988, to: 1988, id: 8636 }],
-    'dural weinmann 570 side pull': [{ from: 1988, to: 1988, id: 1129 }],
+    'alu weinmann 500': [{ from: 1987, to: 1987, id: 8636 }],
+    'alu weinmann 500 side pull': [{ from: 1987, to: 1987, id: 8636 }],
+    'weinmann 500 alu': [{ from: 1987, to: 1987, id: 8636 }],
+    'dural weinmann 570 side pull': [{ from: 1987, to: 1987, id: 1129 }],
     'weinmann 570 with qr gumhoods': [{ from: 1986, to: 1986, id: 1129 }], // 1986 Raleigh
     'weinmann 570 qr with wheel guides adamas aero levers concealed brake cables': [{ from: 1987, to: 1987, id: 1129 }], // 1987 Peugeot (US)
     'weinmann 570 top quick release hooded levers': [{ from: 1988, to: 1988, id: 1130 }], // 1988 Raleigh: AG 570 TOP (year_to 1985 -> 1988)
@@ -2447,8 +2448,8 @@ const COMPONENT_OVERRIDES = {
     'shimano exage sport lx': [{ from: 1988, to: 1989, id: 7211 }], // 1989 Peugeot (NL) Aspin / Chamonix: BR-A450, Exage Sport / Sport LX
     'shimano exage mountain rear u brake': [{ from: 1988, to: 1989, id: 7212 }], // 1989 Peugeot (NL) Alpine Express: BR-M450 cantilever (front; the rear U-brake has no separate row)
     'shimano deore xt rear deore xt u brake': [{ from: 1987, to: 1989, id: 981 }], // 1989 Peugeot (NL) Europe Express: BR-M730, as the M730 derailleurs
-    // 1988 Peugeot (FR): the 1988 range.
-    'shimano new 600': [{ from: 1988, to: 1993, id: 966 }], // PX SIS / PG SIS: BR-6400, 600 Ultegra
+    // 1987 Peugeot (FR), no-suffix edition.
+    'shimano new 600': [{ from: 1987, to: 1987, id: 972 }], // PX SIS / PG SIS: BR-6208, New 600EX (as the 1987 Miyata)
     'shimano 105 new': [{ bike: 'C153S Jubilé Sport', from: 1986, to: 1986, id: 953 }, { from: 1987, to: 1989, id: 953 }], // BR-1050 family; reach need not be inferred
     'shimano deore cantilever front rear': [{ from: 1987, to: 1989, id: 978 }], // VTT 4 L Alpine Express: BR-MT60, Deore (as the 1987 Canyon Express)
     'dia compe alloy 981 cantilever': 661, // 1986 Falcon Everest: Dia-Compe 981 (1980-86)
@@ -2464,11 +2465,11 @@ const COMPONENT_OVERRIDES = {
     ],
     'modelo speedy black side pull': 886, // 1987 Peugeot (US) Mont Cenis: Modolo Speedy (misprinted Modelo; black is a finish)
     'shimano at50 cantilever': 1003, // 1986 Raleigh Elkhorn: Shimano BR-AT50, Exage Trail
-    'weinmann 570': 1129, // 1987 Peugeot (FR) table: Weinmann AG 570
-    'weinmann 570 side pull': 1129, // 1987 Peugeot (FR) table
-    'weinmann 570 white': 1129, // 1987 Peugeot (FR) table
-    'shimano br 105': 953, // 1987 Peugeot (FR) Aspin: BR-1050 family
-    'shimano 6400': [{ from: 1987, to: 1990, id: 966 }], // 1987 Peugeot (FR) Puymorens: BR-6400, 600 Ultegra
+    'weinmann 570': 1129, // 1988 Peugeot (FR) table: Weinmann AG 570
+    'weinmann 570 side pull': 1129, // 1988 Peugeot (FR) table
+    'weinmann 570 white': 1129, // 1988 Peugeot (FR) table
+    'shimano br 105': 953, // 1988 Peugeot (FR) Aspin: BR-1050 family
+    'shimano 6400': [{ from: 1988, to: 1990, id: 966 }], // 1988 Peugeot (FR) Puymorens: BR-6400, 600 Ultegra
     'shimano linear system br 1050': 953, // 1987 Peugeot (US): BR-1050 family; reach not printed
     'weinmann 570 alloy side pull': 1129, // 1987 Peugeot (US) Mont Cenis: Weinmann AG 570
     'weinmann 570 primo': 1129, // 1987 Peugeot (US) PX 10: Weinmann AG 570
@@ -2631,7 +2632,7 @@ const COMPONENT_OVERRIDES = {
     'campagnolo veloce': 587, // Campagnolo BR-02VL, Veloce Monoplaner
     'shimano deore xt alloy cantilever': 980, // 1985 Raleigh: Shimano BR-MC70, Deore XT M700 (1983-86, first-gen XT)
     // 1974 Motobecane. 1122 is the only Weinmann 500 variant dated before 1980.
-    'weinmann 500 side pull': [{ bike: 'Sprintour', from: 1978, to: 1978, id: 8636 }, { from: 1987, to: 1987, id: 8636 }, { id: 1122 }], // Weinmann AG 500 (earlier, red center bolt washer, cap nut); 1987 Peugeot (FR) table: the 8636 base row, as the 1982-89 "Weinmann 500" (was do-not-link until 2026-11-02)
+    'weinmann 500 side pull': [{ bike: 'Sprintour', from: 1978, to: 1978, id: 8636 }, { from: 1988, to: 1988, id: 8636 }, { id: 1122 }], // Weinmann AG 500 (earlier, red center bolt washer, cap nut); 1988 Peugeot (FR) table: the 8636 base row, as the 1982-89 "Weinmann 500" (was do-not-link until 2026-11-02)
     // Weinmann UK leaflet c. 1970: model-level Vainqueur 999 (610 / 750) row, 1970-75 (1973-75 bikes).
     // The 999 was Weinmann's only centre-pull then, so bare "Weinmann centre pull" links too (user decision 4A).
     // "999 De LUXE or UNIVERSAL 61" left unlinked (two makes).
@@ -2732,7 +2733,7 @@ const COMPONENT_OVERRIDES = {
     'shimano 600': [{ to: 1983, id: 963 }, { from: 1984, id: null }], // 1986-87: BR-6207 and BR-6208 both fit (2026-11-30)
     'shimano at 50 cantilever': [{ from: 1985, id: 1003 }], // Shimano BR-AT50 (1987 Bianchi Volpe); from 1985 for the 1985 Raleigh (row widened 2026-10-30)
     // 1993 Bianchi. Bare "Chorus" substring-hits a 2000s 10-speed row.
-    'campagnolo chorus': [{ from: 1994, to: 1994, id: 7077 }, { from: 1987, to: 1999, id: 565 }], // Campagnolo BR-02CH, Chorus Monoplaner (1988-93; from 1988 for the 1988 Bianchi); from 1987 for the 1987 Peugeot (FR) Chorus
+    'campagnolo chorus': [{ from: 1994, to: 1994, id: 7077 }, { from: 1988, to: 1999, id: 565 }], // Campagnolo BR-02CH, Chorus Monoplaner (1988-93; from 1988 for the 1988 Bianchi and the 1988 Peugeot (FR) W-edition Chorus)
     'shimano ultegra': 966, // Shimano BR-6400, 600 Ultegra
     'shimano rx100 aero levers': 1007, // Shimano BR-A550, RX100
     'shimano xtr': 1018, // Shimano BR-M900, XTR M900
@@ -2857,10 +2858,10 @@ const COMPONENT_OVERRIDES = {
     'strong light a9h': [{ from: 1989, to: 1989, id: 3112 }], // 1989 Peugeot (FR) Savoie: as 'stronglight a9h' (1987 FR)
     'strong light a9': [{ from: 1989, to: 1989, id: 3112 }], // 1989 Peugeot (FR) Cyclo: as 'stronglight a9h'
     'shimano exage sport lx': [{ from: 1988, to: 1989, id: 3106 }], // 1989 Peugeot (NL): HP-A450, Exage Sport
-    'shimano new 600': [{ from: 1988, to: 1994, id: 3087 }], // 1988 Peugeot (FR) PX SIS / PG SIS: HP-6400, 600 Ultegra
+    'shimano new 600': [{ from: 1987, to: 1987, id: 3090 }], // 1988 Peugeot (FR) PX SIS / PG SIS: HP-6207, New 600EX
     'a9 sealed stronglight': 3112, // 1987 Peugeot (US) Galaxie: Stronglight A9, as 'stronglight a9' (// linkCoverage pass 2026-10-30)
-    'shimano 6400': [{ from: 1987, to: 1994, id: 3087 }], // 1987 Peugeot (FR) Puymorens: HP-6400
-    'stronglight a9h': 3112, // 1987 Peugeot (FR) table: A9 H(eadset), as 'stronglight a9'
+    'shimano 6400': [{ from: 1988, to: 1994, id: 3087 }], // 1988 Peugeot (FR) Puymorens: HP-6400
+    'stronglight a9h': 3112, // 1988 Peugeot (FR) table: A9 H(eadset), as 'stronglight a9'
     // 1982 Battaglin: Gipiemme Cronospecial headset (the 1985-88 row; the 1982 sheet is earlier) and the Pista Special headset.
     'gipiemme cronospecial': [{ bike: 'Vuelta', from: 1982, to: 1982, id: null }, { from: 1982, to: 1988, id: 9137 }], // Vuelta: 9137 starts 1984; 600180 alternative starts 1983, so no established 1982 variant. Preserve prior catalogue picks.
     'gipiemme pista special': [{ from: 1980, to: 1988, id: 3008 }], // Special (Pista)
@@ -2914,7 +2915,7 @@ const COMPONENT_OVERRIDES = {
     'campagnolo super record': 2968, // Campagnolo 4041, Super Record
     // 1983 Bianchi. Bare "Nuovo Record" substring-hits the Alleggerita
     // variant; the standard NR headset is the 1039.
-    'campagnolo nuovo record': [{ to: 1959, id: 2959 }, { from: 1960, to: 1987, id: 2963 }], // 1039 Record Strada from 1960 (1983 Bianchi Tipo Corsa; 1987 Peugeot (FR) Dolomites)
+    'campagnolo nuovo record': [{ bike: "PX CA W 'Dolomites'", from: 1988, to: 1988, id: 2963 }, { to: 1959, id: 2959 }, { from: 1960, to: 1987, id: 2963 }], // 1039 Record Strada from 1960 (1983 Bianchi Tipo Corsa); the 1988 Peugeot W-edition Dolomites keeps its reviewed link
     'campagnolo gran sport': 2951, // Campagnolo 1040/A, Gran Sport
     'gipiemme pista': 3008, // Gipiemme Special (Pista)
     // 1987 Bianchi. Bare "C Record" substring-hits the Century Finish variant.
@@ -3021,7 +3022,7 @@ const COMPONENT_OVERRIDES = {
     // Approved and applied, 2026-11-21: Peugeot 1988 p.20 names a 99 on TM 9 G.
     // Stronglight no.27 (Aug 1982), p.7, supplies the separate Serie Tandem 99
     // configuration (pedal threading / relay rings), not the ordinary 99 1906.
-    'stronglight 99 dural 42x52': [{ bike: 'TM 9 G', from: 1988, to: 1988, id: 12225 }],
+    'stronglight 99 dural 42x52': [{ bike: 'TM 9 G', from: 1987, to: 1987, id: 12225 }],
     // Peugeot original coded Solida fitments; 5171 and 5271 share BCD, not an established alias.
     // Evidence and specimen limits: known-catalogs/solida.md.
     'solida 5171 dural 42 x 52t': [{ bike: 'PH 11', from: 1984, to: 1984, id: 12207 }],
@@ -3036,10 +3037,10 @@ const COMPONENT_OVERRIDES = {
       { bike: 'P 16 Iseran', from: 1986, to: 1986, id: 12208 },
     ],
     'solida 5271 42x52': [
-      { bike: "PE 10D W 'Aubisque'", from: 1987, to: 1987, id: 12208 },
-      { bike: "PE 10L W 'Aubisque'", from: 1987, to: 1987, id: 12208 },
+      { bike: "PE 10D W 'Aubisque'", from: 1988, to: 1988, id: 12208 },
+      { bike: "PE 10L W 'Aubisque'", from: 1988, to: 1988, id: 12208 },
     ],
-    'solida 5271 dural 42x52': [{ bike: "PE 10 LS 'Aubisque'", from: 1988, to: 1988, id: 12208 }],
+    'solida 5271 dural 42x52': [{ bike: "PE 10 LS 'Aubisque'", from: 1987, to: 1987, id: 12208 }],
     'solida 5271 alloy cranks 42x52': [{ bike: 'Avoriaz', from: 1989, to: 1989, id: 12208 }],
     // c.1991 MBK Course: explicit table identities; no date expansion.
     "campagnolo croce d'aune alloy 42 52t 170 mm cranks": [{ bike: "C977 Record Max", from: 1991, to: 1991, id: 1489 }],
@@ -3279,21 +3280,21 @@ const COMPONENT_OVERRIDES = {
     'shimano exage sport lx biopace 42x52': [{ from: 1988, to: 1989, id: 1835 }], // 1989 Peugeot (NL): FC-A450, Exage Sport
     'shimano exage mountain biopace sis 28x38x48': [{ from: 1987, to: 1989, id: 1833 }], // 1989 Peugeot (NL) Alpine Express: FC-M450
     'shimano deore xt biopace 28x38x48': [{ from: 1987, to: 1989, id: 1810 }], // 1989 Peugeot (NL) Europe Express: FC-M730
-    // 1988 Peugeot (FR): the 1988 range.
-    'shimano new 600 42x52': [{ from: 1988, to: 1999, id: 1790 }], // PX SIS / PG SIS: FC-6400, 600 Ultegra (Biopace not stated)
+    // 1987 Peugeot (FR), no-suffix edition.
+    'shimano new 600 42x52': [{ from: 1987, to: 1987, id: null }], // PX SIS / PG SIS: New 600EX; FC-6207 versus FC-6207-BP not stated (unlinked 2026-12-07)
     'shimano série 105 new 42x52': [{ from: 1987, to: 1989, id: 1778 }], // A 500 Galaxie: FC-1050, 105
     'thun aero coronado anodised gold 42x52': 1445, // GOLD S: Thun Aero Coronado (double)
     'campagnolo triomphe 42 52t x 170': 1515, // 1986 Falcon Triomphe 12: 0365, Triomphe (1985-88)
     'sun tour superbe cotterless 42 52t 170mm': 1988, // 1980 Raleigh: SunTour CW-1000, Superbe (SunTour linking pass 2026-10-30)
     'sun tour vx cotterless 39 52t 170mm': 1995, // 1980 Raleigh: SunTour CW-1500, VX
-    'shimano 105 42x52': 1778, // 1987 Peugeot (FR) Aspin: FC-1050
-    'shimano 105 biopace 42x52': 1778, // 1987 Peugeot (FR) Galaxie: FC-1050 (Biopace rings)
-    'shimano 6400 biopace 42x52': 1789, // 1987 Peugeot (FR) Puymorens: FC-6400-BP
-    'shimano fc 5000 biopace 42x52': 1841, // 1987 Peugeot (FR) Santé: FC-5000
-    'shimano deore biopace triple chainring 28x38x48': 1809, // 1987 Peugeot (FR) Normandie: FC-MT60, Deore
+    'shimano 105 42x52': 1778, // 1988 Peugeot (FR) Aspin: FC-1050
+    'shimano 105 biopace 42x52': 1778, // 1988 Peugeot (FR) Galaxie: FC-1050 (Biopace rings)
+    'shimano 6400 biopace 42x52': 1789, // 1988 Peugeot (FR) Puymorens: FC-6400-BP
+    'shimano fc 5000 biopace 42x52': 1841, // 1988 Peugeot (FR) Santé: FC-5000
+    'shimano deore biopace triple chainring 28x38x48': 1809, // 1988 Peugeot (FR) Normandie: FC-MT60, Deore
     'shimano deore': [{ bike: 'Master Mountain Bike', from: 1986, to: 1986, id: 1797 }, { id: undefined }], // FC-6206 from the Colnago catalogue photo.
     'shimano deore sis': [{ from: 1987, to: 1989, id: 1809 }], // 1987 Colnago Master Mountain Bike: FC-MT60 (row dated 1988; the Normandie shows it in 1987)
-    'campagnolo triomphe 42x52': 1515, // 1987 Peugeot (FR) Dolomites: 0365 Triomphe
+    'campagnolo triomphe 42x52': 1515, // 1988 Peugeot (FR) Dolomites: 0365 Triomphe
     'shimano fc m730 bio space 28x38x48t shimano sealed bb set with cro moly spindle': 1810, // 1987 Peugeot (US) Cannon Ball Express: FC-M730, Deore XT
     // 1973 Falcon San Remo 76 / 94: bare "Cotterless" (unbranded, left unlinked at load); the 1974 SR Silver Cotterless
     // row 9528 added later would otherwise catch it by substring (drift check 2026-10-28).
@@ -3687,7 +3688,7 @@ const COMPONENT_OVERRIDES = {
     'turbo white leather': [{ from: 1980, to: 1990, id: 5508 }], // 1989 Peugeot (FR) Dolomites / Galibier: Selle Italia Turbo, as bare "Turbo"
     'turbo white': [{ from: 1980, to: 1990, id: 5508 }], // 1989 Peugeot (NL) Galibier: Selle Italia Turbo, as bare "Turbo"
     'isca suede tornado': 5382, // 1986 Falcon Triomphe 12: Iscaselle Tornado (suede cover)
-    'italia turbo white leather': 5508, // 1987 Peugeot (FR) table: Selle Italia Turbo
+    'italia turbo white leather': 5508, // 1988 Peugeot (FR) table: Selle Italia Turbo
     // 1988 Colnago (Colnago Concept catalogue): Santé, Croce d'Aune, Deore XT SIS and Ofmega groups.
     'regal': [{ from: 1970, to: 2000, id: 5561 }], // Selle San Marco Regal
     'turbo': [{ from: 1980, to: 1990, id: 5508 }, ...mbk1991Links(['C477 Super Record'], 5508)], // Peugeot catalogue and MBK portrait
@@ -4078,20 +4079,20 @@ const COMPONENT_OVERRIDES = {
     // 1988 Raleigh (UK Lightweights catalogue, issue Jan 88): 1988 group rows (Santé 5000, 600 Ultegra 6400, Exage Sport A450, 105 = the 1050 SIS series, Deore = MT60).
     'cinelli type 1e alloy': 6490, // Cinelli 1E (the only 1E row, dated 1980-86)
     'suntour xc stem': 6695, // 1986 Peugeot (US) Canyon Express: SunTour MS-1400, XC (1984-88) (// linkCoverage pass 2026-10-30)
-    'cta dural': 6452, // 1987 Peugeot (FR) Comète: ATAX CTA (XA style)
+    'cta dural': 6452, // 1988 Peugeot (FR) Comète: ATAX CTA (XA style)
     // 1988-89 Peugeot road bikes (2026-11-02): ATAX CTA, as the 1986-87 "CTA" stems above (6452 year_to 1987 -> 1989).
     // Bike-keyed for bare "CTA": the 1989 Alpine Express / VTT Express MTBs also print "CTA", and 6452 is an aero road stem.
-    'cta': [{ bike: 'PG SIS', from: 1988, to: 1988, id: 6452 }, { bike: 'Aspin', from: 1989, to: 1989, id: 6452 }, { bike: 'Chamonix', from: 1989, to: 1989, id: 6452 }],
+    'cta': [{ bike: 'PG SIS', from: 1987, to: 1987, id: 6452 }, { bike: 'Aspin', from: 1989, to: 1989, id: 6452 }, { bike: 'Chamonix', from: 1989, to: 1989, id: 6452 }],
     'cta alloy': [{ from: 1989, to: 1989, id: 6452 }], // Mont Blanc / Aubisque / Anjou
-    'dural cta': [{ from: 1988, to: 1988, id: 6452 }], // 1988 A 400 'Comète'
+    'dural cta': [{ from: 1987, to: 1987, id: 6452 }], // 1988 A 400 'Comète'
     'alloy racing aero cta': [{ from: 1989, to: 1989, id: 6452 }], // 1989 P SIS B Z 'Aspin'
     // ATAX PSC Course stem (8508, 60-120 mm; year_to 1982 -> 1988). "BF" on the 1988 Tourmalet / Saint-Bernard is unexplained (judgement call 2026-11-02).
     'atax psc 90': [{ from: 1987, to: 1987, id: 8508 }], // 1987 Peugeot Comète
-    'atax psc bf': [{ from: 1988, to: 1988, id: 8508 }],
+    'atax psc bf': [{ from: 1987, to: 1987, id: 8508 }],
     // 1986 Falcon K2: SR MTS-101 (1980-90), as the 1986 Raleigh Elkhorn below.
     'sr mts 101': [{ from: 1986, to: 1986, id: 6661 }],
-    'atax asc dural': 8507, // 1987 Peugeot (FR) Santé: ATAX ASC, Aerodynamic (row widened to 1987)
-    'atax asc h dural': 8507, // 1987 Peugeot (FR) Chorus / Perthus: ASC H, taken as an ASC version
+    'atax asc dural': 8507, // 1988 Peugeot (FR) Santé: ATAX ASC, Aerodynamic (row widened to 1987)
+    'atax asc h dural': 8507, // 1988 Peugeot (FR) Chorus / Perthus: ASC H, taken as an ASC version
     'alloy ah': null, // 1985 Raleigh Pursuit: no maker printed
     'atax asc anodised': 8507, // 1986 Peugeot (FR) PY 10 FC: ATAX ASC, Aerodynamic
     'dural atax asc': 8507, // 1986 Peugeot (FR) PRO 10
@@ -4352,7 +4353,7 @@ const COMPONENT_OVERRIDES = {
       { bike: 'Nth FS', from: 1993, to: 1993, id: 7667 },
     ],
     'campagnolo ergopower': [{ bike: 'SBX / Veloce', from: 1993, to: 1993, id: 6349 }], // 1993 Bianchi, RD-01VL Veloce: EC-02VL Veloce Ergopower
-    'aris indexing': [{ bike: "PS 10B W 'Savoie'", from: 1987, to: 1987, id: 6110 }], // 1987 Peugeot, ARIS New Success RD: ARIS New Success (type 1)
+    'aris indexing': [{ bike: "PS 10B W 'Savoie'", from: 1988, to: 1988, id: 6110 }], // 1988 Peugeot (FR, W edition), ARIS New Success RD: ARIS New Success (type 1)
     'aris index': [{ bike: 'Mont Blanc', from: 1989, to: 1989, id: 6108 }], // 1989 Peugeot, Sachs ARIS Rival RD: Rival Aris Classic 3000
     // 1987 Raleigh Randonneur 18 "Huret New Success": the 1987 ARIS-era rows (several New Success rows span 1980-96, so the matcher nulls the bare name).
     'huret new success alloy front and rear with ratchet levers': [{ from: 1987, to: 1990, id: 6110 }], // ARIS New Success (type 1) 1987-90; 6111 is a duplicate title
@@ -4966,7 +4967,7 @@ const COMPONENT_OVERRIDES = {
     'shimano sport lx a 450 toe clips and straps': [{ from: 1989, to: 1989, id: 3976 }], // 1989 Peugeot (FR) Aspin: PD-A450
     'shimano exage sport lx': [{ from: 1988, to: 1989, id: 3976 }], // 1989 Peugeot (NL): PD-A450, Exage Sport
     'shimano exage mountain': [{ from: 1988, to: 1989, id: 7199 }], // 1989 Peugeot (NL) Alpine Express: PD-M450
-    'shimano new 600 toe clips and straps': [{ from: 1988, to: 1993, id: 3958 }], // 1988 Peugeot (FR) PX SIS / PG SIS: PD-6400
+    'shimano new 600 toe clips and straps': [{ from: 1987, to: 1987, id: 3961 }], // 1988 Peugeot (FR) PX SIS / PG SIS: PD-6207, New 600EX
     'lyotard no 82 alloy quill': 3820, // 1986 Falcon Challenger / Strada / Cotswold: Lyotard 82 (1970-87)
     'lyotard alloy no 460d': 3815, // Falcon Oxford / Westminster: named Lyotard 460D; 1986 is an attributed catalogue year
     'suntour cyclone': 4002, // 1986 Raleigh: SunTour PL-5300, Cyclone (SunTour linking pass 2026-10-30)
@@ -4979,10 +4980,10 @@ const COMPONENT_OVERRIDES = {
     'shimano 600ex sealed mechanism light alloy': 3961, // 1987 Raleigh: PD-6207, 600EX (row 1984-86)
     'shimano 600 sis': [{ bike: 'Junior SIS 600', from: 1987, to: 1987, id: 3961 }], // 1987 Colnago: PD-6207, 600EX (as the 1987 Bianchi Limited)
     'campagnolo gran sport reflector with toe clips and straps': 3688, // 1981 Raleigh Competition GS: Campagnolo 3700, (Nuovo) Gran Sport (// linkCoverage pass 2026-10-30)
-    'campagnolo chorus; toe clips; straps': 3700, // 1987 Peugeot (FR) Chorus
-    'campagnolo victory; toe clips; straps': 3720, // 1987 Peugeot (FR) Dolomites: 405/000 Victory
-    'shimano 105; toe clips; straps': 3953, // 1987 Peugeot (FR) Galaxie / Aspin: PD-1050
-    'shimano 6400; toe clips; straps': [{ from: 1987, to: 1993, id: 3958 }], // 1987 Peugeot (FR) Santé (sic) / Puymorens: PD-6400
+    'campagnolo chorus; toe clips; straps': 3700, // 1988 Peugeot (FR) Chorus
+    'campagnolo victory; toe clips; straps': 3720, // 1988 Peugeot (FR) Dolomites: 405/000 Victory
+    'shimano 105; toe clips; straps': 3953, // 1988 Peugeot (FR) Galaxie / Aspin: PD-1050
+    'shimano 6400; toe clips; straps': [{ from: 1988, to: 1993, id: 3958 }], // 1988 Peugeot (FR) Santé (sic) / Puymorens: PD-6400
     'shimano "pd m730" new deore xt': 3967, // 1987 Peugeot (US) Cannon Ball Express: PD-M730
     'shimano pd 6207 toe clips and straps': 3961, // 1986 Peugeot (FR) table PG 10 SH
     'shimano dural pd 6207 toe clips and straps': 3961, // 1986 Peugeot (FR) table PX 10 SH
@@ -5233,8 +5234,8 @@ const COMPONENT_OVERRIDES = {
     // the deep-fluted shaft and short black neck of 600DD (1984 G5, 1988 p. 11). Other uses stay unlinked.
     'gipiemme sprint': [{ bike: 'Alessandro', from: 1982, to: 1982, id: 5788 }, { bike: 'Marostica', from: 1982, to: 1982, id: 5788 }, { bike: 'Vuelta', from: 1982, to: 1982, id: 5788 }, { id: null }],
     'royal alloy': null, // 1983 Peugeot UO 9: SR Royal smooth (5850) or fluted (5851), finish not printed
-    'simplex 6164 dural': 5904, // 1987 Peugeot (FR) Perthus / Santé: Simplex SLJ6164
-    'campagnolo chorus aero': 5742, // 1987 Peugeot (FR) Chorus: C0R2 Chorus (styled)
+    'simplex 6164 dural': 5904, // 1988 Peugeot (FR) Perthus / Santé: Simplex SLJ6164
+    'campagnolo chorus aero': 5742, // 1988 Peugeot (FR) Chorus: C0R2 Chorus (styled)
     'shimano sp 6207': 5891, // 1987 Peugeot (US) Triathlon: SP-6207, 600EX
     dural: null, // 1986 Peugeot (FR) table: bare material (8 bikes), not the 9962 Strata dural seat pillar
     // 1988 Colnago (Colnago Concept catalogue): Santé, Croce d'Aune, Deore XT SIS and Ofmega groups.
@@ -5451,7 +5452,7 @@ const COMPONENT_OVERRIDES = {
     'sedisport nickel plated': [{ from: 1980, id: 8765 }], // 1986-87 Peugeot: finish variant of 'sedisport'
     'regina extra super corsa': 1376, // 1978 Bianchi Rekord 745: Regina Extra 50 Corsa, the Extra race-grade chain (a judgement, 2026-10-30)
     'regina extra super corsa 1 2" x 3 32"': 1376, // 1981 Bianchi Sprint / Rekord Strada
-    'shimano deore': null, // 1987 Peugeot (FR) Normandie: the hit is the 1990s Deore LX chain
+    'shimano deore': null, // 1988 Peugeot (FR) Normandie: the hit is the 1990s Deore LX chain
     'shimano cn 6120 1 2 x 3 32': [{ from: 1978, to: 1987, id: 7473 }], // 1987 Peugeot (US) Triathlon: QA-410 / CN-6120, 600 UG
     'did': null, // 1987 Bianchi Sport SX: brand only; the hit is the bare D.I.D brand row 1355
     // 1978 Bianchi (Italian catalogue, labibleduvelocataloguesbianchi).
@@ -5722,8 +5723,8 @@ const COMPONENT_OVERRIDES = {
     'sun tour pro compe 14 28 teeth gold': [{ bike: '1000', from: 1979, to: 1980, id: 2242 }], // Miyata 1000: five-speed rear cluster in both model pages.
     'shimano dura ace 14 18 teeth gold': [{ bike: '1200', from: 1979, to: 1979, id: 2219 }, { id: undefined }], // 1979 Miyata: provisional FA-100 gold family.
     // Six-speed Ultegra cassette, attested in Shimano R-3 (Nov 1987) and S-1 (Sep 1988); Peugeot retains its Freewheel spec label.
-    '6 speed shimano 6400 cassette 13x24': [{ bike: "PX SIS W 'Puymorens'", from: 1987, to: 1987, id: 10971 }],
-    '6 speed shimano new 600 sis': [{ bike: "PX SIS 'Puymorens'", from: 1988, to: 1988, id: 10971 }], // FH-6400 freehub / New 600 SIS: CS-6400-6, group-based fitment
+    '6 speed shimano 6400 cassette 13x24': [{ bike: "PX SIS W 'Puymorens'", from: 1988, to: 1988, id: 10971 }],
+    '6 speed shimano new 600 sis': [{ bike: "PX SIS 'Puymorens'", from: 1987, to: 1987, id: null }], // 1987 New 600EX SIS: CS-6208-6 cassette versus MF-6208-6 freewheel not stated (unlinked 2026-12-07)
     // 2026-11-06 group-matched cassettes (Freewheel label): bike-keyed, the cassette follows the bike's rear-derailleur group, as the 1989-93 Bianchi overrides in Cassettes.
     'cassette 7 speed hyperglide 13 30t': [
       { bike: 'Avanti', from: 1989, to: 1989, id: 7641 }, // 1989 Raleigh, Deore XT-II M732: CS-M732
@@ -5741,7 +5742,7 @@ const COMPONENT_OVERRIDES = {
     'shimano new 600 ex 6 speed 13 24 teeth sealed': [{ bike: '912', from: 1985, to: 1985, id: 2217 }, { bike: '912', from: 1986, to: 1986, id: null }, { from: 1986, to: 1986, id: 2217 }],
     'shimano new 600 ex 6 speed 14 28 teeth sealed': [{ from: 1986, to: 1986, id: 2217 }],
     'shimano new 600 ex 6 speed 14 32 teeth sealed': [{ from: 1986, to: 1986, id: 2217 }],
-    '7 speed 13x24 shimano 5000': [{ from: 1987, to: 1987, id: 7562 }], // 1987 Peugeot Santé: CS-5000 cassette (hub is the FH-5000 freehub; 7562 year_from 1988 -> 1987)
+    '7 speed 13x24 shimano 5000': [{ from: 1988, to: 1988, id: 7562 }], // 1988 Peugeot (FR, W edition) Santé: CS-5000 cassette (hub is the FH-5000 freehub; 7562 year_from 1988 -> 1987)
     'suntour winner pro 7 speed 13 21 teeth': [{ from: 1986, to: 1986, id: 7867 }], // 1986 Pro Miyata: WP-7000, Winner Pro Ultra 7 (year_from 1987 -> 1986; judgement call)
     // 1986 Miyata (US catalogue): New Dura-Ace = 7400, New 600 EX = 6207, Deore XT = M700, Z-series / Light Action L-52x, New Cyclone = 1985 RD-6000 / FD-3300.
     'shimano new dura ace 6 speed 13 18 teeth': [{ bike: 'Team Miyata', from: 1985, to: 1985, id: 2221 }, { from: 1986, to: 1986, id: 2221 }], // MF-7400-6
@@ -5756,25 +5757,25 @@ const COMPONENT_OVERRIDES = {
     'helicomatic 13 14 15 17 19 21 24': [{ bike: 'Cosmic', from: 1989, to: 1989, id: null }], // 1989 Peugeot (NL): seven listed sprockets conflict with the stated 12 speeds and double crank
     'helicomatic 14 15 17 19 21 24': [{ from: 1989, to: 1989, id: 8131 }], // 1989 Peugeot (NL) Aubisque
     'helicomatic 13 15 17 21 24 28': [{ from: 1989, to: 1989, id: 8131 }], // 1989 Peugeot (NL) Anjou
-    // 1988 Peugeot (FR): "RL Hélicomatic" with the speed count taken from the printed 12 / 15 V. = 600 SH, as 1986-87.
-    '6 speed helicomatic 13x21': [{ from: 1988, to: 1988, id: 8131 }],
-    '6 speed helicomatic 13x24': [{ from: 1988, to: 1988, id: 8131 }],
-    '6 speed helicomatic 13x28': [{ from: 1988, to: 1988, id: 8131 }],
-    '6 speed helicomatic 14x24': [{ from: 1988, to: 1988, id: 8131 }],
-    '6 speed helicomatic 14x28': [{ from: 1988, to: 1988, id: 8131 }],
-    '6 speed helicomatic zinc plated': [{ from: 1988, to: 1988, id: 8131 }],
-    '5 speed helicomatic 14x21': [{ from: 1988, to: 1988, id: 8130 }],
-    '5 speed helicomatic 14x24': [{ from: 1988, to: 1988, id: 8130 }],
-    '5 speed helicomatic 14x28': [{ from: 1988, to: 1988, id: 8130 }],
+    // 1987 Peugeot (FR): "RL Hélicomatic" with the speed count taken from the printed 12 / 15 V. = 600 SH, as 1986-87.
+    '6 speed helicomatic 13x21': [{ from: 1987, to: 1987, id: 8131 }],
+    '6 speed helicomatic 13x24': [{ from: 1987, to: 1987, id: 8131 }],
+    '6 speed helicomatic 13x28': [{ from: 1987, to: 1987, id: 8131 }],
+    '6 speed helicomatic 14x24': [{ from: 1987, to: 1987, id: 8131 }],
+    '6 speed helicomatic 14x28': [{ from: 1987, to: 1987, id: 8131 }],
+    '6 speed helicomatic zinc plated': [{ from: 1987, to: 1987, id: 8131 }],
+    '5 speed helicomatic 14x21': [{ from: 1987, to: 1987, id: 8130 }],
+    '5 speed helicomatic 14x24': [{ from: 1987, to: 1987, id: 8130 }],
+    '5 speed helicomatic 14x28': [{ from: 1987, to: 1987, id: 8130 }],
     'suntour pn 6s 6 speed 14 x 17 x 21 x 24 x 28 x 32t silver': 7813, // 1986 Peugeot (US) Canyon Express: SunTour PN-6000 / PS-6000, Perfect (6-speed) (// linkCoverage pass 2026-10-30)
-    '6 speed 13x21 helicomatic': [{ from: 1980, to: 1987, id: 8131 }], // 1987 Peugeot (FR) table: bare Helicomatic = 600 SH, as 1986
-    '6 speed 13x24 helicomatic': [{ from: 1980, to: 1987, id: 8131 }], // 1987 Peugeot (FR) table
-    '6 speed 14x24 helicomatic': [{ from: 1980, to: 1987, id: 8131 }], // 1987 Peugeot (FR) table
-    '6 speed 14x28 helicomatic': [{ from: 1980, to: 1987, id: 8131 }], // 1987 Peugeot (FR) table
-    '5 speed 14x24 helicomatic': [{ from: 1980, to: 1987, id: 8130 }], // 1987 Peugeot (FR) table: 600 SH 5-speed
-    '5 speed 14x28 helicomatic': [{ from: 1980, to: 1987, id: 8130 }], // 1987 Peugeot (FR) table
-    '6 speed maillard 700 13x21': [{ from: 1987, to: 1988, id: 2114 }], // 1987 Peugeot (FR) Chorus: straight 6-speed 700 Course, as the 1984 GB pick
-    '6 speed maillard 700 13x18': [{ from: 1987, to: 1988, id: 2114 }], // 1987 Peugeot (FR) Perthus: as above
+    '6 speed 13x21 helicomatic': [{ from: 1980, to: 1988, id: 8131 }], // 1988 Peugeot (FR) table: bare Helicomatic = 600 SH, as 1986
+    '6 speed 13x24 helicomatic': [{ from: 1980, to: 1988, id: 8131 }], // 1988 Peugeot (FR) table
+    '6 speed 14x24 helicomatic': [{ from: 1980, to: 1988, id: 8131 }], // 1988 Peugeot (FR) table
+    '6 speed 14x28 helicomatic': [{ from: 1980, to: 1988, id: 8131 }], // 1988 Peugeot (FR) table
+    '5 speed 14x24 helicomatic': [{ from: 1980, to: 1988, id: 8130 }], // 1988 Peugeot (FR) table: 600 SH 5-speed
+    '5 speed 14x28 helicomatic': [{ from: 1980, to: 1988, id: 8130 }], // 1988 Peugeot (FR) table
+    '6 speed maillard 700 13x21': [{ from: 1987, to: 1988, id: 2114 }], // 1988 Peugeot (FR) Chorus: straight 6-speed 700 Course, as the 1984 GB pick
+    '6 speed maillard 700 13x18': [{ from: 1987, to: 1988, id: 2114 }], // 1988 Peugeot (FR) Perthus: as above
     '6 speed helicomatic 13 x 15 x 17 x 19 x 21 x 24t': [{ from: 1980, to: 1987, id: 8131 }], // 1987 Peugeot (US): bare Helicomatic = 600 SH, as 1986
     '6 speed helico maillard': [
       { bike: 'Comete', from: 1987, to: 1987, id: null }, // US p. 9 specifies six speeds without a 600 SH or 700 SH identifier.
@@ -6035,14 +6036,14 @@ const COMPONENT_OVERRIDES = {
     'specialized crossroads ii 26 x 15': 11347, // 1988 Raleigh Ozark II: Crossroads II (Nashbar 1988, source 422); not the 1983-84 original 9910
     '700 x 25c': null, // bare size (1984 Peugeot FR / GB, 1989 Peugeot FR): the matcher hit the Wolber 700 x 25C Tandem row
     'michelin hi lite competition 700 x 20c': 6835, // 1989 Peugeot (NL) Galibier: Hi-Lite Comp
-    'michelin hilite road': 9498, // 1988 Peugeot (FR): Michelin Hi-Lite Road
-    'michelin hilite road 700x20': 9498, // 1988 Peugeot (FR) PH 513 / PH 501
-    'michelin hilite pro': 6836, // 1988 Peugeot (FR) PG SIS: Michelin Hi-Lite Pro
+    'michelin hilite road': 9498, // 1987 Peugeot (FR): Michelin Hi-Lite Road
+    'michelin hilite road 700x20': 9498, // 1987 Peugeot (FR) PH 513 / PH 501
+    'michelin hilite pro': 6836, // 1987 Peugeot (FR) PG SIS: Michelin Hi-Lite Pro
     'michelin "hi lite pro" 700x20c': [{ bike: 'PSN 10 Mont Cenis', from: 1987, to: 1987, id: 6836 }], // Original US p.5 confirms 700x20C; replaces the 700x70C [?] transcription (2026-11-14).
     'michelin hi lite comp 700 x 20c': 6835, // 1986 Peugeot (US) table Galibier
     'michelin hi lite pro 700 x 20c': 6836, // 1986 Peugeot (US) table Mont Cenis; earlier fitment confirmed 2026-11-14.
     // Preserve reviewed 1987 Peugeot matches when the broader Michelin Hi Lite (10530) also substring-matches.
-    'michelin hi lite road 700 x 20 c': [{ from: 1987, to: 1987, id: 9498 }],
+    'michelin hi lite road 700 x 20 c': [{ from: 1988, to: 1988, id: 9498 }],
     '700x19 michelin hi lite pro': [{ bike: 'Triathlon', from: 1987, to: 1987, id: 6836 }],
     '700x20c michelin hi lite comp': [{ bike: 'Galaxie', from: 1987, to: 1987, id: 6835 }],
     'michelin hi lite road 700 x 23c': 9498, // 1986 Peugeot (US) table Triathlon / Ventoux; earlier fitment confirmed 2026-11-14.
@@ -6068,7 +6069,7 @@ const COMPONENT_OVERRIDES = {
     // 1984 Raleigh (UK "Racers" catalogue, ebykr scan).
     'vittoria nuovo pro tubular': [{ from: 1984, to: 1984, id: 6893 }], // 1984 Raleigh Team Replica / Road Ace: the only Nuovo Pro row, Nuovo Pro 260 (6893 year_from moved 1988 -> 1984 on this catalogue; judgement call 2026-11-02, reversing the 2026-10-30 leave-unlinked)
     'vittoria nuovo pro': [{ from: 1985, to: 1985, id: 6893 }, { from: 1991, to: 1992, id: 6893 }], // 1991-92 Bianchi Super Leggera / Giro: Nuovo Pro 260, the only period Nuovo Pro row (6893 year_to 1988 -> 1992 for these; user's call 2026-11-13)
-    // 1987 Peugeot (FR) PX CA W 'Dolomites': maker not printed; Neo Pro is Wolber's model (the 1987 US PX / PX 10 print "Wolber Neo Pro"). Judgement call 2026-11-02.
+    // 1988 Peugeot (FR) PX CA W 'Dolomites': maker not printed; Neo Pro is Wolber's model (the 1987 US PX / PX 10 print "Wolber Neo Pro"). Judgement call 2026-11-02.
     'tubulars 700 neo pro': [{ from: 1978, to: 1990, id: 6923 }], // Wolber Neo Pro
     'clement tubulars mod colnago': 6743, // Clement Colnago (1979 Colnago Mexico / Mexico Oro)
     'coloured gommaitalia tubulars special for colnago': colnago1991Links([...C35_COLLECTIONS, C35_COMPETITION_GOLD, C35_COMPETITION_DURA_ACE], null),
@@ -6280,7 +6281,7 @@ const COMPONENT_OVERRIDES = {
     'mavic gl 330': 5067, // Specialissima X4: Mavic GL330 (1984-91)
     'mavic ma 40 hard anodised': [{ from: 1980, to: 1999, id: 5077 }], // 1989 Peugeot (FR) Cyclo: Mavic MA 40
     'mavic oxygen alloy': [{ from: 1988, to: 1991, id: 8150 }], // 1989 Peugeot (NL) Alpine Express: Oxygen M6 (the CD row is 1990-91)
-    alu: null, // 1988 Peugeot (FR): bare material, not the Rigida Rigi-Alu the substring match found
+    alu: null, // 1987 Peugeot (FR): bare material, not the Rigida Rigi-Alu the substring match found
     'araya 26 x 175 alloy 7x': 4923, // 1986 Falcon K2: Araya 7X (1980-95)
     'rigida 1521 black varnished spokes': 5154, // 1987 Peugeot (US): Rigida AL 1521
     // 1985 Peugeot: bare wheel size, not the 1970 Femco 700 c rim the substring match found.
@@ -6660,7 +6661,7 @@ for (const [catalogue, label, printed, value, id, bikes] of FALCON_NAMED_FITMENT
 // editions, group tier, maker leaflets, misprints) or unlinked (id null) where
 // only a matcher assumption supported the link. See known-catalogs/peugeot.md.
 const PEUGEOT_NAMED_FITMENTS = [
-  ['1988 Peugeot catalogue', 'Pedals', 'Sakae SP 452, alu, serrated', 'Sakae SP 452, alu, serrated', null, ['VTT 4 L \'Alpine Express\'']],
+  ['1987 Peugeot catalogue', 'Pedals', 'Sakae SP 452, alu, serrated', 'Sakae SP 452, alu, serrated', null, ['VTT 4 L \'Alpine Express\'']],
   ['1974 Peugeot catalogue', 'Front Derailleur', 'Simplex Super LJ', 'Simplex Super LJ A500', 2587, ['PX 10 LE', 'PX 60']],
   ['1974 Peugeot catalogue', 'Handlebars', 'Philippe Dural', 'Philippe Dural', null, ['PX 60']],
   ['1974 Peugeot catalogue', 'Rear Derailleur', 'Simplex Super LJ', 'Simplex Super LJ 5000', 4650, ['PX 10 LE', 'PX 60']],

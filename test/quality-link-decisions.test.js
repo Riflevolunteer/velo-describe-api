@@ -116,7 +116,7 @@ test('1986 Motobecane New 105 resolves both derailleurs without changing later o
     assert.equal(matchComponent('Shimano 105 NEW', records, null, label, 1986, 'C153S Jubilé Sport').component_id, id)
     assert.equal(matchComponent('Shimano 105 NEW', records, null, label, 1986, 'Other'), null)
     assert.equal(matchComponent('Shimano 105 NEW', records, null, label, 1985, 'C153S Jubilé Sport'), null)
-    assert.equal(matchComponent('Shimano 105 NEW', records, null, label, 1988, 'A 500 Galaxie').component_id, id)
+    assert.equal(matchComponent('Shimano 105 NEW', records, null, label, 1987, 'A 500 Galaxie').component_id, id)
   }
 })
 
@@ -238,7 +238,7 @@ test('unresolved alternatives, colour and qualified tyre names do not inherit a 
 
 test('reviewed Peugeot tyres and Cinelli Durex rims survive broader competing titles', () => {
   for (const [value, category, label, year, bike, id, title, broadTitle] of [
-    ['Michelin Hi-lite Road 700 x 20 C', 'Tyres', 'Tyres', 1987, "PH 501 W 'Ventoux'", 9498, 'Michelin Hi-Lite Road', 'Michelin Hi Lite'],
+    ['Michelin Hi-lite Road 700 x 20 C', 'Tyres', 'Tyres', 1988, "PH 501 W 'Ventoux'", 9498, 'Michelin Hi-Lite Road', 'Michelin Hi Lite'],
     ['700x19 Michelin Hi-lite Pro', 'Tyres', 'Tyres', 1987, 'Triathlon', 6836, 'Michelin Hi-Lite Pro', 'Michelin Hi Lite'],
     ['700x20C Michelin Hi-lite Comp', 'Tyres', 'Tyres', 1987, 'Galaxie', 6835, 'Michelin Hi-Lite Comp', 'Michelin Hi Lite'],
     ['Ambrosio Montreal Durex tubular', 'Rims', 'Rims', 1986, '840 SLX Competition', 4913, 'Ambrosio Montreal Durex', 'Ambrosio Montreal'],

@@ -4,8 +4,9 @@
 ## Linked/unlinked spec audit — applied 2026-11-30, user approved
 
 Audited all live Peugeot specs (1970–89). Every link has the correct category.
-Most date flags come from the W-suffix edition held as 1987, or from 1988
-Helicomatic and Rival fitments a year past their rows. The Tange Falcon
+Most date flags came from the W-suffix edition then held as 1987, or from 1988
+Helicomatic and Rival fitments a year past their rows. The two French editions
+were [re-dated on 2026-12-07](#french-w-suffix-and-no-suffix-edition-dating--2026-12-07). The Tange Falcon
 headsets follow the recorded family-level policy. Maker mismatches are
 aliases: Spidel for Simplex, Stronglight or Mafac; Atax for Philippe;
 Normandy for Maillard; Ideale for Tron & Berthet. Changes:
@@ -816,6 +817,8 @@ The 1982-84 Peugeot catalogues print "Maillard Helicomatic ..." where the DB row
 
 ## 1987 Peugeot — `1987_peugeot_spec.csv` (FR, data_source 311: 33 bikes, 651 specs, 152 linked) and `1987_peugeot_us_spec.csv` (US, data_source 312: 18 bikes, 340 specs, 108 linked)
 
+**Re-dated 2026-12-07:** the French W-suffix edition described in this section is the 1988 range. Source 311 is now `1988 Peugeot catalogue` and its CSV is `1988_peugeot_spec.csv`. Entries below written before that date call it 1987. The US edition is unaffected. [Dating evidence](#french-w-suffix-and-no-suffix-edition-dating--2026-12-07).
+
 - Rival photo follow-up 2026-11-17, **applied and validated, user approved**: original
   [US Ventoux p.11](https://www.bikeboompeugeot.com/Brochures%20USA/Peugeot%201987%20USA%20Brochure/Peugeot%201987%20USA%20Brochure%20Page%2011.jpg)
   includes a dedicated white rear-derailleur close-up with limit screws below
@@ -890,6 +893,40 @@ The 1982-84 Peugeot catalogues print "Maillard Helicomatic ..." where the DB row
   / M535, the Deore XT / Deore cantilever + U-brake pair cells, US Shimano 105 hub pair cell, generic cells.
 - Regression: all other catalogues' link counts unchanged.
 
+### French W-suffix and no-suffix edition dating — 2026-12-07
+
+**The two undated French adult brochures are loaded in the wrong order.** The W-suffix edition (source **311**, bikes 899–931, loaded as 1987) is the 1988 range. The no-suffix `Collection Bicyclettes, Gamme Adulte` (source **319**, bikes 969–1009, loaded as 1988) is the 1987 range. This supersedes the 2026-11-23 and 2026-11-24 holds above. **Applied and validated on user approval, 2026-12-07:** the bike years, source labels, CSV filenames, generator overrides and the source 319 `Shimano New 600` links. Notes in this and other files written before that date use the old years for both editions.
+
+Dated evidence, all visually checked:
+
+- **W suffix is the 1988 code.** The UK `Cycles Peugeot Mens Sports and Leisure Collection 1988` prints the year on its [front](https://www.peugeotshow.com/1988gb/1988gb_01.jpg) and [back](https://www.peugeotshow.com/1988gb/1988gb_36.jpg) covers. Its [p. 7 Aravis](https://www.peugeotshow.com/1988gb/1988gb_07.jpg) prints `Ref PXSHAW` and `Ref PXSHBW`. PeugeotShow's [page index](https://www.peugeotshow.com/1988gb.html) lists W refs through the range: PZISW, A400AW, P501BW, P10LSW, VTT6BW, VTT4BW. The carried-over carbon model on [p. 5](https://www.peugeotshow.com/1988gb/1988gb_05.jpg) keeps `Ref No PY10FC`.
+- **The no-suffix codes are the 1987 codes.** The UK `Peugeot Men's Sports and Leisure Collection 1987` prints the year on its [cover](https://www.bikeboompeugeot.com/Brochures%20UK/Peugeot%201987%20UK%20Men%27s%20Sports%20Leisure%20Brochure/Peugeot%201987%20UK%20Men%27s%20Sports%20Leisure%20Brochure%20Front%20Cover.jpg). Its [p. 22](https://www.bikeboompeugeot.com/Brochures%20UK/Peugeot%201987%20UK%20Men%27s%20Sports%20Leisure%20Brochure/Peugeot%201987%20UK%20Men%27s%20Sports%20Leisure%20Brochure%20VTT4L%20Pg22.jpg) lists `VTT 4L "Alpine Express"` with a Stronglight 100 triple 28×38×48, 14×32 freewheel and Sakae SP 452 pedals. Source 319's `VTT 4 L 'Alpine Express'` has the same code, crank, freewheel and pedals. The UK 1987 [index](https://www.bikeboompeugeot.com/Brochures%20UK/Peugeot%201987%20UK%20Men%27s%20Sports%20Leisure%20Brochure/Peugeot%201987%20UK%20Men%27s%20Sports%20Leisure%20Brochure.htm) has PY10FC, A400, PZSIS, PE10LS, PGN10T, VTT4L, VTT24, CTB26 and TM9, with no W refs.
+- **Dutch dated ranges agree.** The [Kollektie 1987 table, p. 22](https://www.peugeotshow.com/1987nl/1987_22.jpg) gives the Puymorens Shimano 600 EX throughout. Its Puymorens, Galibier, Triathlon, Cosmic, Ventoux, Mont Blanc, Tourmalet, Aubisque, Avoriaz, Tennis Club, Alpine Express and Crazy Horse are all in source 319. Tourmalet and Crazy Horse are absent from the W edition. The [Kollektie 1988 table](https://www.peugeotshow.com/1988nl/1988nl_22.jpg) prints `Shimano New 600 Ultegra` and `Shimano 105 New`.
+- **Component timing.** The W table prints Shimano 6400 on the Puymorens. Shimano launched 6400 in October 1987 for 1988, so a 1987-season catalogue could not list it.
+- **Code sequence.** Source 309 (1986) and source 319 share the older codes (PH 501, PHE 20, PX 80, PY 10 FC), and the [Dutch 1986 list](https://www.peugeotshow.com/1986nl.html) matches 309. The W edition and the dated 1989 Z edition (source 321, tariff of 3 July 1989) share the suffix scheme and the names Savoie, Aspin, Cannes, Monaco, Cassis, Lavandou, Bretagne, Touraine, Anjou and Dauphiné. The loaded order 309, W, 319, Z would switch the code scheme back and forth.
+- **Archive attributions.** BikeBoomPeugeot presents its 1986, 1987 and 1988 labels for the three undated brochures as a [hypothesis](https://www.bikeboompeugeot.com/Brochures%20France/Peugeot%201987%20France%20Brochure/Peugeot%201987%20France%20Brochures.htm) based on which has aluminium and carbon frames. The no-suffix [cover](https://www.bikeboompeugeot.com/Brochures%20France/Peugeot%201988%20France%20Adult%20Brochure/Peugeot%201988%20France%20Brochure%20Front%20Cover.jpg) carries no year. PeugeotShow files the W edition as Collection 1988.
+- **No-suffix p. 8.** The [Puymorens PX SIS caption](https://www.bikeboompeugeot.com/Brochures%20France/Peugeot%201988%20France%20Adult%20Brochure/Peugeot%201988%20France%20Brochure%20PY10PC,%20PY10P,%20PXSIS.jpg) reads `Équipements SHIMANO NEW 600 SIS`. In a 1987 range that is the New 600EX SIS group. The photograph is too small to show Biopace rings or the rear hub type.
+
+Applied changes:
+
+1. **Years and sources.** Source 311 bikes 899–931 `year_from` 1987 → 1988 (33 rows). Source 319 bikes 969–1009 1988 → 1987 (41 rows). Source 311 is now `1988 Peugeot catalogue` and source 319 `1987 Peugeot catalogue`. Each citation names its CSV and the dating evidence. Old labels and citations were `1987 Peugeot catalogue` / `1987_peugeot_spec.csv` for 311 and `1988 Peugeot catalogue` / `1988_peugeot_spec.csv` for 319.
+2. **CSVs and generator.** The two gitignored CSVs exchanged filenames. Every year-scoped override for the two editions moved with its bikes: the Helicomatic, Weinmann 500/570, CTA and PSC stem, SX 440 GT, Solida 5271, Stronglight 99, Santé and 6400 cassette, Hi-Lite Road, ARIS, New Success hub, Chorus hub, Galaxie 105, Manosque Rider and PXR 80 entries. The `shimano 6400` keys and the Chorus brake key now start in 1988. The Dolomites Nuovo Record headset keeps link 2963 through a bike-scoped 1988 entry. The Sakae SP 452 named fitment is keyed to `1987 Peugeot catalogue`. Two test files follow the new years.
+3. **New 600 links on source 319.** PX SIS 'Puymorens' and PG SIS were linked to 6400 rows. Following the [1987 Miyata New 600EX links](miyata.md): rear 16491/16526 4466 → **4471** RD-6208, brakes 16496/16531 966 → **972** BR-6208, headset 16493/16528 3087 → **3090** HP-6207, pedals 16497/16532 3958 → **3961** PD-6207. Hubs 16486 (was 3534), freewheel 16488 (was 10971) and cranks 16490/16525 (were 1790) are now NULL. The table does not separate FH-6208 from a threaded rear, CS-6208-6 from MF-6208-6, or FC-6207 from FC-6207-BP.
+
+Validation: both SQL files changed the expected 76 and 12 rows and zero on replay. Readback confirmed the years, labels and all twelve specs. The generator matches live links across 121 catalogues and 25,370 specs except the 14 existing Rival 4401 differences, the same eight as before in these two catalogues. The quality report has zero errors and 1,939 review findings, down from 1,963. All 14 test suites pass.
+
+Remaining date flags on the two editions: 2114, 2314, 2963, 5764, 8130, 8131 and 8488 end before 1988 on the W edition. 3114 (ends 1986) and 5384 (1988 only) flag on the 1987 edition.
+
+Component bounds still to review, none changed here:
+
+- 4108 Chorus short cage was moved 1988 → 1987 with source 112 → 311 on this edition alone. 7562 CS-5000 was moved 1988 → 1987 for the Santé. 966 BR-6400 and 1008 BR-5000-49 carry 1987 with source 311.
+- 5384 Iscaselle Triathlon (1988–1988) rests only on spec 16553, now a 1987 bike.
+- 1888, 8507 and 1168 end in 1988 with source 319. The W edition still attests 1988, so their source should become 311.
+- The UK 1988 p. 5 carbon build lists Simplex SLJA 522 / SLJ 6600, Stronglight 107, Weinmann Carrera 400 and Maillard 700, which supports the 1988 ends on 7283, 4655, 1883 and 1168.
+- 8508 ATAX PSC, 10988 CXC 700, 12225 Tandem 99 and 6836 Hi-Lite Pro end in 1988 with no remaining 1988 link.
+
+To restore, set source 311 bikes back to 1987 and source 319 bikes to 1988, restore the old labels and citations, exchange the CSV filenames again, revert the generator and test changes, and return the twelve specs to the old IDs given in item 3.
+
 ### 1987 US Comete catalogue comparison — 2026-12-06
 
 Printed p. 9 names Huret Rival, six-speed Maillard Helicomatic and `Mondia Italia`. The Bike Catalogs PDF embeds the same 1,000 × 652 JPEG as BikeBoomPeugeot for this page, verified byte-for-byte. The silhouette shows the short rear cage and white saddle. The front cage and cable anchor, rear limit screws, freewheel body and saddle branding are indistinct. The close-up on p. 11 covers the Ventoux and identifies its own AR 41.1 D. The French A 400A W Comète table names `Mondialita cuir` and gives a 13–24T Helicomatic, but specifies a Stronglight 200 and a CTA stem where the US page names a Nervar 3020 and an Atax PSC 90. These details establish separate builds. The French wording supports the earlier Mundialita interpretation as a lead for the US saddle. The US page and the common spelling variants alone leave the exact saddle identity open. [US brochure p. 9](https://www.bikeboompeugeot.com/Brochures%20USA/Peugeot%201987%20USA%20Brochure/Peugeot%201987%20USA%20Brochure%20Page%209.jpg) · [Bike Catalogs PDF, p. 9](https://www.bikecatalogs.com/download/3889#page=9) · [French A 400A W table](https://peugeotshow.com/1988fr/1988fr_19.jpg) · [US Ventoux, p. 11](https://www.bikeboompeugeot.com/Brochures%20USA/Peugeot%201987%20USA%20Brochure/Peugeot%201987%20USA%20Brochure%20Page%2011.jpg).
@@ -901,6 +938,8 @@ Printed p. 9 names Huret Rival, six-speed Maillard Helicomatic and `Mondia Itali
 The US brochure's [Triathlon p. 6](https://www.bikeboompeugeot.com/Brochures%20USA/Peugeot%201987%20USA%20Brochure/Peugeot%201987%20USA%20Brochure%20Page%206.jpg) and [Galaxie p. 8](https://www.bikeboompeugeot.com/Brochures%20USA/Peugeot%201987%20USA%20Brochure/Peugeot%201987%20USA%20Brochure%20Page%208.jpg) both print `HUBS Shimano Frt: FH1050 Rer: HB1050` and `FREE WHEEL Shimano MF-Z012`; the CSV matches. MF-Z012 (**7209**) is a threaded SIS freewheel. It fits the threaded HB-1050-R rear and cannot fit an FH-1050 freehub. Shimano made no FH front, and HB-1050-F is the front with either 105 rear. The printed front code is therefore a misprint for HB-1050-F, and the pair link to **3524** (HB-1050-R / HB-1050-F) is verified for specs **15698** and **15718**. The Triathlon derailleur inset shows a brown/gold sprocket cluster, consistent with MF-Z012's brown finish. Do not map either spec to FH-1050 **3523**. The generator override carries a comment pointing here; no DB change.
 
 ## 1988 Peugeot — `1988_peugeot_spec.csv` (FR, data_source 319: 41 bikes, 753 specs, 154 linked)
+
+**Re-dated 2026-12-07:** the no-suffix edition described in this section is the 1987 range. Source 319 is now `1987 Peugeot catalogue` and its CSV is `1987_peugeot_spec.csv`. Entries below written before that date call it 1988, and its `Shimano New 600` is New 600EX, not 6400. [Dating evidence](#french-w-suffix-and-no-suffix-edition-dating--2026-12-07).
 
 - Source: https://labibleduvelocataloguespeugeot1.blogspot.com/p/peugeot-1988.html (loaded 2026-10-31). Two image sets:
   28 bibibike.forumserv.com images (all 404, no Wayback copy) and 29 Blogger images (1000 px, bikeboompeugeot.com
