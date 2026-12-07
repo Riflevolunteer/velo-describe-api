@@ -1094,8 +1094,7 @@ deliberate NULLs without evidence.
   This confirms the printed contradiction, not the intended correction.
   Shimano's [BR-M451 service sheet](https://si.shimano.com/en/pdfs/si/P-94/SI-P-94-000-00-ENG.pdf)
   names BR-M451 with BL-M450 levers; that is a possible source of family/code
-  confusion, not proof Chinook fitted M451. Preserve the value and NULL until
-  independently identified.
+  confusion. The [later Chinook review](raleigh.md#1989-chinook-rear-u-brake--2026-12-07) found Raleigh’s shared-brake statement and resolved the link to BR-M451 while preserving the printed value.
 
 Retrieval limits: Retrobike's XT 1989 PDF and direct shell downloads of
 Shimano's BR-M733 drawing returned 403; the Shimano drawing remained available

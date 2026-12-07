@@ -353,7 +353,21 @@ cassette link **18703 → 1224**. The before/after generator comparison across
 Restore the previous year by setting
 `year_from` to 1988 for component 3630 with the same specimen UUID, title,
 source 1, year_from 1989 and year_to 1990 guards. Exact identity for the loose
-hub and a coded fitment for Axis spec **18707** remain open.
+hub and the precise Axis fitment code remain open.
+
+**Family link verified, 2026-12-07.** The 1989 Axis table itself names
+XCD-6010 hubs and lists a separate seven-speed cassette. Taken together,
+those entries identify an XCD cassette hub at the family level used by
+**3630**. SunTour No. 89 and the 1989 Fuji Sundance table independently
+document an XCD cassette rear hub in the same model year. Fuji names XD10
+in its hub line, which corroborates the earlier candidate but supplies no
+Bianchi cross-reference. Live readback confirmed **18707 → 3630** and the
+separate cassette spec **18703 → 1224**. Keep the existing family link
+while seeking physical evidence for the loose specimen's precise code.
+Revisit the Axis suffix if a coded Bianchi listing or published close-up
+becomes available. [Bianchi 1989 Axis table](https://cdn.shopify.com/s/files/1/0661/0501/6425/files/img-2487-2.jpg?v=1764982612) ·
+[SunTour No. 89, printed p. 28](https://www.radiolabworks.com/bikes/catalogs/Suntour%201988%20%2389%20Components%20Catalog.pdf#page=29) ·
+[Fuji 1989, scan p. 33](https://ebykr.com/library/fuji-1989-catalog/#p33).
 
 ## PLG 6290 handed-code reconciliation — 2026-11-18 (applied and validated)
 

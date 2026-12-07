@@ -2322,7 +2322,7 @@ const COMPONENT_OVERRIDES = {
     'shimano m454 cantilever front': [{ bike: 'Ozark', from: 1989, to: 1989, id: 999 }],
     "shimano m451 'u' brake rear": [{ bike: 'Ozark', from: 1989, to: 1989, id: 7213 }], // Exact Raleigh code attests BR-M451 through 1989.
     'shimano m350 cantilever front': [{ bike: 'Chinook', from: 1989, to: 1989, id: 7214 }],
-    "shimano m450 'u' brake rear": [{ bike: 'Chinook', from: 1989, to: 1989, id: null }], // Printed M450 conflicts with manufacturer cantilever type; do not link to 7212.
+    "shimano m450 'u' brake rear": [{ bike: 'Chinook', from: 1989, to: 1989, id: 7213 }], // Raleigh p. 8 groups the Chinook and Ozark rear brake; p. 14 names the Ozark's M451.
     'dia compe ngc 982 front': [{ bike: 'Ridge Runner', from: 1986, to: 1986, id: 697 }],
     'suntour xc rear': [{ bike: 'Ridge Runner', from: 1986, to: 1986, id: null }],
     'shimano at 50': [{ bike: '615 GT', from: 1987, to: 1987, id: 1003 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.

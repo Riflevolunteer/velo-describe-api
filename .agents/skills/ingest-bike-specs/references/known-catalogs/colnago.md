@@ -753,6 +753,15 @@ component rows, bike links or generator rules changed.
 [1986 Raid photo](https://2velo.com/wp-content/uploads/2016/03/colnago-19860010.jpg) ·
 [1988 Master catalogue page](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf#page=27).
 
+**Original photo recheck, 2026-12-07.** The native 1370 × 960 image on
+PDF p. 27 shows the rear derailleur’s long silver cage, the front cage in
+profile and the right handlebar control at an oblique angle. The image
+gives no readable code on those parts. The Bike Forums lead points back
+to the same catalogue illustration. Live specs **12817–12819** remain
+unlinked. Revisit their identities using a coded build sheet or an
+independent published drivetrain close-up. [Original catalogue, PDF p. 27](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf#page=27) ·
+[Forum photo attribution](https://www.bikeforums.net/classic-vintage/1298181-colnago-mountain-bike.html#post23308538).
+
 ## AL11 reconciliation — 2026-11-12 (no database changes)
 
 The figures and component dates below reflect the November 12 readback. See

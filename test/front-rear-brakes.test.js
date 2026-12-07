@@ -33,9 +33,15 @@ test('a catalogue decision is scoped to its bike and year', () => {
   assert.equal(matchComponent(value, [], null, 'Rear Brake', 1989, 'Other'), null)
 })
 
+test('the Chinook resolves its printed M450 rear U-brake to BR-M451', () => {
+  const value = "Shimano M450 'U' brake rear"
+  const records = [{ component_id: 7212, title: value, category: 'Brakes' }]
+  assert.equal(matchComponent(value, records, null, 'Rear Brake', 1989, 'Chinook').component_id, 7213)
+  assert.equal(matchComponent(value, [], null, 'Rear Brake', 1988, 'Chinook'), null)
+  assert.equal(matchComponent(value, [], null, 'Rear Brake', 1989, 'Other'), null)
+})
+
 test('an unresolved rear remains unlinked even if a tempting candidate is unique', () => {
-  const tempting = [{ component_id: 7212, title: "Shimano M450 'U' brake rear", category: 'Brakes' }]
-  assert.equal(matchComponent("Shimano M450 'U' brake rear", tempting, null, 'Rear Brake', 1989, 'Chinook'), null)
   assert.equal(matchComponent('SunTour XC rear', [{ component_id: 1052, title: 'SunTour XC rear', category: 'Brakes' }], null, 'Rear Brake', 1986, 'Ridge Runner'), null)
 })
 

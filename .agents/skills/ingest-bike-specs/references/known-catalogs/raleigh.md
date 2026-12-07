@@ -1296,8 +1296,7 @@ and applied SQL were deleted after readback and idempotency validation.
   M451 U rear; Chinook p.15 names M350 front / M450 U rear. Explicit position
   columns replace the two combined NULL Brakes cells in `1989_raleigh_spec.csv`.
   Ozark -> 999 / 7213; Chinook front -> 7214, rear NULL because M450 is a
-  cantilever in the manufacturer chart. Preserve the conflicting printed text
-  until independent evidence identifies or corrects it.
+  cantilever in the manufacturer chart. The [later Chinook review](#1989-chinook-rear-u-brake--2026-12-07) resolves the rear link while preserving the printed text.
 - BR-M451 7213 availability/source corrected to year_to 1989, source_ref 323
   from this exact Raleigh fitment (old 1988 / 48); component Shimano notes
   record the caveat and restoration values. Two combined specs replaced by
@@ -1306,6 +1305,12 @@ and applied SQL were deleted after readback and idempotency validation.
 - Original/replacement values and IDs, source pages and full regression/API
   validation are in [cross-catalog notes](cross-catalog-notes.md), "Selective
   Front Brake / Rear Brake specs".
+
+### 1989 Chinook rear U-brake — 2026-12-07
+
+Printed p. 8 of Raleigh’s January 1989 *Lightweight* catalogue describes the chainstay-mounted Shimano U-brake shared by the Chinook and Ozark. The Ozark table on printed p. 14 gives M451 for that rear brake. The Chinook table on printed p. 15 gives M450 with U-brake wording. Shimano’s September 1987 service sheet P-94 names BR-M451 as a U-brake and pairs it with BL-M350 or BL-M450 levers. The 1988 Miyata table independently names BR-M451 as the rear U-brake in its Exage Trail M350 build. The shared-brake statement and Ozark code in Raleigh’s own catalogue resolve its Chinook table discrepancy. [Raleigh p. 8](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1989-raleigh-lightweight-catalog-p08.webp) · [Printed p. 14](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1989-raleigh-lightweight-catalog-p13.webp) · [Printed p. 15](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1989-raleigh-lightweight-catalog-p14.webp) · [Shimano P-94](https://si.shimano.com/en/pdfs/si/P-94/SI-P-94-000-00-ENG.pdf) · [Miyata 1988, PDF p. 27](https://sscycleworks.com/galleries/bike-museum/1988-Miyata-catalog.pdf#page=27).
+
+Linked **22593** from NULL to **7213 Shimano BR-M451** on bike **1070**, retaining `Shimano M450 'U' brake rear`, Rear Brake label 52 and source 323. The 1989 Chinook override reproduces the link. The Ozark rear spec **22597** still points to 7213 under its explicitly printed M451 value. Before application the comparison identified only this proposed gain. Live readback matched, replay affected zero rows and the comparison across 121 catalogues and 25,363 specs returned the same 14 pre-existing discrepancies. The quality report returned zero errors and all 14 test suites passed. To restore the prior decision, set 22593 back to NULL guarded by the bike, label, source, original wording and 7213, and restore the scoped NULL override.
 
 ## 1991 Raleigh — Bikalog German and British editions assessed 2026-11-20
 
