@@ -7083,11 +7083,14 @@ for (const [catalogue, label, printed, value, id, bikes] of PINARELLO_NAMED_FITM
 // Complete-bike panels, Bottecchia 3/91. Group lines permit several builds;
 // the photos and period group charts resolve only the entries named below.
 const BOTTECCHIA_1991_FITMENTS = [
+  ['Maximum', 'Front Derailleur', 'Campagnolo Record', 'Campagnolo C-Record Century, braze-on', 11814],
+  ['Maximum', 'Rear Derailleur', 'Campagnolo Record', 'Campagnolo C-Record Century', 11815],
   ['Maximum', 'Shifters', 'Campagnolo Record', 'Campagnolo Record 8-speed Syncro', 12900],
-  ['Maximum', 'Brakes', 'Campagnolo Record', 'Campagnolo Record', null],
-  ['Maximum', 'Crankset', 'Campagnolo Record', 'Campagnolo Record', null],
-  ['Maximum', 'Pedals', 'Campagnolo Record', 'Campagnolo Record', null],
-  ['Maximum', 'Hubs', 'Campagnolo Record', 'Campagnolo Record', null],
+  ['Maximum', 'Brakes', 'Campagnolo Record', 'Campagnolo C-Record Century Delta', 11813],
+  ['Maximum', 'Crankset', 'Campagnolo Record', 'Campagnolo C-Record Century double', 1481],
+  ['Maximum', 'Cassette', 'Campagnolo Record', 'Campagnolo Record 8-speed cassette', null],
+  ['Maximum', 'Hubs', 'Campagnolo Record', 'Campagnolo Record 8-speed cassette hubset', 3265],
+  ['Maximum', 'Pedals', 'Campagnolo Record', 'Campagnolo Record SGR-1 clipless', 3694],
   ['Maximum', 'Rims', 'Mavic Open CD 4', 'Mavic Open 4 CD (printed Open CD 4)', 5097],
   ['Team 92', 'Front Derailleur', 'Sachs New Success', 'Sachs New Success', null],
   ['Team 92', 'Crankset', 'Sachs New Success', 'Sachs New Success', null],
@@ -7259,9 +7262,10 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
               mbk1991Cassettes.some(({ bike }) => bike === title)) {
               spec.label = 'Cassette';
               spec.rawLabel = 'Roue libre';
-            } else if (catalogue === '1991 Bottecchia (IT) catalogue' && title === 'Competizione' &&
-              label === 'Freewheel' && part.valueText === 'Shimano 105,5') {
-              // Shimano's 1991 group chart pairs the seven-speed 105SC freehub with CS-HG70.
+            } else if (catalogue === '1991 Bottecchia (IT) catalogue' && label === 'Freewheel' &&
+              ((title === 'Competizione' && part.valueText === 'Shimano 105,5') ||
+                (title === 'Maximum' && part.valueText === 'Campagnolo Record'))) {
+              // The 1991 group charts specify a cassette for these 2×7 and 2×8 builds.
               spec.label = 'Cassette';
               spec.rawLabel = 'Ruota libera';
             } else if (label === 'Freewheel' &&

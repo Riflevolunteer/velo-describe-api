@@ -31,6 +31,47 @@ The March 1991 specifications extend four component records through 1991. This i
 
 Live readback confirmed all four date ranges and five fitments. Replay affected zero rows. The whole-database audit cleared exactly these five date conflicts and reported zero errors. The generated-link comparison reproduced the prior findings across 121 catalogues.
 
+### Maximum Record fitments — 2026-12-07
+
+The white Maximum (article `0539 500`, bike **1570**, source **629**) lists
+`Campagnolo Record 16 V` across the drivetrain, brakes, hubs and pedals.
+The original p. 3 scan shows a double crank, dark grey derailleur bodies,
+dark Delta covers and a dark five-arm crank spider against silver rings.
+These match the Century finish in the January 1991 Record plate. The front
+derailleur's fixing bolt and separate frame tab show the braze-on mount.
+[Bottecchia p. 3](https://bhovey.com/Masi/Scans/Catalogs/Bottecchia/pages/03.htm) ·
+[Campagnolo Record, p. 6](https://ebykr.com/library/campagnolo-catalog-1991/#p6).
+
+| Spec | Component | Identifying evidence |
+|---|---|---|
+| 27283 Front Derailleur | 11814 C-Record Century, braze-on | Dark body, silver cage and visible frame tab |
+| 27284 Rear Derailleur | 11815 C-Record Century | Dark parallelogram and matching Record body profile |
+| 27286 Brakes | 11813 C-Record Century Delta | Enclosed dark Delta calipers with central cable entry |
+| 27287 Crankset | 1481 C-Record Century double | Dark five-arm spider and two silver rings |
+| 27289 Hubs | 3265 Record 8-speed cassette hubset | The Record chart specifies the cassette hub for eight sprockets and the threaded hub for seven. The photo leaves freehub body material and hub finish undetermined. |
+| 27290 Pedals | 3694 SGR-1 clipless | Silver enclosed pedal shell with two underside lube ports and a black retention mechanism, matching the [maker's SGR-1 brochure, p. 8](https://ebykr.com/library/campagnolo-record-brochure-1987/#p8) |
+
+The gearing and hub chart identify **27288** as an eight-speed cassette.
+Use `Cassette` with the printed `Ruota libera` as its raw label. The bike
+photo and text leave the sprocket specification open. Campagnolo's March 1991
+1992-range preview lists steel CS-8S and optional CS-8AL alloy sprockets.
+Keep the cassette at family level with a NULL component ID. The existing
+Syncro family link **27285 → 12900** already matches the 2×8 build.
+[Campagnolo March 1991 preview, pp. 10–11](https://ebykr.com/library/campagnolo-1992-product-line-march-1991/#p10).
+
+**Applied on user approval, 2026-12-07.** The seven affected specs originally
+read `Campagnolo Record` with NULL component IDs. Live readback confirmed all
+six new links, the corrected cassette label, 15 specs with one row per label,
+and the original spec IDs and source **629**. Replay changed zero rows. The
+generator comparison across 121 catalogues and 25,363 specs reproduced the
+14 pre-existing findings and found no drift on the Maximum. The database
+quality report returned zero errors and all 14 test files passed. The duplicate
+report classifies alloy-body hub **3263** as a separate configuration of the
+hubset family **3265**. To reverse the spec update, restore the original value
+and NULL link for the same IDs while guarding on the applied values, restore
+`Freewheel` as both label and raw label for 27288, and revert the generator
+mappings.
+
 ### Tour Chorus fitments — 2026-12-07
 
 The red-and-white Tour (article `0529 530`, bike **1572**, source **629**)

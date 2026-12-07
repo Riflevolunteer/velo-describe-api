@@ -982,4 +982,9 @@ Keep the catalogue text with an empty component link for the 1985 Triathalon Vic
   (**27322 → 3249**, applied). The front changer mount, shifter mechanism
   and freewheel model remain unresolved. [Fitment evidence](known-catalogs/bottecchia.md#tour-chorus-fitments--2026-12-07).
 
-Use the group designation for each category the complete-bike panel lists. On Maximum, eight-speed down-tube Record levers identify the Syncro family. The group wording cannot select the individual brake body, crank finish, pedal mechanism or hub body material. Team 92's New Success components overlap ARIS and other road versions. The published photo and unqualified Time pedal text do not resolve the individual models. Keep Modolo T-Eit and QT-Exe under their printed categories. T-Eit on the bars cannot identify a particular stem. The plain Supercomp tyre entry omits the H.D. marking. Retain Blaze at the printed family level on the Giro d’Italia. [Model-by-model source and fitments](known-catalogs/bottecchia.md#italian-catalogue-march-1991--the-professional-bike).
+Maximum's page 3 photo identifies Century derailleurs, Delta brakes and
+crankset, and SGR-1 clipless pedals. Its 2×8 Record system identifies the
+Syncro levers and cassette hubset at family level. The exact sprocket
+variant for **27288** remains unlinked. [Photo and group-table evidence](known-catalogs/bottecchia.md#maximum-record-fitments--2026-12-07).
+
+Use the group designation for each category the complete-bike panel lists. Team 92's New Success components overlap ARIS and other road versions. The published photo and unqualified Time pedal text do not resolve the individual models. Keep Modolo T-Eit and QT-Exe under their printed categories. T-Eit on the bars cannot identify a particular stem. The plain Supercomp tyre entry omits the H.D. marking. Retain Blaze at the printed family level on the Giro d’Italia. [Model-by-model source and fitments](known-catalogs/bottecchia.md#italian-catalogue-march-1991--the-professional-bike).
