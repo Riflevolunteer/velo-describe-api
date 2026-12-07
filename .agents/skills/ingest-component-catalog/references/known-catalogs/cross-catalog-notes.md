@@ -3227,6 +3227,9 @@ Original specimen page URLs remain in the evidence table below.
 
 **Weinmann specimen follow-up, 2026-11-24:** A dealer lists boxed Symetric [733 set 1428](https://www.velosaloon.com/products/nos-nib-weinman-symetric-1428-caliper-brake-set-733-and-brake-lever-144-from-the-1970s) with a reported 53–73 mm reach and [813 set 1429](https://www.velosaloon.com/products/nos-nib-weinman-symetric-1429-caliper-brake-set-813-and-brake-lever-144-from-the-1970s) with a reported 63–83 mm reach. These ranges overlap, and neither listing measures or codes the VeloBase specimens 1103/1104. The 1103 owner's reported 75 mm maximum is not a unique model crosswalk; 1104 remains unmeasured. Retain the identity hold; do not assign either dealer's range to those records. No database changes.
 
+The [later stamped-arm comparison](weinmann.md#symetric-733-and-813-arm-markings--2026-12-07)
+locates the 813 marking and documents red labels on both numbered variants.
+
 Key images, inspected directly: Belleri2791's
 [both-marks close-up](https://www.velobase.com/CompImages/Handlebars/6BA46899-FCDF-42DE-8BEE-95E46C2A0643.jpeg),
 [wider stamp view](https://www.velobase.com/CompImages/Handlebars/44382E2F-AD7F-4BA6-99E5-0240E4535681.jpeg),

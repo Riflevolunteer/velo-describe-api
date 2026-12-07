@@ -1,5 +1,36 @@
 # Weinmann catalogs processed so far
 
+## Symetric 733 and 813 arm markings — 2026-12-07
+
+A photographed red-label pair includes a caliper stamped **813** on
+the rear face of the arm, between the return spring's free end and the
+brake shoe. The boxed set listed as 733/1428 also has red labels. Red
+therefore occurs on both listed variants, and the rear arm marking is
+the better evidence for assigning a model. The boxed set listed as
+813/1429 has red labels too. Its listing describes the rear mounting as
+intended for a Pletscher plate. A looped mounting tab is visible on the
+stamped pair and on red-label specimen **1104**. Similar hardware appears
+loose in the boxed 733 set, so the tab cannot identify 1104's reach.
+[813 stamp close-up](https://i.ebayimg.com/images/g/UPsAAOSwLdZm~FIO/s-l1000.jpg) ·
+[Stamped pair, front](https://i.ebayimg.com/images/g/~9gAAeSwLENpM6Ei/s-l1000.jpg) ·
+[733 boxed set](https://www.velosaloon.com/products/nos-nib-weinman-symetric-1428-caliper-brake-set-733-and-brake-lever-144-from-the-1970s) ·
+[813 boxed set](https://www.velosaloon.com/products/nos-nib-weinman-symetric-1429-caliper-brake-set-813-and-brake-lever-144-from-the-1970s).
+
+The 1979 R. J. Chicken sheet specifies **53–71 mm** for 733/733. The
+dealer reports **53–73 mm** for its 733 set and **63–83 mm** for its
+813 set. The intervals overlap. The ruler views of the stamped pair show
+overall width and mounting-bolt projection, leaving pad reach unmeasured.
+Neither VeloBase specimen has a readable code at the spring ends in its
+published rear view. **1103** has an owner-reported 75 mm maximum and
+**1104** has no numeric reach. Seek a close-up of the rear face just
+beyond each return spring, or measure the pad-bolt centre at both ends of
+the slot relative to the centre fixing bolt. Row **8339** still represents
+the catalogue family. Live readback confirmed zero bike links on 1103
+and 1104 and three on 8339. No database or mapping changes.
+[1979 trade sheet, printed p. 54](https://www.icenicam.org.uk/library/Weinmann/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf#page=14) ·
+[1103 rear view](https://www.velobase.com/CompImages/Brakes/8D7E9BD8-A66E-41F4-AF1C-811EEF64B565.jpeg) ·
+[1104 rear view](https://www.velobase.com/CompImages/Brakes/2DFFC456-5F0D-466A-AC61-106819981766.jpeg).
+
 ## Vainqueur 999 intermediate specimen 1106 — 2026-12-06
 
 The original entry explicitly attributes 1962 and a single spring on mounted pivots to this specimen. Its account of the 1969 *Handbook of Cycl-ology* describes one spring on screw-in pivots and two springs on mounted pivots. Those two combinations differ from the claimed intermediate assembly. The rear photograph shows square pivot ends and wire by the pivots. The carrier obscures the middle of the spring. The source’s single-year attribution remains the basis for the existing date. Independent verification still needs a dated drawing or original fitment with the continuous spring visible between the mounted pivots. [Specimen listing](https://velobase.com/Pages/ViewComponent.aspx?AbsPos=1107&Enum=117&ID=E6B65FF0-AE82-4040-92BD-9C682355FB65) · [Rear photograph](https://www.velobase.com/CompImages/Brakes/4FDDF76E-1BAD-433B-8D36-4CF879626DA4.jpeg).
