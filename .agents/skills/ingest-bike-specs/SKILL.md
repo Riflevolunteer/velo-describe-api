@@ -34,7 +34,7 @@ technical specification or advertisement that identifies the part. Use
 - Headers are trusted as canonical spec labels. Headers mapped in
   `BIKE_FIELD_LABELS` (Type, Frame Size, Color, Weight...) go onto the bike row,
   `SPLIT_LABELS` fan one column into several (Derailleurs → Front + Rear), and
-  `IGNORED_LABELS` drop source-document columns (Catalog Page).
+  `IGNORED_LABELS` drop source-document columns (Catalog Page) and columns deliberately not kept (Model Reference).
 - A spec row is inserted only for a non-empty cell. "None" / "Not Specified" is
   stored as-is; the UI normalizes it at display time.
 - Different front/rear brake models use explicit `Front Brake` / `Rear Brake`

@@ -14,7 +14,7 @@ Ingested from the [six-page Ebykr edition](https://ebykr.com/library/bottecchia-
 | 5 | Europa 95 | 0538 600 | 15 | 5 | 2634 and 4745 derailleurs, 1039 brakes, 4004 pedals, 9498 tyres |
 | 6 | Giro d’Italia | 0532 510 | 13 | 1 | 9499 tyres |
 
-Maintained input: `bike_specs/1991_bottecchia_it_spec.csv`. Sizes and weights come from the individual panels. Colours describe the pictured builds. Model Reference retains the leading zeros and spacing of each article number. The named group is transcribed for the listed shifting, braking, crank, sprocket, hub and pedal equipment on pp. 3–5. Team 92 has separate Time pedals and an Elite bottle and cage. The Europa 95 panel omits spoke material. The Giro d’Italia specifies only the rear gear under *cambio* and assigns its other equipment individually.
+Maintained input: `bike_specs/1991_bottecchia_it_spec.csv`. Sizes and weights come from the individual panels. Colours describe the pictured builds. The CSV's Model Reference column retains the leading zeros and spacing of each article number. The generator ignores that column and the database holds no Model Reference specs ([removed 2026-12-07](#model-reference-specs-removed--2026-12-07)). The named group is transcribed for the listed shifting, braking, crank, sprocket, hub and pedal equipment on pp. 3–5. Team 92 has separate Time pedals and an Elite bottle and cage. The Europa 95 panel omits spoke material. The Giro d’Italia specifies only the rear gear under *cambio* and assigns its other equipment individually.
 
 The Maximum's Record double and illustrated down-tube controls with 16 total speeds support the 8-speed Syncro family 12900. Page 3 prints Open CD 4, corresponding to Mavic Open 4 CD. Tour shows a silver short-cage Chorus rear, Monoplaner calipers and strapped pedals. The Champion's Lamda spelling corresponds to the Lambda road rim family, and the period Xenon rear is F010. Competizione's printed 105,5 group, seven rear sprockets implied by its 14-speed double, down-tube controls and photos support the 105SC double configuration. Its front derailleur link covers both mounts. Europa 95 shows GPX road mechs, side-pulls and toe-clip pedals. [Campagnolo January 1991 range](../../../ingest-component-catalog/references/known-catalogs/campagnolo.md#campagnolo-range-brochure-gb-edition--january-1991-campy1991_groups-16-thumbnails) · [Shimano 1991 brochure](https://vintagecannondale.com/cannondale/shimano/Shimano91e.pdf) · [SunTour 1991 catalogue](https://sscycleworks.com/galleries/bike-museum/SunTour-91-catalog-compressed.pdf).
 
@@ -93,3 +93,19 @@ On user approval, linked bike 1348 (source 446) front spec 23338 from NULL to **
 The guarded update affected two rows and replay affected zero. Live readback confirmed component IDs 2316 and 3233, the original values and raw labels, and source 446. The generator overrides are scoped to the exact text on the 1972 Special. To reverse, clear specs 23338 and 23345 with guards for their linked IDs and restore the NULL overrides.
 
 The comparison across all 118 catalogues resolved only the two approved Special differences. All 14 test suites passed.
+
+## Model Reference specs removed — 2026-12-07
+
+User decision: the maker's article numbers are not needed as specs. Deleted spec label **58** `Model Reference` (sort order 33) and its seven specs, all unlinked, source **629**, raw label `Model Reference`:
+
+| Spec | Bike | Value |
+| --- | --- | --- |
+| 27280 | 1570 Maximum | `0539 500` |
+| 27296 | 1571 Team 92 | `0516 500` |
+| 27313 | 1572 Tour | `0529 530` |
+| 27329 | 1573 Champion du Monde | `0537 500` |
+| 27345 | 1574 Competizione | `0538 505` |
+| 27361 | 1575 Europa 95 | `0538 600` |
+| 27376 | 1576 Giro d’Italia | `0532 510` |
+
+The CSV keeps the column. `model reference` is in the generator's `IGNORED_LABELS`, so no catalogue creates the label again. The guarded delete removed seven specs and one label, and zero on replay. The generator matches live for this catalogue (102 specs) and is otherwise unchanged across 121 catalogues. The quality report has zero errors and all 14 test suites pass. To restore, remove the `IGNORED_LABELS` entry, recreate the label and regenerate the catalogue.

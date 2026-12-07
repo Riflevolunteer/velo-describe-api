@@ -596,11 +596,13 @@ const CINELLI_1994_INTEGRATED_CONTROLS = new Map([
   ['Velociraptor', { shifters: 'shimano alivio', brakeLevers: 'shimano alivio' }],
 ]);
 
-// CSV columns that are about the source document, not the bike — dropped
-// entirely (no bike column, no bike_spec row). Keyed on the lowercased header.
+// CSV columns that are about the source document, not the bike, or that are
+// deliberately not kept — dropped entirely (no bike column, no bike_spec row).
+// Keyed on the lowercased header.
 const IGNORED_LABELS = new Set([
   'catalog page reference', // 1974 Motobecane
   'catalog page', // 1975 Motobecane
+  'model reference', // 1991 Bottecchia article numbers: not kept as specs (user decision 2026-12-07)
 ]);
 
 async function readComponentRecords(conn) {
