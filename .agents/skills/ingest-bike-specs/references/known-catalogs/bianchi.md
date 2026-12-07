@@ -1755,6 +1755,38 @@ The 1993 US catalogue lists Shimano EX300 aero levers and SLR under Brakeset. Bi
 
 On approval, linked brake spec 1563 on bike 102 from NULL to 1001. The generator override is scoped to Europa and 1993 and uses the stored wording `Shimano EX300 aero levers`. Live readback confirmed the link, original value and source 47. The guarded update affected one row and replay affected zero. The 118-catalogue comparison retained the 15 pre-existing mismatches, the integrity report found zero errors and the same review findings, and all 14 tests passed. To reverse, restore spec 1563 to NULL if it still points to 1001 and remove the scoped override.
 
+## 1993 US Project 5 cassette evidence — 2026-12-07
+
+The Project 5 table on PDF p. 28 gives a Shimano Hyperglide 13–30T
+seven-speed cassette and names HG50 for the chain. The enlarged model
+portrait shows the largest sprocket's bright teeth, but the smaller
+sprocket faces are in shadow and carry no readable markings. Live readback
+for bike **114**, source **47**, confirmed cassette spec **1774** links to
+**1195** and chain spec **1775** to **7574**. The CS-HG50 code in the stored
+cassette wording comes from the scoped catalogue mapping. [Bianchi US, PDF p. 28](https://cdn.shopify.com/s/files/1/0786/6705/5385/files/1993_Bianchi_catalog_-_USA.pdf?v=1751937419#page=28).
+
+Shimano's 1993 p. 73 places CS-HG50 with Exage ES and shows
+interchangeability with the Deore LX CS-HG70. Page 31 describes the
+standard CS-HG50 finish as brown with a silver largest sprocket and
+CS-HG70-7 as silver. Shimano's January 1990 aftermarket sheet 1130A
+explicitly covers CS-HG50-7G(C) and CS-HG70-7G(C) together. It lists the
+same 13–15–17–20–23–26–30T silver replacement sprockets and lockring
+11E 0100 for both. A G marking, an uncoded lockring or silver alone
+cannot settle the model. The 1992 German Panasonic catalogue also
+explicitly lists 13–30T versions of both models. [Shimano 1993, p. 31](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_-_93_page_031_main_image.jpg) ·
+[Shimano 1993, p. 73](https://www.disraeligears.co.uk/site/00_main_images/shimano_bicycle_system_components_-_93_page_073_main_image.jpg) ·
+[Shimano parts sheet 1130A](https://si.shimano.com/es/pdfs/ev/CS-HG90_HG70_HG50-7G-1130/EV-CS-HG90_HG70_HG50-7G-1130A.pdf) ·
+[Panasonic 1992, PDF p. 12](https://www.panasonicbikemuseum.info/wp-content/uploads/Panasonic-Katalog-1992_DE.pdf#page=12).
+
+CS-HG50 remains the leading fitment inference. BikePedia gives the same
+gearing and Exage ES but no code and a different chain. The published
+Project 5 road test located in the search covers the 1991 model, which
+Bianchi lists with a SunTour cassette. Seek a coded 1993 US build sheet or
+published close-up resolving the model or the original mixed finish.
+This review was read-only. [BikePedia 1993 specifications](https://bikepedia.azurewebsites.net/QuickBike/BikeSpecs.aspx?item=44598) ·
+[1991 road test archive](https://www.bikeforums.net/classic-vintage/1239535-road-test-bike-review-1991-bianchi-project-5-specialized-crossroads-sport.html) ·
+[Bianchi US 1991, PDF p. 12](https://www.bikecatalogs.com/download/2798#page=12).
+
 ## 1993 Europa / Nyala cassette links — 2026-11-09, user approved
 
 - Specs **1570** Europa `Shimano Hyperglide 13-28T 7-speed` and **1723** Nyala `Shimano Hyperglide black 13-30T 7-speed` -> **1195 Shimano CS-HG50**. Group-based identifications: Europa has Altus A10, Nyala C10, both list CN-HG50 chains; Shimano's 1993 p. 73 explicitly specifies CS-HG50 for both groups. The Bianchi spec text itself does not print CS-HG50. Added bike-specific 1993-only overrides; no CSV values/labels or component dates changed.
