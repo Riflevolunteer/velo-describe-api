@@ -611,6 +611,30 @@ Printed p.7 pictures ten named Milremo tubulars: Training 4.315, Amatore 4.318, 
 
 The other selected pages are primarily third-party Huret, Simplex, Shimano, Campagnolo, Stronglight, Mafac, Universal, Philippe and Atax illustrations, plus saddle, handlebar/stem and seatpost drawings with seller stock numbers; clothing, tools, bottles, clips, frame fittings and pumps have no component category. Page 45 illustrates Milremo quilted saddles 25281/25283: specimen 5430 resembles 25281 but a visual resemblance alone does not establish the stock-number crosswalk; 5431 is a separately named Professional saddle and is not conclusively pictured. No saddle update was made. The source is partial, so missing catalogue pages cannot establish absence or dropped models. The Milremo near-duplicate report was empty before and after ingestion; the regular report included existing hub/configuration candidates but no proposed tyre duplicate. One existing bike spec says only `Milremo` (7848, unlinked), insufficient to choose a component. The guarded SQL was rerun without further changes; readback confirmed the six records and source. Generator/live comparison remained at 118 loaded catalogues, 24,829 specs, 15 pre-existing lost proposals and no gains or changed mappings. The quality report showed no structural errors; its six additional review findings are the new records’ unknown dates.
 
+### Milremo description cleanup — 2026-12-07
+
+Reviewed all 85 Milremo records (brand 155). Removed repeated names from the 66 descriptions that also contained specifications. Exact live readback matched every intended description. All other component fields matched the snapshots, including titles, search text, dates and source references. The 66 components had zero linked bike specs before and after. Each of the two guarded batches changed zero rows on replay.
+
+For 9371–9407 and 9938–9945, the previous description was the title plus `, England. ` followed by the current specification. For 9934–9937 the same prefix used the title with its comma omitted. For 12471–12476 the previous description was the title plus a space followed by the current text with a lowercase initial `t` in `tubular`. These six retain the Bertin references on printed p. 7 described above.
+
+The older entries below previously started with their title plus `, England`. Append the recorded suffix to reconstruct the previous description. For Super Club 5122 the 780 g measurement covers a pair. The listing gives 450 g for the rim. For Grand Sport 6590 the measured 65 mm specimen and the three listed extensions are recorded separately.
+
+| Component ID | Original suffix after country |
+| --- | --- |
+| 2868 | `. Franco-Italia drop bar in Duralinox AG5, deeper square bend, 25.4mm centre, 40cm, 350g` |
+| 3846 | `, 175 grams` |
+| 5118 | `, 750 grams, per pair` |
+| 5119 | `. Giro tubular rim, serrated sides, 21.5mm, 25/32/36 holes, 410g` |
+| 5121 | `. Record Route tubular rim, 21.5mm, 28-40 holes, 350g` |
+| 5122 | `, 780 grams (Actual), per pair. Super Club high-pressure clincher rim, 450g` |
+| 5822 | `, 281 grams (Actual)` |
+| 5824 | `. Luxe fluted seat pillar with socket-head screws, 280g` |
+| 6590 | `, 252 grams (Actual) for a 65mm stem. Duralumin stem, extensions 8, 9 and 10 cm.` |
+| 6592 | `, 220 grams. Sport cast duralumin stem with horizontally opening clip, 70 / 90mm` |
+| 6839 | `, 249 grams (Actual)` |
+
+The remaining records contain only the title and country. Catalogue specifications would support expanding 861, 862, 863, 2865, 2866, 2867, 3054, 3431, 3432, 3433, 3847, 3848, 5120, 5430, 5431, 5823, 6589, 6591, 6838.
+
 ## STC 1978 — full component inventory and reconciliation applied — 2026-11-22
 
 Full catalogue visually inspected. Printed page 27 establishes the 1978 edition; references in the initial extracts to an attributed year are superseded. Components below are cross-checked against live rows; comparison candidates and unresolved variant distinctions are evidence notes, not all applied updates. Frame tubing, dropouts, toe clips, pumps, tape and adhesives are excluded.

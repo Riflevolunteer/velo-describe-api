@@ -25,7 +25,7 @@ Verify bike-spec links using text or identifiable visual evidence in a catalogue
 ## Data quality
 
 - **Standing bike-spec audit.** For each round, randomly select 10 bikes with linked specs and verify every component link against qualifying text or identifiable visual evidence for the exact model and version. Record the sample, sources and findings in the catalogue notes, add follow-ups for unsupported or incorrect links, and keep this item for the next round. [Bike-spec link evidence](.agents/skills/audit-data-quality/SKILL.md#evidence-required-to-verify-a-bike-spec-link).
-- **Component title and description cleanup.** Review remaining full-title and shortened repeats by brand, using the catalogue notes to skip verified batches. In titles, remove redundant category wording while preserving documented names, variant distinctions and model codes. Preserve specifications, check uncertain cases against catalogues and use guarded updates. Verify search results and bike-spec mappings after title changes.
+- **Component title and description cleanup.** Review remaining full-title and shortened repeats by brand, skipping batches already verified in the catalogue notes (including [Milremo](.agents/skills/ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#milremo-description-cleanup--2026-12-07)). In titles, remove redundant category wording while preserving documented names, variant distinctions and model codes. Preserve specifications, check uncertain cases against catalogues and use guarded updates. Verify search results and bike-spec mappings after title changes.
 
 ## Waiting for distinguishing evidence
 
