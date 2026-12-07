@@ -39,6 +39,36 @@
 Keep the 1996 Shamal 12 distinct from the later WH00-coded pair for
 catalogue reconciliation. This evidence review made no database changes.
 
+### Comparison with the 2002 Pista
+
+The 2002 parts book, printed p. 75, names the successor wheels
+`WH02-PTF` and `WH02-PTR`, with rims `WH-001PI` and `WH-002PI`.
+The front spoke stays at 278 mm, while the rear uses 287 mm on both
+sides. The front hub drawing on p. 87 shows two spoke holes straddling
+the horizontal centreline at the near edge of the right flange, where
+the 2000 drawing on p. 76 shows one hole on the centreline. The
+rear flange in the 2002 drawing also shows additional holes at closer
+intervals. The 2002 range introduces Pista as a higher-spoke-count
+development of Shamal and gives 18 front and 24 rear in its wheel table.
+The corresponding replacement kits supply 22 and 26 spokes, respectively,
+an independent example of kit quantities exceeding the published wheel
+counts. [2002 range, printed pp. 56–57](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2002_Campagnolo%20product%20catalogue.pdf#page=29) ·
+[2002 wheel table, printed pp. 76–77](https://www.campagnolo-sirer.cz/img/cms/Produktove_katalogy_Campagnolo/2002_Campagnolo%20product%20catalogue.pdf#page=39) ·
+[2002 parts plate, printed p. 75](https://www.campagnolo-sirer.cz/img/cms/Katalogy_nahradnich_dilu/Katalog%20nahradnich%20dilu%20Campagnolo%202002.pdf#page=153) ·
+[2002 hub plates, printed pp. 87–88](https://www.campagnolo-sirer.cz/img/cms/Katalogy_nahradnich_dilu/Katalog%20nahradnich%20dilu%20Campagnolo%202002.pdf#page=93).
+
+The 2000 consumer catalogue's Shamal spread describes the road version
+with Record-derived HPW hubs and quick releases. The indexed scan yielded
+no specification tied to either WH00 track code. The 2002 comparison
+strengthens the distinction from the later Pista, while 16/16 for the
+2000–2001 Shamal Pista still rests on the hub drawings and uncoded
+specimens. Recheck when a coded wheel, drilling specification or factory
+wheel manual becomes available. The live row **10513** was verified as the
+1996 12-spoke model, source 357, with zero bike-spec references. The
+read-only title search returned no other Shamal track or Pista record.
+[2000 consumer catalogue](https://www.scribd.com/document/674355848/2000-Campagnolo-Catalog) ·
+[2000 parts catalogue notice about wheel manuals, PDF p. 2](https://bikalog.org/api/view/Campagnolo/2000/campagnolo-2000sp.pdf#page=2).
+
 ## Barcelona and Montreal rim profiles — 2026-12-07
 
 The [1996 range, scans 28 and 30](https://ebykr.com/library/campagnolo-catalog-1996/#p28)
