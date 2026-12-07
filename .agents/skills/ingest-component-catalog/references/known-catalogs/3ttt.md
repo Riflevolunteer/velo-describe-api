@@ -141,7 +141,7 @@ To reverse, verify the record and UUID and check for bike links before deleting 
 
 The Criterium entry for 6425 records a polished silver quill stem with a 26.0 mm bar clamp, 22.2 mm quill and conical expander. The side and size views show a split clamp and an `80` marking. The underside photograph shows a recessed clamp screw and a separate threaded fitting. The weight list records 257 g at 80 mm, 245 g at 85 mm, 253 g at 90 mm and 279 g at 110 mm, averaging 258.5 g. [VeloBase specimen entry and weight list](https://velobase.com/Pages/ViewComponent.aspx?ID=9B52522F-60AD-4EB3-B29B-039CF7533541) · [Side view](https://www.velobase.com/CompImages/Stems/1CE8806A-DD1A-4F77-9EA2-F1FEEA0CB8AD.jpeg) · [Underside view](https://www.velobase.com/CompImages/Stems/87194ACA-2D0F-4C46-8317-29C3449DE522.jpeg).
 
-A photographed black stem that its owner calls an Attacco Criterium has a protruding socket-head clamp bolt, a conical expander and a 3ttt logo. It was selected as a restoration replacement. The stamp reads `st 88 100`. The black finish is consistent with the circa-1986 ACRT sheet text, which specifies a painted finish and a BR 8 × 22 mm bolt. The photos establish two visible clamp arrangements under the Criterium name. The partial catalogue archive still lacks the ACRT and CBIKE illustrations. An original ACRT drawing or coded stem is needed to assign the catalogue code. [Restoration account](https://cycling-obsession.com/colnago-nuovo-mexico-bicycle-restoration-part-5/) · [Black stem side view](https://cycling-obsession.com/wp-content/uploads/2020/06/stem.jpg) · [Stamp](https://cycling-obsession.com/wp-content/uploads/2020/06/stem4-small.jpg) · [Maker catalogue text, pp. 4–5](https://www.scribd.com/document/1065289415/3ttt-Catalog-1986).
+A photographed black stem that its owner calls an Attacco Criterium has a protruding socket-head clamp fitting, a conical expander and a 3ttt logo. It was selected as a restoration replacement. The stamp reads `st 88 100`. The black finish is consistent with the circa-1986 ACRT sheet text, which specifies a painted finish and a BR 8 × 22 mm bolt. See the [assembly comparison below](#criterium-clamp-assembly-follow-up--2026-12-07) for the limits of head projection as an identifier. [Restoration account](https://cycling-obsession.com/colnago-nuovo-mexico-bicycle-restoration-part-5/) · [Black stem side view](https://cycling-obsession.com/wp-content/uploads/2020/06/stem.jpg) · [Stamp](https://cycling-obsession.com/wp-content/uploads/2020/06/stem4-small.jpg) · [Maker catalogue text, pp. 4–5](https://www.scribd.com/document/1065289415/3ttt-Catalog-1986).
 
 **Applied and verified on user approval, 2026-12-02.** Updated the description on 6425. Live readback confirmed the full 239 characters, title `3ttt Criterium`, 1980 database date, specimen source 1 and zero loaded bike links. The photos supply no dated evidence. SQL replay affected zero rows.
 
@@ -150,6 +150,33 @@ A photographed black stem that its owner calls an Attacco Criterium has a protru
 To reverse, guard on that description and restore `3ttt Criterium, Italy, 258.5 grams (avg)` with its original nonbreaking space.
 
 The 3ttt stem near-duplicate report found zero pairs. The whole-database quality report found zero errors after both updates.
+
+### Criterium clamp assembly follow-up — 2026-12-07
+
+The VeloBase entry for **6425** includes a side view with a black clamp
+fitting protruding below the silver clamp. The underside view shows the
+inner screw recessed with a flanged, internally threaded fitting beside
+the opening. This supersedes the earlier inference that head projection
+distinguished the silver and black stems. A second silver specimen sold
+as Criterium also shows a projecting black head below the split clamp.
+The black 130 mm specimen sold as “Mod. 78 Criterium” shows a similar
+projecting head and a 3ttt logo. Its dealer description gives a 25.8 mm
+clamp and 22.2 mm quill. The photographs supply no readable model code.
+The c. 1978 maker sheet calls art. **200/6** Record Strada Mod. 78.
+The dealer's combined name does not establish a factory cross-reference
+between 200/6 and ACRT. [6425 side view](https://www.velobase.com/CompImages/Stems/1CE8806A-DD1A-4F77-9EA2-F1FEEA0CB8AD.jpeg) ·
+[6425 underside](https://www.velobase.com/CompImages/Stems/87194ACA-2D0F-4C46-8317-29C3449DE522.jpeg) ·
+[Silver comparison](https://cicli-berlinetta.com/product/3ttt-criterium-vintage-road-stem-120mm-25-8mm-22-2mm-80s-campagnolo-leroica/) ·
+[Black comparison](https://www.velosaloon.com/products/black-3ttt-mod-78-criterium-stem-in-130-mm-with-25-8-mm-bar-clamp-from-the-1970s-1980s) ·
+[Maker stem plate, p. 5](https://cyclespeugeot.web.fc2.com/catalog/3ttt78/3ttt_05s.jpg).
+
+The circa-1986 maker text gives a **BR 8 × 22 mm** head-clamp bolt
+for ACRT, a **BR 7 × 27 mm** bolt for AR, and **BR84** with an expansion
+screw for AR84/AR84N. Compare an original coded ACRT assembly or the
+maker illustration with the threaded fitting and inner screw on 6425.
+Live readback showed **6425** as specimen-sourced, with zero bike links,
+**8849** as 200/6, and **8296** as AR84N. The database review was read-only.
+[Maker parts text, pp. 2–7](https://www.scribd.com/document/1065289415/3ttt-Catalog-1986).
 
 ## 3ttt Product Sheets catalogue (1986) — velo-pages.com album via Wayback, data_source id 134
 
