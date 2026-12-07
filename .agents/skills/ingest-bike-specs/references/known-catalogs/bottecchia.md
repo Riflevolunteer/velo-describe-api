@@ -72,6 +72,49 @@ and NULL link for the same IDs while guarding on the applied values, restore
 `Freewheel` as both label and raw label for 27288, and revert the generator
 mappings.
 
+### Team 92 New Success fitments — 2026-12-07
+
+The red-and-chrome Team 92 (article `0516 500`, bike **1571**, source
+**629**) lists `Sachs New Success 16 V` for the derailleurs, controls,
+brakes, crankset, sprockets and hubs. The p. 3 portrait shows two chainrings,
+down-tube levers and a polished rear derailleur with a solid outer cage.
+John Derven's October 1991 *Bicycle Guide* review of the eight-speed New
+Success group supplies close-ups and specifications. Its comparison bike
+is a Masi Team 3V. The Bottecchia photo and specification supply the Team
+92 fitment evidence. [Bottecchia p. 3](https://bhovey.com/Masi/Scans/Catalogs/Bottecchia/pages/03.htm) ·
+[*Bicycle Guide*, pp. 86–90, 93](https://www.bikeforums.net/classic-vintage/1300689-equipment-product-review-1991-sachs-new-success-road-group.html).
+
+| Spec | Component | Identifying evidence |
+|---|---|---|
+| 27300 Rear Derailleur | 4414 Sachs Huret New Success RN500 / 54.01D | The photo shows the polished body, curved lower knuckle and solid short cage partly covering the tension pulley. The October review shows the same construction. The earlier AR 47.2D in the Sachs '90 insert has an angular body and open lower cage. [Sutherland's 8-speed road table, PDF p. 189](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=189) names RD RN500. |
+| 27301 Shifters | 6109 New Success ARIS Plus, 8-speed | The down-tube lever has the dark selector ring beside the polished blade. The 2×8 gearing matches the ARIS Plus indexed option pictured on p. 87 of the review and the [type 2 specimen](https://velobase.com/Pages/ViewComponent.aspx?ID=7563121D-3CCC-466A-BEE6-A43A953623BC). |
+| 27303 Crankset | 12434 New Success ARIS road double by Thun | The recessed crank arm, round centre cap and ring cutouts match the early Sachs road double. The October review names Thun and specifies 130 mm BCD for its example. The bike photo gives no confirmed ring sizes or arm length. [Sachs trilingual group plate, scan 6](https://www.rennrad-news.de/forum/attachments/6-jpg.297412/) · [Sachs '90 group plate, PDF p. 3](https://www.rennrad-news.de/forum/attachments/sachs-komponenten-1990-pdf.297421/#page=3). |
+
+- **Front derailleur 27299.** The double cage is visible. Seek a coded
+  build sheet or a photo with a readable body marking and mount to distinguish
+  the period ARIS front from the similar 2439 and later 2431 specimens.
+- **Brakes 27302.** The side-pull calipers agree with the Modolo-built New
+  Success design from the review. Seek a caliper code or a close-up of the
+  lettering and cable adjuster to distinguish 942, 943 and 944.
+- **Freewheel 27304 and hubs 27305.** The 2×8 build matches the Sachs-Maillard
+  eight-speed threaded RGS system described on pp. 90 and 93. The review's
+  test hub is 130 mm and its sample freewheel is 12–24T. Bottecchia supplies
+  no ratios or hub code. The [2130 specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=0CC6FA38-BA54-453C-87B6-C36FF8637AD1)
+  shows a 13–23T stack. The early 3509 rear is 126 mm for six or seven speeds,
+  12433 covers only a front hub, and 11427 is documented for 1996. Seek an
+  early parts listing or a published detail that identifies the cluster and
+  the threaded hubset.
+
+**Applied on user approval, 2026-12-07.** The three specs originally read
+`Sachs New Success` with NULL component IDs. Live readback confirmed all
+three new links, 16 specs with one row per label, and the original spec IDs,
+labels and source **629**. Replay changed zero rows. The generator comparison
+across 121 catalogues and 25,363 specs reproduced the 14 pre-existing findings
+and found no Team 92 drift. The database quality report returned zero errors
+and all 14 test files passed. To reverse, restore the original value and NULL
+link for the three IDs while guarding on the applied fields, and revert the
+generator entries.
+
 ### Tour Chorus fitments — 2026-12-07
 
 The red-and-white Tour (article `0529 530`, bike **1572**, source **629**)

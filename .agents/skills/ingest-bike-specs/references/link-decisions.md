@@ -987,4 +987,10 @@ crankset, and SGR-1 clipless pedals. Its 2×8 Record system identifies the
 Syncro levers and cassette hubset at family level. The exact sprocket
 variant for **27288** remains unlinked. [Photo and group-table evidence](known-catalogs/bottecchia.md#maximum-record-fitments--2026-12-07).
 
-Use the group designation for each category the complete-bike panel lists. Team 92's New Success components overlap ARIS and other road versions. The published photo and unqualified Time pedal text do not resolve the individual models. Keep Modolo T-Eit and QT-Exe under their printed categories. T-Eit on the bars cannot identify a particular stem. The plain Supercomp tyre entry omits the H.D. marking. Retain Blaze at the printed family level on the Giro d’Italia. [Model-by-model source and fitments](known-catalogs/bottecchia.md#italian-catalogue-march-1991--the-professional-bike).
+Team 92's 16-speed group and the p. 3 photo support the RN500 / 54.01D
+rear, 8-speed ARIS Plus levers and Thun road double. Its front derailleur,
+Modolo brakes, Sachs-Maillard RGS freewheel and threaded hubs need closer
+evidence to resolve their variants. The unqualified Time pedal text
+leaves the model unclear. [Team 92 evidence](known-catalogs/bottecchia.md#team-92-new-success-fitments--2026-12-07).
+
+Use the group designation for each category the complete-bike panel lists. Keep Modolo T-Eit and QT-Exe under their printed categories. T-Eit on the bars cannot identify a particular stem. The plain Supercomp tyre entry omits the H.D. marking. Retain Blaze at the printed family level on the Giro d’Italia. [Model-by-model source and fitments](known-catalogs/bottecchia.md#italian-catalogue-march-1991--the-professional-bike).
