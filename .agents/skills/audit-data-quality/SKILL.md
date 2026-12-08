@@ -1,6 +1,6 @@
 ---
 name: audit-data-quality
-description: Audit vintage bike and component data quality for a catalogue, brand, category or the whole database, and validate catalogue ingestion or linking changes. Use for evidence, duplicate, identity, date, provenance and bike-link reviews, or as the shared quality process alongside the ingest skills. Not for general code review or API-only changes.
+description: Audit vintage bike and component data quality for a catalogue, brand, category or the whole database, and validate catalogue ingestion or linking changes. Use for brand-first catalogue coverage and source hunts, evidence, duplicate, identity, date, provenance and bike-link reviews, or as the shared quality process alongside the ingest skills. Not for general code review or API-only changes.
 ---
 
 # Audit database quality
@@ -20,6 +20,9 @@ and validation follow-through before reporting it finished.
   [ingest-component-catalog](../ingest-component-catalog/SKILL.md).
 - For bike CSV repair, scope rules, generator behaviour and linking mechanics, use
   [ingest-bike-specs](../ingest-bike-specs/SKILL.md).
+- To find gaps in a component brand's range and decide which catalogue pages
+  or editions to review next, use the read-only
+  [brand-first catalogue coverage pass](references/brand-catalogue-coverage.md).
 - Read only the relevant brand notes, using the applicable ingest skill's
   `references/known-catalogs.md` index; use cross-catalog notes for work spanning
   brands.

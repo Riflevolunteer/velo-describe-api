@@ -1,5 +1,153 @@
 # SunTour catalogs processed so far
 
+## 1991 technical chart and compatibility sheet — applied and validated
+
+Targeted follow-up to the [coverage pilot](#brand-first-catalogue-coverage-pilot--2026-12-08).
+The sections reconciled here are the named hub, shifter, freewheel, cassette and
+brake issues below. The rest of source 589 still has its previously recorded
+review scope. The approved load added seven components (`12989`–`12995`),
+corrected eight existing components, and registered the Maeda sheet as manual
+source **639** (market unrecorded). The catalogue evidence for each decision is
+below.
+
+| Added catalogue record | Verified evidence and identity boundary |
+| --- | --- |
+| FH-XP01-6, FH-XC00-6, FH-XL00-6 | [Chart pp. 19–20](https://www.bikecatalogs.com/download/2655#page=19) gives six-speed 32/36H, 130 mm and separate stock pairs 47709913/23, 47719913/23 and 47729913/23 respectively. The 1990 FH-XP00-6R uses 47629906/16 on [printed p. 12](https://www.bikecatalogs.com/download/4375#page=13). FH-XD00-6R and FH-AT00-6R are also separately coded. Retain the 1991 seven-speed 12272/12229/12274 and the uncoded XCD specimen 3630. |
+| HB-AT01-F / HB-AT01-R | [Chart pp. 19 and 21](https://www.bikecatalogs.com/download/2655#page=19) lists quick-release front 52989121/31 and rear 52989223/33/25/35, also shown on [1991 range pp. 13–14](https://sscycleworks.com/galleries/bike-museum/SunTour-91-catalog-compressed.pdf#page=15). The [1992 AT02 tables](https://ebykr.com/library/suntour-catalog-1992/) give different stock numbers at equivalent spacing/drilling. The [3632 photo](https://www.velobase.com/CompImages/Hubs/26E44BE0-A518-4F45-A899-D4CB7655D98B.jpeg) shows SunTour AT shell marks and threaded axle ends, with no visible skewer or model code. Record the distinct 1991 offering, leaving the existing AT02 row and exact specimen identity separate. |
+| SL-X101-R7/R6/L and SL-CR01-R6/L | [Chart p. 17](https://www.bikecatalogs.com/download/2655#page=17) lists standard X101 33459571/33459561 with left 33459701. Chroma six-speed right stock is 33459565/67/69 for pink/green/yellow, with left 33459711/13/15. The seven-speed Chroma right stocks are 33459575/77/79. Existing 6306 covers the pictured seven-speed Chroma family after the proposed correction below. |
+| SL-X102-R7/L | The [1992 X-1 and XCE tables](https://ebykr.com/library/suntour-catalog-1992/) document plain X102 stock 33429571/33429701, versus the different 1991 standard X101 and Chroma order codes. Restore this offering as a catalogue-only 1992 row, with a new UUID. |
+
+**Applied corrections.** Where a row gains an end-year attestation, the note
+concerns its documented catalogue range. Every retitle includes the search text
+generated from the new title. Existing specimen UUIDs are retained.
+
+| ID | Change and evidence |
+| --- | --- |
+| 6306 | Keep its specimen UUID and retitle it as yellow seven-speed X-1 Chroma, with 1990–91 family attestation in place of 1990–92. The [specimen overview](https://www.velobase.com/CompImages/Shifter/42CAA5B8-B59D-4D5E-9141-18B7B66B0763.jpeg), [right lever](https://www.velobase.com/CompImages/Shifter/3EF26328-D60C-471B-8D08-F652B5CFF76E.jpeg) and [undersides](https://www.velobase.com/CompImages/Shifter/F2E61F36-930C-47AA-8640-C1447DDB8DB2.jpeg) establish the Chroma finish and seven-speed marking. [1990 p. 16](https://www.bikecatalogs.com/download/4375#page=17) has yellow CR00-R7U/L (33419575/33419705); [1991 p. 13](https://sscycleworks.com/galleries/bike-museum/SunTour-91-catalog-compressed.pdf#page=15) has yellow CR01-R7/L (33459579/33459715). The photographs do not settle those two codes. |
+| 11088 | Extend FT X-Press to 1991 and record R7/R6 alongside R7U/R6R. [1990 p. 18](https://www.bikecatalogs.com/download/4375#page=19) and [chart p. 18](https://www.bikecatalogs.com/download/2655#page=18) agree on 33809571/33809561. |
+| 11090 | Identify the rear FT caliper in both editions. 1990 p. 18 prints BA-FT50 stock 62189003. [1991 p. 23](https://sscycleworks.com/galleries/bike-museum/SunTour-91-catalog-compressed.pdf#page=25) assigns that stock to BA-FT50-N recessed rear. Keep the other separately numbered front and short-reach options outside this row. |
+| 11040, 1219, 11035 | Extend the existing six-speed rows through 1991. The K6R/K6 freewheel stock is 15069701 (1990 pp. 15–16 and [chart p. 21](https://www.bikecatalogs.com/download/2655#page=21)). The S6R/S6 silver and K6R/K6 black cassette stock numbers are 47169801 and 47169701 respectively (1990 pp. 12 and 15, [chart p. 20](https://www.bikecatalogs.com/download/2655#page=20)). Preserve separate cassette and screw-on freewheel categories. |
+| 1041 | Add 1991 SL caliper shoe adjustment of 39–51 mm from [chart p. 43](https://www.bikecatalogs.com/download/2655#page=43). Retain 39–49 mm for 1992 and 39–51 mm for 1993–94. |
+| 1221 | Register the [June 1991 Maeda compatibility sheet](https://www.bikecatalogs.com/download/2654) as a manual and add its standard hub-body guidance to PowerFlo AP10. The sheet distinguishes 1991 AP spline alignment from recommended PowerFlo use on standard 1992 bodies. Microlite has separate installation instructions, and MD and eight-speed body/cog sets are matched systems. Preserve AP10 model years. The sheet corroborates 47179702/03 for AP00-K7; leave 12888 and its existing bike link as recorded. Chart 589's 48179702/03 remains a source discrepancy. |
+
+**Live validation.** Exact readback matched all 15 component records and source
+639. The load moved the component total from 11,929 to 11,936 and the source
+total from 631 to 632. Both files replayed with zero affected rows. The stored
+`component_id` values on all 25,363 bike specs matched the pre-load baseline,
+including spec 26721 → 12888. The generator comparison across 121 loaded
+catalogues had identical findings, with 14 existing lost proposals and zero
+gains or changes. The integrity report was identical before and after (zero
+errors, 1,943 review findings). SunTour merge, near and parenthetical duplicate
+scans returned zero candidates.
+
+| Added component | Model | Source | Catalogue year | UUID |
+| --- | --- | --- | --- | --- |
+| 12989 | FH-XP01-6 | 589 | 1991 | `705807f3-304f-4a08-a84c-216f6af9e18e` |
+| 12990 | FH-XC00-6 | 589 | 1991 | `0fee43f0-7823-477b-b004-b16038961ebf` |
+| 12991 | FH-XL00-6 | 589 | 1991 | `8fca88a0-0a76-4866-85cd-6ffbbac79f1d` |
+| 12992 | HB-AT01-F/R | 589 | 1991 | `0e65f109-91a8-4c84-ae8d-53480c92474d` |
+| 12993 | SL-X101-R7/R6/L | 589 | 1991 | `8a7b5ffb-486e-4c42-a27c-65ab539d3bb4` |
+| 12994 | SL-CR01-R6/L | 589 | 1991 | `203c73da-3e90-470b-a8a4-75d1830702a1` |
+| 12995 | SL-X102-R7/L | 98 | 1992 | `d660ebdf-2ebc-4011-8a7b-7c1b27ccccb1` |
+
+### Restoration values
+
+Guard any restoration on the current identity, title, dates, description and
+source. The newly added rows have no bike links at readback. Check live links
+and generator overrides again before removing any rows. For the existing rows,
+restore the values below and regenerate the search text from each restored
+title with `scripts/search-text.js`. The `year_from` fields did not change.
+
+| ID | Previous title if changed | Previous end year if changed | Source before → after | Previous description |
+| --- | --- | --- | --- | --- |
+| 1041 | — | — | 583 → 589 | `Recessed side-pull road calipers, 290g/pair. Shoe adjustment 39-49mm in 1992 and 39-51mm in 1993-94.` |
+| 1219 | `SunTour CS-AP00-S6R, XC Accushift Plus` | 1990 | 385 → 589 | `AccuShift Plus cassette sprockets, 6-speed, silver; matched to FH-XP00-6R freehub.` |
+| 1221 | — | — | 278 → 639 | `SunTour CS-AP10-S7 / CS-AP10-K7, PowerFlo 7-speed (12-28 / 12-30), Japan. 7-speed cassette 12-28T 296g / 12-30T 306g, PowerFlo, AccuShift Plus, silver / black; 1992 catalogue.` |
+| 6306 | `SunTour SL-X102-R7 / SL-X102-L, X-1 (thumb)` | 1992 | 98 → 509 | `SunTour SL-X102-R7 / SL-X102-L, X-1 (thumb), Japan. 7-speed AccuShift Plus thumb shifters, right index / left power, 151g pair; X-1 and XCE; 1992 catalogue.` |
+| 11035 | `SunTour CS-AP00-K6R, AccuShift Plus 6-speed` | 1990 | 385 → 589 | `6-speed cassette cogs, black, AccuShift Plus compatible.` |
+| 11040 | `SunTour FW-AL10-K6R, AccuShift Plus 6-speed` | 1990 | 385 → 589 | `6-speed freewheel, AccuShift Plus, English BC 1.37 x 24T, narrow 1/2 x 3/32in chain, D 37mm; 13-26T 415g, 13-28T 440g, 14-30T 470g.` |
+| 11088 | `SunTour SL-FT50-R7U / SL-FT50-R6R, FT handlebar shifters` | 1990 | 385 → 589 | `7/6-speed handlebar clamp-on shifters.` |
+| 11090 | `SunTour BA-FT50, FT brake caliper` | 1990 | 385 → 509 | `FT brake caliper, marked new.` |
+
+## Brand-first catalogue coverage pilot — 2026-12-08
+
+The [applied reconciliation](#1991-technical-chart-and-compatibility-sheet--applied-and-validated)
+records what the subsequent page and specimen comparisons established.
+
+Read-only pilot for SunTour `component_brand` **56**, centred on the 1991 range
+with adjacent editions for comparison. The brand lookup found one SunTour/Maeda
+match. Live category queries found 971 SunTour rows, 193 with numeric date bounds
+spanning 1991. Current source references point to 509 on 91 rows and to 589 on
+three rows. Those counts measure current provenance rather than reviewed pages.
+The SunTour merge-candidate and near-pair reports returned no candidates. The
+code checks below still found competing aliases and overlapping families.
+
+| Source | Scan and edition | Documented review scope |
+| --- | --- | --- |
+| 509, 1991 *Bicycle Equipment Catalog* | English, printed in Japan September 1990, market unrecorded. [Disraeli covers and pp. 1–26](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1991.html) and [30-page South Salem PDF](https://sscycleworks.com/galleries/bike-museum/SunTour-91-catalog-compressed.pdf) show the same printing and page order. | The prior full-range reconciliation covers ATB pp. 6–14 and road, fitness and options pp. 16–25, with photo pages 11, 15 and 19. This pilot checked pp. 13, 14, 23 and 26. Page 26 is workshop tools, supplies and merchandise, outside this component pass. |
+| 589, 1991 *Bicycle Components Group Chart & Specifications* | Separate English technical document, printed in Japan June 1990, market unrecorded. [47-page PDF](https://www.bikecatalogs.com/download/2655) has covers and runs through printed p. 45. Use printed page numbers. | Prior reconciliation is documented for XCT and the XCM/TP00 fronts, using pp. 3, 11, 15–16. This pilot visually checked the index, imprint and technical pp. 17–21, 39 and 43 for selected families. A full chart-to-DB reconciliation is still open. |
+| 385 and 98, 1990 and 1992 equipment catalogues | English, printed September 1989 and September 1991 in Japan. Market unrecorded. [1990 catalogue](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1990.html) · [1992 catalogue](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1992.html) | Both already have documented range reconciliations. The 1990 K6R order number and 1992 AT02 offerings were checked in the pilot. |
+| 278 and 583, 1993 equipment catalogue and 1994 sales manual | English, 1993 printed October 1992 in Belgium, 1994 English sales manual. Markets unrecorded. [1993 catalogue](https://bikalog.org/api/view/Sun%20Tour/1993/SunTour93.pdf) · [1994 manual](https://www.bikecatalogs.com/download/2243) | Existing 1993 range/spec review and 1994 targeted code reconciliation. The 1993 edition has photo-only groups, so rely on the coded charts where available. Used as neighbouring coverage in this pilot. |
+
+### Highest priority review and sourcing actions
+
+1. **Six-speed freehubs and AT hubs.** Chart pp. 19–20 lists separate
+   **FH-XP01-6**, **FH-XC00-6** and **FH-XL00-6**, each 32/36H and 130 mm,
+   with separate order numbers from the seven-speed models. The live code
+   search of titles, descriptions and search text found the `-7` rows
+   **12272/12229/12274** and no exact `-6` matches. Review family and uncoded
+   specimens before proposing separate rows. The same chart pp. 19, 21 gives
+   **HB-AT01-F** 52989121/52989131 and **HB-AT01-R** 52989223/33/25/35.
+   The 1992 X-1/XCE tables assign different order numbers to **HB-AT02-F/R**
+   (**3632**), even though spacing and some skewer codes overlap. Compare shell
+   and axle construction or a maker parts crosswalk before assigning an alias.
+   [Chart p. 19](https://www.bikecatalogs.com/download/2655#page=19) ·
+   [p. 20](https://www.bikecatalogs.com/download/2655#page=20) ·
+   [p. 21](https://www.bikecatalogs.com/download/2655#page=21) ·
+   [1992 catalogue transcription and scans](https://ebykr.com/library/suntour-catalog-1992/)
+2. **Standard and Chroma thumb shifters.** Chart p. 17 gives distinct six- and
+   seven-speed right controls and left levers for **SL-X101** and **SL-CR01**.
+   It identifies the Chroma order numbers by pink, green and yellow and lists
+   the 6-speed Chroma pair at 148 g versus 151 g for the 7-speed pair. The colour
+   range catalogue p. 13 shows the seven-speed Chroma controls and standard
+   X101 on XCE. No exact X101 or CR01 shifter code was found in the live text
+   search. Compare against **6306** (SL-X102, sourced to 1992, zero live bike
+   links) before representing these offerings or revising that specimen's identity.
+   Chart p. 18 independently documents FT **SL-FT50-R7/R6**, stock
+   33809571/33809561, right index and 22.2 mm clamp. Existing **11088** ends at
+   1990 with R7U/R6R. Match 1990 order codes before treating the suffixes as aliases.
+   [Chart pp. 17–18](https://www.bikecatalogs.com/download/2655#page=17) ·
+   [Range p. 13](https://sscycleworks.com/galleries/bike-museum/SunTour-91-catalog-compressed.pdf#page=15)
+3. **Targeted record enrichment.** Visually checked 1990 catalogue p. 28 and
+   chart p. 21. **FW-AL10-K6R** and **FW-AL10-K6** share order number **15069701**
+   and six speeds, supporting a 1991 alias and attestation on **11040**, which
+   currently ends at 1990. Keep edition-specific ratios and weights. Chart p. 43
+   gives **BA-SL00-SF/SR** (**1041**) a 39–51 mm shoe adjustment in 1991. The
+   live description gives 39–49 mm in 1992 and 39–51 mm in 1993–94. Retain the
+   edition difference when adding the 1991 specification. The same chart
+   corroborates the existing BA-SB01-SF/SR 1991 values on **12752**.
+   [1990 p. 28](https://www.bikecatalogs.com/download/4375#page=29) ·
+   [Chart p. 21](https://www.bikecatalogs.com/download/2655#page=21) ·
+   [p. 43](https://www.bikecatalogs.com/download/2655#page=43)
+4. **New document with a specific use.** The [Maeda PowerFlo & AP compatibility
+   sheet](https://www.bikecatalogs.com/download/2654), one English page,
+   printed in Japan June 1991, has no matching URL or source label in the
+   registry search. It shows different 1991 and 1992 hub body treatments and
+   lists AP **CS-AP00-K7** as **47179702/03**, agreeing with the later 1991
+   range catalogue and supporting the 47179702 on **12888**. The June 1990
+   technical chart pp. 20 and 39 prints **48179702/03** for the same model.
+   Retain the discrepancy as source evidence. Review the sheet for cassette
+   and freehub compatibility descriptions and cite it as corroboration, with
+   no case for a new cassette row from that code difference alone.
+
+Lower-priority leads: [SunTour *Innovation*](https://www.bikecatalogs.com/download/4379)
+is a distinct 16-page English brochure with an XC-Pro MD cover and Japan, US
+and Europe distributor addresses. The inspected cover, Command/Superbe Pro
+spread and back cover supply no order-number crosswalk for the 1991 holds.
+The previously mentioned [Reminiscence index](http://cyclespeugeot.web.fc2.com/reminiscence/reminiscencebyenglish.html)
+returned 404. The pilot did not establish a readable, distinct Japanese
+domestic 1991 edition. Reopen that lead if a scan or other edition evidence surfaces.
+
 ## XCD front FD-XD10-GXH identification — applied and validated 2026-11-22
 
 Hooprider's [box close-up](https://cdn.freewebstore.com/resize/244687/camera-uploads_2016-08-12-14.56.52.jpg/1200/1200/0/)
@@ -1301,17 +1449,20 @@ To reverse, verify the current description and source 589 before restoring the c
 | 7967 | Top-pull ATB front, 24T capacity, 116 g. 1990: 28.6 mm, >6T difference, 22T capacity with oval rings. 1991: 28.6/31.8 mm (29889911/29889915), one stainless pivot pin, no cable casing option. 1992: also 34.9 mm, 7–11T difference, XC-LTD / X-1 option. | `Top-pull ATB front, 24T capacity (22T oval in 1990), 116g. 1990: clamp 28.6mm, >6T difference. 1992: 28.6/31.8/34.9mm, 7-11T difference; XC-LTD / X-1 option.` | 385 |
 | 12281 | Standard XCM clamp-on front with cable casing option. 28.6 mm (29879911) or 31.8 mm (29879913), 24T capacity, >7T minimum gear difference, 36–57 mm stroke and a heat-treated cage. No stainless pivot pins listed. | `XCM clamp-on front derailleur, 28.6 or 31.8mm clamp.` | 509 |
 
-Unresolved catalogue identities: 6306's formerly uncoded X-1 Chroma specimen
-could correspond to SL-X101 or SL-CR01 rather than its present X102 title;
-manufacturer markings or an original specimen crosswalk are needed. HB-AT01
-front/rear may overlap 3632 HB-AT02, and FW-AL10-K6 may overlap 11040 K6R.
+Unresolved specimen identities: the yellow seven-speed X-1 Chroma specimen
+6306 could be SL-CR00 or SL-CR01. The distinct standard X101 and X102 catalogue
+offerings are recorded in the [applied reconciliation](#1991-technical-chart-and-compatibility-sheet--applied-and-validated).
+The same review distinguishes the HB-AT01 and HB-AT02 catalogue codes. The
+uncoded AT specimen 3632 still needs a model or axle identification.
 The BEAST 1990 BT-CW00 (1978) and 1991 CW-BT00 have similar specifications but
 different stock numbers; retain them as an unresolved crosswalk, not a new row.
 The 1991 SL/Radius hub codes and XP Microlite codes need comparison with
-uncoded or later specimens. BA-FT50-N/S may already be represented by 11090.
-Suffix differences on SL-BC00, FH-GP00, FW-AL10-K6 and SL-FT50 are
-not assumed to be distinct without a maker crosswalk. These holds are not
-assertions that the catalogue-coded products are identical to the existing rows.
+uncoded or later specimens. Matching order number 62189003 identifies 11090
+with the recessed rear BA-FT50-N. The other FT caliper variants are separately
+numbered on the 1991 page.
+Suffix differences on SL-BC00 and FH-GP00 still need a maker crosswalk.
+Matching order numbers settle the FT50 shifter suffixes and the FW-AL10-K6/K6R
+freewheel alias. The applied updates are in the reconciliation above.
 
 SL-CD00 crosswalk verified 2026-11-28. The seven-speed right lever is `SL-CD00-R7U` in 1990 p. 26 and `SL-CD00-R7` in 1991 p. 24. Both give stock code 32209571, pair it with left lever `SL-CD00-L` (32209701), and specify a 23.8–24.2 mm clamp and 185 g per pair. This attests the seven-speed option in component 6268 through 1991. The distinct six-speed `SL-CD00-R6R` (32209561) is shown on 1990 p. 26. [1990 maker scan](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1990_-_page_26.html), [1991 maker scan](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1991_-_page_24.html).
 
