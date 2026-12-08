@@ -14,7 +14,7 @@ The live inventory had 242 components in 19 categories, including 34 cranksets, 
 | c. 1982–83 freewheel and pedal leaflets (203), 1983 SRC US dealer catalogue (361) | The four Equus scans were processed. No current row points to 203 after later sourcing changed references. SRC printed pp. 5, 6 and 15 were reconciled for equipment including the 600180 headset and 600162 track hub. The maker and Velo-pages files labelled 1982 reproduce the c. 1986–87 catalogue. The 1980–83 controls gap remains after the earlier search. |
 | October 1984 (269), 1985 and 1988 Italian buyer’s guides (259, 262), c. 1986–87 (270), 1988 (287) | October 1984 G1–G6 and the 14 scans of the c. 1986–87 edition were reviewed for complete groups. The 1988 maker edition was reconciled for Azzurro, Bagarre, Pista, K2 and the carryovers. The guide references supplement these ranges. The Spanish c. 1987 poster and the MINI leaflet were reviewed. A dated coded crosswalk is still needed for 300AB, 400AB and 700AP. |
 | c. 1991 Iscaselle Catalogo No. 7 (288) | The surviving parts plates were reconciled against the 1988 range and live records. See the [Catalogo No. 7 reconciliation](#catalogo-no-7-reconciliation--2026-12-08) for applied updates and additions, page references and coverage limits. |
-| Early five-spoke Tecno leaflet, undated and hosted under “1989” | PDF p. 4 lists MTB, Strada tubular, Strada clincher and Pista sections by size, hub spacing and front/rear code. No corresponding code was found in the live records. Compare those configurations before adding rows. The 1995 935 and M935 use the different rim fitting documented below. Gallery identification is a separate question. [Code table, PDF p. 4](https://gipiemme.com/wp-content/uploads/2023/11/GIPIEMME-Catalogo-1989.pdf#page=4). |
+| Early five-spoke Tecno leaflet, undated and hosted under “1989” (642) | The 26 order codes are recorded across 15 wheel configurations. The early wheels use a different spoke-to-rim fitting from the 1995 935 and M935. [Leaflet inventory and reconciliation](#early-tecno-five-spoke-leaflet--2026-12-08). |
 | 1994 brochure, 1995 maker catalogue (423), 1996 buyer’s guide (357), 1996 maker brochures, 1997 Road & Off-road (356) | The 1994 brochure is undated internally. The 1995 catalogue’s saddles, Tecno wheels and rims and the 1997 catalogue’s equipment were reconciled. The maker’s four-page saddle leaflet filed under 1996 was read in this pass. PDF p. 2 shows Pluma Evolution, 270 × 132 mm and 155 g, versus 240 × 132 mm in row 10484 from 1997. Pp. 3–4 identify X-Treme and Nitrec with titanium, CrMo and steel weight figures. The archive filename is the basis for “1996.” The leaflet contains no 406/407 saddle. [Saddle leaflet](https://gipiemme.com/wp-content/uploads/2023/11/GIPIEMME-Catalogo-1996-Selle.pdf). |
 | 1999 buyer’s guide (353) and 1999 Gipiemme Ruote & Selle maker catalogue | The buyer’s guide already supplies R830, R924, R932, Tecno 830/924/932, Prima and Nitrec Gel. The distinct, cover-dated 24-page maker catalogue has been reconciled against live records and the earlier maker editions. See the [1999 reconciliation](#1999-ruote--selle-reconciliation--2026-12-08) for exact product identities, page references and applied record changes. |
 
@@ -296,6 +296,50 @@ Previous descriptions for restoration:
 Gipiemme's October 1984 catalogue G5 pictures the deep-fluted 600DD seatpost. Printed p. 11 of the 1988 catalogue calls the same configuration DD 600 Sprint and shows the deep rounded flutes, short black neck and black clamp. The c. 1986–87 seatpost plate distinguishes the smooth 600SS Sprint. The 1988 BA 600 and the earlier shallow-fluted 600BA also give comparison shapes. This distinguishes the catalogue portraits of the three 1982 Battaglin bikes that print `Gipiemme Sprint` by name. The three seatpost specs are now linked to the existing **5788** row. [1984 G5](https://www.disraeligears.co.uk/site/00_main_images/gipiemme_catalogue_1984_-_page_g5_main_image.jpg) · [1988 p. 11](https://www.disraeligears.co.uk/site/00_main_images/gipiemme_catalogue_1988_-_page_011_main_image.jpg) · [c. 1986–87 scan 7](https://www.disraeligears.co.uk/site/00_main_images/catalogo_gipiemme_-_8_times_world_champions_scan_007_main_image.jpg).
 
 G5 also identifies the Economy rear derailleur as part of set **800DS**. The photographed Gipiemme-badged specimen corresponding to that illustration has **SX610** stamped beside the faceplate. That stamp corroborates Battaglin's `Sprint 610` name and the body and cage visible in the Marostica portrait. The September 1981 Simplex catalogue supports the period availability of the SX610 design. October 1984 is the directly coded Gipiemme catalogue reference. The applied 1982 link to **4261** rests on the earlier bike evidence. [Gipiemme-badged specimen](https://www.velobase.com/CompImages/RDerailleur/79F54A50-6E97-4B98-B18E-01BE075F07BE.jpeg) · [Simplex September 1981 catalogue](https://www.disraeligears.co.uk/site/simplex_-_derailleurs_specialites_1981.html) · [Battaglin fitment, applied 2026-12-03](../../../ingest-bike-specs/references/known-catalogs/battaglin.md#gipiemme-sprint-seatposts-and-marostica-rear-derailleur--2026-12-03).
+
+## Early Tecno five-spoke leaflet — 2026-12-08
+
+Iscaselle Gipiemme / ISCA S.p.A., Italy. Gipiemme files this undated four-page leaflet under 1989. The c. 1991 Catalogo No. 7 pictures similar wheels without order codes, so it corroborates the early design without dating the coded configurations. The earlier estimate of c. 1990–92 from the gearing is tentative. [Maker archive](https://gipiemme.com/en/catalog/) · [Catalogo No. 7, PDF p. 1](https://gipiemme.com/wp-content/uploads/2023/11/GIPIEMME-Catalogo-1991.pdf#page=1).
+
+The cover calls the wheels *Tecno Ultra Light Composite*. PDF p. 2 describes heat-treated 6000-series aluminium alloy construction, an extruded and rolled rim channel, formed spokes, and hot-forged hubs and spoke-to-rim connectors. Pp. 1–3 show the continuous fitting with a central fastener. The reinforced nylon wheel bag on p. 2 is an accessory. [Leaflet, PDF pp. 1–3](https://gipiemme.com/wp-content/uploads/2023/11/GIPIEMME-Catalogo-1989.pdf).
+
+The following inventory records all 26 order codes in Wheel(sets), with ranges inclusive. All fronts are spaced 100 mm. The last column of the leaflet table gives a freewheel or sprocket seating dimension, shown below after the rear hub spacing. The weight cells contain asterisks. Use p. 4 for sizes because the prose on p. 2 omits the 26-inch MTB rear. [Leaflet code table, PDF p. 4](https://gipiemme.com/wp-content/uploads/2023/11/GIPIEMME-Catalogo-1989.pdf#page=4).
+
+| Printed family | Size and position | Order code(s) | Channel | Hub spacing / seating dimension | Rear fitting |
+| --- | --- | --- | --- | --- | --- |
+| Tecno MTB | 26 in front | `X351165013100` | 23 mm | 100 mm | — |
+| Tecno MTB | 26 in rear | `X352165013100` | 23 mm | 135 / 41.5 mm | 8-speed cassette |
+| Tecno MTB | 26 in rear | `X352165013102`–`X352165013105` | 23 mm | 130 / 39 mm | 7-speed screw-on |
+| Tecno Strada tubular | 26 and 28 in front | `X351265003100`, `X351285003100` | 20 mm | 100 mm | — |
+| Tecno Strada tubular | 28 in rear | `X352285003100` | 20 mm | 135 / 41.5 mm | 8-speed cassette |
+| Tecno Strada tubular | 28 in rear | `X352285003102`–`X352285003105` | 20 mm | 130 / 39 mm | 7-speed screw-on |
+| Tecno Strada clincher | 26 and 28 in front | `X351265013100`, `X351285013100` | 20 mm | 100 mm | — |
+| Tecno Strada clincher | 28 in rear | `X352285013100` | 20 mm | 135 / 41.5 mm | 8-speed cassette |
+| Tecno Strada clincher | 28 in rear | `X352285013102`–`X352285013105` | 20 mm | 130 / 39 mm | 7-speed screw-on |
+| Tecno Pista tubular | 26 and 28 in front | `X351365003100`, `X351385003100` | 20 mm | 100 mm | — |
+| Tecno Pista tubular | 28 in rear | `X351385003102`, `X351385003103` | 20 mm | 126.5 / 36 mm | Italian, English |
+| Tecno Pista tubular | 28 in rear | `X351385003104`, `X351385003105` | 20 mm | 120 / 24 mm | Italian, English |
+
+On the MTB and Strada screw-on rears, suffixes `102` through `105` designate Italian (35 × 24 TPI), French (M34.7 × 1), English (1.370 × 24 TPI) and ISO (1.375 × 24 TPI), respectively. The Pista rears really use the `X351` prefix, and the leaflet prints the Italian track thread as 36 × 24 TPI and the English track thread as 1.370 × 24 TPI. [Leaflet code table, PDF p. 4](https://gipiemme.com/wp-content/uploads/2023/11/GIPIEMME-Catalogo-1989.pdf#page=4).
+
+The pre-load comparison found no leaflet code in component titles, descriptions, search text or source keys, no separately registered leaflet, and no matching early wheel under either maker name. The closest 1995 rows are Tecno 935 (11365, road, 1,100/1,300 g front/rear) and M935 (11366, 26-inch ATB, 1,180/1,390 g). Both 1995 models use open, arched rim lugs and offer a 7- or 8-speed cassette rear. The leaflet distinguishes an 8-speed cassette from the threaded 7-speed road and MTB rears. Pista has no counterpart among the 1995 five-spoke listings. Keep these early codes separate from the 1995 models. [935, printed p. 23](https://gipiemme.com/wp-content/uploads/2023/11/GIPIEMME-Catalogo-1995.pdf#page=24) · [M935, printed p. 24](https://gipiemme.com/wp-content/uploads/2023/11/GIPIEMME-Catalogo-1995.pdf#page=25).
+
+The modern Velo feature mentions a five-spoke M930, but provides no crosswalk to the leaflet's order codes. The legacy gallery remains unassigned for the reasons in the [rim fitting comparison](#tecno-spoke-to-rim-fittings--2026-12-07). [Velo factory feature](https://velo.outsideonline.com/road/road-culture/made-in-italy-a-tour-of-the-gipiemme-factory/?scope=anon).
+
+### Leaflet load and validation
+
+Applied and validated on user approval, 2026-12-08. Registered source 642 as `Gipiemme Tecno Ultra Light Composite leaflet (undated)`, type `catalogue`, with no single market assigned to the multilingual domestic and export leaflet. Added 15 Gipiemme Wheel(sets) rows with no group. Front/rear, diameter, rim type, and rear drivetrain or hub spacing distinguish the records. Thread-only options share a configuration row and retain their complete order codes. Both year fields are NULL because the leaflet gives no printed date. [Leaflet code table, PDF p. 4](https://gipiemme.com/wp-content/uploads/2023/11/GIPIEMME-Catalogo-1989.pdf#page=4).
+
+| Family | Front component IDs | Rear component IDs |
+| --- | --- | --- |
+| MTB | 13084 (26 in) | 13085 (8-speed cassette), 13086 (7-speed freewheel) |
+| Strada tubular | 13087 (26 in), 13088 (28 in) | 13089 (8-speed cassette), 13090 (7-speed freewheel) |
+| Strada clincher | 13091 (26 in), 13092 (28 in) | 13093 (8-speed cassette), 13094 (7-speed freewheel) |
+| Pista tubular | 13095 (26 in), 13096 (28 in) | 13097 (126.5 mm), 13098 (120 mm) |
+
+On Tecno 935 row 11365, replaced `26 or 28 in, tubular or clincher` with `26/28 in tubular or 700C clincher`, retaining the existing dates and source 423. To revert the description change, restore that exact phrase after verifying the current text. Before reversing the new records, verify source 642 and the IDs above and check for bike-spec or override references. [1995 Tecno 935 option box, printed p. 23](https://gipiemme.com/wp-content/uploads/2023/11/GIPIEMME-Catalogo-1995.pdf#page=24).
+
+Live readback matched all 26 codes, all 15 descriptions and the 935 correction. The grouped duplicate screen found 21 configuration pairs, all distinguished by the leaflet. The only near pair involving a touched row was the already reviewed 935/M935 pair. The parenthetical screen returned none. No loaded wheel or rim spec referred to the early configurations, and the 15 new rows and three comparison rows had no bike-spec links. The before/after comparison of 25,363 specs across 121 loaded catalogues returned identical results. The replay affected zero rows.
 
 ## Tecno wheel duplicate review — 2026-11-25 (read-only)
 
@@ -648,10 +692,8 @@ code again and supplied no independent early-model crosswalk.
   - "1987-MINI" (4 pp): undated "Novità / '86 world champion" leaflet for new sealed Special hubs (M34.7x1 / ISO, 32 or
     36 holes, small flange), Bagarre (roller-bearing lower race) / Classic / Cronospecial (labyrinth) headsets and a
     sealed Special BB. No part numbers, so nothing to match by code.
-  - "1989" (4 pp): Iscaselle Gipiemme Tecno composite five-spoke wheel leaflet, **undated** (8-speed 135 mm cassette and
-    7-speed 130 mm screw-on versions suggest c. 1990-92). Code table p.4: X351 front / X352 rear + size/rim digits, MTB
-    (23 mm), Strada tubular and clincher (20 mm), Pista (120 / 126.5 mm); weights not printed. No DB row for this
-    five-spoke Tecno.
+  - "1989" (4 pp): undated Iscaselle Gipiemme Tecno five-spoke wheel leaflet. See the
+    [complete code inventory and live comparison](#early-tecno-five-spoke-leaflet--2026-12-08).
   - "1994" (5 pp): undated "NEW" brochure, Tecno 416 (1050 / 850 g), Tecno M 416 (1180 / 870 g), saddles Pluma (Ti, 155 g,
     270 x 132), Plus (leather / Ti, 190 g, 270 x 150), Sintra (fibre / Cr-Mo, 225 g, 265 x 140). Filename year unverified.
   - "1995" (30 pp, English): **cover printed "GIPIEMME 1995"**, ISCA S.p.A., no part numbers. Saddles Pluma Ti, Plus Ti /
