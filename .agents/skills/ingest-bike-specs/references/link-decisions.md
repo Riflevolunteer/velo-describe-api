@@ -463,6 +463,8 @@ Leave the 1981 Rekord 748 stem and front/rear derailleurs (6525/6527/6528) and t
 
 ## Hubs
 
+- The 1982 Battaglin Arena hub spec **12923** was unlinked from 3348 (400BB) on 2026-12-08. The catalogue names Cronospecial and shows a low-flange front hub consistent with both 400BB and 600160. [Fitment review](known-catalogs/battaglin.md#cronospecial-headsets-arena-hubs-and-alessandro-minisprint--2026-12-08).
+
 - Leave 1979 French Peugeot PK 10, PKN 10 and PKN 13 hub specs **2657/2673/2691** unlinked. Their shared wording fits both standard and De-Luxe small-flange Normandy quick-release hubs. [Catalogue comparison](known-catalogs/peugeot.md#1979-pk-10-and-pkn-equipment-comparison--2026-12-05).
 
 - Genius Strada (c. 1994) spec 20202 retains the printed Campagnolo Record wording. Its link to standard hubset 3265 was cleared because the bike uses the complete 16-spoke tubular Shamal assembly linked to 6962. [Cinelli reconciliation](known-catalogs/cinelli.md#hub-crank-brake-and-missing-component-reconciliation--2026-11-29).
@@ -863,6 +865,8 @@ Leave the 1981 Rekord 748 stem and front/rear derailleurs (6525/6527/6528) and t
   These are intentional unresolved identifications, not component inserts.
 
 ## Headsets
+
+- The 1982 Battaglin Giro d’Italia, Arena and Alessandro specs **12897/12916/12935** were unlinked from 9137 (500AA) on 2026-12-08, consistent with the existing Vuelta **20097** decision. The catalogue’s `Gipiemme Cronospecial` wording and photographs leave 600180 versus 500AA unresolved. [Fitment review](known-catalogs/battaglin.md#cronospecial-headsets-arena-hubs-and-alessandro-minisprint--2026-12-08).
 
 - Reviewed2026-11-21:1988 MBK C757 Prolight **25428** and C354 Super Mirage
   **25554**, `Tioga sealed`, remain NULL. Original Tioga maker pages identify

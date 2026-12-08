@@ -1992,6 +1992,7 @@ const COMPONENT_OVERRIDES = {
     'shimano new 600 ex; quick release': 7551, // 1986 Peugeot (FR) table PX 10 SH
     // 1982 Battaglin: Gipiemme Pista Special hub = Special Pista (1985 row; the 1982 sheet is earlier).
     'gipiemme pista special': [{ from: 1982, to: 1988, id: 3351 }],
+    'gipiemme cronospecial': [{ bike: 'Arena', from: 1982, to: 1982, id: null }, { id: undefined }], // Arena shares the low-flange design of 600160 and 400BB; the catalogue does not identify the code.
     'luxe competition': 3389, // 1982 Peugeot PSV 10 S / PF 10 S: Maillard Normandy Luxe Competition (red label, low flange, 1970-80); flange and label not stated
     'dura ace ex': 3571, // 1981 Kalkhoff Professional 11 S: six-speed cassette confirmed, FH-7261 remains provisional.
     'sturmey archer 3 speed': null, // 1973 Falcon Super Tourist 82 / 83: brand + speed count; the hit is the bare 1950 Sturmey Archer row 3593
@@ -2871,8 +2872,14 @@ const COMPONENT_OVERRIDES = {
     'a9 sealed stronglight': 3112, // 1987 Peugeot (US) Galaxie: Stronglight A9, as 'stronglight a9' (// linkCoverage pass 2026-10-30)
     'shimano 6400': [{ from: 1988, to: 1994, id: 3087 }], // 1988 Peugeot (FR) Puymorens: HP-6400
     'stronglight a9h': 3112, // 1988 Peugeot (FR) table: A9 H(eadset), as 'stronglight a9'
-    // 1982 Battaglin: Gipiemme Cronospecial headset (the 1985-88 row; the 1982 sheet is earlier) and the Pista Special headset.
-    'gipiemme cronospecial': [{ bike: 'Vuelta', from: 1982, to: 1982, id: null }, { from: 1982, to: 1988, id: 9137 }], // Vuelta: 9137 starts 1984; 600180 alternative starts 1983, so no established 1982 variant. Preserve prior catalogue picks.
+    // The Battaglin catalogue photos and tables do not distinguish 600180 from 500AA.
+    'gipiemme cronospecial': [
+      { bike: "Giro d'Italia", from: 1982, to: 1982, id: null },
+      { bike: 'Arena', from: 1982, to: 1982, id: null },
+      { bike: 'Alessandro', from: 1982, to: 1982, id: null },
+      { bike: 'Vuelta', from: 1982, to: 1982, id: null },
+      { from: 1982, to: 1988, id: 9137 },
+    ],
     'gipiemme pista special': [{ from: 1980, to: 1988, id: 3008 }], // Special (Pista)
     'ofmega gran premio': 9160, // 1987 Bianchi Pista: Ofmega 8100, Gran Premio (row dated 1979-85)
     'spidel d8': 3117, // 1980 Peugeot PRO 10: Stronglight D8 Extra Leger (row dated 1981-83, as the 1979 S7 pick)
@@ -3329,7 +3336,7 @@ const COMPONENT_OVERRIDES = {
     // 1982 Battaglin (Italian sheets): Gipiemme prints "Cronospecial" / "Cronosprint" as one word. The 1982 rows are the 100 AA and 100 CC.
     'gipiemme cronospecial': [{ from: 1982, to: 1982, id: 1587 }], // Crono Special 100 AA
     'gipiemme cronosprint': [{ from: 1982, to: 1982, id: 1589 }], // Crono Sprint 100 CC
-    'gipiemme minisprint': 9126, // Crono Sprint Minisprint Strada (row dated 1985-88; the 1982 sheet is earlier)
+    'gipiemme minisprint': 9126, // 1982 Alessandro names Minisprint and pictures the slotted chainring and recessed arm of 100DM.
     'gipiemme pista special': [{ from: 1982, to: 1982, id: 1588 }], // Crono Special 100A1 (Pista), 1982-88
     // 1977 Raleigh Competition GS: the only Gran Sport crank row dated before the 1980-85 ones (row dated 1970-75).
     'campagnolo gran sport alloy cotterless with alloy disc chainguard': 1476, // Campagnolo 3320, Gran Sport / Sport

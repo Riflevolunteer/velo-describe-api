@@ -1,5 +1,19 @@
 # Battaglin catalogs processed so far
 
+## Cronospecial headsets, Arena hubs and Alessandro Minisprint — 2026-12-08
+
+**Applied and validated on user approval, 2026-12-08.** Reviewed source 268, filed under 1982 from the catalogue’s 1981–82 price list. Its model sheets name the parts and omit order codes.
+
+| Fitment | Previous link | Applied change | Catalogue evidence |
+|---|---|---|---|
+| Giro d’Italia, Arena and Alessandro headsets | 12897, 12916, 12935 → 9137 (500AA, 1984–88) | Cleared the three links | Battaglin scans 5, 7 and 9 print `Gipiemme Cronospecial`. Portraits 4, 6 and 8 show a shallow locknut over a rounded upper cup. The visible profile fits both 600180 and 500AA. The 1983 SRC p. 5 lists pressed-in steel races and caged balls for 600180 (10819). The October 1984 G2 pictures 500AA, whose mechanical labyrinth seal is specified in the later catalogue scan 9. Vuelta 20097 has the same wording on scan 13 and is already unlinked. |
+| Arena hub set | 12923 → 3348 (400BB, 1984–86) | Cleared the link | Battaglin scan 7 prints `Gipiemme Cronospecial`. Scan 6 shows a low-flange front hub, with no readable marking or visible bearing detail. The earlier 600160 (3352) appears as Special in binder Scan10069 and Cronospecial in 1983 SRC p. 15. The 400BB in October 1984 G2 is also low-flange. The photo does not distinguish them. |
+| Alessandro crankset | 12938 → 9126 (100DM, 1985–88) | Retained the link and moved the recorded start to 1982 | Battaglin scan 9 prints `Gipiemme Minisprint`. Scan 8 shows a recessed crankarm and elongated slots around the outer chainring, as pictured on the named Minisprint 100DM in the c. 1986–87 parts catalogue, scan 6. The earlier 145 mm Dual Sprint Mini 700135 (8826) has a recessed arm and a solid outer ring in binder Scan10075. The bike photo establishes availability by the attributed catalogue year. |
+
+The updates preserved the printed spec values and source 268. The crank’s component provenance remains the numbered Gipiemme catalogue, source 270. To restore the original state, guard the link restorations by NULL and the date restoration from 1982 to 1985 by the current year, then remove the corresponding generator overrides. [Battaglin scans](https://ebykr.com/library/battaglin-catalog-about-1981/) · [Binder download](https://www.velobase.com/Pages/Resources/DownloadFile.aspx?FileName=Gipiemme.zip&Path=%2FCatalogScans%2FGipiemme%2FGipiemme.zip) · [1983 SRC pp. 5, 15](https://classicrendezvous.com/wp-content/uploads/2023/05/SRC.pdf#page=2) · [1984 G2](https://www.disraeligears.co.uk/site/00_main_images/gipiemme_catalogue_1984_-_page_g2_main_image.jpg) · [c. 1986–87 crankset plate](https://www.disraeligears.co.uk/site/00_main_images/catalogo_gipiemme_-_8_times_world_champions_scan_006_main_image.jpg) · [Headset plate](https://www.disraeligears.co.uk/site/00_main_images/catalogo_gipiemme_-_8_times_world_champions_scan_009_main_image.jpg).
+
+The guarded updates affected four specs and one component. Readback confirmed the links, values, dates and provenance above, and replay affected zero rows. The generator comparison across 121 catalogues returned to the 14 pre-existing Huret differences. All 14 test suites passed and the quality report found zero errors. The near-duplicate report listed the four previously reviewed Tecno wheel pairs and the parenthetical report found none.
+
 ## Gipiemme Sprint seatposts and Marostica rear derailleur — 2026-12-03
 
 The catalogue's model sheets and portraits provide fitment evidence for four currently unlinked specs. The enlarged Ebykr scans show the same model sheets as source **268**, filed under 1982 from its 1981–82 price list. The archive's approximate 1981 label supplies no separate model year. [Battaglin catalogue scans](https://ebykr.com/library/battaglin-catalog-about-1981/).
@@ -56,7 +70,7 @@ The [original Alessandro specification sheet](https://saarf.london/wp-content/up
 - Transcribed as printed: brakes read "Gipiemme Modolo Professional / Kronos / Spidi / Sporting" (only Kronos has a
   single DB row, 870 Modolo Kronos, 1983-85); "Vittoria C.G.", "Nisi Solidal / Corsa / Ekip", "Regina Oro" chains
   and freewheels. The frame is stored as "Columbus S.L. / K.L. / Z / P.S.".
-- Overrides (all commented "1982 Battaglin" in the generator): Cranksets 'gipiemme cronospecial' -> 1587 (Crono
+- Initial overrides: Cranksets 'gipiemme cronospecial' -> 1587 (Crono
   Special 100 AA) and 'gipiemme cronosprint' -> 1589 (Crono Sprint 100 CC), both ranged 1982; Headsets
   'gipiemme cronospecial' -> 9137 (1985-88 row) and 'gipiemme pista special' -> 3008 Special (Pista); Pedals
   'gipiemme pista special' -> 3751, and the either/or cell 'gipiemme cronospecial special' -> null except user-selected Arena, Giro d'Italia and Super Pista 3747; Hubs
@@ -65,13 +79,13 @@ The [original Alessandro specification sheet](https://saarf.london/wp-content/up
 - Auto-linked, worth a second look: Nisi Corsa -> 5131 "Corsa Toro (no eyelets)" (the catalogue names no variant;
   the DB's only 1970-88 Corsa row); Regina Record chain -> 1383 "Record Super Star" (years end 1980); Vittoria
   C.G. -> 6877 Corsa CG Seta (as the 1987 Bianchi).
-- Left unlinked: Giro d'Italia crankset "Gipiemme Special" (600100 and 600100/M), Alessandro "Minisprint"
-  (DB row from 1985), Super Pista "Pista Special" crankset (1588 and 1593), Cronosprint front (2368 / 2369) and rear
+- Initially left unlinked: Giro d'Italia crankset "Gipiemme Special" (600100 and 600100/M), Alessandro "Minisprint"
+  ([now linked to 100DM](#cronospecial-headsets-arena-hubs-and-alessandro-minisprint--2026-12-08)), Super Pista "Pista Special" crankset (1588 and 1593), Cronosprint front (2368 / 2369) and rear
   (4260 / 4261) derailleurs, Sprint 610 rear, Gipiemme Sprint seatposts (types 1 and 2), Nisi Pista Special (5138 /
   9225), Modolo Professional (880 / 892; do-not-link override 2026-11-01: no v1 / v2 changeover date, photo arms unreadable); Alessandro Spidi brakes were later linked to 886 by user selection (Sporting linked to 888 on 2026-10-28 once 893 was merged; Concor
   Junior saddle linked to 9772, a row added after the load), Vittoria CX / C.S. Satinato / Uni,
   Regina Oro freewheel (2194 / 2195), Cinelli bars (brand only), Alpinaraggi spokes.
-- Several linked rows start after the catalogue (9137 headset 1985-88, 3351 hub originally 1985, 9227 / 9228 rims 1985+).
+- The initial load linked several components whose recorded dates started after the catalogue. The 9137 headset links were later [cleared after review](#cronospecial-headsets-arena-hubs-and-alessandro-minisprint--2026-12-08). The 3351 hub originally started in 1985 and rims 9227 / 9228 start in 1985 or later.
   The original same-part assumption for hub 3351 is not established by the
   uncoded sheet; see the [early Pista hub review](../../../ingest-component-catalog/references/known-catalogs/gipiemme.md#early-pista-hub-links--evidence-review-2026-11-20).
 - Regression: all 61 other catalogues regenerated with identical link counts.
