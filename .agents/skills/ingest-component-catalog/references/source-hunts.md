@@ -999,6 +999,8 @@ after recording URLs, references, edition lists and retrieval method here.
   an asymmetrical-pivot **Monolever** prototype, planned early-1988 launch. It
   does not print S3/53S3 or identify Peugeot's 1987–89 brake fitments; do not
   map that prototype or its projected date onto specs **15633/16861/17733**.
+  The [December Altenburger coverage audit](known-catalogs/altenburger.md#brand-coverage-audit--2026-12-08)
+  verifies the three fitment tables and adds a 1990 technical source for SC 18/70, with the S3 cross-reference still open.
 - **Later technical comparison:** [Sutherland sixth edition](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf),
   copyright 1995/PDF p.3, has multiple Chang Star “500” families on PDF p.400:
   **CT500** (43–57mm), **Gran Star 500 / GS500-160** (47–57mm), **Pro-Star

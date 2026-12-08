@@ -1072,6 +1072,8 @@ or spares source for the later 600 SH variants.
 
 ## 1989 Peugeot (FR) — `1989_peugeot_fr_spec.csv` (FR, data_source 321: 23 bikes, 435 specs, 81 linked)
 
+- **Dauphine brake transcription, 2026-12-08.** The PH 50 Z row gives Altenburger S3 alloy side-pull brakes with double-lever racing grips. Hand rests are printed for the adjacent P 80 Z Anjou. Removed the copied words from spec **17733** and the matching CSV cell. Readback verified the in-place correction, with the component link still NULL pending a qualifying S3 parts source. [French Randonneur table](https://www.peugeotshow.com/1989fr/1989fr_spec2.jpg) · [Altenburger reconciliation](../../../ingest-component-catalog/references/known-catalogs/altenburger.md#applied-changes-and-validation).
+
 - Source: https://www.peugeotshow.com/1989fr.html "Collection 1989 - France" (loaded 2026-10-31). 43 linked images
   (`1989fr/1989fr_NN.jpg`, 831-867 px): photo pages, spec tables spec1, spec2, spec4, spec6 and price lists tarif1 / tarif2.
   The page links spec2 twice (from the spec3 thumbnail); `1989fr_spec3.jpg` exists unlinked and holds the Course Homme
