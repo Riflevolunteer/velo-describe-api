@@ -6,8 +6,8 @@ Verify bike-spec links using text or identifiable visual evidence in a catalogue
 
 ## Product and infrastructure
 
-- Reproduce and fix reported clipping of the 1982 Battaglin Alessandro brake text in the client. Identify the affected platform, version and viewport. [Source review](.agents/skills/ingest-bike-specs/references/known-catalogs/battaglin.md#alessandro-brake-text-review--2026-11-26).
 - Implement and validate [component evidence references](README.md#proposed-component-evidence-references), update ingest workflows and backfill verified claims from notes.
+- Add read-only API routes for MCP research: component-brand lookup by name, reverse component-to-bike/spec links, and a brand coverage summary grouped by category and year with recorded source references.
 - Upgrade Node on the EC2 instance to 22 or later. The AWS SDK logs an end-of-support warning for the current version at service start.
 
 ## Bike catalogues (deferred at user request)
