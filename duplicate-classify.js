@@ -315,7 +315,7 @@ const REVIEWED_NOT_DUPLICATES = [
   [6245, 6248], // Sturmey shifters retained by prior review
   [10724, 10725], // OMAS 132 vs 132 ST: different seals, axle ranges and weights
   [10728, 10729], // OMAS 130 vs 130 ST: different seals, axle ranges and weights
-  [5029, 10477], // Gipiemme Tecno 724 road vs M 724 MTB, different rim dimensions
+  [10477, 13013], // Gipiemme M 724 MTB vs Tecno 724 road, different rim dimensions
   [10474, 10475], // Gipiemme Tecno 716 PRO alloy vs C 716 PRO carbon rim
   [10476, 10478], // Gipiemme Tecno 416 road vs M 416 MTB
   [10476, 10518], // Gipiemme Tecno 416 alloy vs C 416 carbon rim
