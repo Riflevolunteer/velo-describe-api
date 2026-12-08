@@ -1,5 +1,81 @@
 # Huret catalogs processed so far
 
+## Sachs Huret catalogue coverage — 2026-12-08
+
+The live inventory for **Sachs Huret (171)** had 113 components in five categories. Of these, 26 had 154 links across 101 bikes. Rear derailleurs accounted for 37 components and 93 links, fronts 31 and 52, shifters 36 and six, cranks eight and three, and brakes one and zero. The current source was VeloBase for 23 rows, and 50 rows had no start year. Stored start years run from 1978 to 1996, reflecting predecessor and successor models retained under this brand as well as the Sachs-Huret period. Huret (139) and Sachs (98) were checked for overlapping identities outside these totals. The exact-title duplicate report returned six configuration comparisons and one Rider generation comparison. The near report returned no Sachs Huret pair. A search of live bike-spec wording found no named Elysee or Rival 6000 fitment.
+
+| Edition or source | Scan and reconciliation coverage |
+| --- | --- |
+| July 1981 catalogue (313), November 1981 *new 82* (314), September 1982 and June 1983 *Nouveau - New* (326 for June) | French-era transition material. The July and November ranges were reconciled. The September leaflet was read and the near-identical June 1983 reprint supplied later attestations for changed badges. |
+| September 1983 French/English (327) and June 1984 German/English (156), *Derailleurs - Speedometers* | Sixteen scans each. Drivetrain pp. 2–13 and the usage chart were reviewed. Some cross-branded parts retain Huret or Sachs rows. The documented Pilot and Torpedo lever uncertainties remain. |
+| November–December 1985 French/English dealer fiches (537) and April 1986 German flyer (225) | Partial dealer set and complete four-page flyer. Pre-ARIS New Success and Rival have coded coverage, with Jubilee, Pilot, Rider and Duopar in the flyer. The ten-image 1985 blog set remains unavailable. |
+| 1987 ARIS sheets 501.1 DFE and 510.8 D | Indexed OCR only. 501.1 lists the New Success clamp-on **MA 85.4 C** as well as the existing boss-mounted **MA 85.5/4 E** (6110). No exact live match for the clamp-on code surfaced. Retrieve the original or a coded equivalent to compare it with uncoded shifters. The 501.1 preview still returned 404. [Compatibility and recovery history](#new-success-shifter-sixseven-speed-compatibility--2026-11-16-review). |
+| Trilingual road ARIS (538, attributed c. 1989) and French *Composants ATB* (466, undated) | Road group scans 6–13 were reconciled. French ATB p. 3 covers the earlier AR41.4T/AV62.2T and six-speed controls. The mixed round/oval triple and sealed Rival ATB hubs are already 12439–12441, with the Sedisport ATB chain at 1397. French pp. 4–5 corroborate the drum-hub family and RGS profile. The brochure gives no order code to settle the pending freewheel identities. |
+| 1990 German TOUR insert (539), German *Schaltgruppen · Mountain Bikes* (540, undated), and 1990 Brügelmann listings | Main group images and technical tables reconciled. The German MTB brochure covers New Success ATB, Rival 7000 ATB and Classic 3500/2500/1500. The insert covers earlier Rival ATB and Classic 3000. The Brügelmann road and MTB text preserves dealer codes. Coded period road material is still sparse for the 1991–93 transition. |
+| Elysee 5/6-speed instructions (368) and seven-speed Sport/Touring sheets (369) | Complete four- and six-page sets respectively. The seven-speed sheet's coded component load is recorded below. The double front and black threaded freewheel need distinguishing evidence. |
+| 1994 English *Product Line Catalog* (552), January 1994 German price list (622), and 1995 Dutch *Programma ’95* (638) | These later Sachs sources cover neighbouring models. The first scan stops at printed p. 20. German price-list pp. 8 and 12 survive. The Dutch scan has 28 PDF pages and reconciled New Success MTB and Sport plates, with other group plates missing. Keep the [1994 road and geared-hub follow-up](#1994-sachs-road-range-and-early-geared-hub-sources--2026-12-08). |
+
+### Elysee Sport and Touring sheet
+
+Re-read all six pages of original Sachs-Huret sheet **520.1/1 DFE** (source **369**). The trilingual sheet identifies a seven-speed system, document number `00 1191 511 045` and a print mark that reads `910216` on p. 4. The mark is consistent with a February 1991 printing. The exact publication date remains unconfirmed. [Scan set](https://www.velovintageagogo.com/t6469-sachs-huret-elysee-sport-touring-fiche-technique) · [Page 4](https://i.servimg.com/u/f37/16/33/76/87/image23.jpg).
+
+| Page | Catalogue coverage |
+| --- | --- |
+| [2](https://i.servimg.com/u/f37/16/33/76/87/image21.jpg) | The 275 g, 28T Sport rear **AR 49.11 D** is 4397. The 312 g Touring rear **AR 49.21 T** has 40T total capacity and a 34T maximum sprocket. The sheet distinguishes the 140 g **AV 63.21 D** clamp-on double (16T, 28–29 mm) from the 154 g **AV 63.21 T** clamp-on triple (26T, 28–32 mm). It lists three triple clamp ranges and variants with and without a housing stop. |
+| [3](https://i.servimg.com/u/f37/16/33/76/87/image22.jpg) | **MA 93.11 G** is the right seven-speed preselection control, **MA 93.13 G** is left triple friction, and **MA 93.15 G** is left two-speed Orbit indexing. The right control's length-specific orders are `93 1186 801 021/023/025`. Left orders are `93 1186 806 016` and `93 1186 807 021`. The same page lists the black threaded RGS freewheel, Sedisport GT7 chain and painted 170 mm cranks. |
+| [4–5](https://i.servimg.com/u/f37/16/33/76/87/image24.jpg) | Caliper, Sport brake levers, ISO bottom brackets and 36-hole Elysee 7 hubs. The front is 100 mm and the threaded rear is 126 or 130 mm, with solid and hollow axle options for both. The drawings show right-side freewheel space for the 130 mm rear. Orbit, Orbit HT, VT 5000 and HT 5020 are separately listed. |
+| [6](https://i.servimg.com/u/f37/16/33/76/87/image25.jpg) | Casing clips and routing diagram. |
+
+### Elysee 7 Sport and Touring reconciliation — applied 2026-12-08
+
+The load covers Sachs-Huret sheet **520.1/1 DFE**, pp. 2–5, source **369**. The repeated `910216` print mark supports using 1991 as catalogue attestation. The Sport specimen 4397 has a `2090` stamp consistent with 1990. The 1994 English catalogue names Elysee in its city range without identifying this generation or any of these spare-part codes. [Maker scans](https://www.velovintageagogo.com/t6469-sachs-huret-elysee-sport-touring-fiche-technique) · [Sport specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=4A16D858-B5FD-44F1-B019-52A441B382CD) · [1994 catalogue, printed p. 12](https://sscycleworks.com/galleries/bike-museum/Sachs-1994-catalog.pdf#page=13).
+
+| ID | Page | Category | Added component | Source UUID |
+| --- | --- | --- | --- | --- |
+| 12996 | 2 | Rear Derailleurs | AR 49.21 T, Elysee 7 Touring | `fc7cadbd-2623-4f01-bb44-aa1f41948f22` |
+| 12997 | 2 | Front Derailleurs | AV 63.21 T, Elysee 7 Touring | `c8dc3b4a-754b-4f4b-bb2c-7930bb1e4e95` |
+| 12998 | 3 | Shifters | MA 93.11 G, Elysee 7 right shifter | `dab1cf33-2e27-43a7-a11c-a0b479a05761` |
+| 12999 | 3 | Shifters | MA 93.13 G, Elysee 7 left friction shifter | `609239d0-c143-44c3-9302-372a1d393f72` |
+| 13000 | 3 | Shifters | MA 93.15 G, Elysee 7 left Orbit shifter | `ad24238a-3e7e-42e3-9af6-952db13f2bbb` |
+| 13001 | 3 | Cranksets | 11 0400 065 002, Elysee 7 crankset (48T) | `aedd41c7-0182-4000-a9e9-c8b434d7f9d6` |
+| 13002 | 3 | Cranksets | 11 0400 065 024, Elysee 7 crankset (52T) | `7ba969dd-bb79-4252-8d7b-9fe3553d6bb6` |
+| 13003 | 3 | Cranksets | 11 0400 066, Elysee 7 crankset (52/42T) | `0bae6992-7567-468c-8e35-a46c961f0651` |
+| 13004 | 4 | Bottom Brackets | 11 0400 080 002, Elysee 7 SKF cartridge | `303595c2-972c-426e-a960-a3c59bfe754e` |
+| 13005 | 4 | Bottom Brackets | 00 0471 114, Elysee 7 conventional bottom bracket | `02c4dbc9-d74e-4216-87b8-2eb21602e724` |
+| 13006 | 4 | Brakes | 24 0400 008 003, Elysee 7 caliper | `c498289a-9d2b-4017-a57e-c5b72ad75c11` |
+| 13007 | 4 | Brake Levers | 24 0400 005 002, Elysee 7 Sport brake levers | `4e1d57cf-2975-44c6-9e0c-577db30d574d` |
+| 13008 | 4–5 | Hubs | 42 4570 412 001, Elysee 7 front hub (solid axle) | `34455c9a-8670-4869-b2c8-41c20e519705` |
+| 13009 | 4–5 | Hubs | 42 4500 417 001, Elysee 7 front hub (quick release) | `2c76526e-66d5-435e-bb40-2502c755ec3a` |
+| 13010 | 4–5 | Hubs | 42 4571, Elysee 7 rear hub (solid axle) | `cb5c44b8-2943-41f5-bf27-f2f33fe332bf` |
+| 13011 | 4–5 | Hubs | 42 4500 418, Elysee 7 rear hub (quick release) | `efbb7f1a-a6a6-44a8-ab61-43b36c4ab2dc` |
+
+Group **336** holds the new components and Sport rear 4397 under Sachs Huret (171), with category associations for bottom brackets, brake levers and hubs. The new models use 1991 for both attestation fields. Existing **4397** kept its 1990 start, extended its `year_to` from 1990 to 1991 and gained the coded Sport title, both mount orders and the group. **3508** kept its start and extended `year_to` from 1990 to 1991 with the Elysee 130 mm HT 5020 order. **12459–12462** gained the VT 5000, Orbit, Orbit HT and three seven-speed cassette order references. The five Sachs (98) rows moved from source 540 to 369.
+
+**AV 63.21 D** remains open. The sheet's cover shows a solid-cage double with a high cable-stop fitting very close to the photo for **2440**. The sheet does not key the cover illustration to the order code, and the existing 1989 Peugeot Mont Blanc and 1988 MBK C757 Prolight specs both say Rival. The pictured cut-out fronts 2432/2433/2438 and Sachs 5000 2434 do not resolve the comparison. Compare **2440** with a marked part, labelled **63 1197 414/415 001** package or keyed drawing before adding a second double or retitling its row. The three generic levers 6103/6104/6106 are downtube controls, and the long-cage comparisons 4406, 4410 and 4411 carry Classic 3000 or Rider identities. [Cover plate](https://i.servimg.com/u/f37/16/33/76/87/image18.jpg) · [2440 specimen](https://velobase.com/Pages/ViewComponent.aspx?ID=FF04FF62-00FB-4203-9F58-34772903CD06).
+
+The five black BSC RGS seven-speed stacks on p. 3 use orders **66 4690 642/645/646/647/648 001**. Existing **2213** is a seven-speed English-thread Maillard with dark sprockets. Read its body/retainer mark or count its complete stack against the five orders before deciding whether to add a record for the Elysee freewheel. The photographed 2212 variants are silver, and 2121 is champagne. Black **Sedisport GT7** p. 3 confirms the chain family already represented by **8765**. The printed 108–116-link ordering range does not require a new chain entry. [Freewheel and chain table](https://i.servimg.com/u/f37/16/33/76/87/image22.jpg) · [2213 specimen](https://velobase.com/Pages/ViewComponent.aspx?ID=F67133FC-666A-475D-8B81-CBCE2B48F0A8).
+
+Readback matched all 22 component records, group 336 and the three category associations. The 22 components had zero linked bike specs. The generator/live comparison matched baseline across 121 catalogues and 25,363 specs, including the same 14 pre-existing lost proposals. The integrity findings matched baseline with zero errors. The Sachs exact merge-candidate and near-duplicate checks returned zero candidates. SQL replay affected zero rows.
+
+For restoration, verify the applied values and references before removing 12996–13011, group 336 or the three category associations. Restore the following old values on these rows if reversal is needed. Source 369 predated the load and remains evidence for the Sport rear.
+
+| ID | Previous values changed by the load |
+| --- | --- |
+| 4397 | Title and search text `Sachs Huret Elysee 7`, `year_to` 1990, group NULL. Description `Elysee 7 short-cage Sport rear, AR 49.11 D. Forged light alloy/steel, metallic grey; 28T capacity, 30-32T max sprocket. Dedicated seven-speed preselection system. 275g specified; 293g measured specimen.` |
+| 3508 | Source 540, `year_to` 1990. Description `Threaded Classic ATB rear drum-brake hub with an aluminium shell and ground ball races. BSC thread, 126 mm spacing for six-speed or 130 mm for seven-speed.` |
+| 12459 | Source 540. Description `Aluminium front drum-brake hub with ground ball races and 100 mm spacing. Paired with the HT 5020 rear in the Classic 3500 and 2500 ATB groups.` |
+| 12460 | Source 540. Description `Sealed two-speed internal-gear hub for black six- or seven-speed Orbit cassettes. 126 mm spacing with six speeds or 130 mm with seven, paired with an indexed two-position left control.` |
+| 12461 | Source 540. Description `Sealed two-speed internal-gear hub with an integral drum brake and seven-speed cassette. 130 mm spacing, paired with an indexed two-position left control.` |
+| 12462 | Source 540. Description `Black cassette for the two-speed Orbit ATB hub, offered in six- and seven-speed versions. Listed sprocket limits are 13T minimum and 32T maximum.` |
+
+### Rival 6000 and the later Sachs 6000
+
+The specimen behind **4394** has the blue `SACHS 6•••` outer link and a short cage. Its VeloBase record says mid-1990s, while the live row stores 1990–1990. The **Rival 6000 Sport 53.01D** specimen is a different short-cage configuration with Sachs-Huret markings, hex-head pulley bolts and a `3690` stamp. It has no exact live match. Seek a period parts listing for 53.01D and an order code or dated road plate for 4394. [4394 specimen](https://velobase.com/Pages/ViewComponent.aspx?ID=15129023-84F3-4CEB-A853-09E25E9BDF0C) · [Rival 6000 Sport specimen](https://www.disraeligears.co.uk/site/sachs-huret_rival_6000_sport_5301d_derailleur.html).
+
+SRAM's retrospective model-year list names New Success, Rival 7000 and Rival 6000 ranges for c. 1992–93 with category-level detail. It gives no model codes. The March 1992 *Bicisport* archive indexes a New Success ATB advertisement and a Vitus 992 Dural review associated with the New Success Sport 54.01D. Treat that association as a lead until the printed pages are checked. [SRAM response, printed pp. 6–7](https://ttabvue.uspto.gov/ttabvue/ttabvue-91171889-OPP-21.pdf#page=156) · [ATB advertisement](https://www.disraeligears.co.uk/site/bicisport_1992_march_-_sachs.html) · [Vitus review](https://www.disraeligears.co.uk/site/bicisport_1992_march_-_vitus_992_dural.html).
+
+The two readable German single-sheet price/specification plates at Bike Catalogs are attributed to 1995. **MTB 6000** shows a blue longer-cage rear and specifies 34/40T wrap, 32T max, a 22/32/42T crank and 130/135 mm cassette rear hub. Those details distinguish the MTB assemblies from 4394 and document a later Sachs range outside brand 171. **New Success** is also an MTB sheet. It shows a splined cassette rear and gives 130/135 mm, 7/8 speeds, 347 g rear and 180 g front, corroborating the Dutch MTB hub pair 12983/12984. Neither sheet prints rear model codes or supplies the missing road tables. Velopedia's German 1995 prospectus (1289) has indexed road and MTB pages beyond the Dutch scan, but the PDF preview returned 404. Its other 1995 record (2044) also appears German from indexed contents. Whether the two are distinct printings remains unverified. [MTB 6000 sheet](https://www.bikecatalogs.com/document/2608) · [New Success sheet](https://www.bikecatalogs.com/document/2609) · [German prospectus record](https://www.velopedia.online/Document/Show/1289) · [Second German record](https://www.velopedia.online/Document/Show/2044).
+
 ## Huret 600 solid cage and early clamp on 2381 — 2026-12-04
 
 Walter Flory’s January 1961 advertisement in *Sporting Cyclist* shows the cable-operated front derailleur with a solid bridge across the top of the cage and a shaped, script-marked clamp band. Both features are visible together on specimen **2381**. The solid bridge distinguishes it from **2383**, which also has the early band but has a slot through the bridge in the October 1964 *Le Cycle* drawing. [January 1961 advertisement, upper left](https://www.disraeligears.co.uk/site/00_main_images/sporting_cyclist_january_1961_walter_flory_main_image.jpg) · [2381 clamp and cage photograph](https://www.velobase.com/CompImages/FDerailleur/FBF6C8C3-5880-46B7-BCA6-D2EB78C00F7E.jpeg) · [October 1964 drawing, p. 34](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1964-le-cycle-nouveautes-salon-rebour-p34-scaled.webp)
@@ -2412,13 +2488,7 @@ search_text and link counts. Existing
 `node --test test/duplicate-classify.test.js` passed; `git diff --check`
 passed. Overall component count unchanged at **10070**.
 
-Scratch evidence: `/tmp/elysee-investigation.txt`,
-`/tmp/elysee-review-listing.json`, `/tmp/elysee-review-proposal.sql`,
-`/tmp/elysee-4396.html`, `/tmp/elysee-4397.html`,
-`/tmp/elysee-4396.jpg`, `/tmp/elysee-4397.jpg`,
-`/tmp/elysee-instruction-13.jpg`, `-11.jpg`, `-12.jpg`, `-10.jpg`,
-and `/tmp/elysee-sheet-18.jpg`, `-21.jpg`, `-22.jpg`, `-23.jpg`, `-24.jpg`,
-`-25.jpg`.
+The durable source links are listed above. The later [Sport and Touring reconciliation](#elysee-7-sport-and-touring-reconciliation--applied-2026-12-08) records the applied coded assemblies and the two open identities.
 
 - 2026-11-14 rear derailleur dedupe (user approved): 4302 Duopar 2600 / 2640
   (titanium) and 8173 Duopar 2648 / 2654 (titanium, long cage) are both 1976
