@@ -681,6 +681,12 @@ The four Team Miyata specs 20636, 20846, 21793 and 21098 specify 13–22T. Aero 
 
 For restoration, the previous title and search text were both `Shimano Dura-Ace EX` and the description was `Shimano Dura-Ace EX, Japan, 220 grams, 13-23`. The row retains the 1978–1984 range and source 1.
 
+#### Distinguishing the EX cassette from the Dura-Ace freewheel
+
+Shimano’s 1981 catalogue lists the same six gold sprockets (13, 15, 17, 19, 21 and 23 teeth) for both **1210** and the **MF-7160 freewheel (2220)**. On the EX cassette, the 13T sprocket screws onto the freehub body and retains the five larger splined sprockets. On the MF-7160, the whole freewheel screws onto the rear hub, with a 1.37″ × 24 TPI English thread or a 35 × 1 mm French thread. For an unidentified gold cluster with these ratios, a view of the mounting interface or a parts list naming the assembly distinguishes the two. [Shimano 1981, EX freehub and sprocket table](https://www.goatsurfer.com/assets/Shimano_1981.pdf#page=25) · [Shimano 1981, Dura-Ace multiple freewheel](https://www.goatsurfer.com/assets/Shimano_1981.pdf#page=30).
+
+Bikecology’s summer 1981 dealer catalogue, printed p. 5, lists the 13T threaded cog under stock number `41-350-0` and the 23T splined cog under `41-369-0`. Its complete six-speed sets span 13–18T, 13–21T and 12–24T. These are Bikecology order numbers for the specified items. A Shimano order sheet or original box end label identifying the full 13–23T set is still needed to establish its factory code. [Bikecology 1981, Dura Ace EX cassette sprockets for Freehub](https://ebykr.com/library/bikecology-1981-catalog/#p5).
+
 ## Shimano "Bicycle System Components 1981" — printed 12.1980 (disraeligears.co.uk, 64 images)
 
 - `data_source` 69. Source:

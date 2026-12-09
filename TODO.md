@@ -24,7 +24,6 @@ Verify bike-spec links using text or identifiable visual evidence in a catalogue
 
 ## Data quality
 
-- Check a Shimano order sheet or box end label for a factory code for the complete Dura-Ace EX 13–23T sprocket set documented under 1210. [Box and catalogue evidence](.agents/skills/ingest-component-catalog/references/known-catalogs/shimano.md#dura-ace-ex-cassette-1210-identification).
 - **Standing bike-spec audit.** For each round, randomly select 10 bikes with linked specs and verify every component link against qualifying text or identifiable visual evidence for the exact model and version. Record the sample, sources and findings in the catalogue notes, add follow-ups for unsupported or incorrect links, and keep this item for the next round. [Bike-spec link evidence](.agents/skills/audit-data-quality/SKILL.md#evidence-required-to-verify-a-bike-spec-link).
 - **Component title and description cleanup.** Review Nisi next for full-title and shortened repeats, then continue by brand, using the [catalogue notes](.agents/skills/ingest-component-catalog/references/known-catalogs.md) to skip reviewed batches. In titles, remove redundant category wording while preserving documented names, variant distinctions and model codes. Preserve specifications, check uncertain cases against catalogues and use guarded updates. Verify search results and bike-spec mappings after title changes.
 
@@ -41,6 +40,8 @@ Use the [9 December audit notes](.agents/skills/ingest-bike-specs/references/kno
 ## Waiting for distinguishing evidence
 
 Reopen these when the specified material becomes available. Compare markings, construction or dates against the existing candidates. Use the [bike-spec link evidence rule](.agents/skills/audit-data-quality/SKILL.md#evidence-required-to-verify-a-bike-spec-link) when verifying fitment. Other specimen leads can help narrow the candidates.
+
+- **Shimano Dura-Ace EX cassette (1210).** Seek a Shimano order sheet or original box end label pairing a factory code with the complete six-speed 13–23T set. [Cassette and freewheel comparison](.agents/skills/ingest-component-catalog/references/known-catalogs/shimano.md#distinguishing-the-ex-cassette-from-the-dura-ace-freewheel).
 
 - **Sachs Huret Elysee 7:** compare AV 63.21 D with 2440 using a coded package or keyed drawing. Seek a marked body, order label or clear tooth-profile close-up to verify whether freewheel 2213 is RGS order `66 4690 647 001`. Check whether its silver 13T sprocket was supplied with that order. [Elysee reconciliation](.agents/skills/ingest-component-catalog/references/known-catalogs/huret.md#elysee-7-sport-and-touring-reconciliation--applied-2026-12-08) · [Freewheel comparison](.agents/skills/ingest-component-catalog/references/known-catalogs/huret.md#elysee-rgs-freewheel-tooth-count--2026-12-09).
 - **1991 Bottecchia Team 92:** seek a coded build sheet or published close-ups of the front derailleur mount and markings and the brake lettering and adjusters. Seek a dated Sachs parts listing for the matching eight-speed RGS freewheel and threaded hubset. [Fitment evidence for 27299, 27302, 27304 and 27305](.agents/skills/ingest-bike-specs/references/known-catalogs/bottecchia.md#team-92-new-success-fitments--2026-12-07).
