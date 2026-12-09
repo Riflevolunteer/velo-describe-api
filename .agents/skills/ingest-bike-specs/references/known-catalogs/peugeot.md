@@ -277,6 +277,14 @@ alter CSVs, database records or the prior country decision.
 - 1973 reloaded 2026-10-19 to back-fill the PX 10 front Super Competition
   link (1973 now 60 specs, 15 linked; no other changes).
 
+### 1974 Dutch P 10 hub identification
+
+Bike **433**, hub spec **7656**, links to **3391**. The P 10 specification on printed p. 12 names high-flange Normandy hubs and Simplex wheel releases. It offers a white 56, 58 or 60 cm bike with 45/52 rings and Altenburger Synchron brakes. The large photo is the P 10 and the inset is the PA 10 E. The front flange shows openings, but the shell lettering and the rear flange cannot be identified in this view. [Dutch model page](https://peugeotshow.com/images/1974_2.jpg).
+
+The multilingual Peugeot dealer binder has a P 10 sheet with Altenburger brakes and a second sheet with Mafac S brakes. Both specify large flanges and hollow axles. On the Altenburger sheet, 94336 front and 94337 rear identify the quick releases on detail plate 15. The wheel assemblies are labelled **90544 front** and **90481 rear**. Neither sheet specifies a Normandy shell model. The binder covers additional frame sizes and its later inserts are undated. Its assembly numbers are leads for a dealer parts cross-reference to the Dutch build. The undated Dutch leaflet catalogued as 1974/75 lists PN 10 and PA 10 L on its racing panel. [Altenburger P 10 sheet](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Ed.%202-6/Peugeot%201974%20Master%20Catalog%20P10.jpg) · [Quick-release plate](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Ed.%202-6/Peugeot%201974%20Master%20Catalog%20Set%20Details/Peugeot%201974%20Master%20Catalog%20Ed2-6%20Set%20Details%20Pg15%20Ed2.jpg) · [Revised P 10 sheet](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Ed.%202-6/Peugeot%201974%20Master%20Catalog%20P10%202nd%20Ed.jpg) · [Dutch leaflet, PDF p. 4](https://www.bikecatalogs.com/download/5302#page=4).
+
+The earlier audit asked for a view of the flange cutouts. Both **3391 Normandy** and **3390 Normandy Sport** have oblong cutouts. The specimen for 3390 carries the shell marking *Normandy Sport Made In France*. Aperture shape alone cannot select 3391. The family identification stands and the link to 3391 remains provisional. A Dutch P 10 parts key identifying the shell in the wheel assemblies, or a published close-up of a legible shell marking on that build, would distinguish the fitment. [3391 specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=31C10CF5-C0D1-4D3F-A78D-AC48B38E61E1) · [3390 specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=D031D554-0643-4D78-AE2F-D6C8BC5BD4A0).
+
 ## 1975 Peugeot — `1975_peugeot_spec.csv` (10 bikes, 147 specs, 50 linked)
 
 - Source: https://labibleduvelocataloguespeugeot1.blogspot.com/p/peugeot-1975.html
