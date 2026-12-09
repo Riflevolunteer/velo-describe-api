@@ -1,5 +1,32 @@
 # Fiamme catalogs processed so far
 
+## Component title and description review — 2026-12-09
+
+Reviewed all 31 titles and descriptions. The Sport rim qualifiers distinguish 5002 and 5003 from each other and from box-section 85 Sport 10992. Pista is the model name on both rim 4998 and handlebar 9190. All titles were retained.
+
+Removed the repeated maker and model from 27 descriptions. For 2837, 5001, 5005, 5006, 9188–9191, 9322, 9423, 9700, 9701, 10991 and 10992, the original wording began with the full title followed by `, Italy. ` and the specification with an uppercase initial. The replacement starts with “Italian” and the same specification. The following eight rims used a catalogue number within the original prefix. Each replacement keeps the number as “Model” followed by the original code and gives the Italian origin before the specification. The c. 1985 rim tables on pp. 9–18 are described below.
+
+| ID | Original description prefix |
+| --- | --- |
+| 4993 | `Fiamme 04 Ergal Iride, Italy. ` |
+| 4994 | `Fiamme 8 Gi 8, Italy. ` |
+| 4995 | `Fiamme 11 Progetto Corse, Italy. ` |
+| 4996 | `Fiamme 21 Hard Silver, Italy. ` |
+| 4997 | `Fiamme 20 Master 2, Italy. ` |
+| 5000 | `Fiamme 05 RCX, Italy. ` |
+| 9192 | `Fiamme 80 Elan, Italy. ` |
+| 10990 | `Fiamme 5 Prestige, Italy. ` |
+
+| ID | Original wording | Replacement |
+| --- | --- | --- |
+| 4998 | `Fiamme Pista, Italy, 360 grams` | `Italian rim, 360 g.` |
+| 5002 | `Fiamme Sport (single wall clincher), Italy, 497.5 grams (avg)` | `Italian single-wall clincher rim, 497.5 g on average.` |
+| 5004 | `Fiamme Strada (red label), Italy, 370 grams (Actual). Smooth-sided tubular rim, 36 holes.` | `Italian smooth-sided tubular rim with 36 holes. Measured weight 370 g.` |
+
+Montreal 6527 changed “Italian Fiamme Montreal alloy quill stem” to “Italian alloy quill stem”. Maes 9321 changed “Fiamme Maes road bar” to “Road bar”. Both retain the rest of the original description. Ergal 4992 and Professional 4999 already describe the rim directly. The only information beyond the titles on 5003 and 6526 was the country, so both records were retained as reviewed.
+
+Live readback matched all 31 expected descriptions. Checksums of the other component fields matched the baseline on every row. All 31 had zero bike links before and after. The guarded SQL updated 27 rows on the first run and zero on replay.
+
 ## Ergal 01 in the Cyclo-Pedia price list — 2026-12-07
 
 Cyclo-Pedia’s dated 1981 price list explicitly pairs 01 with the yellow-label Ergal road tubular. It separately prices 1 as the red-label road rim and 2 as the red-label track rim. Its earlier illustrated table distinguishes road/track 01 (yellow, 21 mm, 300 g) from track-only 02 (yellow, 19 mm, 270 g) and road/track 1 (red, 21 mm, 360 g). The c.1985 Fiamme maker table below confirms 01 Ergal. Together these pages settle the code for the road model. [Price List 81, third sheet, section for p.36](https://2velo.com/wp-content/uploads/2016/03/price-list-p3.gif) · [11th edition, p.26](https://2velo.com/wp-content/uploads/2016/03/p26-rims.gif).
