@@ -24,6 +24,7 @@ Verify bike-spec links using text or identifiable visual evidence in a catalogue
 
 ## Data quality
 
+- Check a Shimano order sheet or box end label for a factory code for the complete Dura-Ace EX 13–23T sprocket set documented under 1210. [Box and catalogue evidence](.agents/skills/ingest-component-catalog/references/known-catalogs/shimano.md#dura-ace-ex-cassette-1210-identification).
 - **Standing bike-spec audit.** For each round, randomly select 10 bikes with linked specs and verify every component link against qualifying text or identifiable visual evidence for the exact model and version. Record the sample, sources and findings in the catalogue notes, add follow-ups for unsupported or incorrect links, and keep this item for the next round. [Bike-spec link evidence](.agents/skills/audit-data-quality/SKILL.md#evidence-required-to-verify-a-bike-spec-link).
 - **Component title and description cleanup.** Review Nisi next for full-title and shortened repeats, then continue by brand, using the [catalogue notes](.agents/skills/ingest-component-catalog/references/known-catalogs.md) to skip reviewed batches. In titles, remove redundant category wording while preserving documented names, variant distinctions and model codes. Preserve specifications, check uncertain cases against catalogues and use guarded updates. Verify search results and bike-spec mappings after title changes.
 

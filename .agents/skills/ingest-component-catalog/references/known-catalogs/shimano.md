@@ -666,9 +666,20 @@ Before-images for restoration. Record 997 was `Shimano BA-200 / BR-7200, Dura-Ac
   1210 "Dura-Ace EX" cassette; 3536 "600 Uniglide, 600EX (5sp) Freehub";
   2529 EE-100 Positron front; 4472 RD-6210 and 6150 SL-6210 (not
   printed); 7161 RD-RS11/12 kept separate from 4443 (1984 specs differ).
+- **1210 category checked 2026-12-09.** Shimano lists the HF-100 freehub with a threaded 13T top sprocket and five splined sprockets of 15, 17, 19, 21 and 23 teeth. This confirms the cassette category and 1978 availability alongside the threaded Dura-Ace freewheels 2219 and 2220. The 220 g figure comes from the VeloBase specimen. [1978 Shimano catalogue, HF-100 specifications](https://www.goatsurfer.com/assets/Shimano_1978.pdf#page=9) · [13–23T specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=895AD560-F1AC-46B5-AECE-22AFBE449B71).
 - Out of scope: fork ends NC-200 (new)/NC-100/NB-/ND-100/NF-100, cable
   parts KA-/KB-, KD-100, chain/freehub/spoke protectors GP-/PF-/PB-/PC-,
   WE-100 and W- cables, outer bands, UL-100, tools, small parts.
+
+### Dura-Ace EX cassette 1210 identification
+
+The original box reads “Dura-Ace EX Cassette Gear Sprockets for Freehub”. The seller uses CS-7200 in the listing. The visible box face gives the product name without a model number. The six gold-finish sprockets are shown separately with black spacers and the listing gives 220 g for 13–15–17–19–21–23T. VeloBase identifies the material as steel. Shimano lists HF-100 in 1978 and FH-7260 in 1981 as the six-speed freehub accepting this combination. These codes identify the mating hub, component 3569. A factory code for the complete set remains unverified. [Box and loose sprockets](https://www.velosaloon.com/products/nos-nib-shimano-dura-ace-ex-fh-7260-cs-7200-golden-6-speed-uniglide-ug-cassette-with-13-23-teeth-from-the-1970s-1980s) · [Shimano 1981 catalogue, printed p. 24](https://www.goatsurfer.com/assets/Shimano_1981.pdf#page=25).
+
+Applied the approved family title `Shimano Dura-Ace EX Uniglide (6-speed)` and search text `Shimano Dura-Ace EX Uniglide` to 1210 on 2026-12-09. The saved description reads `Gold-finish steel cassette sprockets for the HF-100 / FH-7260 freehub. On the documented 13–23T set, a threaded 13T sprocket retains five splined sprockets (15, 17, 19, 21 and 23T). Reported weight for this set is 220 g.`
+
+The four Team Miyata specs 20636, 20846, 21793 and 21098 specify 13–22T. Aero Miyata spec 21776 specifies 13–20T. Live readback confirmed all five links. The guarded update affected one row and zero on replay. The comparison of 25,397 specs across 121 loaded catalogues matched the baseline exactly, and the database integrity report returned zero errors. [Team Miyata cassette classification](../../../ingest-bike-specs/references/known-catalogs/miyata.md#team-miyata-rear-spacing-and-cassette-classification--2026-12-06).
+
+For restoration, the previous title and search text were both `Shimano Dura-Ace EX` and the description was `Shimano Dura-Ace EX, Japan, 220 grams, 13-23`. The row retains the 1978–1984 range and source 1.
 
 ## Shimano "Bicycle System Components 1981" — printed 12.1980 (disraeligears.co.uk, 64 images)
 
