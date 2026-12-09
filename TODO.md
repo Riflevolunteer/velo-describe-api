@@ -41,6 +41,8 @@ Use the [9 December audit notes](.agents/skills/ingest-bike-specs/references/kno
 
 Reopen these when the specified material becomes available. Compare markings, construction or dates against the existing candidates. Use the [bike-spec link evidence rule](.agents/skills/audit-data-quality/SKILL.md#evidence-required-to-verify-a-bike-spec-link) when verifying fitment. Other specimen leads can help narrow the candidates.
 
+- **Campagnolo seven-speed cassette (1183).** Seek a factory end label or parts key identifying the complete 14–26T steel set and its group designation. [Xenon and Athena tables and specimen markings](.agents/skills/ingest-component-catalog/references/known-catalogs/campagnolo.md#seven-speed-cassette-1183-and-the-xenon-attribution--2026-12-09).
+
 - **Shimano Dura-Ace EX cassette (1210).** Seek a Shimano order sheet or original box end label pairing a factory code with the complete six-speed 13–23T set. [Cassette and freewheel comparison](.agents/skills/ingest-component-catalog/references/known-catalogs/shimano.md#distinguishing-the-ex-cassette-from-the-dura-ace-freewheel).
 
 - **Sachs Huret Elysee 7:** compare AV 63.21 D with 2440 using a coded package or keyed drawing. Seek a marked body, order label or clear tooth-profile close-up to verify whether freewheel 2213 is RGS order `66 4690 647 001`. Check whether its silver 13T sprocket was supplied with that order. [Elysee reconciliation](.agents/skills/ingest-component-catalog/references/known-catalogs/huret.md#elysee-7-sport-and-touring-reconciliation--applied-2026-12-08) · [Freewheel comparison](.agents/skills/ingest-component-catalog/references/known-catalogs/huret.md#elysee-rgs-freewheel-tooth-count--2026-12-09).
