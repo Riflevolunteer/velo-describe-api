@@ -150,6 +150,30 @@ spokes per wheel, source 635 and no linked bike specs.
 [Kuromori sold listing](https://kuromoribikeco.com/collections/wheelsets/campagnolo-shamal-track) ·
 [Archived tubular listing](https://www.fixedgearfrenzy.com/products/campagnolo-shamal-pista-track-tubular-wheelset-new/).
 
+### Black Shamal Pista specimen and model-year labels — 2026-12-09
+
+A 2018 seller photograph shows both black Shamal wheels face-on. Counting
+the spoke ends at each rim gives **16 front and 16 rear**. The front is on
+the left. The rear on the right carries a single sprocket. Both have silver
+hubs and white Shamal lettering. The photograph establishes the count for
+this pair. The sale date and exterior lettering leave its model year open.
+[Full-size specimen photograph](https://www.pedalroom.com/f/adcf49cd71_1.jpg) ·
+[Original sale listing](https://www.pedalroom.com/forums/marketplace/fs-campagnolo-shamal-track-wheelset-black-13985).
+
+Velotech, the UK Campagnolo service centre, identifies two places to check.
+On pre-2008 wheels, the first digit on the long yellow label in the rim well,
+usually near the valve, gives the model year within the decade. The original
+retail box label carries the consumer model code. For a black Shamal track
+pair, a legible label on each wheel alongside full-wheel photos would allow
+the year and count to be checked together. Matching original box labels
+could directly tie the wheels to `WH00-SMPTF` and `WH00-SMPTR`. The 2018
+photo shows neither label. A separate silver, pink-decal pair has close-ups
+of both bare rim beds (photos 5 and 17), but neither shows a legible year
+label. The WH00 production count remains unverified.
+[Velotech model-year identification](https://www.velotech-cycling.ltd.uk/campagnolo_faq.shtml) ·
+[Silver pair and rim-bed photos](https://jp.mercari.com/item/m58140297042) ·
+[Campagnolo complete-wheel and rim codes, printed p. 75](https://bikalog.org/api/view/Campagnolo/2000/campagnolo-2000sp.pdf#page=81).
+
 ## Barcelona and Montreal rim profiles — 2026-12-07
 
 The [1996 range, scans 28 and 30](https://ebykr.com/library/campagnolo-catalog-1996/#p28)
