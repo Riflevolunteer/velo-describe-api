@@ -53,7 +53,7 @@ Group **336** holds the new components and Sport rear 4397 under Sachs Huret (17
 
 **AV 63.21 D** remains open. The sheet's cover shows a solid-cage double with a high cable-stop fitting very close to the photo for **2440**. The sheet does not key the cover illustration to the order code, and the existing 1989 Peugeot Mont Blanc and 1988 MBK C757 Prolight specs both say Rival. The pictured cut-out fronts 2432/2433/2438 and Sachs 5000 2434 do not resolve the comparison. Compare **2440** with a marked part, labelled **63 1197 414/415 001** package or keyed drawing before adding a second double or retitling its row. The three generic levers 6103/6104/6106 are downtube controls, and the long-cage comparisons 4406, 4410 and 4411 carry Classic 3000 or Rider identities. [Cover plate](https://i.servimg.com/u/f37/16/33/76/87/image18.jpg) · [2440 specimen](https://velobase.com/Pages/ViewComponent.aspx?ID=FF04FF62-00FB-4203-9F58-34772903CD06).
 
-The five black BSC RGS seven-speed stacks on p. 3 use orders **66 4690 642/645/646/647/648 001**. Existing **2213** is a seven-speed English-thread Maillard with dark sprockets. Read its body/retainer mark or count its complete stack against the five orders before deciding whether to add a record for the Elysee freewheel. The photographed 2212 variants are silver, and 2121 is champagne. Black **Sedisport GT7** p. 3 confirms the chain family already represented by **8765**. The printed 108–116-link ordering range does not require a new chain entry. [Freewheel and chain table](https://i.servimg.com/u/f37/16/33/76/87/image22.jpg) · [2213 specimen](https://velobase.com/Pages/ViewComponent.aspx?ID=F67133FC-666A-475D-8B81-CBCE2B48F0A8).
+The five black BSC RGS seven-speed stacks on p. 3 use orders **66 4690 642/645/646/647/648 001**. Existing **2213** is the closest photographed candidate. The photographed 2212 variants are silver, and 2121 is champagne. See the [Elysee RGS freewheel tooth count](#elysee-rgs-freewheel-tooth-count--2026-12-09). Black **Sedisport GT7** p. 3 confirms the chain family already represented by **8765**. The printed 108–116-link ordering range does not require a new chain entry. [Freewheel and chain table](https://i.servimg.com/u/f37/16/33/76/87/image22.jpg).
 
 Readback matched all 22 component records, group 336 and the three category associations. The 22 components had zero linked bike specs. The generator/live comparison matched baseline across 121 catalogues and 25,363 specs, including the same 14 pre-existing lost proposals. The integrity findings matched baseline with zero errors. The Sachs exact merge-candidate and near-duplicate checks returned zero candidates. SQL replay affected zero rows.
 
@@ -67,6 +67,22 @@ For restoration, verify the applied values and references before removing 12996�
 | 12460 | Source 540. Description `Sealed two-speed internal-gear hub for black six- or seven-speed Orbit cassettes. 126 mm spacing with six speeds or 130 mm with seven, paired with an indexed two-position left control.` |
 | 12461 | Source 540. Description `Sealed two-speed internal-gear hub with an integral drum brake and seven-speed cassette. 130 mm spacing, paired with an indexed two-position left control.` |
 | 12462 | Source 540. Description `Black cassette for the two-speed Orbit ATB hub, offered in six- and seven-speed versions. Listed sprocket limits are 13T minimum and 32T maximum.` |
+
+#### Elysee RGS freewheel tooth count — 2026-12-09
+
+Counting the teeth ring by ring in the sole front photograph of English-thread specimen **2213** gives **13–15–17–20–23–26–30**. The photo was unwrapped around the freewheel axis to compare tooth spacing on the partly obscured middle rings. VeloBase lists seven sprockets and a 13–30T range. [Specimen record](https://velobase.com/Pages/ViewComponent.aspx?ID=F67133FC-666A-475D-8B81-CBCE2B48F0A8) · [Front photograph](https://velobase.com/CompImages/Freewheels/4804F1B6-9AE3-44CE-AC85-70DCA7F5EEE0.jpeg).
+
+Page 3 of the c. 1991 Sachs Huret datasheet 520.1/1 DFE (source **369**) lists five sprocket combinations for the BSC seven-speed freewheel with RGS indexing. Only **66 4690 647 001** matches all seven counts. [Factory table, p. 3](https://i.servimg.com/u/f37/16/33/76/87/image22.jpg).
+
+| Factory order | Teeth, smallest to largest |
+| --- | --- |
+| `66 4690 642 001` | 13–14–15–17–19–21–24 |
+| `66 4690 645 001` | 13–15–17–19–21–23–26 |
+| `66 4690 646 001` | 13–15–17–19–21–24–28 |
+| `66 4690 647 001` | **13–15–17–20–23–26–30** |
+| `66 4690 648 001` | 13–15–17–20–24–28–32 |
+
+The datasheet specifies black sprockets. Specimen 2213 has six dark sprockets and a silver 13T top sprocket. The retainer lettering is too soft to read an order or date, and the front view leaves the RGS tooth profile unverified. A marked body, original box label or readable tooth-profile comparison could confirm the order and clarify the top sprocket finish. The read-only database check found zero bike-spec links to 2213 and no freewheel titled RGS or Elysee. The catalogue dates the order, and the specimen's date remains unverified.
 
 ### Rival 6000 and the later Sachs 6000
 
