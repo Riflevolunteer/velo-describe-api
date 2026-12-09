@@ -6638,6 +6638,8 @@ const MAKER_SPEC_IDENTIFICATIONS = {
 // Falcon generic catalogue wording named from the evidence in
 // known-catalogs/falcon.md (sister-model text, parts lists and photographs).
 const FALCON_NAMED_FITMENTS = [
+  ['1973 Falcon catalogue', 'Rear Derailleur', 'Campagnolo Velox rear', 'Campagnolo Velox 2250 rear', 4167, ['Olympic Model 78']],
+  ['1973 Falcon catalogue', 'Rear Derailleur', 'Campagnolo Valentino rear', 'Campagnolo Valentino Extra 2170 rear', 4162, ['Model E.C.74']],
   ['1970 Falcon catalogue', 'Brakes', 'Weinmann centre pull', 'Weinmann Vainqueur 999 centre pull', 7929, ['Paragon Sports Model 60', 'Paragon Sports Model 61', 'Black Diamond Model 70', 'Black Diamond Model 71', 'Model 66']],
   ['1970 Falcon catalogue', 'Brakes', 'Weinmann centre pull, quick release', 'Weinmann Vainqueur 999 centre pull, quick release', 7929, ['Olympic Model 78']],
   ['1970 Falcon catalogue', 'Brakes', 'Weinmann Q/R', 'Weinmann Vainqueur 999 centre pull, Q/R', 7929, ['San Remo Model 76']],
@@ -7284,8 +7286,10 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
             } else if (filename === '1982_miyata_spec.csv' && title === '912' && label === 'Freewheel') {
               spec.rawLabel = 'Cluster';
             }
-            if (catalogue === '1970 Falcon catalogue' && title === 'San Remo Model 76' &&
-              label === 'Headset' && part.valueText === 'Campagnolo Head Fittings') {
+            if (catalogue === '1970 Falcon catalogue' && (
+              (title === 'San Remo Model 76' && label === 'Headset' && part.valueText === 'Campagnolo Head Fittings') ||
+              (title === 'Model E.C.72' && label === 'Frame Material' && part.valueText === 'T.P. tubes (probably Tube Products Ltd)')
+            )) {
               // The frameset equipment is documented in the parts catalogue, p. 12.
               spec.sourceCatalogue = '1970 Falcon parts catalogue';
             } else if (catalogue === '1973 Falcon catalogue' && title === 'Model E.C.74' &&
