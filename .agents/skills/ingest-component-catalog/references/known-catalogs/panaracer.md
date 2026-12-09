@@ -98,6 +98,10 @@ Diamond Back's 1992 Overdrive portrait has a separately captioned tyre-and-rim i
 
 The Overdrive specification sheet names Western States Inc. as distributor and lists the 700×45 Smoke. This identifies a distributor to look for on a 1992–93 replacement-parts sheet. The component listings checked cover the 26-inch Smoke. The Bianchi Project specifications 1759 and 1776 still await a standalone source for the 700C tyre. [Overdrive specifications](https://jimlangley.net/bicycle_spec/92_93/response.html) · [MOMBAT parts listing](https://mombatbicycles.com/MOMBAT/PartsForSalePages/tires.html).
 
+**Sidewall marking and UK distributor, 2026-12-09.** The Overdrive rear-tyre close-up in MTB-News post 7 shows `Panaracer SMOKE 700×45C` on a single sidewall label. This confirms the nominal size directly on the tyre and distinguishes it from the 26×2.1 Smoke (11368). The label carries no visible order code. [Sidewall photograph](https://www.mtb-news.de/forum/attachments/db-overdrive-12-jpg.1774402/).
+
+Page 36 of the 1992 UK Diamond Back catalogue names Moore Large and Co Ltd as the exclusive UK distributor. A search for its Overdrive replacement-parts listings found the bicycle catalogue only. A 1992–93 Moore Large dealer sheet listing the tyre separately would support a component record. Live readback confirmed that 1993 Bianchi Project 7 spec 1759 and Project 5 spec 1776 both read `Panaracer Smoke 700×45C` with NULL component IDs. [UK distributor imprint, PDF p. 36](https://www.rideandrepair.co.uk/Retrobike/DiamondBack92_Catalogue_RB.pdf#page=36).
+
 ## Panaracer USA tyre and rim brochure (1997) — applied and validated 2026-11-17
 
 - Source: [manufacturer brochure, two scan sheets](https://bikalog.org/api/view/Panaracer/1999/panaracer99.pdf). Archive path says 1999, but sheet 1 prints copyright **1997 National Tire Co.**, Panaracer USA / National Tire addresses and **For 1997** sponsorship copy. USA edition with a Polish distributor stamp. No printed model part numbers. Sheet/panel references below describe the scan layout, since individual folded panels have no page numbers.
