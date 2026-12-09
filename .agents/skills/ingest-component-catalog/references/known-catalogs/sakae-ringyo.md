@@ -260,6 +260,12 @@ SR's [1994 lineup, printed p. 35](https://www.bikecatalogs.com/download/2243#pag
 The [1988 Nashbar follow-up](#1988-nashbar-cts-component-listing--2026-12-03)
 records the later retirement of 11310 and the standalone CTS evidence.
 
+### COS-350 on the 1994 Giant Cadex range — 2026-12-09
+
+Giant's German 1994 specification table pairs the COS-350 stem with the Dia-Compe SA-2 Aheadset on the CFM 2, CFM 3 and CFM 4. The PS-S 2 column also specifies the COS-350, paired with a Dia-Compe ST-2 and RockShox Quadra fork. The CFM 2 stem cell assigns 110 mm to the 16/18-inch frames and 130 mm to the 20/22-inch frames. These coded builds identify original assemblies on which to measure the steerer. [Giant Cadex, PDF p. 14, Vorbau and Steuersatz rows](https://www.mtb-kataloge.de/Bikekataloge/PDF/Giant/Giant_Cadex.pdf#page=14).
+
+Klein's 1996 component table specifies a 1⅛-inch Dia-Compe SA-2 on the Pulse II. This independently supports the proposed 28.6 mm fit for the Giant builds. Giant gives no steerer diameter, and the factory COS-350 table still prints 26.8 mm. A loose black Duo stem photographed from the side shows the casting marks `SAKAE JAPAN` and `90`. Both COS models came in 90 mm, and this view shows neither a model code nor a diameter measurement. Live readback confirmed that 12845 retains the qualified diameter wording and that neither Duo record (12844/12845) has a bike-spec link. [Klein, printed p. 32](https://www.mtb-kataloge.de/Bikekataloge/PDF/Klein/Klein1996.pdf#page=34) · [Loose stem](https://www.mtb-news.de/forum/attachments/1716932252918-jpeg.1937011/) · [SR model and extension table](https://www.mtb-news.de/forum/attachments/sr-sakae-stems-mtbs-1994-mit-duo-aus-suntour-katalog-jpg.1937325/).
+
 ### 1988 Nashbar CTS component listing — 2026-12-03
 
 [Bike Nashbar Spring 1988, p. 52 item N](https://drive.google.com/file/d/1a93988JbJO2Sn9v8pOBZB5U4Z4plTAdh/view#page=52),
