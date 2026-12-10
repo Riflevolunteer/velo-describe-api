@@ -90,20 +90,44 @@ is a Masi Team 3V. The Bottecchia photo and specification supply the Team
 | 27301 Shifters | 6109 New Success ARIS Plus, 8-speed | The down-tube lever has the dark selector ring beside the polished blade. The 2×8 gearing matches the ARIS Plus indexed option pictured on p. 87 of the review and the [type 2 specimen](https://velobase.com/Pages/ViewComponent.aspx?ID=7563121D-3CCC-466A-BEE6-A43A953623BC). |
 | 27303 Crankset | 12434 New Success ARIS road double by Thun | The recessed crank arm, round centre cap and ring cutouts match the early Sachs road double. The October review names Thun and specifies 130 mm BCD for its example. The bike photo gives no confirmed ring sizes or arm length. [Sachs trilingual group plate, scan 6](https://www.rennrad-news.de/forum/attachments/6-jpg.297412/) · [Sachs '90 group plate, PDF p. 3](https://www.rennrad-news.de/forum/attachments/sachs-komponenten-1990-pdf.297421/#page=3). |
 
-- **Front derailleur 27299.** The double cage is visible. Seek a coded
-  build sheet or a photo with a readable body marking and mount to distinguish
-  the period ARIS front from the similar 2439 and later 2431 specimens.
-- **Brakes 27302.** The side-pull calipers agree with the Modolo-built New
-  Success design from the review. Seek a caliper code or a close-up of the
-  lettering and cable adjuster to distinguish 942, 943 and 944.
-- **Freewheel 27304 and hubs 27305.** The 2×8 build matches the Sachs-Maillard
-  eight-speed threaded RGS system described on pp. 90 and 93. The review's
-  test hub is 130 mm and its sample freewheel is 12–24T. Bottecchia supplies
-  no ratios or hub code. The [2130 specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=0CC6FA38-BA54-453C-87B6-C36FF8637AD1)
-  shows a 13–23T stack. The early 3509 rear is 126 mm for six or seven speeds,
-  12433 covers only a front hub, and 11427 is documented for 1996. Seek an
-  early parts listing or a published detail that identifies the cluster and
-  the threaded hubset.
+**Variant comparison, 2026-12-11.** The original full-size Bottecchia scan,
+March 1992 *Bicisport* Vitus 992 Dural test and March 1993 Sachs price list
+narrow the candidate parts. Live readback confirmed NULL component IDs and
+the printed value `Sachs New Success` on all four specs below.
+[Bottecchia full-size p. 3](https://bhovey.com/Masi/Scans/Catalogs/Bottecchia/images/03.jpg) ·
+[*Bicisport*, pp. 110–111, 113](https://www.disraeligears.co.uk/site/bicisport_1992_march_-_vitus_992_dural.html) ·
+[Sachs 1993 order numbers](../../../ingest-component-catalog/references/known-catalogs/huret.md#march-1993-new-success-sport-orders--2026-12-11).
+
+- **Front derailleur 27299.** The full-size Team 92 image shows a polished
+  double cage and linkage resembling the Vitus close-up on p. 113. The Vitus
+  caption identifies a derailleur on a bolt-on frame tab. The Team 92 view
+  leaves the seat-tube interface obscured. The 1991 review weighed both
+  direct-mount (94 g) and clamp (106 g) versions. The 1993 list distinguishes
+  the 28.6 mm clamp AV 71.01D and direct-mount AV 71.02D. The Team 92 cage
+  marking and mount still need a readable view to distinguish these from
+  the earlier AV 66.5D/6D types and specimens 2439 and 2431.
+- **Brakes 27302.** The Team 92 rear caliper has the same side-pull arm
+  profile and a dark area above the cable stop, like the black adjuster
+  pictured on the 1991 review and 1992 Vitus calipers. The Team 92 lettering
+  is unreadable, and the adjuster and housing end lack enough detail to
+  distinguish 942, 943 and 944. The 1993 maker list gives 40–50 mm reach and
+  a caliper-only order `24 0400 103 002`. A marked caliper or keyed parts
+  drawing is needed to tie the order to a specimen.
+- **Freewheel 27304.** The 2×8 build fits the threaded Sachs-Maillard RGS
+  system in the 1991 review. Sachs listed both 12–24T, the review's ratio,
+  and 13–23T, the range shown on [specimen 2130](https://www.velobase.com/Pages/ViewComponent.aspx?ID=0CC6FA38-BA54-453C-87B6-C36FF8637AD1),
+  among its sealed champagne eight-speed options in 1993. Sutherland's
+  interchange table distinguishes pre-1992 and 1992 four-notch bodies by
+  sprocket fit. Bottecchia gives no tooth sequence or body detail, so range
+  and body generation still need evidence from this build.
+  [Sutherland's, ARIS interchange table](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=140).
+- **Hubs 27305.** The 1991 review describes one-piece cold-forged
+  Sachs-Maillard shells with sealed cartridge bearings and a 130 mm,
+  32-hole threaded rear in the test pair. Sachs' 1993 100/130 mm eight-speed
+  BSC pair `42 4500 400 221` is 36-hole, with 28-, 32- and 36-hole rear
+  hubs also separately listed. The Team 92 stock drilling and order code
+  remain open. The early 3509 rear is 126 mm for six or seven speeds,
+  12433 covers only a front hub, and 11427 is documented for 1996.
 
 **Applied on user approval, 2026-12-07.** The three specs originally read
 `Sachs New Success` with NULL component IDs. Live readback confirmed all

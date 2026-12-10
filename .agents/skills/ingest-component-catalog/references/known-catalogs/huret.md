@@ -1267,6 +1267,37 @@ errors and no findings on the corrected bike spec. Temporary SQL and the
 application snapshot/check script were removed after validation; the earlier
 disposable downloads/comparison files were already removed.
 
+## March 1993 New Success Sport orders — 2026-12-11
+
+Sachs *Zubehör-Preisliste* **100.52/8 D**, effective 1 March 1993, lists
+New Success Sport on printed pp. 4–5 (`03.jpg` and `04.jpg`) and eight-speed
+ARIS freewheels on p. 26 (`25.jpg`). The selected entries below distinguish
+the parts compared for the 1991 Bottecchia Team 92.
+[Archived Sachs scans](https://web.archive.org/web/20151011012357id_/http://www.karstilo.net/hpvs-fahrrad/fichtel-sachs-sram/naben-uebersicht.html?file=files/karstilo/hpv/sachs_sram/sachs_93/sachs_93.zip).
+
+| Page | Sachs order | Specification |
+|---|---|---|
+| 4 | `71 1100 403 201` | AV 71.01D double front derailleur, 28.6 mm clamp |
+| 4 | `71 1100 405 201` | AV 71.02D double front derailleur, direct mount |
+| 5 | `24 0400 103 002` | Front and rear calipers, 40–50 mm reach, sold without levers or silver cable set |
+| 5 | `42 4500 400 221` | Eight-speed BSC hub pair, 36 holes, 100 mm front and 130 mm rear, cartridge bearings and quick release |
+| 5 | `42 4500 403 427/428/429` | Separate 130 mm eight-speed quick-release rear hubs, with 36, 32 and 28 holes respectively |
+| 26 | `66 4600 411 205` | Eight-speed BSC ARIS RGS, sealed champagne finish, 12/13/14/15/17/19/21/24T |
+| 26 | `66 4600 411 211` | Eight-speed BSC ARIS RGS, sealed champagne finish, 13/14/15/16/17/19/21/23T |
+
+The adjacent seven-speed hub pair is 126 mm rear, order `42 4500 400 217`.
+The October 1991 *Bicycle Guide* table gives 32 holes for its 130 mm
+threaded sample. The 1993 documentation provides a comparison for that
+earlier system and a ratio match for specimen 2130. It gives no cross-reference
+to specimen 2130, the 1996 hub 11427 or Bottecchia's original build.
+[1991 review, pp. 90 and 93](https://www.bikeforums.net/classic-vintage/1300689-equipment-product-review-1991-sachs-new-success-road-group.html) ·
+[Team 92 fitment comparison](../../../ingest-bike-specs/references/known-catalogs/bottecchia.md#team-92-new-success-fitments--2026-12-07).
+
+A seller listing identifies an English Sachs accessories catalogue as 1992.
+The indexed captions identify a New Success Sport plate and freewheel pages.
+The interior images were inaccessible, so the date and order numbers remain
+unverified. [English catalogue lead](https://www.ebay.com/itm/188979471232).
+
 ## Sachs Programma ’95, Dutch/Benelux edition — applied and validated 2026-12-07
 
 The [Bike Catalogs scan](https://www.bikecatalogs.com/document/2607) has 28 PDF pages. The cover reads _Programma ’95_ and the back gives order number `30 4200 076 003`. The relocated contents page (PDF p. 19) lists the programme through printed p. 42. Printed pp. 7 and 25 survive at PDF pp. 6 and 18. The surviving coded group plates are New Success MTB (PDF pp. 21–23, printed pp. 30–31 and the right foldout panel) and New Success Sport (PDF pp. 25–27, printed pp. 38–39 and the right foldout panel). The catalogue's 3×7, geared-hub, 6000, 5000/3000 and 7000 Sport sections are missing from this scan. The named chain and component technology descriptions are covered by PDF pp. 7–18.
