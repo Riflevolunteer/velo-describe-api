@@ -41,7 +41,7 @@ Use the [9 December audit notes](.agents/skills/ingest-bike-specs/references/kno
 
 Reopen these when the specified material becomes available. Compare markings, construction or dates against the existing candidates. Use the [bike-spec link evidence rule](.agents/skills/audit-data-quality/SKILL.md#evidence-required-to-verify-a-bike-spec-link) when verifying fitment. Other specimen leads can help narrow the candidates.
 
-- **Campagnolo seven-speed cassette (1183).** Seek a factory end label or parts key identifying the complete 14–26T steel set and its group designation. [Xenon and Athena tables and specimen markings](.agents/skills/ingest-component-catalog/references/known-catalogs/campagnolo.md#seven-speed-cassette-1183-and-the-xenon-attribution--2026-12-09).
+- **Campagnolo seven-speed cassette (1183).** Seek a 1990–91 seven-speed order sheet or factory end label with the complete 14–26T sequence and set code, or photographs of the loose sprockets showing their markings and splines for comparison. [Specimen and catalogue comparison](.agents/skills/ingest-component-catalog/references/known-catalogs/campagnolo.md#seven-speed-cassette-1183-and-the-xenon-attribution--2026-12-09).
 
 - **Shimano Dura-Ace EX cassette (1210).** Seek a Shimano order sheet or original box end label pairing a factory code with the complete six-speed 13–23T set. [Cassette and freewheel comparison](.agents/skills/ingest-component-catalog/references/known-catalogs/shimano.md#distinguishing-the-ex-cassette-from-the-dura-ace-freewheel).
 
