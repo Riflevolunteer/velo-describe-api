@@ -288,8 +288,10 @@ and the published photo leaves the sprocket interface unidentified.
 
 Keep the GPX crank, sprocket and hub specs **27368–27370** unlinked. The
 published bike photo supports a GPX double with seven rear sprockets.
-The available views leave the crank generation and the rear sprocket
-interface unresolved. [Catalogue comparison](known-catalogs/bottecchia.md#europa-95-gpx-crankset-sprockets-and-hubs--2026-12-07).
+The maker lists two crank generations with similar construction and the
+same 13–24T sequence for both rear interfaces. The bike photo leaves the
+crank marking and rear interface unresolved.
+[Catalogue comparison](known-catalogs/bottecchia.md#europa-95-gpx-crankset-sprockets-and-hubs--2026-12-07).
 
 ## Bottecchia US September 1972
 

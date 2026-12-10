@@ -1466,13 +1466,40 @@ The 1991 SL/Radius hub codes and XP Microlite codes need comparison with
 uncoded or later specimens. Matching order number 62189003 identifies 11090
 with the recessed rear BA-FT50-N. The other FT caliper variants are separately
 numbered on the 1991 page.
-Suffix differences on SL-BC00 and FH-GP00 still need a maker crosswalk.
+Suffix differences on SL-BC00 still need a maker crosswalk. The [GPX
+stock-number comparison](#gpx-seven-speed-freehub-stock-numbers--2026-12-11)
+covers the FH-GP00 seven-speed suffixes.
 Matching order numbers settle the FT50 shifter suffixes and the FW-AL10-K6/K6R
 freewheel alias. The applied updates are in the reconciliation above.
 
 SL-CD00 crosswalk verified 2026-11-28. The seven-speed right lever is `SL-CD00-R7U` in 1990 p. 26 and `SL-CD00-R7` in 1991 p. 24. Both give stock code 32209571, pair it with left lever `SL-CD00-L` (32209701), and specify a 23.8–24.2 mm clamp and 185 g per pair. This attests the seven-speed option in component 6268 through 1991. The distinct six-speed `SL-CD00-R6R` (32209561) is shown on 1990 p. 26. [1990 maker scan](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1990_-_page_26.html), [1991 maker scan](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1991_-_page_24.html).
 
 Applied and verified on 2026-11-28. Component 6268 now spans 1990–1991 and records `SL-CD00-R7` in its title, description and search text. Component source 385 still covers the original six- and seven-speed entries. The separate SL-CD01 pair (6269) is listed for 1992. Replay changed zero rows and the SunTour shifter near-duplicate report found zero candidates before and after. [Axis fitment and validation](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#axis-command-shifter-review--2026-11-28).
+
+#### GPX seven-speed freehub stock numbers — 2026-12-11
+
+SunTour prints `FH-GP00-7U` on 1990 p. 26 and `FH-GP00-7` on 1991 p. 20.
+The same four stock numbers and drilling/spacing combinations identify
+the seven-speed offering under both suffixes.
+[1990 p. 26](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1990_-_page_26.html) ·
+[1991 p. 20](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1991_-_page_20.html).
+
+| Stock number | Drilling | Rear spacing |
+|---|---|---|
+| 47539928 | 32H | 126 mm |
+| 47539934 | 36H | 126 mm |
+| 47539930 | 32H | 130 mm |
+| 47539936 | 36H | 130 mm |
+
+Both pages specify skewers 50249177 and 50249179 for 126 and 130 mm,
+respectively. The catalogue weight for the 36H/126 mm version reads 448 g
+in 1990 and 445 g in 1991. The 1990 page also repeats 47539930 under
+the separate six-speed FH-GP00-6R. Use the model and speed count alongside
+this stock number. Live readback confirmed **11101** still carries only the
+1990 suffix and year, and **11102** is the separate six-speed record.
+The matching seven-speed entries support adding the 1991 suffix and
+attestation to 11101. The Europa 95 hub fitment still needs a view of its
+rear interface. [Bottecchia comparison](../../../ingest-bike-specs/references/known-catalogs/bottecchia.md#europa-95-gpx-crankset-sprockets-and-hubs--2026-12-07).
 
 To reverse the component update, guard on the applied title, description, search text, dates and source. Restore `year_to` to 1990 and the prior text fields below. Restore the linked Axis spec to NULL before shortening the date.
 

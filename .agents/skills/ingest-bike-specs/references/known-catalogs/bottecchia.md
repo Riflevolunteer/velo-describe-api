@@ -266,29 +266,41 @@ values and NULL links and set 27353's label and raw label to `Freewheel`.
 The Europa 95 (article `0538 600`, bike **1575**, source **629**) lists
 `SunTour GPX 14 V` across the crankset, sprockets and hubs. The photo shows
 a silver five-arm crank with two dark rings, supporting a 2×7 GPX build.
-Live readback found `SunTour GPX` with NULL links on crankset **27368**,
-Freewheel **27369** and hubs **27370**.
-[Bottecchia p. 5](https://bhovey.com/Masi/Scans/Catalogs/Bottecchia/pages/05.htm).
+Live readback on 2026-12-11 confirmed `SunTour GPX` with NULL links on
+crankset **27368**, Freewheel **27369** and hubs **27370**. The full-size
+scan and the 2velo copy show the same drive-side photograph.
+[Bottecchia p. 5](https://bhovey.com/Masi/Scans/Catalogs/Bottecchia/images/05.jpg) ·
+[2velo copy](https://2velo.com/wp-content/uploads/2015/05/053-scaled.jpg).
 
-- **Crankset.** SunTour introduced the CW-GP10 PoweRing double (**11099**) in
-  its 1990 catalogue and lists it again for GPX in 1991. It is the period
-  candidate. The bicycle photo also resembles the earlier dark-ring
-  CW-GP00 (**1984**). The PoweRing marking and part number are illegible,
-  so the photographed crank supports the GPX double family only.
+- **Crankset.** The photo shows a silver five-arm spider, a round dust cap
+  and a dark outer ring with narrow cutouts. Both maker illustrations show
+  this construction. The 1989 CW-GP00 (**1984**) uses stock **51649925** for
+  its 170 mm, 52/42T round-ring set. The 1990 and 1991 CW-GP10 PoweRing
+  double (**11099**) uses **51649825** for the same length and tooth counts.
+  The CW-GP10 is the leading period candidate. Its marked outer ring is
+  visible on the SunTour group plate. The Bottecchia image leaves the ring
+  lettering and crank stamp unreadable.
   [SunTour 1989 p. 13](https://www.equusbicycle.com/bike/suntour/Suntour-GPX-page-1.jpg) ·
   [SunTour 1990 p. 25](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1990_-_page_25.html) ·
-  [SunTour 1990 p. 26](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1990_-_page_26.html).
-- **Sprockets and hubs.** SunTour's 1991 GPX page offers both the
-  HB-GP00-F/R threaded hub pair (**3607**) with black FW-AL10-K7 freewheel
-  (stock 15079703, 13–24T, 415 g) and the FH-GP00-7 freehub with black
-  CS-AP00-K7 cassette. The same four freehub stock numbers appear under
-  FH-GP00-7U in 1990 (**11101**, currently dated 1990 only). The bike
-  photo hides the sprocket interface. Bottecchia also uses `ruota libera`
-  for the cassette-equipped Competizione on this page. The seven-speed
-  count fits both configurations. Freewheel record **7994** carries the
-  FW-AL10-K7 code and describes the 13–28/30T variants.
-  [SunTour 1991 p. 20](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1991_-_page_20.html) ·
-  [SunTour 1990 p. 26](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1990_-_page_26.html).
+  [SunTour 1990 p. 26](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1990_-_page_26.html) ·
+  [SunTour 1991 p. 20](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1991_-_page_20.html).
+- **Sprockets and hubs.** SunTour's 1991 GPX page gives the identical
+  **13/14/15/17/19/21/24T** sequence for the black FW-AL10-K7 threaded
+  freewheel (15079703, 415 g) and the black CS-AP00-K7 cassette (13T top
+  code 47179703, 257 g). The 126 mm HB-GP00-R threaded rear and common
+  HB-GP00-F front are represented by **3607**. The FH-GP00-7 cassette rear
+  shares all four drilling and spacing orders with 1990's FH-GP00-7U
+  (**11101**). Freewheel record **7994** describes other ratios under the
+  same freewheel code. Cassette record **12888** covers the 12–28T version.
+  Bottecchia uses `ruota libera` for the cassette-equipped Competizione on
+  this page too. The Europa 95 rear dropout obscures the cluster centre.
+  The maker photo shows the threaded freewheel's recessed remover
+  interface and the cassette's open centre. SunTour's conventional
+  seven-speed cassette uses a threaded smallest cog over a splined body.
+  A drive-side view with the wheel out or the cluster removed would show
+  which interface is fitted. [SunTour 1991 p. 20](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1991_-_page_20.html) ·
+  [SunTour technical tips, PDF p. 23](https://sscycleworks.com/galleries/bike-museum/SunTour-Notes.pdf#page=23) ·
+  [Freehub stock-number comparison](../../../ingest-component-catalog/references/known-catalogs/suntour.md#gpx-seven-speed-freehub-stock-numbers--2026-12-11).
 
 ## US edition III, September 1972 — loaded 2026-11-17
 
