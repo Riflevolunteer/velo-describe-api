@@ -398,6 +398,7 @@ Leave the 1981 Rekord 748 stem and front/rear derailleurs (6525/6527/6528) and t
 - **1981 Bianchi Sprint/81 and Rekord Stradas**, specs **6547/6564/6581**. Retain the printed Regina Extra 14–28T five-speed and leave the link NULL. The ratio rules out Scalare 8171. Standard Extra/Corsa and Extra BX remain possible. Reopen on a build list or a published view identifying the fitted freewheel body. [Catalogue evidence and applied correction](known-catalogs/cross-catalog-notes.md#bianchi-and-raleigh-guarded-corrections--applied-2026-12-02).
 
 - **1987 Bianchi Limited and Squadra**, specs **1256/1276**: N600 does not identify MF-6208-6 or rule out a cassette. Links cleared; bike-scoped NULL overrides retain the decision. The Squadra's printed 24–24T is preserved with an as-printed qualifier. [Evidence](known-catalogs/bianchi.md#squadra-freewheel-source-text--review-2026-11-27).
+- **1990 US Bianchi Nyala, spec 7022.** Keep the printed black SunTour AccuShift Plus 14–28T seven-speed cassette unlinked. The K.K. hubs and visible cluster provide no model code, and 1216 records 12T or 13T top cogs. [Applied correction](known-catalogs/bianchi.md#nyala-data-quality-review--2026-12-11).
 
 - **1982 Aero Miyata, spec 20825:** the 1982 catalogue specifies a seven-sprocket Dura-Ace EX Uniglide cassette. The [fitment-only removal](#fitment-only-component-removals) retired 12880 and restored the scoped NULL override. [Evidence](known-catalogs/cross-catalog-notes.md#aero-miyata-cassette-configuration--applied-2026-11-28).
 

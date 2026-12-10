@@ -344,7 +344,7 @@ At baseline, four cassette specs linked to 1216. The record combines silver S7 a
 
 - **1991 US Axis 26514:** propose linking the silver S7 family record 1222. Bianchi names XC-Comp hubs and a seven-speed 12–28T cassette. SunTour lists 12/14/16/18/21/24/28T silver CS-AP00-S7 stock 47179802 with the FH-XC00-7, already the bike’s rear-hub link 26512 → 12229. XC-Pro lists the same cassette and stock code in 1991. The 1990 XC-Pro and XC-Comp pages list silver CS-AP00-S7U under that stock number. Document both codes and both groups on 1222, keeping it a model-family record because its existing 1990 Project 7 and Grizzly links specify 12–30T. [Bianchi US 1991, PDF p. 14](https://www.bikecatalogs.com/download/2798#page=14) · [SunTour XC-Comp 1991, p. 9](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1991_-_page_9_main_image.jpg) · [SunTour XC-Pro 1991, p. 6](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1991_-_page_6_main_image.jpg) · [SunTour 1990, pp. 10](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1990_-_page_10_main_image.jpg) and [12](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1990_-_page_12_main_image.jpg).
 - **1990 Osprey 7002:** propose linking 1224 at model level after adding the black X-1 and XCE listings to its description and broadening the XCD 6000 title. Bianchi gives X-1 36H hubs and a black seven-speed 12–30T cassette. SunTour pairs a black CS-AP00-K7U, stock 47179702, with its FH-AT00-7U X-1 and XCE freehub and prints the same code and stock number in silver under XCD 6000. The Osprey ratio is from Bianchi. SunTour’s X-1 cassette listing gives neither a tooth sequence nor a specific ratio for the stock code on that page. Preserve the 1989 Axis link and the 1990 silver XCD attestation. This supersedes treating 1224 as a silver-only listing. [SunTour 1990 XCD, p. 14](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1990_-_page_14_main_image.jpg) · [X-1, p. 15](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1990_-_page_15_main_image.jpg) · [XCE, p. 16](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1990_-_page_16_main_image.jpg).
-- **1990 Nyala 7022:** Bianchi specifies a black 14–28T seven-speed cassette, K.K. 36H hubs and SunTour XCT shifting. SunTour’s XCT page normally pairs the group with threaded FW-AL10-K7U and FW-AL10-K6R freewheels. An OEM parts list or identified original cassette and rear hub is needed to choose a cassette code. [SunTour XCT 1990, p. 17](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1990_-_page_17_main_image.jpg).
+- **1990 Nyala 7022:** Bianchi specifies a black 14–28T seven-speed cassette, K.K. 36H hubs and SunTour XCT shifting. SunTour’s XCT page normally pairs the group with threaded FW-AL10-K7U and FW-AL10-K6R freewheels. An OEM parts list or identified original cassette and rear hub is needed to choose a cassette code. The [December audit](#nyala-data-quality-review--2026-12-11) restored the printed value and cleared the link. [SunTour XCT 1990, p. 17](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1990_-_page_17_main_image.jpg).
 - **1990 Eros 7208:** Bianchi specifies a black 13–23T seven-speed cassette, AT00 32H hubs and Radius shifting. The 1990 Radius page pairs FH-AT00-7U with a silver S7U. Its 13–23T example belongs to a threaded freewheel. The adjacent Edge page lists the silver K7U with the same hub. The 1992 Radius page lists black K7 and gives other example ratios. An OEM parts list or marked original Eros cassette is needed to verify the code. [SunTour Radius 1990, p. 27](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1990_-_page_27_main_image.jpg) · [Edge 1990, p. 28](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1990_-_page_28_main_image.jpg) · [Radius 1992, p. 24](https://www.equusbicycle.com/bike/suntour/catalog92/pdf/Suntour1992%20-%200014.pdf).
 
 On approval, repointed Axis 26514 from 1216 to 1222 and Osprey 7002 from 1216 to 1224, with bike/year-scoped generator overrides. Both component titles and descriptions now cover their documented catalogue variants. Their groups are NULL because the manufacturer lists each across multiple groups. The existing year bounds were retained. The current source for 1222 is 509, which supplies the 1991 S7 details. Earlier S7U evidence is recorded above and 1224 retains source 385.
@@ -1337,6 +1337,61 @@ Shimano 600 candidates include 3539 FH-6208 rear/HB-6207 front and 7551 conventi
   RD-1050 4449, so the bare 'shimano 105' Golden Arrow range never reached
   it. Every 105 part on it is a 1050 row; "Shimano 105 14-24T" freewheel
   stays unlinked (no 105 freewheel row).
+
+### Nyala data-quality review — 2026-12-11
+
+Reviewed the US Nyala, bike **390**, source **168**, against the model portrait
+and specification tables. The live bike and the CSV agree with the printed
+Performance category, four sizes, Sierra Blue and White finishes, and
+approximate 30 lb weight. All 20 live specs have source 168 and distinct
+labels. The integrity report found zero errors and no findings for bike 390
+or specs 7011–7030. The baseline generator comparison agreed with all 352
+loaded specs for the 1990 US catalogue.
+[Bianchi PDF p. 12](https://www.bikecatalogs.com/download/2797#page=12) ·
+[pp. 21–22](https://www.bikecatalogs.com/download/2797#page=21).
+
+| Live spec and link | Fitment evidence |
+|---|---|
+| 7016 → 11074 | Bianchi names XCT Balance Response brakes. SunTour's 1990 XCT page lists CT-XT00 as the cantilever. |
+| 7017 → 11072 | Bianchi names the XCT derailleur group. SunTour lists FD-XT00-GXH as its XCT front. |
+| 7019 → 6305 | The Bianchi portrait caption names X-Press and the drivetrain has seven rear sprockets. SunTour lists SL-PP00-R7U and SL-PP00-L under XCT. |
+| 7020 → 11076 | Bianchi names the SR XCT 48/38/28T crank. SunTour lists the same combination on CW-XT00. |
+| 7023 → 1419 | Bianchi explicitly names AP10 and describes it as black. SunTour's 1991 CH-AP10 listing describes silver and black plates. The link identifies the model and the bike value preserves Bianchi's finish wording. |
+| 7028 → 8444 | Bianchi names silver Araya MP-22 rims. The catalogue and component record cover the 26-inch fitment. |
+
+The 1990 XCT component list supports the brake, front, controls and crank
+identifications above. [SunTour 1990 p. 17](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1990_-_page_17_main_image.jpg) ·
+[SunTour 1991 XC-Pro CH-AP10 listing, p. 6](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1991_-_page_6_main_image.jpg).
+
+**Cassette correction applied on user approval.** Bianchi prints a black SunTour AccuShift
+Plus 14–28T seven-speed cassette and K.K. alloy 36H quick-release hubs.
+The previous value added `CS-AP00-S7` and linked to **1216**, a combined S7/K7
+record with 12T or 13T top cogs. The 1991 and 1992 GPX/Radius tables likewise
+list black K7 options with 12T or 13T tops. SunTour’s 1990 XCT page lists
+threaded freewheels, and the Bianchi photo obscures the Nyala cluster centre.
+Spec **7022** now reads `SunTour AccuShift Plus black 14-28T 7-speed` with
+a NULL component link and retains its Cassette label, raw label and source.
+The scoped 1990 Nyala generator identification carries the same decision.
+To reverse, restore the previous value
+`SunTour CS-AP00-S7 AccuShift Plus black 14-28T 7-speed`, link 1216 and its
+generator identification under the applied-row guard.
+[Bianchi PDF p. 22](https://www.bikecatalogs.com/download/2797#page=22) ·
+[SunTour GPX p. 20](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1991_-_page_20.html) ·
+[SunTour Radius p. 24](https://www.equusbicycle.com/bike/suntour/catalog92/pdf/Suntour1992%20-%200014.pdf).
+
+The guarded update changed one row, and replay changed zero. Readback
+verified the new value and the other 19 Nyala specs plus Eros cassette
+7208 against the preflight snapshot. The generator and live database
+comparison covered 121 catalogues and 25,397 specs and reproduced the
+14 pre-existing differences. The database integrity report found zero
+errors, and all 14 test files passed.
+
+The unlinked 7018 rear remains unresolved between direct-mount
+RD-XT00-GXB and RD-XT10-GXB. The printed TH-305C on 7013 remains intact
+after removal of fitment-only component 12231. The other unlinked
+equipment values were compared with the table. No supported new links
+were found. [XCT comparison](../../../ingest-component-catalog/references/known-catalogs/suntour.md#xct-fitment-and-1991-technical-chart-follow-up--2026-11-28) ·
+[TH-305C record history](../../../ingest-component-catalog/references/known-catalogs/tange.md#coded-headset-fitments--applied-and-validated-2026-11-21).
 
 ## 1978 Bianchi — `1978_bianchi_spec.csv` (7 bikes, 102 specs, 36 linked)
 

@@ -34,6 +34,14 @@ affected headset duplicate checks found no new candidates. To reverse,
 remove the added overrides and clear the exact links above before checking
 references to the new rows.
 
+**Live follow-up, 2026-12-11.** The later
+[fitment-only removal](cross-catalog-notes.md#fitment-only-removal-applied-and-validated)
+removed 12230–12235. Live readback confirmed the Nyala 7013 and Forza
+7219 still contain `TH-305C` with NULL component links and source 168.
+Bianchi's p. 21 names the code on both bikes. A standalone maker or period
+dealer headset listing is needed to restore a component record.
+[1990 Bianchi PDF p. 21](https://www.bikecatalogs.com/download/2797#page=21).
+
 - JBM "Japan's Top Bicycle Parts Makers" (July 1974, data_source 271): 4 bottom brackets added (Unit Hanger, R-401, TS-401, JL-401); MA-60 and Falcon headsets dated 1974. Full entry in cross-catalog-notes.md.
 
 ## Cleanup 2026-11-01 (no catalogue): Tange-Seiki brand merged into Tange

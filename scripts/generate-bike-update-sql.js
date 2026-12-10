@@ -6912,7 +6912,7 @@ const BIANCHI_NAMED_FITMENTS = [
   ['1990 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide silver 13-23T 7-speed', 'Shimano CS-HG90 Hyperglide silver 13-23T 7-speed', 1202, ['Virata']],
   ['1990 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide silver 13-23T 8-speed', 'Shimano CS-7401 Hyperglide silver 13-23T 8-speed', 1208, ['Proto']],
   ['1990 Bianchi catalogue', 'Cassette', 'SunTour AccuShift Plus black 13-23T 7-speed', 'SunTour CS-AP00-S7 AccuShift Plus black 13-23T 7-speed', 1216, ['Eros']],
-  ['1990 Bianchi catalogue', 'Cassette', 'SunTour AccuShift Plus black 14-28T 7-speed', 'SunTour CS-AP00-S7 AccuShift Plus black 14-28T 7-speed', 1216, ['Nyala']],
+  ['1990 Bianchi catalogue', 'Cassette', 'SunTour AccuShift Plus black 14-28T 7-speed', 'SunTour AccuShift Plus black 14-28T 7-speed', null, ['Nyala']],
   ['1990 Bianchi catalogue', 'Freewheel', 'Shimano Hyperglide black 14-28T 6-speed', 'Shimano MF-HG20 Hyperglide black 14-28T 6-speed', 7603, ['Ocelot']],
   ['1990 Bianchi catalogue', 'Pedals', 'Ofmega Quattro', 'Ofmega Vantage (Quattro)', 3885, ['Campione d\'Italia']],
   ['1991 Bianchi (US) catalogue', 'Cassette', 'Shimano Hyperglide 13–23T 7-speed cassette', 'Shimano CS-HG90 Hyperglide 13–23T 7-speed cassette', 1202, ['Virata']],

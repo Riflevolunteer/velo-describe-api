@@ -33,7 +33,7 @@ Verify bike-spec links using text or identifiable visual evidence in a catalogue
 - [ ] **1989 Peugeot Anjou (Netherlands), wheels (17265/17267).** Find a dealer build sheet or published wheel detail identifying the front hub, the rear hub’s spoke-hole count and the Helicomatic freewheel body. Compare the body with the six-speed 600 SH and 700 SH.
 - [ ] **1991 Colnago Superlativ 91 Oversize, Deore XT parts (20083/20086/20088).** Find a coded build list or published close-ups showing the rear derailleur cage length, cantilever arm profile and pedal body. Compare with the options in Shimano’s 1991 table.
 - [ ] **1980 Motobécane Team Champion (US), brakes and derailleurs (24024/24026/24027).** Find a parts sheet or published close-ups showing the 4061 caliper revision, Nuovo Record front band and cage openings, and rear spring and rivets.
-- [ ] **1990 Bianchi Nyala (US), cassette (7022).** Find a model-specific parts sheet or published view identifying the cassette as S7 or K7 on the K.K. rear hub. [Cassette comparison](.agents/skills/ingest-bike-specs/references/known-catalogs/bianchi.md#s7--k7-cassette-record-1216-fitment-review--2026-11-29).
+- [ ] **1990 Bianchi Nyala (US), cassette (7022).** Seek a coded OEM sheet or a published drive-side detail identifying the 14T top sprocket and K.K. rear hub interface. [Nyala data-quality review](.agents/skills/ingest-bike-specs/references/known-catalogs/bianchi.md#nyala-data-quality-review--2026-12-11).
 
 Use the [9 December audit notes](.agents/skills/ingest-bike-specs/references/known-catalogs/cross-catalog-notes.md#random-bike-spec-link-audit--2026-12-09) for the original model pages and the distinguishing features to check.
 
