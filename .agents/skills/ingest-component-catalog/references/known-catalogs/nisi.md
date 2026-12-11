@@ -1,5 +1,22 @@
 # Nisi catalogs processed so far
 
+## Component title and description review — 2026-12-11
+
+Reviewed all 47 Nisi records (brand 509). The [c. 1977 Sport and Bambino listings](#nisi-cerchi-in-lega-leggera-di-alluminio-catalogue-c-1977-gipiemmecom-data_source-415) support retaining the catalogue model wording, sizes and codes. Eyelet and front-disc qualifiers distinguish configurations. The 00120 specimen and [c. 1985 Pista table](https://gipiemme.com/wp-content/uploads/2023/11/NISI-Catalogo-1985.pdf#page=10) distinguish 00120 Pista Speciale from 00130 Pista m.20. The wording about 00130 remains in 5138, and the full 00219 L code and comparison to 00219 Laser remain in 9230. The uncertain Sport Toro Stretto attribution in 5145 remains explicit.
+
+Removed redundant maker and model text from 16 descriptions. On 9231–9240 and 9483–9484, `TITLE, Italy. Specification` became `Italian specification.` To restore those descriptions, replace `Italian ` with the exact title followed by `, Italy. `, capitalize the first letter of the specification and remove the closing full stop. For the four other edits, the full restoration values follow.
+
+| ID | Previous description | Applied description |
+| --- | --- | --- |
+| 5126 | `Nisi (no eyelets), Italy, 440 grams` | `Italian rim, 440 g.` |
+| 5130 | `Nisi Contender, Italy, 489 grams` | `Italian rim, 489 g.` |
+| 5135 | `Nisi HR22, Italy, 556 grams` | `Italian rim, 556 g.` |
+| 5138 | `Alloy tubular track rim, 00120 Pista Speciale; 280g, 19mm, smooth countersunk drilling with washers. Distinct from 00130 Pista m.20 (350g/20mm).` | `Alloy tubular track rim, 280g, 19mm, smooth countersunk drilling with washers. Distinct from 00130 Pista m.20 (350g/20mm).` |
+
+The eight country-only records (5125, 5127, 5128, 5137, 5139, 5141, 5147 and 6977) retain their original wording until specifications can be sourced. These records contain no usable specification text beyond the title and country.
+
+The guarded live update affected exactly 16 rows and zero on replay. Readback across all 47 records confirmed the 16 descriptions, titles and source references. The changed rows still have zero bike links, and the eight existing Nisi bike links still point to the same four component IDs. The SQL assigned only `description`. All 14 test suites passed.
+
 ## 5138/5145 original-specimen review — 2026-11-18 (applied and validated)
 
 Completed the bounded original-gallery comparison against maker sources
