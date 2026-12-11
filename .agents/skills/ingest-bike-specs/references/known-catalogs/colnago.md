@@ -745,6 +745,19 @@ The specs below now link to **7012** `Campagnolo 0104011, Super Record
 - The 1986 Master Krono S.R. (**5530**) is left on 2313. Its frame, `Telaio
   Master Krono`, has no frameset page in the 1986 catalogue. The 1987 Master
   Krono page supports only the 1987 bike.
+  - **Source hunt, 2026-12-11, read-only.** No 1986 Master Krono evidence was
+    found, so 5530 stays on 2313. The 1986 p. 9 text describes the frame only as
+    `Telaio Master Krono Columbus Gilco design con tubo piantone diritto o
+    sagomato`. The 1986 Master frameset page (p. 19) covers the standard
+    Master frame, not the Krono with its straight or shaped seat tube. In
+    [Ebykr's 1024 px p. 9 scan](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1986-colnago-catalogo-generale-p09.jpg)
+    the front mechanism is only a few pixels across, so the mount cannot be
+    read. The labibledu 1986 page embeds a 24-image copy from
+    bibibike.forumserv.com. That forum is defunct, and the Wayback availability
+    API has no capture of those images. Bikalog has no 1985 or 1986 Colnago
+    PDF. The four Steel Vintage Master Krono specimens, read from Wayback copies
+    because the live site returned 503, are 1988, c. 1991 Olympic, late-1980s
+    Ghibli and 1994–95 builds. None is a 1986 frame.
 - The shared Super/Superissimo complete-bike portrait (1987 scan 17) is too
   small to show the mount. The frameset text settles it without the portrait.
 
