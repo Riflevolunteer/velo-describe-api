@@ -80,6 +80,12 @@ Targeted English and Japanese searches for Sansin ET-Q / ET-QS, Raleigh OEM hubs
 
 **Follow-up, 2026-12-05:** Ebykr's full-text search returned no document for `ET-Q` or `ET-QS`. Its transcriptions of the Bridgestone 1985 and 1986, Fuji 1985 and 1986, Cannondale 1986, Falcon c. 1986, Panasonic 1988 and Miyata 1986 catalogues name Sansin or Sunshine hubs without either code. The recovered [1984 and 1990 Brügelmann text](../source-hunts.md#brügelmann-missing-editions--2026-11-19-source-hunt) has no ET-Q entry. English and Japanese web searches returned nothing relevant. No database changes.
 
+### Fuji ET axle specifications and trade guide holdings — 2026-12-11
+
+Fuji's 1985 catalogue No. 15 names Sansin **ET** on both wheels of the Allegro. It specifies quick release on the front and medium-flange alloy on the rear. The 1986 catalogue No. 16 gives a more precise comparison. Its Allegro has sealed alloy ET hubs with quick release front and rear. Its Boulevard also has sealed alloy ET hubs, with quick release in front and a bolt-on axle at the rear. Fuji therefore used the bare ET designation for two different sealed rear axle configurations in the same edition. None of these three pages prints ET-Q or ET-QS or defines the suffixes. The original scans are saved in `bike_specs/_sources/sansin-et/`. [1985 Allegro, scan 23](https://phaven-prod.s3.amazonaws.com/files/image_part/asset/2403411/fMk4DxDEe5O8TbrCs6_oszFaNkQ/1985_23_Allegro_and_Allegro_L.jpg) · [1986 Allegro, scan 17](https://phaven-prod.s3.amazonaws.com/files/image_part/asset/2403445/qcVnmDGXVmHRRPz_JapBRI_WlTA/1986_17_Allegro_and_Allegro_L.jpg) · [1986 Boulevard, scan 13](https://phaven-prod.s3.amazonaws.com/files/image_part/asset/2403441/rni6Fk3vI1TNQBUnp3YyfBgHMnQ/1986_13_Boulevard_and_Boulevard_L.jpg).
+
+English and Japanese searches for a contemporary parts key or labelled specimen yielded no source explaining the S in Raleigh's ET-QS. The Bicycle Culture Center lists the 1984 and 1985 editions of *Japan’s Bicycle Guide* under registration numbers **30638** and **30639** respectively. The public holdings list identifies the volumes only. Their coverage of Sansin hubs still needs inspection. Raleigh specs **3448, 3468 and 3488** therefore still lack a verified mapping. [Library holdings, PDF p. 69](https://cycle-info.bpaj.or.jp/file_upload/100080/_main/100080_01.pdf#page=69).
+
 ## SunShine Hubs for Bicycles, Catalog-3 (Jan 1981) (Reminiscence Part 89, 8 pages)
 
 - `data_source` 233, label "SunShine Hubs for Bicycles Catalog-3 (Jan 1981)". Source:
