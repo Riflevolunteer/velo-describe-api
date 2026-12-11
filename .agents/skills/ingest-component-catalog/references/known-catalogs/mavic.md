@@ -1,5 +1,46 @@
 # Mavic catalogs processed so far
 
+## 2003 Technical Manual — component reconciliation, 2026-12-11
+
+**Applied and validated, source 652.** The [English 44-page manual](https://cdn.shopify.com/s/files/1/0807/5697/files/Mavic_2003.pdf?v=1592413146) is an annual update. Printed p. 5 shows the wheel range, pp. 7–14 give product specifications, p. 15 gives freehub compatibility, and pp. 31–32 give the rim range and new profiles. The service, maintenance and accessory pages identify parts for those products. The date fields record catalogue availability.
+
+| Page | New ID | Component | Identifying evidence |
+| --- | --- | --- | --- |
+| 8 | 13131 | Speedcity (2003) | M25400/01, 135 mm rear, rim or disc brakes, 865/1095 g. |
+| 10 | 13132 | Crossmax SL | M25000/01, UST rim-brake wheels, 650/820 g. |
+| 11 | 13133 | Crossmax SL Disc (2003) | M25100/01, UST disc wheels, 770/915 g. |
+| 12 | 13134 | Crossmax XL | M25200/01, UST rim-brake wheels, 730/885 g. |
+| 13 | 13135 | Crossmax XL Disc | M25300/01, UST disc wheels, 860/945 g. |
+| 14 | 13136 | Deemax UST (2003) | M24800/01, FTS-L and UST, 1075/1235 g. |
+| 32 | 13137 | CXP 22 S | Single-eyelet 622 × 15 road clincher, 500 g. |
+| 32 | 13138 | CXP 22 N | Uneyeleted OEM 622 × 15 road clincher, 490 g. |
+| 32 | 13139 | X139 Disc | OEM 559 × 17, no eyelets, 460 g, 545.5 mm spoke support diameter. |
+| 32 | 13140 | D3.1 Disc | Fore 559 × 23 UST disc rim, 580 g, 532 mm spoke support diameter. Also listed under EX 823 Disc specifications in 2004. |
+
+The 2003 Speedcity and Crossmax SL Disc are distinct from 2009 rows 12624 and 12627. The 2009 Speedcity lists 870/1100 g and a later brake configuration, and the 2009 Crossmax SL Disc lists 690/840 g and international or Center Lock mounts. Deemax UST is distinct from the earlier FTS Deemax 12113 and from the 2009 revision 12637. The catalogues support the two named CXP 22 variants alongside the generic 2009 row 12640. The 2004 XM 117 Disc table differs from X139 Disc in spoke support diameter (540 versus 545.5 mm), so X139 Disc has a separate record from 12656 as well as from the rim-brake X139 12960. The [2004 rim tables](https://racingdepot.no/userfiles/image/MSC/MTech%202004.pdf#page=32) match the D3.1 Disc and the early EX 823 Disc profile. The [2005 manual, printed pp. 32–33](https://racingdepot.no/userfiles/image/MSC/MTech%202005.pdf#page=33) identifies a redesigned 657 g EX 823 Disc with a 528 mm spoke support diameter, represented by 12660.
+
+| Page | Existing records reconciled |
+| --- | --- |
+| 5 | Extend Cosmic Elite 12117, Cosmic Carbone SSC 12131 and Crossroc UST Disc/rim-brake 12148/12149 to 2003. |
+| 7, 9, 15 | Extend Cosmos 12152 and Crossride 12133 and record the 2003 configurations, including their codes, lacing and rim sizes. The earlier Crossride description records three-cross rear lacing on the drive side and a 1.5–1.95 in tyre range. |
+| 31 | Extend MA3 5081, D321 Disc 12119, D521 12120, X317 Disc 12121, X517 12122, T223 12127 (printed T223 Disc HRB), X221 12136, F519 12137 and X618 12153. The other supported families already cover 2003. The Reflex heading gives family evidence only. |
+| 32 | Backdate XM 819 12649 to 2003 and retain the 2009 endpoint. The 2005 maker range explicitly equates the earlier X3.1 name with rim-brake XM 819. The description preserves the manual's 2003 and 2004 ETRTO listings and the 2009 weight. The existing XM 819 Disc 12648 represents the separate 2002 X3.1 UST Disc. |
+
+The [2005 naming chart and narrative](https://racingdepot.no/userfiles/image/MSC/MTech%202005.pdf#page=32) also identify continuity candidates for D321 Disc/EX 729 Disc (12119/12661), D521/EX 721 (12120/12662), X317 Disc/XC 717 Disc (12121/12646), X221/XM 317 (12136/12655), F519/XM 719 (12137/12652), X225/XM 517 (12961/12653) and X223 Disc/XM 317 Disc (12962/12654). Compare the edition-specific profiles and intended variants before consolidating those existing records. The chart lists an OEM X317 Disc alongside XC 717 Disc.
+
+The transaction inserted one source and 10 components, updated 16 components, and affected zero rows on replay. Full live readback matched the approved fields and links. All 26 affected components have zero bike links. The scope check found no bike specs naming the newly reconciled configurations or the principal crosswalk identities. The generator simulation and live readback both matched the baseline for 121 catalogues and 25,397 specs, including the same 14 unrelated losses. The whole-database integrity findings matched baseline with zero structural errors. The grouped duplicate report added only the reviewed Speedcity and Crossmax SL Disc generation pairs. The near-name and parenthetical reports were unchanged.
+
+### Restoration values
+
+- IDs 5081, 12117, 12119–12122, 12131, 12136, 12137, 12148, 12149 and 12153 previously ended in 2002 and cited source 628. T223 12127 ended in 2000 and cited source 478. Only those fields changed.
+- 12133 and 12152 both previously ended in 2002 and cited source 628. 12649 previously had bounds 2009–2009 and cited source 568. Restore descriptions from the table when reversing those edits. Check references before retiring any of the new IDs or the source.
+
+| ID | Previous description |
+| --- | --- |
+| 12133 | `MTB cross-country wheels: black-anodised 6106 alloy SUP double-wall eyeleted rim, UB Control; sealed cartridge bearings, HG; straight-pull spokes, 24 radial front, 28 rear crossed 3 drive side; front 730 g, rear 1020 g; for 1.5-1.95in tyres.` |
+| 12152 | `Road clincher wheels: alloy SUP rim, double eyelets, UB Control; integrated freewheel hub, QRM sealed bearings, M10 freehub; 24 front / 28 rear straight-pull spokes; quick release; front 750 g, rear 1050 g.` |
+| 12649 | `Cross-country UST tubeless V-brake, Fore, 475g; black 32.` |
+
 ## Mavic brand quality audit — 2026-12-11
 
 Read-only audit of Mavic (brand **31**), using the live integrity snapshot, all three duplicate reports and the generator/live comparison. Primary-source checks targeted the flagged links, an uncertain hub and gaps in catalogue coverage.
@@ -17,6 +58,8 @@ Read-only audit of Mavic (brand **31**), using the live integrity snapshot, all 
 The c. 1973 US Motobécane Le Champion spec **23454** names a tubular Mavic Champion Du Monde. VeloBase photographs document variants titled Championnat du Monde sur Route **5046**, Championnat du Monde Professionnel **5055** and Montlery Championnat du Monde **5094**. The bike table does not name the suffix or show a legible rim decal. The bare fitment remains unresolved. [Motobécane catalogue, Le Champion column](https://ebykr.com/library/motobecane-catalog-about-1973/) · [Sur Route specimen](https://velobase.com/Pages/ViewComponent.aspx?Enum=107&ID=0b3c1202-b814-4a7c-9273-d3cb66c24973) · [Professionnel specimen](https://velobase.com/Pages/ViewComponent.aspx?Enum=107&ID=5e528e6a-49f3-4ceb-9681-65351930bb5a) · [Montlery specimen](https://velobase.com/Pages/ViewComponent.aspx?ID=3B6E1F2C-4A34-4B4E-B60B-DA050F9DE18A).
 
 ### Catalogue coverage and next reconciliation
+
+The [applied 2003 reconciliation](#2003-technical-manual--component-reconciliation-2026-12-11) supersedes the 2003 actions from this audit.
 
 The earlier notes cover the 1974 racing-rim sheet, 1979 and c. 1980 catalogues, the 84–85 through 90/91 trade catalogues and selected 1991–92 extracts. They record reconciliation of the 1994 and 1995 general catalogues, 1996 rim brochures, 1997 and 1999 rim and wheel editions, 1999 Mektronic launch catalogue, 2000 GB and 2001 USA catalogues, 2002 Technical Manual and 2009 Spanish Bike Systems. The recovered 84–85 p. 9 supplies the missing polished-rim table. Its specifications still need reconciliation.
 

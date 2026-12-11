@@ -214,6 +214,11 @@ const REVIEWED_NOT_DUPLICATES = [
   [5614, 12692], // Leather No. 42 specimen and the separate Dunlop-top racing model on maker p. 11.
   [5638, 12741], // Leather ladies' No. 6 specimen and the Idéale-Dunlop 6 advertised in 1953.
   [6975, 12957], // Ksyrium SSC SL: undated silver-spoked specimen and the 2002–03 black wheel with silver inter-spoke milling.
+  [12624, 13131], // Speedcity: 2003 135 mm M25400/01 wheelset and the later 2009 edition.
+  [12627, 13133], // Crossmax SL Disc: 2003 M25100/01 770/915 g and 2009 690/840 g wheelsets.
+  [12660, 13140], // 580 g D3.1 Disc / 2004 EX 823 Disc and the redesigned 657 g EX 823 Disc introduced in 2005.
+  [12960, 13139], // 2003 manual pp. 31–32 distinguishes rim-brake X139 and OEM X139 Disc.
+  [13137, 13138], // 2003 manual p. 32 lists eyeleted CXP 22 S and uneyeleted OEM CXP 22 N.
   [9695, 12524], // Canetti Olympic: 111 has a 210–230 g cotton casing. The 180 g Olympic has a silk casing.
   [6752, 9903], // Ribbed Clément Elvezia and the redesigned Elvezia 75 both carry Tipo 24.
   [7640, 12950], // Shimano 105 rear-only FH-1051-6/7 versus the combined freehub-and-front row that carries the generic Hubs links.
