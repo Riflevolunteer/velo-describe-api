@@ -762,6 +762,31 @@ unlinked. Revisit their identities using a coded build sheet or an
 independent published drivetrain close-up. [Original catalogue, PDF p. 27](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf#page=27) ·
 [Forum photo attribution](https://www.bikeforums.net/classic-vintage/1298181-colnago-mountain-bike.html#post23308538).
 
+**Specimen and source hunt, 2026-12-11, read-only.** No source found
+identifies the shifters, front derailleur or rear derailleur on the AL 11 SIS
+build (**12817–12819**), and those specs remain unlinked. The Master MTB
+specimens located all differ from the catalogue build, which has the FC-B124
+Biopace crank and Ambrosio California rims, and none claims to be original:
+- **Steel Vintage, sold 2018:** blue/silver paint, Shimano Light Action SIS
+  shifters, Deore XT 52/42/32 crank, Deore DX hubs, Ambrosio Offroad rims and
+  Panaracer Smoke tyres. The rear-derailleur photo (image 5) shows a labelled
+  **Deore XT** mech. Live page returned 503 to this session;
+  [listing as archived on 2025-10-16](http://web.archive.org/web/20251016143144/https://steel-vintage.com/products/colnago-master-vintage-mtb-1980s-detail).
+- **Pedal Room 13385:** lists Deore DX throughout, with no year and no
+  originality claim. [Listing](https://pedalroom.com/bike/colnago-master-mountainbike-13385).
+- **mtb-news Bikemarkt "Master year 1988":** an M730 Deore XT build, matching
+  the catalogue's separate Deore XT SIS model, not AL 11 SIS. Seen only
+  as a search-result summary, not fetched: [listing](https://bikemarkt.mtb-news.de/en/article/1685252-colnago-master-year-1988).
+
+The retrobike "1988 Colnago Master MTB with XT set" thread returns 403, and the
+title already places it under Deore XT. The MTBR "1980s Colnago MTB" thread
+redirects to a paywalled host and was not followed. The mtb-timeline Colnago
+wiki returns 403. Searches for "AL 11 SIS" and for Italian magazine tests found
+no Shimano group of that name and no review. Reopen with a coded Colnago 1988
+build sheet or price list, a period magazine test, or a drivetrain close-up
+of a Master MTB that has the Biopace FC-B124 crank and Ambrosio California
+rims and that its seller describes as original.
+
 ## AL11 reconciliation — 2026-11-12 (no database changes)
 
 The figures and component dates below reflect the November 12 readback. See
