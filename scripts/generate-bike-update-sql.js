@@ -2013,7 +2013,6 @@ const COMPONENT_OVERRIDES = {
     'high flange maillard 700 dural quick release (simplex or maillard)': [{ from: 1970, to: 1980, id: 3393 }],
     'normal flange maillard 700 forged dural quick release (simplex or maillard)': [{ from: 1970, to: 1980, id: 3394 }], // 1977 Peugeot (DE): normal = low flange
     'high flange maillard normandy sport dural quick release (simplex or maillard)': [{ from: 1970, to: 1980, id: 3390 }], // 1977 Peugeot (DE): Normandy Sport (high flange)
-    'high flange maillard normandy dural quick release (simplex or maillard)': [{ from: 1960, to: 1980, id: 3391 }],
     'normandy competition high flange simplex quick release': [{ from: 1970, to: 1980, id: 3384 }], // 1978 Peugeot (NL): Luxe Competition (red label, high flange); the row has no years
     // 1978 Peugeot (NL): Maillard 700 Professional (1970-80), flange wording as the catalogue.
     'maillard 700 dural high flange simplex quick release': [{ from: 1970, to: 1980, id: 3393 }], // PX 10 LE: large (high) flange
@@ -2035,12 +2034,12 @@ const COMPONENT_OVERRIDES = {
     'shimano 600ex small flange qr light alloy': [{ from: 1987, to: 1987, id: 3539 }], // Road Ace: FH-6208 / HB-6207-F 600EX SIS freehub (bike has the 600EX cassette)
     // 1986 Raleigh (US) Prestige: only the front hub is named; BH-1500 (1980-85), BH-1600 (1984-85) and the 1988+ HB-SB00 all fit, none dated 1986.
     'suntour superbe pro (front hub)': null,
-    // 1973 Peugeot (Dutch catalogue).
-    'normandy high flange simplex quick release': [{ from: 1960, to: 1980, id: 3391 }], // Maillard Normandy (high flange, oblong holes)
-    'normandy high flange quick release': [{ from: 1960, to: 1980, id: 3391 }], // 1975-76 Peugeot UE 18, as the UO 8 above
-    // 1978 Peugeot (NL) PR 65 Lady: plain Normandy Dural high flange (not the Competition the PR 60 has).
-    'maillard normandy dural high flange simplex sx quick release': [{ from: 1960, to: 1982, id: 3391 }], // + 1982 Peugeot (NL) PX 8 M (3391 year_to 1980 -> 1982, 2026-11-06)
-    'maillard normandy dural high flange quick release': [{ from: 1960, to: 1982, id: 3391 }], // 1980 and 1982 Peugeot PX 18 M / MC
+    // Peugeot high-flange quick releases. 3391 has solid axles, and these
+    // values lack the shell identification needed to choose a QR record.
+    'normandy high flange simplex quick release': null,
+    'normandy high flange quick release': null,
+    'maillard normandy dural high flange simplex sx quick release': null,
+    'maillard normandy dural high flange quick release': null,
     // 1990 Bianchi US catalogue (retrobike archive 1676).
     'shimano dura ace 32h': [{ from: 1990, to: 1996, id: 3562 }], // FH-7403-HG / HB-7400-F
     'shimano ultegra 32h': [{ from: 1990, to: 1992, id: 7565 }], // FH-6401-HG (7sp HG cassette on the Virata)
@@ -6734,6 +6733,10 @@ const PEUGEOT_NAMED_FITMENTS = [
   ['1976 Peugeot catalogue', 'Handlebars', 'Philippe Dural', 'Philippe Dural', null, ['PX 60']],
   ['1976 Peugeot catalogue', 'Rear Derailleur', 'Simplex Super LJ', 'Simplex Super LJ 5000', 4650, ['PY 10']],
   ['1976 Peugeot catalogue', 'Hubs', 'Normandy Luxe Competition, quick release', 'Normandy Luxe Competition, quick release', null, ['PA 60', 'PX 60']],
+  // Rennräder scan 5 specifies Maillard Competition hubs and a Normandy freewheel.
+  // The high-flange hub's label colour cannot be read.
+  ['1977 Peugeot (DE) catalogue', 'Hubs', 'High flange, Maillard Normandy, dural, quick release (Simplex or Maillard)', 'High flange, Maillard Competition, dural, quick release (Simplex or Maillard)', null, ['PS 10/E', 'PSN 10/E']],
+  ['1977 Peugeot (DE) catalogue', 'Hubs', 'High flange, Maillard Competition, dural, quick release (Simplex or Maillard)', 'High flange, Maillard Competition, dural, quick release (Simplex or Maillard)', null, ['PS 10/E', 'PSN 10/E']],
   ['1977 Peugeot (DE) catalogue', 'Seatpost', 'San Marco, dural, 26.6mm', 'San Marco, dural, 26.6mm', null, ['PS 10/E', 'PSN 10/E']],
   ['1977 Peugeot (DE) catalogue', 'Freewheel', 'Maillard Normandy 5-speed, 14-17-19-21-24T', 'Maillard Normandy 5-speed, 14-17-19-21-24T', null, ['PR 60/L']],
   ['1978 Peugeot catalogue', 'Seatpost', 'San Marco, lightweight', 'San Marco, lightweight', null, ['PS 10', 'PSN 10']],

@@ -131,6 +131,15 @@ but lack legible shell labels for the exact fitments. Scoped
 `PEUGEOT_NAMED_FITMENTS` entries preserve these decisions. [Catalogue evidence
 and live validation](known-catalogs/peugeot.md#197576-dutch-hub-review--2026-12-11).
 
+## Peugeot high-flange quick-release hubs — 2026-12-11
+
+Keep the audited 1973 and 1975–82 quick-release specs unlinked. Record
+3391 represents solid axles. The Dutch pages identify high-flange
+Normandy without the shell model or a matching specification for the
+600 g pair. The 1977 German PS 10/E and PSN 10/E (**9782/9801**) instead
+name high-flange Maillard Competition and give no shell label colour.
+[Catalogue pages, affected specs and live validation](known-catalogs/peugeot.md#peugeot-quick-release-hubs-linked-to-3391--2026-12-11).
+
 ## 1987 US Peugeot Comete — 2026-12-06
 
 Keep the catalogue values and leave the component links NULL for the two Rival derailleurs (**15743/15744**), six-speed Maillard Helicomatic (**15740**) and Mondia Italia saddle (**15750**). Use a published close-up or coded listing for this US build to distinguish the exact parts before assigning an ID. [Catalogue evidence and live readback](known-catalogs/peugeot.md#1987-us-comete-catalogue-comparison--2026-12-06).

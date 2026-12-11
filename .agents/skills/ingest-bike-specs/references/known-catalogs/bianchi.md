@@ -1381,6 +1381,18 @@ generator identification under the applied-row guard.
 [SunTour GPX p. 20](https://www.disraeligears.co.uk/site/suntour_bicycle_equipment_catalog_1991_-_page_20.html) ·
 [SunTour Radius p. 24](https://www.equusbicycle.com/bike/suntour/catalog92/pdf/Suntour1992%20-%200014.pdf).
 
+The March 1989 *Bicycling* comparison identifies the K.K. abbreviation
+as King Kong on the Miyata Triple Cross, where it gives the low-flange
+quick-release KK-200 with 126 mm rear spacing. The 1991 Miyata Sportcross
+table pairs steel quick-release KK hubs with a SunTour seven-speed cluster
+and supplies neither the hub model nor its interface. These comparison
+builds give search terms for supplier literature. Bianchi's Nyala table
+specifies alloy and 36 holes without a King Kong code. A Bianchi build
+sheet, or a Nyala rear hub marked with a code that can be checked against
+a King Kong service or order sheet, remains the direct lead.
+[March 1989 Bicycling, p. 101](https://sheldonbrown.com/bridgestone/pdfs/bstoneRB11989.pdf#page=4) ·
+[Miyata Sportcross specification table](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2091%20spec%20chart.pdf#page=1).
+
 The guarded update changed one row, and replay changed zero. Readback
 verified the new value and the other 19 Nyala specs plus Eros cassette
 7208 against the preflight snapshot. The generator and live database

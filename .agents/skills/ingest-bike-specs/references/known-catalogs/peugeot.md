@@ -226,8 +226,9 @@ alter CSVs, database records or the prior country decision.
   Competition / Super Criterium, Stronglight 93, Normandy Super
   Competition, Mavic Monthlery, Mafac Racer Professional, Brooks
   Professional or Ideale 90, 10.2 kg, f. 828).
-- Overrides: Hubs 'normandy high flange simplex quick release' -> 3391
-  (1960-80); Cranksets 'stronglight 49 d 45 53t' -> 1895 (as 1975
+- Overrides: The original high-flange Normandy hub override was superseded
+  by the [quick-release hub review](#peugeot-quick-release-hubs-linked-to-3391--2026-12-11).
+  Cranksets 'stronglight 49 d 45 53t' -> 1895 (as 1975
   Motobecane / 1979 Peugeot). Matcher: Stronglight 93 -> 1904, Mavic
   Monthlery -> 5093 (existing override).
 - Left unlinked: Super Competition / Super Criterium, Mafac Racer
@@ -304,6 +305,18 @@ also gives only Normandy, alloy, high flanges and quick release. The
 service codes establish which parts to cross-reference, but neither dealer
 table names the Maillard shell model.
 
+The Maillard Sport technical pages give complete hollow axle **3110** and
+cone **3304** at the front, and axle **3162** and cone **3354** at the rear.
+Each exploded diagram is shared with the small-flange Atom Sport, so these
+service parts would need to be paired with Peugeot's high-flange wheel
+evidence. The BikeBoomPeugeot master index's 1973 volume is the Spanish
+edition. The [Classic Rendezvous PR-10L history](https://classicrendezvous.com/country-of-origin/france/peugeot/px10-history/)
+and a [period PR 10 specimen report](https://forum.tontonvelo.com/viewtopic.php?f=30&start=0&t=20583)
+both point to Normandy Sport, but supply no Peugeot-to-Maillard code key
+for the Dutch builds. [Maillard front plate](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_catalogue.pdf#page=14) ·
+[Rear plate](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_catalogue.pdf#page=15) ·
+[Peugeot dealer catalogue index](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogues.htm).
+
 **Applied and validated on user approval.** The [1979 distributor's p. 12](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf#page=4)
 illustrates solid axles in the 460 g and 300 g listings used for
 **3391**. The original [3391 specimen](https://www.velobase.com/CompImages/Hubs/B5828397-23EF-4BC8-8D0F-EF4F3277379B.jpeg)
@@ -325,13 +338,53 @@ from **3391** to NULL. Readback confirmed the wording, labels and source
 were preserved. To reverse, restore 3391 under the same spec, bike, label,
 source and wording guards with a NULL link, then remove the scoped
 generator entry.
-Other 3391 links identified in the readback also say quick release.
-They need comparison with their own editions.
+Other links already using 3391 are covered by the [quick-release hub review](#peugeot-quick-release-hubs-linked-to-3391--2026-12-11).
 
 The guarded update affected three rows and zero on replay. The
 generator/live comparison matched the baseline across 121 catalogues and
 25,397 specs, including the same 14 Huret findings. The live integrity
 report found zero errors, and all 14 test files passed.
+
+### Peugeot quick-release hubs linked to 3391 — 2026-12-11
+
+Live readback found the following specs still linked to **3391**. The
+[1979 distributor plate, p. 12](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf#page=4)
+shows the solid axles behind that record. Each model page below specifies
+quick release. Maillard's [hollow-axle Sport 331.01/334.01, pp. 12–13](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_catalogue.pdf#page=14)
+(3390) and the distributor's 600 g high-flange Normandy pair (8138) have
+the same basic configuration. The model pages give neither a shell code
+nor a matching specification for the 600 g pair.
+The [1975 PX 8 detail 2](https://peugeotshow.com/1975nl/1975nl_081.jpg)
+shows a Simplex release and elongated front-flange cutouts. Both the
+Maillard Sport drawings and the distributor's quick-release pair show
+elongated cutouts. The Peugeot photo leaves the shell lettering unreadable.
+
+| Source | Models and spec IDs | Model-page evidence |
+| --- | --- | --- |
+| 172 · 1973 Dutch brochure | P 10 **7580**, PA 10 E **7595**, PR 10 **7610** | [P. 8](https://peugeotshow.com/images/1973_2.jpg) specifies high-flange Normandy and Simplex releases on the P 10. The PA 10 E carries these over. [P. 9](https://peugeotshow.com/images/1973_3.jpg) repeats the specification for the PR 10. |
+| 236 · 1975 Dutch brochure | P 10 **9456**, PR 10 **9470**, PX 8 **9534**, UO 8 **9576**, UE 18 **13238** | [P. 15](https://peugeotshow.com/1975nl/1975nl_15.jpg), [p. 14](https://peugeotshow.com/1975nl/1975nl_14.jpg), [p. 8 right](https://peugeotshow.com/1975nl/1975nl_082.jpg), [p. 12](https://peugeotshow.com/1975nl/1975nl_12.jpg) and [p. 11](https://peugeotshow.com/1975nl/1975nl_11.jpg) specify high-flange Normandy hubs and quick releases. The first four name Simplex. |
+| 237 · 1976 Dutch brochure | P 10 **9588**, PR 10 **9602**, PX 8 **9665**, UO 8 **9707**, UE 18 **13253** | [P. 15](https://peugeotshow.com/1976nl/1976nl_15.jpg), [p. 14](https://peugeotshow.com/1976nl/1976nl_14.jpg), [p. 9](https://peugeotshow.com/1976nl/1976nl_09.jpg), [p. 13](https://peugeotshow.com/1976nl/1976nl_13.jpg) and [p. 11](https://peugeotshow.com/1976nl/1976nl_11.jpg) repeat the same distinctions. |
+| 238 · 1977 German *Rennräder* | PS 10/E **9782**, PSN 10/E **9801** | [Scan 5](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjyZpYu7YQWfGJ0SwjBJDl54GiqgiBQFfB5h7MLDe4biwfeNViSU0PYwtwPqbtIo0V6c0dtPYf-lyPfGbc_SedGvq_t_m5n-p-KtV69NSgtZ5PIofJnTzScfz6x5Lb2XYTrFejtt37fEu_D/s1600/Cycles+Peugeot+1977+catalogues+labibleduvelo+%25285%2529.jpg) specifies high-flange Maillard Competition in dural with Simplex or Maillard quick releases. The PSN inherits the hubs. The Normandy name is on the freewheel line. The model photograph gives no readable label colour for 3384, the red-label high-flange record. |
+| 239 · 1978 Dutch brochure | PA 10 LE **9934**, PAN 10 LE **9952**, PR 10 LE **10008**, PRN 10 E **10026**, PR 65 Lady **13290** | [Scans 2](https://peugeotshow.com/images/1978_2.jpg), [6](https://peugeotshow.com/images/1978_6.jpg) and [10](https://peugeotshow.com/images/1978_10.jpg) name high-flange Maillard Normandy Dural with Simplex SX releases. Scan 6 also shows a generic Maillard hub pair under a quick-release caption without a readable shell marking or model attribution. |
+| 250 · 1980 Dutch brochure | PX 18 MC **13373**, PX 18 M **13393** | [P. 7](https://peugeotshow.com/1980nl/1980nl_07.jpg) names high-flange Maillard Normandy Dural with quick releases. The PX 18 M is the alternate handlebar build on the same page. |
+| 254 · 1982 Dutch brochure | PX 8 M **11425**, PX 18 M **13600** | [P. 7](https://peugeotshow.com/1982nl/1982nl_07.jpg) specifies high-flange Maillard Normandy Dural with Simplex SX releases. [P. 6](https://peugeotshow.com/1982nl/1982nl_06.jpg) specifies the high-flange quick-release hubs for the PX 18 MC, carried over to the alternate PX 18 M. The prior audit cleared 3391 from the PX 18 MC itself (13580). |
+
+**Applied and validated on user approval.** Cleared 3391 from the listed
+specs and corrected the two German hub values from `High flange, Maillard Normandy, dural, quick release (Simplex or Maillard)`
+to `High flange, Maillard Competition, dural, quick release (Simplex or Maillard)`.
+Updated those two Hubs cells in `1977_peugeot_de_spec.csv`. The generator
+preserves the wording correction for both older and revised copies of the
+CSV and holds the audited quick-release values unlinked. To reverse, restore
+3391 on the listed rows using the spec, bike, source, label, current wording
+and NULL-link guards, restore the old German wording in the two specs and
+CSV cells, and revert the matching generator entries.
+
+The guarded update affected 24 rows and zero on replay. Readback verified
+all links, wording, label fields and sources, with zero Peugeot specs
+still linked to 3391. The generator/live comparison across 121 catalogues
+and 25,397 specs returned the same 14 existing Huret findings as the
+baseline. The live integrity report was unchanged with zero errors, and
+all 14 test files passed.
 
 ### 1974 link review — 2026-12-11
 
@@ -522,8 +575,9 @@ files passed.
   218 specs linked; the verbose draft is in the scratchpad as 1978_peugeot_spec.verbose.csv).
 - PR 65 Lady loaded 2026-10-28 (ladies' semi-racer, mixte, Reynolds 531 7/10, 38/48T x 14-28T,
   Simplex LJA302 / SX 410 T, Mavic Module E, Michelin Elan 1 1/16, Bluemels, rack; blog scan
-  "cycles peugeot 1978 catalogues labibleduvelo (10)"; hubs -> 3391 Normandy high flange as the
-  Dural rule). Not loaded: the French-only P 10, PN 10 L, PX 10 L, PY 10 C
+  "cycles peugeot 1978 catalogues labibleduvelo (10)"; the
+  [quick-release hub review](#peugeot-quick-release-hubs-linked-to-3391--2026-12-11)
+  superseded the original hub link). Not loaded: the French-only P 10, PN 10 L, PX 10 L, PY 10 C
   (blurbs; the Dutch PX 10 LE and PY 10 EC cover them), PX 8 L and the mopeds.
 - Overrides: Front 'simplex slja 502' -> 7281 (1978-81); Rear 'simplex lj 4000 cp' range
   extended with 1978-84 -> 4603; Seat Posts 'laprade 505' -> 5815, 'laprade 606' -> 5816 (both
@@ -1179,6 +1233,15 @@ printed p. 8](https://www.rennrad-news.de/forum/attachments/1989-vergleichstest-
 also describes an Exage-equipped test bike. The Dutch catalogue lists
 Simplex derailleurs and Lee Chi brakes. The German test is evidence of a
 different build and does not identify the Dutch Helicomatic wheels.
+
+The French P 80 Z table also names Simplex derailleurs, but gives a
+six-speed 14–28T cluster and no hub make. Its wheels cannot corroborate
+the Dutch 13–28T Helicomatic build. A Dutch listing described an
+anthracite 54 cm Anjou with Simplex, Stronglight triple, CTA stem and
+Vetta racks, a closer match to the Dutch build. The listing has expired
+and its surviving text gives no hub or cluster detail.
+[French Randonneur table](https://www.peugeotshow.com/1989fr/1989fr_spec2.jpg) ·
+[Dutch specimen listing](https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-racefietsen/m2455665668-peugeot-anjou-vintage-racefiets-54-cm-opknapper-schuurvondst).
 
 ## 1989 Peugeot (FR) — `1989_peugeot_fr_spec.csv` (FR, data_source 321: 23 bikes, 435 specs, 81 linked)
 
