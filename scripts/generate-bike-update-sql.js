@@ -4360,7 +4360,9 @@ const COMPONENT_OVERRIDES = {
     'campagnolo chorus': [{ from: 1988, to: 1991, id: 7027 }], // A281, the only Chorus lever of the period
     // 1994 Cinelli Genius Machine / Soft Machine: 8-speed M737 group (crank 8669, rear 8668), so the 8-speed
     // 2-finger ST-M738 shift / brake set (user's call 2026-11-13; was null). Brake Levers follow via integratedBrakeLeverLink.
-    'shimano deore xt': [{ from: 1994, to: 1994, id: 6364 }, { from: 1986, to: 1986, id: 6158 }], // 1986 Raleigh Crested Butte / Portage: SL-M700, Deore XT (1983-86)
+    // 1986 Raleigh Portage (drop bars): down-tube SL-Z408, as the 1985 Portage's printed "Shimano Z408 down tube"
+    // and the restored specimen's braze-on levers (user's call 2026-12-11); SL-M700 is a thumb shifter.
+    'shimano deore xt': [{ from: 1994, to: 1994, id: 6364 }, { bike: 'Portage', from: 1986, to: 1986, id: 6195 }, { from: 1986, to: 1986, id: 6158 }], // 1986 Raleigh Crested Butte: SL-M700, Deore XT (1983-86)
     // 2026-11-13 Shifters sweep (user approved): bare control names resolved from the same bike's linked rear derailleur.
     // 1993 Bianchi "Rapidfire Plus": the 1993 pass had no Rapidfire Plus rows; each is that group's 1993 shift / brake set.
     'rapidfire plus': [

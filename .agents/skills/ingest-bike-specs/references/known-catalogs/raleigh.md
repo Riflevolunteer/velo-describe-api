@@ -952,7 +952,8 @@ The [Spring 1982 Raleigh Racers technical table, scan p. 7](https://ebykr.com/wp
   cell rather than minting a label.
 - Era fixes over the matcher: Shimano Deore XT auto-hit the 1994-95 rear;
   overrides send front/rear/shifters/brakes to the M700 series (FD-M700,
-  RD-M700 v2 1985-86, SL-M700, BR-MC70). Shimano "Model 105" in 1985 is
+  RD-M700 v2 1985-86, SL-M700, BR-MC70; the 1986 Portage shifters were later
+  corrected to SL-Z408, see cross-catalog-notes.md, 1986 Portage check, 2026-12-11). Shimano "Model 105" in 1985 is
   the Golden Arrow A105 series (FD/RD/SL-A105, 105 hubs 3526). SunTour
   Superbe Pro is year-ranged: rear to 1983 -> 4766, from 1984 -> 4768
   friction; front from 1984 -> 2652 FD2000 (1983 Bianchi keeps its old
