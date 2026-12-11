@@ -60,7 +60,7 @@ is `bike_spec_id→component_id`. The audit was read-only.
 | PR 60/L **9910→7240** freewheel, **9915→3390** hubs | Inherited text gives Normandy five-speed 14–17–19–21–24T. Both standard **8125** and Sport **8126** later list that ratio. The catalogue gives no evidence for the chain guard or sealed bearings on the 1978 record **7240**. The 9910 link was [cleared after review](#galibier-superissimo-and-pr-60l-corrections--applied-2026-12-07). High-flange Normandy Sport QR hubs are specified, but the small PR 60/L photograph leaves the 3390 oblong apertures unclear. The 9915 hub link was later [verified from Maillard's own drawings](#pr-60l-normandy-sport-hub-flange-check--2026-12-11). [German scan 6](https://labibleduvelocataloguespeugeot1.blogspot.com/p/peugeot-1977.html) · [Maillard catalogue records](../../../ingest-component-catalog/references/known-catalogs/maillard.md) |
 | Superissimo **13180→2313** front derailleur, **13186→3716** pedals | The group sheet gives clip-on 0104010 as standard, and p. 23 also offers braze-on 0104011. The shared Super/Superissimo portrait cannot establish the specific SLX mount. The December 1986 group bill specifies **1037/A**, corresponding to **3709** with a steel spindle. The bike lists Super Record without a pedal code, and the shared portrait cannot verify the titanium spindle on **3716**. The 13186 link now uses [the contemporary standard group specification](#galibier-superissimo-and-pr-60l-corrections--applied-2026-12-07). The 13180 front was relinked to braze-on **7012** on 2026-12-11. The 1987 Superissimo SLX frameset page specifies a brazed-on boss ([frameset evidence](colnago.md#super-record-front-derailleur-mount-198688--applied-2026-12-11-user-approved)). [Colnago scan 17](https://labibleduvelocataloguescolnago1.blogspot.com/p/colnago-1987.html) · [Campagnolo No. 18, pp. 6 and 23](https://ebykr.com/library/campagnolo-catalogue-18/) |
 | Galibier **14761→11312**, crankset | The table abbreviates it to Stronglight 200, 42 × 52, but the dedicated model page calls it 200 Deluxe. The September 1986 maker catalogue distinguishes standard ST200D **11312** from hand-polished Luxe ST200LXD **1889**. Spec 14761 now [links to 1889](#galibier-superissimo-and-pr-60l-corrections--applied-2026-12-07). [Peugeot US, p. 6](https://www.peugeotshow.com/1986us/1986us_06.jpg) · [Stronglight maker catalogue and component crosswalk](../../../ingest-component-catalog/references/known-catalogs/stronglight.md#stronglight-catalogue-printed-september-1986-22-scans-labibleduvelocataloguesstronlightblogspotcom-data_source-413-2026-11-15) |
-| Galibier **14765→3112** headset, **14762→8960** front derailleur, **14763→4402** rear derailleur, **14759→8131** freewheel | Peugeot prints alloy A9 without the locknut marking. The photo shows the New Success derailleurs but does not establish the AV 66.3 D clamp over AV 66.4 D or the short AR 47.1 D over AR 47.1 T. The six-speed silver 13–15–17–19–21–24T Helicomatic wording does not distinguish 600 SH from 700 SH. [Peugeot US, p. 6](https://www.peugeotshow.com/1986us/1986us_06.jpg) · [Spec table](https://www.peugeotshow.com/1986us/1986us_16.jpg) |
+| Galibier **14765→3112** headset, **14762→8960** front derailleur, **14763→4402** rear derailleur, **14759→8131** freewheel | Peugeot prints alloy A9 without the locknut marking. The photo shows the New Success derailleurs but does not establish the AV 66.3 D clamp over AV 66.4 D or the short AR 47.1 D over AR 47.1 T. The six-speed silver 13–15–17–19–21–24T Helicomatic wording does not distinguish 600 SH from 700 SH. The 14759 freewheel link was [kept on 2026-12-11](#1986-galibier-helicomatic-cluster-check--2026-12-11) under the maker's original-equipment designation. [Peugeot US, p. 6](https://www.peugeotshow.com/1986us/1986us_06.jpg) · [Spec table](https://www.peugeotshow.com/1986us/1986us_16.jpg) |
 | Savoie **17504→3112** headset, **17501→6110** shifters, **17499→2439** front derailleur, **17500→4412** rear derailleur, **17495→3509** hubs | A9H remains a distinct printed designation and the existing locknut review is open. The table specifies indexed New Success with a seven-speed 13–24T threaded freewheel. It does not establish the MA85.5/4E lever pair, the particular New Success front construction, the short AR 47.2 D cage or the early 126 mm low-flange rear hub rather than other New Success configurations. [Peugeot France sheet 1](https://www.peugeotshow.com/1989fr/1989fr_spec1.jpg) · [A9H review](../../../ingest-component-catalog/references/known-catalogs/stronglight.md#peugeot-a9h-specification-and-savoie-specimen--2026-12-04) · [New Success component evidence](../../../ingest-component-catalog/references/known-catalogs/huret.md) |
 | Miyata 1000 **18892→2217** freewheel, **18902→11337** saddle | The sealed 14–28T New 600 EX cell leaves MF-6207 and MF-6208-6 **2218** unresolved. The friction SL-Z408 works with either. The catalogue specifies Vetta Maxi Crosta, a split-leather cover. The saddle link was cleared on 2026-12-08. [Miyata source comparison and distinguishing features](miyata.md#1986-us-1000-freewheel-and-saddle-evidence--2026-12-07) · [Applied saddle correction](miyata.md#vetta-maxi-saddle-links-and-date-evidence--2026-12-08) |
 | Proto **19367→5970** shifters, **19366→4133** rear derailleur, **19364→3693** pedals, **19369→5737** seatpost, **19370→3241** hubs | Bianchi names C-Record. The table contrasts with other rows which explicitly name Syncro, but plain friction, Doppler and Syncro cannot be resolved here. The portrait does not show the rear pivot, adjuster or finish clearly enough for R010. Toe clips are visible, but the pedal model is unclear. Campagnolo offers a 130 mm and a standard 180 mm post, and both small- and large-flange threaded hubs. The 7-speed Regina establishes a threaded rear, with flange and seatpost length unresolved. [Bianchi Japan, pp. 2, 8 and 9](https://2velo.com/bianchi-bicycle-catalog-90s/) · [Campagnolo Record, January 1991](https://ebykr.com/library/campagnolo-catalog-1991/#p6) |
@@ -166,6 +166,34 @@ line at the B-knuckle. The outer cage plate has two separate slots, as on the
 VeloBase version 2 specimen. **8261 → 4490 is verified**, and the link stands.
 The second style's 1985–86 dates fit the 1986 bike, but the photo cannot rule
 out a later replacement derailleur of the same type.
+
+### 1986 Galibier Helicomatic cluster check — 2026-12-11
+
+This read-only check sought a view or parts list separating the 600 SH (**8131**)
+from the 700 SH (**8132**) on the 1986 US PGN 10 Galibier freewheel spec
+**14759**. Sutherland's handbook tells them apart by body and sprocket family: the
+700 SH has the SHC body and SHA/SHB/SHD sprockets, and the 600 SH takes MH outer
+sprockets. Nothing below shows either mark.
+
+- The catalogue's model portrait on p. 6 renders the cluster only a few pixels
+  across. The specification table prints the speed count, ratios and finish only.
+- [Pedal Room 1986 PGN-10](https://www.pedalroom.com/bike/1986-peugeot-pgn-10-51696)
+  is a burgundy bike with a `PGN10M58` frame label. The owner lists a `Maillard hub
+  (helicomatic)` and `Maillard freewheel (13-24t)`, agreeing with the catalogue range.
+  The drive-side photo shows a six-sprocket Helicomatic cluster, but no body or
+  sprocket marking is legible. It also has Sachs Huret Rival derailleurs and a
+  Sugino crank rather than the US table's New Success and Stronglight 200, so it
+  cannot stand for the catalogue build.
+- Web searches for 1985–86 Maillard literature, a Peugeot US parts list, and
+  600 SH or 700 SH identification guides found only forum discussion of hub
+  bearings and parts supply.
+
+**Decision: 14759 → 8131 stands.** The c. 1982 Maillard freewheel catalogue
+(data_source 103) calls the 600 SH the original-equipment model and the 700 SH the
+racing model. The generator already applies that rule to bare `Helicomatic` six-speed
+wording in the 1982–89 Peugeot catalogues. The 700 SH row is dated 1982–83 only.
+A readable SHC body or SHA/SHB/SHD sprocket mark on an original Galibier would
+reopen the link. No database changes.
 
 ## Random bike-spec link audit — 2026-12-05, second round
 
