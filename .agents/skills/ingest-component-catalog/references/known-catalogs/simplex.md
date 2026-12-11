@@ -336,6 +336,15 @@ Applied and validated both corrections on 2026-12-07. Row **4613** now documents
 
 Live readback matched both updates. The guarded rerun affected zero rows, and the quality report found zero errors. The Simplex near-duplicate report returned the existing Simplex/Spidel SX440 T pair. Neither updated record has bike links or generator ID overrides, and the loaded rear derailleur specs contain no named fitments for either record. The matching inputs are identical because the generator reads component IDs, titles and categories.
 
+**Tarif No 18 price lists, checked 2026-12-11, no change:** I read the maker's covering letter, which dates [Tarif No 18](https://www.disraeligears.co.uk/site/simplex_-_tarif_no_18_1953.html) to **1 October 1953**, and all eight scans of the companion [Tarif Pièces Détachées 1953–54 No 18](https://www.disraeligears.co.uk/site/simplex_-_tarif_pieces_detachees_no_18_1953-1954.html). The agent tariff, scan 2, lists rear derailleurs by speed and chain width only:
+
+- Tour de France AR 60–66, plus the chain-release **Luxe à détension** AR 67/68 in 4- and 5-speed 2.38 mm;
+- Juy 51 Type spécial Professionnel AR 70–72;
+- Grand Tourisme Monobloc AR 75–82;
+- **Rigidex Monobloc** AR 90–96, with a chainstay clamp available on request.
+
+No Rigidex 30 or 35 name appears. The parts list gives a single bicycle Rigidex hanger, **1078**, and a separate long moped hanger, **1176**. Rigidex pulleys 903 B and 904 B, and the shared 899/900, are listed by chain width with no material. So the lists date Rigidex sales to October 1953, but they do not separate 4554, 4556 or 4557, the slotted and solid hangers, or plastic and steel pulleys. The Tour de France entries give no markings or pulley material that would tie 4635, 4639 or 4641 to a variant. The DB has no Tour de France Luxe row, and no loaded bike spec names a Luxe or Rigidex rear derailleur; the "Simplex luxe" values are 1980s Peugeot shifters. A web search for a dated 1952 Simplex catalogue or a dated variant-specific Rigidex 35 listing found only undated sale listings and forum threads.
+
 ## Pièces Détachées, 1949–50 — applied and validated 2026-11-23
 
 All eight pages of the [French maker booklet](https://www.disraeligears.co.uk/site/simplex_-_pieces_detachees_1949-50.html) were read at full resolution. P.1 prints `1949–50`, and pp.3–4 identify the 1949 front designs. The import uses source **526**, `Simplex Pièces Détachées (1949–50)` (FR). The new records use 1949 as the documented year. Service listings supply construction and compatibility evidence. An end of production remains unverified for the illustrated specimens.
