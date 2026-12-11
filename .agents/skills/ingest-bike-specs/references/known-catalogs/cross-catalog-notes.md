@@ -57,7 +57,7 @@ is `bike_spec_id→component_id`. The audit was read-only.
 | --- | --- |
 | Project 5 **1774→1195**, cassette | Bianchi gives a seven-speed 13–30T Hyperglide cassette and names HG50 for the chain. Shimano's group chart points to CS-HG50. Both candidates share the G gearing and silver replacement parts. Seek the model code or a clear view of the original mixed finish. [Catalogue and parts-sheet comparison](bianchi.md#1993-us-project-5-cassette-evidence--2026-12-07) |
 | Portage **8269→3154** headset, **8261→4490** rear derailleur | Raleigh specifies a sealed Tange Levin and Deore XT. The photograph cannot distinguish MTB-225 from the Levin CD or identify the RD-M700 linkage and cage version. Seek headset cup lettering and a clear derailleur outer-body/cage view. [Raleigh US, pp. 6 and 30](https://labibleduvelocataloguesraleigh.blogspot.com/p/raleigh-1986.html) · [Period Levin CD listing](https://ebykr.com/parts/tange-levin-cd-sealed-headset-miyata-alumitech-1987/) |
-| PR 60/L **9910→7240** freewheel, **9915→3390** hubs | Inherited text gives Normandy five-speed 14–17–19–21–24T. Both standard **8125** and Sport **8126** later list that ratio. The catalogue gives no evidence for the chain guard or sealed bearings on the 1978 record **7240**. The 9910 link was [cleared after review](#galibier-superissimo-and-pr-60l-corrections--applied-2026-12-07). High-flange Normandy Sport QR hubs are specified, but the small PR 60/L photograph leaves the 3390 oblong apertures unclear. [German scan 6](https://labibleduvelocataloguespeugeot1.blogspot.com/p/peugeot-1977.html) · [Maillard catalogue records](../../../ingest-component-catalog/references/known-catalogs/maillard.md) |
+| PR 60/L **9910→7240** freewheel, **9915→3390** hubs | Inherited text gives Normandy five-speed 14–17–19–21–24T. Both standard **8125** and Sport **8126** later list that ratio. The catalogue gives no evidence for the chain guard or sealed bearings on the 1978 record **7240**. The 9910 link was [cleared after review](#galibier-superissimo-and-pr-60l-corrections--applied-2026-12-07). High-flange Normandy Sport QR hubs are specified, but the small PR 60/L photograph leaves the 3390 oblong apertures unclear. The 9915 hub link was later [verified from Maillard's own drawings](#pr-60l-normandy-sport-hub-flange-check--2026-12-11). [German scan 6](https://labibleduvelocataloguespeugeot1.blogspot.com/p/peugeot-1977.html) · [Maillard catalogue records](../../../ingest-component-catalog/references/known-catalogs/maillard.md) |
 | Superissimo **13180→2313** front derailleur, **13186→3716** pedals | The group sheet gives clip-on 0104010 as standard, and p. 23 also offers braze-on 0104011. The shared Super/Superissimo portrait cannot establish the specific SLX mount. The December 1986 group bill specifies **1037/A**, corresponding to **3709** with a steel spindle. The bike lists Super Record without a pedal code, and the shared portrait cannot verify the titanium spindle on **3716**. The 13186 link now uses [the contemporary standard group specification](#galibier-superissimo-and-pr-60l-corrections--applied-2026-12-07). [Colnago scan 17](https://labibleduvelocataloguescolnago1.blogspot.com/p/colnago-1987.html) · [Campagnolo No. 18, pp. 6 and 23](https://ebykr.com/library/campagnolo-catalogue-18/) |
 | Galibier **14761→11312**, crankset | The table abbreviates it to Stronglight 200, 42 × 52, but the dedicated model page calls it 200 Deluxe. The September 1986 maker catalogue distinguishes standard ST200D **11312** from hand-polished Luxe ST200LXD **1889**. Spec 14761 now [links to 1889](#galibier-superissimo-and-pr-60l-corrections--applied-2026-12-07). [Peugeot US, p. 6](https://www.peugeotshow.com/1986us/1986us_06.jpg) · [Stronglight maker catalogue and component crosswalk](../../../ingest-component-catalog/references/known-catalogs/stronglight.md#stronglight-catalogue-printed-september-1986-22-scans-labibleduvelocataloguesstronlightblogspotcom-data_source-413-2026-11-15) |
 | Galibier **14765→3112** headset, **14762→8960** front derailleur, **14763→4402** rear derailleur, **14759→8131** freewheel | Peugeot prints alloy A9 without the locknut marking. The photo shows the New Success derailleurs but does not establish the AV 66.3 D clamp over AV 66.4 D or the short AR 47.1 D over AR 47.1 T. The six-speed silver 13–15–17–19–21–24T Helicomatic wording does not distinguish 600 SH from 700 SH. [Peugeot US, p. 6](https://www.peugeotshow.com/1986us/1986us_06.jpg) · [Spec table](https://www.peugeotshow.com/1986us/1986us_16.jpg) |
@@ -82,6 +82,34 @@ report found zero errors and cleared the date conflict on spec 9910. All
 14 test files passed. To restore the previous links, guard on the spec IDs,
 source references and applied link values above, then remove the three
 generator entries and the PR 60/L reviewed-unlinked registry entry.
+
+### PR 60/L Normandy Sport hub flange check — 2026-12-11
+
+This read-only check verified spec **9915**, `High flange Maillard Normandy
+Sport Dural quick release (Simplex or Maillard)`, against **3390** Normandy
+Sport (high flange, oblong holes). The PR 60/L photograph does not need to
+show the flanges. Maillard's own drawings show that the Normandy Sport
+large-flange quick-release hub has elongated cut-outs, front and rear.
+
+- **Maillard cycle-fittings catalogue (source 49, externally dated 1978).**
+  The `Moyeux Sport` pages draw `NORMANDY SPORT, GRANDES JOUES / LARGE
+  FLANGES`, front **réf. 331.01** and rear **réf. 334.01**. Both have
+  elongated flange cut-outs, `NORMANDY` lettering on the barrel and an
+  M.M. Atom quick release. The small-flange quick-release hub on the same
+  page is the Atom Sport (7243). [Front, printed p. 12](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_catalogue.pdf#page=14) ·
+  [Rear, printed p. 13](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_catalogue.pdf#page=15).
+- **R. J. Chicken, 7 November 1979 (source 104).** Printed p. 12 describes
+  the Normandy large-flange range with `Elongated flange cut-outs`. Its
+  photograph shows the same oblong openings on the `NORMANDY L/F Q/R` pair.
+  The round-hole large-flange hub on p. 13 is the separate Normandy de-Luxe
+  competition hub, which the PR 60/L wording excludes because it names
+  Sport. [P. 12](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf#page=4) ·
+  [P. 13](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf#page=5).
+
+The named model, flange size and quick release identify 3390, and no
+round-hole Normandy Sport large-flange variant is listed. The link stands and
+no database, CSV or generator change was needed. The drawings support the
+link at model level, not the exact shell fitted to any particular 1977 bike.
 
 ## Random bike-spec link audit — 2026-12-05, second round
 
