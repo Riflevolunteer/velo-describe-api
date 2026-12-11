@@ -1,5 +1,165 @@
 # Regina catalogs processed so far
 
+## Brand coverage audit — 2026-12-11
+
+Read-only audit of component brand **190**. The live catalog has **86
+components in eight categories**. Freewheels account for 54 rows and 64 bike
+spec links, and chains for 22 rows and 55 links. The other ten rows cover one
+cassette adaptor, two cranksets, two front derailleurs, one hub, three rear
+derailleurs and one shifter. There are 119 links to 18 Regina components. A
+literal search for `Regina` in unlinked bike spec values found 48 rows.
+Thirty-three components cite only VeloBase (source 1), 28 descriptions
+repeat the title and country alone, and 20 rows have both years blank.
+
+### Catalogue coverage
+
+| Source | Available material and review |
+| --- | --- |
+| Earlier UK trade sources | [Holdsworthy 1967–68](https://ebykr.com/library/holdsworth-1967-68-aids-catalog/) pp. 39 and 46–47 and [1974](https://ebykr.com/library/holdsworth-1974-mail-order-price-list/) attest the Oro and Gran Sport families. The earlier row identities still need maker codes or identifying construction. |
+| C/7 109/E, English export, source 117 | Complete 12-page edition, bicycle chains and freewheels reconciled. [Ebykr's c. 1975 copy](https://ebykr.com/library/regina-extra-catalog-about-1975/) and [VeloBase PDF](https://velobase.com/CatalogScans/ReginaExtra_1970s_2.pdf) print the same cover code as source 117. Both year estimates refer to this undated edition. The distinct [four-page Italian/English leaflet](https://velobase.com/CatalogScans/ReginaExtra_1970s.pdf) was previously compared with the same chain and freewheel entries. |
+| C-78, 1978 Italian/English, source 138 | Complete 16-page original available locally as `Downloads/Campagnolo_other_Vintage_Catalogs/1978ReginaExtra.pdf`. The archived album is partial. The prior reconciliation covers the chain and freewheel families, with some specimen identities still open. Printed p. 9 was checked against the original for the standard and Scalare sprocket arrangements. |
+| Period retailer and trade literature | Bikecology, Palo Alto, Brügelmann, Nashbar, Branford and the Italian *La Bicicletta* guides cover selected chain and cluster variants. The [Nashbar 1983 review](cross-catalog-notes.md#comparison-with-component_detail--2026-12-05-applied-and-validated) and [Branford 1987 reconciliation](cross-catalog-notes.md#branford-1987-component-fragment--reconciliation-2026-11-19) preserve shop codes separately from Regina model names. |
+| Regina USA 1992, source 190 | All eight original pages are online. PDF pp. 3–5 cover the chain/freewheel range, p. 6 illustrates Enduro and p. 7 specifies the four groups. The original ingestion covered the named chain range and part of the freewheel and groupset range. The gaps below come from comparing the scan with the live category and component inventory. [Regina USA scan](https://velobase.com/CatalogScans/1992ReginaExtra.pdf) |
+| Sutherland sixth edition, 1995, source 489 | PDF pp. 134 and 136–137 cover XLR8, spacer stacks and sprocket interchange. The review of XLR8 1194 already uses p. 134. The service tables identify construction and interchange even when a retail year or order number is unknown. [Service handbook](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=134) |
+
+### 1992 Regina USA catalogue gaps
+
+- **Group components.** The p. 7 table gives standalone specifications for
+  the Stelvio crankset, front and rear derailleurs and both shifter mounts,
+  the Strada shifters and the Enduro crankset, front derailleur and shifters.
+  Search across their component categories and possible Ofmega/Sachs records
+  before proposing new rows. The table gives all four bottom brackets by
+  group with 68/70 mm shell options. No Regina bottom-bracket row exists.
+  Compare thread variants and group sharing before assigning identities.
+  The Enduro illustration on p. 6 identifies a large-flange 36-hole hub
+  offering. The undated America hub 3490 still needs its own dealer or maker
+  listing. [Regina USA, PDF pp. 6–7](https://velobase.com/CatalogScans/1992ReginaExtra.pdf#page=6)
+- **Freewheel configurations.** PDF pp. 3–4 offer both America 1992 and
+  Synchro 1992 in five through eight speeds. Live records have America S
+  1992 seven and eight (2158/2159) and Synchro 92 seven (2200). The p. 7
+  America group also explicitly lists a six-speed 13–21T, 360 g freewheel.
+  Compare it with legacy America six-speed 2156 and compare the 1992
+  Synchro eight-speed offering with Synchro 90-S 2204 before adding rows.
+  Date or cross-reference 2203 using the 1992 Superlight's alloy sprockets
+  and redesigned America body, keeping the older alloy America SL offerings
+  distinct pending a dated crosswalk. [Regina USA, PDF pp. 3–4 and 7](https://velobase.com/CatalogScans/1992ReginaExtra.pdf#page=3)
+- **Chain table.** Visual inspection of p. 5 confirms 51 CX-PISTA and the
+  CX-S and Anniversario weights of 0.23 kg/m already carried on 1384/1388.
+  The diagram's W dimension is printed as 3.30 mm on all rows, including
+  the narrow 50-series. Use the edition's named rows and L dimensions and
+  retain earlier verified inside widths. PDF p. 3 describes the Hollow Pin
+  chain generically. Existing 1390 already documents a hollow-pin 50 S.L.
+  A maker model or stock code is needed to establish another chain.
+
+### Five- and six-speed CX and other freewheel findings
+
+- **CX five and six are documented in 1982.** Brügelmann source 389, printed
+  pp. 60, 62–63, lists stock and custom selections for both speeds
+  (25430-CX5L / 25432-CX5S and 25431-CX6L / 25433-CX6S). The exploded view
+  shows the same internally splined remover interface, 180 g body and four
+  common sprockets. The five-speed uses B2 where the six-speed uses D1 and C1.
+  The catalogue says teams tested CX in competition in 1981. The L/S suffixes
+  are shop ordering distinctions for the listed and custom selections.
+  The dates establish 1982 trade availability and 1981 trials. The Nashbar
+  **1983** p. 18 retailer introduction (RA-CX-X) also explicitly says six
+  speeds and illustrates its mixed threaded/splined sprocket construction.
+  The associated CX chain is listed on pp. 18–19. The live catalog has no
+  five-speed Regina CX row. [Brügelmann 1982 archive](https://www.rennrad-geschichten.de/google81f6dbe480740ded-html/alte-kataloge/br%C3%BCgelmann/) · [Nashbar 27, p. 18](https://www.bikecatalogs.com/download/6124#page=18)
+- **Classic Corsa and Futura.** Brügelmann 1982 p. 60 still offers Corsa
+  at four/five and six speeds, and p. 62 reproduces the numbered sprocket
+  system used in C-78. Review the 1978 end years of **8170/2174/2175**
+  against these offers. The 1985 US Bianchi Alloro names a six-speed Corsa
+  at 14–24T (spec **27041**), one of 2175's maker-listed combinations.
+  Check it after reconciling the competing six-speed specimen rows
+  **2163/2164**. The 1982 Futura advertisement on printed p. 158 offers
+  a gold-coloured package **25456-FUTU** with hand-swappable six-sprocket
+  blocks of 13–18T, 13–21T and 14–24T. This directly supports describing
+  **2206**, which currently says only 13–21T and 330 g. Seek a corresponding
+  parts listing for silver specimen **2186** or a dated listing that verifies
+  2206's stored 1980 start. [Brügelmann 1982 archive](https://www.rennrad-geschichten.de/google81f6dbe480740ded-html/alte-kataloge/br%C3%BCgelmann/) · [Bianchi US specification spread](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#1985-usa-specification-spread-recovered--2026-12-04)
+- **BX and first Synchro.** *Bike Tech*, February 1987, p. 16 describes
+  the first indexed Synchro as the BX successor, available in regular-spaced
+  five- and six-speed configurations and in Oro and silver finishes, with
+  bevelled teeth. This supplies a dated technical source for **2198** and
+  a test for **2196** and the existing 1987 Bianchi links that explicitly
+  say BX Synchro (1136/1196/1216/1236). The Bianchi catalogue uses both
+  BX and BX Synchro wording. Check whether the generic BX row **2161** also
+  overlaps **2181** on the earlier six-speed silver fitments, and establish
+  whether the first Synchro six-speed is represented before considering a
+  new row. Keep these comparisons distinct from the later Synchro 90 and
+  1992 ranges. [Bike Tech, p. 16](https://equusbicycle.com/bike/biketech/feb87/biketechfeb87whole.pdf#page=16) · [1987 Bianchi, PDF p. 15](https://velobase.com/CatalogScans/1987Bianchi.pdf#page=15)
+- **Titall seven-speed.** Richard Jow's *Bicycling* review, p. 18, is
+  reproduced in a scan attributed to September 1978. It identifies the
+  commercially available seven-speed Titall, with a steel body, four larger
+  splined aluminium sprockets, smaller threaded titanium sprockets and a
+  32 mm gear stack. Five- and six-speed versions were announced for the
+  following year. The reproduced page gives its page number and journal
+  name, while the month and year come from the scan attribution. The
+  c. 1979 Pinarello Prestige panel prints `Regina Extra Tital 7 rap.`
+  (spec **25801**). This is a supported fitment for **2201**, currently
+  described only by its title and dated 1980–1980. The comparable Scapin
+  Prestige catalogue prints `Regina Titall 7V` and is independently
+  attributed c. 1981. [Jow review scan, p. 18](https://cimg7.ibsrv.net/gimg/bikeforums.net-vbulletin/1236x1631/bicycling_sep_1978_equipt_review_regina_titall_7s_freewheel_p16_50pct_b69afc56543e3faab34a5ebcdaf79eedbe6e3ec5.jpg) · [Pinarello Prestige scan](https://bulgier.net/pics/bike/Catalogs/Pinarello79/1.jpg) · [Scapin, p. 2](https://ebykr.com/library/scapin-catalog-about-1981/#p2)
+
+### Bike links and identity decisions
+
+- **2168 and 2169 are the main six-speed CX overlap.** All six existing
+  links are for CX wording. Four Bianchi specs point to 2168 and the
+  Pinarello and Cinelli specs 26005/2265 point to 2169. The specimen close-ups
+  show `CX` versus `CX/CX-S` on removable outer sprockets. The joint
+  sprocket marking does not identify the body. Compare lockring stamps or
+  body/stack dimensions before consolidating either row. The established
+  six-/seven-speed distinction with **12881** still holds. The c. 1982
+  Pinarello pages 2–5 name Extra CX or Extra CX Oro without printing speed
+  (25881/25896/25911/25926). The 1985 US Bianchi Centenario and Trofeo
+  (26907/26985) likewise give no speed in the table and are separate US-market
+  builds. Recheck them with a published speed or body identifier.
+  [2168 specimen face](https://www.velobase.com/CompImages/Freewheels/883BB527-EBC3-49B4-8E1D-168FF4C80BCD.jpeg) · [2169 specimen face](https://www.velobase.com/CompImages/Freewheels/EF857320-DC37-4C56-A223-667BDF31B3F7.jpeg) · [Sutherland, PDF pp. 136–137](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=136) · [Pinarello c. 1982 scans](https://bulgier.net/pics/bike/Catalogs/Pinarello82/)
+- **Record freewheel and Record chain are separate questions.** The
+  VeloBase entry for Extra Record freewheel **2183** records marked
+  specimens with different bodies and cog materials. Seven 1979 Colnago
+  specs say `Regina Extra Record`; they identify the family but supply
+  neither the body material nor specific construction. The C-78 Titanio
+  **2202** and Titanio Superstar **8337** are explicitly distinct
+  constructions. The available specimen evidence does not justify merging
+  2183 into either. The VeloBase entry for chain **1383** describes a
+  fully nickel-plated Record and indexes it as Record S / Record Super Star.
+  C-78 and the 1980 Bikecology offers support comparing it with nickel
+  Record S **8334**. Verify the plate pattern/marking before a merge.
+  [2183 specimen entry](https://www.velobase.com/Pages/ViewComponent.aspx?ID=8DF2968C-3B4F-449C-95F7-CA70CFF395E5) · [1383 specimen entry](https://velobase.com/Pages/ViewComponent.aspx?ID=40877813-bf28-4ae9-9940-eb2d17329137)
+- **Three linked date flags.** The 1982 Battaglin Campagnolo and Super Pista
+  chain specs **12892/12984** print only `Regina Record` and link to
+  **1383** (ends 1980). The separate user-approved 1982 Vuelta fitment
+  **20111 → 1381** supplies no variant evidence for these two bikes.
+  The c. 1986 German Bianchi Rekord 920 chain **18328** says `Regina Silver`
+  and links to **1386** (1985 only). The paired BX Silver freewheel does
+  not identify the chain as Silver BX versus **8799** or a different
+  silver-finish Regina chain. Review identifying evidence or the existing
+  links before extending dates. [Battaglin catalogue notes](../../../ingest-bike-specs/references/known-catalogs/battaglin.md#1982-battaglin--1982_battaglin_speccsv-6-bikes-110-specs-50-linked) · [German Bianchi specifications](https://labibleduvelocataloguesbianchi.blogspot.com/p/bianchi-1986.html)
+
+The duplicate report returned 47 same-name pair comparisons with zero
+classified merge candidates. Its two `review` pairs compare the splined
+three-speed 2172 with four-prong 2171 and wide two-prong 2173. Keep the remover
+configurations distinct pending a parts key. Near and parenthetical scans
+had no open pairs. Read-only quality checks showed zero integrity errors and
+three Regina link/date flags as above. The live coverage route also flags
+generic Oro, Extra CX and Pista strings, whose suggested candidates need
+fitment evidence. The direct spec inventory includes low-frequency values,
+including Titall, outside the route's ranked list. This audit changed only
+notes and the worklist.
+
+### Sources to acquire
+
+The best mid-period lead is Brügelmann's German **Regina-Info** leaflet,
+shop code **26339-REIN**, advertised on printed p. 60 of the 1982 catalogue
+with a range overview, combination tables and two ratio tables. The exact
+title/code search found no separate scan. A legible parts sheet or identified
+lockring and spacer stack can resolve the CX overlap and the BX/Synchro
+transition. For the earlier Fulgur, Gran Sport and three-speed Extra
+configurations, the other public archive entries checked yielded the
+already known C/7 109/E copies or retrospective specimens. Seek a dated
+maker/dealer illustration or order key for those families. [Brügelmann archive](https://www.rennrad-geschichten.de/google81f6dbe480740ded-html/alte-kataloge/br%C3%BCgelmann/) · [Ebykr Regina index](https://ebykr.com/catalog-archive/?em=regina) · [VeloBase scan index](https://velobase.com/Pages/Resources/CatalogScans.aspx)
+
 ## Seven-speed CX-S — 2026-11-28
 
 Added **12881 `Regina CX-S (7 speed)`**, Freewheels, UUID `494577bb-bbb7-4d29-83d9-be7335274e1f`, and source 493. The Pinarello Montello 85 SLX table names Regina CXS at seven speeds. Bianchi's Japanese Proto and X-4 specify seven-speed Regina CX in 13–21T and 13–23T, respectively. Berto's period technical guide identifies CX-S as the narrow-spaced seven-speed configuration. The record uses 1985–1991 as the documented catalogue span. [Pinarello 1985, p. 7](https://bikalog.org/api/view/Pinarello/1985/pinarello-1985.pdf#page=7), [Bianchi Japan, p. 9](https://2velo.com/wp-content/uploads/2014/03/1991-catalog-p0911.jpg), [Berto, pp. 110–111](https://notfine.com/bikes/books/Bicycling%20magazine%27s%20complete%20guide%20to%20upg%20-%20Berto%2C%20Frank%20J.pdf).

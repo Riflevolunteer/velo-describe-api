@@ -774,10 +774,13 @@ Leave the 1981 Rekord 748 stem and front/rear derailleurs (6525/6527/6528) and t
   Preserve Record Special's mixed-group wording and leave those parts unlinked;
   Prestige/Super Record rear generation remains unresolved; their brakes and
   Record Special's Super Record brakes now link to family 582, without asserting reach.
-  Makerless Super Leggera saddles stay NULL (not Iscaselle 5375). Regina Tital seven-
-  speed, unspecified Regina Oro/Sestupla, Mavic OR/Legger Special/Servizio Corse,
+  Makerless Super Leggera saddles stay NULL (not Iscaselle 5375). Unspecified
+  Regina Oro/Sestupla, Mavic OR/Legger Special/Servizio Corse,
   Cinelli Special and Campionissimo remain unresolved as detailed in
   [Pinarello notes](known-catalogs/pinarello.md#circa-1979-ingestion--applied-and-validated-2026-11-20).
+  The 2026-12-11 Regina audit identified the Prestige's `Regina Extra Tital 7 rap.`
+  (25801) as the seven-speed Titall 2201. The existing NULL link is pending
+  review with the component date and description. [Titall evidence](../../ingest-component-catalog/references/known-catalogs/regina.md#five--and-six-speed-cx-and-other-freewheel-findings).
 
 - Applied/validated 2026-11-17, user approved: generic 1980–1983
   `Campagnolo Super Record` / `Super Rekord` does not identify the late

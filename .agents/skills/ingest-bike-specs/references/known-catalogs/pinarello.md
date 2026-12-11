@@ -432,6 +432,12 @@ Extra Tital 7 rap.; preserve that wording and do not link five/six-speed
 titanium rows 2202/8337. Campionissimo alone does not distinguish the tyre
 variants. These are evidence decisions, not separate source-hunt tasks.
 
+**Prestige Titall follow-up, 2026-12-11.** The seven-speed component review
+identifies the catalogue's `Regina Extra Tital 7 rap.` (25801) as Titall
+**2201**. The period *Bicycling* review specifies its steel body and mix of
+aluminium and titanium sprockets. Review the link with the component's
+availability dates. [Regina evidence](../../../ingest-component-catalog/references/known-catalogs/regina.md#five--and-six-speed-cx-and-other-freewheel-findings)
+
 Validation before load: generator syntax check and full SQL summary reviewed;
 45 values fit the schema limits. Before/after comparison across loaded
 catalogues checked 23,800 specs with identical reports apart from timestamps
