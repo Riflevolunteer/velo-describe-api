@@ -40,9 +40,27 @@ repeat the title and country alone, and 20 rows have both years blank.
   America group also explicitly lists a six-speed 13–21T, 360 g freewheel.
   Compare it with legacy America six-speed 2156 and compare the 1992
   Synchro eight-speed offering with Synchro 90-S 2204 before adding rows.
-  Date or cross-reference 2203 using the 1992 Superlight's alloy sprockets
-  and redesigned America body, keeping the older alloy America SL offerings
-  distinct pending a dated crosswalk. [Regina USA, PDF pp. 3–4 and 7](https://velobase.com/CatalogScans/1992ReginaExtra.pdf#page=3)
+  [Regina USA, PDF pp. 3–4 and 7](https://velobase.com/CatalogScans/1992ReginaExtra.pdf#page=3)
+- **America Superlight, 2203.** Regina calls it the America Superlight on
+  PDF p. 3 and claims a 114 g saving over other freewheels. The alloy
+  sprocket illustration on p. 4 identifies the new America body. The
+  seven-speed configuration and listed 255 g come from the specimen
+  entry. Its photos show an America 1992 tin. On 2026-12-11 the approved
+  update recorded 1992 as the first documented year and added the alloy
+  sprockets and redesigned body to the description. The end year is unknown.
+  Previously both dates were NULL and the description was
+  `The America Superlight: top competition freewheel for quick indexing action, 114g lighter than other freewheels. 255 g.`
+  Readback verified the revised description, dates, source 190 and zero bike
+  links. The update affected one row and zero on replay. The bike-link
+  comparison matched baseline across 121 catalogues and 25,397 specs.
+  The database integrity check reported zero errors.
+  [Regina USA, PDF pp. 3–4](https://velobase.com/CatalogScans/1992ReginaExtra.pdf#page=3) · [2203 specimen and tin](https://www.velobase.com/Pages/ViewComponent.aspx?ID=26CB8A24-57A0-4A05-B753-498F18F8C14F)
+- **Other America alloy candidates.** The seven-speed specimen **2157** has
+  an America-marked face and no model year, Superlight marking or listed
+  weight. Its seven sprockets and family name alone cannot identify the
+  Superlight. Branford 1990 p. 21 lists **2160** as a six-speed,
+  275 g offering on the standard America body. Neither record supplies
+  an earlier date for 2203. [2157 specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=F8261899-4CB3-47EE-A277-140D8A8912D1) · [Branford comparison](cross-catalog-notes.md)
 - **Chain table.** Visual inspection of p. 5 confirms 51 CX-PISTA and the
   CX-S and Anniversario weights of 0.23 kg/m already carried on 1384/1388.
   The diagram's W dimension is printed as 3.30 mm on all rows, including
