@@ -24,7 +24,6 @@ Verify bike-spec links using text or identifiable visual evidence in a catalogue
 
 ## Data quality
 
-- **Mavic F519 / XM 719 (12137/12652).** Find a 2009–10 maker table or product sheet for the rim-brake XM 719 that shows whether the 2009 catalogue's 510 g is a revised profile or a misprint of the 460 g 2004–08 rim. Then merge F519 into XM 719 or keep them as separate generations. [Rename evidence and held case](.agents/skills/ingest-component-catalog/references/known-catalogs/mavic.md#200405-mtb-rim-renames--consolidation-2026-12-11).
 - **Standing bike-spec audit.** For each round, randomly select 10 bikes with linked specs and verify every component link against qualifying text or identifiable visual evidence for the exact model and version. Record the sample, sources and findings in the catalogue notes, add follow-ups for unsupported or incorrect links, and keep this item for the next round. [Bike-spec link evidence](.agents/skills/audit-data-quality/SKILL.md#evidence-required-to-verify-a-bike-spec-link).
 - **Component title and description cleanup.** Review Araya next for full-title and shortened repeats, using the [Araya catalogue notes](.agents/skills/ingest-component-catalog/references/known-catalogs/araya.md), then continue by brand. In titles, remove redundant category wording while preserving documented names, variant distinctions and model codes. Preserve specifications, check uncertain cases against catalogues and use guarded updates. Verify search results and bike-spec mappings after title changes.
 
