@@ -213,6 +213,7 @@ const REVIEWED_NOT_DUPLICATES = [
   [5612, 12691], // Leather No. 41 and the Idéale-Dunlop 41 listed as dealer stock 4526.
   [5614, 12692], // Leather No. 42 specimen and the separate Dunlop-top racing model on maker p. 11.
   [5638, 12741], // Leather ladies' No. 6 specimen and the Idéale-Dunlop 6 advertised in 1953.
+  [3406, 12129], // Mavic 1999 pp. 14, 23: MR 601 road front specimen and the MX 601 MTB hub family.
   [6975, 12957], // Ksyrium SSC SL: undated silver-spoked specimen and the 2002–03 black wheel with silver inter-spoke milling.
   [12624, 13131], // Speedcity: 2003 135 mm M25400/01 wheelset and the later 2009 edition.
   [12627, 13133], // Crossmax SL Disc: 2003 M25100/01 770/915 g and 2009 690/840 g wheelsets.
