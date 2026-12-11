@@ -7434,6 +7434,7 @@ On approval, the guarded transaction removed the 83 components in the first row 
 The bike generator clears the former fitment-only overrides within their existing scopes and retains the reviewed stored wording. The old generator would have restored 200 links to deleted IDs. The updated generator agreed with all 297 cleared mappings and reproduced the same 15 pre-existing differences across 118 catalogues and 24,866 specs. The database integrity report found zero errors and one fewer review finding, for Aero Miyata spec 20825's former Freewheel-to-cassette link. All 14 test suites passed.
 
 The [Sakae CTS-100 follow-up](sakae-ringyo.md#1988-nashbar-cts-component-listing--2026-12-03) restored 11310 on 2026-12-03 after the standalone Nashbar parts listing established its component provenance.
+The [SR restoration](sakae-ringyo.md#sr-restoration-review--2026-12-11) restored FXC-T310 12907 and MTE-300 11307 on 2026-12-11 using the 1986 SR maker advertisement and reinstated the seven supported links to those two rows.
 
 ### Retained component provenance check — 2026-12-01
 

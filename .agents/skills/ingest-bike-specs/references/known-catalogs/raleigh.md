@@ -27,7 +27,7 @@ The values already name the code and are unchanged; the generator entries
 are in `RALEIGH_NAMED_FITMENTS`. Still unlinked:
 - Elkhorn `FXC T301` (not T310) and the AXC/CRC triples, CXC-624, CTC 612
   and 55G cranks, which have no exact rows.
-- Teton `SP 518`, since the only row is the SP-518FB variant.
+- Teton `SP 518` stayed unlinked in this pass. The [2026-12-11 SR restoration](../../../ingest-component-catalog/references/known-catalogs/sakae-ringyo.md#sr-restoration-review--2026-12-11) added bare SP-518 as 13144 and linked both the 1985 and 1986 Tetons (3629/8568). It also reinstated the 1986 Kodiak link to 12907 after the fitment-only removal.
 - The Prestige Superbe Pro front hub, whose row starts in 1988.
 - The Record Hero shifters, which have no shifter row.
 

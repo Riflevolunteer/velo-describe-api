@@ -3003,7 +3003,7 @@ const COMPONENT_OVERRIDES = {
       { id: undefined },
     ],
     'sr fx t310 28 38 48t x 170 triple': [
-      { bike: 'K2', from: 1986, to: 1986, id: null },
+      { bike: 'K2', from: 1986, to: 1986, id: 12907 },
       { id: undefined },
     ],
     'sugino al wb 40 50t x 170 alloy cotterless': [
@@ -5211,7 +5211,7 @@ const COMPONENT_OVERRIDES = {
     // Panasonic USA 1985-89 fitment rows (2026-11-16, sources 417-421); see known-catalogs/panasonic.md.
     'sr cre 100 micro adjust': null,
     // Exact SR codes: Fuji 1989 pp.33/35, Miyata 1986 p.23, Bianchi 1989/90 tables.
-    'sr mte 300': [{ from: 1986, to: 1992, id: null }], // 1992 Bridgestone US p.48, MB-2.
+    'sr mte 300': [{ from: 1986, to: 1992, id: 11307 }], // 1992 Bridgestone US p.48, MB-2.
     'sr cle 100': [{ from: 1989, to: 1994, id: 11308 }], // SR SunTour 1994 Sales Manual p.30.
     'sr ct p6c pillar': [{ bike: '210', from: 1983, to: 1983, id: 5861 }, { bike: '110', from: 1983, to: 1983, id: 5861 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
     'sr ct p6 pillar': [{ bike: '710', from: 1983, to: 1983, id: 5861 }], // 1983 Miyata: printed component; see known-catalogs/miyata.md.
@@ -6864,6 +6864,7 @@ const RALEIGH_NAMED_FITMENTS = [
   ['1984 Raleigh catalogue', 'Rims', 'Weinmann Concave Section Eyeletted Alloy', 'Weinmann A124 Concave Section Eyeletted Alloy', 7776, ['Sirocco 12', 'Classic 15', 'Record Ace 12']],
   ['1984 Raleigh catalogue', 'Rims', 'Weinmann High Strength Narrow Section Eyeletted Alloy', 'Weinmann High Strength Narrow Section Eyeletted Alloy', null, ['Competition 12', 'Corsa 12']],
   ['1984 Raleigh catalogue', 'Seatpost', 'Campagnolo Strada', 'Campagnolo Record 1044 Strada', 5749, ['Team Replica 12']],
+  ['1985 Raleigh catalogue', 'Pedals', 'Nylon blend bear trap SR SP-518', 'Nylon blend bear trap SR SP-518', 13144, ['Teton']],
   ['1985 Raleigh catalogue', 'Brake Levers', 'Shimano Z-levers with gum hoods', 'Shimano BL-Z306 Z-levers with gum hoods', 410, ['Portage']],
   ['1985 Raleigh catalogue', 'Headset', 'Tange sealed headset', 'Tange Levin MTB-225 sealed headset', 3154, ['Portage']],
   ['1986 Raleigh catalogue', 'Brakes', 'Shimano 600', 'Shimano 600', null, ['Competition']],
@@ -6871,7 +6872,8 @@ const RALEIGH_NAMED_FITMENTS = [
   ['1986 Raleigh catalogue', 'Crankset', 'SR SAC 100 forged alloy 52/40 x 170mm', 'SR SAC 100 forged alloy 52/40 x 170mm', null, ['Supercourse']],
   ['1986 Raleigh catalogue', 'Crankset', 'SR SAC 100 one piece alloy, alloy rings, 170mm, 52/40', 'SR SAC 100 one piece alloy, alloy rings, 170mm, 52/40', null, ['Technium 480 USA']],
   ['1986 Raleigh catalogue', 'Crankset', 'SR SAC T310, 48/38/28, 170mm', 'SR SAC T310, 48/38/28, 170mm', null, ['Teton']],
-  ['1986 Raleigh catalogue', 'Crankset', 'SR FXC T310 forged alloy', 'SR FXC T310 forged alloy', null, ['Kodiak']],
+  ['1986 Raleigh catalogue', 'Crankset', 'SR FXC T310 forged alloy', 'SR FXC T310 forged alloy', 12907, ['Kodiak']],
+  ['1986 Raleigh catalogue', 'Pedals', 'SR SP 518, bear trap', 'SR SP 518, bear trap', 13144, ['Teton']],
   ['1986 Raleigh catalogue', 'Pedals', 'SR SP 452 alloy bear trap', 'SR SP 452 alloy bear trap', null, ['Seneca']],
   ['1986 Raleigh catalogue', 'Crankset', 'Shimano 600 52/42 170mm', 'Shimano 600EX FC-6207 52/42 170mm', 1798, ['Competition']],
   ['1986 Raleigh catalogue', 'Front Derailleur', 'Shimano 600', 'Shimano 600EX FD-6207', 2481, ['Competition']],
