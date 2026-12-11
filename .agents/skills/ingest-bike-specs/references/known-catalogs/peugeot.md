@@ -276,6 +276,10 @@ alter CSVs, database records or the prior country decision.
   Wolber Transalpino tyre, Simplex Competition seatpost.
 - 1973 reloaded 2026-10-19 to back-fill the PX 10 front Super Competition
   link (1973 now 60 specs, 15 linked; no other changes).
+- Superseded 2026-12-11 by the [1974 link review](#1974-link-review--2026-12-11):
+  the Luxe Competition → 3389 override no longer applies to 1974, the
+  Competition 53 crank is the misprinted 93 (1904), and the Maillard 700 hub
+  stays NULL after the incidental 3393 link was cleared.
 
 ### 1974 Dutch P 10 hub identification
 
@@ -284,6 +288,21 @@ Bike **433**, hub spec **7656**, links to **3391**. The P 10 specification on pr
 The multilingual Peugeot dealer binder has a P 10 sheet with Altenburger brakes and a second sheet with Mafac S brakes. Both specify large flanges and hollow axles. On the Altenburger sheet, 94336 front and 94337 rear identify the quick releases on detail plate 15. The wheel assemblies are labelled **90544 front** and **90481 rear**. Neither sheet specifies a Normandy shell model. The binder covers additional frame sizes and its later inserts are undated. Its assembly numbers are leads for a dealer parts cross-reference to the Dutch build. The undated Dutch leaflet catalogued as 1974/75 lists PN 10 and PA 10 L on its racing panel. [Altenburger P 10 sheet](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Ed.%202-6/Peugeot%201974%20Master%20Catalog%20P10.jpg) · [Quick-release plate](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Ed.%202-6/Peugeot%201974%20Master%20Catalog%20Set%20Details/Peugeot%201974%20Master%20Catalog%20Ed2-6%20Set%20Details%20Pg15%20Ed2.jpg) · [Revised P 10 sheet](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Ed.%202-6/Peugeot%201974%20Master%20Catalog%20P10%202nd%20Ed.jpg) · [Dutch leaflet, PDF p. 4](https://www.bikecatalogs.com/download/5302#page=4).
 
 The earlier audit asked for a view of the flange cutouts. Both **3391 Normandy** and **3390 Normandy Sport** have oblong cutouts. The specimen for 3390 carries the shell marking *Normandy Sport Made In France*. Aperture shape alone cannot select 3391. The family identification stands and the link to 3391 remains provisional. A Dutch P 10 parts key identifying the shell in the wheel assemblies, or a published close-up of a legible shell marking on that build, would distinguish the fitment. [3391 specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=31C10CF5-C0D1-4D3F-A78D-AC48B38E61E1) · [3390 specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=D031D554-0643-4D78-AE2F-D6C8BC5BD4A0).
+
+### 1974 link review — 2026-12-11
+
+**Applied and validated, user approved.** All 86 specs on bikes 433–438 were checked against the Dutch scans: [p. 13 PR 10](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhm5DdX3wyYV3IcRcYUYPgGIYOP7DrmEKeWApG4s82ahyphenhyphenkFkUaJ4T1oKKyQiX7nWyaTukoIlu21m06A9T2vyFd1_4UQ-8afpzmAVicktRz01j1uGp3j_DnTNQIhWXTClbImWt-oYZMeQ5pX/s1600/cycles+Peugeot+1974+%25283%2529.jpg), p. 14 PX 10 LE, p. 18 PA 60 and p. 19 PX 60, the blog's scans 7, 4 and 8, and on [PeugeotShow](https://peugeotshow.com/images/1974_4.jpg) at the same 707 px.
+
+| Spec | Before → after | Evidence |
+| --- | --- | --- |
+| 7694 PX 10 LE crank | `Stronglight Competition 53, light alloy, 45/52T`, NULL → `Stronglight Competition 93, light alloy, 45/52T` → **1904** | P. 14 prints `Competition 53, lichtmetaal, 45 x 52 tands, spieloos`. The 1973 (7621) and 1975 (9481) Dutch PX 10 LE print Competition 93 in the same wording. Stronglight No. 53 **9501** (source 265) is a cottered steel 3-arm crank, contradicting alloy and cotterless. |
+| 7700 PX 10 LE hubs | 3393 → NULL | `Maillard 700, speciaal gesmeed lichtmetaal`: no flange printed and none legible in the photo. The link was picked up from the 2026-10-21 override for other years. |
+| 7713 PA 60 hubs | 3389 → NULL | `Normandy Luxe Competition met uitvalassen`. The p. 18 `Achternaaf met uitvalas` close-up shows a large flange with oblong cut-outs. No label colour is printed. |
+| 7729 PX 60 hubs | 3389 → NULL | Same text; no flange or label visible on p. 19. |
+
+Checked and unchanged: the P 10 links (see the 2026-12-09 random audit) and Prestige/Criterium/Racer/Super Competition/49D/99/Lyotard 45 CA/Idéale 2001. Also unchanged: the Stronglight Competition headset 3125, Mavic Montlhéry Route 5093, and Super LJ named A500/5000. Mafac Competition stays on 825, the maintained Competition row, because the 827 early version is an undated VeloBase specimen. The Simplex Competition post, Wolber Transalpino tubulars, Super Champion and plain Mavic rims and Philippe bars stay text. The PA 10 E (7669) and PR 10 (7683) `Normandy hogeflens` links share the open P 10 hub question.
+
+Validation: the guarded SQL affected 1 + 1 + 2 rows and its replay affected zero. Readback showed one crank spec on bike 436. The generator/live comparison matched the pre-change baseline (121 catalogues, the same 14 losses outside this catalogue). The quality report and all 14 test suites were unchanged. Scoped `PEUGEOT_NAMED_FITMENTS` entries hold the crank correction and the three NULLs. To reverse, restore the before values above and remove those entries.
 
 ## 1975 Peugeot — `1975_peugeot_spec.csv` (10 bikes, 147 specs, 50 linked)
 

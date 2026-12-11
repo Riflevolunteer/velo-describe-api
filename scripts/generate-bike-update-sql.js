@@ -6704,6 +6704,14 @@ const PEUGEOT_NAMED_FITMENTS = [
   ['1974 Peugeot catalogue', 'Front Derailleur', 'Simplex Super LJ', 'Simplex Super LJ A500', 2587, ['PX 10 LE', 'PX 60']],
   ['1974 Peugeot catalogue', 'Handlebars', 'Philippe Dural', 'Philippe Dural', null, ['PX 60']],
   ['1974 Peugeot catalogue', 'Rear Derailleur', 'Simplex Super LJ', 'Simplex Super LJ 5000', 4650, ['PX 10 LE', 'PX 60']],
+  // 1974 Dutch p. 14 prints "Competition 53, lichtmetaal ... spieloos"; the 1973 and 1975 PX 10 LE print
+  // Competition 93, and Stronglight's No. 53 (9501) is a cottered steel 3-arm crank. Misprint for the 93.
+  ['1974 Peugeot catalogue', 'Crankset', 'Stronglight Competition 53, light alloy, 45/52T', 'Stronglight Competition 93, light alloy, 45/52T', 1904, ['PX 10 LE']],
+  // Flange not printed and not legible in the p. 14 photo: 3393 large vs 3394 low flange both fit.
+  ['1974 Peugeot catalogue', 'Hubs', 'Maillard 700, special forged light alloy, quick release', 'Maillard 700, special forged light alloy, quick release', null, ['PX 10 LE']],
+  // No label colour printed (as the 1974-77 Motobecane Grand Record); the PA 60 p. 18 rear-hub close-up
+  // shows a large flange with oblong cut-outs, contradicting low-flange 3389.
+  ['1974 Peugeot catalogue', 'Hubs', 'Normandy Luxe Competition, quick release', 'Normandy Luxe Competition, quick release', null, ['PA 60', 'PX 60']],
   ['1975 Peugeot catalogue', 'Front Derailleur', 'Simplex Super LJ', 'Simplex Super LJ A500', 2587, ['PX 10 LE', 'PX 60']],
   ['1975 Peugeot catalogue', 'Handlebars', 'Philippe Dural', 'Philippe Dural', null, ['PX 60']],
   ['1975 Peugeot catalogue', 'Rear Derailleur', 'Simplex Super LJ', 'Simplex Super LJ 5000', 4650, ['PX 10 LE', 'PX 60']],
