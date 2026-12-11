@@ -115,6 +115,16 @@ above. The rear, crank and other holds remain; see [photo evidence and validatio
 
 Keep the printed values and leave **7700** PX 10 LE `Maillard 700, special forged light alloy, quick release` and **7713/7729** PA 60 / PX 60 `Normandy Luxe Competition, quick release` NULL. The page states no Maillard 700 flange (3393 large vs 3394 low). The Luxe Competition text gives no label colour, and the PA 60 rear-hub close-up shows a large flange, so the low-flange 3389 is wrong for it. A legible label view could support the high-flange red-label 3384. Scoped `PEUGEOT_NAMED_FITMENTS` NULL entries hold these. [Evidence and applied change](known-catalogs/peugeot.md#1974-link-review--2026-12-11).
 
+## 1975–76 Dutch Peugeot hubs — 2026-12-11
+
+Keep the printed hub values and leave **9487**, **9500**, **9518**, **9631**
+and **9649** unlinked. The 1975 PX 10 LE names Maillard 700 without a
+distinguishing flange. The 1975 PX 60 cover shows a large flange, ruling out
+low-flange 3389. The PA 60 and PX 60 pages specify Normandy Luxe Competition
+but lack legible shell labels for the exact fitments. Scoped
+`PEUGEOT_NAMED_FITMENTS` entries preserve these decisions. [Catalogue evidence
+and live validation](known-catalogs/peugeot.md#197576-dutch-hub-review--2026-12-11).
+
 ## 1987 US Peugeot Comete — 2026-12-06
 
 Keep the catalogue values and leave the component links NULL for the two Rival derailleurs (**15743/15744**), six-speed Maillard Helicomatic (**15740**) and Mondia Italia saddle (**15750**). Use a published close-up or coded listing for this US build to distinguish the exact parts before assigning an ID. [Catalogue evidence and live readback](known-catalogs/peugeot.md#1987-us-comete-catalogue-comparison--2026-12-06).

@@ -6724,9 +6724,14 @@ const PEUGEOT_NAMED_FITMENTS = [
   ['1975 Peugeot catalogue', 'Front Derailleur', 'Simplex Super LJ', 'Simplex Super LJ A500', 2587, ['PX 10 LE', 'PX 60']],
   ['1975 Peugeot catalogue', 'Handlebars', 'Philippe Dural', 'Philippe Dural', null, ['PX 60']],
   ['1975 Peugeot catalogue', 'Rear Derailleur', 'Simplex Super LJ', 'Simplex Super LJ 5000', 4650, ['PX 10 LE', 'PX 60']],
+  // Dutch 1975 pp. 13, 15 and cover; Dutch 1976 p. 3. The 1975 PX 60 cover rules out
+  // the low-flange hub, and the pages do not establish the exact hub variants.
+  ['1975 Peugeot catalogue', 'Hubs', 'Maillard 700, special forged light alloy, quick release', 'Maillard 700, special forged light alloy, quick release', null, ['PX 10 LE']],
+  ['1975 Peugeot catalogue', 'Hubs', 'Normandy Luxe Competition, quick release', 'Normandy Luxe Competition, quick release', null, ['PA 60', 'PX 60']],
   ['1976 Peugeot catalogue', 'Front Derailleur', 'Simplex Super LJ', 'Simplex Super LJ A500', 2587, ['PY 10']],
   ['1976 Peugeot catalogue', 'Handlebars', 'Philippe Dural', 'Philippe Dural', null, ['PX 60']],
   ['1976 Peugeot catalogue', 'Rear Derailleur', 'Simplex Super LJ', 'Simplex Super LJ 5000', 4650, ['PY 10']],
+  ['1976 Peugeot catalogue', 'Hubs', 'Normandy Luxe Competition, quick release', 'Normandy Luxe Competition, quick release', null, ['PA 60', 'PX 60']],
   ['1977 Peugeot (DE) catalogue', 'Seatpost', 'San Marco, dural, 26.6mm', 'San Marco, dural, 26.6mm', null, ['PS 10/E', 'PSN 10/E']],
   ['1977 Peugeot (DE) catalogue', 'Freewheel', 'Maillard Normandy 5-speed, 14-17-19-21-24T', 'Maillard Normandy 5-speed, 14-17-19-21-24T', null, ['PR 60/L']],
   ['1978 Peugeot catalogue', 'Seatpost', 'San Marco, lightweight', 'San Marco, lightweight', null, ['PS 10', 'PSN 10']],

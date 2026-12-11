@@ -438,6 +438,17 @@ To reverse, guard on the eight applied rows and their source. Remove front specs
 - Applied SQL, source download, renders and validation helper/output removed after successful readback and zero-change rerun. Construction helpers, empty OCR text, row JSON and comparison outputs were removed after preparation validation. The maintained CSV and original URL preserve the source transcription and evidence.
 - The 1980 Mirage (23858) and Grand Sprint (23963) brake specs were linked to Weinmann 501 **12977** on 2026-12-07 after identifying the complete assembly in Motobécane's parts books. The same review verified and linked the 1982–84 Mirage Sport and French Course-Training C231/C221 brake specs. [Dealer plates, catalogue pages and validation](../../../ingest-component-catalog/references/known-catalogs/weinmann.md#weinmann-501-dealer-parts-plates--2026-12-07).
 
+### Team Champion Campagnolo variant check — 2026-12-11
+
+Read back **24024 → 582**, **24026 → 2299** and **24027 → 4125**. The
+[original Bulgier portrait](http://bulgier.net/pics/bike/Catalogs/Motobecane/80/04_Grand_Sprint_%26_Grand_Record_%26_Le_Champion_%26_Team_Champion.jpg)
+is the same 848 × 1104 image embedded on PDF p. 5. [Ebykr's catalogue](https://ebykr.com/library/motobecane-1980-catalog/)
+enlarges that same scan. The portrait still cannot resolve the caliper
+revision, the front changer's band/cage or the rear spring and rivets.
+The table on PDF p. 7 supports 4061 with recessed nuts and the Nuovo Record
+derailleur family. The three variant links remain provisional.
+[Original audit](cross-catalog-notes.md#random-bike-spec-link-audit--2026-12-09).
+
 ## 1979 US — loaded and validated 2026-11-18
 
 - [16-page PDF](https://www.bikecatalogs.com/download/3786); original [VeloBase scan](https://velobase.com/CatalogScans/Motobecane/1979_Motobecane_catalog.pdf). PDF p.16 explicitly introduces the1979 line; warranty effective July1,1978 is not the model year. US market supported by American-cyclist audience/CPSC on p.2 and US-state warranty wording on p.16. Source label `1979 Motobecane (US) catalogue`, countryUS, citation includes both URLs, year/market evidence and pages.

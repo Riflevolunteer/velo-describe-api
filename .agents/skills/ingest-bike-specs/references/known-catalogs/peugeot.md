@@ -289,6 +289,8 @@ The multilingual Peugeot dealer binder has a P 10 sheet with Altenburger brakes 
 
 The earlier audit asked for a view of the flange cutouts. Both **3391 Normandy** and **3390 Normandy Sport** have oblong cutouts. The specimen for 3390 carries the shell marking *Normandy Sport Made In France*. Aperture shape alone cannot select 3391. The family identification stands and the link to 3391 remains provisional. A Dutch P 10 parts key identifying the shell in the wheel assemblies, or a published close-up of a legible shell marking on that build, would distinguish the fitment. [3391 specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=31C10CF5-C0D1-4D3F-A78D-AC48B38E61E1) · [3390 specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=D031D554-0643-4D78-AE2F-D6C8BC5BD4A0).
 
+The [1972 dealer binder hub plate, p. 82](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201972/Peugeot%201972%20Master%20Catalog%20Pg.82.jpg) and the [1974 binder hub table, pp. 25–27](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Assemblies%20Pg26.jpg) index replacement axles and cones by hub number. Neither table contains wheel assembly 90544 or 90481, and neither names the shell models. The missing cross-reference is from the wheel assembly to a named or marked hub shell.
+
 ### 1974 link review — 2026-12-11
 
 **Applied and validated, user approved.** All 86 specs on bikes 433–438 were checked against the Dutch scans: [p. 13 PR 10](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhm5DdX3wyYV3IcRcYUYPgGIYOP7DrmEKeWApG4s82ahyphenhyphenkFkUaJ4T1oKKyQiX7nWyaTukoIlu21m06A9T2vyFd1_4UQ-8afpzmAVicktRz01j1uGp3j_DnTNQIhWXTClbImWt-oYZMeQ5pX/s1600/cycles+Peugeot+1974+%25283%2529.jpg), p. 14 PX 10 LE, p. 18 PA 60 and p. 19 PX 60, the blog's scans 7, 4 and 8, and on [PeugeotShow](https://peugeotshow.com/images/1974_4.jpg) at the same 707 px.
@@ -382,6 +384,28 @@ Validation: the guarded SQL affected 1 + 1 + 2 rows and its replay affected zero
   (four colour variants), Philippe Dural bars, generic frame / saddle / fender cells.
 - Regression: all 46 other catalogues' link counts unchanged (Falcon 1974 and Bianchi 1990
   drift as noted under 1975).
+
+### 1975–76 Dutch hub review — 2026-12-11
+
+**Applied and validated on user approval.** Cleared the five component IDs
+below. Live readback confirmed the spec values, labels and sources were
+preserved. The scoped generator entries cover only these Dutch builds.
+
+| Spec | Previous component ID | Catalogue evidence |
+| --- | --- | --- |
+| **9487**, 1975 PX 10 LE | **3393** | [Dutch p. 15, detail 1](https://peugeotshow.com/1975nl/1975nl_15.jpg) names the Maillard 700. The close-up shows the rear derailleur and freewheel, with the hub largely hidden behind the cluster. The front-hub flange is outside the detail photos. The [dated Dutch poster's racing panel](https://www.bikeboompeugeot.com/Brochures%20Netherlands/Peugeot%201975%20Nederland%20Brochure/Peugeot%201975%20Nederland%20Brochure%20Koers.jpg) also names the 700 without a flange specification. Both large-flange 3393 and low-flange 3394 remain candidates. |
+| **9500**, 1975 PA 60 | **3389** | [Dutch p. 13](https://peugeotshow.com/1975nl/1975nl_13.jpg) names Normandy Luxe Competition with quick releases. The front flange appears large and cut out, but the rear shell is obscured and no label colour is legible. The [dated Dutch poster's Gentlemen panel](https://www.bikeboompeugeot.com/Brochures%20Netherlands/Peugeot%201975%20Nederland%20Brochure/Peugeot%201975%20Nederland%20Brochure%20Cyclotoerisme%20Gentleman.jpg) explicitly describes large-flange Normandy hubs for the PA 60. |
+| **9518**, 1975 PX 60 | **3389** | [Dutch p. 13](https://peugeotshow.com/1975nl/1975nl_13.jpg) identifies the PX 60 as the cover bike and inherits the PA 60's hub specification. The [front cover](https://peugeotshow.com/1975nl/1975nl_01.jpg) clearly shows a large front flange with cut-outs, ruling out low-flange 3389. The [back cover](https://peugeotshow.com/1975nl/1975nl_16.jpg) hides the rear shell behind the cluster. No legible label establishes red-label 3384. |
+| **9631 / 9649**, 1976 PA 60 / PX 60 | **3389** | [Dutch p. 3](https://peugeotshow.com/1976nl/1976nl_03.jpg) names Normandy Luxe Competition with quick releases on the PA 60 and carries the hub spec over to the unpictured PX 60. The PA 60 portrait suggests a large front flange but gives no reliable shell marking or rear flange. The [French Gentlemen leaflet, PDF pp. 3–4](https://www.bikecatalogs.com/download/5318#page=3) specifies large-flange 36-hole Luxe Compétition for the PA 60 and lists wheel refinements for the PX 60. Its French build details, including the PX 60's 12.5 kg weight versus the Dutch 10.7 kg, preclude using it to assign a Dutch hub variant. |
+
+Source 236 covers bikes 530–532 and source 237 covers bikes 540–541. To
+reverse, restore the IDs in the table under the same spec, bike, label,
+source and wording guards with a NULL link, and remove the three scoped
+generator entries. The guarded update affected five rows and zero on
+replay. The generator/live comparison matched the baseline across 121
+catalogues and 25,397 specs, including the same 14 pre-existing Huret
+differences. The live integrity report found zero errors and all 14 test
+files passed.
 
 ## 1977 Peugeot (DE) — `1977_peugeot_de_spec.csv` (12 bikes, 230 specs, 90 linked)
 
@@ -1099,9 +1123,17 @@ or spares source for the later 600 SH variants.
 
 ### 1989 Dutch Anjou wheel fitment review — 2026-12-11
 
-Bike **1017**, source **320**, has hubs **17265 → 3387**, `Helicomatic, quick release`, and freewheel **17267 → 8131**, `Helicomatic 13-15-17-21-24-28`. The hub record describes the rear Sport 36-hole version, not a front-and-rear pair. The cluster record names six-speed 600 SH; the catalogue does not distinguish it from six-speed 700 SH. Both linked records end before 1989; the fitment does not establish a date extension. The [Dutch wheels table and drivetrain photo](cross-catalog-notes.md#links-flagged-for-review--2026-12-07) do not resolve these details. The [1990 dealer listing and maker comparison](../../../ingest-component-catalog/references/known-catalogs/maillard.md#1990-brügelmann-helicomatic-cluster-listing--2026-12-05) also lack an identifying model code. A search found an [index mentioning a 1989 touring-bike survey](https://www.rennrad-news.de/forum/threads/guylaine-reiser%C3%A4der-randonneure-infosammlung.177271/), but not the survey page; its market and equipment need checking before use. A [French owner's restored P 80 Z](https://www.velovintageagogo.com/t27763p25-peugeot-anjou-1989-p-80-z) is a lead only and has a replaced hub axle.
+Before correction, bike **1017**, source **320**, had hubs **17265 → 3387**, `Helicomatic, quick release`, and freewheel **17267 → 8131**, `Helicomatic 13-15-17-21-24-28`. The hub record describes the rear Sport 36-hole version, not a front-and-rear pair. The cluster record names six-speed 600 SH; the catalogue does not distinguish it from six-speed 700 SH. Both linked records end before 1989; the fitment does not establish a date extension. The [Dutch wheels table and drivetrain photo](cross-catalog-notes.md#links-flagged-for-review--2026-12-07) do not resolve these details. The [1990 dealer listing and maker comparison](../../../ingest-component-catalog/references/known-catalogs/maillard.md#1990-brügelmann-helicomatic-cluster-listing--2026-12-05) also lack an identifying model code. A search found an [index mentioning a 1989 touring-bike survey](https://www.rennrad-news.de/forum/threads/guylaine-reiser%C3%A4der-randonneure-infosammlung.177271/), but not the survey page; its market and equipment need checking before use. A [French owner's restored P 80 Z](https://www.velovintageagogo.com/t27763p25-peugeot-anjou-1989-p-80-z) is a lead only and has a replaced hub axle.
 
 On user approval, cleared both links while retaining the source values and added 1989 Anjou-scoped generator holds. Readback confirmed both values, labels and source; the guarded update affected two rows and zero on replay. The comparison across 121 catalogues found only 14 existing Huret differences. The quality report found zero errors, and all 14 test suites passed. To reverse, restore the original component IDs and remove the two scoped holds.
+
+Recovered both German-market *Radfahren Extra* articles from the forum index.
+The [issue 2/89 survey, PDF p. 5](https://www.rennrad-news.de/forum/attachments/1989-markt%C3%BCbersicht-radfahren-extra-2-89-pdf.1005729/#page=5)
+names Shimano Exage Mountain gears and brakes. The [issue 4/89 comparison,
+printed p. 8](https://www.rennrad-news.de/forum/attachments/1989-vergleichstest-radfahren-extra-4-89-pdf.1005731/#page=3)
+also describes an Exage-equipped test bike. The Dutch catalogue lists
+Simplex derailleurs and Lee Chi brakes. The German test is evidence of a
+different build and does not identify the Dutch Helicomatic wheels.
 
 ## 1989 Peugeot (FR) — `1989_peugeot_fr_spec.csv` (FR, data_source 321: 23 bikes, 435 specs, 81 linked)
 
