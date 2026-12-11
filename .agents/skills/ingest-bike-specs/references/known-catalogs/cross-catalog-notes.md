@@ -56,7 +56,7 @@ is `bike_spec_id→component_id`. The audit was read-only.
 | Bike and link at time of audit | Evidence and follow-up |
 | --- | --- |
 | Project 5 **1774→1195**, cassette | Bianchi gives a seven-speed 13–30T Hyperglide cassette and names HG50 for the chain. Shimano's group chart points to CS-HG50. Both candidates share the G gearing and silver replacement parts. Seek the model code or a clear view of the original mixed finish. [Catalogue and parts-sheet comparison](bianchi.md#1993-us-project-5-cassette-evidence--2026-12-07) |
-| Portage **8269→3154** headset, **8261→4490** rear derailleur | Raleigh specifies a sealed Tange Levin and Deore XT. The photograph cannot distinguish MTB-225 from the Levin CD or identify the RD-M700 linkage and cage version. Seek headset cup lettering and a clear derailleur outer-body/cage view. A later check [verified the headset and ruled out the Superplate](#1986-portage-headset-rear-derailleur-and-shifter-check--2026-12-11). [Raleigh US, pp. 6 and 30](https://labibleduvelocataloguesraleigh.blogspot.com/p/raleigh-1986.html) · [Period Levin CD listing](https://ebykr.com/parts/tange-levin-cd-sealed-headset-miyata-alumitech-1987/) |
+| Portage **8269→3154** headset, **8261→4490** rear derailleur | Raleigh specifies a sealed Tange Levin and Deore XT. The photograph cannot distinguish MTB-225 from the Levin CD or identify the RD-M700 linkage and cage version. Seek headset cup lettering and a clear derailleur outer-body/cage view. A later check [verified the headset and ruled out the Superplate](#1986-portage-headset-rear-derailleur-and-shifter-check--2026-12-11), then verified the second-style 4490 from the same photograph. [Raleigh US, pp. 6 and 30](https://labibleduvelocataloguesraleigh.blogspot.com/p/raleigh-1986.html) · [Period Levin CD listing](https://ebykr.com/parts/tange-levin-cd-sealed-headset-miyata-alumitech-1987/) |
 | PR 60/L **9910→7240** freewheel, **9915→3390** hubs | Inherited text gives Normandy five-speed 14–17–19–21–24T. Both standard **8125** and Sport **8126** later list that ratio. The catalogue gives no evidence for the chain guard or sealed bearings on the 1978 record **7240**. The 9910 link was [cleared after review](#galibier-superissimo-and-pr-60l-corrections--applied-2026-12-07). High-flange Normandy Sport QR hubs are specified, but the small PR 60/L photograph leaves the 3390 oblong apertures unclear. The 9915 hub link was later [verified from Maillard's own drawings](#pr-60l-normandy-sport-hub-flange-check--2026-12-11). [German scan 6](https://labibleduvelocataloguespeugeot1.blogspot.com/p/peugeot-1977.html) · [Maillard catalogue records](../../../ingest-component-catalog/references/known-catalogs/maillard.md) |
 | Superissimo **13180→2313** front derailleur, **13186→3716** pedals | The group sheet gives clip-on 0104010 as standard, and p. 23 also offers braze-on 0104011. The shared Super/Superissimo portrait cannot establish the specific SLX mount. The December 1986 group bill specifies **1037/A**, corresponding to **3709** with a steel spindle. The bike lists Super Record without a pedal code, and the shared portrait cannot verify the titanium spindle on **3716**. The 13186 link now uses [the contemporary standard group specification](#galibier-superissimo-and-pr-60l-corrections--applied-2026-12-07). The 13180 front was relinked to braze-on **7012** on 2026-12-11. The 1987 Superissimo SLX frameset page specifies a brazed-on boss ([frameset evidence](colnago.md#super-record-front-derailleur-mount-198688--applied-2026-12-11-user-approved)). [Colnago scan 17](https://labibleduvelocataloguescolnago1.blogspot.com/p/colnago-1987.html) · [Campagnolo No. 18, pp. 6 and 23](https://ebykr.com/library/campagnolo-catalogue-18/) |
 | Galibier **14761→11312**, crankset | The table abbreviates it to Stronglight 200, 42 × 52, but the dedicated model page calls it 200 Deluxe. The September 1986 maker catalogue distinguishes standard ST200D **11312** from hand-polished Luxe ST200LXD **1889**. Spec 14761 now [links to 1889](#galibier-superissimo-and-pr-60l-corrections--applied-2026-12-07). [Peugeot US, p. 6](https://www.peugeotshow.com/1986us/1986us_06.jpg) · [Stronglight maker catalogue and component crosswalk](../../../ingest-component-catalog/references/known-catalogs/stronglight.md#stronglight-catalogue-printed-september-1986-22-scans-labibleduvelocataloguesstronlightblogspotcom-data_source-413-2026-11-15) |
@@ -145,6 +145,27 @@ Huret Rival differences, with no changed links. The integrity report found
 zero errors and all 14 test files passed. To restore the previous link,
 guard on spec 8262, source 223, the Deore XT wording and component 6195,
 set it back to 6158, then remove the Portage range from the generator entry.
+
+**Rear derailleur version check, 2026-12-11, read-only.** The VeloBase
+version 2 record documents a specimen comparison of the two RD-M700 styles.
+The owner has a first style stamped 84 and a second style stamped 85. The
+second style deletes the Centeron lever and drops the lettering on the pivot
+bolts and the `SHIMANO` stamp on the upper knuckle. Its cage plate has a
+built-in mud guard for the lower pulley and a shorter section above the upper
+pulley. The barrel adjuster is fixed rather than pivoting, and it has one
+ring around the lower knuckle instead of two.
+[Disraeli Gears' 1983 first-style specimen](https://disraeligears.co.uk/site/shimano_deore_xt_derailleur_m700_1st_style.html)
+shows the contrast: `SHIMANO PAT. PENDING` around both pivot caps, the
+Centeron lever and a single long slot in the outer cage plate.
+[VeloBase version 2](https://velobase.com/Pages/ViewComponent.aspx?ID=6589c75c-a4cf-4171-b065-8ac9ce47cd27).
+
+Portage photo 13 matches the second style. Both pivot caps are plain chrome
+with no lettering, and the upper knuckle carries no `SHIMANO` stamp. There
+is no Centeron lever at the cable clamp, and the barrel adjuster is fixed in
+line at the B-knuckle. The outer cage plate has two separate slots, as on the
+VeloBase version 2 specimen. **8261 → 4490 is verified**, and the link stands.
+The second style's 1985–86 dates fit the 1986 bike, but the photo cannot rule
+out a later replacement derailleur of the same type.
 
 ## Random bike-spec link audit — 2026-12-05, second round
 

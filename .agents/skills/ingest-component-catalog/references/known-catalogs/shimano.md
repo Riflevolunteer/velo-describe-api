@@ -1008,6 +1008,12 @@ Bike Warehouse’s 1980 catalogue advertises the threaded and splined gold cogs 
 - Unresolved: 4490 "RD-M700 (Version 2)" (1985-86, velobase) may be the Servo-Panta second style, in which case
   the Jan 1986 text on 4488 belongs there; needs a 1985 source or photo. Doesn't settle the 1986 Colnago Master
   MTB "Shimano Deore" (M700 XT vs MT60).
+- 2026-12-11: the VeloBase 4490 record documents the physical second-style discriminators. These are no Centeron
+  lever, no lettering on the pivot bolts or upper knuckle, a cage plate with a built-in lower-pulley guard, a
+  fixed barrel adjuster and one lower-knuckle ring. Its owner reports 84 and 85 date stamps for the two styles.
+  These discriminators verified the 1986 Portage link ([Portage check](../../../ingest-bike-specs/references/known-catalogs/cross-catalog-notes.md#1986-portage-headset-rear-derailleur-and-shifter-check--2026-12-11)).
+  Whether Shimano's Jan 1986 Servo-Panta text on 4488 describes the second style remains unproved, because no
+  dated Shimano source names the change. No component descriptions were changed.
 
 ## Shimano 1984 Bicycle System Components Dealer Catalog — June 1984 (Downloads/Shimano 84.pdf, 162 pages, scan, no text layer)
 
