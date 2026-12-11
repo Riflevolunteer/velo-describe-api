@@ -1,5 +1,35 @@
 # Mavic catalogs processed so far
 
+## 2004–05 MTB rim renames — consolidation, 2026-12-11
+
+**Applied and validated, user approved, source 653.** The [2004 Technical Manual](https://racingdepot.no/userfiles/image/MSC/MTech%202004.pdf#page=32), printed pp. 31–32, introduces the XC/XM/EX/A naming: the first digit gives the range level (even = UST) and the last two the interior width. Its pp. 33–35 tables already use EX 729 Disc, EX 721 and XC 717 Disc, while X221, X225* and X223 Disc* keep their old names. The [2005 manual](https://racingdepot.no/userfiles/image/MSC/MTech%202005.pdf#page=32), printed pp. 31–32, prints the old names in brackets on the range chart: XC 717 DISC (X 317 Disc), EX 729 DISC (D 321 DISC), EX 721 (D 521) and XM 719 (F 519). Its text says `X221, X223 Disc and X225 become: XM 317, XM 317 Disc and XM 517 respectively`. The chart's italic `X 317 DISC*` and `X 317` sit in the Cross Mountain column where the [2006 manual](https://racingdepot.no/userfiles/image/MSC/MTech%202006.pdf) chart prints XM 317 Disc* and XM 317. They are the renamed X223 Disc and X221 with a dropped `M`, not a separate OEM X317 Disc. The 2006, 2007 and 2008 manuals each say that rims absent from their new-rims tables are unchanged, and none of these seven appears there.
+
+| Survivor (title kept) | Retired | Matching maker evidence | Dates |
+| --- | --- | --- | --- |
+| 12661 EX 729 Disc | 12119 D321 Disc | 36 mm, 559 × 29, 675 g, 32/36 h (1999, 2004, 2009) | 1999–2009 |
+| 12662 EX 721 | 12120 D521 | 28 mm, 559 × 21, 590 g (1999, 2004, 2009) | 1999–2009 |
+| 12646 XC 717 Disc | 12121 X317 Disc | 559 × 17, 538.5 mm SSD, 395 g | 1999–2009 |
+| 12655 XM 317 | 12136 X221 | 559 × 17, 539.5 mm SSD, 440 g (2004 X221 = 2005 XM 317) | 2000–2009 |
+| 12653 XM 517 | 12961 X225 | 559 × 17, 538 mm SSD, 410 g (2004 X225 = 2005 XM 517); 2009 prints 420 g | 2002–2009 |
+| 12654 XM 317 Disc | 12962 X223 Disc | 559 × 17, 536 mm SSD, 440 g (2004 X223 Disc = 2005 XM 317 Disc); 2009 prints 445 g | 2002–2009 |
+
+The survivors' descriptions now begin with the earlier name ("X221, later XM 317 (2005)"), following 12649 XM 819 and 12642 A 719. They give the profile and edition-specific weights, drillings and finishes. The 2009 XC 717 (rim brake, 12647) is the new 2004 Hammer Hardening profile and is not a rename. The [2009 catalogue](https://www.bikecatalogs.com/download/5801), printed pp. 16–17, supplies the 2009 figures.
+
+**Held: F519 12137 / XM 719 12652.** The 2005 chart equates them, and the 2004 XM 719 (Maxtal, 559 × 19, single eyelets, 460 g, 536 mm SSD, black 32/36, silver 32/36) fits F519's 460 g. The 2009 catalogue prints the rim-brake XM 719 at 510 g, black 32/36, silver 32, directly below the 510 g TN 719 Disc. The 2005–08 manuals imply it was unchanged at 460 g. The 2009 and 2010 manuals have no rim tables. Mavic's technicalmanual.mavic.com product sheets return 403 to automated fetches, and the listings found mostly describe the 460 g XM 719 Disc. A maker table or product sheet for the rim-brake XM 719 from 2009–10 would settle whether 510 g is a revision or a misprint.
+
+Validation: the transaction inserted source 653, updated six survivors and deleted six retirees, each guarded on its current values. Replay affected zero rows, and readback matched every description, date, source, title and UUID. None of the 12 IDs had bike-spec references or images, and no bike spec names these rims. The generator/live comparison (121 catalogues, 25,397 specs) and the quality report (zero errors) were identical to the pre-change baseline. Mavic grouped, near and parenthetical duplicate reports were unchanged, with zero near and parenthetical pairs. All 14 test suites passed.
+
+Retired rows, for restoration (all brand 31, category 16, no group). Restore the survivors to year_from 2009, source 568 and their former descriptions: 12661 `Extreme MTB, 675g; black 32/36.`; 12662 `Downhill, UB Control, 590g; black/silver 32/36.`; 12646 `Cross-country disc, 395g; black 32/36, silver 32.`; 12655 `V-brake, 440g; black 28/32/36, silver 32/36.`; 12653 `MTB, 420g; black 28/32.`; 12654 `Disc, 445g; black 28/32/36.`
+
+| ID | Title | Dates | Source | UUID | Description |
+| --- | --- | --- | --- | --- | --- |
+| 12119 | Mavic D321 Disc | 1999–2003 | 652 | `74b054b4-240a-4534-a89b-a6da414c8f55` | `26in downhill MTB rim for disc brakes, Maxtal SUP, 36 mm wide; 675 g, 32/36 holes; CD hard anodised.` |
+| 12120 | Mavic D521 | 1999–2003 | 652 | `661e142b-ab6a-47d3-b7f8-806bbd8692f1` | `26in downhill MTB rim, Maxtal SUP welded, 28 mm wide; UB Control or Ceramic braking; 590 g, 32/36/40 holes; silver, CD or CD Ceramic. Promoted as 1996 and 1997 World Champion rim.` |
+| 12121 | Mavic X317 Disc | 1999–2003 | 652 | `1d63e7a1-86e8-413a-a620-9b91691f1bef` | `26in cross-country MTB rim for disc brakes, Maxtal SUP, no braking surface, reinforced upper bridge; 23.4 mm wide, 19 mm high; 395 g, 32/36 holes. 1999: silver, citron or CD; 2000: citron or CD.` |
+| 12136 | Mavic X221 | 2000–2003 | 652 | `0d143779-44db-4c6b-96bd-0311bb6043f2` | `26in cross-country MTB rim, double wall, eyeleted, UB Control; 22 mm wide, 18 mm high; 440 g, 32/36 holes, for 1.5-1.95in tyres; silver.` |
+| 12961 | Mavic X225 | 2002–2004 | 628 | `cfeb0e09-12ca-4311-8b10-ed99dc98f000` | `Original-equipment cross-country rim for rim brakes. 2004 specifications: 6106 alloy, 559 x 17, UB Control, single eyelets, black, 32/36 holes, 410 g.` |
+| 12962 | Mavic X223 Disc | 2002–2004 | 628 | `3bed7c6b-f707-400d-8b90-30d6f0f6f0c0` | `Original-equipment cross-country disc rim. 2004 specifications: 6106 alloy, 559 x 17, single eyelets, 32 holes, black or silver, 440 g.` |
+
 ## 2003 Technical Manual — component reconciliation, 2026-12-11
 
 **Applied and validated, source 652.** The [English 44-page manual](https://cdn.shopify.com/s/files/1/0807/5697/files/Mavic_2003.pdf?v=1592413146) is an annual update. Printed p. 5 shows the wheel range, pp. 7–14 give product specifications, p. 15 gives freehub compatibility, and pp. 31–32 give the rim range and new profiles. The service, maintenance and accessory pages identify parts for those products. The date fields record catalogue availability.
@@ -26,7 +56,7 @@ The 2003 Speedcity and Crossmax SL Disc are distinct from 2009 rows 12624 and 12
 | 31 | Extend MA3 5081, D321 Disc 12119, D521 12120, X317 Disc 12121, X517 12122, T223 12127 (printed T223 Disc HRB), X221 12136, F519 12137 and X618 12153. The other supported families already cover 2003. The Reflex heading gives family evidence only. |
 | 32 | Backdate XM 819 12649 to 2003 and retain the 2009 endpoint. The 2005 maker range explicitly equates the earlier X3.1 name with rim-brake XM 819. The description preserves the manual's 2003 and 2004 ETRTO listings and the 2009 weight. The existing XM 819 Disc 12648 represents the separate 2002 X3.1 UST Disc. |
 
-The [2005 naming chart and narrative](https://racingdepot.no/userfiles/image/MSC/MTech%202005.pdf#page=32) also identify continuity candidates for D321 Disc/EX 729 Disc (12119/12661), D521/EX 721 (12120/12662), X317 Disc/XC 717 Disc (12121/12646), X221/XM 317 (12136/12655), F519/XM 719 (12137/12652), X225/XM 517 (12961/12653) and X223 Disc/XM 317 Disc (12962/12654). Compare the edition-specific profiles and intended variants before consolidating those existing records. The chart lists an OEM X317 Disc alongside XC 717 Disc.
+The [2005 naming chart and narrative](https://racingdepot.no/userfiles/image/MSC/MTech%202005.pdf#page=32) identify the renamed rims. Six pairs were [consolidated](#200405-mtb-rim-renames--consolidation-2026-12-11) into the later names; F519/XM 719 (12137/12652) is held. The chart's apparent OEM X317 Disc is a misprint of XM 317 Disc.
 
 The transaction inserted one source and 10 components, updated 16 components, and affected zero rows on replay. Full live readback matched the approved fields and links. All 26 affected components have zero bike links. The scope check found no bike specs naming the newly reconciled configurations or the principal crosswalk identities. The generator simulation and live readback both matched the baseline for 121 catalogues and 25,397 specs, including the same 14 unrelated losses. The whole-database integrity findings matched baseline with zero structural errors. The grouped duplicate report added only the reviewed Speedcity and Crossmax SL Disc generation pairs. The near-name and parenthetical reports were unchanged.
 
