@@ -2,6 +2,12 @@
 
 - JBM "Japan's Top Bicycle Parts Makers" (July 1974, data_source 271): 10 pedals added, 7 rows retitled/dated. Full entry in cross-catalog-notes.md.
 
+## RT-E1 specimen search and 1980 JBM catalogue lead — 2026-12-11
+
+The cover of *Japan’s Top Bicycle Parts Makers* reads **1980 Vol. 9**. Its contents list Kyokuto pedals on **p. 9** and the Kyokuto specification chart on **p. 39**. The listing photographs omit both pages, and searches by title and volume did not locate a scan of either. The contents establish where to look for the maker’s model codes. Whether either page names RT-E1 or equates it with RT-E remains open. [Cover](https://i.ebayimg.com/images/g/pD4AAOSwia9mwSam/s-l1600.jpg) · [Contents](https://i.ebayimg.com/images/g/dPUAAOSw6r9mwSbk/s-l1600.jpg) · [Catalogue listing](https://www.ebay.com/itm/405174045711).
+
+A pedal pair advertised as **RT-E H1** has RT-E in the seller’s model field. The spindle close-ups in photos 9 and 16 and the cage in photo 12 show no legible RT-E1 or E-1 marking. The seller’s title therefore cannot identify this pair as the Miyata or Puch pedal. Ebykr’s RT-E1 record cites Miyata’s bike catalogue and has no recorded specimen markings. The ten Miyata fitments still lack a verified match to RT-E 3773 or the boxed RT-E II. [Pedal gallery](https://www.ebay.com/itm/277855290605) · [Miyata-derived part record](https://ebykr.com/parts/kkt-rt-e1-pedal-miyata-1982/).
+
 ## E-1 naming in Puch catalogues — 2026-12-05
 
 Two U.S. Puch catalogues print the pedal as **E-1** without the RT prefix. The 1981 Austro-Daimler and Puch catalogue, printed p. 7, gives `PEDALS: KKT-E1` for the Puch Pathfinder. The 1982 Puch Austro-Daimler specification sheet gives `PEDALS: KKT E-1` for the Pathfinder and `PEDALS: KKT-E1` for the Odyssey. Both pages were read visually. They are a second bicycle maker's printing of the designation in the same years as Miyata's RT-E1, so the numeral belongs to the model name. Neither page shows the pedal or gives construction, and neither ties E-1 to the 1974 RT-E **3773** or to RT-E II. [1981 Pathfinder page](https://ebykr.com/wp-content/uploads/2026/11/ebykr-austro-daimler-puch-1981-catalog-p08-scaled.webp) · [1982 sheet, upper half](https://ebykr.com/wp-content/uploads/2026/11/ebykr-puch-austro-daimler-1982-catalog-p14.webp) · [1982 sheet, lower half](https://ebykr.com/wp-content/uploads/2026/11/ebykr-puch-austro-daimler-1982-catalog-p15.webp).
