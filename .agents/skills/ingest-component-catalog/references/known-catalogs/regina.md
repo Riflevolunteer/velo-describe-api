@@ -2,7 +2,7 @@
 
 ## Brand coverage audit — 2026-12-11
 
-Read-only audit of component brand **190**. The live catalog has **86
+Read-only audit of component brand **190**. At the time of the audit the catalog had **86
 components in eight categories**. Freewheels account for 54 rows and 64 bike
 spec links, and chains for 22 rows and 55 links. The other ten rows cover one
 cassette adaptor, two cranksets, two front derailleurs, one hub, three rear
@@ -63,8 +63,21 @@ repeat the title and country alone, and 20 rows have both years blank.
   The dates establish 1982 trade availability and 1981 trials. The Nashbar
   **1983** p. 18 retailer introduction (RA-CX-X) also explicitly says six
   speeds and illustrates its mixed threaded/splined sprocket construction.
-  The associated CX chain is listed on pp. 18–19. The live catalog has no
-  five-speed Regina CX row. [Brügelmann 1982 archive](https://www.rennrad-geschichten.de/google81f6dbe480740ded-html/alte-kataloge/br%C3%BCgelmann/) · [Nashbar 27, p. 18](https://www.bikecatalogs.com/download/6124#page=18)
+  The associated CX chain is listed on pp. 18–19.
+  Added **13146 Regina CX (5 speed)** on 2026-12-11 with source 389
+  and UUID `C0AFE1E6-1624-4794-A97C-6F3AA98342A6`. The first documented
+  retail offering is 1982. The end year is unknown. Page 63 labels the
+  common parts as the body, spacer, two A1 sprockets, B1 and A2. The 180 g
+  figure is for the bare body. Six-speed 2168/2169 and seven-speed 12881
+  are separate configurations.
+  Readback verified the component and source. No live CX freewheel spec
+  explicitly names five speeds, and 13146 has zero bike links. The insert
+  affected one row and zero on replay. The before/after bike-link reports
+  matched across 121 catalogues and 25,397 specs, including the 14 existing
+  link differences. Regina freewheel checks returned zero merge candidates,
+  near pairs or parenthetical-name pairs. The integrity check found zero
+  errors. To reverse the insert, check references and generator overrides
+  before deleting the row matching both ID and UUID. [Brügelmann 1982 archive](https://www.rennrad-geschichten.de/google81f6dbe480740ded-html/alte-kataloge/br%C3%BCgelmann/) · [Nashbar 27, p. 18](https://www.bikecatalogs.com/download/6124#page=18)
 - **Classic Corsa and Futura.** Brügelmann 1982 p. 60 still offers Corsa
   at four/five and six speeds, and p. 62 reproduces the numbered sprocket
   system used in C-78. Review the 1978 end years of **8170/2174/2175**
