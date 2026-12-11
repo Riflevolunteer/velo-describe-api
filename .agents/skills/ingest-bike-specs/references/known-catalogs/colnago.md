@@ -936,6 +936,10 @@ Colnago uses a single photograph for the Zaffiro DX, Smeraldo XT and Topazio Cen
 
 Live readback verified the four corrections and the retained C35 decisions. The transaction with the Raleigh corrections changed zero rows on replay. The importer comparison across 118 catalogues reproduced the 14 baseline differences. The database integrity report found zero errors.
 
+### Superlativ 91 XT fitment follow-up — 2026-12-11
+
+Bike 1184 source 377 had rear derailleur **20083 → 4493**, brakes **20086 → 985**, and pedals **20088 → 3968**, all with the group-only value `Shimano Deore XT STI`. The [earlier audit](cross-catalog-notes.md#links-flagged-for-review--2026-12-07) found multiple 1991 XT alternatives for each. A search for a coded 1991 build or published detail views found a [1992 catalogue](https://ebykr.com/showroom/colnago/1992/superlativ/) specifying XT STI without component codes and a [collector's 1992 specimen](https://collezionemtbitalia.wixsite.com/blog/copia-di-dettaglio-strada-e-pista-1) described as M732/735; neither identifies the 1991 catalogue fitment. On user approval, cleared all three links and added scoped generator overrides. Readback confirmed the original text and source; the guarded update affected three rows and zero on replay. The comparison across 121 catalogues left only 14 existing Huret differences; all 14 test suites passed. To reverse, restore the listed IDs to the corresponding specs and remove the scoped overrides.
+
 ### 1991 catalogue-wide component link review — 2026-11-29
 
 Source **377**, bikes **1163–1184**. Live baseline was 157 links across 351

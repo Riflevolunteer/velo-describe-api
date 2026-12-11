@@ -1347,6 +1347,7 @@ const COMPONENT_OVERRIDES = {
     'shimano deore dx sti': [{ from: 1991, to: 1991, id: 4480 }],
     'shimano deore xt sti': [
       { bike: 'Master Ibex Smeraldo 91', from: 1991, to: 1991, id: null },
+      { bike: 'Superlativ 91 Oversize', from: 1991, to: 1991, id: null },
       { from: 1991, to: 1991, id: 4493 },
     ],
     // 1992 Colnago: contemporary triple-chainset group versions.
@@ -2389,6 +2390,7 @@ const COMPONENT_OVERRIDES = {
     'shimano deore dx sti': [{ from: 1991, to: 1991, id: 7660 }],
     'shimano deore xt sti': [
       { bike: 'Master Ibex Smeraldo 91', from: 1991, to: 1991, id: null },
+      { bike: 'Superlativ 91 Oversize', from: 1991, to: 1991, id: null },
       { from: 1991, to: 1991, id: 985 },
     ],
     // 1974-76 Raleigh Super Tourer: the model-level Symetric family, rather
@@ -4889,6 +4891,7 @@ const COMPONENT_OVERRIDES = {
     'shimano deore dx sti': [{ from: 1991, to: 1991, id: 3964 }],
     'shimano deore xt sti': [
       { bike: 'Master Ibex Smeraldo 91', from: 1991, to: 1991, id: null },
+      { bike: 'Superlativ 91 Oversize', from: 1991, to: 1991, id: null },
       { from: 1991, to: 1991, id: 3968 },
     ],
     // 1992 Colnago: same group defaults as the contemporary Bianchi

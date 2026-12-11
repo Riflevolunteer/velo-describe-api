@@ -14,6 +14,8 @@ Keep the 1988 Randonneur front derailleur **18061** and 1989 Royal rear hub **26
 
 Keep Competition Gold pedals **19786** and Smeraldo rear derailleur **20032**, brakes **20035** and pedals **20037** unlinked. The Competition photo shows the Dura-Ace version. The Ibex photo accompanies three different groups. A version-specific parts list or identifiable published view of the pedal, cage or brake arms would permit a model link. The earlier C35 cockpit, Syncro and brake decisions still apply. [Catalogue spreads and component alternatives](known-catalogs/colnago.md#c35-gold-and-master-ibex-smeraldo-fitments--2026-12-06)
 
+Keep Superlativ 91 Oversize rear derailleur **20083**, brakes **20086**, and pedals **20088** unlinked until a coded build list or published detail view distinguishes the XT variants. [Evidence and applied corrections](known-catalogs/colnago.md#superlativ-91-xt-fitment-follow-up--2026-12-11).
+
 ## Fitment-only component removals
 
 Keep the approved fitment-only specs as catalogue text. A new component record requires a verified component catalogue, technical specification or advertisement identifying the model or configuration. Existing generator overrides for the retired components return NULL within their original scopes. [Shared evidence requirement](../../audit-data-quality/SKILL.md#evidence-required-to-add-a-component) · [Removal scope and live validation](../../ingest-component-catalog/references/known-catalogs/cross-catalog-notes.md#fitment-only-removal-applied-and-validated).
