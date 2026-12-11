@@ -55,12 +55,26 @@ repeat the title and country alone, and 20 rows have both years blank.
   comparison matched baseline across 121 catalogues and 25,397 specs.
   The database integrity check reported zero errors.
   [Regina USA, PDF pp. 3–4](https://velobase.com/CatalogScans/1992ReginaExtra.pdf#page=3) · [2203 specimen and tin](https://www.velobase.com/Pages/ViewComponent.aspx?ID=26CB8A24-57A0-4A05-B753-498F18F8C14F)
-- **Other America alloy candidates.** The seven-speed specimen **2157** has
-  an America-marked face and no model year, Superlight marking or listed
-  weight. Its seven sprockets and family name alone cannot identify the
-  Superlight. Branford 1990 p. 21 lists **2160** as a six-speed,
-  275 g offering on the standard America body. Neither record supplies
-  an earlier date for 2203. [2157 specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=F8261899-4CB3-47EE-A277-140D8A8912D1) · [Branford comparison](cross-catalog-notes.md)
+- **Seven-speed America duplicate review, 2157 and 2203.** On 2026-12-11
+  both rows had zero bike links. The question mark in 2157's title comes
+  from the specimen listing. Its face reads `REGINA EXTRA AMERICA` and
+  the sprockets show C1, D2 and A2 markings. The rear view shows the
+  assembled freewheel. Neither photo establishes the cog material or the
+  intermediate sprocket mounting. A photo filed with 2203 also shows an
+  America-marked face, accompanied by an America 1992 tin. [2157 face](https://www.velobase.com/CompImages/Freewheels/8AF823E2-BE89-4CBB-8AE6-3D9A604F97DE.jpeg) · [2157 rear](https://www.velobase.com/CompImages/Freewheels/7C46CB84-1737-4E3C-8FDB-A57D80E91A62.jpeg) · [2203 specimen and tin](https://www.velobase.com/CompImages/Freewheels/001C1471-5690-4B38-B878-0CA04117DEB6.jpeg)
+
+  Branford 1990 p. 21 offers two Ultra 7s under separate shop codes,
+  RE-A7 (standard America) and RE-SL-7 (America SL with alloy cogs on
+  the traditional America body). **2160** represents the six-speed SL.
+  Sutherland's 1992 chart uses F-series intermediate cogs. The A2 stamp
+  on 2157 favours an earlier sprocket stack, but replacement cogs limit
+  what can be inferred about the body. Regina says the 1992 redesign
+  eliminated intermediate threaded sprockets. Sutherland also identifies
+  the earlier seven-speed SL by its B3 sprocket in the position occupied
+  by B6 and spacer S4 on the standard assembly. The pair remains unresolved.
+  To identify 2157, compare its bare body and intermediate mounting with
+  the maker drawing, and check cog material and the B3/B6 spacer arrangement.
+  [Branford 1990, p. 21](https://timslife.com/brancat/Catalogs/bb1990-01.pdf#page=21) · [Regina USA, PDF pp. 3–4](https://velobase.com/CatalogScans/1992ReginaExtra.pdf#page=3) · [Sutherland, PDF pp. 133–135](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=133)
 - **Chain table.** Visual inspection of p. 5 confirms 51 CX-PISTA and the
   CX-S and Anniversario weights of 0.23 kg/m already carried on 1384/1388.
   The diagram's W dimension is printed as 3.30 mm on all rows, including
