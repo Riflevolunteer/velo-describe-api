@@ -6066,6 +6066,7 @@ const COMPONENT_OVERRIDES = {
     'vittoria criterium': [{ from: 1992, to: 1992, id: 6884 }], // 1992 Bianchi JP: the same Mondiale tyre the 1991 table calls Super Criterium; 9061 Criterium ends 1981
     // 1988 Raleigh (UK Lightweights catalogue, issue Jan 88): 1988 group rows (Santé 5000, 600 Ultegra 6400, Exage Sport A450, 105 = the 1050 SIS series, Deore = MT60).
     'specialized crossroads ii 26 x 15': 11347, // 1988 Raleigh Ozark II: Crossroads II (Nashbar 1988, source 422); not the 1983-84 original 9910
+    '700 x 20c': null, // 1989 Peugeot FR and c.1991 MBK give only the size.
     '700 x 25c': null, // bare size (1984 Peugeot FR / GB, 1989 Peugeot FR): the matcher hit the Wolber 700 x 25C Tandem row
     'michelin hi lite competition 700 x 20c': 6835, // 1989 Peugeot (NL) Galibier: Hi-Lite Comp
     'michelin hilite road': 9498, // 1987 Peugeot (FR): Michelin Hi-Lite Road

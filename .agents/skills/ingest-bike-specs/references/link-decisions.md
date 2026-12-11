@@ -575,6 +575,8 @@ Leave the 1981 Rekord 748 stem and front/rear derailleurs (6525/6527/6528) and t
 
 ## Tyres
 
+- The bare size `700 x 20C` identifies no tyre model. Keep Peugeot specs 17458, 17477, 17496, 17516, 17535 and 17554 and MBK specs 26360 and 26376 unlinked. Adding the Vredestein Racer II title exposed these size-only substring matches in simulation. [Racer II reconciliation](../../ingest-component-catalog/references/known-catalogs/vredestein.md#reconciliation-of-the-20-622-racer-mk-ii).
+
 - **1986 German Bianchi Specialissima X4, spec 18313.** Keep `Vittoria Corsa CC tubulars` unlinked. The German sheet prints CC and no existing tyre identifies that suffix. The former link to Corsa 9247 discarded it. [X4 catalogue check](known-catalogs/bianchi.md#specialissima-x4-corsa-cc-tyre-6-december-2026).
 
 - **Applied and validated (2026-11-20):** scoped Miyata model/weight mappings for
