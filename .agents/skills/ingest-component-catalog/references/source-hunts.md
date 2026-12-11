@@ -1297,6 +1297,8 @@ Checked previously unused Ebykr library documents against held items, from the a
 
 ## Brügelmann missing editions — 2026-11-19 source hunt
 
+**Replacement Velopedia table check, 2026-12-11.** The 1990 and 1984 scans are not in the current public table, so its page-preview route cannot reach them. With the user's approval, free-text searches of `/table/get/data` were run for `Brügelmann`, `Brugelmann`, `Bruegelmann` and `Fahrradwelt`. They returned no Brügelmann record. The matches were an ILO 1953 list and Kettler, KTM and Bikedrive brochures. The free search also covers the recognised text. `Ultegra` (11 records), `Helicomatic` (5) and `New Success` (23) matched no document over 254 pages. The largest was a five-page 1990 Rowona item. Sorted by add date, the table holds 2,152 public records. The newest was added on 8 January 2025, before both Brügelmann scans were added to the old site on 11 March 2026. The old `/veloTable` address now loads only as an in-app route. A full listing of the table to check every page count was refused by the permission classifier and was not run. Reopen this lead when a 2026-added Velopedia record appears in the public table or another copy of the scans surfaces.
+
 **1990 component page map, 2026-12-07.** The [archived Velopedia record](https://web.archive.org/web/20260615024457/https://www.velopedia.online/Document/Show/2280) yielded 589 page blocks. The following are one-based scan positions sampled from the recognised text, for locating component listings when the images surface.
 
 | Component section | Sample scan positions |
