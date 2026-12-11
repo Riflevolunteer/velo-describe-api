@@ -78,13 +78,28 @@ repeat the title and country alone, and 20 rows have both years blank.
   near pairs or parenthetical-name pairs. The integrity check found zero
   errors. To reverse the insert, check references and generator overrides
   before deleting the row matching both ID and UUID. [Brügelmann 1982 archive](https://www.rennrad-geschichten.de/google81f6dbe480740ded-html/alte-kataloge/br%C3%BCgelmann/) · [Nashbar 27, p. 18](https://www.bikecatalogs.com/download/6124#page=18)
-- **Classic Corsa and Futura.** Brügelmann 1982 p. 60 still offers Corsa
-  at four/five and six speeds, and p. 62 reproduces the numbered sprocket
-  system used in C-78. Review the 1978 end years of **8170/2174/2175**
-  against these offers. The 1985 US Bianchi Alloro names a six-speed Corsa
-  at 14–24T (spec **27041**), one of 2175's maker-listed combinations.
-  Check it after reconciling the competing six-speed specimen rows
-  **2163/2164**. The 1982 Futura advertisement on p. 158 illustrates the gold
+- **Classic Corsa.** Brügelmann 1982 p. 60 gives the standard Corsa its
+  own order column. Four speeds are explicit in custom 4/5-speed offer
+  25404-RC38. The five-speed stock codes run from 25401-RC19 through
+  25403-RC34, and the six-speed offers are 25405-RC28 and 25406-RC41.
+  Page 62 uses the numbered replacement sprockets shown in Regina C-78
+  p. 9. On 2026-12-11 the approved update extended the documented end
+  year of **8170/2174/2175** from 1978 (source 138) to 1982 (source 389).
+  The date of withdrawal is unknown. Readback confirmed 1970–1982 and
+  source 389 on all three rows, each with zero bike links. The update
+  affected three rows and zero on replay. The bike-link comparison matched
+  the baseline across 121 catalogues and 25,397 specs. The database
+  integrity check reported zero errors. [Brügelmann 1982 archive](https://www.rennrad-geschichten.de/google81f6dbe480740ded-html/alte-kataloge/br%C3%BCgelmann/)
+- **1985 US Alloro, spec 27041.** The eighth row of the US spread names
+  a six-speed Corsa at 14–24T. This is a listed combination for **2175**.
+  The 397 g gold specimen **2163** is recorded with a 13–23T stack.
+  The silver specimen record **2164** gives no original gearing range.
+  Both have photographs of Corsa-marked faces with two remover notches.
+  Bianchi gives neither a freewheel finish nor a body or order code.
+  Retain the fitment text with a NULL component ID. A published Alloro
+  detail identifying the fitted version would justify revisiting the link
+  and extending that row to 1985. [Gold specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=157B6E46-E0FC-49C1-8EC1-304E456A63B6) · [Silver specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=F6DB9745-31E4-4041-B262-96D3235B94F3) · [Bianchi US specification spread](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#1985-usa-specification-spread-recovered--2026-12-04)
+- **Futura.** The 1982 Futura advertisement on p. 158 illustrates the gold
   six-speed and lists three blocks under shop code **25456-FUTU**. Each
   block fits the same body and can be changed without tools. The printed
   sequences are 13-14-15-16-17-18, 13-14-15-17-19-21 and 14-16-18-20-22-24.
