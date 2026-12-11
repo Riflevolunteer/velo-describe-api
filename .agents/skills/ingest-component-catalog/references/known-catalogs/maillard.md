@@ -15,6 +15,8 @@ The 19 bare `Title, France` placeholders under brand 273 were left for catalogue
 
 **600 CX 3392 was held in this batch.** The [5 December source search](#brand-level-link-demand-and-source-search--2026-12-05-read-only) found no Maillard catalogue describing the hub. The [6 December Raleigh catalogue comparison](#600-cx-drilling-and-raleigh-fitment--2026-12-06) subsequently supplied the 36-hole configuration and replaced the 1989 Randonneur sentence.
 
+The later [factory parts review](#700-sh-sprocket-positions-and-dutch-anjou-comparison--2026-12-11) corrects the sprocket codes for 8132 and 8133.
+
 One guarded SQL file covered Michelin, Maillard, Stronglight and Simplex, with each update keyed to the exact old description. Readback against the pre-change snapshot matched all 47 rows for this brand, and replay changed 0. The longest description is 208 characters. 19 of the rows carry bike links. Titles, search text, years, sources, categories, groups and bike-link counts were identical before and after. The grouped, near and parenthetical duplicate reports for the brand were unchanged. The quality report kept zero errors; its only change was the cleared 255-character flag on Stronglight 3112. The bike-link comparison across 24,876 specs was identical, with zero gained or changed mappings and the same 15 pre-existing lost proposals. All 14 tests passed.
 
 Previous descriptions for restoration:
@@ -160,6 +162,49 @@ The public API confirms **8130** five-speed and **8131** six-speed compact both 
 | 8131 | `Maillard 600 SH, France, Helicomatic system, original equipment model, 6 speed compact for narrow chain, 14x16x18x20x22x24 to 13x15x17x20x24x28; all teeth ratios 13-32T` | `Helicomatic six-speed compact for narrow chain, original equipment model. 14x16x18x20x22x24 to 13x15x17x20x24x28; all teeth ratios 13-32T. Service: MH outer sprockets 14-20T; the wide-flange Maillard 700 fifth sprocket is too wide.` (231 characters) |
 
 Titles, dates and search text are unchanged. The generator's 1984–89 overrides reference 8131 by ID and do not read descriptions. Pre-load database readback matched the previous values. The two guarded updates changed both rows. Readback confirmed the exact 246- and 231-character text, source 489, unchanged titles, search text and 1982–87 dates, and 14 and 90 bike links. Replay affected zero rows. The Maillard group report still pairs 8130/8131 as a configuration pair, and the near-pair report found zero pairs. The quality report found zero errors and the baseline 1,978 review findings, with neither row flagged. To reverse, verify the applied values and restore the previous text and source 103.
+
+## 700 SH sprocket positions and Dutch Anjou comparison — 2026-12-11
+
+Maillard's *Freewheels* catalogue (source **103**), PDF p. 3, plate R, shows
+an SHC body, four SHA inner sprockets (15–32T except 27/29/31) and an SHB
+sprocket (14–18T) in both 700 SH compact stacks. It identifies the outer
+positions and lockrings as follows, in order towards the dropout. The
+service chart confirms spacer 2263 for both.
+[Factory plate R](https://leblogduvelovintage.art.blog/wp-content/uploads/2022/09/maillard-1-1.pdf#page=3) ·
+[Sutherland’s sixth edition, PDF p. 142](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=142).
+
+| Record | Total range | Sprockets outboard of SHB | Lockring |
+| --- | --- | --- | --- |
+| **8132**, six-speed compact | 13–32T | SHF 13–16T | 2760/6 |
+| **8133**, seven-speed compact | 12–32T | SHD 13–15T, SHE 12–13T | 2760/7 |
+
+On approval, corrected the sprocket codes and set `source_ref` to 103.
+Source 459 (1983 Motobécane US) and source 482 (1988 MBK France) support
+the respective date endpoints. The update preserves the 1982–83 and
+1982–88 spans and the three existing bike-spec links (11847, 24745 and
+25454).
+
+| Record | Previous description and source | Applied description (source 103) |
+| --- | --- | --- |
+| 8132 | `Helicomatic system, racing model, 6 speed compact for narrow chain, all teeth ratios 13-32T (sprockets SHA 15-32T except 27-29/31, SHB 14-18T, SHD 13-15T).` (459) | `French Helicomatic racing freewheel, 6-speed compact for narrow chain, 13-32T. SHC body, four SHA inner sprockets (15-32T except 27/29/31), SHB (14-18T), SHF (13-16T), 2263 spacers and 2760/6 lockring.` |
+| 8133 | `Helicomatic system, racing model, 7 speed compact for narrow chain, all teeth ratios 12-32T (sprockets SHE 12-13T, SHF 13-16T).` (482) | `French Helicomatic racing freewheel, 7-speed compact for narrow chain, 12-32T. SHC body, four SHA inner sprockets (15-32T except 27/29/31), then SHB (14-18T), SHD (13-15T) and SHE (12-13T). 2263 spacers and 2760/7 lockring.` |
+
+The guarded update affected two rows and zero on replay. Readback matched
+the exact approved descriptions and source. All other component fields and
+all five bike-spec records checked, including the two Anjou specs, matched
+the baseline. The full link comparison and quality report matched their
+pre-update results, with zero integrity errors. The Maillard freewheel
+near-duplicate report found zero pairs, and all 14 test suites passed. A
+reversal would restore the previous descriptions and source references
+after verifying the applied values.
+
+The six-speed 700 SH can accommodate the 1989 Dutch Anjou's
+13–15–17–21–24–28T sequence as SHF 13T, SHB 15T and four SHA sprockets. The
+similar listed six-speed 600 SH combination in plate Q gives
+13–15–17–20–24–28T, and the catalogue allows other combinations within
+13–32T. Seek a labelled body or visible sprocket marks to identify what
+Peugeot supplied. [Factory plate Q](https://leblogduvelovintage.art.blog/wp-content/uploads/2022/09/maillard-1-1.pdf#page=2) ·
+[Peugeot Anjou fitment review](../../../ingest-bike-specs/references/known-catalogs/peugeot.md#1989-dutch-anjou-wheel-fitment-review--2026-12-11).
 
 ## Peugeot Helicomatic 600 SH workshop board — 2026-11-22
 

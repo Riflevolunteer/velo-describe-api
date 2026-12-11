@@ -1255,6 +1255,19 @@ its own published hub and cluster details.
 [Installed lockring, frame 1484](https://www.elessarbicycle.it/lofficina-in-casa-capitolo-ventiquattro-rimozione-pacco-pignoni-e-ruota-libera/) ·
 [Owner's build history and road-test link](https://www.elessarbicycle.it/passepartout/).
 
+The Dutch catalogue's full rear-wheel photo shows spoke spacing consistent
+with 36 spokes. The rack and stays obscure several nipples. The drivetrain
+close-up leaves the shell and freewheel markings unreadable. The wheels
+table gives 13–15–17–21–24–28T. Maillard's six-speed 600 SH catalogue example
+uses 20T in the fourth position of a similar combination. The six-speed
+700 SH parts chart permits the Dutch sequence, starting with SHF 13T and
+SHB 15T followed by four SHA sprockets. Compatibility leaves the actual
+fitment open. Readback confirmed both wheel links are still NULL.
+[Rear wheel, p. 8](https://www.peugeotshow.com/1989nl/1989nl_08.jpg) ·
+[Drivetrain, p. 9](https://www.peugeotshow.com/1989nl/1989nl_09.jpg) ·
+[Wheels table, p. 30](https://www.peugeotshow.com/1989nl/1989nl_30.jpg) ·
+[Maillard parts comparison](../../../ingest-component-catalog/references/known-catalogs/maillard.md#700-sh-sprocket-positions-and-dutch-anjou-comparison--2026-12-11).
+
 ## 1989 Peugeot (FR) — `1989_peugeot_fr_spec.csv` (FR, data_source 321: 23 bikes, 435 specs, 81 linked)
 
 - **Dauphine brake transcription, 2026-12-08.** The PH 50 Z row gives Altenburger S3 alloy side-pull brakes with double-lever racing grips. Hand rests are printed for the adjacent P 80 Z Anjou. Removed the copied words from spec **17733** and the matching CSV cell. Readback verified the in-place correction, with the component link still NULL pending a qualifying S3 parts source. [French Randonneur table](https://www.peugeotshow.com/1989fr/1989fr_spec2.jpg) · [Altenburger reconciliation](../../../ingest-component-catalog/references/known-catalogs/altenburger.md#applied-changes-and-validation).
