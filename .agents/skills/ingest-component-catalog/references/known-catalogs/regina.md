@@ -131,10 +131,21 @@ repeat the title and country alone, and 20 rows have both years blank.
   following year. The reproduced page gives its page number and journal
   name, while the month and year come from the scan attribution. The
   c. 1979 Pinarello Prestige panel prints `Regina Extra Tital 7 rap.`
-  (spec **25801**). This is a supported fitment for **2201**, currently
-  described only by its title and dated 1980–1980. The comparable Scapin
-  Prestige catalogue prints `Regina Titall 7V` and is independently
-  attributed c. 1981. [Jow review scan, p. 18](https://cimg7.ibsrv.net/gimg/bikeforums.net-vbulletin/1236x1631/bicycling_sep_1978_equipt_review_regina_titall_7s_freewheel_p16_50pct_b69afc56543e3faab34a5ebcdaf79eedbe6e3ec5.jpg) · [Pinarello Prestige scan](https://bulgier.net/pics/bike/Catalogs/Pinarello79/1.jpg) · [Scapin, p. 2](https://ebykr.com/library/scapin-catalog-about-1981/#p2)
+  (spec **25801**). The Scapin Prestige table on p. 2 prints `Regina Titall 7V`.
+  Its undated catalogue is attributed to c. 1981.
+  On 2026-12-11 the approved correction to **2201** replaced
+  `Regina Titall (7 speed), Italy`, 1980–1980, source 1, with the
+  construction above (three threaded titanium sprockets), 1978–1981 and
+  article source **657**. The upper bound records the approximate Scapin
+  catalogue year. The component UUID is `12F84155-5B45-4EA5-A04A-4BAFB1DC983B`.
+  Prestige spec **25801** went from NULL to **2201**, retaining its text and
+  catalogue source 491. The generator preview gained only this fitment.
+  Live readback verified both rows and the article citation. Replay affected
+  zero rows. The final generator comparison matched baseline across 121
+  catalogues and 25,397 specs. Integrity checks found zero errors and all
+  14 tests passed. To reverse, restore the previous fields, clear the
+  verified link and remove its Prestige override. Check all references
+  before retiring source 657. [Jow review scan, p. 18](https://cimg7.ibsrv.net/gimg/bikeforums.net-vbulletin/1236x1631/bicycling_sep_1978_equipt_review_regina_titall_7s_freewheel_p16_50pct_b69afc56543e3faab34a5ebcdaf79eedbe6e3ec5.jpg) · [Pinarello Prestige scan](https://bulgier.net/pics/bike/Catalogs/Pinarello79/1.jpg) · [Scapin, p. 2](https://ebykr.com/library/scapin-catalog-about-1981/#p2)
 
 ### Bike links and identity decisions
 

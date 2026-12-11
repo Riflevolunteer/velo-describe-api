@@ -5685,6 +5685,7 @@ const COMPONENT_OVERRIDES = {
       { bike: 'Classic International', from: 1987, to: 1987, id: null },
     ], // Colnago names this freewheel separately from Nova Cromo.
     'everest nova cromo': [{ from: 1985, to: 1988, id: 9145 }], // Everest Cromo Nova, chromed steel (Guida '85/86); 2060 is the undated Nova family row
+    'regina extra tital 7 rap': [{ bike: 'Prestige', from: 1979, to: 1979, id: 2201 }], // Pinarello Prestige panel: seven-speed Titall.
     'regina cx 13 21t 7 speed': [{ bike: 'Proto', from: 1991, to: 1991, id: 12881 }], // 1991 Bianchi Japan p.9: seven-speed CX-S family.
     'regina cx 13 23t 7 speed': [{ bike: 'X-4', from: 1991, to: 1991, id: 12881 }], // 1991 Bianchi Japan p.9: same seven-speed family as Proto.
     'suntour 13 28t 7 speed': [{ bike: 'Sika', from: 1991, to: 1991, id: 7994 }], // Japanese Sika: SunTour 1991 XC-LTD chart lists FW-AL10-K7 in this ratio.
