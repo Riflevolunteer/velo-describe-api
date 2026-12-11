@@ -446,6 +446,8 @@ Leave the 1981 Rekord 748 stem and front/rear derailleurs (6525/6527/6528) and t
 
 ## Rims
 
+- **Mavic Module E and E2, 2026-12-11.** The 84–85 catalogue distinguishes the polished E2 (5089) from silver-anodised E2 Argent (5090). The 1983 Bianchi Nuovo Racing and Rallye (917/955), five 1985 US Bianchis (27013/27032/27050/27069/27089) and 1982–83 US Motobécane Prolights (24531/24631) name the E2 family without identifying the finish. The 1982 French Peugeot PFN 10 S (11143) and 1983 Dutch PSVN 10 (11816) specify anodised and grey satin Module E, respectively, which do not establish the polished configuration (5087). All eleven specs retain the published wording and NULL component links. The four previously linked Bianchi and Peugeot specs were cleared on user approval and verified in the live database. [Maker and bike evidence](../../ingest-component-catalog/references/known-catalogs/mavic.md#polished-clincher-reconciliation--2026-12-11).
+
 - **Weinmann codes in Motobécane US tables (2026-12-05):** `S571` / `S 571` links to 7777 `571 S` for 1980–82 and `A256` / `A 256` links to 7928 `256` for 1981–83; the tables print the letter first, as with `A 124`. The French C231 `Weinmann S571` (24954) stays unlinked because that catalogue is undated. Raleigh `716E` and Peugeot `425 X` link to 12947 and 12948. [Evidence and validation](../../ingest-component-catalog/references/known-catalogs/weinmann.md#rim-identity-review--2026-12-05-applied-and-validated).
 
 - Applied/validated 2026-11-17, **user approved**: 1982 Battaglin Alessandro

@@ -6341,6 +6341,18 @@ const COMPONENT_OVERRIDES = {
     'mavic m3cd hard anodised 36h eyeleted': 5048, // 1987 Raleigh: Module 3 CD (M3 CD)
     'mavic m3cd hard anodised': 5048, // 1988 / 1989 Raleigh Randonneur: Module 3 CD (M3 CD)
     'mavic monthlery drilled for tubulars': [{ from: 1970, to: 1980, id: 5093 }], // 1978 Peugeot (NL): Montlhéry Route, as the 1973-75 "Mavic Monthlery" picks (Route / Pro / Légère all listed, text does not say which)
+    // The Bianchi catalogues name Module E2 without distinguishing polished from Argent.
+    'mavic module e2': [
+      { bike: 'Nuovo Racing', from: 1983, to: 1983, id: null },
+      { bike: 'Rallye', from: 1983, to: 1983, id: null },
+    ],
+    'mavic mod e2 rim': [
+      { bike: 'Veloce', from: 1985, to: 1985, id: null },
+      { bike: 'Nuovo Alloro', from: 1985, to: 1985, id: null },
+      { bike: 'Alloro', from: 1985, to: 1985, id: null },
+      { bike: 'Limited', from: 1985, to: 1985, id: null },
+      { bike: 'Stelvio', from: 1985, to: 1985, id: null },
+    ],
     'mavic module e': [{ from: 1975, to: 1984, id: 5087 }], // 1978 Peugeot (NL): Module E (Red Label); the row is now dated 1975-84, so 1980 Peugeot PKN 10 / 13 too
     'mavic module e drilled': [{ from: 1975, to: 1984, id: 5087 }], // 1980 Peugeot (NL) PVN 10
     'super champion model 58 23 mm': 5178, // 1984 Peugeot (GB) PH 10 L: Super Champion Mod. 58 (1960-80)
@@ -6444,8 +6456,8 @@ const COMPONENT_OVERRIDES = {
     'weinmann type 294': 7926, // 1972 Raleigh International: Weinmann 294 (1963-75), as 'weinmann type 293'
     'araya rm25': 8442, // 1986 Raleigh Crested Butte: Araya RM-25 (1985-88)
     'campagnolo sigma crono hard anodized': 4969, // 1990 Bianchi Proto: Sigma Crono Oxide (1988-91)
-    'mavic module e anodised': [{ from: 1975, to: 1984, id: 5087 }], // 1982 Peugeot PFN 10 S: Module E (Red Label)
-    'mavic module e grey satin stainless spokes': [{ from: 1975, to: 1984, id: 5087 }], // 1983 Peugeot PSVN 10
+    'mavic module e anodised': [{ bike: 'PFN 10 S', from: 1982, to: 1982, id: null }], // 1982 Peugeot FR p. 23 specifies anodised Module E.
+    'mavic module e grey satin stainless spokes': [{ bike: 'PSVN 10', from: 1983, to: 1983, id: null }], // 1983 Peugeot NL p. 18 specifies grey satin Module E.
     'weinmann 700c narrow section': null, // rim model not named (2026-11-30)
     'weinmann concave section alloy': 7776, // 1982 Raleigh Gran Sport: A124, as the 1983 Gran Sport
     '7x type alloy 36°': 4923, // 1986 Raleigh Teton: Araya 7X, as the other 1986 Raleigh MTBs
