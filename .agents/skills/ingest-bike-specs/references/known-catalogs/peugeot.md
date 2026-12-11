@@ -1243,6 +1243,18 @@ and its surviving text gives no hub or cluster detail.
 [French Randonneur table](https://www.peugeotshow.com/1989fr/1989fr_spec2.jpg) ·
 [Dutch specimen listing](https://www.marktplaats.nl/v/fietsen-en-brommers/fietsen-racefietsen/m2455665668-peugeot-anjou-vintage-racefiets-54-cm-opknapper-schuurvondst).
 
+The Elessar workshop photos show a Maillard-marked front hub, a bare
+Helicomatic rear hub and the installed lockring on a blue Anjou. The
+owner's later write-up links his road test under the **PX 80 W** model code.
+The [W-edition review](#french-w-suffix-and-no-suffix-edition-dating--2026-12-07)
+assigns that French range to 1988. Its Anjou uses a five-speed 14–28T
+Helicomatic cluster and Weinmann cantilevers. The workshop photos are
+a reference for the earlier build. The six-speed Dutch bike still needs
+its own published hub and cluster details.
+[Hub photos, frames 1655–1662](https://www.elessarbicycle.it/5210/) ·
+[Installed lockring, frame 1484](https://www.elessarbicycle.it/lofficina-in-casa-capitolo-ventiquattro-rimozione-pacco-pignoni-e-ruota-libera/) ·
+[Owner's build history and road-test link](https://www.elessarbicycle.it/passepartout/).
+
 ## 1989 Peugeot (FR) — `1989_peugeot_fr_spec.csv` (FR, data_source 321: 23 bikes, 435 specs, 81 linked)
 
 - **Dauphine brake transcription, 2026-12-08.** The PH 50 Z row gives Altenburger S3 alloy side-pull brakes with double-lever racing grips. Hand rests are printed for the adjacent P 80 Z Anjou. Removed the copied words from spec **17733** and the matching CSV cell. Readback verified the in-place correction, with the component link still NULL pending a qualifying S3 parts source. [French Randonneur table](https://www.peugeotshow.com/1989fr/1989fr_spec2.jpg) · [Altenburger reconciliation](../../../ingest-component-catalog/references/known-catalogs/altenburger.md#applied-changes-and-validation).

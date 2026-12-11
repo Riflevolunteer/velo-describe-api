@@ -140,6 +140,14 @@ Normandy without the shell model or a matching specification for the
 name high-flange Maillard Competition and give no shell label colour.
 [Catalogue pages, affected specs and live validation](known-catalogs/peugeot.md#peugeot-quick-release-hubs-linked-to-3391--2026-12-11).
 
+## 1980 US Motobécane Team Champion
+
+Retain the Campagnolo 4061 wording with hidden nuts (**24024**) and the
+Nuovo Record derailleur wording (**24026/24027**) with NULL links. The
+catalogue establishes the set and family. The model image leaves the
+caliper revision, front clamp and cage, and rear pivot hardware unclear.
+[Fitment evidence and validation](known-catalogs/motobecane.md#team-champion-campagnolo-variant-check--2026-12-11).
+
 ## 1987 US Peugeot Comete — 2026-12-06
 
 Keep the catalogue values and leave the component links NULL for the two Rival derailleurs (**15743/15744**), six-speed Maillard Helicomatic (**15740**) and Mondia Italia saddle (**15750**). Use a published close-up or coded listing for this US build to distinguish the exact parts before assigning an ID. [Catalogue evidence and live readback](known-catalogs/peugeot.md#1987-us-comete-catalogue-comparison--2026-12-06).

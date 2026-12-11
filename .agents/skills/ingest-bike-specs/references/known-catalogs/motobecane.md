@@ -446,7 +446,8 @@ is the same 848 × 1104 image embedded on PDF p. 5. [Ebykr's catalogue](https://
 enlarges that same scan. The portrait still cannot resolve the caliper
 revision, the front changer's band/cage or the rear spring and rivets.
 The table on PDF p. 7 supports 4061 with recessed nuts and the Nuovo Record
-derailleur family. The three variant links remain provisional.
+derailleur family. The three variant links were provisional before the
+correction below.
 [Original audit](cross-catalog-notes.md#random-bike-spec-link-audit--2026-12-09).
 
 The [circa-1978–79 dealer edition, pp. 12](https://www.flickr.com/photos/stronglight/50036750322/in/album-72157714828276637)
@@ -460,6 +461,33 @@ lists a Campagnolo clamp and Super Record chainrings without a 1980 US
 fitment key. The [1982 Campagnolo US catalogue, printed p. 9](https://www.campyonly.com/history/catalogs/1982_olympic_catalog.pdf#page=11)
 cross-references 1052/NT to 0104007 and separately shows the Record braze-on
 option. The shared code does not establish the 1980 bike's band or mount.
+
+**Variant evidence.** The [1980 US specification, PDF p. 7](https://www.bikecatalogs.com/download/3787#page=7)
+names 4061 with hidden nuts and gives one Nuovo Record entry for the
+derailleurs. Campagnolo's US book places the 52 mm 4061 and 47 mm 4061/1
+under separate order numbers, with recessed bolts available on both.
+The parts page gives separate recessed centre bolts **2012/A** and
+**2012/1A**, so the mounting alone cannot identify the caliper revision.
+For the front, the [1981 Bikecology photograph and order entry](https://ebykr.com/wp-content/uploads/2026/11/ebykr-1981-bikecology-catalog-p22-scaled.webp)
+show a four-hole Record alternative (2295) during the same period as the
+three-hole narrow-band 2299. For the rear, the [1981 US Team Champion table](https://ebykr.com/library/motobecane-1981-catalog/#p15)
+adds the 1020 number and repeats the Cyclo Pan 13–21T cluster, but the
+1980 and 1981 model photos do not identify the rear spring and rivets.
+Campagnolo continued to list 1020/A in 1982, and the number alone does not
+distinguish the solid-rivet 4125 from the hollow-rivet 4126.
+[Campagnolo US brake order and parts pages, printed pp. 36–37](https://www.campyonly.com/history/catalogs/1982_olympic_catalog.pdf#page=36) ·
+[Campagnolo US rear changers, printed p. 14](https://www.campyonly.com/history/catalogs/1982_olympic_catalog.pdf#page=14).
+
+**Applied and validated on user approval.** Cleared **24024 → 582**,
+**24026 → 2299** and **24027 → 4125**, bike **1383**, source **456**.
+Readback confirmed the NULL links and preserved wording, labels and source.
+The guarded SQL affected three rows and zero on replay. The generator/live
+comparison across 121 catalogues and 25,397 specs matched the baseline,
+including the same 14 Huret findings. The integrity report was unchanged
+with zero errors, and all 14 test files passed. To reverse, restore the
+listed IDs under the same bike, spec, source, label, wording and NULL-link
+guards. Remove the three 1980 US Team Champion holds and restore the
+previous 4061 brake override.
 
 ## 1979 US — loaded and validated 2026-11-18
 

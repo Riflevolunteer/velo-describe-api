@@ -2276,7 +2276,6 @@ const COMPONENT_OVERRIDES = {
     "weinmann 506 with recessed front nut": [{"bike":"Jubile Sport","from":1981,"to":1981,"id":7764}], // 1981 Motobecane US, pp.14-15; brand notes.
     "mafac competition with front recessed nut and self adjusting cable stop": [{"bike":"Grand Jubile","from":1981,"to":1981,"id":825}], // 1981 Motobecane US, pp.14-15; brand notes.
     // 1980 Motobecane US, tables pp.6-7; scoped decisions and Criterium date evidence in brand notes.
-    "campagnolo super record4061 hidden nuts": [{"bike":"Team Champion","from":1980,"to":1980,"id":582}],
     "weinmann501 side pull with quick release": [
       { bike: "Mirage", from: 1980, to: 1980, id: 12977 },
       { bike: "Grand Sprint", from: 1980, to: 1980, id: 12977 },
@@ -6917,6 +6916,11 @@ for (const [catalogue, label, printed, value, id, bikes] of RALEIGH_NAMED_FITMEN
 // Motobecane generic wording: named from group evidence or unlinked where
 // the variant is ambiguous. See known-catalogs/motobecane.md.
 const MOTOBECANE_NAMED_FITMENTS = [
+  // US 1980 p. 7 identifies the brake set code and derailleur family.
+  // The portrait leaves the caliper, cage and rivet versions unresolved.
+  ['1980 Motobecane (US) catalogue', 'Brakes', 'Campagnolo Super Record4061, hidden nuts', 'Campagnolo Super Record4061, hidden nuts', null, ['Team Champion']],
+  ['1980 Motobecane (US) catalogue', 'Front Derailleur', 'Campagnolo Nuovo Record', 'Campagnolo Nuovo Record', null, ['Team Champion']],
+  ['1980 Motobecane (US) catalogue', 'Rear Derailleur', 'Campagnolo Nuovo Record', 'Campagnolo Nuovo Record', null, ['Team Champion']],
   ['1981 Motobecane (US) catalogue', 'Shifters', 'Brazed downtube shifters', 'Shimano SL-6210 600EX brazed downtube shifters', 6150, ['Grand Record']],
   ['1981 Motobecane (US) catalogue', 'Seatpost', 'CTP6 seat post, allen binder bolt', 'CTP6 seat post, allen binder bolt', 5861, ['Grand Touring']],
   ['1981 Motobecane (US) catalogue', 'Seatpost', 'CTP6 seat post, recessed bolt', 'CTP6 seat post, recessed bolt', 5861, ['Jubile Sport']],

@@ -1022,6 +1022,12 @@ Bike 1184 source 377 had rear derailleur **20083 → 4493**, brakes **20086 → 
 
 The [full-size file for the 1991 Superlativ spread](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhUQFnnlQjuACTw2OJoJyctergJRHkywQMcwnCLvzEzmjQj8wAO6PASkxwC4BWGa55EMY2RuRu42BRjCA3nuw8sEp9YPveFItZV1CykVMbm1-OJDO4fndww6xTD2O73Vn839tx7lrfGswEB/s0/Colnago+catalog+1991+%252810%2529.png) is 1183 × 452 px. The derailleur cage and lower pulley are visible, but neither the upper pulley centre nor the body marking can be located precisely enough to establish the variant. Shimano's [1991 Deore XT chart, PDF p. 27](https://vintagecannondale.com/cannondale/shimano/Shimano91e.pdf#page=27) names RD-M735 with two capacities. [Sutherland's cage measurements, PDF p. 197](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=197) give 56, 75 and 86.5 mm for the Shimano cage designations. The Colnago image also lacks legible arm and pedal details. All three links remain NULL.
 
+The [1992 catalogue photo, p. 5](https://ebykr.com/library/colnago-1992-catalog/#p5)
+shows a dark green H16 build with toe clips and a white saddle. The 1991
+photo shows a white M11 bike with a green saddle and no visible toe clips. The
+1992 edition uses a different studio photograph, so it cannot supply a
+sharper view of the fittings on the 1991 bike.
+
 ### 1991 catalogue-wide component link review — 2026-11-29
 
 Source **377**, bikes **1163–1184**. Live baseline was 157 links across 351
