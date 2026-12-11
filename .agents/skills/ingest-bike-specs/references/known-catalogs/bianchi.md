@@ -1846,6 +1846,19 @@ This review was read-only. [BikePedia 1993 specifications](https://bikepedia.azu
 [1991 road test archive](https://www.bikeforums.net/classic-vintage/1239535-road-test-bike-review-1991-bianchi-project-5-specialized-crossroads-sport.html) ·
 [Bianchi US 1991, PDF p. 12](https://www.bikecatalogs.com/download/2798#page=12).
 
+**Source hunt, 2026-12-11, read-only.** Nothing new identifies the cassette,
+so spec **1774** keeps the **1195** link. Searches for the 1993 model with
+Exage ES, 13–30T, HG50 and HG70, plus listing and forum searches, found no
+1993 Project 5 specimen with drivetrain photos and no 1993 or 1994 road test.
+Yobicycle and BikePedia repeat the same uncoded 13–30T seven-speed and Exage ES
+specification. Other BikePedia Project-series entries returned 403. Bike
+Index **404182** is a 1993 Bianchi road frame, not a Project 5. The retrobike
+"1992 Project 5 gravel build" is a rebuilt earlier model. Reopen with a 1993
+or 1994 magazine test, a coded Bianchi USA spec or parts sheet, or a 1993
+Project 5 described as original with a clear cassette view.
+[Yobicycle specifications](https://www.yobicycle.com/mountain-bike/bianchi-project-5-49395/specs) ·
+[Bike Index 404182](https://bikeindex.org/bikes/404182).
+
 ## 1993 Europa / Nyala cassette links — 2026-11-09, user approved
 
 - Specs **1570** Europa `Shimano Hyperglide 13-28T 7-speed` and **1723** Nyala `Shimano Hyperglide black 13-30T 7-speed` -> **1195 Shimano CS-HG50**. Group-based identifications: Europa has Altus A10, Nyala C10, both list CN-HG50 chains; Shimano's 1993 p. 73 explicitly specifies CS-HG50 for both groups. The Bianchi spec text itself does not print CS-HG50. Added bike-specific 1993-only overrides; no CSV values/labels or component dates changed.
