@@ -22,8 +22,52 @@ The live inventory had 242 components in 19 categories, including 34 cranksets, 
 
 - The November 1985 White Laser advert supplies dated evidence for the controls and other group components. See the [advert reconciliation](#november-1985-white-laser-advert-reconciliation--2026-12-08) for the row comparisons and applied updates.
 - The audit flagged two previously reviewed provisional Pista links (1007 and 12977 → 3351) and five 1982 Battaglin date conflicts. The subsequent Battaglin review cleared the three 500AA headset links and the Arena 400BB hub link. The Alessandro sheet and portrait date Minisprint 100DM (9126) from 1982. The earlier SRC section also describes a 6531 → 1595 link. Live 6531 is NULL, and its 42/52 listing alone does not distinguish the crank. [Battaglin fitment review](../../../ingest-bike-specs/references/known-catalogs/battaglin.md#cronospecial-headsets-arena-hubs-and-alessandro-minisprint--2026-12-08).
-- Among 135 live specs mentioning Gipiemme, GPM, Iscaselle or ISCA 406/407, 73 are unlinked. This wording search includes many frame/dropout and generic group mentions. Four co-branded Battaglin brake specs lead to Modolo and one saddle to Iscaselle. The six Raleigh 406/407 spec IDs are 4688, 6113, 6137, 6161, 8676 and 8767. Neither code is present in the searched component fields. These fitments need a period saddle listing or an explicit model crosswalk to establish the component identity. The Bianchi America 87 crank (1187) and Quattro post (18476 and 7190) also lack a title match and need model-specific parts evidence.
+- Among 135 live specs mentioning Gipiemme, GPM, Iscaselle or ISCA 406/407, 73 are unlinked. This wording search includes many frame/dropout and generic group mentions. Four co-branded Battaglin brake specs lead to Modolo and one saddle to Iscaselle. The six Raleigh 406/407 spec IDs are 4688, 6113, 6137, 6161, 8676 and 8767. Neither code is present in the searched component fields. *La Bicicletta Guida '88* lists 406 and 407 as numbered Iscaselle saddles. The six specs now link to the rows added on 2026-12-11. See the [2026-12-11 source search and additions](#iscaselle-405407-and-bianchi-fitment-source-search--2026-12-11). The Bianchi America 87 crank (1187) and Quattro post (18476 and 7190) also lack a title match and need model-specific parts evidence.
 - Grouped duplicate screening yielded four configuration pairs and one generation pair. The differences are Colnago signature versus signature and clubs (1581/1582), freewheel codes (2105/2106), road versus track bars (2849/9141), track versus road pedals (3751/3752) and SX440 versions 1 and 3 (4255/4256). The four near pairs are the reviewed Tecno wheel configurations below. The parenthetical report returned no pairs. The audit made no database changes.
+
+## Iscaselle 405–407 and Bianchi fitment source search — 2026-12-11
+
+The source search was read-only. The Iscaselle rows and links below were then **applied and validated on user approval, 2026-12-11**. No source was registered.
+
+### Iscaselle numbered saddles
+
+*La Bicicletta Guida '88* (February 1988, source 262), scan 40, lists Iscaselle models **405**, **406** and **407** as separate saddles under their bare numbers. All three have a rigid shell (`scafo indeformabile`), steel frame/rails (`telaio in acciaio`) and leather cover (`rivestimento in pelle`). The table prints different weights: 405 450 g, 406 490 g and 407 385 g. No prices are shown. The same Iscaselle table also lists Tornado (390 g), Targa (410 g) and Montagna/L and /S. Scan 39 begins the table with Time and Record (395 g). [Scan 39](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1988_february_-_i_componenti_da_corsa_scan_39_main_image.jpg) · [Scan 40](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1988_february_-_i_componenti_da_corsa_scan_40_main_image.jpg).
+
+*La Bicicletta Guida '85/86* (November 1985, source 259), scan 31, shows that Iscaselle used numbered article codes: `ART. 635/T TARGA CORSA SPECIALE` (leather), `ART. 635 X CORSA` (suede), `ART. 635 S CORSA` (synthetic), `ART. 0157/C` and `0157/S CORSA BIMBO`, `ART. 0159 VIP TORNADO` (embossed leather), `ART. 0159 TORNADO` (embossed nubuck) and `ART. 405 CORSA` (synthetic). It gives no weights. Neither 406 nor 407 is listed in that guide. [Scan 31](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1985_november_-_i_componenti_da_corsa_scan_31_main_image.jpg).
+
+These two sources establish 406 and 407 as maker model designations rather than Raleigh stock numbers. The cover materials in the Raleigh catalogues are optional cover finishes of those models:
+
+| Raleigh spec | Catalogue value |
+| --- | --- |
+| 4688, 1983 Competition 12 | `ISCA 407, Stone Suede` |
+| 6113, 1984 Competition 12 | `ISCA 406 Beige Suede` |
+| 6137, 1984 Corsa 12 | `ISCA 406 Black Suede` |
+| 6161, 1984 Sirocco 12 | `ISCA 406 Black Suede` |
+| 8676, 1987 Competition 12 | `ISCA 407 Beige Nabuk suede leather cover` |
+| 8767, 1987 Record Ace 12 | `ISCA 407 Beige Nabuk suede leather cover` |
+
+No saddle row in any brand has 405, 406 or 407 in its title, and no Iscaselle row describes one. Existing row 5378 (`Iscaselle ISCA`, 1980–1980, VeloBase source) is an unnamed beige-suede saddle. Its five VeloBase photos show only the ISCA logo and the ISCASELLE rear badge, so it cannot be matched to a number. [VeloBase 5378 listing](https://velobase.com/ViewComponent.aspx?ID=0f01b5b8-d29f-47be-9505-fe2a166b2144&Enum=106).
+
+**Added components** (brand 543, category 17, source 262, no group, no image). The Iscaselle saddle filter entry already existed.
+
+| ID and title | Years | Description | UUID |
+| --- | --- | --- | --- |
+| 13141 Iscaselle 405 | 1985–1988 | Road saddle with a rigid shell and steel rails. 1988: leather cover, 450 g. November 1985: Art. 405 Corsa with a synthetic cover. | `3b56cc4e-f56a-11f1-a2df-02fea3763e8d` |
+| 13142 Iscaselle 406 | 1984–1988 | Road saddle with a rigid shell, steel rails and leather cover, 490 g. Raleigh fitted it with black or beige suede in 1984. | `3b5a4ac3-f56a-11f1-a2df-02fea3763e8d` |
+| 13143 Iscaselle 407 | 1983–1988 | Road saddle with a rigid shell, steel rails and leather cover, 385 g. Raleigh fitted it with stone suede in 1983 and beige nubuck in 1987. | `3b5ca52b-f56a-11f1-a2df-02fea3763e8d` |
+
+The start years for 406 and 407 come from the dated Raleigh catalogue fitments. The 1988 end years are the last dated listing, not a known discontinuation. The six Raleigh specs were previously NULL. Specs 6113, 6137 and 6161 now link to 13142, and 4688, 8676 and 8767 to 13143. The generator did not match `ISCA 40x` to the new titles, so four year-scoped Saddles overrides in `scripts/generate-bike-update-sql.js` (`isca 406 beige suede`, `isca 406 black suede`, `isca 407 stone suede`, `isca 407 beige nabuk suede leather cover`) now reproduce the links.
+
+**Validation.** Readback confirmed the three rows (descriptions of 122–138 characters) and the six links. The guarded replay of the five statements affected zero rows. With the overrides, the generator/live comparison across 25,397 specs in 121 catalogues was identical to the baseline: no gained or changed mappings and the same 14 pre-existing lost proposals. Before the overrides it showed the six new links as lost. The quality report returned zero errors and the same 1,963 review findings. The Iscaselle grouped, near and parenthetical duplicate reports were unchanged apart from the scanned row count. All 14 tests passed.
+
+**Restoration.** Set the six specs back to NULL only where they still point at 13142 or 13143, remove the four overrides, then delete the three UUIDs above after checking for other references.
+
+Other Iscaselle article codes in the 1985 guide (635/T, 635 X, 635 S, 0157/C, 0157/S, 0159) were not reconciled against 5380 Targa or the Tornado rows in this pass.
+
+### America 87 crank and Quattro seatpost
+
+- **America 87 (spec 1187).** The 1987 Bianchi USA catalogue prints `new GPM America 87 crankset` on p. 6 and `Gipiemme America 87 52/42T` on p. 15. It gives no crank length, code or illustration. The Gipiemme sources held here do not name an America crank: October 1984 (269), c. 1986–87 (270), the c. 1987 Spanish poster, 1988 (287) and the 1985 and 1988 guides. Searches found no Gipiemme dealer listing or marked specimen. Ebykr's dating guide only repeats the catalogue wording. [Bianchi 1987 transcription](https://ebykr.com/library/bianchi-1987-catalog-road-sport-bicycles/) · [p. 6](https://ebykr.com/wp-content/uploads/2026/07/ebykr-1987-bianchi-catalog-p06.webp).
+- **Quattro seatpost (specs 18476 and 7190).** The 1989 and 1990 Bianchi Campione d'Italia specs name `Gipiemme Quattro`. Searches found no maker listing or marked post. Forum search snippets describe a 27.2 mm fluted Gipiemme post on owners' Campione d'Italia bikes. That is consistent with a Bianchi-branded Quattro version of a fluted post such as 5789 (600BA / BA 600), but it is not evidence of the post's identity. Bike Forums, Retrobike and velospace block automated fetches, so those threads were not read. The Bianchi Quattro label also appears on SunTour, Ofmega (1705 Vantage, Bianchi Quattro version) and Modolo parts.
 
 ## 1999 Ruote & Selle reconciliation — 2026-12-08
 

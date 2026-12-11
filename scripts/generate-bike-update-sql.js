@@ -3816,6 +3816,11 @@ const COMPONENT_OVERRIDES = {
     'isca tornado black': 5382, // 1983 Raleigh Team Replica: Tornado (suede cover), as the 1984 "ISCA Tornado Black Suede"
     'isca tornado blue': 5382, // 1983 Raleigh Road Ace, as the 1984 "ISCA Tornado Blue Suede"
     'isca tornado blue nabuk suede leather cover': 5382, // 1987 Raleigh Road Ace
+    // Iscaselle numbered saddles, La Bicicletta Guida '88 scan 40 (2026-12-11).
+    'isca 406 beige suede': [{ from: 1984, to: 1984, id: 13142 }], // 1984 Raleigh Competition 12
+    'isca 406 black suede': [{ from: 1984, to: 1984, id: 13142 }], // 1984 Raleigh Corsa 12 / Sirocco 12
+    'isca 407 stone suede': [{ from: 1983, to: 1983, id: 13143 }], // 1983 Raleigh Competition 12
+    'isca 407 beige nabuk suede leather cover': [{ from: 1987, to: 1987, id: 13143 }], // 1987 Raleigh Competition 12 / Record Ace 12
     'sella italia anatomic': 8759, // 1984 Peugeot PCA 10: Selle Italia Anatomic (1979-85)
     // Judgement calls 2026-10-30.
     'selle italia padded black anatomic': [{ from: 1979, to: 1987, id: 8759 }], // 1987 Raleigh Maverick 18 Pro (row extended 1985 -> 1987)
