@@ -6721,6 +6721,8 @@ const PEUGEOT_NAMED_FITMENTS = [
   // No label colour printed (as the 1974-77 Motobecane Grand Record); the PA 60 p. 18 rear-hub close-up
   // shows a large flange with oblong cut-outs, contradicting low-flange 3389.
   ['1974 Peugeot catalogue', 'Hubs', 'Normandy Luxe Competition, quick release', 'Normandy Luxe Competition, quick release', null, ['PA 60', 'PX 60']],
+  // Dutch pp. 12–13 specify Simplex quick releases. The 3391 source shows solid axles.
+  ['1974 Peugeot catalogue', 'Hubs', 'Normandy high flange, Simplex quick release', 'Normandy high flange, Simplex quick release', null, ['P 10', 'PA 10 E', 'PR 10']],
   ['1975 Peugeot catalogue', 'Front Derailleur', 'Simplex Super LJ', 'Simplex Super LJ A500', 2587, ['PX 10 LE', 'PX 60']],
   ['1975 Peugeot catalogue', 'Handlebars', 'Philippe Dural', 'Philippe Dural', null, ['PX 60']],
   ['1975 Peugeot catalogue', 'Rear Derailleur', 'Simplex Super LJ', 'Simplex Super LJ 5000', 4650, ['PX 10 LE', 'PX 60']],

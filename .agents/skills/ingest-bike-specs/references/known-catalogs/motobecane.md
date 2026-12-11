@@ -449,6 +449,18 @@ The table on PDF p. 7 supports 4061 with recessed nuts and the Nuovo Record
 derailleur family. The three variant links remain provisional.
 [Original audit](cross-catalog-notes.md#random-bike-spec-link-audit--2026-12-09).
 
+The [circa-1978–79 dealer edition, pp. 12](https://www.flickr.com/photos/stronglight/50036750322/in/album-72157714828276637)
+and [15](https://www.flickr.com/photos/stronglight/50036488421/in/album-72157714828276637)
+names 4061 and 1020 Nuovo Record, but its Team Champion uses nine Columbus
+tubes, Huret tips and a five-speed Maillard Atom block. The 1980 US build
+uses eight Columbus tubes, Campagnolo tips and a six-speed Cyclo Pan.
+The dealer edition therefore cannot identify the later bike's variants.
+The [November 1982 French dealer tariff, PDF pp. 190 and 203](https://motobecane.s3.eu-west-1.amazonaws.com/document/telechargement/tg1982.pdf#page=190)
+lists a Campagnolo clamp and Super Record chainrings without a 1980 US
+fitment key. The [1982 Campagnolo US catalogue, printed p. 9](https://www.campyonly.com/history/catalogs/1982_olympic_catalog.pdf#page=11)
+cross-references 1052/NT to 0104007 and separately shows the Record braze-on
+option. The shared code does not establish the 1980 bike's band or mount.
+
 ## 1979 US — loaded and validated 2026-11-18
 
 - [16-page PDF](https://www.bikecatalogs.com/download/3786); original [VeloBase scan](https://velobase.com/CatalogScans/Motobecane/1979_Motobecane_catalog.pdf). PDF p.16 explicitly introduces the1979 line; warranty effective July1,1978 is not the model year. US market supported by American-cyclist audience/CPSC on p.2 and US-state warranty wording on p.16. Source label `1979 Motobecane (US) catalogue`, countryUS, citation includes both URLs, year/market evidence and pages.

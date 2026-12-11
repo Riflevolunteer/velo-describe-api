@@ -115,6 +115,12 @@ above. The rear, crank and other holds remain; see [photo evidence and validatio
 
 Keep the printed values and leave **7700** PX 10 LE `Maillard 700, special forged light alloy, quick release` and **7713/7729** PA 60 / PX 60 `Normandy Luxe Competition, quick release` NULL. The page states no Maillard 700 flange (3393 large vs 3394 low). The Luxe Competition text gives no label colour, and the PA 60 rear-hub close-up shows a large flange, so the low-flange 3389 is wrong for it. A legible label view could support the high-flange red-label 3384. Scoped `PEUGEOT_NAMED_FITMENTS` NULL entries hold these. [Evidence and applied change](known-catalogs/peugeot.md#1974-link-review--2026-12-11).
 
+Keep **7656/7669/7683** P 10 / PA 10 E / PR 10 `Normandy high flange,
+Simplex quick release` unlinked. The sources behind 3391 show solid axles.
+The Dutch catalogue and Peugeot dealer material establish the quick-release
+configuration, but the current evidence does not identify the Maillard
+shell. [Parts-key evidence and live validation](known-catalogs/peugeot.md#1974-dutch-normandy-axle-and-parts-key-review--2026-12-11).
+
 ## 1975–76 Dutch Peugeot hubs — 2026-12-11
 
 Keep the printed hub values and leave **9487**, **9500**, **9518**, **9631**

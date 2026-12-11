@@ -22,7 +22,7 @@ A live read selected ten bikes at random (`ORDER BY RAND() LIMIT 10`) from bikes
 | Spec → component | Evidence and remaining question |
 | --- | --- |
 | **7022→1216**, Nyala cassette | The Nyala row specifies black, seven speeds, 14–28T and K.K. hubs. The displayed S7 code is more specific than the bike catalogue. The family record covers S7 and K7. The [existing cassette review](bianchi.md#s7--k7-cassette-record-1216-fitment-review--2026-11-29) records the OEM parts list needed. |
-| **7656→3391**, 1974 P 10 hubs | Printed p. 12 specifies high-flange Normandy hubs and Simplex releases. The flange apertures in the full-bike photograph are too small to establish the oblong-hole version on 3391. |
+| **7656→3391**, 1974 P 10 hubs | Printed p. 12 specifies high-flange Normandy hubs and Simplex releases. The [axle and parts-key review](peugeot.md#1974-dutch-normandy-axle-and-parts-key-review--2026-12-11) cleared the link to the solid-axle record. |
 | **17265→3387**, **17267→8131**, Anjou hubs and freewheel | The table gives QR Helicomatic hubs and a six-sprocket 13–15–17–21–24–28 cluster. It does not identify the front hub or the rear hub’s Sport drilling. The drive-side photograph shows the sprockets but lacks the body detail needed to distinguish 600 SH from six-speed 700 SH. The 1989 fitment alone cannot extend either component’s dates. [Wheels table, p. 30](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhVfV5g58jYXj7gx0tUDSWd8R9G7le1QK62X5sIU12n2Ogdw8igwewkmIZ4ku9p7xOMR4TZLx1F8Glu_k1uCP64QS5-sqeGhwIi6rxUGke-WKYRztWyjI4tj2O7fLBPKvCEtH8SrSVx8dx8/s1600/cycles+peugeot+1989+%252830%2529.jpg) · [Drivetrain detail, p. 9](https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEglTRN3hhDdEdFF0MxazS_nEEQMJoFPxXbYiVJFgcFgKW1RZXXlTZAiBJCOxIjqDf7l7aT1NhnGEk3wHP0DN2aV6x8llNLRJlitChWdyBNdfL75HZZ_16GXx6aywUBni5gZVwT9TyfCT0TG/s1600/cycles+peugeot+1989+%25289%2529.jpg) · [Maillard body comparison](../../../ingest-component-catalog/references/known-catalogs/maillard.md). |
 | **20083→4493**, **20086→985**, **20088→3968**, Superlativ rear derailleur, brakes and pedals | The XT chart offers two RD-M735 cage capacities, both BR-M734 and BR-M732 cantilevers, and PD-M737, M735 and M730 pedals. Colnago’s photograph and text establish the group and cantilevers. They leave cage length, brake-arm profile and pedal model unresolved. Seek a detailed published drive-side and brake view or a coded build list. |
 | **24024→582**, **24026→2299**, **24027→4125**, Team Champion brakes and derailleurs | The table specifies 4061 with recessed nuts and drilled levers. Both brake-generation records cover 4061 and the revision boundary is provisional. The shared derailleur line specifies Nuovo Record. The [model photo on PDF p. 5](https://www.bikecatalogs.com/download/3787#page=5) does not resolve the front band and cage openings or the rear spring and rivets. A parts sheet or published close-ups are needed for these three variants. [4061 version evidence](../../../ingest-component-catalog/references/known-catalogs/campagnolo.md#super-record-406140611-brake-reach-review--2026-11-27). |
@@ -101,9 +101,8 @@ large-flange quick-release hub has elongated cut-outs, front and rear.
 - **R. J. Chicken, 7 November 1979 (source 104).** Printed p. 12 describes
   the Normandy large-flange range with `Elongated flange cut-outs`. Its
   photograph shows the same oblong openings on the `NORMANDY L/F Q/R` pair.
-  The round-hole large-flange hub on p. 13 is the separate Normandy de-Luxe
-  competition hub, which the PR 60/L wording excludes because it names
-  Sport. [P. 12](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf#page=4) ·
+  The separately listed Normandy de-Luxe competition hub on p. 13 also has
+  elongated cut-outs. The PR 60/L identifies Sport in its text. [P. 12](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf#page=4) ·
   [P. 13](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf#page=5).
 
 The named model, flange size and quick release identify 3390, and no

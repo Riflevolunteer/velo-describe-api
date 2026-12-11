@@ -283,13 +283,55 @@ alter CSVs, database records or the prior country decision.
 
 ### 1974 Dutch P 10 hub identification
 
-Bike **433**, hub spec **7656**, links to **3391**. The P 10 specification on printed p. 12 names high-flange Normandy hubs and Simplex wheel releases. It offers a white 56, 58 or 60 cm bike with 45/52 rings and Altenburger Synchron brakes. The large photo is the P 10 and the inset is the PA 10 E. The front flange shows openings, but the shell lettering and the rear flange cannot be identified in this view. [Dutch model page](https://peugeotshow.com/images/1974_2.jpg).
+Bike **433**, hub spec **7656**, previously linked to **3391**. The P 10 specification on printed p. 12 names high-flange Normandy hubs and Simplex wheel releases. It offers a white 56, 58 or 60 cm bike with 45/52 rings and Altenburger Synchron brakes. The large photo is the P 10 and the inset is the PA 10 E. The front flange shows openings, but the shell lettering and the rear flange cannot be identified in this view. [Dutch model page](https://peugeotshow.com/images/1974_2.jpg).
 
 The multilingual Peugeot dealer binder has a P 10 sheet with Altenburger brakes and a second sheet with Mafac S brakes. Both specify large flanges and hollow axles. On the Altenburger sheet, 94336 front and 94337 rear identify the quick releases on detail plate 15. The wheel assemblies are labelled **90544 front** and **90481 rear**. Neither sheet specifies a Normandy shell model. The binder covers additional frame sizes and its later inserts are undated. Its assembly numbers are leads for a dealer parts cross-reference to the Dutch build. The undated Dutch leaflet catalogued as 1974/75 lists PN 10 and PA 10 L on its racing panel. [Altenburger P 10 sheet](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Ed.%202-6/Peugeot%201974%20Master%20Catalog%20P10.jpg) · [Quick-release plate](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Ed.%202-6/Peugeot%201974%20Master%20Catalog%20Set%20Details/Peugeot%201974%20Master%20Catalog%20Ed2-6%20Set%20Details%20Pg15%20Ed2.jpg) · [Revised P 10 sheet](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Ed.%202-6/Peugeot%201974%20Master%20Catalog%20P10%202nd%20Ed.jpg) · [Dutch leaflet, PDF p. 4](https://www.bikecatalogs.com/download/5302#page=4).
 
 The earlier audit asked for a view of the flange cutouts. Both **3391 Normandy** and **3390 Normandy Sport** have oblong cutouts. The specimen for 3390 carries the shell marking *Normandy Sport Made In France*. Aperture shape alone cannot select 3391. The family identification stands and the link to 3391 remains provisional. A Dutch P 10 parts key identifying the shell in the wheel assemblies, or a published close-up of a legible shell marking on that build, would distinguish the fitment. [3391 specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=31C10CF5-C0D1-4D3F-A78D-AC48B38E61E1) · [3390 specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=D031D554-0643-4D78-AE2F-D6C8BC5BD4A0).
 
-The [1972 dealer binder hub plate, p. 82](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201972/Peugeot%201972%20Master%20Catalog%20Pg.82.jpg) and the [1974 binder hub table, pp. 25–27](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Assemblies%20Pg26.jpg) index replacement axles and cones by hub number. Neither table contains wheel assembly 90544 or 90481, and neither names the shell models. The missing cross-reference is from the wheel assembly to a named or marked hub shell.
+### 1974 Dutch Normandy axle and parts-key review — 2026-12-11
+
+The Altenburger P 10 dealer sheet has separate hub callouts under the
+assembly numbers. Front wheel **90544** contains hub **18082** and rear
+wheel **90481** contains hub **18083**. The [1972 hub plate, p. 82](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201972/Peugeot%201972%20Master%20Catalog%20Pg.82.jpg)
+and [1974 hub table, pp. 25–27](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Assemblies%20Pg26.jpg)
+both key these to axle assemblies and cones **V 18082 A/C** and
+**V 18083 A/C**. The 1974 table keys revised rear hub **90548** to the
+same **V 18083 A/C** service parts. The [PR 10 L dealer sheet](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20PR10L.jpg)
+uses the same front hub and wheel but rear **90548** in wheel **90547**.
+Peugeot's [1974 US PR 10 L page, p. 16](https://www.bikeboompeugeot.com/Brochures%20USA/Peugeot%201974%20USA%20Brochure/Peugeot%201974%20USA%20Brochure%20Page%2016.jpg)
+also gives only Normandy, alloy, high flanges and quick release. The
+service codes establish which parts to cross-reference, but neither dealer
+table names the Maillard shell model.
+
+**Applied and validated on user approval.** The [1979 distributor's p. 12](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf#page=4)
+illustrates solid axles in the 460 g and 300 g listings used for
+**3391**. The original [3391 specimen](https://www.velobase.com/CompImages/Hubs/B5828397-23EF-4BC8-8D0F-EF4F3277379B.jpeg)
+also shows solid threaded axles. The distributor lists its separate
+600 g hollow-axle pair (**8138**) lower down the page. Maillard's
+[Sport technical pages, pp. 12–13](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_catalogue.pdf#page=14)
+show a slotted hollow-axle front **331.01** and rear **334.01** (**3390**),
+with Maillard/Atom skewers in that printing. [Maillard's 1964 advertisement](https://ebykr.com/library/maillard-1964-04-advertisement-roues-libres-moyeux/)
+and [Raleigh's 1973 US catalogue p. 10](https://ebykr.com/library/raleigh-1973-catalog-usa/#p10)
+establish that Normandy Sport was available before 1974. A skewer brand
+alone cannot distinguish the shells. The 1974 Dutch [P 10 / PA 10 E p. 12](https://peugeotshow.com/images/1974_2.jpg)
+and [PR 10 p. 13](https://peugeotshow.com/images/1974_3.jpg) establish high
+flanges and Simplex quick releases without a legible shell model. The
+solid-axle link is unsupported, and the evidence does not yet select a
+specific hollow-axle replacement.
+
+Specs **7656**, **7669** and **7683** (bikes 433–435, source 219) went
+from **3391** to NULL. Readback confirmed the wording, labels and source
+were preserved. To reverse, restore 3391 under the same spec, bike, label,
+source and wording guards with a NULL link, then remove the scoped
+generator entry.
+Other 3391 links identified in the readback also say quick release.
+They need comparison with their own editions.
+
+The guarded update affected three rows and zero on replay. The
+generator/live comparison matched the baseline across 121 catalogues and
+25,397 specs, including the same 14 Huret findings. The live integrity
+report found zero errors, and all 14 test files passed.
 
 ### 1974 link review — 2026-12-11
 
@@ -301,6 +343,9 @@ The [1972 dealer binder hub plate, p. 82](https://www.bikeboompeugeot.com/Master
 | 7700 PX 10 LE hubs | 3393 → NULL | `Maillard 700, speciaal gesmeed lichtmetaal`: no flange printed and none legible in the photo. The link was picked up from the 2026-10-21 override for other years. |
 | 7713 PA 60 hubs | 3389 → NULL | `Normandy Luxe Competition met uitvalassen`. The p. 18 `Achternaaf met uitvalas` close-up shows a large flange with oblong cut-outs. No label colour is printed. |
 | 7729 PX 60 hubs | 3389 → NULL | Same text; no flange or label visible on p. 19. |
+
+The [axle and parts-key review](#1974-dutch-normandy-axle-and-parts-key-review--2026-12-11)
+supersedes the provisional hub identification for P 10, PA 10 E and PR 10.
 
 Checked and unchanged: the P 10 links (see the 2026-12-09 random audit) and Prestige/Criterium/Racer/Super Competition/49D/99/Lyotard 45 CA/Idéale 2001. Also unchanged: the Stronglight Competition headset 3125, Mavic Montlhéry Route 5093, and Super LJ named A500/5000. Mafac Competition stays on 825, the maintained Competition row, because the 827 early version is an undated VeloBase specimen. The Simplex Competition post, Wolber Transalpino tubulars, Super Champion and plain Mavic rims and Philippe bars stay text. The PA 10 E (7669) and PR 10 (7683) `Normandy hogeflens` links share the open P 10 hub question.
 
