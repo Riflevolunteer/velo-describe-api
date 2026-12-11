@@ -97,3 +97,34 @@ Read-only follow-up for the S3 / 53 S3, SC 18/70 and Concorde questions. No data
 | [1976 Raleigh catalogue p. 11](https://www.sheldonbrown.com/retroraleighs/catalogs/1976/pages/11-76-record.html), Record DL130 | Shows a centre-pull caliper without naming the maker or model. It does not identify the 1973 fitment on spec **444**. |
 
 Targeted German and French web searches for S3 / 53 S3 with Peugeot, SC 18/70 with a brochure, and the Zielasko late brake literature found no new readable source. The three Peugeot specs and Raleigh **444** keep their current state.
+
+## Early literature and hub source check — 2026-12-11
+
+Read-only follow-up for the 1961 brochure, the sibling Velo-Pages albums and hubs **3178/3177**. No database, source, CSV or matcher changes.
+
+**Velo-Pages albums.** The [archived parent album 68953](https://web.archive.org/web/20160809110446/http://velo-pages.com/main.php?g2_itemId=68953) lists four sub-albums: a 1950s catalogue (**68956**), a 1960 catalogue (**68957**), the 1961 brake brochure (**68958**) and a 1965 rim brochure (**68959**). None of the three new album pages or their slideshow feeds was archived. CDX prefix queries over item IDs 68960–69119 (the canonical key covers both hosts) returned 13 JPEG captures: 68963, 68964, 68983, 69018, 69020, 69022, 69025, 69028, 69031, 69033, 69107, 69109 and 69117. All are 3.6–7.6 KB, which is thumbnail size, and that includes the 1961 brochure's own images. No readable page from any of the four albums survives on Wayback. Do not repeat these queries.
+
+**Dealer hub pages.** Neither of the two registered dealer catalogues lists an Altenburger hub.
+
+| Source | Hub pages and result |
+| --- | --- |
+| Kruse 1960 (source **645**) | Printed pp. 108–109 (PDF pp. 116–117). The high-flange hubs are Weco only, with Torpedo, Komet, Durex and Centrix freewheel hubs. |
+| Hörmann c.1954 (source **644**, [ebykr transcription](https://ebykr.com/library/hormann-1954-racing-catalog/)) | Printed pp. 14 and 21–22. Quick-release and flange hubs are Campagnolo, Gnutti, Lightweight, Atom, Airone, ATB, F.B., Prior, Normandy and Chater-Lea. The only other Altenburger items are a coloured dural wingnut (1407) and adjustable dural mudguard stays (5810). |
+
+**Velopedia public table, with user approval.** A free-text search for `Altenburger` returned 27 records. Most are complete-bicycle mentions of the Synchron brake:
+- Express and Victoria catalogues, 1960–70
+- Göricke 1960
+- Neckermann, Kalkhoff and Weilwerke, 1970
+- Gold-Rad 1980
+- the 1986 German Raleigh catalogue, Sport model, front and rear
+
+There are also two dealer price-list groups:
+- Husch-Husch 1951, 1954 and 1955, listing Altenburger racing and sports brakes, levers, cables and tubular rims
+- HWM 1953, offering the Altenburger four-speed gear
+
+Two records bear on this item:
+
+| Record | Finding |
+| --- | --- |
+| **1469**, inventory 2449, Hörmann, archive year 1961, 72 pp., Heinz Fingerhut | A later printing of the same Hörmann catalogue. Its Kowalit tyre page (scan 37) cites Täve Schur's 1959 amateur road world title, so it was printed in 1959 or later. Printed p. 62 still refers to "Hauptkatalog 1953". Printed p. 6 has the same Altenburger caliper and lever plate as the ebykr copy (visually confirmed in the preview). The recognised text of the gear page has the same S/O 500, Modell R and Weltmeister 567 listing. Its hub pages have no Altenburger. The 68-page ebykr copy lacks the Kowalit page and is a different, earlier printing. |
+| **1796**, inventory 2776, Galaxe folding bicycle leaflet, archive year 1994, 2 pp., Gerd Böttcher | The specification gives **Vorderrad-Nabe: Altenburger mit Industrielagern** (front hub with sealed cartridge bearings), with a Sachs Pentasport rear. The text cites *Radfahren* 3/93, so the leaflet dates from 1993 or later. Visually confirmed. This attests a sealed-bearing Altenburger front hub in the 1990s, but it does not identify high-flange **3178** or cassette **3177**. |
