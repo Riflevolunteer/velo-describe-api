@@ -56,7 +56,7 @@ repeat the title and country alone, and 20 rows have both years blank.
   The database integrity check reported zero errors.
   [Regina USA, PDF pp. 3–4](https://velobase.com/CatalogScans/1992ReginaExtra.pdf#page=3) · [2203 specimen and tin](https://www.velobase.com/Pages/ViewComponent.aspx?ID=26CB8A24-57A0-4A05-B753-498F18F8C14F)
 - **Seven-speed America duplicate review, 2157 and 2203.** On 2026-12-11
-  both rows had zero bike links. The question mark in 2157's title comes
+  both rows had zero bike links. The question mark in 2157's previous title came
   from the specimen listing. Its face reads `REGINA EXTRA AMERICA` and
   the sprockets show C1, D2 and A2 markings. The rear view shows the
   assembled freewheel. Neither photo establishes the cog material or the
@@ -75,6 +75,27 @@ repeat the title and country alone, and 20 rows have both years blank.
   To identify 2157, compare its bare body and intermediate mounting with
   the maker drawing, and check cog material and the B3/B6 spacer arrangement.
   [Branford 1990, p. 21](https://timslife.com/brancat/Catalogs/bb1990-01.pdf#page=21) · [Regina USA, PDF pp. 3–4](https://velobase.com/CatalogScans/1992ReginaExtra.pdf#page=3) · [Sutherland, PDF pp. 133–135](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=133)
+  Both photos of 2157 are credited to eBay seller `chainslip`. The front
+  sprocket is stamped 13 and the rear photo shows 21 teeth on the largest
+  sprocket. The visible range is therefore 13–21T. A former sale listing
+  describes an alloy seven-speed in this range at 260 g. The archived
+  extract includes neither a seller ID nor a photograph tying it to 2157.
+  The weight and material therefore remain unattributed to this specimen.
+  A photographed teardown of a different, six-speed America SL shows that
+  lifting off the black America cap exposes a marked cone ring. A legible
+  original marking there could narrow the date before a full strip-down.
+  [2157 photo credits](https://www.velobase.com/Pages/ViewComponent.aspx?ID=F8261899-4CB3-47EE-A277-140D8A8912D1) · [Former sale listings](https://neloscycles.com/Cassettes-Freewheels-Cogs-Regina-Extra-America/) · [Six-speed SL teardown](https://cycling-obsession.com/regina-extra-america-superleggera-freewheel-review/)
+
+  On 2026-12-11 the approved correction retitled 2157
+  `Regina Extra America (7 speed)` and recorded the observed gearing and
+  stamps in its description. The description identifies the Superleggera
+  attribution and body generation as unconfirmed. For restoration, the
+  previous title was `Regina Extra America (7 speed, Superleggera?)` and
+  the previous description was that title followed by `, Italy`.
+  Live readback verified both component identities and zero bike links to
+  either row. The update affected one row and zero on replay. The final
+  bike-link comparison matched the baseline across 121 catalogues and
+  25,397 specs, and the integrity check found zero errors.
 - **Chain table.** Visual inspection of p. 5 confirms 51 CX-PISTA and the
   CX-S and Anniversario weights of 0.23 kg/m already carried on 1384/1388.
   The diagram's W dimension is printed as 3.30 mm on all rows, including
