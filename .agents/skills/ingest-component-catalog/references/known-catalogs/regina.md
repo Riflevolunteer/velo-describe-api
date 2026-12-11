@@ -71,12 +71,19 @@ repeat the title and country alone, and 20 rows have both years blank.
   against these offers. The 1985 US Bianchi Alloro names a six-speed Corsa
   at 14–24T (spec **27041**), one of 2175's maker-listed combinations.
   Check it after reconciling the competing six-speed specimen rows
-  **2163/2164**. The 1982 Futura advertisement on printed p. 158 offers
-  a gold-coloured package **25456-FUTU** with hand-swappable six-sprocket
-  blocks of 13–18T, 13–21T and 14–24T. This directly supports describing
-  **2206**, which currently says only 13–21T and 330 g. Seek a corresponding
-  parts listing for silver specimen **2186** or a dated listing that verifies
-  2206's stored 1980 start. [Brügelmann 1982 archive](https://www.rennrad-geschichten.de/google81f6dbe480740ded-html/alte-kataloge/br%C3%BCgelmann/) · [Bianchi US specification spread](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#1985-usa-specification-spread-recovered--2026-12-04)
+  **2163/2164**. The 1982 Futura advertisement on p. 158 illustrates the gold
+  six-speed and lists three blocks under shop code **25456-FUTU**. Each
+  block fits the same body and can be changed without tools. The printed
+  sequences are 13-14-15-16-17-18, 13-14-15-17-19-21 and 14-16-18-20-22-24.
+  The package also includes the tool for removing the body from the hub.
+  On 2026-12-11 the approved update to **2206** recorded all three tooth
+  sequences and kept the measured 330 g specific to the 13–21T block.
+  Previous values for restoration are `13-21 cluster, 330 g measured.`
+  and source 259 (*La Bicicletta* 1985/86). Readback confirmed the full
+  description and source 389 (Brügelmann 1982), with zero bike links to
+  either Futura. The update affected one row and zero on replay. The gold specimen is dated
+  1980–1985. The ad confirms availability in 1982 only. Silver **2186**
+  has no dates and still needs a finish-specific parts listing. [Brügelmann 1982 archive](https://www.rennrad-geschichten.de/google81f6dbe480740ded-html/alte-kataloge/br%C3%BCgelmann/) · [Bianchi US specification spread](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#1985-usa-specification-spread-recovered--2026-12-04)
 - **BX and first Synchro.** *Bike Tech*, February 1987, p. 16 describes
   the first indexed Synchro as the BX successor, available in regular-spaced
   five- and six-speed configurations and in Oro and silver finishes, with
