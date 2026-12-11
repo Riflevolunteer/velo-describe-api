@@ -635,6 +635,23 @@ For restoration, the previous description was the row's title followed by `, Fra
 
 Live readback matched all nine replacements and the four retained descriptions. All other component fields matched the baseline across the 13 rows, including titles, search text, dates and source references. No bike specs referenced these components before or after the edit. Replaying the guarded update affected zero rows.
 
+### Arius saddle description cleanup — 2026-12-11
+
+All eight saddle descriptions under brand 526 repeated the component title. Four supplied only the country after the name. Three gave measured weights, and the Imperator entry gave materials and a weight. For 5241, the source lists “Arius Saddle Quilted Special” as its name and leaves the model field empty. The review retained that title pending a period listing establishing the model name. [VeloBase specimen record](https://velobase.com/Pages/ViewComponent.aspx?ID=5EE45621-1A47-4096-B246-6B443DAAF6DC&Enum=106).
+
+| Component | Previous description | Verified replacement |
+| --- | --- | --- |
+| 5235 | (Arius) Soffatti Professionale, Spain | Spain. |
+| 5236 | (Arius) Soffatti Professionale perforated, Spain | Spain. |
+| 5237 | Arius Gran Carrera Special, Spain, 369 grams (Actual) | 369 grams (actual). Spain. |
+| 5238 | Arius Imperator Profesional, Spain. Imperator saddle: nylon base, foam, black suede cover, 328g | Nylon base, foam and black suede cover. 328 g. Spain. |
+| 5239 | Arius Profesional, Spain, 302 grams (Actual) | 302 grams (actual). Spain. |
+| 5240 | Arius Profesional Especial, Spain | Spain. |
+| 5241 | Arius Saddle Quilted Special, Spain | Spain. |
+| 5242 | Arius Sport, Spain, 328 grams (Actual) | 328 grams (actual). Spain. |
+
+The guarded transaction updated eight descriptions and matched zero rows on replay. Live readback verified every replacement, title, category and source reference.
+
 ### Milremo description cleanup — 2026-12-07
 
 Reviewed all 85 Milremo records (brand 155). Removed repeated names from the 66 descriptions that also contained specifications. Exact live readback matched every intended description. All other component fields matched the snapshots, including titles, search text, dates and source references. The 66 components had zero linked bike specs before and after. Each of the two guarded batches changed zero rows on replay.
