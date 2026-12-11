@@ -1963,7 +1963,10 @@ const COMPONENT_OVERRIDES = {
     'campagnolo athena rl': [{ from: 1989, to: 1989, id: 3236 }], // 1989 Peugeot (FR) Dolomites: D300, Athena
     'shimano exage sport': [{ from: 1988, to: 1989, id: 3575 }], // 1989 Peugeot (NL) Aspin / Chamonix: HB-A450-R / F, Exage Sport
     'shimano deore xt quick release': [{ from: 1987, to: 1989, id: 3550 }], // 1989 Peugeot (NL) Europe Express: HB-M730, Deore XT M730
-    'helicomatic quick release': [{ from: 1980, to: 1989, id: 3387 }], // 1989 Peugeot (NL) Anjou: Maillard Helicomatic
+    'helicomatic quick release': [
+      { bike: 'Anjou', from: 1989, to: 1989, id: null }, // The combined hubs entry does not identify the front or rear drilling.
+      { from: 1980, to: 1989, id: 3387 },
+    ],
     'campagnolo': null,
     'shimano new 600': [{ from: 1987, to: 1987, id: null }], // 1988 Peugeot (FR) PX SIS: New 600EX; FH-6208 freehub versus threaded rear not stated (unlinked 2026-12-07)
     'atom alloy small flange': 3183, // 1986 Falcon: Atom (low flange aluminum), as the Raleigh Atom small-flange keys
@@ -5775,7 +5778,10 @@ const COMPONENT_OVERRIDES = {
     'sachs aris 14 15 17 19 21 24': [{ from: 1989, to: 1989, id: null }], // 1989 Peugeot (NL) Mont Blanc / Champagne: exact six-speed variant unverified.
     'helicomatic 13 14 15 17 19 21 24': [{ bike: 'Cosmic', from: 1989, to: 1989, id: null }], // 1989 Peugeot (NL): seven listed sprockets conflict with the stated 12 speeds and double crank
     'helicomatic 14 15 17 19 21 24': [{ from: 1989, to: 1989, id: 8131 }], // 1989 Peugeot (NL) Aubisque
-    'helicomatic 13 15 17 21 24 28': [{ from: 1989, to: 1989, id: 8131 }], // 1989 Peugeot (NL) Anjou
+    'helicomatic 13 15 17 21 24 28': [
+      { bike: 'Anjou', from: 1989, to: 1989, id: null }, // Six-speed Helicomatic; 600 SH and 700 SH are not distinguished.
+      { from: 1989, to: 1989, id: 8131 },
+    ],
     // 1987 Peugeot (FR): "RL Hélicomatic" with the speed count taken from the printed 12 / 15 V. = 600 SH, as 1986-87.
     '6 speed helicomatic 13x21': [{ from: 1987, to: 1987, id: 8131 }],
     '6 speed helicomatic 13x24': [{ from: 1987, to: 1987, id: 8131 }],

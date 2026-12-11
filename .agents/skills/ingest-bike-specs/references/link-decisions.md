@@ -10,6 +10,10 @@ General rule: brand-only, size/material-only, either/or and house-part specs can
 
 Keep the 1988 Randonneur front derailleur **18061** and 1989 Royal rear hub **26898** unlinked. The UK catalogue identifies no separate front derailleur on the Randonneur. A front-mechanism code or identifiable UK model photograph would resolve it. The Royal’s cassette fits both FH-1050-6 and FH-1051-6/7. A build sheet or view identifying the rear freehub body would distinguish them. The shared front hub is identified on **18267**. [Catalogue evidence and applied changes](known-catalogs/raleigh.md#uk-touring-hub-and-derailleur-decisions--2026-12-06)
 
+## 1989 Dutch Peugeot Anjou wheels
+
+Keep hubs **17265** and freewheel **17267** unlinked until a published fitment identifies the front hub, rear drilling and Helicomatic cluster body. [Evidence and applied corrections](known-catalogs/peugeot.md#1989-dutch-anjou-wheel-fitment-review--2026-12-11).
+
 ## Colnago Competition Gold and Ibex Smeraldo
 
 Keep Competition Gold pedals **19786** and Smeraldo rear derailleur **20032**, brakes **20035** and pedals **20037** unlinked. The Competition photo shows the Dura-Ace version. The Ibex photo accompanies three different groups. A version-specific parts list or identifiable published view of the pedal, cage or brake arms would permit a model link. The earlier C35 cockpit, Syncro and brake decisions still apply. [Catalogue spreads and component alternatives](known-catalogs/colnago.md#c35-gold-and-master-ibex-smeraldo-fitments--2026-12-06)
