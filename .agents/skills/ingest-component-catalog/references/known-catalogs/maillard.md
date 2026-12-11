@@ -118,6 +118,22 @@ The 1985 p. 143 Sprint instructions concern replacement sprockets. They do not e
 
 Live seven-speed Peugeot specs 14995, 17440 and 17686 give only Maillard 700, speed count and endpoints. The 1987 Super Course table also offers a 13–21T seven-speed. The 1988 Compact table includes 14–26T. A dealer listing establishes availability, while identifying which family each Peugeot used requires evidence from the build. All three links remain NULL. [1987 dealer stock table](cross-catalog-notes.md#freewheel-combination-table-pdf-2)
 
+## 1987 Sachs-Maillard ARIS freewheel order table — 2026-12-11
+
+Recovered both pages of the New Success ARIS type sheet **501.1 DFE** and all four pages of installation instructions **510.8 D** from Velopedia’s public previews. Search the current table for `New Success`. The 1987 technical sheet is inventory **2152**, preview record **1172**. The instructions are inventory **3065**, preview record **2085**. The original preview JPEGs are saved under `bike_specs/_sources/sachs-aris-1987/` as `501-1-dfe-p1.jpg` through `p2` and `510-8-d-p1.jpg` through `p4`. This supersedes the earlier OCR-only assessment. [Public catalogue table](https://velopedia.online/veloTable) · [Technical sheet index](https://www.velopedia.online/Document/Show/1291) · [Installation instructions index](https://www.velopedia.online/Document/Show/1284).
+
+Page 2 of 501.1 DFE, product range §5, pairs each silver seven-speed freewheel with three order numbers. The column headings below reproduce the mounting designations from the sheet. Section 3 identifies the RGS tooth profile and directs the reader to sheet 902.1 DFE for the freewheel.
+
+| Sprockets, smallest to largest (teeth) | BSC | 34,7 | SH27 |
+| --- | --- | --- | --- |
+| 12–13–14–15–16–17–18 | 66 4690 512 001 | 66 4690 512 002 | 66 4690 512 003 |
+| 12–13–14–15–17–19–21 | 66 4690 513 001 | 66 4690 513 002 | 66 4690 513 003 |
+| 13–14–15–17–19–21–24 | 66 4690 514 001 | 66 4690 514 002 | 66 4690 514 003 |
+
+Live Peugeot specs **14995** and **17440** specify seven speeds and 13–21T. Spec **17686** specifies seven speeds and 14–26T. All three name Maillard 700 and have a NULL component link. None fits the seven-speed table above. The 13–21T entry in §4 has **six** sprockets (13–14–15–17–19–21). The 1987 Super Course and 1988 Compact dealer listings remain candidates for their respective ranges. Identifying a Peugeot fitment requires the wheel or freewheel specification for that build. [Dealer comparisons](#brügelmann-dealer-listings-for-600-and-700-hubs-and-700-freewheels--2026-12-06).
+
+Page 1 of 510.8 D assigns hub sheet **900.1 DFE** to New Success and **901.1 DFE** to Rival. Both groups cite **902.1 DFE** for the freewheel. Page 2 §2.6 allows conventional threaded or Helicomatic hubs in these families. The instructions give no individual hub order number. The three standalone sheets remain acquisition targets. A search of the public Helicomatic holdings surfaced the instructions and complete-bike catalogues.
+
 ## CX hubs and 700 dealer comparisons — 2026-12-11
 
 | Source | What the listing establishes |
