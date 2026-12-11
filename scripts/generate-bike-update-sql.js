@@ -110,6 +110,16 @@ const LE_CYCLE_1985_MBK = {
 // catalogue"); files without one keep the original label so loaded rows still match.
 // Separate same-year brochures without inventing another bike brand or market.
 const CATALOGUE_EDITIONS = new Map([
+  ['1982_gazelle_nl_spec.csv', {
+    label: 'Gazelle Champion Mondial catalogue (NL, c.1982)',
+    citation: '1982_gazelle_nl_spec.csv; https://ebykr.com/library/gazelle-racing-brochure-1982/; Dutch pp. 4–10, 13–16, imprint 1081-282-1906. Range corroborated by Gazelle April 1982 price list No. 18.',
+    country: 'NL',
+  }],
+  ['1982_gazelle_spec_aero_insert.csv', {
+    label: 'Gazelle Champion Mondial German-language insert (c.1982)',
+    citation: '1982_gazelle_spec_aero_insert.csv; https://ebykr.com/library/gazelle-racing-brochure-1982/#p18; aerodynamic road build, PDF pp. 18–19. German-language insert; specific market unconfirmed.',
+    country: null,
+  }],
   ['1971_schwinn_us_spec.csv', {
     label: '1971 Schwinn (US) catalogue',
     citation: '1971_schwinn_us_spec.csv; Schwinn US Hawaii catalogue, pp. 4-19, https://fleetvelo.com/SchwinnCat/flschwinn_1971_1980/; lightweight supplement pp. 2-3, 7-8 and 1971 dealer sheets for P13-9 and Sports Tourer. See CSV page references and catalogue notes.',
@@ -7189,6 +7199,57 @@ const BOTTECCHIA_1991_FITMENTS = [
 MAKER_SPEC_IDENTIFICATIONS['1991 Bottecchia (IT) catalogue'] = BOTTECCHIA_1991_FITMENTS.map(
   ([bikeTitle, label, printed, value, id]) => ({ bikeTitle, label, printed, value, id })
 );
+
+const GAZELLE_1982_FITMENTS = [
+  // Gazelle p. 4 shows the silver low-flange six-speed setup and the short
+  // silver Deore cage. Shimano's 1982 catalogue distinguishes them from the
+  // black and five-speed hubs and the Deore long steel cage.
+  ['Champion Mondial Race', 'Headset', 'Shimano 600 EX', 'Shimano 600 EX HP-6200', 3089],
+  ['Champion Mondial Race', 'Handlebars', 'Sakae Custom', 'Sakae Custom', null],
+  ['Champion Mondial Race', 'Brakes', 'Shimano 600 EX', 'Shimano 600 EX Arabesque side-pull', 969],
+  ['Champion Mondial Race', 'Front Derailleur', 'Shimano Deore', 'Shimano Deore FD-DE10', 2486],
+  ['Champion Mondial Race', 'Rear Derailleur', 'Shimano Deore', 'Shimano Deore RD-DE10, middle cage', 4478],
+  ['Champion Mondial Race', 'Crankset', 'Shimano Deore, 52/44T', 'Shimano Deore FC-DE21 (LD), 52/44T', 1805],
+  ['Champion Mondial Race', 'Cassette', 'Shimano cassette, 14-16-18-20-22-24T', 'Shimano 600 EX Uniglide, 14-16-18-20-22-24T', 1200],
+  ['Champion Mondial Race', 'Hubs', 'Shimano 600 EX, low flange', 'Shimano 600 EX, silver low-flange six-speed freehub FH-6261', 3540],
+  ['Champion Mondial Race', 'Rims', 'Mavic Module E clincher or Nisi tubular', 'Mavic Module E clincher or Nisi tubular', null],
+  ['Champion Mondial Race', 'Pedals', 'Shimano Deore Dyna-Drive', 'Shimano Deore PD-DE10 Dyna-Drive', 3963],
+  // The p. 5 engraving identifies the Competizione on the two TTT Gimondi builds.
+  ['E2 Sport', 'Handlebars', 'TTT Gimondi', '3ttt Record Competizione, Gimondi bend', 2752],
+  ['E2 Sport', 'Crankset', 'Campagnolo Sport', 'Campagnolo Sport', null],
+  ['E2 Sport', 'Bottom Bracket', 'Campagnolo Sport', 'Campagnolo Sport 3331', 20],
+  ['AE2 Record', 'Handlebars', 'TTT Gimondi', '3ttt Record Competizione, Gimondi bend', 2752],
+  ['AE2 Record', 'Shifters', 'Campagnolo Record', 'Campagnolo Record 1013/5 and 1013/6, braze-on', 5989],
+  ['AE2 Record', 'Brakes', 'Campagnolo Record side-pull', 'Campagnolo Record 2040 series side-pull', 572],
+  ['AE2 Record', 'Rear Derailleur', 'Campagnolo Record', 'Campagnolo Record', null],
+  ['AE2 Record', 'Crankset', 'Campagnolo Record, ring sizes by choice', 'Campagnolo Record 1049 double, ring sizes by choice', 1496],
+  ['AE2 Record', 'Bottom Bracket', 'Campagnolo Record with dust sleeve', 'Campagnolo Nuovo Record 1046/A with dust sleeve', 30],
+  ['AE2 Record', 'Freewheel', 'Maillard Sprint, 6-speed', 'Maillard 700 Sprint, 6-speed', 2120],
+  ['AE2 Record', 'Pedals', 'Campagnolo Record', 'Campagnolo Record', null],
+  // The 753's p. 7 close-ups show the band-mounted front changer and the
+  // script-plate Super Record rear. The rim record currently ends in 1981.
+  ['753 Super Record', 'Rear Derailleur', 'Campagnolo Super Record', 'Campagnolo Super Record 4001, script plate', 4151],
+  ['753 Super Record', 'Freewheel', 'Maillard Sprint, 6-speed', 'Maillard 700 Sprint, 6-speed', 2120],
+  ['753 Super Record', 'Rims', 'Super Champion Competition', 'Super Champion Competition', null],
+  ['753 Super Record', 'Pedals', 'Campagnolo Super Record', 'Campagnolo Super Record', null],
+  ['Crossfiets', 'Shifters', 'Bar-end shifters', 'Bar-end shifters', null],
+  ['Stayerfiets', 'Headset', 'Campagnolo Piste', 'Campagnolo Record Pista 1040', 2966],
+  ['Stayerfiets', 'Seatpost', 'Titan steel', 'Titan steel', null],
+  ['Baanfiets', 'Headset', 'Campagnolo Piste', 'Campagnolo Record Pista 1040', 2966],
+  ['Baanfiets', 'Crankset', 'Campagnolo Piste, 52T', 'Campagnolo Record Pista 1051, 52T', 1505],
+];
+MAKER_SPEC_IDENTIFICATIONS['Gazelle Champion Mondial catalogue (NL, c.1982)'] = GAZELLE_1982_FITMENTS.map(
+  ([bikeTitle, label, printed, value, id]) => ({ bikeTitle, label, printed, value, id })
+);
+
+// The insert's front changer mount and pedal axle material remain unknown.
+// The multi-speed road drivetrain identifies the Sedisport chain.
+MAKER_SPEC_IDENTIFICATIONS['Gazelle Champion Mondial German-language insert (c.1982)'] = [
+  ['Front Derailleur', 'Campagnolo Super Record', 'Campagnolo Super Record', null],
+  ['Chain', 'Sedis Sport', 'Sedis Sedisport', 8765],
+  ['Pedals', 'Campagnolo Super Record', 'Campagnolo Super Record', null],
+  ['Seatpost', 'Campagnolo Super Record, 26.6 mm', 'Campagnolo Super Record 4051/1, 26.6 mm', 5761],
+].map(([label, printed, value, id]) => ({ bikeTitle: 'Aerodynamische Rennfiets', label, printed, value, id }));
 
 // Shared by SQL generation and the read-only live-DB comparison.
 function buildCataloguePlan(files, componentRecords, brandNames) {

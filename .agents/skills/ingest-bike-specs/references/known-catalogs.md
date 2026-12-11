@@ -19,6 +19,7 @@ that touched more than one brand) live separately:
 - [known-catalogs/colnago.md](known-catalogs/colnago.md) — Colnago (2 entries)
 - [known-catalogs/derosa.md](known-catalogs/derosa.md) — De Rosa (1 entry)
 - [known-catalogs/falcon.md](known-catalogs/falcon.md) — Falcon, including Eddy Merckx c.1973 (source 445)
+- [known-catalogs/gazelle.md](known-catalogs/gazelle.md) — c.1982 Champion Mondial catalogue and German insert
 - [known-catalogs/peugeot.md](known-catalogs/peugeot.md) — Peugeot (5 entries)
 - [known-catalogs/zeus.md](known-catalogs/zeus.md) — Zeus (1 entry)
 - [known-catalogs/schwinn.md](known-catalogs/schwinn.md) — 1971 US Hawaii catalogue and factory equipment sheets

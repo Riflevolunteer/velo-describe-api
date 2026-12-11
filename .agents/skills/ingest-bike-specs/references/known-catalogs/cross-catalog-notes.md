@@ -1,5 +1,27 @@
 # Cross-catalog notes catalogs processed so far
 
+## Bike brand coverage and factory catalogue leads — 2026-12-11
+
+A live read of the bike tables confirmed that Fuji, Bridgestone, Specialized,
+Trek, Cannondale, Gitane, Dawes, Mercier and Giant have no loaded bike rows.
+The first [Gazelle catalogue and insert](gazelle.md#champion-mondial-catalogue-and-german-insert-c1982)
+were subsequently loaded on 2026-12-11. Schwinn coverage is the 1971 US
+Hawaii edition. Panasonic, Nishiki and Koga-Miyata are already deferred in
+[TODO.md](../../../../../TODO.md#bike-catalogues-deferred-at-user-request).
+
+| Brand | First factory source to assess | Evidence |
+| --- | --- | --- |
+| Fuji | [c.1984 US range, Edition No. 14](https://ebykr.com/library/fuji-1984-catalog/) | Individual build lists from printed p. 6 on, including Track, Opus III, Team Fuji and the touring range. The archive estimates the year. |
+| Specialized | [1984 US catalogue](https://ebykr.com/library/specialized-catalog-1984/) | Model-by-model component tables for Allez, Allez SE, Sequoia, Expedition and Stumpjumper builds. |
+| Bridgestone | [1992 US catalogue](https://www.sheldonbrown.com/bridgestone/1992/1992.pdf) | Road and mountain model pages and specification tables. The [archive](https://www.sheldonbrown.com/bridgestone/index.html) also lists 1982 and 1985–94 editions. |
+| Cannondale | [1986 US catalogue](https://ebykr.com/library/cannondale-catalog-1986/) | Model-specific component lists for SR racing, ST touring and SM mountain bikes. |
+| Trek | [1984 racing brochure](https://www.vintage-trek.com/images/trek/1984Trek1Racing.pdf) and [1988 factory brochure](https://media.trekbikes.com/image/upload/v1779307134/1988_Trek_Brochure.pdf) | Factory racing material and a later edition with model specifications and geometry. |
+| Dawes | [1984 catalogue, PDF p. 16](https://dawescycles.wordpress.com/wp-content/uploads/2019/03/1984-dawes-cat-vcc-library.pdf#page=16) | Side-by-side specifications include Imperial, Renown, Super Galaxy and Galaxy. |
+| Schwinn | [1985 US lightweight catalogue](https://bikehistory.org/catalogs/1985.html) | Detailed build lists including Super Le Tour, Le Tour and Traveler. The [1978 catalogue](https://bikehistory.org/catalogs/1978.html) offers Paramount road, touring and track coverage. |
+| Gazelle | [c.1982 Champion Mondial brochure](https://ebykr.com/library/gazelle-racing-brochure-1982/) | Named Campagnolo Record build on the AA frame and a separate cyclocross build. The scan also includes a German insert. |
+| Giant | [1994 German Cadex, PDF p. 14](https://www.mtb-kataloge.de/Bikekataloge/PDF/Giant/Giant_Cadex.pdf#page=14) | Coded component table for mountain builds including CFM 2–4. |
+| Gitane and Mercier | [Gitane 1984 archive entry](https://labibleduvelocataloguesgitane.blogspot.com/p/gitane-1984.html), [Gitane Criterium catalogue page](https://felixwong.com/2010/12/84-gitane-criterium/#from-a-1984-gitane-catalog), [Mercier 1977 scan listing](https://www.bikecatalogs.com/document/3692) | Check completeness, legibility and market before transcribing either marque. |
+
 ## Random bike-spec link audit — 2026-12-09
 
 A live read selected ten bikes at random (`ORDER BY RAND() LIMIT 10`) from bikes with at least one linked spec. Each bike had one entry in the draw. All 60 linked specs are listed below as spec ID → component ID. The tables and model photographs were checked against the stored component identities. Where a bicycle catalogue names a group, a period maker table can identify the component family if its options all belong to the linked record.
