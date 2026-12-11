@@ -1,5 +1,17 @@
 # Araya catalogs processed so far
 
+## Title and description review — 2026-12-11
+
+Reviewed all 80 Araya components under brand 488. The 16B stock numbers and weight grades distinguish separate rims. The 16A suffixes identify specific profiles, and EP Wheel is the catalogue name. References to M-15, M-18 and the Pro-XC and Team-XC names document later listings. All titles were retained.
+
+Three descriptions repeated the full title. Live readback matched the replacements below, including the measured Super Aero weight and the sizes and weights for each 1978 16A variant. The guarded transaction updated three rows on its first run and zero on replay. A brand-wide check found zero descriptions beginning with the full title.
+
+| Component | Previous description | Verified replacement |
+| --- | --- | --- |
+| 4931 | Araya Super Aero, Japan, 432 grams (Actual) | 432 grams (actual). Japan. |
+| 6953 | Araya Tri-Spoke, Japan | Japan. |
+| 8927 | Araya 16A (2) / (4) / (5) hollow, Japan. 1978 variants of the 16A clincher: (2) 27x1-1/4 610g, 650B x 35B 560g, 24x1-1/4 530g for high-pressure tyres; (4) lightweight sports rim, 22mm, 700C 525g, 27x1-1/4 535g; (5) hollow, 700C 415g | 1978 clincher variants from Japan. (2) 27x1-1/4 610g, 650B x 35B 560g, 24x1-1/4 530g for high-pressure tyres. (4) Lightweight sports rim, 22mm, 700C 525g, 27x1-1/4 535g. (5) Hollow, 700C 415g. |
+
 ## Araya 15 27-inch fitment — 2026-12-04
 
 The 1986 US Miyata Sport 10 specifications list Araya 15 in 27×1¼. The 1986 US Bridgestone 200 specification independently names alloy Araya #15 in a 27-inch size written as `27×1-1/4~3/8`. The live Miyata rim spec 19118 already points to component 8422. The exact-name check found a single Araya 15 row, with 1982–1995 dates and Araya catalogue source 152. The existing description covers 20-, 22-, 24- and 26-inch examples. [Miyata PDF p. 23](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2086.pdf#page=23) · [Bridgestone p. 19 transcription](https://ebykr.com/showroom/bridgestone/1986/200/).
