@@ -1,5 +1,29 @@
 # Mavic catalogs processed so far
 
+## Mavic brand quality audit — 2026-12-11
+
+Read-only audit of Mavic (brand **31**), using the live integrity snapshot, all three duplicate reports and the generator/live comparison. Primary-source checks targeted the flagged links, an uncertain hub and gaps in catalogue coverage.
+
+- **Inventory and provenance.** 374 components in 20 categories, including 168 rims and 70 wheel records. All have descriptions and valid source references. 340 currently cite catalogues and 34 cite VeloBase, including all three chainrings. Earlier evidence can still apply where a newer source is the current citation.
+- **Bike specs.** 123 links to 31 components across 101 bikes. Of the 242 spec values mentioning Mavic, 119 are unlinked, including maker-only values, alternatives and unresolved variants. The generator comparison covered 121 catalogues and 25,397 matched specs and found zero Mavic discrepancies. Its 14 losses were outside this audit.
+- **Integrity and duplicates.** Zero Mavic structural errors. Incomplete dates were flagged on 3406, 5044, 5064, 5095, 5096, 5106, 6823 and 6975. The two linked-date flags concern G 40. The grouped report returned seven configuration, eight generation and two variant pairs. The near-name report returned ten previously reviewed pairs and the two 601 comparisons below. The parenthetical report returned zero pairs.
+
+### Fitment and identity findings
+
+1. **G 40 rim (5065).** The date flags are 1985 US Bianchi Vittoria **26974** and Trofeo **26994**. The paired Bianchi table names the hard-anodised G40 with 700 × 20C clinchers for both. Mavic’s 84–85 p. 14 identifies the G 40 as a hard-surface clincher with the same rim size option. The fitment links are supported. Prepare to extend the recorded availability endpoint from 1984 to 1985, based on Bianchi source 624 for model-year fitment and source 114 for the component specifications. [Bianchi spread and model keys](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#1985-usa-specification-spread-recovered--2026-12-04) · [Mavic 84–85, printed p. 14](https://www.disraeligears.co.uk/site/00_main_images/mavic_catalogue_generale_84-85_page_14_main_image.jpg).
+2. **601 hub (3406).** The original gallery shows packaging marked **MR 601** next to a front hub without a freewheel body. Its barrel, flanges and adjuster match the front shown on printed p. 23 of the 1999 GB maker catalogue. The maker lists the MR front at 100 mm and 120 g and its road rear at 130 mm. The MX 601 on p. 14 has a 135 mm MTB rear and composite skewer. The photograph settles the earlier MR-or-MX question. Review representation of the front specimen alongside **12128**, which describes both ends of the MR family. All three IDs have zero bike links. The MR table prints `2041 - T6`, while 12128 records `2014-T6`. Confirm the alloy from a second maker source before assigning it to the front record. [Original gallery](https://www.velobase.com/Pages/ViewComponent.aspx?ID=3A16062F-4541-433F-B576-9B2E905C6A0B) · [Package and front hub](https://www.velobase.com/CompImages/Hubs/383477E1-C73F-461D-8670-574610854B01.jpeg) · [1999 GB catalogue, PDF pp. 7 and 12](https://bikalog.org/api/view/Mavic/1999/mavic99.pdf).
+3. **Module E2 and the recovered 84–85 page.** Printed p. 9, absent from the Bicycle Info Project copy, is legible in Disraeli Gears’ copy of the same bilingual edition, source 114. The table covers Module E **5087**, polished Module E2 **5089**, Module 3 **5084** and Module 4 **5086**. The polished E2 is 19.8 mm and double-eyeleted, 430 g in 700C and 27 × 1¼ with 32/36/40 holes, and 400 g in 650A with 36 holes. P. 12 separately describes the silver-anodised Module E2 Argent **5090**, confirming both finishes. The 1985 Bianchi spread calls for `MOD E2` on **27013**, **27032**, **27050**, **27069** and **27089** without naming a finish. The 1982–83 US Prolight specs **24531** and **24631** have explicit unresolved overrides for the same issue. Existing 1983 Bianchi links **917** and **955** use the polished row with unqualified E2 wording. Review the linked and unlinked cases against finish-specific build evidence. P. 9 also ties the Module 3’s 510 g to 700C and 27 × 1¼, and 470 g to 650B and 650A. For the same size groups, Module 4 is 550 g and 520 g, respectively. The current descriptions have additional figures without tying each one to an edition and size. [Printed p. 9](https://www.disraeligears.co.uk/site/00_main_images/mavic_catalogue_generale_84-85_page_9_main_image.jpg) · [Printed p. 12 transcription](https://ebykr.com/library/mavic-catalog-1984-85/) · [Bianchi table](https://cimg1.ibsrv.net/gimg/bikeforums.net-vbulletin/1743x1860/73473a67_f7c6_4518_91f3_f4bcd24ec310_b574c54d05b023781a243cb673363d44a8de138d.jpeg).
+
+The c. 1973 US Motobécane Le Champion spec **23454** names a tubular Mavic Champion Du Monde. VeloBase photographs document variants titled Championnat du Monde sur Route **5046**, Championnat du Monde Professionnel **5055** and Montlery Championnat du Monde **5094**. The bike table does not name the suffix or show a legible rim decal. The bare fitment remains unresolved. [Motobécane catalogue, Le Champion column](https://ebykr.com/library/motobecane-catalog-about-1973/) · [Sur Route specimen](https://velobase.com/Pages/ViewComponent.aspx?Enum=107&ID=0b3c1202-b814-4a7c-9273-d3cb66c24973) · [Professionnel specimen](https://velobase.com/Pages/ViewComponent.aspx?Enum=107&ID=5e528e6a-49f3-4ceb-9681-65351930bb5a) · [Montlery specimen](https://velobase.com/Pages/ViewComponent.aspx?ID=3B6E1F2C-4A34-4B4E-B60B-DA050F9DE18A).
+
+### Catalogue coverage and next reconciliation
+
+The earlier notes cover the 1974 racing-rim sheet, 1979 and c. 1980 catalogues, the 84–85 through 90/91 trade catalogues and selected 1991–92 extracts. They record reconciliation of the 1994 and 1995 general catalogues, 1996 rim brochures, 1997 and 1999 rim and wheel editions, 1999 Mektronic launch catalogue, 2000 GB and 2001 USA catalogues, 2002 Technical Manual and 2009 Spanish Bike Systems. The recovered 84–85 p. 9 supplies the missing polished-rim table. Its specifications still need reconciliation.
+
+The **English 2003 Technical Manual** is a 44-page scan of an annual update. Printed pp. 7–14 give specifications for Cosmos, Speedcity, Crossride, Crossmax SL and XL with their separate disc versions, and Deemax UST. P. 14 gives Deemax UST codes **M24800/M24801**, 1075/1235 g and FTS-L. This configuration differs from the earlier FTS Deemax **12113** and the 2009 **12637** at 1010/1150 g. Compare the 2003 Speedcity and Crossmax SL Disc with the 2009 **12624** and **12627** before representing the earlier versions. [2003 manual, printed pp. 7–15](https://cdn.shopify.com/s/files/1/0807/5697/files/Mavic_2003.pdf?v=1592413146#page=7).
+
+Printed pp. 31–32 list the rim range and five new configurations. CXP 22 S is single-eyelet at 500 g and the OEM N is uneyeleted at 490 g, while **12640** describes the 2009 offering. OEM **X139 Disc** at 460 g is a separate entry from the rim-brake **12960**. Compare X3.1 at 465 g and D3.1 Disc at 580 g with **12649 XM 819** and **12660 EX 823 Disc**, respectively. The 2004 EX 823 Disc table matches the D3.1 Disc’s 559 × 23 profile, 580 g weight, Fore drilling and 532 mm spoke seating diameter. These are grounds for a crosswalk review. **12648 XM 819 Disc** already records the separate X3.1 UST Disc identity. [2003 manual, printed pp. 31–32](https://cdn.shopify.com/s/files/1/0807/5697/files/Mavic_2003.pdf?v=1592413146#page=31) · [Mavic 2004 EX 823 Disc specification](https://technicalmanual.mavic.com/tech-mavic/technical_manual/data/docs/products/10_102.pdf#page=1).
+
 ## 2002 Technical Manual — component reconciliation, 2026-12-07
 
 **Applied and validated, source 628.** The complete [English manual](https://www.birota.ru/manuals/mavic/roadracing/ksyrium-elite/KsyEliteSpokeReplacement.pdf) has 28 PDF pages. Printed pp. 4 and 14 identify the current wheel and rim ranges. The product sheets on pp. 5–8, 15 and 22 identify configurations, specifications and service references. Pp. 9–13 give wheel service procedures, pp. 16–21 cover rim use and assembly, and pp. 23–28 cover tools, service and contacts. Loose spare parts and tools fall outside the component categories. The edition is an update to previous manuals. Omission from it supplies no production end date.
@@ -938,7 +962,7 @@ Unresolved, no change made:
   numbers differ; a source naming the renumbering would justify merging.
 - Cosmic Equipe (830/1060 g, 18/20 spokes) matches 1997 Cosmic Expert 9987
   (835/1060 g); D521's "1996 and 1997 World Champion" may tie it to 121 9976.
-- 3406 `Mavic 601` (velobase, no years) could be MR 601 or MX 601; left alone.
+- 3406 `Mavic 601` (VeloBase, no years) was left awaiting identification. The [2026-12-11 audit](#mavic-brand-quality-audit--2026-12-11) identifies the photographed MR 601 front hub.
 - 10378 Cosmic Carbon clincher stays a configuration row beside 9986, as
   Helium 10376/10377 stay beside 9985.
 
@@ -2587,9 +2611,10 @@ surface of Mavic's DB footprint (172 rows, still only 12 catalogue-touched).
 
 First full Mavic catalogue: 48 pp., bilingual FR/EN, despiece-level for hubs,
 brakes, BB, derailleurs. Source is the Bicycle Info Project's 25 spread
-scans (US dealer copy with handwritten prices). **Catalogue p.9 (polished
-clincher rims table) is missing from the scan** — the p.10 photo shows them,
-no names. Bound locally via `bind-images-to-pdf.sh`; nothing to commit.
+scans (US dealer copy with handwritten prices). That copy omits printed p. 9,
+the polished clincher table. The [2026-12-11 audit](#mavic-brand-quality-audit--2026-12-11)
+recovered the page from Disraeli Gears. The original copy was bound locally
+via `bind-images-to-pdf.sh`.
 
 New per its own text: 550 RD, 1000 SSC group (raced 1983, on sale 1984),
 Argent 8, 635 triple (also a new option on 1010/1012), 350 bend, 370 stem,
@@ -2642,8 +2667,9 @@ GUIDs were not captured before the delete — match a reappearance by title.
 doesn't settle which was current; Paris-Roubaix SSC "grise" vs 5112 red /
 5113 yellow label rows; 5108 "Special Service Des Courses" / 5114 "Mavic
 SSC" may be the same rims as the new Bleu/Argent 12 SSC rows; 6087 "Mavic
-821" (Zap) left as a separate later lever; 5089 "Module E2" probably
-duplicates 5090 "Module E2 Argent" but has 2 bike_spec links.
+821" (Zap) left as a separate later lever. The [2026-12-11 audit](#mavic-brand-quality-audit--2026-12-11)
+compares pp. 9 and 12 and confirms separate polished and Argent offerings for
+5089 and 5090.
 
 ## Mavic Trade catalogue 1986-1987 (1986) — disraeligears.co.uk, data_source id 119
 
