@@ -2378,6 +2378,8 @@ In particular **4261** (1975 Raleigh), **7878** (1976 Raleigh) and **12484**
 (1978 Bianchi) required original front-changer image/code evidence before
 redating the component or selecting an alternative. Later generic Super Record
 specs also do not establish clamp versus braze-on solely by group name.
+The 1986–88 Colnago Super Record fronts were later relinked to 7012 using the
+frameset pages' brazed-on boss, not the group name ([Colnago mount evidence](../../../ingest-bike-specs/references/known-catalogs/colnago.md#super-record-front-derailleur-mount-198688--applied-2026-12-11-user-approved)).
 No DB, generator or bike-link changes were made in this audit. Task-created
 downloads and renders were removed after recording this evidence.
 

@@ -720,7 +720,49 @@ To restore the prior state, clear both links, set their `updated_at` to
 saddle 12895's `year_to` to 1987 and description to
 `Mountain-bike saddle named in Colnago catalogues for 1986 and 1987. The 1986 Master and Super specifications list the MODA grid finish.`
 
-## 1997 Colnago — not loaded (user decision, 2026-10-24)
+## Super Record front derailleur mount, 1986–88 — applied 2026-12-11, user approved
+
+The complete-bike pages print only `Campagnolo Super Record`. The frameset
+pages of the same catalogues specify a brazed-on front derailleur boss for each
+frame below. The wording is the same in all four languages: `attacco
+deragliatore saldato`, `front derailleur brazeon boss`, `patte de derailleur
+avant brasée` and `Anlötsockel für Umwerfer`. Campagnolo No. 18 (December 1986)
+lists the clip-on 0104010 as standard and the braze-on **0104011** as an
+option. A frame with a brazed-on boss takes the braze-on changer, so the
+previous clip-on links to **2313** contradicted the maker's frame specification.
+The specs below now link to **7012** `Campagnolo 0104011, Super Record
+(braze-on)` (1983–88), which previously had no bike links. [Campagnolo No. 18, pp. 6 and 23](https://ebykr.com/library/campagnolo-catalogue-18/).
+
+| Catalogue | Frameset page evidence | Specs relinked 2313 → 7012 |
+| --- | --- | --- |
+| 1986, source 142 | Super p. 15, Superissimo SLX p. 16, Mexico p. 17, Regal (Esacolnago) p. 18, Master p. 19. [Transcription](https://ebykr.com/library/colnago-1986-catalogo-generale/) | Super S.R. **5353**, Superissimo SLX S.R. **5401**, Mexico S.R. **5417**, Regal S.R. **5449**, Regal S.R. 30nnale **5481**, Master S.R. **5498** |
+| 1987, source 285 | Telaio Super scan 3, Superissimo SLX scan 4, Esamexico scan 5, Master scan 6, Master Krono scan 7. [Scans](https://labibleduvelocataloguescolnago1.blogspot.com/p/colnago-1987.html) | Super S.R. **13164**, Superissimo SLX S.R. **13180**, Esamexico S.R. **13066**, Master S.R. **13098**, Master Krono S.R. **13130** |
+| 1988, source 264 | Conic SLX Total Spiral frameset p. 10. [Transcription](https://ebykr.com/library/colnago-1988-catalog-concept-ferrari/) | Conic SLX Total Spiral Super Record **12728** |
+
+- The Regal S.R. 30nnale uses the Regal frame with the anniversary Super Record
+  group ("con 8 fiori d'oro zecchino"). Because the mount comes from the frame,
+  it is included.
+- The 1986 Master Krono S.R. (**5530**) is left on 2313. Its frame, `Telaio
+  Master Krono`, has no frameset page in the 1986 catalogue. The 1987 Master
+  Krono page supports only the 1987 bike.
+- The shared Super/Superissimo complete-bike portrait (1987 scan 17) is too
+  small to show the mount. The frameset text settles it without the portrait.
+
+**Applied and validated.** Four guarded updates, each conditioned on spec ID,
+bike ID, label 16, stored value, source and the old 2313 link, changed
+12 rows. Replay changed zero. Readback confirmed 7012 on all 12 specs with
+wording, labels and sources unchanged, and 5530 still on 2313. New
+`COLNAGO_NAMED_FITMENTS` entries for 1986, 1987 and 1988 reproduce the links
+(the 30nnale wording has its own entry). Before the update, the generator
+comparison showed exactly these 12 as changed. Afterwards, all 25,397 specs
+matched the baseline, including the 14 pre-existing lost links. The quality
+report found zero errors, and all 14 test files passed.
+
+To restore, set `component_id = 2313` on the 12 specs, guarded on
+`component_id = 7012` and the same spec IDs, and remove the four generator
+entries. The previous `updated_at` values were `2026-10-08 19:15:16` (1986),
+`2026-10-27 19:29:13` (1987) and `2026-10-24 15:10:49` (1988 Conic).
+
 
 - 2velo 1997 group (61 pages): a frame catalogue. Nine framesets with tubing, sizes and Art Decor '97 paint codes (C-40, Ovaltitan, Monotitan, Master, Tecnos, Dream, Crystal, Altain, C-35); complete bikes are photo plates only. Dated by the 1997 champions spread (Museeuw world champion, Mapei-GB national champions) and Van Lierde's 1997 Ironman. Seven languages, no market. Drafted (22 specs, 0 links) but left out: frame-only rows from outside the 1970-1993 range. Draft CSV kept outside bike_specs/ so a batch run can't load it.
 

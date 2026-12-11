@@ -7031,6 +7031,11 @@ const COLNAGO_NAMED_FITMENTS = [
   ['1986 Colnago catalogue', 'Brake Levers', 'Universal AER, Colnago signed', 'Universal LR1 AER levers, Colnago signed', 474, ['International']],
   ['1986 Colnago catalogue', 'Crankset', 'Shimano AL 11', 'Shimano FC-6206 600EX Biopace triple (AL 11)', 1797, ['Super Mountain Bike']],
   ['1986 Colnago catalogue', 'Crankset', 'Shimano Deore', 'Shimano FC-6206 600EX Biopace triple', 1797, ['Master Mountain Bike']],
+  // 1986-88 frameset pages specify a brazed-on front derailleur boss, so Super Record fronts are braze-on 0104011.
+  ['1986 Colnago catalogue', 'Front Derailleur', 'Campagnolo Super Record', 'Campagnolo Super Record', 7012, ['Super S.R.', 'Superissimo SLX S.R.', 'Mexico S.R.', 'Regal S.R.', 'Master S.R.']],
+  ['1986 Colnago catalogue', 'Front Derailleur', 'Campagnolo Super Record 30nnale', 'Campagnolo Super Record 30nnale', 7012, ['Regal S.R. 30nnale']],
+  ['1987 Colnago catalogue', 'Front Derailleur', 'Campagnolo Super Record', 'Campagnolo Super Record', 7012, ['Super S.R.', 'Superissimo SLX S.R.', 'Esamexico S.R.', 'Master S.R.', 'Master Krono S.R.']],
+  ['1988 Colnago catalogue', 'Front Derailleur', 'Campagnolo Super Record', 'Campagnolo Super Record', 7012, ['Conic SLX Total Spiral Super Record']],
   ['1987 Colnago catalogue', 'Brake Levers', 'Shimano 600 SIS', 'Shimano 600EX BL-6208 (600 SIS)', 421, ['Junior SIS 600']],
   ['1987 Colnago catalogue', 'Brake Levers', 'Universal AER, Colnago signed', 'Universal LR1 AER levers, Colnago signed', 474, ['Classic International']],
   ['1987 Colnago catalogue', 'Brakes', 'Shimano 600 SIS', 'Shimano 600EX BR-6208 (600 SIS)', 972, ['Junior SIS 600']],
