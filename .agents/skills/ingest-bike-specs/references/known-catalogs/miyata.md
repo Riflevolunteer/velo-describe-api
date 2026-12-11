@@ -86,6 +86,34 @@ confirms a same-year MF-6207 application with a 28T largest sprocket.
 The US 1000's 14–28T cluster (18892) still needs a model code or an
 extractor-interface view. [Koga-Miyata 1986, PDF p. 16](https://www.koga.com/files/7/0/4/Koga_Brochure_1986.pdf#page=16).
 
+### 1000 freewheel and Maxi Crosta source hunt — 2026-12-11
+
+This web-only hunt made no database changes. It found no new evidence for
+freewheel 18892 or the Crosta saddle, and both stay as recorded above.
+
+- **Freewheel.** Searches for the 1986 1000 or 1000LT with MF-6207, MF-6208,
+  600 EX or freewheel found no Miyata parts key, dealer specification
+  sheet or published specimen view. Other Miyata catalogues for the year
+  were also searched: the
+  ragandbone archive lists no 1986 file besides the one already used, and
+  no Canadian or Japanese 1986 edition turned up. The Bike Index record for
+  1986 1000 serial NU61486 gives only the frame, colour and a 3×6
+  drivetrain. Bikeforums threads 956589 (1986 1000LT questions), 1207597
+  (Miyata 1000 project) and post 20812373 returned 403, and so did
+  Pinkbike listing 2131673. Their contents are unknown. Retail listings
+  of loose MF-6208 14–28T freewheels show that the configuration existed,
+  which was already known. They do not show the original fitment.
+- **Saddle.** Searches for Vetta Maxi Crosta, Crosta in Italian and a
+  1980s Vetta catalogue or Maxi series list found no Vetta catalogue,
+  order key or series chart. Forum posts describe Vetta as an accessory
+  brand that relabelled saddles, possibly made by Selle Italia, but they
+  give no model codes. The VeloBase brand-filter URL returned the
+  unfiltered list, and no Maxi row was identified.
+- **Leads that would justify another search.** Readable copies of the
+  blocked bikeforums threads, for example through a logged-in session or
+  an archive capture. A Miyata 1986 parts key or a Canadian edition. A
+  1985–87 Vetta or US distributor catalogue with saddle stock codes.
+
 ## Linked/unlinked spec audit — applied 2026-11-30, user approved
 
 Audited all live Miyata specs (1979–87). Every link has the correct category.
