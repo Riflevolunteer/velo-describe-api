@@ -129,3 +129,19 @@ Live readback returned 140 specs and 48 links across nine bikes. The 28-statemen
 - **Circa 1978, Dutch racing catalogue, pp. 3–6.** Compare the E.2 variants on pp. 3–4, the Record and Super AE.2 builds on p. 5, and the track, cross and motor-paced builds on p. 6. The cross equipment list names Nuovo Record derailleurs and a SunTour freewheel for this edition. [Dutch racing catalogue](https://ebykr.com/library/gazelle-racing-catalog-1978/#p3).
 - **Circa 1984, English-language racing catalogue, pp. 7–9.** Separate model photographs and equipment lists for the cross, motor-paced, time-trial, tandem, Randonneur and off-road builds. The Randonneur lists 52/42/36 gearing, Vredestein Vederlicht tyres and a Brooks Prof Team saddle. The tandem still gives only the Galli group. [English racing catalogue](https://ebykr.com/library/gazelle-racing-catalog-1984-english/#p9).
 - **Further archive holdings.** The Champion Mondial index includes English and German 1987 editions and a 1989 brochure with English insert. The indexed 1984 racing parts catalogue is a lead for component identities. An exact bike fitment still needs evidence from that build. [Brochure index](https://gazellechampionmondial.nl/brochures.html) · [1984 racing parts catalogue record](https://www.bikecatalogs.com/document/3331).
+
+## April 1982 Dutch general price list No. 59
+
+Prepared five complete Supersport-Race builds from p. 2. The source CSV is `bike_specs/1982_gazelle_nl_spec_price_list_59.csv` and the original two-page scan is `bike_specs/sources/gazelle_1982/general-price-list-59.pdf`. The five catalogue rows yield 55 specs. The pre-load check found nine existing Gazelle bikes from the specialist booklet and insert. No. 59 also repeats Champion Mondial Race. The ordinary Tour de France has its own Supersport-Trim entry.
+
+| Model | Specs | Rear derailleur | Frame sizes in cm | Retail price, guilders |
+| --- | ---: | --- | --- | ---: |
+| Tour de l’Avenir | 14 | SunTour Road VX RD-2200 (4774) | 57, 60, 64 | 995 |
+| Tour Vitesse | 9 | SunTour Volante RD-2600 (4708) | 57, 60, 63 | 773 |
+| Sprinter Race | 14 | SunTour Road VX RD-2200 (4774) | Men's 57, 60, 64 and women's cross-frame 56 | 975 |
+| Tour d’Italia | 10 | SunTour Volante RD-2600 (4708) | 57, 60, 63 | 788 |
+| Tour de France Race | 8 | SunTour Volante RD-2600 (4708) | Men's 57, 60, 63 and women's parallel-tube 54, 57 | 649 |
+
+The frame pictograms and legend associate each size with its frame style. Each model occupies one printed row with shared equipment, colours and price across its sizes. The K10d key identifies ten-speed derailleur gearing and caliper brakes on all five. The section headings distinguish the first two road racers from the three drop-bar touring builds equipped with fenders, lighting and a rack.
+
+Gazelle names the unsuffixed VX and Volante. SunTour's model-year catalogue distinguishes them from VX-S, VX-GT and Volante-S. Only the five rear derailleurs have model-level component links. Gazelle's singular derailleur description does not specify front changers. The Tour de l’Avenir lists its hubs, crank and toe-clip pedals alongside its SunTour derailleur without individual part numbers. Its Mavic alloy rims and Weinmann calipers also lack model designations. Retain those equipment descriptions at the printed level. [Gazelle price list, p. 2](https://pon.hosting.deventit.net/HttpHandler/icoon.ico?file=20567811#page=2) · [SunTour model-year catalogue](https://www.disraeligears.co.uk/site/suntour_catalog_no_59.html).

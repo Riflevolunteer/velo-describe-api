@@ -110,6 +110,11 @@ const LE_CYCLE_1985_MBK = {
 // catalogue"); files without one keep the original label so loaded rows still match.
 // Separate same-year brochures without inventing another bike brand or market.
 const CATALOGUE_EDITIONS = new Map([
+  ['1982_gazelle_nl_spec_price_list_59.csv', {
+    label: 'Gazelle general price list No. 59 (NL, April 1982)',
+    citation: '1982_gazelle_nl_spec_price_list_59.csv; Gazelle Prijslijst, april 1982, Nr. 59, p. 2, Supersport-Race tables and K10d key. https://pon.hosting.deventit.net/HttpHandler/icoon.ico?file=20567811#page=2',
+    country: 'NL',
+  }],
   ['1982_gazelle_nl_spec.csv', {
     label: 'Gazelle Champion Mondial catalogue (NL, c.1982)',
     citation: '1982_gazelle_nl_spec.csv; https://ebykr.com/library/gazelle-racing-brochure-1982/; Dutch pp. 4–10, 13–16, imprint 1081-282-1906. Range corroborated by Gazelle April 1982 price list No. 18.',
@@ -6790,6 +6795,8 @@ const PEUGEOT_NAMED_FITMENTS = [
   ['1981 Peugeot catalogue', 'Pedals', 'Spidel 700', 'Spidel 700', null, ['PRO 10', 'PY 10 S']],
   ['1981 Peugeot catalogue', 'Rear Derailleur', 'Spidel SLJ', 'Spidel SLJ 5500 CP', 7309, ['PRO 10', 'PY 10 S']],
   ['1981 Peugeot catalogue', 'Seatpost', 'Spidel fluted', 'Spidel SLJ 4164 fluted', 5905, ['PRO 10', 'PY 10 S']],
+  ['Gazelle general price list No. 59 (NL, April 1982)', 'Rear Derailleur', 'SunTour VX', 'SunTour Road VX RD-2200', 4774, ['Tour de l’Avenir', 'Sprinter Race']],
+  ['Gazelle general price list No. 59 (NL, April 1982)', 'Rear Derailleur', 'SunTour Volante', 'SunTour Volante RD-2600', 4708, ['Tour Vitesse', 'Tour d’Italia', 'Tour de France Race']],
   ['1982 Peugeot (NL) catalogue', 'Brake Levers', 'Mafac Dural Promotion', 'Mafac Course 130, dural Promotion', 355, ['PBN 10']],
   ['1982 Peugeot (NL) catalogue', 'Hubs', 'Maillard Normandy dural high flange, quick release', 'Maillard Normandy dural high flange, quick release', null, ['PX 18 MC']],
   ['1982 Peugeot (NL) catalogue', 'Handlebars', 'Aluminium race bend, cables routed through the bar', 'Aluminium race bend, cables routed through the bar', null, ['PH 12']],
