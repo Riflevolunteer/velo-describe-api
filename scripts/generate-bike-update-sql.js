@@ -7216,11 +7216,18 @@ const GAZELLE_1982_FITMENTS = [
   ['Champion Mondial Race', 'Pedals', 'Shimano Deore Dyna-Drive', 'Shimano Deore PD-DE10 Dyna-Drive', 3963],
   // The p. 5 engraving identifies the Competizione on the two TTT Gimondi builds.
   ['E2 Sport', 'Handlebars', 'TTT Gimondi', '3ttt Record Competizione, Gimondi bend', 2752],
-  ['E2 Sport', 'Crankset', 'Campagnolo Sport', 'Campagnolo Sport', null],
+  // The five-pin double pictured on p. 5 matches the 1982 Gran Sport road chart.
+  ['E2 Sport', 'Shifters', 'Campagnolo Sport', 'Campagnolo Gran Sport braze-on twin levers, 1207/1208', 7002],
+  ['E2 Sport', 'Front Derailleur', 'Campagnolo Sport', 'Campagnolo Gran Sport 3600/NT', 2276],
+  ['E2 Sport', 'Rear Derailleur', 'Campagnolo Sport', 'Campagnolo Nuovo Gran Sport 3500', 4085],
+  ['E2 Sport', 'Crankset', 'Campagnolo Sport', 'Campagnolo Gran Sport 0304 five-pin double', 1472],
+  ['E2 Sport', 'Pedals', 'Campagnolo Sport', 'Campagnolo Gran Sport 3700', 3688],
+  ['E2 Sport', 'Seatpost', 'Campagnolo Sport', 'Campagnolo Gran Sport 3800', 5734],
   ['E2 Sport', 'Bottom Bracket', 'Campagnolo Sport', 'Campagnolo Sport 3331', 20],
   ['AE2 Record', 'Handlebars', 'TTT Gimondi', '3ttt Record Competizione, Gimondi bend', 2752],
   ['AE2 Record', 'Shifters', 'Campagnolo Record', 'Campagnolo Record 1013/5 and 1013/6, braze-on', 5989],
   ['AE2 Record', 'Brakes', 'Campagnolo Record side-pull', 'Campagnolo Record 2040 series side-pull', 572],
+  ['AE2 Record', 'Front Derailleur', 'Campagnolo Record', 'Campagnolo Nuovo Record, clip-on, three-hole cage', null],
   ['AE2 Record', 'Rear Derailleur', 'Campagnolo Record', 'Campagnolo Record', null],
   ['AE2 Record', 'Crankset', 'Campagnolo Record, ring sizes by choice', 'Campagnolo Record 1049 double, ring sizes by choice', 1496],
   ['AE2 Record', 'Bottom Bracket', 'Campagnolo Record with dust sleeve', 'Campagnolo Nuovo Record 1046/A with dust sleeve', 30],
@@ -7232,24 +7239,49 @@ const GAZELLE_1982_FITMENTS = [
   ['753 Super Record', 'Freewheel', 'Maillard Sprint, 6-speed', 'Maillard 700 Sprint, 6-speed', 2120],
   ['753 Super Record', 'Rims', 'Super Champion Competition', 'Super Champion Competition', null],
   ['753 Super Record', 'Pedals', 'Campagnolo Super Record', 'Campagnolo Super Record', null],
+  ['753 Super Record', 'Hubs', 'Campagnolo Super Record', 'Campagnolo Super Record group hubs; pictured front is the Record 1034/A, small flange', 12943],
+  ['753 Super Record', 'Brake Levers', 'Campagnolo Super Record 4062 drilled levers', 'Campagnolo Super Record 4062 drilled levers', 231],
   ['Crossfiets', 'Shifters', 'Bar-end shifters', 'Bar-end shifters', null],
+  ['Crossfiets', 'Brakes', 'Mafac cantilevers', 'MAFAC cantilevers on brazed bosses, with transverse cable and separate brake shoes', null],
+  ['Crossfiets', 'Front Derailleur', 'Campagnolo', 'Campagnolo clip-on front derailleur, perforated outer cage (pictured double)', null],
+  ['Crossfiets', 'Crankset', 'Sugino', 'Sugino five-arm double crankset on the pictured build', null],
+  ['Crossfiets', 'Saddle', 'Arius cyclocross saddle', 'Arius perforated cyclocross saddle with oval side badge', null],
   ['Stayerfiets', 'Headset', 'Campagnolo Piste', 'Campagnolo Record Pista 1040', 2966],
   ['Stayerfiets', 'Seatpost', 'Titan steel', 'Titan steel', null],
+  ['Stayerfiets', 'Hubs', 'Campagnolo Piste', 'Campagnolo Piste hubs; pictured front is Record Pista 1036/A, large flange, nutted axle', null],
   ['Baanfiets', 'Headset', 'Campagnolo Piste', 'Campagnolo Record Pista 1040', 2966],
+  ['Baanfiets', 'Hubs', 'Campagnolo Piste', 'Campagnolo Piste hubs; pictured front is Record Pista 1036/A, large flange, nutted axle', null],
   ['Baanfiets', 'Crankset', 'Campagnolo Piste, 52T', 'Campagnolo Record Pista 1051, 52T', 1505],
 ];
 MAKER_SPEC_IDENTIFICATIONS['Gazelle Champion Mondial catalogue (NL, c.1982)'] = GAZELLE_1982_FITMENTS.map(
   ([bikeTitle, label, printed, value, id]) => ({ bikeTitle, label, printed, value, id })
 );
 
-// The insert's front changer mount and pedal axle material remain unknown.
+// The revised Dutch photo shows the front changer mount and drilled levers.
 // The multi-speed road drivetrain identifies the Sedisport chain.
 MAKER_SPEC_IDENTIFICATIONS['Gazelle Champion Mondial German-language insert (c.1982)'] = [
-  ['Front Derailleur', 'Campagnolo Super Record', 'Campagnolo Super Record', null],
+  ['Front Derailleur', 'Campagnolo Super Record', 'Campagnolo Super Record, braze-on front derailleur', null],
+  ['Handlebars', 'Nitto with removable stem', 'Nitto aero handlebar with removable bar section', null],
+  ['Hubs', 'Campagnolo Super Record', 'Campagnolo Super Record group hubs; pictured front is the Record 1034/A, small flange', 12943],
+  ['Brake Levers', 'Campagnolo Super Record 4062 drilled levers', 'Campagnolo Super Record 4062 drilled levers', 231],
   ['Chain', 'Sedis Sport', 'Sedis Sedisport', 8765],
   ['Pedals', 'Campagnolo Super Record', 'Campagnolo Super Record', null],
   ['Seatpost', 'Campagnolo Super Record, 26.6 mm', 'Campagnolo Super Record 4051/1, 26.6 mm', 5761],
 ].map(([label, printed, value, id]) => ({ bikeTitle: 'Aerodynamische Rennfiets', label, printed, value, id }));
+
+const GAZELLE_SUPPLEMENTARY_SOURCES = new Map([
+  ['1982_gazelle_nl_spec.csv|Racetandem|Fork', CATALOGUE_EDITIONS.get('1982_gazelle_spec_aero_insert.csv')],
+  ['1982_gazelle_nl_spec.csv|Racetandem|Gearing', {
+    label: 'Gazelle racing price list No. 19 (October 1982)',
+    citation: 'https://ebykr.com/library/gazelle-price-list-19-1982/#p2',
+    country: 'NL',
+  }],
+  ['1982_gazelle_spec_aero_insert.csv|Aerodynamische Rennfiets|Brake Levers', {
+    label: 'Gazelle Champion Mondial revised Dutch brochure (c.1982)',
+    citation: 'https://ebykr.com/library/gazelle-racing-brochure-1982-revised/#p9',
+    country: 'NL',
+  }],
+]);
 
 // Shared by SQL generation and the read-only live-DB comparison.
 function buildCataloguePlan(files, componentRecords, brandNames) {
@@ -7406,7 +7438,11 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
             } else if (filename === '1982_miyata_spec.csv' && title === '912' && label === 'Freewheel') {
               spec.rawLabel = 'Cluster';
             }
-            if (catalogue === '1970 Falcon catalogue' && (
+            const gazelleSource = GAZELLE_SUPPLEMENTARY_SOURCES.get(`${filename}|${title}|${label}`);
+            if (gazelleSource) {
+              catalogSources.set(gazelleSource.label, gazelleSource);
+              spec.sourceCatalogue = gazelleSource.label;
+            } else if (catalogue === '1970 Falcon catalogue' && (
               (title === 'San Remo Model 76' && label === 'Headset' && part.valueText === 'Campagnolo Head Fittings') ||
               (title === 'Model E.C.72' && label === 'Frame Material' && part.valueText === 'T.P. tubes (probably Tube Products Ltd)')
             )) {

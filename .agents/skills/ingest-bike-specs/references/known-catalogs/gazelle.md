@@ -100,7 +100,7 @@ across the 121 earlier catalogues. The 14 test files passed.
 
 ### Model and component audit, 12 December 2026
 
-The live brand query returned nine bikes, 133 specs and 39 linked fitments. The review covered every linked row and the unlinked cells in both source CSVs. Rechecked the model photos at the original scan resolution. The database still reflects the 11 December load. The following are proposed changes.
+The live brand query returned nine bikes, 133 specs and 39 linked fitments. The review covered every linked row and the unlinked cells in both source CSVs. Rechecked the model photos at the original scan resolution. The table records the pre-load evidence review. The approved changes were applied and verified on 12 December.
 
 | Model | Existing links reviewed | Evidence and proposed change |
 | --- | ---: | --- |
@@ -117,4 +117,6 @@ The E2 small-flange specification and the 1982 Campagnolo chart also identify th
 
 [Gazelle original, pp. 4–10 and German insert](https://ebykr.com/library/gazelle-racing-brochure-1982/#p4) · [Revised Dutch aerodynamic model, p. 9](https://ebykr.com/library/gazelle-racing-brochure-1982-revised/#p9) · [Gazelle October 1982 price list, p. 2](https://ebykr.com/library/gazelle-price-list-19-1982/#p2) · [Campagnolo 1982 manufacturer scan, printed pp. 4–9, 37–39](https://www.campyonly.com/history/catalogs/1982_olympic_catalog.pdf#page=8) · [Gran Sport braze-on controls, Campagnolo catalogue 18, printed group chart](https://velobase.com/CatalogScans/Campagnolo/Campy1985_catalog18.pdf#page=9) · [Earlier Gazelle cross build](https://ebykr.com/library/gazelle-racing-catalog-1978/).
 
-Prepared SQL proposes ten additional links, one link cleared, seven new specs and two additional provenance records. Read-only preflight matched all 17 existing spec guards and all seven unoccupied bike/label combinations. If approved as reviewed, the result would be 140 specs and 48 links. Synchronize the Gazelle CSV inputs and model-specific generator identifications when applying the changes.
+The approved transaction added ten links, cleared the AE2 front-changer link and added seven specs. Two new sources identify the revised Dutch brochure (660, Aero brake levers) and October price list (661, Racetandem gearing). The tandem fork cites German insert 659. The maintained CSVs include the seven additions, and the generator preserves the original wording of the other specs as identification inputs.
+
+Live readback returned 140 specs and 48 links across nine bikes. The 28-statement replay affected zero rows. All 140 Gazelle specs matched the generator, with the 14 previously recorded differences confined to other catalogues. The whole-database quality check returned zero errors and all 14 test files passed.
