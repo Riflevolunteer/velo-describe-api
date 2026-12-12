@@ -12,6 +12,7 @@ Verify bike-spec links using text or identifiable visual evidence in a catalogue
 
 ## Bike catalogues (deferred at user request)
 
+- Inventory the Gazelle Tour de l’Avenir, Tour Vitesse, Sprinter Race, Tour d’Italia and Tour de France Race in the April 1982 Dutch general price list No. 59, checking frame variants and component wording against the [catalogue notes](.agents/skills/ingest-bike-specs/references/known-catalogs/gazelle.md#additional-factory-sources-for-complete-bicycles).
 - Ingest the 1985–89 US Panasonic catalogues, following the [recorded brand rule and sources](.agents/skills/ingest-bike-specs/references/known-catalogs/panasonic.md#brand-treatment-and-scope-decision--2026-11-20).
 - Transcribe and prepare the 1987 US Nishiki catalogue for ingestion, reviewing model scope and component links from the [verified scan and page notes](.agents/skills/ingest-bike-specs/references/known-catalogs/nishiki.md#us-catalogue-1987--assessed-for-ingestion-2026-11-20).
 - Deferred at user request: assess the Bikalog Koga-Miyata 1983–2001 bike sources.
