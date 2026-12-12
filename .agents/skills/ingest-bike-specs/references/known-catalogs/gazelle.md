@@ -190,3 +190,27 @@ The size range on p. 7 explicitly names E.1, E.2, F.1 and F.2. The colour list c
 The AE2 Record 1020 candidate (4131) ends in 1970. The Baanfiets Zeus Pista crank (8144) starts in 1973, the F.2 steel No. 55 (1899) ends in 1969 and the standard Normandy small-flange quick-release row (8137) starts in 1979. Keep the period text for each. F.2 lists Simplex Prestige without a variant and offers Prestige Criterium at a surcharge. E.1 names a single Stronglight 49 without a suffix. Crossfiets M.2 omits the material suffix for its Lyotard 460 pedals. These specifications remain at the printed level.
 
 Loaded on 12 December 2026 as Dutch source 663. Bike IDs 1591–1599 follow the table order. All 123 specifications across 25 existing labels matched the generator, including 14 component links. Every bike and spec cites source 663. Replaying all 331 statements affected zero rows. The whole-database integrity check returned zero errors, and the repository test suite passed before loading.
+
+## Gazelle retail price list, 20 May 1972
+
+Printed p. 1 dates the Dutch Gazelle retail booklet and specifies recommended consumer prices inclusive of BTW. The maintained CSV is `bike_specs/1972_gazelle_nl_spec_retail.csv`. The [factory retail scan](https://drive.google.com/file/d/1bKO-DtxKuTcv7jusKMPR-sFZQKTZFaT0/view) and the [same-day trade scan](https://drive.google.com/file/d/1XCLe0dvn2xrWMTqWKUyBp79M3fxkeZrs/view) are retained under `bike_specs/sources/gazelle_1972/`. Printed p. 3 in the trade copy supplies the lower size limit obscured by a punch hole on the corresponding retail page. Both list the same E models and colour choices. All prices below come from the retail copy and are in Dutch guilders.
+
+| Complete build | Printed pages | Retail price | Equipment evidence |
+| --- | --- | ---: | --- |
+| E.1 | 1–3 | 699.75 | A frame, single Stronglight 49, Universal 51 and Super Champion Professional. |
+| E.1 (steel crankset) | 1–3 | 654.75 | Separately priced complete E.1 with a steel crank. |
+| E.2 | 1–3 | 777 | Inherits E.1 equipment with ten speeds, a five-sprocket freewheel, narrower Sedis chain and Stronglight 49D. |
+| E.2 (steel crankset) | 1–3 | 737.25 | Separately priced complete E.2 with a steel crank. |
+| AE2 Campagnolo | 2 | 1,545 | Record derailleur, Universal 51 brakes and tubulars. Nuovo derailleur and Campagnolo brakes cost extra. |
+| AE2 Zeus | 2 | 1,407.75 | Complete Zeus, with tubulars. Neither AE2 entry names the tyre maker. |
+| Baanfiets H | 5 | 862.50 | Reynolds D frame, high-flange Zeus track hubs, Ambrosio rims and an unspecified saddle. |
+| Crossfiets M.2 | 6 | 1,181.25 | TA cross chainwheel, Stronglight 49D arms and a 120 mm cotterless spindle. Glued Clement 48 front and Campestre rear. |
+| Stayersfiets L.2 | 7 | On request | L.1 Reynolds stayer frame with reinforced fork. |
+
+The E builds span 49–62 cm, with brown added to the road colours. Gazelle sold them assembled with tubulars excluded from the quoted price. The stock A frameset description specifies a cottered bottom bracket, while the complete bikes offer different cranks and omit the spindle. The transcription leaves their bottom brackets open. The H entry changes the 1971 Nisi rims to Ambrosio and gives no saddle model. The cross and track entries support the same part-level matches as their 1971 counterparts where the wording agrees. The AE2 Record derailleur and H crank retain the printed model names because the existing component date ranges exclude 1972.
+
+The G 4, G 8 and G 10 on pp. 7–8 have Titan sports bars, mudguards, lighting, a chain guard, a stand and a fork lock. The Cinelli racing bar is a paid extra. These utility builds, the dedicated youth racer and standalone frames are outside scope. The F.1 and F.2 from the 1971 trade list have no entry in this edition.
+
+SQL review confirmed nine builds, 118 specs, 24 existing labels and 14 component links. All 14 test files passed, and the generator comparison reproduced the 14 previously recorded discrepancies across the earlier catalogues.
+
+Approved and loaded on 12 December 2026 as Dutch source 664. Bikes 1600–1608 and all 118 specs cite that source. The generator matched every stored specification, including all 14 component links. Replaying the 319 SQL statements affected zero rows. The whole-database integrity check reported zero errors.
