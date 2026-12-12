@@ -147,3 +147,46 @@ The frame pictograms and legend associate each size with its frame style. Each m
 Gazelle names the unsuffixed VX and Volante. SunTour's model-year catalogue distinguishes them from VX-S, VX-GT and Volante-S. Only the five rear derailleurs have model-level component links. Gazelle's singular derailleur description does not specify front changers. The Tour de l’Avenir lists its hubs, crank and toe-clip pedals alongside its SunTour derailleur without individual part numbers. Its Mavic alloy rims and Weinmann calipers also lack model designations. Retain those equipment descriptions at the printed level. [Gazelle price list, p. 2](https://pon.hosting.deventit.net/HttpHandler/icoon.ico?file=20567811#page=2) · [SunTour model-year catalogue](https://www.disraeligears.co.uk/site/suntour_catalog_no_59.html).
 
 Live readback confirmed the frame sizes, colours, weights, five rear-derailleur links and source 662 on all 55 specs. All 195 Gazelle specs matched the three catalogue inputs. Replaying the 162 statements changed zero rows, and the whole-database integrity check returned zero errors.
+
+## Catalogue dates, 1970–1990
+
+The dates below refer to issue dates. An equipment listing dates that configuration to the issue in which it appears. Multiple issues in a calendar year can carry different builds.
+
+| Year | Gazelle source and date evidence |
+| --- | --- |
+| c.1970 | The [Gazelle/Locomotief racing booklet](https://ebykr.com/library/gazelle-locomotief-price-booklet-1970/) lists complete E, F and AE2 bicycles. The archive assigns the year approximately. |
+| 1971 | The 20 January Gazelle/Locomotief trade booklet covers E, F and AE2 racers, track, cross and stayer models. [Dated booklet index](https://gazellechampionmondial.nl/brochures.html) |
+| 1972–73 | Retail booklets effective [20 May 1972](https://ebykr.com/library/gazelle-racing-retail-prices-1972/) and [24 February 1973](https://ebykr.com/library/gazelle-racing-retail-prices-1973/). See the Crossfiets and AE2 page references above. |
+| 1974–75 | De Oude Fiets separately lists a [1974 poster catalogue](https://oudefiets.nl/documenten/gazelle-affiche-catalogus-1974/) and [1975 general catalogue](https://oudefiets.nl/documenten/gazelle-catalogus-1975/). Both readers require membership. Only the archive attribution was verified for each. |
+| 1976–77 | Racing price lists 3 (January 1976), 5 (July), 6 (October), 7 (February 1977) and 8 (October). [February 1977 E.2 and AE.2 listings](https://ebykr.com/library/gazelle-price-list-7-1977/) |
+| 1978–79 | Racing lists 10 (April 1978), 11 (October), 12 (April 1979), 13 (October) and 14 (November). The separate [October 1978 general list, p. 2](https://pon.hosting.deventit.net/HttpHandler/icoon.ico?file=20203899#page=2) identifies the Champion Mondial Race, Tour de l’Avenir-12 and Tour de France Race. [April 1979 general list](https://pon.hosting.deventit.net/HttpHandler/icoon.ico?file=20205916) |
+| 1980–82 | Racing lists 15 (February 1980), 16 (September), 17 (October 1981), 18 (April 1982) and 19 (October). See the 1982 edition comparison above. |
+| 1983–86 | Racing lists 20 (October 1983), 21, 22 and 23 (January, March and October 1984), 24 and 25 (January and October 1985) and 26 (February 1986). Compare the c.1984 illustrated English catalogue above for complete builds. |
+| 1987–89 | Racing lists 28 and 29 (March and October 1987), 30 (January 1988), 32 and 33 (January and September 1989). Illustrated sources include c.1987 English/German editions, a revised c.1988 Dutch brochure and the 1989 frame collection. |
+| 1990 | [Racing price list 34](https://ebykr.com/library/gazelle-price-list-34-1990/) prints September 1990 and covers Formula and Champion Mondial frames. De Oude Fiets separately indexes the [1990 general bicycle catalogue](https://oudefiets.nl/documenten/gazelle-catalogus-1990/). |
+
+The [Gazelle racing archive](https://ebykr.com/catalog-archive/?em=gazelle) links individual issues and transcriptions. The [Champion Mondial collection](https://gazellechampionmondial.nl/brochures.html) indexes the scans and contributors.
+
+## Gazelle/Locomotief trade price list, 20 January 1971
+
+The [Erik Boelen scan](https://drive.google.com/file/d/0B32pci5b781hdUNjb1ZpOTVkSE0/view) contains the green trade cover and the effective date on printed p. 1 (PDF p. 2). The imprint names N.V. Gazelle Rijwielfabriek, Dieren. The edition identifies both marques throughout and lists each configuration once. The NL catalogue uses the existing Gazelle brand and credits both marques in the source label. The live pre-load check found 14 Gazelle bikes, all from 1982.
+
+Maintained scan: `bike_specs/sources/gazelle_1971/trade-prices.pdf`. Transcription: `bike_specs/1971_gazelle_nl_spec_trade.csv`. Page references below are printed page numbers. Prices are Dutch guilders, trade, excluding BTW.
+
+| Complete build | Pages | Price | Equipment evidence |
+| --- | --- | ---: | --- |
+| E.1 | 1, 3, 7–8 | 435 | A frame, Stronglight 49 single, Universal 51 and Super Champion Professional. |
+| E.2 | 1, 3, 7–8 | 480 | Inherits E.1 equipment with ten speeds, five-sprocket freewheel, narrower Sedis chain and Stronglight 49D. The dealer can order several different derailleurs. |
+| AE2 Campagnolo | 3 | 915 | Record derailleur, Universal 51 brakes and Clement Criterium tubulars. Nuovo derailleur and Campagnolo brakes cost extra. |
+| AE2 Zeus | 4 | 825 | Complete Zeus equipment and Clement Criterium tubulars. Individual Zeus part models are unspecified. |
+| F.1 | 2, 5, 7–8 | 339 | B frame, steel 48T crank, Lyotard 36 and Weinmann 500/730. |
+| F.2 | 2, 5–8 | 377 | Inherits F.1 equipment with Simplex Prestige, five-speed Cyclo and steel Stronglight No. 55. The Wippermann chain dimension reads 1/2 × 2/32. |
+| Baanfiets H | 11–12 | 525 | Explicitly uses the Reynolds 531 D frame and 36-hole high-flange Zeus track hubs. |
+| Crossfiets M.2 | 13 | 725 | Reinforced M.1 frame, TA cross chainwheel, Stronglight 49D arms and 120 mm spindle. Glued Clement 48 front and Campestre rear each have a positioned tyre spec. |
+| Stayersfiets L.2 | 14 | On request | L.1 Reynolds stayer frame with reinforced fork. The special handlebar and sprung saddle support are extras. |
+
+The size range on p. 7 explicitly names E.1, E.2, F.1 and F.2. The colour list continues on p. 8. The 260 g black Criterium in the road tyre table on p. 7 distinguishes the Cotone from the separately listed 250 g Seta. [Clement tyre evidence](../../../ingest-component-catalog/references/known-catalogs/clement.md). Gazelle quotes E, F and H builds assembled with tubulars excluded from the price. The dealer extras on pp. 3–6 and 12 are optional. The youth racer and frame on p. 9, the sports-bar semi-racer with chain guard, carrier and stand on p. 10 and the standalone frames fall outside this ingest.
+
+The AE2 Record 1020 candidate (4131) ends in 1970. The Baanfiets Zeus Pista crank (8144) starts in 1973, the F.2 steel No. 55 (1899) ends in 1969 and the standard Normandy small-flange quick-release row (8137) starts in 1979. Keep the period text for each. F.2 lists Simplex Prestige without a variant and offers Prestige Criterium at a surcharge. E.1 names a single Stronglight 49 without a suffix. Crossfiets M.2 omits the material suffix for its Lyotard 460 pedals. These specifications remain at the printed level.
+
+Loaded on 12 December 2026 as Dutch source 663. Bike IDs 1591–1599 follow the table order. All 123 specifications across 25 existing labels matched the generator, including 14 component links. Every bike and spec cites source 663. Replaying all 331 statements affected zero rows. The whole-database integrity check returned zero errors, and the repository test suite passed before loading.

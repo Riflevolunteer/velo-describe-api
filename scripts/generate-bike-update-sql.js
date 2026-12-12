@@ -109,7 +109,13 @@ const LE_CYCLE_1985_MBK = {
 // A country token in the filename makes a distinct source ("1976 Raleigh (GB)
 // catalogue"); files without one keep the original label so loaded rows still match.
 // Separate same-year brochures without inventing another bike brand or market.
+const GAZELLE_TRADE_1971 = 'Gazelle/Locomotief racing trade price list (NL, 20 January 1971)';
 const CATALOGUE_EDITIONS = new Map([
+  ['1971_gazelle_nl_spec_trade.csv', {
+    label: GAZELLE_TRADE_1971,
+    citation: '1971_gazelle_nl_spec_trade.csv; N.V. Gazelle Rijwielfabriek, dealer prices excluding BTW, effective 20-1-1971, printed pp. 1–14. https://drive.google.com/file/d/0B32pci5b781hdUNjb1ZpOTVkSE0/view',
+    country: 'NL',
+  }],
   ['1982_gazelle_nl_spec_price_list_59.csv', {
     label: 'Gazelle general price list No. 59 (NL, April 1982)',
     citation: '1982_gazelle_nl_spec_price_list_59.csv; Gazelle Prijslijst, april 1982, Nr. 59, p. 2, Supersport-Race tables and K10d key. https://pon.hosting.deventit.net/HttpHandler/icoon.ico?file=20567811#page=2',
@@ -6795,6 +6801,20 @@ const PEUGEOT_NAMED_FITMENTS = [
   ['1981 Peugeot catalogue', 'Pedals', 'Spidel 700', 'Spidel 700', null, ['PRO 10', 'PY 10 S']],
   ['1981 Peugeot catalogue', 'Rear Derailleur', 'Spidel SLJ', 'Spidel SLJ 5500 CP', 7309, ['PRO 10', 'PY 10 S']],
   ['1981 Peugeot catalogue', 'Seatpost', 'Spidel fluted', 'Spidel SLJ 4164 fluted', 5905, ['PRO 10', 'PY 10 S']],
+  // Standard equipment on printed pp. 3–5 and 12–13. The priced upgrades on
+  // pp. 3–6 distinguish Record from Nuovo Record and Prestige from Criterium.
+  [GAZELLE_TRADE_1971, 'Brakes', 'Universal 51', 'Universal Extra Mod. 51', 1080, ['E.1', 'E.2', 'AE2 Campagnolo']],
+  [GAZELLE_TRADE_1971, 'Rims', 'Super Champion Professional', 'Super Champion 302 Professional', 9581, ['E.1', 'E.2']],
+  [GAZELLE_TRADE_1971, 'Crankset', 'Stronglight 49D', 'Stronglight 49D', 1895, ['E.2']],
+  [GAZELLE_TRADE_1971, 'Crankset', 'Stronglight 49 D crank arms', 'Stronglight 49D crank arms', 1895, ['Crossfiets M.2']],
+  [GAZELLE_TRADE_1971, 'Pedals', 'Lyotard No. 36', 'Lyotard No. 36', 3808, ['F.1', 'F.2']],
+  [GAZELLE_TRADE_1971, 'Hubs', 'Zeus high-flange track, 36-hole', 'Zeus Pista high-flange track, 36-hole', 3652, ['Baanfiets H']],
+  [GAZELLE_TRADE_1971, 'Rear Derailleur', 'Campagnolo Record', 'Campagnolo Record', null, ['AE2 Campagnolo']],
+  [GAZELLE_TRADE_1971, 'Front Derailleur', 'Simplex Prestige', 'Simplex Prestige', null, ['F.2']],
+  [GAZELLE_TRADE_1971, 'Rear Derailleur', 'Simplex Prestige', 'Simplex Prestige', null, ['F.2']],
+  [GAZELLE_TRADE_1971, 'Crankset', 'Zeus Pista', 'Zeus Pista', null, ['Baanfiets H']],
+  // The same booklet lists the black 260 g Criterium separately from Seta (p. 7).
+  [GAZELLE_TRADE_1971, 'Tyres', 'Clement Criterium tubulars', 'Clement Criterium Cotone tubulars, black, 260 g', 8972, ['AE2 Campagnolo', 'AE2 Zeus']],
   ['Gazelle general price list No. 59 (NL, April 1982)', 'Rear Derailleur', 'SunTour VX', 'SunTour Road VX RD-2200', 4774, ['Tour de l’Avenir', 'Sprinter Race']],
   ['Gazelle general price list No. 59 (NL, April 1982)', 'Rear Derailleur', 'SunTour Volante', 'SunTour Volante RD-2600', 4708, ['Tour Vitesse', 'Tour d’Italia', 'Tour de France Race']],
   ['1982 Peugeot (NL) catalogue', 'Brake Levers', 'Mafac Dural Promotion', 'Mafac Course 130, dural Promotion', 355, ['PBN 10']],
@@ -7405,6 +7425,15 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
               rowSpecs.push(
                 { label: 'Front Hub', rawLabel: labels[i], valueText: front, matched: null },
                 { label: 'Rear Hub', rawLabel: labels[i], valueText: rear, matched: { component_id: 3387 } }
+              );
+              continue;
+            }
+            if (catalogue === GAZELLE_TRADE_1971 && title === 'Crossfiets M.2' && label === 'Tyres' &&
+              part.valueText === 'Front Cross Clement 48 tubular, glued; rear Cross Campestre tubular, glued') {
+              const source = { label, rawLabel: labels[i], printedValueText: part.valueText };
+              rowSpecs.push(
+                { ...source, valueText: 'Front Clement 48 tubular, glued', matched: { component_id: 6730 } },
+                { ...source, valueText: 'Rear Clement Campestre tubular, glued', matched: { component_id: 6736 } }
               );
               continue;
             }
