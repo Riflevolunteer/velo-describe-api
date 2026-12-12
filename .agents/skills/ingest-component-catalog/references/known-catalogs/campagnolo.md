@@ -2472,7 +2472,7 @@ also removed after application and validation.
   This supersedes the earlier refusal to match Palo Alto's offering to 7012
   based on its old 1985 date. No. 18 p. 24 supplies the maker assembly code,
   arms, cage and hanger. The importer and retailer do not print `0104011`.
-  Use 1983 as the season of documented availability for that mount and family.
+  The July 1982 road test [below](#july-1982-super-record-braze-on-front-derailleur) subsequently established an earlier fitment.
 - **2313 / 1052/SR, clip-on Super Record.** Visually verified the original
   [1982 Campagnolo USA catalogue](https://ebykr.com/library/campagnolo-1982-catalog/),
   printed pp. 9–10 (source 10). They label 1052/SR, the clamp and black arms
@@ -2516,6 +2516,12 @@ mapping results, including the same 15 pre-existing lost proposals. Neither
 unlinked front carrying generic Super Record wording identifies the braze-on
 mount. The live quality report had zero errors and removed exactly the date
 conflict on spec 2290. All 14 test files passed.
+
+### July 1982 Super Record braze-on front derailleur
+
+John Schubert’s “Italy vs. Japan” in *Bicycling*, July 1982, p. 79, identifies the Guerciotti Jet among the three Italian test bicycles equipped with Campagnolo Super Record. The drivetrain close-up shows the Jet’s black front-derailleur linkage and the fixing bolt through the frame tab. Its caption explicitly identifies the Campagnolo derailleur’s brazed-on post. Together, the text, photograph and caption document the Super Record braze-on in use by July 1982. [Dated article and component identification, p. 79](https://live.staticflickr.com/3419/3793846607_c8328f2111_h.jpg) · [Guerciotti drivetrain and caption](https://live.staticflickr.com/2528/3794666668_c340624155_h.jpg)
+
+The 1983 Ten Speed Drive Imports Jet listing names the same front changer and mount. Campagnolo catalogue No. 18, printed p. 24, supplies the later assembly code 0104011. The 1982 article establishes the family and mounting configuration. The first sale date and the code used in 1982 are unknown. This moves documented availability for component **7012** back one season and supports a 1982 start year and the Gazelle Aero link **27544 → 7012**. Both database corrections await preparation. [1983 importer, Jet p. 3](https://ebykr.com/library/ten-speed-drive-imports-catalog-1983/#p3) · [Gazelle Aero, revised Dutch p. 9](https://ebykr.com/library/gazelle-racing-brochure-1982-revised/#p9)
 
 ### Battaglin Super Record front fitment — 2026-11-28
 
