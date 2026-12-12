@@ -721,3 +721,7 @@ The generator's overrides for 1880 and 1893 still start at 1970 but only resolve
   (bike_spec 14761, 14780) moved 1889 -> 11312; override `'stronglight 200 42 x 52'` now 1986-1986 -> 11312. The other
   13 "200" specs (1986 FR "anodised", 1987 plain / "White", 1988 "anodised" / "polished" / "white") and the three
   1987-88 "100" triples stay on 1889 / 1875 LX as before: standard vs LX is undecided for them.
+
+### Competition No. 55 on the 1971 Gazelle F.2
+
+Component 1899 formerly ended in 1969. The March 1970 Evian catalogue pictures Type 55 crank arms on printed p. 37. The January 1971 Gazelle trade list specifies the steel No. 55 on the complete F.2 on printed p. 5. On 12 December 2026 the approved correction extended documented availability to 1971, retained the 1950 start and source 562, and linked F.2 spec 27690 to 1899. The production end remains unknown. [Gazelle evidence and live validation](../../../ingest-bike-specs/references/known-catalogs/gazelle.md#applied-corrections-for-the-1971-and-1982-builds).
