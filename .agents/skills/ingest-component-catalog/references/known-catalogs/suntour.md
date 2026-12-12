@@ -2600,6 +2600,7 @@ To reverse, guard on the applied descriptions and restore the previous values.
   14-28T 7-speed" (Osprey, Eros, Nyala) -> 1216 CS-AP00-S7 / K7 (1990-92); the
   "X-Press" shifters (Nyala, Osprey) -> 6312 SL-XP10 X-Press (XC-Pro / XC-Comp,
   1990-92), the row the matcher had already given Grizzly and Project 7.
+  The later [Nyala review](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#nyala-data-quality-review--2026-12-11) supersedes both Nyala mappings above.
   **Correction:** an earlier TODO guess that AccuShift Plus meant row 4744
   (Accushift Edge) was wrong; these specs are cassettes, freewheels and
   shifters, not rear derailleurs.
