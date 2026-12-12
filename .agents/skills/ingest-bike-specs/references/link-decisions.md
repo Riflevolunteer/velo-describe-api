@@ -1064,3 +1064,7 @@ mount, caliper hardware, freewheel ratio and hub drilling or code. The
 Time pedal text leaves the model unclear. [Team 92 evidence](known-catalogs/bottecchia.md#team-92-new-success-fitments--2026-12-07).
 
 Use the group designation for each category the complete-bike panel lists. Keep Modolo T-Eit and QT-Exe under their printed categories. T-Eit on the bars cannot identify a particular stem. The plain Supercomp tyre entry omits the H.D. marking. Retain Blaze at the printed family level on the Giro d’Italia. [Model-by-model source and fitments](known-catalogs/bottecchia.md#italian-catalogue-march-1991--the-professional-bike).
+
+### Gazelle Champion Mondial, c.1982
+
+On AE2 front spec 27468 the clip and three-hole Record plate are visible, but both 2299 and 2300 fit the published code. The proposed correction retains the family. On track hub specs 27515/27529 only the front 1036/A is identifiable. Keep the rear open and the set-level component unlinked. On Crossfiets 27507 retain the Arius perforated saddle description. On Aero 27544 retain the braze-on mount pending dated support for 7012. [Photos, source comparisons and review status](known-catalogs/gazelle.md#model-and-component-audit-12-december-2026).
