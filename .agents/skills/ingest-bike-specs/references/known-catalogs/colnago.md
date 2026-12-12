@@ -1028,6 +1028,12 @@ photo shows a white M11 bike with a green saddle and no visible toe clips. The
 1992 edition uses a different studio photograph, so it cannot supply a
 sharper view of the fittings on the 1991 bike.
 
+#### Superlativ magazine archive lead — 2026-12-12
+
+The 1991 entry in MTB Timeline points to the Fantastic with Deore DX. Ebykr’s Superlativ entry covers the green H16 from 1992. Neither identifies the components on the white M11 Superlativ in the 1991 catalogue. Live readback for bike **1184** confirmed NULL links for rear derailleur **20083**, brakes **20086** and pedals **20088**. [MTB Timeline, 1991 Fantastic](https://mtbtimeline.com/wiki/colnago/start) · [1992 Superlativ catalogue entry](https://ebykr.com/showroom/colnago/1992/superlativ/).
+
+FANTAmtb lists a complete run of the Italian magazine *Tutto Mountain Bike* from 1989 and describes member access to historical issues and articles. Its public archive page gives no issue or page for the Superlativ. A 1991 M11 review or advertisement could identify the RD-M735 cage by the spacing between pulley centres, distinguish BR-M732 from BR-M734 by the brake arms, or show the pedal body clearly enough to distinguish PD-M730, PD-M735 and PD-M737. Each detail can resolve its own spec independently. [Publisher’s archive and access details](https://www.365mountainbike.it/fantamtb/contenuti-storici-tutto-mountain-bike-365mountainbike/).
+
 ### 1991 catalogue-wide component link review — 2026-11-29
 
 Source **377**, bikes **1163–1184**. Live baseline was 157 links across 351
