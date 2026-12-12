@@ -132,7 +132,7 @@ Live readback returned 140 specs and 48 links across nine bikes. The 28-statemen
 
 ## April 1982 Dutch general price list No. 59
 
-Prepared five complete Supersport-Race builds from p. 2. The source CSV is `bike_specs/1982_gazelle_nl_spec_price_list_59.csv` and the original two-page scan is `bike_specs/sources/gazelle_1982/general-price-list-59.pdf`. The five catalogue rows yield 55 specs. The pre-load check found nine existing Gazelle bikes from the specialist booklet and insert. No. 59 also repeats Champion Mondial Race. The ordinary Tour de France has its own Supersport-Trim entry.
+Loaded five complete Supersport-Race builds from p. 2 on 12 December 2026 as Dutch catalogue source 662. Bike IDs 1586–1590 follow the table order. The source CSV is `bike_specs/1982_gazelle_nl_spec_price_list_59.csv` and the original two-page scan is `bike_specs/sources/gazelle_1982/general-price-list-59.pdf`. The five catalogue rows yield 55 specs. The pre-load check found nine existing Gazelle bikes from the specialist booklet and insert. No. 59 also repeats Champion Mondial Race. The ordinary Tour de France has its own Supersport-Trim entry.
 
 | Model | Specs | Rear derailleur | Frame sizes in cm | Retail price, guilders |
 | --- | ---: | --- | --- | ---: |
@@ -145,3 +145,5 @@ Prepared five complete Supersport-Race builds from p. 2. The source CSV is `bike
 The frame pictograms and legend associate each size with its frame style. Each model occupies one printed row with shared equipment, colours and price across its sizes. The K10d key identifies ten-speed derailleur gearing and caliper brakes on all five. The section headings distinguish the first two road racers from the three drop-bar touring builds equipped with fenders, lighting and a rack.
 
 Gazelle names the unsuffixed VX and Volante. SunTour's model-year catalogue distinguishes them from VX-S, VX-GT and Volante-S. Only the five rear derailleurs have model-level component links. Gazelle's singular derailleur description does not specify front changers. The Tour de l’Avenir lists its hubs, crank and toe-clip pedals alongside its SunTour derailleur without individual part numbers. Its Mavic alloy rims and Weinmann calipers also lack model designations. Retain those equipment descriptions at the printed level. [Gazelle price list, p. 2](https://pon.hosting.deventit.net/HttpHandler/icoon.ico?file=20567811#page=2) · [SunTour model-year catalogue](https://www.disraeligears.co.uk/site/suntour_catalog_no_59.html).
+
+Live readback confirmed the frame sizes, colours, weights, five rear-derailleur links and source 662 on all 55 specs. All 195 Gazelle specs matched the three catalogue inputs. Replaying the 162 statements changed zero rows, and the whole-database integrity check returned zero errors.
