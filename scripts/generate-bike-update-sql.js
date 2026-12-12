@@ -1847,7 +1847,7 @@ const COMPONENT_OVERRIDES = {
     "campagnolo record with quick release front and rear": [{"bike":"Le Champion","from":1983,"to":1983,"id":null},{"bike":"Le Champion","from":1982,"to":1982,"id":null}], // 1982 Motobecane US, pp.14-15; brand notes.
     "adamas ax with quick release front and rear": [{"bike":"Profil","from":1982,"to":1982,"id":3541}], // 1982 Motobecane US, pp.14-15; brand notes.
     "campagnolo record 1034 front and rear small flange quick release ss spokes": [{"bike":"Team Champion","from":1981,"to":1981,"id":3259}], // 1981 Motobecane US, pp.14-15; brand notes.
-    "campagnolo grand sport 1251 front and rear small flange quick release": [{"bike":"Le Champion","from":1981,"to":1981,"id":9212}], // 1981 Motobecane US, pp.14-15; brand notes.
+    "campagnolo grand sport 1251 front and rear small flange quick release": [{"bike":"Le Champion","from":1981,"to":1981,"id":3230}], // US catalogue p. 15 names the 1251 pair.
     // 1980 Motobecane US, tables pp.6-7; scoped decisions and Criterium date evidence in brand notes.
     "campagnolo grand sport small flange front and rear": [{"bike":"Le Champion","from":1980,"to":1980,"id":9212}],
     "campagnolo record1034 small flange": [{"bike":"Team Champion","from":1980,"to":1980,"id":3259}],
@@ -7258,6 +7258,8 @@ const GAZELLE_1982_FITMENTS = [
   ['Champion Mondial Race', 'Pedals', 'Shimano Deore Dyna-Drive', 'Shimano Deore PD-DE10 Dyna-Drive', 3963],
   // The p. 5 engraving identifies the Competizione on the two TTT Gimondi builds.
   ['E2 Sport', 'Handlebars', 'TTT Gimondi', '3ttt Record Competizione, Gimondi bend', 2752],
+  // Gazelle p. 5 and Campagnolo's 1982 Gran Sport road chart identify the pair.
+  ['E2 Sport', 'Hubs', 'Campagnolo Sport, low flange', 'Campagnolo Nuovo Tipo 1251 small-flange quick-release hubs', 3230],
   // The five-pin double pictured on p. 5 matches the 1982 Gran Sport road chart.
   ['E2 Sport', 'Shifters', 'Campagnolo Sport', 'Campagnolo Gran Sport braze-on twin levers, 1207/1208', 7002],
   ['E2 Sport', 'Front Derailleur', 'Campagnolo Sport', 'Campagnolo Gran Sport 3600/NT', 2276],
