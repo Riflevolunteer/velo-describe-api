@@ -6812,6 +6812,7 @@ const PEUGEOT_NAMED_FITMENTS = [
   [GAZELLE_TRADE_1971, 'Brakes', 'Universal 51', 'Universal Extra Mod. 51', 1080, ['E.1', 'E.2', 'AE2 Campagnolo']],
   [GAZELLE_TRADE_1971, 'Rims', 'Super Champion Professional', 'Super Champion 302 Professional', 9581, ['E.1', 'E.2']],
   [GAZELLE_TRADE_1971, 'Crankset', 'Stronglight 49D', 'Stronglight 49D', 1895, ['E.2']],
+  [GAZELLE_TRADE_1971, 'Crankset', 'Stronglight No. 55, steel', 'Stronglight Competition No. 55, steel', 1899, ['F.2']],
   [GAZELLE_TRADE_1971, 'Crankset', 'Stronglight 49 D crank arms', 'Stronglight 49D crank arms', 1895, ['Crossfiets M.2']],
   [GAZELLE_TRADE_1971, 'Pedals', 'Lyotard No. 36', 'Lyotard No. 36', 3808, ['F.1', 'F.2']],
   [GAZELLE_TRADE_1971, 'Hubs', 'Zeus high-flange track, 36-hole', 'Zeus Pista high-flange track, 36-hole', 3652, ['Baanfiets H']],
