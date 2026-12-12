@@ -7304,7 +7304,7 @@ MAKER_SPEC_IDENTIFICATIONS['Gazelle Champion Mondial catalogue (NL, c.1982)'] = 
 // The revised Dutch photo shows the front changer mount and drilled levers.
 // The multi-speed road drivetrain identifies the Sedisport chain.
 MAKER_SPEC_IDENTIFICATIONS['Gazelle Champion Mondial German-language insert (c.1982)'] = [
-  ['Front Derailleur', 'Campagnolo Super Record', 'Campagnolo Super Record, braze-on front derailleur', null],
+  ['Front Derailleur', 'Campagnolo Super Record', 'Campagnolo Super Record, braze-on front derailleur', 7012],
   ['Handlebars', 'Nitto with removable stem', 'Nitto aero handlebar with removable bar section', null],
   ['Hubs', 'Campagnolo Super Record', 'Campagnolo Super Record group hubs; pictured front is the Record 1034/A, small flange', 12943],
   ['Brake Levers', 'Campagnolo Super Record 4062 drilled levers', 'Campagnolo Super Record 4062 drilled levers', 231],
