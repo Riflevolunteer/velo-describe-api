@@ -1600,3 +1600,19 @@ above and the printed values in the six-row correction table. The other 47
 values stayed as printed. Guard the update by spec ID, source, current value
 and current link. Revert the matching generator corrections if restoring live
 data.
+
+## Bikes described by groupset alone
+
+On 13 December 2026 the live catalogue had 27 rows labelled `Groupset / Components`. To find bikes where that was the only drivetrain and brake identification, we also searched original labels and group terminology in free text and inspected builds without substantive crank, brake, control, derailleur, pedal, hub, chain or sprocket specs. Frame, wheel, tyre and accessory details can coexist with a groupset-only drivetrain. Five Pinarello rows retain a groupset raw label but now describe rear derailleurs. The 1984 Bianchi Nuovo Racing says “Not Specified” in its groupset field. Neither kind belongs on this list.
+
+| Bike ID | Edition and build | Group spec ID and displayed value | Research result |
+| --- | --- | --- | --- |
+| 1594 | 1971 Gazelle AE2 Zeus, Dutch trade | 27661 · Zeus | Clement Criterium Cotone tyres known. Seek a labelled AE2 Zeus build sheet or contemporary test. |
+| 1605 | 1972 Gazelle AE2 Zeus, Dutch retail | 27820 · Zeus | Tubulars supplied. The illustrated folder covers several builds. |
+| 1614 | 1973 Gazelle AE2 Zeus, Dutch retail | 27947 · Zeus | Tubulars supplied. The Zeus advertisement and frameset options do not identify the installed parts. |
+| 367 | 1982 Bianchi Super Leggera, US | 6641 · Campagnolo Nuovo Record and Super Record | The model photograph and range specifications support individual equipment descriptions. |
+| 370 | c.1988 Bianchi C-4 Project, US | 6666 · Campagnolo C-Record | Both wheels have legible model markings. The crank and controls can also be described. |
+
+[Gazelle edition evidence](gazelle.md#ae2-zeus-equipment-search) · [Bianchi photograph review and proposed changes](bianchi.md#super-leggera-and-c-4-project-catalogue-photographs)
+
+For a subsequent pass on **partially specified** bikes, the Gazelle AE2 Campagnolo (1593, 1604, 1613) already has a Record rear derailleur and Universal 51 brakes. The 1982 Racetandem (1584) already has several component descriptions alongside its Galli group. A separate problem is identical group text copied into individual fields, for example Bottecchia Professionale 1345. Those cases need a comparison with what the bike catalogue actually specifies for each field.
