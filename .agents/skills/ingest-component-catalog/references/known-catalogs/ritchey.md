@@ -71,6 +71,14 @@ For restoration, guard on component ID **10295**, specimen UUID
 `77b06ce6-85c9-4c4b-8c53-f91338ce18b0` and the applied values above. The
 previous description was `Ni-Cr-Mo steel axle hollow, 7075-T6 alloy cups; axle 103; 195g`.
 
+### Vector shell and rail markings
+
+Gringineer Cycles describes its black Vector Plus Rail as having steel rails. The cover gives a more specific identification: the nose reads `VECTOR plus rail` and the rear reads `TUBULAR CRMO`. The underside has a common front rail pocket, separate raised rear sockets, a moulded Vector name and RT crest, and the inscription `RITCHEY - VISCOUNT SPECIAL DEVELOPMENT PROJECT`. These photos establish where to look for the shell and rail markings on another specimen. [Dealer listing](https://www.gringineer.com/products/ritchey-vector-plus-rail-saddle-1) · [Rail marking](https://cdn.shopify.com/s/files/1/0661/0501/6425/files/img-8545.jpg) · [Shell inscription](https://cdn.shopify.com/s/files/1/0661/0501/6425/files/img-8542-1.jpg) · [Both rail attachments](https://cdn.shopify.com/s/files/1/0661/0501/6425/files/img-8543-1.jpg).
+
+The 1994 component catalogue, p. 9, lists a 230 g tubular-chromoly Vector ProLite and a 280 g steel Vector under one photograph labelled simply `Vector` on the cover. The black specimen’s rail marking matches the ProLite specification. Its year and weight are unverified. Velosaloon’s grey Plus Rail specimen, listed at 295 g, shows the same front pocket and rear socket arrangement with black rails. Its listing gives no rail material. Neither specimen establishes the early 280 g shell. [1994 catalogue, p. 9](https://www.bikecatalogs.com/download/4032#page=9) · [Grey specimen](https://www.velosaloon.com/products/grey-ritchey-vector-plus-rail-saddle-from-the-1990s) · [Grey underside](https://cdn.shopify.com/s/files/1/1041/1160/products/DSC_0089_fd0a2e9c-01d9-4565-b620-6048b1cb5262.jpg).
+
+Ritchey’s 1995 bicycle catalogue lists a plain Vector in the **Logic Pro Group**, separately from the Logic ProLite saddle in the **Logic Comp Group** and the WCS Ti saddle in the **Pro WCS Group**. An original Logic Pro Group saddle is a candidate for inspection. The group table omits its weight and rail specification. For a comparison with **10649**, document the cover and rail markings, weight, both rail attachments and any Viscount inscription on the same saddle. Live readback on 2026-12-13 confirmed the 280 g steel description for **10649**, the tubular-chromoly description for **10650**, and zero bike links to either. [1995 component groups, p. 6](https://ritchey.vintagebicycledatabase.com/catalogs/ritchey/1995/ritchey1995_06.jpg).
+
 ## Rivendell No.4, 1998 — applied and validated 2026-11-22
 
 The retailer's Logic triple crank and Cross-Bite tyre extended the observed
