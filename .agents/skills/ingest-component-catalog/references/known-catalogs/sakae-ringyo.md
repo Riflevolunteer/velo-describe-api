@@ -353,6 +353,14 @@ simulation and the live generator comparison across 118 catalogues and 24,866
 specs showed the same 15 pre-existing lost proposals and zero gained or
 changed mappings. The 1989 Fuji catalogue has no loaded bikes.
 
+### CTS Road and the Bridgestone RB-2 stem
+
+Bridgestone specifies `SR CT` on the 1989 US Synergy RB-2 and `SR CTS` on the 1990 model. Ed Pavelka’s *Bicycling* road test identifies the 62 cm 1990 test bike and says only the mudguards and pedals differed from stock. The specification box on printed p. 160 gives the SR stem as 12.5 cm (125 mm). “Custom anatomic” describes the handlebar in that box. The stem entry gives only its maker and length. [1989 RB-2 specification, scan p. 26](https://ebykr.com/showroom/bridgestone/1989/rb-2/) · [1990 Bridgestone catalogue, scan p. 27](https://ebykr.com/library/bridgestone-bicycle-catalogue-1990/#p27) · [Road test, printed pp. 158 and 160](https://www.sheldonbrown.com/bridgestone/pdfs/bstoneRB2synergy1990.pdf#page=2).
+
+The reported extension exceeds both the 100 mm on CTS-100 **11310** and the 60–100 mm range on CT Custom **8234**, as verified against the live records. The 1994 SR table gives 120 mm as the longest CTS Road option. The road test supplies no measurement convention or stem code that would equate its 125 mm figure with that nominal 120 mm. Keep the measurement specific to the tested frame size. The catalogue’s bare CTS designation cannot identify 11310 on its own. [1994 SR manual, Road Series table, printed p. 27](https://www.bikecatalogs.com/download/2243#page=29).
+
+A separate archived sale describes a bagged CTS with a 120 mm extension, 150 mm quill length and 22.2 mm diameter. Those dimensions match one 1994 CTS Road option. The seller reports Japan and a 1992 retail sticker, while the 1994 table lists Taiwan. The archive preserves the description without a label photograph. A factory code and country mark on a 120 mm specimen or its packaging would allow this comparison to go further. [Archived 120 mm CTS listing](https://neloscycles.com/Vintage-Bicycle-Parts-Sakae-Stem/#:~:text=Sakae%20Stem%20CTS%20120%20x%20150).
+
 ## 1994 seatposts — catalogue reconciliation, 2026-11-28
 
 The [1994 SR SunTour Sales Manual](https://www.bikecatalogs.com/download/2243#page=32), source 583, gives length, diameter, weight, finish and factory on printed p. 30 (PDF p. 32). The [lineup on p. 35](https://www.bikecatalogs.com/download/2243#page=37) adds the `SP-` prefixed codes `SP-MTE-330`, `SP-MTE-335`, `SP-MTE340` and `SP-MTE345`. The [1993 SR catalogue p. 18](https://www.mtb-kataloge.de/Bikekataloge/PDF/SunTour/SunTour93.pdf#page=18), source 278, pictures SP-MTE-315HG2 TCO, SP-MTE-325 TCO Sport, SP-MTE-335, SP-FXE-100DM and CTE-100.
