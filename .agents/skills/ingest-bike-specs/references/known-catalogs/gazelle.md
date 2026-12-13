@@ -258,8 +258,25 @@ On 12 December 2026 the approved update linked spec 27454 to component 3230. Its
 
 ### Additional 1973 builds
 
-The Dutch retail issue of 24 February 1973, printed pp. 2–3, supports E.1 and E.2 each with standard and steel cranks, and separate AE2 Campagnolo and Zeus builds. E.1 now lists an Atom 17/18T freewheel. E.2 specifies five sprockets without naming the maker. The E size range remains 49–62 cm. The track and cross sections quote complete bikes on request and give frameset specifications separately. Printed p. 6 explicitly assigns the L.1 frame and reinforced fork to the complete L.2 stayer. Use this edition's own equipment list and prices for a new intake. [Gazelle retail price booklet, pp. 2–6](https://ebykr.com/library/gazelle-racing-retail-prices-1973/#p4)
+The Gazelle/Locomotief Dutch retail price list is effective 24 February 1973, including BTW. Printed pages 1–7 appear on PDF spreads 3–6. The scan is `bike_specs/sources/gazelle_1973/retail-prices.pdf`, and the normalized transcription is `bike_specs/1973_gazelle_nl_spec_retail.csv`. Prices below are for assembled bicycles in Dutch guilders. [Factory issue, printed date and frame descriptions](https://ebykr.com/library/gazelle-racing-retail-prices-1973/#p3)
 
+| Complete bicycle | Printed pages | Retail price | Equipment and ordering details |
+| --- | --- | ---: | --- |
+| E.1 | 1–3 | 759.50 | A frame, Stronglight 49 single, Atom 17/18T freewheel, Sedis ½ × ⅛ in. chain. Tubulars extra. |
+| E.1 (steel crankset) | 1–3 | 710.00 | Same E.1 specification with a steel crank. |
+| E.2 | 1–3 | 843.25 | E.1 equipment with a Stronglight 49D double, ten speeds, a five-sprocket freewheel and a Sedis ½ × 3/32 in. chain. Tubulars extra. |
+| E.2 (steel crankset) | 1–3 | 799.75 | Same E.2 specification with a steel crank. |
+| AE2 Campagnolo | 2–3 | 1,723.50 | Record derailleur, Universal 51 brakes and tubulars. The Nuovo derailleur and Campagnolo brakes carry surcharges of 21.55 and 203.00. |
+| AE2 Zeus | 2–3 | 1,527.50 | Complete Zeus equipment with tubulars. Individual part models unspecified. |
+| Baanfiets | 5 | On request | The preceding Reynolds D and Columbus listings price frames. The complete track bicycle has a separate ordering line. |
+| Crossfiets | 5 | On request | Gazelle describes the M.1 frameset, then offers the complete cross bicycle on request. |
+| Stayersfiets L.2 | 6 | On request | Reynolds L.1 stayer frame with reinforced fork. A special stem and lug and a sprung saddle support each cost 77.50 extra. |
+
+The E size list gives 49–62 cm, with a 55.00 surcharge for other sizes. Page 3 offers sprint tyres in 28 × 1½ × 1⅛ in. as a road-bike option. Page 2 omits the seatpost on the E builds and the freewheel maker on E.2. The cottered Stronglight bottom bracket belongs to the standalone A frameset. The handwritten Sakae crank details on the cover carry no factory fitment attribution. Both AE2 builds offer chrome fork ends (77.50) and handlebar shifters (46.50 Campagnolo, 38.75 Zeus). The Campagnolo build also offers a bottom bracket with sleeve (11.80). [Road equipment, variants and sizes, pp. 2–3](https://ebykr.com/library/gazelle-racing-retail-prices-1973/#p4)
+
+The printed complete-bike lines on p. 5 supply neither model codes nor equipment. The CSV retains Baanfiets and Crossfiets with their categories and leaves their component fields empty. Page 6 explicitly assigns frame L.1 to the L.2. The youth racer, standalone frames and G 4/G 8/G 10 semi-racers fall outside the bike intake. The G models have Titan sport bars, mudguards, lighting and stands, with a Cinelli racing bar as a paid option. [Track and cross, p. 5](https://ebykr.com/library/gazelle-racing-retail-prices-1973/#p5) · [Stayer and semi-racers, pp. 6–7](https://ebykr.com/library/gazelle-racing-retail-prices-1973/#p6)
+
+Prepared for database review. The generator proposes nine bicycles and 81 specs using 21 existing labels. Page 2 supports ten links across the five Universal 51 brake entries (1080), four Super Champion Professional rims (9581) and the standard E.2 Stronglight 49D (1895). The Atom tooth counts do not distinguish the available freewheel variants. The Record derailleur candidate 4131 ends in 1970. The source and bike duplicate checks found no matching 1973 Gazelle records. The generator comparison across the 126 loaded catalogues returned the 14 previously documented link differences. All 14 test files passed.
 
 ### Sparse Gazelle specifications, 13 December 2026
 

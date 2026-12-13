@@ -111,7 +111,13 @@ const LE_CYCLE_1985_MBK = {
 // Separate same-year brochures without inventing another bike brand or market.
 const GAZELLE_TRADE_1971 = 'Gazelle/Locomotief racing trade price list (NL, 20 January 1971)';
 const GAZELLE_RETAIL_1972 = 'Gazelle racing retail price list (NL, 20 May 1972)';
+const GAZELLE_RETAIL_1973 = 'Gazelle/Locomotief racing retail price list (NL, 24 February 1973)';
 const CATALOGUE_EDITIONS = new Map([
+  ['1973_gazelle_nl_spec_retail.csv', {
+    label: GAZELLE_RETAIL_1973,
+    citation: '1973_gazelle_nl_spec_retail.csv; Gazelle/Locomotief retail price list, 24-2-1973, incl. BTW, printed pp. 1–3 and 5–6. https://ebykr.com/library/gazelle-racing-retail-prices-1973/',
+    country: 'NL',
+  }],
   ['1972_gazelle_nl_spec_retail.csv', {
     label: GAZELLE_RETAIL_1972,
     citation: '1972_gazelle_nl_spec_retail.csv; Gazelle retail price list, 20-5-1972, incl. BTW, printed pp. 1–3 and 5–7. https://drive.google.com/file/d/1bKO-DtxKuTcv7jusKMPR-sFZQKTZFaT0/view ; E.1/E.2 size range corroborated by same-day trade list, printed p. 3.',
@@ -6830,6 +6836,11 @@ const PEUGEOT_NAMED_FITMENTS = [
   [GAZELLE_RETAIL_1972, 'Hubs', 'Zeus high-flange track, 36-hole', 'Zeus Pista high-flange track, 36-hole', 3652, ['Baanfiets H']],
   [GAZELLE_RETAIL_1972, 'Rear Derailleur', 'Campagnolo Record', 'Campagnolo Record', null, ['AE2 Campagnolo']],
   [GAZELLE_RETAIL_1972, 'Crankset', 'Zeus Pista', 'Zeus Pista', null, ['Baanfiets H']],
+  // February 1973, printed p. 2. E.2 inherits the E.1 brakes and rims.
+  [GAZELLE_RETAIL_1973, 'Brakes', 'Universal 51', 'Universal Extra Mod. 51', 1080, ['E.1', 'E.1 (steel crankset)', 'E.2', 'E.2 (steel crankset)', 'AE2 Campagnolo']],
+  [GAZELLE_RETAIL_1973, 'Rims', 'Super Champion Professional', 'Super Champion 302 Professional', 9581, ['E.1', 'E.1 (steel crankset)', 'E.2', 'E.2 (steel crankset)']],
+  [GAZELLE_RETAIL_1973, 'Crankset', 'Stronglight 49D', 'Stronglight 49D', 1895, ['E.2']],
+  [GAZELLE_RETAIL_1973, 'Rear Derailleur', 'Campagnolo Record', 'Campagnolo Record', null, ['AE2 Campagnolo']],
   ['Gazelle general price list No. 59 (NL, April 1982)', 'Rear Derailleur', 'SunTour VX', 'SunTour Road VX RD-2200', 4774, ['Tour de l’Avenir', 'Sprinter Race']],
   ['Gazelle general price list No. 59 (NL, April 1982)', 'Rear Derailleur', 'SunTour Volante', 'SunTour Volante RD-2600', 4708, ['Tour Vitesse', 'Tour d’Italia', 'Tour de France Race']],
   ['1982 Peugeot (NL) catalogue', 'Brake Levers', 'Mafac Dural Promotion', 'Mafac Course 130, dural Promotion', 355, ['PBN 10']],
