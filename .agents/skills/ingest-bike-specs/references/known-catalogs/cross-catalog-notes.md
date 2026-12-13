@@ -1610,9 +1610,9 @@ On 13 December 2026 the live catalogue had 27 rows labelled `Groupset / Componen
 | 1594 | 1971 Gazelle AE2 Zeus, Dutch trade | 27661 · Zeus | Clement Criterium Cotone tyres known. Seek a labelled AE2 Zeus build sheet or contemporary test. |
 | 1605 | 1972 Gazelle AE2 Zeus, Dutch retail | 27820 · Zeus | Tubulars supplied. The illustrated folder covers several builds. |
 | 1614 | 1973 Gazelle AE2 Zeus, Dutch retail | 27947 · Zeus | Tubulars supplied. The Zeus advertisement and frameset options do not identify the installed parts. |
-| 367 | 1982 Bianchi Super Leggera, US | 6641 · Campagnolo Nuovo Record and Super Record | The model photograph and range specifications support individual equipment descriptions. |
-| 370 | c.1988 Bianchi C-4 Project, US | 6666 · Campagnolo C-Record | Both wheels have legible model markings. The crank and controls can also be described. |
+| 367 | 1982 Bianchi Super Leggera, US | 6641 · Campagnolo Nuovo Record and Super Record | Seven photographed or printed component descriptions added. |
+| 370 | c.1988 Bianchi C-4 Project, US | 6666 · Campagnolo C-Record | Seven photographed component descriptions added. Wheelset spec 6665 identifies both Ambrosio by Logos discs and links the front to 6951. |
 
-[Gazelle edition evidence](gazelle.md#ae2-zeus-equipment-search) · [Bianchi photograph review and proposed changes](bianchi.md#super-leggera-and-c-4-project-catalogue-photographs)
+[Gazelle edition evidence](gazelle.md#ae2-zeus-equipment-search) · [Applied Bianchi specifications and source photographs](bianchi.md#super-leggera-and-c-4-project-catalogue-photographs)
 
 For a subsequent pass on **partially specified** bikes, the Gazelle AE2 Campagnolo (1593, 1604, 1613) already has a Record rear derailleur and Universal 51 brakes. The 1982 Racetandem (1584) already has several component descriptions alongside its Galli group. A separate problem is identical group text copied into individual fields, for example Bottecchia Professionale 1345. Those cases need a comparison with what the bike catalogue actually specifies for each field.

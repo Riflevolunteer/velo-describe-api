@@ -3011,6 +3011,7 @@ const COMPONENT_OVERRIDES = {
     'shimano 600 ax': [{ from: 1981, to: 1984, id: 126 }], // Shimano GB-210 / BB-6200, 600EX
   },
   Cranksets: {
+    'campagnolo c record road crankset concealed fifth chainring fixing': [{ bike: 'C-4 Project', from: 1988, to: 1988, id: null }], // The photo identifies the crank family; the arm logo is indistinct.
     // Miyata 912: Shimano lists FC-6200 as LD with both 39T and 42T inner rings.
     'shimano 600exld 52x42 teeth 170mm alloy cranks': [{ bike: '912', from: 1979, to: 1979, id: 1793 }, { id: undefined }],
     'shimano 600 ex ld type alloy 52 x 42 teeth 170mm cranks': [{ bike: '912', from: 1982, to: 1982, id: 1793 }, { id: undefined }],
@@ -6656,6 +6657,10 @@ function isGeniusStrada(catalogue, bikeTitle) {
 // The CSV retains the catalogue cell. These scoped identifications add the
 // documented model to the stored spec without changing the printed source.
 const MAKER_SPEC_IDENTIFICATIONS = {
+  '1988 Bianchi catalogue': [
+    // Both C-4 discs bear the marking. The specimen for 6951 documents the front wheel.
+    { bikeTitle: 'C-4 Project', label: 'Wheelset', printed: 'Ambrosio disc wheels', value: 'Ambrosio by Logos front disc wheel with matching rear disc', id: 6951 },
+  ],
   '1971 Schwinn (US) catalogue': [
     // The lightweight sheets distinguish the standard road hubs and gearing.
     ...['Professional Road Racing Paramount (P13-9)', 'Deluxe Paramount (P15-9)'].flatMap(bikeTitle => [
@@ -7477,7 +7482,8 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
             }
             if (label === 'Rims') {
               const rimValue = normalizeForMatch(part.valueText);
-              if ((isGeniusStrada(catalogue, title) && rimValue === 'campagnolo shamal') ||
+              if ((catalogue === '1988 Bianchi catalogue' && title === 'C-4 Project' && rimValue === 'ambrosio disc wheels') ||
+                (isGeniusStrada(catalogue, title) && rimValue === 'campagnolo shamal') ||
                 (catalogue === '1991 Colnago catalogue' && C35_COLLECTIONS.includes(title) && rimValue === 'five spoke carbon fibre wheels')) {
                 // These catalogue entries describe complete wheelsets.
                 label = 'Wheelset';
