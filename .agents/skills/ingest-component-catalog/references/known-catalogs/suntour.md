@@ -1495,15 +1495,16 @@ Both pages specify skewers 50249177 and 50249179 for 126 and 130 mm,
 respectively. The catalogue weight for the 36H/126 mm version reads 448 g
 in 1990 and 445 g in 1991. The 1990 page also repeats 47539930 under
 the separate six-speed FH-GP00-6R. Use the model and speed count alongside
-this stock number. Live readback confirmed **11101** still carries only the
-1990 suffix and year, and **11102** is the separate six-speed record.
-The matching seven-speed entries support adding the 1991 suffix and
-attestation to 11101. The Europa 95 hub fitment still needs a view of its
+this stock number. **11101** covers the seven-speed freehub and **11102** covers the six-speed model. The Europa 95 hub fitment still needs a view of its
 rear interface. [Bottecchia comparison](../../../ingest-bike-specs/references/known-catalogs/bottecchia.md#europa-95-gpx-crankset-sprockets-and-hubs--2026-12-07).
 
 **Adjacent editions and database review, 13 December 2026.** Edition No. 89, printed p. 14, pairs rear hub HB-GP00-R (36H/126 mm stock 52619027) with a threaded FW-AL00-U7 freewheel. The 1990 p. 26 GPX table still lists that threaded hub and separately marks the seven-speed FH-GP00-7U freehub as new. The 1991 p. 20 photograph also shows the threaded hub and freehub separately. The 1992 road contents omit a GPX section, and the SL and Radius pages identify their seven-speed freehubs as FH-SL10-7 and FH-RA01-7. These pages establish 1990–91 catalogue coverage for 11101 without establishing its last production year. [1989 GPX plate](https://www.radiolabworks.com/bikes/catalogs/Suntour%201988%20%2389%20Components%20Catalog.pdf#page=15) · [1990 GPX plate](https://www.disraeligears.co.uk/site/00_main_images/suntour_bicycle_equipment_catalog_1990_-_page_26_main_image.jpg) · [1991 GPX plate](https://sscycleworks.com/galleries/bike-museum/SunTour-91-catalog-compressed.pdf#page=22) · [1992 road contents](https://www.equusbicycle.com/bike/suntour/catalog92/pdf/Suntour1992%20-%200011.pdf) · [SL](https://www.equusbicycle.com/bike/suntour/catalog92/pdf/Suntour1992%20-%200013.pdf) · [Radius](https://www.equusbicycle.com/bike/suntour/catalog92/pdf/Suntour1992%20-%200014.pdf).
 
-Prepared one guarded update to add FH-GP00-7 to the title and search text, extend the catalogue end year from 1990 to 1991, and distinguish the two catalogued weights in the description. The original source is 385. At review, 11101 and six-speed 11102 had zero linked bike specs. A read-only simulation of the title change across 127 loaded catalogues (25,939 specs) reproduced the same fourteen pre-existing Huret differences. Database application is pending.
+**Applied and verified, 13 December 2026.** Row 11101 now lists `SunTour FH-GP00-7U / FH-GP00-7, GPX (7-speed freehub)` for 1990–1991. The search text includes both codes. The description records the quick release, drilling, spacing and edition-specific weights above. The original source remains 385. Live readback confirmed the updated fields, the separate six-speed row 11102 and zero bike links to either hub. SQL replay changed zero rows. The comparison across 127 catalogues and 25,939 specs matched the pre-update result, with only the fourteen pre-existing Huret differences. The integrity report returned zero errors.
+
+To restore 11101, first verify that it still has the applied values and check for later bike links. Restore the previous end year 1990, title `SunTour FH-GP00-7U, GPX (7-speed freehub)`, search text `SunTour FH-GP00-7U GPX`, and description `7-speed AccuShift Plus freehub, 32/36H, 126/130mm, quick release, 448g (36H/126mm).`
+
+#### Command shifter 6268 restoration
 
 To reverse the component update, guard on the applied title, description, search text, dates and source. Restore `year_to` to 1990 and the prior text fields below. Restore the linked Axis spec to NULL before shortening the date.
 
