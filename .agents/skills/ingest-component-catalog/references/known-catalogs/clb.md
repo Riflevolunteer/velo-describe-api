@@ -133,10 +133,28 @@ Brazed or arc-welded bosses 18710-18714; sold with touring levers
 optional.` Both retired rows had brand 70, category 3, source 668 and
 NULL group, image and years. Verify the current values before restoring.
 
-Three 1984 specs read `CLB cantilever`: Peugeot PCA 10 **12167** and
-PCA 15 **13766**, and Motobécane Interclub front **22829**, which has a
-scoped NULL hold. Linking them to 603 needs each bike catalogue's own
-view of the brake.
+**Bike links applied 2026-12-14 on user request.** The 1984 French
+Peugeot brochure, p. 10, specifies `Freins CLB Cantilever sur tasseaux
+brasés` for PCA 10 **12167** and PCA 15 **13766**. The racks hide the
+brakes in its photos. The 1984 Motobécane UK catalogue, PDF p. 8, says
+"Front brake is a CLB Cantilever" for Interclub **22829**, and inset 4
+shows a trunnion arm on a brazed fork boss matching pp. 14–15. All three
+now link to **603**, under scoped 1984 generator overrides. The
+Interclub override previously held the spec NULL against the 1951
+Cyclotouriste **604**, which stays excluded. None of these sources shows
+the standard, MC or MB version. [Peugeot evidence](../../../ingest-bike-specs/references/known-catalogs/peugeot.md#1984-pca-10-and-pca-15-clb-cantilevers--applied-2026-12-14) ·
+[Motobécane evidence](../../../ingest-bike-specs/references/known-catalogs/motobecane.md#interclub-clb-cantilever-link--applied-2026-12-14).
+
+Validation: the generator comparison proposed exactly these three gains
+before application. The guarded updates affected three rows and zero on
+replay. Readback showed all three on 603 with sources 257 and 429
+unchanged. Afterwards the comparison across 127 catalogues and 25,939
+specs showed 0 gained, 0 changed and the same 14 pre-existing losses.
+The quality report stayed at zero errors with unchanged finding counts;
+603 has no dates, so the fitments add no date conflict. The updated
+regression test, which keeps 604 excluded, passes with all 14 suites. To
+reverse, set the three specs back to NULL and restore the Interclub hold
+to `id: null`. Then remove the PCA override.
 
 ## Course lever specimen 251 — 2026-12-06
 

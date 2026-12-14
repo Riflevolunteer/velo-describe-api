@@ -878,6 +878,20 @@ Peugeot linked after the pass: 1974 35/86, 1975 44/132, 1976 38/131, 1977 DE 71/
 ### Helicomatic freewheel links (2026-10-22)
 The 1982-84 Peugeot catalogues print "Maillard Helicomatic ..." where the DB rows (from the 1982 Maillard "Freewheels" catalogue, data_source 103) are titled "600 SH" / "700 SH", so the matcher never connected them. Freewheels overrides, ranged 1980-84 (the rows are dated 1982 only): Helicomatic 6-speed wordings, "6-speed SH 13-21" and the Helicomatic cassette -> 8131 600 SH (6 speed compact), the Maillard catalogue's "original equipment model"; Helicomatic 5-speed -> 8130; "Maillard 700 SH 13-14-15-17-19-21" (1983 NL PX 10 Du) -> 8132. The two 1984 Raleigh Helicomatic Gold / Silver cells took 8131 too. Back-fill only: 1982 FR 82 -> 84, 1982 NL 59 -> 60, 1983 NL 19 -> 21, 1984 FR 56 -> 67, 1984 GB 45 -> 51, 1984 Raleigh 116 -> 118. Plain "Maillard Normandy 6-speed 14-24" stays unlinked (the only 6-speed Normandy row is the Normandy Sport).
 
+
+### 1984 PCA 10 and PCA 15 CLB cantilevers — applied 2026-12-14
+
+Printed p. 10 of the French brochure specifies `Freins CLB Cantilever sur
+tasseaux brasés` for both the PCA 15 and the PCA 10. The racks hide the
+brakes in both full-bike photos and in the PCA 10 rack inset. The text names
+CLB's own catalogue designation, `Cantilever CLB`, and its brazed-boss
+mounting. At family level that identifies the CLB catalogue cantilever,
+now **603**. The clamp-mounted Utilitaire and the 1951 Cyclotouriste **604**
+do not fit. On the user's request, **12167** (PCA 10) and **13766** (PCA 15)
+were linked to 603 under a scoped 1984 generator override. The photos leave
+the standard, MC or MB version unidentified. [French brochure p. 10](https://labibleduvelocataloguespeugeot1.blogspot.com/p/peugeot-1984.html) (image 10) ·
+[CLB cantilever evidence](../../../ingest-component-catalog/references/known-catalogs/clb.md#promo-and-cantil-racer-specimen-comparisons--applied-2026-12-14).
+
 ## 1985 Peugeot — `1985_peugeot_spec.csv` (FR, data_source 308: 32 bikes, 437 specs, 31 linked)
 
 - Source: https://labibleduvelocataloguespeugeot1.blogspot.com/p/peugeot-1985.html (31 images proxied from

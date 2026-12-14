@@ -144,9 +144,17 @@ test('1984 Motobecane Eco portraits do not resolve the overlapping Duopar rows',
   assert.equal(matchComponent('Huret Club', [], null, 'Front Derailleur', 1984, 'City-Becane').component_id, 2379)
 })
 
-test('Interclub generic CLB cantilever remains unresolved after removing the page citation', () => {
-  const records = [{ component_id: 604, title: 'CLB Cantilever Sport 1951, Cyclotouriste', category: 'Brakes' }]
-  assert.equal(matchComponent('CLB cantilever', records, null, 'Front Brake', 1984, 'Interclub'), null)
+test('1984 CLB cantilever specs link to the catalogue cantilever, never the 1951 Cyclotouriste', () => {
+  const records = [
+    { component_id: 604, title: 'CLB Cantilever Sport 1951, Cyclotouriste', category: 'Brakes' },
+    { component_id: 603, title: "CLB Cantilever / Cantil' Racer (standard, MC and MB)", category: 'Brakes' },
+  ]
+  assert.equal(matchComponent('CLB cantilever', records, null, 'Front Brake', 1984, 'Interclub').component_id, 603)
+  for (const bike of ['PCA 10', 'PCA 15']) {
+    assert.equal(matchComponent('CLB cantilever on brazed bosses', records, null, 'Brakes', 1984, bike).component_id, 603)
+  }
+  assert.equal(matchComponent('CLB cantilever', records, null, 'Front Brake', 1984, 'Other'), null)
+  assert.equal(matchComponent('CLB cantilever on brazed bosses', records, null, 'Brakes', 1985, 'PCA 10'), null)
 })
 
 test('generic 1980-83 Super Record rear specs cannot select the atypical PAT. 80 specimen', () => {

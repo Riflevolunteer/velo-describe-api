@@ -1668,7 +1668,8 @@ Live readback confirmed that **23025** still links to **4705** under the wording
   copy of a rear name into the front slot. Mirage and Nomade do not name their
   front models, so no front spec was invented. Interclub retains CLB front
   cantilever (portrait p.8) and a combined rear spec for Weinmann 999 plus
-  Maillard drum; neither half receives a speculative component link.
+  Maillard drum; neither half receives a speculative component link. The front
+  was later linked to **603** on page evidence (2026-12-14, below).
 - Printed ambiguities preserved: `Cinelli Giro d’Italia 66` conflicts with
   Cinelli's 64/66 naming; `Stronglight D 9` is not silently changed to A9;
   Mt. Becane's fork is literally `Tandem type`; Super Mirage's table gives
@@ -1790,6 +1791,20 @@ Live readback confirmed that **23025** still links to **4705** under the wording
   to extend coverage into another decade, rather than on an assumed link rate.
 - This initial search made no CSV, SQL or DB changes; subsequent preparation
   and retained review files are recorded above.
+
+### Interclub CLB cantilever link — applied 2026-12-14
+
+PDF p.8 says the Interclub's "Front brake is a CLB Cantilever". Inset 4,
+captioned "Special tandem fork and cantilever brake", shows a cantilever
+arm on a brazed fork boss, with a round trunnion clamping the block-holder
+stem and the cable tail extending outward. That construction matches the
+CLB catalogue cantilever, now **603**, and not the clamp-mounted Utilitaire
+or children's systems. On the user's request, front spec **22829** was linked
+to 603 and the generator's scoped Interclub hold now names 603. The 1951
+Cyclotouriste **604** remains excluded. The PDF p.10 table says only
+`Cantilever front`. [Original PDF, p.8](https://velobase.com/CatalogScans/Motobecane/1984_Motobecane_catalog.pdf#page=8) ·
+[CLB cantilever evidence](../../../ingest-component-catalog/references/known-catalogs/clb.md#promo-and-cantil-racer-specimen-comparisons--applied-2026-12-14).
+Validation is recorded with the Peugeot links in the CLB notes.
 
 ## Pivo handlebar link — 2026-11-14, user approved
 

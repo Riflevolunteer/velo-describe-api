@@ -387,8 +387,10 @@ Leave the 1981 Rekord 748 stem and front/rear derailleurs (6525/6527/6528) and t
 
 - Citation cleanup applied and validated 2026-11-17: clean `Huret Duopar Eco` values for
   Super Mirage **22811** and City-Becane **23182** retain scoped NULL guards.
-  Interclub front **22829**, clean `CLB cantilever`, also stays NULL: maker and
-  construction do not identify **604**, the 1951 Cyclotouriste model. Mirage
+  Interclub front **22829**, clean `CLB cantilever`, never links to **604**, the
+  1951 Cyclotouriste model. Since 2026-12-14 it links to the catalogue cantilever
+  **603**, as do Peugeot PCA 10/PCA 15 **12167**/**13766**; see the
+  [CLB evidence](../../ingest-component-catalog/references/known-catalogs/clb.md#promo-and-cantil-racer-specimen-comparisons--applied-2026-12-14). Mirage
   hubs **22738** remain NULL; its p.7 caption names Maillard and front quick
   release without identifying a numbered hub. Page evidence belongs in the
   catalogue notes/ignored page column, independently of these link decisions.
