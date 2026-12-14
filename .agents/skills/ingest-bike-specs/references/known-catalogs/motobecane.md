@@ -490,6 +490,18 @@ listed IDs under the same bike, spec, source, label, wording and NULL-link
 guards. Remove the three 1980 US Team Champion holds and restore the
 previous 4061 brake override.
 
+**2026-12-14, photo and owner-report search.** Web searches found no
+published close-ups of an identified original 1980 US Team Champion. The
+[Pedalroom 1979 C5 entries](https://www.pedalroom.com/bike/motobecane-c5-team-champion-1979-44914)
+describe the European C5 and its Huret Success build. They cannot identify the US
+Campagnolo variants. One Bike Forums owner reports having 1978, 1980 and
+1982 Team Champions, in
+[thread 1090083](https://www.bikeforums.net/classic-vintage/1090083-motobecane-team-champion-history-help-needed-post19227542.html).
+That thread and the
+[ID-help thread 1218707](https://www.bikeforums.net/classic-vintage/1218707-motobecane-team-champion-id-help-print.html)
+return HTTP 403 to automated fetches, and the Wayback Machine was offline.
+Neither was read.
+
 ## 1979 US — loaded and validated 2026-11-18
 
 - [16-page PDF](https://www.bikecatalogs.com/download/3786); original [VeloBase scan](https://velobase.com/CatalogScans/Motobecane/1979_Motobecane_catalog.pdf). PDF p.16 explicitly introduces the1979 line; warranty effective July1,1978 is not the model year. US market supported by American-cyclist audience/CPSC on p.2 and US-state warranty wording on p.16. Source label `1979 Motobecane (US) catalogue`, countryUS, citation includes both URLs, year/market evidence and pages.
