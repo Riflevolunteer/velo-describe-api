@@ -90,6 +90,36 @@ The datasheet specifies black sprockets. Specimen 2213 has six dark sprockets an
 
 Sutherland's handbook describes grooves and pinched tooth sides on Sachs-Huret indexing freewheels. An oblique close-up of several teeth would show those features. Prefer a labelled 13–30T factory example or legible markings on the body of 2213 for the exact order. Live readback confirmed that 2213 has zero bike links and a stored 1980 date. The catalogue dates the order, and the specimen's date remains unverified. [Sutherland's, Sachs-Huret tooth design](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=187).
 
+#### Elysee 7 order-code search — 2026-12-14
+
+This read-only search found no coded AV 63.21 D or labelled
+`66 4690 647 001` freewheel. Web searches for the order numbers
+`63 1197 415`, `631197415`, `AV 63.21`, `66 4690 647` and `664690647`
+returned no matching page.
+
+The project's eBay Browse search covered the US, UK, German, Italian
+and French sites. It returned no front derailleur listed as Elysee or
+AV 63. The Elysee listings are rear derailleurs and cables. Three
+listings were checked against **2440**:
+
+- A new-in-box Sachs-Huret front has a forged body and solid cage,
+  unlike 2440's layout. Its box panels show only the generic `Front
+  Derailleur / Dérailleur avant / Kettenwerfer` text, with no order
+  label. [Listing](https://www.ebay.com/itm/291814740569) ·
+  [Box](https://i.ebayimg.com/images/g/39IAAOxyXWdQ8Sny/s-l1600.jpg).
+- A boxed Sachs Huret front has a cut-out cage, matching the pictured
+  cut-out fronts already ruled out above. [Listing](https://www.ebay.com/itm/146144872043).
+- A Rival double is identified by its seller as **AV 62.10D** with date
+  code `0887`. Its seller code and date give a comparison point for the
+  Rival family, not for AV 63.21 D. [Listing](https://www.ebay.com/itm/137975283983).
+
+No current listing names a 13–30T seven-speed RGS freewheel. The only
+13–30T Sachs-Maillard listing is a six-speed.
+
+Live readback found **2440** titled `Sachs Huret ARIS Rival`, 1989–NULL,
+with two bike links, and **2213** titled `Sachs Maillard`, 1980–1980,
+with no links. No DB change.
+
 ### Rival 6000 and the later Sachs 6000
 
 The specimen behind **4394** has the blue `SACHS 6•••` outer link and a short cage. Its VeloBase record says mid-1990s, while the live row stores 1990–1990. The **Rival 6000 Sport 53.01D** specimen is a different short-cage configuration with Sachs-Huret markings, hex-head pulley bolts and a `3690` stamp. It has no exact live match. The March 1993 order table below establishes the code under Sachs 5000 Sport. The earlier Rival branding and the date of 4394 still need separate evidence. [4394 specimen](https://velobase.com/Pages/ViewComponent.aspx?ID=15129023-84F3-4CEB-A853-09E25E9BDF0C) · [Rival 6000 Sport specimen](https://www.disraeligears.co.uk/site/sachs-huret_rival_6000_sport_5301d_derailleur.html).
