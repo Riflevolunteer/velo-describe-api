@@ -415,6 +415,46 @@ variant unverified. No source in this pass expands the A9H suffix or
 identifies the 1989 locknuts. The generator comment's expansion of
 `H` as `Headset` remains unverified. Read-only review.
 
+### Later catalogue and A9H specimen hunt — 2026-12-14
+
+This read-only hunt looked for a 1987–89 Stronglight catalogue and for
+A9H specimens. It found neither a dated post-1986 maker catalogue nor
+any other source naming A9H.
+
+- **Maker catalogues.** The blog's Stronglight pages run 1958, 1974,
+  1978, 1980, 1982, 1984 and 1986. VeloBase's Stronglight index lists
+  1958, no. 24 (1978), no. 26 (1982), no. 27 (1984) and the undated
+  `Stronglight_1980s.pdf` as "Stronglight Catalog (mid-late 80's?)".
+  [VeloBase index](https://velobase.com/Pages/Resources/CatalogScans.aspx?Brand=afe15a8a-0e14-4f7c-9694-8db17db88e12).
+- **VeloBase's "1987 Stronglight catalog".** The A9 pages for **3112**
+  and **3113** say the A9 appears in "the 1984, 1986, and 1987 Stronglight
+  catalogs", with the locknut marked `Stronglight` only. The B10 page
+  says the B10 is absent from the 1987 catalogue. VeloBase neither links
+  nor titles a 1987 edition. Its content matches the undated
+  *Les voies de la performance* brochure (source **194**), which lists
+  JD A9, omits the B10 and shows `STRONGLIGHT` on the locknut. The
+  "1987" citation most likely refers to that brochure. It is not an
+  independent 1987 source. Its date is the contributor's attribution,
+  so source 194 keeps its 1985 floor.
+  [France-marked A9](https://velobase.com/Pages/ViewComponent.aspx?ID=258187ab-51e4-4370-940f-4dd06a434d4c) ·
+  [Spidel-marked A9](https://velobase.com/ViewComponent.aspx?ID=C91D7284-2D32-4473-B5A1-29D41568EB13) ·
+  [B10](https://velobase.com/ViewComponent.aspx?id=7fd2b402-3de2-4b94-a0ef-98a0235165f7).
+- **UK Aravis is out of scope.** Peugeot's UK 1988 *Professional Range*
+  page, posted by an owner who restored a 1988 Aravis to it, gives a
+  Shimano 105 headset for the Aravis Racing (PXSHW / PXSBW). UK-market
+  Aravis specimens therefore cannot stand in for the French W-suffix
+  PG 10B W Aravis with A9H. The second 1988 Aravis thread on Retrobike
+  documents a non-original rebuild with a Tange Falcon headset.
+  [Owner thread with brochure page](https://www.retrobike.co.uk/threads/peugeot-aravis-1988.497331/) ·
+  [Rebuild thread](https://www.retrobike.co.uk/threads/1988-peugeot-aravis.178887/).
+- **Forums.** Web searches of Tonton Vélo and Vélo Vintage Agogo for
+  `A9H` returned only general A9 threads. A Bike Forums thread on
+  Stronglight needle-bearing headsets (1137326) returned HTTP 403.
+
+Live readback on 2026-12-14 confirmed **14765** (`Stronglight A9,
+alloy`), Savoie **17504** (`Strong-Light A9H`) and Cyclo **17693**
+(`Strong-Light A9`) still link to **3112**. No DB change.
+
 ## Stronglight "Les voies de la performance / The road to performance" brochure (12 pages, c. 1985-89, VeloBase archive)
 
 - `data_source` 194, label `Stronglight "Les voies de la performance"
