@@ -1441,6 +1441,28 @@ Image 2 of the factory scan served at 960 px even via the larger image URL. The 
 
 On 2026-12-07 the alternate sources linked by the 1978 Barcellona forum thread yielded a French sales sheet with Super Course, Super Course Or, Super Léger and Champion du Monde, and a separate US specification sheet with a Vespa of America 1980 copyright. Neither sheet identifies the Italian `00.4.02` model. The BDC-MAG attachment still returned HTTP 403. Live spec **12484** for bike **721** remains unlinked. [French sales sheet](https://i.servimg.com/u/f18/19/21/53/78/img10.jpg) · [1980 US specifications](https://i.servimg.com/u/f18/19/21/53/78/pg410.jpg) · [Forum source lead](https://www.bikeforums.net/classic-vintage/1052705-intro-1978-bianchi-specialissima-supercorsa-barcellona-info-catalog-request.html).
 
+**2026-12-14, specimen comparison and alternate scan search.** Photo 4 in
+the Ricardo listing for a Bianchi described as a 1978 Barcellona shows a clamp-on
+changer with a continuous outer cage and silver linkage. That construction
+matches the solid-cage 1052/1 pattern on **2297**. The four-hole **2295** and
+three-hole, black-link **2313** have distinct features. The listing describes
+the group as first-generation Super Record with Patent '78 and gives no
+provenance for the front changer. The photo documents the fitted specimen and
+gives a comparison for a future factory image. It does not establish a 1978
+fitment or extend 2297's recorded 1970–77 range. [Specimen listing](https://www.ricardo.ch/de/a/bianchi-specialissima-%27barcellona%27-1978-rh-55-1324989770/) ·
+[Drivetrain photo](https://img.ricardostatic.ch/images/e2009e5b-4d2d-41e2-9fec-904dde4dfb68/t_1800x1350/bianchi-specialissima-barcellona-1978-rh-55) ·
+[Campagnolo construction comparison](../../../ingest-component-catalog/references/known-catalogs/campagnolo.md#early-super-record-front-fitments-and-dates--2026-12-06).
+
+The unscaled Blogger image is still 960 × 960 px. The portrait and inset
+both leave the outer cage openings indistinct. The Wool Jersey-derived PDF
+and its Postimage repost linked from Bike Forums were unavailable, and the
+Wayback availability API returned no capture for those download/gallery URLs
+or for the BDC-MAG PDF attachment. Seek a fresh scan from print, the original
+Wool Jersey download from a holder, or a Bianchi parts list for `00.4.02`.
+Live readback confirmed `Campagnolo Super Record`, source 263, bike 721,
+spec 12484, with a NULL component link. [Wool Jersey PDF lead](https://www.bikeforums.net/classic-vintage/576336-bianchi-rekord-745-restoration.html) ·
+[Postimage repost lead](https://www.bikeforums.net/classic-vintage/945576-vintage-bianchi.html).
+
 ## 1978 Regina chain identities — 2026-11-17, applied and validated
 
 Re-read the [original catalogue](https://labibleduvelocataloguesbianchi.blogspot.com/p/bianchi-1978.html):
