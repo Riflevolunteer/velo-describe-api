@@ -317,6 +317,17 @@ for the Dutch builds. [Maillard front plate](https://www.icenicam.org.uk/library
 [Rear plate](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_catalogue.pdf#page=15) ·
 [Peugeot dealer catalogue index](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogues.htm).
 
+On 2026-12-14, a further search for the Peugeot hub numbers alongside
+Maillard codes found no parts cross-reference or period model-specific view.
+The previously noted [PR 10 specimen discussion](https://forum.tontonvelo.com/viewtopic.php?t=20583)
+includes the owner's observation that its hubs have plain aluminium dust caps
+like the Maillard plates and no engraving beyond Normandy. The bike's year and
+original wheel fitment are not established by that discussion; it cannot
+verify the Dutch catalogue builds or distinguish the candidate records. It
+does show that a generic Normandy shell marking alone may not identify a
+model. Seek a coded parts key or a published model-specific view showing a
+feature independently established to distinguish the candidate hubs.
+
 **Applied and validated on user approval.** The [1979 distributor's p. 12](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf#page=4)
 illustrates solid axles in the 460 g and 300 g listings used for
 **3391**. The original [3391 specimen](https://www.velobase.com/CompImages/Hubs/B5828397-23EF-4BC8-8D0F-EF4F3277379B.jpeg)

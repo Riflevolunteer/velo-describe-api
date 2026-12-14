@@ -1049,6 +1049,8 @@ The 1991 entry in MTB Timeline points to the Fantastic with Deore DX. Ebykr’s 
 
 FANTAmtb lists a complete run of the Italian magazine *Tutto Mountain Bike* from 1989 and describes member access to historical issues and articles. Its public archive page gives no issue or page for the Superlativ. A 1991 M11 review or advertisement could identify the RD-M735 cage by the spacing between pulley centres, distinguish BR-M732 from BR-M734 by the brake arms, or show the pedal body clearly enough to distinguish PD-M730, PD-M735 and PD-M737. Each detail can resolve its own spec independently. [Publisher’s archive and access details](https://www.365mountainbike.it/fantamtb/contenuti-storici-tutto-mountain-bike-365mountainbike/).
 
+On 2026-12-14, a public search for the Superlativ in 1991 Italian magazine coverage did not locate a review or coded build sheet; the FANTAmtb archive's public page does not expose the 1991 issue contents, so those issues have not been checked. A separate lead is the [2014 periodicals catalogue of Biblioteca Civica U. Pozzoli, Lecco](https://diazilla.com/doc/273202/catalogo-generale-periodici): its Bici da Montagna entry lists paper holdings from 1990–2002 with gaps, without identifying individual issues or their contents. Confirm current holdings and inspect available 1991 issues for an M11 review or advert. Neither the holding nor the search results establish fitment; retain the three NULL links pending qualifying evidence.
+
 ### 1991 catalogue-wide component link review — 2026-11-29
 
 Source **377**, bikes **1163–1184**. Live baseline was 157 links across 351
