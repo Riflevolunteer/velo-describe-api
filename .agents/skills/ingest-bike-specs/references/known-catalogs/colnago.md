@@ -724,10 +724,11 @@ saddle 12895's `year_to` to 1987 and description to
 
 The complete-bike pages print only `Campagnolo Super Record`. The frameset
 pages of the same catalogues specify a brazed-on front derailleur boss for each
-frame below. The wording is the same in all four languages: `attacco
-deragliatore saldato`, `front derailleur brazeon boss`, `patte de derailleur
-avant brasée` and `Anlötsockel für Umwerfer`. Campagnolo No. 18 (December 1986)
-lists the clip-on 0104010 as standard and the braze-on **0104011** as an
+frame below. The catalogue wording includes `attacco deragliatore saldato`,
+`front derailleur brazeon boss`, `patte de derailleur avant brasée` and
+`Anlötsockel für Umwerfer`. The English block on the 1986 Master frameset page
+omits the mount, which is specified in Italian, French and German.
+Campagnolo No. 18 (December 1986) lists the clip-on 0104010 as standard and the braze-on **0104011** as an
 option. A frame with a brazed-on boss takes the braze-on changer, so the
 previous clip-on links to **2313** contradicted the maker's frame specification.
 The specs below now link to **7012** `Campagnolo 0104011, Super Record
@@ -758,6 +759,20 @@ The specs below now link to **7012** `Campagnolo 0104011, Super Record
     PDF. The four Steel Vintage Master Krono specimens, read from Wayback copies
     because the live site returned 503, are 1988, c. 1991 Olympic, late-1980s
     Ghibli and 1994–95 builds. None is a 1986 frame.
+  - **Catalogue scan comparison, 2026-12-14.** The [2velo original image](https://2velo.com/wp-content/uploads/2016/03/colnago-19860009.jpg)
+    and the [Tubi rinforzati copy](https://tubirinforzati.wordpress.com/wp-content/uploads/2013/01/colnago_19860009.jpg)
+    reproduce the same p. 9 photograph at 1024 × 723 pixels. Enlarging the
+    lower seat-tube area leaves the interface between the changer and the
+    tube indistinct. Campagnolo No. 18, pp. 23–25, shows the features to look
+    for in a new copy: the encircling clip 7182025 on 0104010 (2313), or the
+    single fixing screw 7350115 against the frame boss on 0104011 (7012).
+    Colnago's own [1986 Master catalogue download](https://a.storyblok.com/f/263970/1685x1167/a79c2411e3/master-catalog-1986.jpg)
+    is a sharper scan of the standard Master frameset page (p. 19). The
+    [factory Master Crono history](https://a.storyblok.com/f/263970/x/36045c6712/colnago-master-krono.pdf)
+    covers 1986–90 and describes the shaped seat tube without specifying the
+    derailleur mount for 1986. Live readback confirmed source 142, bike 302,
+    spec 5530, `Campagnolo Super Record` linked to 2313. Its mount remains
+    unverified. Source 285 independently supports 7012 on 1987 spec 13130.
 - The shared Super/Superissimo complete-bike portrait (1987 scan 17) is too
   small to show the mount. The frameset text settles it without the portrait.
 
