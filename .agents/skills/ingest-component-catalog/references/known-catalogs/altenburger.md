@@ -128,3 +128,19 @@ Two records bear on this item:
 | --- | --- |
 | **1469**, inventory 2449, Hörmann, archive year 1961, 72 pp., Heinz Fingerhut | A later printing of the same Hörmann catalogue. Its Kowalit tyre page (scan 37) cites Täve Schur's 1959 amateur road world title, so it was printed in 1959 or later. Printed p. 62 still refers to "Hauptkatalog 1953". Printed p. 6 has the same Altenburger caliper and lever plate as the ebykr copy (visually confirmed in the preview). The recognised text of the gear page has the same S/O 500, Modell R and Weltmeister 567 listing. Its hub pages have no Altenburger. The 68-page ebykr copy lacks the Kowalit page and is a different, earlier printing. |
 | **1796**, inventory 2776, Galaxe folding bicycle leaflet, archive year 1994, 2 pp., Gerd Böttcher | The specification gives **Vorderrad-Nabe: Altenburger mit Industrielagern** (front hub with sealed cartridge bearings), with a Sachs Pentasport rear. The text cites *Radfahren* 3/93, so the leaflet dates from 1993 or later. Visually confirmed. This attests a sealed-bearing Altenburger front hub in the 1990s, but it does not identify high-flange **3178** or cassette **3177**. |
+
+## Hörmann 1959-or-later end years — applied 2026-12-14
+
+Velopedia record **1469** is the later Hörmann printing described above. Previews and recognised text were fetched with the user's approval, for this record only. It is registered as source **670** `Hans Hörmann racing catalogue (1959 or later; Velopedia 1961)`, country DE. Velopedia dates it 1961 in a revision note, citing the "new" Huret Allvit. The firm lower bound is scan 37's Kowalit page, which cites Täve Schur's 1959 amateur road world title (visually re-checked).
+
+Scan 8 (printed p. 6) was read at preview resolution, 567 px. It has Modell RI and SI drawn on the Mod. 1 caliper (0601–0603c, 0610–0612), T II (0604–0606) and T III (0607–0609). The levers are 123/ST 0613, 123/L 0614, 123/OT or OR 0615, 123/SR 0616, 123 R/pol. 0617 and 123 R/Gi 0618. Note: the II and III models take the ST, SR, L and OT/OR levers at no extra charge, and the R/Gi and R levers cost extra.
+
+| Rows | Change | Previous value |
+| --- | --- | --- |
+| 515, 13116–13120 | `year_to` NULL → **1959**, source 644 → **670** | `year_to` NULL, source 644 |
+
+`year_from` stays NULL because the earlier ebykr copy (source 644) is dated only by its host. T II 13103 and T III 13104 already end in 1960 (Kruse) and are unchanged.
+
+**Held:** 4061 S/O and shifters **13129** (514) and **13130** (643). The recognised text of scan 48 has the Altenburger gear page: "Die erprobte Altenburger-Sportschaltung … 500 4401", "Dito mit Drehgriff", "600 Modell R 4402" and "Typ Weltmeister 567 Grundschaltung, Ersatzteile wie S/O". No 514 or 643 shifter code is legible in that text. Previews for this record stop at scan 40: scan 39 is printed p. 35 and scan 40 is the back cover. Requests for later preview batches return `false`, so the gear page image cannot be reached.
+
+**Validation:** readback matched, and replaying the SQL affected 0 rows. The quality report shows 0 errors and the same totals before and after; the six rows' missing-dates findings now show only the NULL start. The link comparison was unchanged: 25,939 compared, 0 gained, the same 14 losses. All 14 test suites passed. To reverse, set `year_to` NULL and `source_ref` 644 on the six rows where they still read 1959 and 670, then delete source 670 if nothing else references it.
