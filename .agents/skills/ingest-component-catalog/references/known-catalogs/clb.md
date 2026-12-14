@@ -62,6 +62,53 @@ The Professionnel 843 lever appears in both sources (12056 anodised and 12057 po
 
 **Validation:** readback matched all 20 rows and both sources. Replaying the SQL affected 0 rows. The quality report shows 0 errors before and after. Its only new review findings are the missing years on the seven new rows, and the renamed 11709 carries its existing one. The link comparison was unchanged: 25,939 compared, 0 gained, the same 14 losses. CLB near-pair duplicates: 0. All 14 test suites passed. To reverse, restore the previous values above under guards on the new text, and delete 13147–13153 if they still have no links. Delete sources 668/669 only if no row references them.
 
+## Promo and Cantil' Racer specimen comparisons — proposed 2026-12-14
+
+**594 is the Promo, not the Compact.** The 1984 catalogue's Compact
+(printed p. 3, **640**) has a hollow pin adjusted from the front, a
+black CLB cap 18507 and rear fixing screw 18051 into the hollow pin.
+The Promo (p. 4, **13147**) instead lists front and rear fixing pins
+18036/18038 with nylock nut 30217, concave washer 30508, a zamak
+cable adjuster 18111 and a black CLB self-adhesive plate 18505 on the
+arm. The VeloBase specimen behind **594** shows a through-bolt with a
+nylock nut and washers at the rear, a plain adjuster with black
+release device and the oval CLB plate on the front arm. Its measured
+225 g pair is about 112 g per caliper, near the Promo's 110 g rather
+than the Compact's 100 g. The Super Professionnel levers and natural
+hoods photographed with it match set 10139 as well as Compact set
+10118, so the levers explain the VeloBase name but not the caliper.
+A pending VeloBase report on the same page also says the photos show
+the Promo. [Catalogue p. 3](https://labibleduvelocataloguesclb.blogspot.com/p/clb-1984.html) (scan 6) ·
+p. 4 (scan 7) · [594 specimen](https://velobase.com/Pages/ViewComponent.aspx?ID=9725C3C7-21E7-47F5-8729-DE740C768772) ·
+[Rear view](https://velobase.com/CompImages/Brakes/E225AFDC-FF6F-4DD8-988F-A64D75C460FF.jpeg) ·
+[Front view](https://velobase.com/CompImages/Brakes/4190C8E3-2A4B-4AE2-80CE-CE04FAB42896.jpeg).
+
+**603 matches the catalogue cantilever.** The VeloBase page for **603**
+now renders, with eight photos of a boxed `CANTIL' RACER` set under
+the CLB laurel logo. The photo on printed p. 14 (scan 17) shows the
+same construction as the specimen: a three-lobed straddle yoke with a
+central hex bolt, hooked cable ends on the arm tails, round trunnions
+clamping the block-holder stems, black studded blocks in alloy holders
+and coil springs at the pivots. The p. 15 parts list names the blocks
+`RACER 40 mm`. The photos do not separate the standard, MC and MB
+versions, which **13149** already covers together. Neither row has a
+date, so the merge moves no year bound. The specimen's own date
+remains unknown. [Catalogue p. 14](https://labibleduvelocataloguesclb.blogspot.com/p/clb-1984.html) (scan 17) ·
+p. 15 (scan 18) · [603 specimen](https://velobase.com/Pages/ViewComponent.aspx?ID=6C5F82F8-118A-45F3-829D-5306EA1ABD1B) ·
+[Box and parts](https://velobase.com/CompImages/Brakes/BF7CEC1D-3064-453D-AAB4-03BC9BA2E3F0.jpeg) ·
+[Assembled arms](https://velobase.com/CompImages/Brakes/F6D3C223-3C1C-42FF-9338-4A857694160E.jpeg).
+
+**Proposed merges, awaiting approval.** Keep the older stable IDs.
+Retitle **594** `CLB Promo` with source 668, the catalogue description
+and the measured pair weight, and retire **13147**. Retitle **603**
+`CLB Cantilever / Cantil' Racer (standard, MC and MB)` with source 668
+and the catalogue description, and retire **13149**. 594 keeps its
+VeloBase 1980–1980 bounds. Live readback found zero bike links on all
+four rows and no generator overrides naming them. Three 1984 specs
+read `CLB cantilever`: Peugeot PCA 10 **12167** and PCA 15 **13766**,
+and Motobécane Interclub front **22829**, which has a scoped NULL hold.
+Linking them would need each bike catalogue's own evidence.
+
 ## Course lever specimen 251 — 2026-12-06
 
 The full specimen entry explicitly gives CS2 and cites a 1975 CLB catalogue. The pair and close-ups show swept blades with upturned tips, a separate clamp band, a slotted clamp fastener and the CLB mark. The 1951 advertisement draws the Course C.S.2 with an upturned blade, a pivot near the projecting clamp and a curved blade shoulder. It draws the Route Spéciale RS2 separately. The January 1957 list, p. 5, distinguishes the raw CS1 and polished CS2 by finish. These sources support retaining 251 as the Course family specimen and recording the contributor’s CS2 identification. No photographed CS2 stamp or evidence of the specimen’s original finish was found. A second generic Course record would duplicate the family already represented. The 1975 lever plate cited by the contributor is the next specific lead for the finish and hardware comparison. Superseded on 2026-12-14: the plate is recovered below. [Original listing](https://www.velobase.com/Pages/ViewComponent.aspx?ID=9AD05B7C-4BE2-4BF8-92E9-1DD0DE65A76B) · [Clamp and pivot](https://www.velobase.com/CompImages/BrakeLevers/07A687F1-851E-47B8-A8D6-69E4389627DC.jpeg) · [1951 maker advert, p. 50](https://ebykr.com/wp-content/uploads/2026/11/ebykr-1951-lofficiel-clb-11-advertisement-nouveautes-p50-scaled.webp) · [January 1957 catalogue](https://forum.tontonvelo.com/viewtopic.php?t=50662).
