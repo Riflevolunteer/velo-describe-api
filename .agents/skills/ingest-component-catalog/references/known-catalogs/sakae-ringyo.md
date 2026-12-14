@@ -309,6 +309,10 @@ Giant's German 1994 specification table pairs the COS-350 stem with the Dia-Comp
 
 Klein's 1996 component table specifies a 1⅛-inch Dia-Compe SA-2 on the Pulse II. This independently supports the proposed 28.6 mm fit for the Giant builds. Giant gives no steerer diameter, and the factory COS-350 table still prints 26.8 mm. A loose black Duo stem photographed from the side shows the casting marks `SAKAE JAPAN` and `90`. Both COS models came in 90 mm, and this view shows neither a model code nor a diameter measurement. Live readback confirmed that 12845 retains the qualified diameter wording and that neither Duo record (12844/12845) has a bike-spec link. [Klein, printed p. 32](https://www.mtb-kataloge.de/Bikekataloge/PDF/Klein/Klein1996.pdf#page=34) · [Loose stem](https://www.mtb-news.de/forum/attachments/1716932252918-jpeg.1937011/) · [SR model and extension table](https://www.mtb-news.de/forum/attachments/sr-sakae-stems-mtbs-1994-mit-duo-aus-suntour-katalog-jpg.1937325/).
 
+### Duo 10 on the 1994 Diamond Back Response Sport — 2026-12-14
+
+Ed Pavelka’s March 1994 *Bicycling* road test of the Diamond Back Response Sport specifies a **1⅛-inch (28.6 mm) Dia-Compe AheadSet** in the component box and names the **SR Duo 10** stem in the right-hand column. The tested 20-inch bike had a 130 mm stem and a RockShox Quadra 10 fork. This confirms a 28.6 mm Duo 10 fit in 1994 and rules out the 25.4 mm COS-300 for that test bike. Among the two Duo 10 versions in SR’s 1994 manual, this points to COS-350 and further supports reading its printed 26.8 mm outer diameter as a transposition. The test gives the family name only. A measurement on a coded COS-350 or an original Giant catalogue fitment would verify the model-to-diameter cross-reference directly. [*Bicycling*, March 1994, printed p. 82](https://cimg9.ibsrv.net/gimg/bikeforums.net-vbulletin/1440x2000/bicycling_mar_1994_buyers_guide_road_test_diamond_back_response_sport_p82_75p_bbefb6d142b40d8d2c3f54d036fd5776cb5d37c4.jpg).
+
 ### 1988 Nashbar CTS component listing — 2026-12-03
 
 [Bike Nashbar Spring 1988, p. 52 item N](https://drive.google.com/file/d/1a93988JbJO2Sn9v8pOBZB5U4Z4plTAdh/view#page=52),
