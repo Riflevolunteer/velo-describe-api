@@ -33,6 +33,34 @@ A photographed pair with a Sansin box has polished shells, an oval seal-system m
 
 Cannondale's 1991 U.S. SM400 table separately lists sealed, chromoly-axle **Sansin CE-60** hubs and a seven-speed **SunTour Accushift Plus** freewheel. It supplies no hub dimensions. On the 1994 SunTour XC-Sport MD page, the Joytech/Shimano footnote is keyed specifically to the separate `FH` row for compatible rear freehubs. The coded front row has no supplier attribution. The standard XC-Sport page's coded threaded rear also has no supplier attribution or legible shell stamp. The documented configurations remain distinct and the OEM for each SunTour hub remains open. Live readback confirmed **9007** carries 32/36/40H and 1987–1992, and **12793** carries 32/36H and 1994. [Cannondale SM400, printed p. 20](https://vintagecannondale.com/year/1991/1991.pdf#page=20) · [SunTour XC-Sport MD, printed p. 16](https://www.radiolabworks.com/bikes/catalogs/Suntour%201994%20%28SR%20Suntour%29%20Bicycle%20Equipment%20Sales%20Manual.pdf#page=18).
 
+#### HB-CE60 specimen and OEM search — 2026-12-14
+
+This read-only search found no coded HB-CE60 specimen or OEM key.
+Web searches for `HB-CE60` returned only SpokeMaster's spoke-length hub
+list, which files HB-CE60 under XC Sport and XR100. It gives neither
+the supplier nor a shell marking. A Japanese-language search returned
+nothing. Search snippets from Bike Forums posts (not read in full) say
+that 1980s SunTour hubs were rebadged Sanshin/SunShine hubs. Those are
+owner claims without a parts key, and none names HB-CE60. [SpokeMaster hub list](https://www.spokemaster.com/Hubs) ·
+[Forum post on rebadged hubs](https://www.bikeforums.net/9874093-post3.html).
+
+The project's eBay Browse search covered the US, UK, German, Italian
+and French sites. Searches for `HB-CE60` and `suntour CE60` returned no
+hub listing. Every current XC Sport hub listing is the earlier
+**high-flange** XC Sport. Sellers give 100 mm front and 126 mm rear
+spacing, 36 holes and the shell legend `SUNTOUR XC SPORT SEALED SYSTEM
+JAPAN`, with no maker stamp in the photos or text. Those hubs are a
+different generation from the small-flange 130/135 mm HB-CE60 in the
+1994 manual. Their `SEALED SYSTEM` legend is a lead to Sansin's sealed
+option, not evidence of HB-CE60's maker. [NOS high-flange front](https://www.ebay.com/itm/257795947820) ·
+[Shell legend photo](https://i.ebayimg.com/images/g/ossAAeSw~2dqxpdv/s-l1600.jpg) ·
+[Wheelset with 126 mm rear](https://www.ebay.com/itm/128085088964).
+
+Live readback found three relevant rows: **9007** (Sansin CE-60/CE-60S,
+1987–92), **12793** (HB-CE60, 1994) and the 1987–88 small-flange bolt-on
+XC Sport 7000 / RH-5000 row **7857**. None of them records a high-flange
+XC Sport. The OEM question for 12793 remains open. No DB change.
+
 #### HB-CE60 wheelbuilding measurements — applied 2026-11-28
 
 The [front](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=254) and [rear](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=262) Sutherland's tables name the HB-CE60 directly, so the wheelbuilding measurements can be recorded independently of the OEM question. The rear dimensions apply to the listed 135 mm seven-speed version. Live **12793** currently records 32/36 holes and the 100 mm front and 130/135 mm rear spacings from source 583, with zero bike links.
