@@ -1907,6 +1907,17 @@ Project 5 described as original with a clear cassette view.
 [Yobicycle specifications](https://www.yobicycle.com/mountain-bike/bianchi-project-5-49395/specs) ·
 [Bike Index 404182](https://bikeindex.org/bikes/404182).
 
+**Price-sheet lead, 2026-12-14.** In a 2016 Bike Forums thread, member
+T-Mar reported sending information from Bianchi 1990, 1992 and 1993 price
+sheets for the Project 7. The post names price, component group and tubing,
+but does not reproduce the sheets or say whether they cover the Project 5
+or specify its cassette. The sheet's contents and current availability need
+verification. A separate Project 5 thread describes a modified bicycle
+whose year is uncertain and repeats BikePedia's uncoded specifications, so
+it does not distinguish HG50 from HG70. Live readback confirmed 1774 still
+links to 1195 and chain 1775 to 7574. [Price-sheet lead, post 7](https://www.bikeforums.net/classic-vintage/1085158-bianchi-usa-catalogs-1991-1995-a.html) ·
+[Project 5 discussion](https://www.bikeforums.net/classic-vintage/1076504-bianchi-project-5-a-printthread.html).
+
 ## 1993 Europa / Nyala cassette links — 2026-11-09, user approved
 
 - Specs **1570** Europa `Shimano Hyperglide 13-28T 7-speed` and **1723** Nyala `Shimano Hyperglide black 13-30T 7-speed` -> **1195 Shimano CS-HG50**. Group-based identifications: Europa has Altus A10, Nyala C10, both list CN-HG50 chains; Shimano's 1993 p. 73 explicitly specifies CS-HG50 for both groups. The Bianchi spec text itself does not print CS-HG50. Added bike-specific 1993-only overrides; no CSV values/labels or component dates changed.

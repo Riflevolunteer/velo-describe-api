@@ -219,6 +219,17 @@ and pedals **3721** were linked. [Bottecchia p. 4](https://ebykr.com/library/bot
   distinguish the options. [1989 brochure, scans 6 and 7](https://www.disraeligears.co.uk/site/campagnolo_-_xenon.html) ·
   [January 1991 catalogue, p. 2](https://ebykr.com/library/campagnolo-catalog-1991/#p2).
 
+**Service comparison, 2026-12-14.** Sutherland's sixth-edition indexing
+table pairs the seven-speed Xenon derailleur and blue Syncro insert with a
+Campagnolo-approved Regina 90-S seven-speed freewheel. Its footnote locates
+the approval mark, a C in a diamond, inside the threaded portion that screws
+onto the hub. A photo of a removed, traceably original cluster's inboard
+mounting surface could distinguish that threaded assembly from a splined
+cassette and check the mark. This compatibility reference does not establish
+which cluster Bottecchia fitted. Live readback confirmed **27337** and
+**27338** each retain `Campagnolo Xenon`, source 629 and NULL links.
+[Sutherland's sixth edition, indexing table, PDF p. 183](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=183).
+
 **Applied on user approval, 2026-12-07.** Registered the June 1989 US
 Xenon brochure as source **637**. Added the **12979** Xenon front
 derailleur family and **12980** F221 Syncro levers. Spec **27332** now
