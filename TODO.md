@@ -46,7 +46,7 @@ Reopen these when the specified material becomes available. Compare markings, co
 
 - **1980 Motobécane Team Champion (US), brakes and derailleurs (24024/24026/24027).** Seek a US build sheet or published close-ups identifying the 4061 caliper revision, Nuovo Record front band and cage, or rear spring and rivets. [1980 source and audit evidence](.agents/skills/ingest-bike-specs/references/known-catalogs/motobecane.md#team-champion-campagnolo-variant-check--2026-12-11).
 
-- **Campagnolo seven-speed cassette (1183).** Seek a 1990–91 seven-speed order sheet or factory end label with the complete 14–26T sequence and set code, or photographs of the loose sprockets showing their markings and splines for comparison. [Specimen and catalogue comparison](.agents/skills/ingest-component-catalog/references/known-catalogs/campagnolo.md#seven-speed-cassette-1183-and-the-xenon-attribution--2026-12-09).
+- **Campagnolo seven-speed cassette (1183).** Seek a factory end label with the complete 14–26T sequence and set code, or face-on photographs of the loose sprockets showing their markings and splines for comparison with the eight-speed tables. [Specimen and catalogue comparison](.agents/skills/ingest-component-catalog/references/known-catalogs/campagnolo.md#seven-speed-cassette-1183-and-the-xenon-attribution--2026-12-09).
 
 - **Shimano Dura-Ace EX cassette (1210).** Seek the end label of an original 13–23T box, or a Shimano or distributor price list or order sheet, that gives the set code for the standalone six-speed pack. [Factory service numbers and box comparison](.agents/skills/ingest-component-catalog/references/known-catalogs/shimano.md#distinguishing-the-ex-cassette-from-the-dura-ace-freewheel).
 
