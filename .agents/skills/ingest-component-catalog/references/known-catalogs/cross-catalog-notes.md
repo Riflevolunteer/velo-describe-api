@@ -7476,6 +7476,25 @@ At that check, three records had specimen corroboration and still needed an inde
 
 **Guida route, 2026-12-14.** The 1996 *Guida* (source 357) covers road components only, so its fully transcribed stem pages cannot list the MTB stem. The [disraeligears La Bicicletta index](https://www.disraeligears.co.uk/site/documents_-_la_bicicletta.html) holds no '87 or '89–'95 *Guida*. Its January 1993 magazine extracts cover Bianchi, Campagnolo, Miche and SunTour only. A 1992–95 3ttt catalogue or MTB dealer listing is still needed. No database changes.
 
+**Guylaine component listings, 2026-12-14.** The German Guylaine 1995/96
+catalogue's stem selection, printed p. 42 (PDF p. 41), offers **3T Pro
+Chrome** specifically for MTB handlebars. It describes a welded Columbus
+THRON CrMo steel-tube stem, with 110 or 130 mm extensions and 290 g at
+130 mm. The 1996/97 catalogue, printed p. 47 (PDF p. 46), repeats those
+materials and lengths and gives 260 g at 110 mm. Both pages were inspected
+visually. These are standalone component options in dated bicycle catalogues,
+independent of the Cinelli complete-bike description that sourced **12892**.
+The 1996/97 p. 40 photo and caption also pair a ProChrome with a 3T Pro Campe
+flat bar on a WL oversize touring bicycle. The listings give neither clamp
+diameter nor steerer interface. The fitted photo shows a quill stem, but does
+not identify its quill diameter or prove the configuration on the Cinelli.
+Live readback found 12892 still described only by the Cinelli fitment, with
+1994–1996 bounds and source 378; road stem **6402** has 1990–1999 bounds and
+source 353. Reconcile source attribution and the two model identities before
+changing either row. [1995/96 catalogue, PDF p. 41](https://www.rennrad-news.de/forum/attachments/guylaine-katalog-1995-1996-pdf.1005785/#page=41) ·
+[1996/97 catalogue, PDF p. 46](https://www.rennrad-news.de/forum/attachments/guylaine-katalog-1996-1997-pdf.1005793/#page=46) ·
+[Forum catalogue index](https://www.rennrad-news.de/forum/threads/guylaine-reiser%C3%A4der-randonneure-infosammlung.177271/).
+
 **Rigida / AVA Jade 12914.** Delpher newspaper searches for `rigida and jade`, `ava and jade and velg` and `rigida and saphir` returned no articles. English, French and German web searches for a Rigida or AVA Jade or Saphir tubular rim returned only general Rigida forum threads and modern Ryde rims. No database changes.
 
 **Specimen leads, 2026-12-05.** Two undated retailer listings name AVA Jade tubular rims: [Velosaloon's 28-hole pair](https://www.velosaloon.com/products/nos-ava-jade-tubular-rim-set-in-28-622mm-700c-with-28-holes) gives 700C/622 mm and dimensions, while [Studio Brisant's 32-hole pair](https://studiobrisant.com/fr/paire-de-jantes-tubulaires-nos-ava-jade-32h-700c-argent-poli-jantes-tubulaires-made-in-france-vintage) describes 700C rims made in France. These are seller identifications, not dated component catalogues; neither establishes a Rigida crosswalk or a relationship to Saphir. Their photographs and measurements have not been independently verified. Retain the search for period or maker evidence before changing 12914. No database changes.

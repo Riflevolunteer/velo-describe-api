@@ -67,7 +67,21 @@ Other Iscaselle article codes in the 1985 guide (635/T, 635 X, 635 S, 0157/C, 01
 ### America 87 crank and Quattro seatpost
 
 - **America 87 (spec 1187).** The 1987 Bianchi USA catalogue prints `new GPM America 87 crankset` on p. 6 and `Gipiemme America 87 52/42T` on p. 15. It gives no crank length, code or illustration. The Gipiemme sources held here do not name an America crank: October 1984 (269), c. 1986–87 (270), the c. 1987 Spanish poster, 1988 (287) and the 1985 and 1988 guides. Searches found no Gipiemme dealer listing or marked specimen. Ebykr's dating guide only repeats the catalogue wording. [Bianchi 1987 transcription](https://ebykr.com/library/bianchi-1987-catalog-road-sport-bicycles/) · [p. 6](https://ebykr.com/wp-content/uploads/2026/07/ebykr-1987-bianchi-catalog-p06.webp).
-- **Quattro seatpost (specs 18476 and 7190).** The 1989 and 1990 Bianchi Campione d'Italia specs name `Gipiemme Quattro`. Searches found no maker listing or marked post. Forum search snippets describe a 27.2 mm fluted Gipiemme post on owners' Campione d'Italia bikes. That is consistent with a Bianchi-branded Quattro version of a fluted post such as 5789 (600BA / BA 600), but it is not evidence of the post's identity. Bike Forums, Retrobike and velospace block automated fetches, so those threads were not read. The Bianchi Quattro label also appears on SunTour, Ofmega (1705 Vantage, Bianchi Quattro version) and Modolo parts.
+- **Quattro seatpost (specs 18476 and 7190).** The 1989 and 1990 Bianchi Campione d'Italia specs name `Gipiemme Quattro`. Searches found no maker listing or marked post. Forum search snippets describe a 27.2 mm fluted Gipiemme post on owners' Campione d'Italia bikes. That is consistent with a Bianchi-branded Quattro version of a fluted post such as 5789 (600BA / BA 600), but it is not evidence of the post's identity. The Bianchi Quattro label also appears on SunTour, Ofmega (1705 Vantage, Bianchi Quattro version) and Modolo parts.
+
+**Owner comparisons, 2026-12-14.** Two previously inaccessible Bike Forums
+threads are readable. One owner describes a Campione d'Italia with a Gipiemme
+post and reports the seller called the bike mostly original, with the stem and
+brake levers changed. The owner's before and after photos show a silver post
+with dark longitudinal recessed sections; the short exposed portion and saddle
+obscure its head, markings and full flute pattern. A second owner describes a
+Gipiemme Italy engraving and a mostly original Quattro-equipped bike, with an
+uncertain year. These give specimen leads, not a coded maker comparison or
+published fitment. Live readback confirmed both 7190 and 18476 retain
+`Gipiemme Quattro` with NULL links. Seek a maker or dealer plate, or a removed
+original post showing the clamp and markings alongside a coded 600BA specimen.
+[Owner and before/after photos](https://www.bikeforums.net/classic-vintage/1224630-bianchi-tune-up.html) ·
+[Second owner description](https://www.bikeforums.net/classic-vintage-bicycles-whats-worth-appraisals/617539-late-80-s-early-90-s-campione-d-italia.html).
 
 ## 1999 Ruote & Selle reconciliation — 2026-12-08
 
