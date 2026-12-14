@@ -345,6 +345,16 @@ Live readback matched both updates. The guarded rerun affected zero rows, and th
 
 No Rigidex 30 or 35 name appears. The parts list gives a single bicycle Rigidex hanger, **1078**, and a separate long moped hanger, **1176**. Rigidex pulleys 903 B and 904 B, and the shared 899/900, are listed by chain width with no material. So the lists date Rigidex sales to October 1953, but they do not separate 4554, 4556 or 4557, the slotted and solid hangers, or plastic and steel pulleys. The Tour de France entries give no markings or pulley material that would tie 4635, 4639 or 4641 to a variant. The DB has no Tour de France Luxe row, and no loaded bike spec names a Luxe or Rigidex rear derailleur; the "Simplex luxe" values are 1980s Peugeot shifters. A web search for a dated 1952 Simplex catalogue or a dated variant-specific Rigidex 35 listing found only undated sale listings and forum threads.
 
+**1953–54 range sheet, Rigidex drawing, 2026-12-14 (proposed, not applied).** The cover of the four-scan maker sheet *Changements de vitesses et spécialités pour cycles et motos* prints **1953-1954**. The Dijon address block confirms it as an Établissements "Le Simplex" L. Juy publication. Scan 3 labels a **Dérailleur arrière Type "Rigidex", "Vélo" ou "Cyclomoteur"**, and its drawing shows three features:
+
+- a two-bolt hanger with a slot below the bolts;
+- an opening in the upper cage;
+- a rounded triangular lower chain guide.
+
+That combination is the 4556 geometry of the April 1953 registered design. It differs from the solid hanger of 4557 and from the more angular guide in the November 1951 drawing. The drawing shows no `35` stamp, and the pulley material cannot be determined from it. The Grand Tourisme drawing on scan 2 shares the hanger and guide shapes. The sheet is still the model-labelled, print-dated sales source the 4556 review asked for.
+
+Proposal: register the sheet as a source (FR) and move **4556** `year_from` from 1954 to 1953, citing scan 3. Keep 4557 and 4554 unchanged, since the drawing does not show their solid hanger or plastic pulleys. [Cover, scan 1](https://www.disraeligears.co.uk/site/simplex_-_changements_de_vitesses_et_specialites_pour_cycles_et_motos_1953-1954_scan_1.html) · [Rigidex, scan 3](https://www.disraeligears.co.uk/site/simplex_-_changements_de_vitesses_et_specialites_pour_cycles_et_motos_1953-1954_scan_3.html) · [Grand Tourisme, scan 2](https://www.disraeligears.co.uk/site/simplex_-_changements_de_vitesses_et_specialites_pour_cycles_et_motos_1953-1954_scan_2.html)
+
 ## Pièces Détachées, 1949–50 — applied and validated 2026-11-23
 
 All eight pages of the [French maker booklet](https://www.disraeligears.co.uk/site/simplex_-_pieces_detachees_1949-50.html) were read at full resolution. P.1 prints `1949–50`, and pp.3–4 identify the 1949 front designs. The import uses source **526**, `Simplex Pièces Détachées (1949–50)` (FR). The new records use 1949 as the documented year. Service listings supply construction and compatibility evidence. An end of production remains unverified for the illustrated specimens.
