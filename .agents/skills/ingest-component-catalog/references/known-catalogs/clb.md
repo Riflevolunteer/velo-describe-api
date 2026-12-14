@@ -46,23 +46,23 @@ New rows, all brand 70, no group, NULL years and source 668:
 
 | ID | Title | Locator |
 | --- | --- | --- |
-| 13147 | CLB Promo (Brakes) | p. 4, set 10139 |
+| 13147 | CLB Promo (Brakes); merged into 594 on 2026-12-14 | p. 4, set 10139 |
 | 13148 | CLB Professionnel (synchronized, 48-57 mm) (Brakes) | p. 5, set 10113 |
-| 13149 | CLB Cantilever (standard, MC and MB) (Brakes) | pp. 14–15, 11206/11207/11213 |
+| 13149 | CLB Cantilever (standard, MC and MB) (Brakes); merged into 603 on 2026-12-14 | pp. 14–15, 11206/11207/11213 |
 | 13150 | CLB Half-Balloon Racer (Brakes) | p. 16, 11068–11071 |
 | 13151 | CLB Super Professionnel two-cable lever (Brake Levers) | p. 22, 12104/12105 |
 | 13152 | CLB CJU 80, Junior (Brake Levers) | p. 24 |
 | 13153 | CLB CE 80, Child (Brake Levers) | p. 24 |
 
-**Kept apart:** 13148 is not the 595 brake. The 1984 Professionnel has synchronized arms, a hollow pin adjusted from the front and hollow-pin parts 18049/18050. The brochure's 3842 has a forged steel fulcrum pin, a 3-coil spring and pins 382/383. The duplicate report shows them only as a configuration grouping; near-pair checks found nothing. The cantilever was added as a new row at the user's request, even though blank row 603 `CLB Cantil' Racer` could not be compared: its VeloBase page renders without content for automated fetches.
+**Kept apart:** 13148 is not the 595 brake. The 1984 Professionnel has synchronized arms, a hollow pin adjusted from the front and hollow-pin parts 18049/18050. The brochure's 3842 has a forged steel fulcrum pin, a 3-coil spring and pins 382/383. The duplicate report shows them only as a configuration grouping; near-pair checks found nothing. The cantilever was added as a new row at the user's request, even though blank row 603 `CLB Cantil' Racer` could not be compared at the time. It was later merged into 603 ([specimen comparisons](#promo-and-cantil-racer-specimen-comparisons--applied-2026-12-14)).
 
-**Not in the complete side-pull and centre-pull sections, and with no verified date to bound them:** Titanium/Italia 11149, GL Super Luxe 623, Super Professionnel Compact 594, Racer Course 632/633, and the 1989 Olympic, Elite and Omega rows. 594 may be the Compact sold with Super Professionnel levers (set 10118).
+**Not in the complete side-pull and centre-pull sections, and with no verified date to bound them:** Titanium/Italia 11149, GL Super Luxe 623, Racer Course 632/633, and the 1989 Olympic, Elite and Omega rows. 594 was later identified as the Promo and merged with 13147 ([specimen comparisons](#promo-and-cantil-racer-specimen-comparisons--applied-2026-12-14)).
 
 The Professionnel 843 lever appears in both sources (12056 anodised and 12057 polished; brochure 843 with PRO hand rest 844). It does not identify specimen rows 253–255, so they are unchanged. No bike links changed.
 
 **Validation:** readback matched all 20 rows and both sources. Replaying the SQL affected 0 rows. The quality report shows 0 errors before and after. Its only new review findings are the missing years on the seven new rows, and the renamed 11709 carries its existing one. The link comparison was unchanged: 25,939 compared, 0 gained, the same 14 losses. CLB near-pair duplicates: 0. All 14 test suites passed. To reverse, restore the previous values above under guards on the new text, and delete 13147–13153 if they still have no links. Delete sources 668/669 only if no row references them.
 
-## Promo and Cantil' Racer specimen comparisons — proposed 2026-12-14
+## Promo and Cantil' Racer specimen comparisons — applied 2026-12-14
 
 **594 is the Promo, not the Compact.** The 1984 catalogue's Compact
 (printed p. 3, **640**) has a hollow pin adjusted from the front, a
@@ -98,16 +98,45 @@ p. 15 (scan 18) · [603 specimen](https://velobase.com/Pages/ViewComponent.aspx?
 [Box and parts](https://velobase.com/CompImages/Brakes/BF7CEC1D-3064-453D-AAB4-03BC9BA2E3F0.jpeg) ·
 [Assembled arms](https://velobase.com/CompImages/Brakes/F6D3C223-3C1C-42FF-9338-4A857694160E.jpeg).
 
-**Proposed merges, awaiting approval.** Keep the older stable IDs.
-Retitle **594** `CLB Promo` with source 668, the catalogue description
-and the measured pair weight, and retire **13147**. Retitle **603**
-`CLB Cantilever / Cantil' Racer (standard, MC and MB)` with source 668
-and the catalogue description, and retire **13149**. 594 keeps its
-VeloBase 1980–1980 bounds. Live readback found zero bike links on all
-four rows and no generator overrides naming them. Three 1984 specs
-read `CLB cantilever`: Peugeot PCA 10 **12167** and PCA 15 **13766**,
-and Motobécane Interclub front **22829**, which has a scoped NULL hold.
-Linking them would need each bike catalogue's own evidence.
+**Applied and validated on user approval.** Kept the older stable IDs.
+**594** is now `CLB Promo` (search `CLB Promo`), source 668, with the
+catalogue description and the measured pair weight. **13147** was
+retired. **603** is now `CLB Cantilever / Cantil' Racer (standard, MC
+and MB)` (search `CLB Cantilever Cantil' Racer`), source 668, with the
+catalogue description, and **13149** was retired. 594 keeps its VeloBase
+1980–1980 bounds, a decade value rather than dated evidence; 603 keeps
+NULL years. None of the four rows had bike links or generator overrides.
+
+Validation: readback matched both survivors (248- and 238-character
+descriptions) and the absence of 13147 and 13149. The replay affected
+zero rows. The generator/live comparison matched the baseline across
+127 catalogues and 25,939 specs: 0 gained, 0 changed and the same 14
+pre-existing losses. The quality report stayed at zero errors; the only
+change was two fewer incomplete-date findings from the retired rows. The
+CLB duplicate and near-pair reports were unchanged and named none of
+these IDs. All 14 test suites passed.
+
+Rollback: 594 was `CLB Super Professionnel Compact` (same search text),
+source 1, description `CLB Super Professionnel Compact, France, 225
+grams (Actual)`. 603 was `CLB Cantil' Racer` (same search text), source
+1, description `CLB Cantil' Racer, France`. Retired **13147** was `CLB
+Promo`, search `CLB Promo`, UUID `315e31ad-e1e5-4fb1-bd1a-719958f4f96b`,
+description `Synchronized side-pull, AS13 GL treated alloy, 38-47 mm,
+110 g per caliper; colourless or black anodised, aero blocks. A
+lower-priced Compact. Set 10139 with Super Professionnel levers, Super
+hand rests and low-friction cables.` Retired **13149** was `CLB
+Cantilever (standard, MC and MB)`, search `CLB Cantilever`, UUID
+`aa0f0e74-4171-4339-ac68-a6484a7bb1fa`, description `Cantilever, AS13 GL
+treated alloy, Poli Billes. 11206 standard and 11207 MC for existing
+bosses, 11213 MB for mountain bikes with studded 207 block holders.
+Brazed or arc-welded bosses 18710-18714; sold with touring levers
+optional.` Both retired rows had brand 70, category 3, source 668 and
+NULL group, image and years. Verify the current values before restoring.
+
+Three 1984 specs read `CLB cantilever`: Peugeot PCA 10 **12167** and
+PCA 15 **13766**, and Motobécane Interclub front **22829**, which has a
+scoped NULL hold. Linking them to 603 needs each bike catalogue's own
+view of the brake.
 
 ## Course lever specimen 251 — 2026-12-06
 
