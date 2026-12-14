@@ -1279,6 +1279,19 @@ fitment open. Readback confirmed both wheel links are still NULL.
 [Wheels table, p. 30](https://www.peugeotshow.com/1989nl/1989nl_30.jpg) ·
 [Maillard parts comparison](../../../ingest-component-catalog/references/known-catalogs/maillard.md#700-sh-sprocket-positions-and-dutch-anjou-comparison--2026-12-11).
 
+**Dutch specimen and test search, 2026-12-14.** This read-only search
+found no new Dutch-market evidence. Marktplaats returned no Anjou
+bicycle for `peugeot anjou`, and 2dehands returned no results. Web
+searches combining Anjou with Helicomatic, Dutch classifieds or the
+Dutch magazines *Fiets* and *Op Pad* found no listing or test. The
+Vélo Vintage Agogo search found only French threads, including the
+P 80 Z thread above. Its specimen has a Sachs-Huret Classic 2000 rear
+and Weinmann brake levers, and the owner reports a six-sprocket
+Sachs-Maillard freewheel and `Maillard 89` hubs without tooth counts.
+It does not match the Dutch Simplex/Lee Chi build.
+[Forum search](https://www.velovintageagogo.com/search?search_keywords=anjou+helicomatic) ·
+[P 80 Z thread, p. 1](https://www.velovintageagogo.com/t27763-peugeot-anjou-1989-p-80-z).
+
 ## 1989 Peugeot (FR) — `1989_peugeot_fr_spec.csv` (FR, data_source 321: 23 bikes, 435 specs, 81 linked)
 
 - **Dauphine brake transcription, 2026-12-08.** The PH 50 Z row gives Altenburger S3 alloy side-pull brakes with double-lever racing grips. Hand rests are printed for the adjacent P 80 Z Anjou. Removed the copied words from spec **17733** and the matching CSV cell. Readback verified the in-place correction, with the component link still NULL pending a qualifying S3 parts source. [French Randonneur table](https://www.peugeotshow.com/1989fr/1989fr_spec2.jpg) · [Altenburger reconciliation](../../../ingest-component-catalog/references/known-catalogs/altenburger.md#applied-changes-and-validation).
