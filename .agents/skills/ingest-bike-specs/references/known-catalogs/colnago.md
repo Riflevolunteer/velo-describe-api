@@ -1,5 +1,30 @@
 # Colnago catalogs processed so far
 
+## Group-only C-Record seatposts and 1991 8V pedals — proposed 2026-12-15
+
+Follow-up to the [Japanese Bianchi comparison](bianchi.md#japanese-proto-and-x-4-c-record-pedals-seatpost-and-shifters--applied-and-validated-2026-12-15).
+Colnago names only the group on these builds. The 1991 spreads are about
+1,250 px wide and show one bike per model, without saying which of the
+listed groups it carries, so the photographs identify neither the post nor
+the pedal ([spreads 03 and 05](#1991-catalogue-wide-component-link-review--2026-11-29)).
+
+| Spec | Evidence | Current link | Proposed |
+| --- | --- | --- | --- |
+| 1988 seatposts **12576**, **12626**, **12696**, **12749** (source 264), `Campagnolo C-Record` | Campagnolo's November 1987 Record brochure puts the styled 180 mm A0R2 in the road group and lists the short A0R2-S as an alternative. | **5737**, A0R2-S 130 mm | **5738**, A0R2 180 mm, as standard group equipment |
+| 1991 seatposts **19751**, **19783** (C35 Gold) and **19832**, **19847**, **19878**, **19984** (8V) (source 377) | Campagnolo's January 1991 Record table gives seat pin length 180 mm as standard and 130 mm as optional. This replaces the 130 mm period default kept in the 2026-11-29 review. | **5737** | **5738**, as standard group equipment |
+| 1991 8V pedals **19835**, **19850**, **19987** (source 377), `Campagnolo C-Record 8V Syncro` | Colnago prints quick-release pedals only for the Shimano options and no pedal wording for Campagnolo. The January 1991 Record page pictures the dark-plate Triple Bearing toe-clip pedal and the clipless SGR-1, and not the 305/501. Nothing shows toe clips or a pedal body on a Campagnolo 8V build. Same reasoning as the [C35 Competition Gold pedal](#c35-gold-and-master-ibex-smeraldo-fitments--2026-12-06). | **3693**, 305/501 | **NULL**. Keep the group text. |
+
+The 1988 C-Record pedal links to 3693 stand: the November 1987 brochure
+lists A600-L in the road group. Values are unchanged. The generator change
+moves the 1991 `campagnolo c record 8v syncro` and `campagnolo c record
+syncro gold plated` seatpost rules and the pre-1992 `campagnolo c record`
+seatpost default from 5737 to 5738, and sets the 1991 `campagnolo c record
+8v syncro` pedal rule to no link. The guarded SQL expects four, six and
+three rows. To reverse, guard on the spec IDs, sources and proposed links,
+restore 5737 on the ten seatposts and 3693 on the three pedals, and restore
+the generator rules. [Campagnolo Record, January 1991, p. 6](https://ebykr.com/wp-content/uploads/2026/11/ebykr-campagnolo-catalog-1991-p06.webp) ·
+[Campagnolo Record brochure, November 1987](https://velobase.com/CatalogScans/Campagnolo/Campy1987_Record.zip).
+
 ## Linked/unlinked spec audit — applied 2026-11-30, user approved
 
 Audited all live Colnago specs. Linked specs were checked for label/category

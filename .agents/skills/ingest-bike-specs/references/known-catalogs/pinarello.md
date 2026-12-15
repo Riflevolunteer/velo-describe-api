@@ -1,6 +1,19 @@
 # Pinarello catalogue sources
 
 
+## Montello Record pedal check — 2026-12-15
+
+Read-only check of c. 1990 Montello Record pedal spec **26168**,
+`Campagnolo C Record` → **3693**, against the Triple Bearing pedal **7023**
+that Campagnolo lists as basic from c. 1988. The page prints only the group
+and Delta brakes. Its photograph, enlarged from the 1355 px embedded image,
+shows a polished toe-clip pedal with a polished plate held by slotted
+screws and an alloy toe clip. The Triple Bearing pedal has dark front and
+rear plates, and the SGR-1 on the Record Noir takes no toe clip. The
+photograph supports the 305/501 family, so the link stands with no change.
+[Montello Record, PDF p. 5](https://www.bikecatalogs.com/download/5849#page=5) ·
+[Pedal comparison](bianchi.md#japanese-proto-and-x-4-c-record-pedals-seatpost-and-shifters--applied-and-validated-2026-12-15).
+
 ## Linked/unlinked spec audit — applied 2026-11-30, user approved
 
 Audited all live Pinarello specs. Every link has the correct category, no

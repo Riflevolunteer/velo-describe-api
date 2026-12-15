@@ -525,6 +525,10 @@ times. [Proto portrait p. 2](https://2velo.com/wp-content/uploads/2014/03/1991-c
 | Rear derailleur **19366**, **19384** | The September 1990 and January 1991 ranges carry one Record rear derailleur, in standard or Century finish. Both portraits show a bright group, and the US Proto names Century on each part where it applies. | **4133**, R010 | Retain as the period group part, as on the 1991 Colnago C35. |
 | Hubs **19370**, **19388** | The Regina freewheel requires the threaded hub, which the 1991 table offers with small or large flanges. Both portraits show a narrow front hub centre with the spokes converging close to the axle and no flange disc. | **3241**, low flange | Retain. |
 
+The pedal link is an inference from the maker's 1991 range. The c. 1990
+[Pinarello Montello Record photograph](pinarello.md#montello-record-pedal-check--2026-12-15)
+shows the polished-plate 305/501 type still fitted to a C-Record build.
+
 Applied on user approval. Three scoped generator entries for
 `1991 Bianchi catalogue`, bikes Proto and X-4, printed `Campagnolo C-Record`,
 reproduce the links: Pedals → 7023 and Seatpost → 5738 with the renamed
