@@ -831,7 +831,7 @@ The 1994 sales manual’s right-hand lever chart has separate RD-S110 and RD-S12
 
 The specimen reported as 1992 has the red lower RD-S120 badge, silver index-adjustment plate and three curved slots around the lower pulley seen on the catalogued short cage. Disraeli Gears reports 42 mm between pulley centres and seven-speed compatibility. The external features identify the short-cage S120 family, but the cam lies behind the cover. Sutherland’s seven-speed compatibility row says only S-1 and specifies a narrow-spaced Accushift cluster. It supplies no S120-specific speed rating. Live readback confirmed five speeds for 12788 and seven for long-cage RD-S100-GXB **4714**, both with zero bike links. A count of distinct guide-pulley positions on the marked specimen, a photograph of its indexed cam positions, or a factory sheet identifying a seven-speed short-cage S120 would resolve the outstanding claim. [Specimen photograph](https://www.disraeligears.co.uk/site/00_main_images/suntour_s-1_derailleur_s120_main_image.jpg) · [Specimen measurements and reported indexing](https://www.disraeligears.co.uk/site/suntour_s-1_derailleur_s120.html) · [Sutherland’s compatibility table, PDF p. 209](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=209).
 
-#### S-1 instruction sheets and new-old-stock specimens — 2026-12-15 (read-only)
+#### S-1 instruction sheets and new-old-stock specimens — 2026-12-15
 
 Two maker instruction sheets photographed in current listings add dated and coded S-1 evidence. Neither resolves the open 1994 suffixes.
 
@@ -857,12 +857,9 @@ The 1992 catalogue (source 98) prints the same codes for FD-XP01, FD-XC01, FD-XT
 - An unused long-cage S-1 rear is badged `RD-S110` with no suffix, like the Crescent specimen. [eBay 262689721406](https://i.ebayimg.com/images/g/2FAAAeSw95xqMa8Q/s-l1600.jpg).
 - A boxed twist-shifter pair is shown with a plain SunTour carton and no label. Three used pairs show no moulded TS code. eBay 266625746067, 366871197910, 326949656955.
 
-**Proposed, awaiting user approval.**
+**Applied 2026-12-15 on user approval.** **6370** now starts in 1992 instead of 1993, as 4714 takes 1991 from its January 1991 instructions. Its source_ref moved from 278 to new source **671**, `SunTour S-1 Twist Shifter instructions (July 1992)`, a manual source citing the listing photographs. Title, description and the 1993 end year are unchanged. The first run inserted one source and updated one component, and the replay affected zero rows. The generator comparison kept its 14 recorded Huret differences with none gained or changed. The quality report had zero errors and unchanged review counts, and all 14 test files passed. 6370 has zero bike links. To restore, set 6370 back to 1993 and source_ref 278, guarded on 1992 and 671.
 
-1. **6370**: move the start year from 1993 to 1992 on the July 1992 instructions, as 4714 takes 1991 from its January 1991 instructions. Register the sheet as a manual source citing the listing photographs. Description, title and the 1993 end year unchanged.
-2. **FD-S100-GXH**: optionally add a Front Derailleurs row for the S-1 front, 1992, with code 29229911, from the c.1992 instruction sheet registered as a manual source. The sheet gives no clamp sizes or capacity, so the description would hold only the system, code and source.
-
-Live readback: 6370 is `SunTour S-1 Twist Shifter`, 1993–1993, source_ref 278. No row has FD-S100 in its title or description. No database changes.
+**Not added, by user decision.** No row was created for **FD-S100-GXH**. The c.1992 sheet gives only the S-1 system and code 29229911, with no clamp sizes or capacity.
 
 ## Sprint CB-7600/CB-8600 brake reach review — 2026-11-27
 
