@@ -831,6 +831,39 @@ The 1994 sales manual’s right-hand lever chart has separate RD-S110 and RD-S12
 
 The specimen reported as 1992 has the red lower RD-S120 badge, silver index-adjustment plate and three curved slots around the lower pulley seen on the catalogued short cage. Disraeli Gears reports 42 mm between pulley centres and seven-speed compatibility. The external features identify the short-cage S120 family, but the cam lies behind the cover. Sutherland’s seven-speed compatibility row says only S-1 and specifies a narrow-spaced Accushift cluster. It supplies no S120-specific speed rating. Live readback confirmed five speeds for 12788 and seven for long-cage RD-S100-GXB **4714**, both with zero bike links. A count of distinct guide-pulley positions on the marked specimen, a photograph of its indexed cam positions, or a factory sheet identifying a seven-speed short-cage S120 would resolve the outstanding claim. [Specimen photograph](https://www.disraeligears.co.uk/site/00_main_images/suntour_s-1_derailleur_s120_main_image.jpg) · [Specimen measurements and reported indexing](https://www.disraeligears.co.uk/site/suntour_s-1_derailleur_s120.html) · [Sutherland’s compatibility table, PDF p. 209](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=209).
 
+#### S-1 instruction sheets and new-old-stock specimens — 2026-12-15 (read-only)
+
+Two maker instruction sheets photographed in current listings add dated and coded S-1 evidence. Neither resolves the open 1994 suffixes.
+
+**S-1 Twist Shifter instructions, July 1992.** An unused right-hand S-1 twist shifter with integrated brake lever and a seven-position indicator is sold with its sheet. The cover reads `INSTRUCTIONS FOR SUNTOUR S-1 TWIST SHIFTER`, with the number `59030325` and Japanese and English tabs. The back reads `Printed in Japan Jul. '92`. This predates the October 1992 printing of the 1993 catalogue (source 278), from which **6370** takes its 1993 start. The inside pages are not photographed, and no TS code is visible on the cover or the shifter body. [Cover](https://i.ebayimg.com/images/g/sZgAAeSwbjdoTjL8/s-l1600.jpg) · [Print date](https://i.ebayimg.com/images/g/I~QAAeSw2epoTjML/s-l1600.jpg) · [Shifter](https://i.ebayimg.com/images/g/H6MAAeSwI7JoTfxs/s-l1600.jpg) · [eBay 205561088007](https://www.ebay.com/itm/205561088007).
+
+**ATB front derailleur instructions, c.1992.** A Maeda Industries sheet headed `SUNTOUR FRONT DERAILLEUR` is titled `Instructions for SunTour ATB front derailleurs: XC-Pro, XC-Comp, XC-LTD, X-1, FS-E, XCE, XCM, XCT, S-1 and XCU`. No print date is visible. It lists 14 models with code numbers.
+
+| Model | Code No. | Model | Code No. |
+| --- | --- | --- | --- |
+| FD-XP01-GXH | 29149911 | FD-FE00-GXH | 29189911 |
+| FD-XC01-GXH | 29169911 | FD-TP05-GXH | 29829711 |
+| FD-TP10-GXH | 29829811 | FD-XE01-GXH | 29869911 |
+| FD-XL00-GXH | 29849911 | FD-XM02-GXH | 29199911 |
+| FD-BR01-GXB | 29919821 | FD-XT02-GXH | 29219911 |
+| FD-TP00-GXH | 29889911 | FD-XU00-GXH | 82889911 |
+| FD-X100-GXH | 29019811 | FD-S100-GXH | 29229911 |
+
+The 1992 catalogue (source 98) prints the same codes for FD-XP01, FD-XC01, FD-XT02 and FD-TP00, where a code ending in 11 is the 28.6 mm clamp. The model range matches that catalogue, which dates the sheet to about 1992. **FD-S100-GXH**, code 29229911, is an S-1 front derailleur that the 1992 catalogue transcript does not contain and the database does not hold. The 1993 catalogue describes S-1 without part codes, and the 1994 table lists FD-XS01/XS02 (12772) with S-1. [Model list](https://i.ebayimg.com/images/g/aLYAAeSwOmhq9OHB/s-l1600.jpg) · [Whole sheet](https://i.ebayimg.com/images/g/Ku4AAeSwWixq9OLE/s-l1600.jpg) · [eBay 801033959984](https://www.ebay.com/itm/801033959984) · [1992 catalogue transcript](https://ebykr.com/library/suntour-catalog-1992/).
+
+**Specimens without codes.**
+
+- The sheet above was packed with an unused XC Expert front derailleur, 28.6 mm. It has the `XC EXPERT` badge, a `For MD / Max. chainring less than 48T` sticker and a `MAEDA IND. JAPAN` cage stamp. It carries no model code, and the sheet does not list XC Expert. FD-XX00 against XX01 stays open for **2664**. [Sticker](https://i.ebayimg.com/images/g/kUwAAeSworFqpGyb/s-l1600.jpg) · [Badge](https://i.ebayimg.com/images/g/NJwAAeSwJVJqpGyB/s-l1600.jpg).
+- An unused long-cage S-1 rear is badged `RD-S110` with no suffix, like the Crescent specimen. [eBay 262689721406](https://i.ebayimg.com/images/g/2FAAAeSw95xqMa8Q/s-l1600.jpg).
+- A boxed twist-shifter pair is shown with a plain SunTour carton and no label. Three used pairs show no moulded TS code. eBay 266625746067, 366871197910, 326949656955.
+
+**Proposed, awaiting user approval.**
+
+1. **6370**: move the start year from 1993 to 1992 on the July 1992 instructions, as 4714 takes 1991 from its January 1991 instructions. Register the sheet as a manual source citing the listing photographs. Description, title and the 1993 end year unchanged.
+2. **FD-S100-GXH**: optionally add a Front Derailleurs row for the S-1 front, 1992, with code 29229911, from the c.1992 instruction sheet registered as a manual source. The sheet gives no clamp sizes or capacity, so the description would hold only the system, code and source.
+
+Live readback: 6370 is `SunTour S-1 Twist Shifter`, 1993–1993, source_ref 278. No row has FD-S100 in its title or description. No database changes.
+
 ## Sprint CB-7600/CB-8600 brake reach review — 2026-11-27
 
 SunTour's [1987 Sprint 9000 leaflet](https://www.radiolabworks.com/bikes/catalogs/Suntour%201987%20Sprint%209000%20Leaflet.pdf) lists CB-7600 short reach and CB-8600 standard reach in the same group; the [1988 English catalogue, p. 5](https://ebykr.com/library/suntour-catalog-1988/) specifies 40–50 mm and 47–57 mm respectively. The 306 g pair weight is explicitly for CB-7600. Current 1042 is 1985–88, group 66 Sprint, and contains a 316 g Sprint-marked VeloBase specimen; 7850 is 1987–88, group 147 Sprint 9000, and has no bike links. The maker evidence puts both codes in Sprint 9000 by 1987 but does not establish when CB-8600 first appeared. Existing 1986 Pro Miyata brake spec 18789 links 1042 on a period-based Sprint identification; neither the bicycle wording nor the 1987 catalogue independently establishes its exact code or reach.
