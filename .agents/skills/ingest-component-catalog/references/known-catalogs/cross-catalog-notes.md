@@ -3352,7 +3352,7 @@ but not exhaustively inspected. No manufacturing date was established by this re
   not identify the bend; the black row lacks a clamp measurement, and the
   available photographs have different viewpoints. Need comparable reach/drop,
   clamp/sleeve dimensions or a model designation. Do not merge on finish alone.
-- **Weinmann 1103/1104:** unresolved, despite black/red labels. The first source
+- **Weinmann 1103/1104:** label colour was shown on 2026-12-15 not to track reach, and a merge into 8339 is proposed ([weinmann.md](weinmann.md#symetric-label-colours-on-stamped-specimens--2026-12-15-read-only-merge-proposed)). Earlier assessment: unresolved, despite black/red labels. The first source
   reports long reach/max 75 mm, the second standard reach without dimensions;
   photographs do not supply a scale. Manufacturer source 85 distinguishes
   Symetric **733/813/1023**, already represented by family row **8339**, so

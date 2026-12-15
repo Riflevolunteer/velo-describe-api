@@ -31,6 +31,78 @@ and 1104 and three on 8339. No database or mapping changes.
 [1103 rear view](https://www.velobase.com/CompImages/Brakes/8D7E9BD8-A66E-41F4-AF1C-811EEF64B565.jpeg) ·
 [1104 rear view](https://www.velobase.com/CompImages/Brakes/2DFFC456-5F0D-466A-AC61-106819981766.jpeg).
 
+## Symetric label colours on stamped specimens — 2026-12-15 (read-only, merge proposed)
+
+Label colour does not identify the reach version. Stamped calipers show
+both colours on **813**, so the black label of **1103** and the red label of
+**1104** are not model distinctions.
+
+| Label | Arm stamp | Specimen | Other details |
+| --- | --- | --- | --- |
+| Red | 813 | [eBay 389337861283](https://www.ebay.com/itm/389337861283), the pair recorded on 2026-12-07 | Red studded blocks |
+| Red | 813 | [eBay 287535938603, front](https://i.ebayimg.com/images/g/I0UAAeSwqX5qhsWo/s-l1600.jpg) · [rear](https://i.ebayimg.com/images/g/FDgAAeSwt3xqhsWq/s-l1600.jpg) | Longer-armed caliper with the looped mounting tab |
+| Black | 73x | Same listing, shorter-armed caliper | Third digit hidden by the spring. The seller reads 732 |
+| Black | 813 | [eBay 377712921367, front](https://i.ebayimg.com/images/g/VsYAAeSw5qVrFv-U/s-l1600.jpg) · [stamp](https://i.ebayimg.com/images/g/~FkAAeSw9U9rFv-U/s-l1600.jpg) | Seller gives 57–80 mm reach |
+| Black | 763 | [eBay 128119250280, front](https://i.ebayimg.com/images/g/1bsAAeSwYrZpyUeH/s-l1600.jpg) · [stamp](https://i.ebayimg.com/images/g/c00AAeSwGB9pyUeH/s-l1600.jpg) · [block](https://i.ebayimg.com/images/g/dhYAAeSwE9dpyUeG/s-l1600.jpg) | Stamp is on the cable arm. Blocks are moulded `1743 WEINMANN` |
+
+Unstamped or seller-reported examples agree. The boxed 733 set has red
+labels. A lot described as two 1023 and one 813 has three black labels
+([eBay 336736495837](https://i.ebayimg.com/images/g/xCgAAeSwFJ1qeplR/s-l1600.jpg)).
+An unused black-label front carries the No. 1680 Semi-Automatic adjuster
+([eBay 157943645952](https://i.ebayimg.com/images/g/zzIAAeSwtppqFbbx/s-l1600.jpg)).
+
+**Dating clues.** These place red before black without fixing the change year.
+
+- R. J. Chicken, 7 November 1979, printed p. 65, announces the 1743 block as
+  new, "available only in black (late 1978)", a standard fitting on some
+  side-pulls. The black-label 763 has these blocks. The red-label specimens
+  have red studded blocks. [PDF p. 25](https://www.icenicam.org.uk/library/Weinmann/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf#page=25)
+- The May 1983 jubilee catalogue, pp. 18–19, pictures both Symetric versions
+  with a dark label that has no red in it. The only archived copy is 640 px
+  wide, so the label text is unreadable. [Wayback copy](http://web.archive.org/web/2015id_/http://www.velo-pages.com/main.php?g2_view=core.DownloadItem&g2_itemId=29092&g2_serialNumber=2)
+- The 1979 Chicken p. 54 illustration of 733 is monochrome and does not
+  show the label colour.
+- The VeloBase editor comments date red to about 1973 on Gitane and black
+  to the late 1970s or early 1980s. These are recollections.
+
+**VeloBase specimens.** The pages for 1103 and 1104 leave both arm-marking
+fields empty. 1103 gives "Long Reach", maximum 75 mm and "Mid 1970's - ?".
+1104 gives "Standard Reach", no measurements and "Early 1970's - ?". The
+stored 1970–1970 years on both rows match neither page. In its front view
+1103's arms are nearer the proportions of the stamped 73x than the stamped
+813, measured against the label width. This is an indication only.
+
+**763.** No catalogue held names a Symetric 763. Sources 85 and 180 list
+733, 813 and 1023. The stamp is specimen evidence only, so 8339's title
+stays as it is.
+
+**Proposed, awaiting user approval.** Merge 1103 and 1104 into family row
+**8339**, following the [De Luxe colour-variant merge](#vainqueur-999-de-luxe-colour-variant-merge--2026-11-07).
+
+- Delete 1103 and 1104. Both have zero bike links, NULL images, no group and
+  no generator override. All three rows share search text
+  `Weinmann AG Symetric`.
+- Update 8339's description to `Side-pull caliper in 733, 813 and 1023 reach
+  versions (733: 53-71mm), concealed gear mechanism for centre-pull-like
+  action, riveted pivot; No. 1680 Semi-Automatic adjuster optional; 144
+  levers (1979). Label red on earlier and black on later examples.` (250
+  characters). Title, years 1974–1983 and source_ref 129 unchanged.
+- Rollback values. 1103: UUID `64C7220F-3605-49BC-8630-A69B8ABBE6E4`, title
+  `Weinmann AG Symetric [black label]`, description `Weinmann AG Symetric
+  [black label], Switzerland`. 1104: UUID
+  `C7A5BFBD-24A3-42A3-AF2D-9B4F50442F66`, title `Weinmann AG Symetric [red
+  label]`, description `Weinmann AG Symetric [red label], Switzerland`. Both:
+  brand 105, category 3, 1970–1970, source_ref 1, search
+  `Weinmann AG Symetric`. 8339's current description is the 200-character
+  text ending `144 levers (1979).`
+
+**Later fitments, for the same review.** 8339 ends in 1983. The 1986 German
+Motobécane EXD102 Super-Tour (spec 25320, source 465) names `WEINMANN
+Symetric`, and the 1987 UK Raleigh Zenith 10 and Granada 10 (8781/8804,
+source 224) name a `733 Symmetric` rear on the Lady's builds. Extending
+8339's end year to 1987 would let 25320 be reviewed for a link. The Raleigh
+specs stay combined by the 2026-11-18 decision.
+
 ## Vainqueur 999 intermediate specimen 1106 — 2026-12-06
 
 The original entry explicitly attributes 1962 and a single spring on mounted pivots to this specimen. Its account of the 1969 *Handbook of Cycl-ology* describes one spring on screw-in pivots and two springs on mounted pivots. Those two combinations differ from the claimed intermediate assembly. The rear photograph shows square pivot ends and wire by the pivots. The carrier obscures the middle of the spring. The source’s single-year attribution remains the basis for the existing date. Independent verification still needs a dated drawing or original fitment with the continuous spring visible between the mounted pivots. [Specimen listing](https://velobase.com/Pages/ViewComponent.aspx?AbsPos=1107&Enum=117&ID=E6B65FF0-AE82-4040-92BD-9C682355FB65) · [Rear photograph](https://www.velobase.com/CompImages/Brakes/4FDDF76E-1BAD-433B-8D36-4CF879626DA4.jpeg).
