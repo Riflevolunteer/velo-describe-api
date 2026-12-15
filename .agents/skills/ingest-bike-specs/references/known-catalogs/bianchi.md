@@ -501,6 +501,38 @@ had zero errors and the same review findings. All 14 test suites passed.
 To reverse, verify the link still points to 12900, clear it, restore
 `updated_at` to `2026-11-21 19:31:03` UTC and remove the scoped rule.
 
+### Japanese Proto and X-4 C-Record pedals, seatpost and shifters — proposed 2026-12-15
+
+The 1991 Japanese catalogue (source **358**) gives the Proto (bike **1137**)
+and X-4 (bike **1138**) the same Campagnolo cells: `Campagnolo C-Record` for
+pedals, both derailleurs, shifters, seatpost and hubs, with a seven-speed
+Regina CX freewheel and `toe clips and straps` among the extras. The only
+known copy is the 400 px 2velo scan. Probing the host for larger originals
+returned 404 for every unsuffixed file name, web searches in Japanese,
+English and Italian found no other copy, and the bikecatalogs.com 1991 file
+is the US edition. The comparison below uses the portraits enlarged four
+times. [Proto portrait p. 2](https://2velo.com/wp-content/uploads/2014/03/1991-catalog-p0211.jpg) ·
+[X-4 portrait p. 3](https://2velo.com/wp-content/uploads/2014/03/1991-catalog-p0311.jpg) ·
+[Spec p. 8](https://2velo.com/wp-content/uploads/2014/03/1991-catalog-p0811.jpg) ·
+[Campagnolo Record, January 1991, p. 6](https://ebykr.com/wp-content/uploads/2026/11/ebykr-campagnolo-catalog-1991-p06.webp) ·
+[Campagnolo Record brochure, November 1987](https://velobase.com/CatalogScans/Campagnolo/Campy1987_Record.zip), file `07.jpg`.
+
+| Spec | Evidence | Previous link | Proposed |
+| --- | --- | --- | --- |
+| Pedals **19364** (Proto), **19382** (X-4) | Both portraits show toe clips. The January 1991 Record page pictures one toe-clip pedal: a polished windowed body with dark front and rear plates, each front plate held by two bolts, beside loose fishtail toe clips. The November 1987 brochure p. 7 shows that construction beside its Triple Bearing text and shows the shoe-shaped one-piece pedal as the first model. The 3693 specimen has that shoe-shaped body and a polished rear plate. The other pedal on the 1991 page is the clipless SGR-1 with its shoe plate. The c. 1988 dealer book already lists A620-LM as basic and A600-AM as a substitute ([De Rosa 6026](derosa.md)). | **3693**, 305/501 / A600 family | **7023**, A620-L Triple Bearing, as basic group equipment. Rename the value to `Campagnolo C-Record Triple Bearing pedals`. |
+| Seatpost **19369**, **19387** | The 1991 table gives seat pin length 180 mm as standard and 130 mm as optional. The portraits show a styled post with little exposed length, which does not give total length. Same basis as [De Rosa 6029](derosa.md) and the c. 1990 [Pinarello Montello Record](pinarello.md). | **5737**, A0R2-S 130 mm | **5738**, A0R2 180 mm, as standard group equipment. Rename the value to `Campagnolo C-Record A0R2 aero seatpost`. |
+| Shifters **19367**, **19385** | The 1991 Record table lists only eight-speed Syncro levers. Bianchi specifies a seven-speed Regina freewheel and does not print Syncro on these two rows. Plain friction **5969**, Doppler **5970**, 6-/7-speed Syncro II **5971** and eight-speed **12900** all remain possible, and the portraits do not resolve the lever. | **5970**, Doppler retro-friction | **NULL**. Keep `Campagnolo C-Record`. |
+| Rear derailleur **19366**, **19384** | The September 1990 and January 1991 ranges carry one Record rear derailleur, in standard or Century finish. Both portraits show a bright group, and the US Proto names Century on each part where it applies. | **4133**, R010 | Retain as the period group part, as on the 1991 Colnago C35. |
+| Hubs **19370**, **19388** | The Regina freewheel requires the threaded hub, which the 1991 table offers with small or large flanges. Both portraits show a narrow front hub centre with the spokes converging close to the axle and no flange disc. | **3241**, low flange | Retain. |
+
+The change needs three scoped generator entries for `1991 Bianchi catalogue`,
+bikes Proto and X-4, printed `Campagnolo C-Record`: Pedals → 7023 with the
+renamed value, Seatpost → 5738 with the renamed value, and Shifters → no
+link. The guarded SQL expects two rows per statement. To reverse, guard on
+the six spec IDs, source 358 and the proposed values, restore
+`Campagnolo C-Record` with 3693, 5737 and 5970, restore `updated_at` to
+`2026-11-04 20:55:14` UTC and remove the three generator entries.
+
 ## 1994–99 catalogue source review — 2026-11-21
 
 Downloaded the archive PDFs, counted their pages, checked the page sequences
