@@ -1079,3 +1079,13 @@ eight-speed Syncro, and the 400 px portraits do not resolve the lever, so
 friction 5969, Doppler 5970, Syncro II 5971 and eight-speed 12900 remain
 possible. Keep the text unlinked. This does not create a source-hunt task.
 [Evidence](known-catalogs/bianchi.md#japanese-proto-and-x-4-c-record-pedals-seatpost-and-shifters--applied-and-validated-2026-12-15).
+
+### 1991 Colnago C-Record 8V pedals — applied 2026-12-15
+
+Pedal specs 19835/19850/19987 carry only the fanned-out group wording
+`Campagnolo C-Record 8V Syncro`. Colnago prints no pedal wording for the
+Campagnolo builds and the spreads show one unlabelled bike per model.
+Campagnolo's January 1991 Record page offers the Triple Bearing toe-clip
+pedal 7023 and clipless SGR-1 3694, and the 305/501 3693 was still fitted
+c. 1990. Keep the text unlinked. This does not create a source-hunt task.
+[Evidence](known-catalogs/colnago.md#group-only-c-record-seatposts-and-1991-8v-pedals--applied-and-validated-2026-12-15).

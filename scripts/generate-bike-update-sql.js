@@ -4927,7 +4927,7 @@ const COMPONENT_OVERRIDES = {
       ...colnago1991Links(['Superpiù Ultegra', 'Conic SLX 91 Ultegra'], 3959),
       { id: undefined },
     ],
-    'campagnolo c record 8v syncro': [{ from: 1991, to: 1991, id: 3693 }],
+    'campagnolo c record 8v syncro': [{ from: 1991, to: 1991, id: null }], // 1991 Colnago 8V: no pedal wording or identifiable photo.
     'campagnolo c record syncro gold plated': [
       { bike: C35_COLLECTION_GOLD, from: 1991, to: 1991, id: 3694 }, // Pictured SGR-1 clipless pedal, provisionally identified.
       { bike: C35_COMPETITION_GOLD, from: 1991, to: 1991, id: null }, // Only the Shimano Competition is pictured.
@@ -5269,8 +5269,8 @@ const COMPONENT_OVERRIDES = {
     // 1991 Colnago group defaults; unnumbered/ambiguous controls stay unlinked.
     'shimano dura ace 8v': [{ from: 1991, to: 1991, id: 5893 }],
     'shimano dura ace 8v sti': [{ from: 1991, to: 1991, id: 5893 }],
-    'campagnolo c record 8v syncro': [{ from: 1991, to: 1991, id: 5737 }],
-    'campagnolo c record syncro gold plated': [{ from: 1991, to: 1991, id: 5737 }],
+    'campagnolo c record 8v syncro': [{ from: 1991, to: 1991, id: 5738 }], // 180 mm standard, Campagnolo Jan 1991 p. 6.
+    'campagnolo c record syncro gold plated': [{ from: 1991, to: 1991, id: 5738 }],
     'campagnolo chorus 8v syncro': [{ from: 1991, to: 1991, id: 5742 }],
     'campagnolo olympus 8v': [{ from: 1991, to: 1991, id: 5750 }],
     'campagnolo centaur 8v': [{ from: 1991, to: 1991, id: 5740 }],
@@ -5401,11 +5401,11 @@ const COMPONENT_OVERRIDES = {
     // 1983 Bianchi. "fluted" Campagnolo post of the period is the 1044 NR.
     'campagnolo nuovo record fluted': 5748, // Campagnolo 1044, Nuovo Record (Superlegerro)
     'campagnolo fluted': 5748,
-    // 1987 Bianchi (two lengths in the DB; the common 130mm).
+    // Group-only C-Record posts: the styled 180 mm A0R2 is standard in Campagnolo's 1986-91 group listings; 130 mm is optional.
     'campagnolo c record': [
       { bike: 'C Record', from: 1984, to: 1984, id: 5738 }, // De Rosa p. 4 styled profile, Campagnolo No. 18 bis standard 316/101.
       { bike: '35° Anniversario', from: 1989, to: 1989, id: 5738 }, // A0R2 is the basic styled post in Campagnolo's c. 1988 dealer book.
-      { to: 1991, id: 5737 }, // C-Record aero, 130 mm.
+      { to: 1991, id: 5738 }, // A0R2 C-Record aero, 180 mm standard.
       { from: 1992, to: 1995, id: 7037 }, // SP-RE Record (1992 Bianchi JP).
     ],
     // 1985 Raleigh (Sheldon Brown scan).
