@@ -1070,3 +1070,12 @@ Use the group designation for each category the complete-bike panel lists. Keep 
 ### Gazelle Champion Mondial, c.1982
 
 On AE2 front spec 27468 the clip and three-hole Record plate are visible, but both 2299 and 2300 fit the published code. The applied correction retains the family and clears the variant link. On track hub specs 27515/27529 only the front 1036/A is identifiable. Keep the rear open and the set-level component unlinked. On Crossfiets 27507 retain the Arius perforated saddle description. The [July 1982 fitment evidence](known-catalogs/gazelle.md#aero-super-record-front-derailleur) resolves the date question for Aero 27544 and supports the verified link to 7012. [Photos, source comparisons and review status](known-catalogs/gazelle.md#model-and-component-audit-12-december-2026).
+
+### 1991 Japanese Bianchi Proto and X-4 shifters — applied 2026-12-15
+
+Shifter specs 19367/19385 print `Campagnolo C-Record` with a seven-speed
+Regina freewheel. Campagnolo's January 1991 Record table lists only
+eight-speed Syncro, and the 400 px portraits do not resolve the lever, so
+friction 5969, Doppler 5970, Syncro II 5971 and eight-speed 12900 remain
+possible. Keep the text unlinked. This does not create a source-hunt task.
+[Evidence](known-catalogs/bianchi.md#japanese-proto-and-x-4-c-record-pedals-seatpost-and-shifters--applied-and-validated-2026-12-15).

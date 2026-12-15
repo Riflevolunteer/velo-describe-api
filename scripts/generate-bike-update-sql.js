@@ -7060,6 +7060,10 @@ const BIANCHI_NAMED_FITMENTS = [
   ['1991 Bianchi catalogue', 'Freewheel', 'Regina 13-23T 7-speed', 'Regina Synchro 90-S 13-23T 7-speed', 2205, ['Mondiale', 'Super Leggera', 'Giro']],
   ['1991 Bianchi catalogue', 'Freewheel', 'SunTour 12-28T 7-speed', 'SunTour CS-AP00-S7U AccuShift Plus 12-28T 7-speed', 1222, ['Grizzly']],
   ['1991 Bianchi catalogue', 'Pedals', 'Ofmega Quattro', 'Ofmega Vantage (Quattro)', 3885, ['Trofeo']],
+  // 1991 Bianchi Japan Proto / X-4: basic Record group equipment in Campagnolo Jan 1991 p. 6 (known-catalogs/bianchi.md).
+  ['1991 Bianchi catalogue', 'Pedals', 'Campagnolo C-Record', 'Campagnolo C-Record Triple Bearing pedals', 7023, ['Proto', 'X-4']],
+  ['1991 Bianchi catalogue', 'Seatpost', 'Campagnolo C-Record', 'Campagnolo C-Record A0R2 aero seatpost', 5738, ['Proto', 'X-4']],
+  ['1991 Bianchi catalogue', 'Shifters', 'Campagnolo C-Record', 'Campagnolo C-Record', null, ['Proto', 'X-4']], // lever mechanism unresolved; seven-speed Regina freewheel
   ['1993 Bianchi catalogue', 'Cassette', 'Campagnolo 12-23 8-speed', 'Campagnolo CS-8S 12-23 8-speed', 1185, ['SBX / Veloce']],
   ['1993 Bianchi catalogue', 'Cassette', 'Campagnolo 12-23T 8-speed', 'Campagnolo CS-8S 12-23T 8-speed', 1185, ['MG/Bianchi Team', 'Krono / Chorus', 'Genius / Chorus']],
   ['1993 Bianchi catalogue', 'Cassette', 'Shimano Hyperglide 12-23T 8-speed', 'Shimano CS-HG90-8 Hyperglide 12-23T 8-speed', 7671, ['SBX / Ultegra-STI']],
