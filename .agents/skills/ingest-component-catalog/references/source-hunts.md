@@ -1294,6 +1294,16 @@ Checked previously unused Ebykr library documents against held items, from the a
 - **1988 Raleigh Randonneur 18061:** the archive transcribes the 1988 Lightweights specification table as illegible at its scan size.
 - **1983 Team Miyata 21800:** the archive's 1983 Miyata catalogue text gives no speed count for the model.
 
+### US magazine road-test routes for held fitments — 2026-12-15
+
+Checked three routes to period US magazine tests for the held Bianchi Nyala and Project 5, Miyata 1000 and Ridge Runner, Motobécane Team Champion and Peugeot Galibier fitments. None produced a readable test.
+
+- **Google Books.** The public volume feed returns no *Bicycling* or *Bicycle Guide* issue for these models, and the magazine search page needs a browser. The only relevant hits are the *Consumers Index to Product Evaluations* volumes for 1991 and 1992, which index product tests by magazine issue. They were not opened.
+- **Bike Forums "Road Test/Bike Review" threads.** The series reproduces *Bicycle Guide* and *Bicycling* tests. Search results name the 1986 *Bicycling* Buyers' Guide threads `1220210` (five racing models, pointing to a five-touring-model thread) and `1220566` (six ATB models), without listing the touring or ATB bikes. The site refuses automated requests and the Wayback Machine holds no capture of `1220210`. The searches surfaced no thread title naming a held model.
+- **Jim Langley's 1991–99 *Bicycling* specification archive.** Its [index](https://jimlangley.net/bicycle_spec/bikelist.html) covers only bikes the West Coast office tested. The Bianchi entries are Osprey in the 1991–93 set and Milano, Veloce and Eros in the 1994–99 sets. It has no Nyala, Project 5, Bottecchia, Cinelli Velociraptor or Colnago Superlativ.
+
+Reopen with a browser-readable copy of the two 1986 Buyers' Guide threads or the *Consumers Index* entries.
+
 ## Brügelmann missing editions — 2026-11-19 source hunt
 
 **Replacement Velopedia table check, 2026-12-11.** The 1990 and 1984 scans are not in the current public table, so its page-preview route cannot reach them. With the user's approval, free-text searches of `/table/get/data` were run for `Brügelmann`, `Brugelmann`, `Bruegelmann` and `Fahrradwelt`. They returned no Brügelmann record. The matches were an ILO 1953 list and Kettler, KTM and Bikedrive brochures. The free search also covers the recognised text. `Ultegra` (11 records), `Helicomatic` (5) and `New Success` (23) matched no document over 254 pages. The largest was a five-page 1990 Rowona item. Sorted by add date, the table holds 2,152 public records. The newest was added on 8 January 2025, before both Brügelmann scans were added to the old site on 11 March 2026. The old `/veloTable` address now loads only as an in-app route. A full listing of the table to check every page count was refused by the permission classifier and was not run. Reopen this lead when a 2026-added Velopedia record appears in the public table or another copy of the scans surfaces.

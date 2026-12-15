@@ -232,9 +232,10 @@ component rows or source 632.
   The seller of the [reported 1961 Olmo take-off](https://bicyclecampagnolorecord.com/2024/07/rare-early-1960s-campagnolo-1049-crankset-151-bcd-with-46-51t-chainrings/)
   shows a raised pedal-eye lip and open rear eyes, consistent with **1502**.
   The detached arms and listing do not establish original fitment. This
-  supports the construction sequence, while exact change dates for
-  **1501–1503** remain unverified. The black **1511** and green **1514**
-  builds still need rear views or identifying codes.
+  supports the construction sequence. The [1961 and 1962 editions](#early-151-mm-arm-patterns-in-dated-catalogues--2026-12-15-read-only)
+  have since dated the rear disc and the flat-section arm; only the
+  uncapped raised-lip arm of **1502** remains undated. The black **1511**
+  and green **1514** builds still need rear views or identifying codes.
 - **Shamal Pista.** The [1998 range, printed p. 41](https://ebykr.com/library/campagnolo-catalog-1998/#p21)
   specifies 16 spokes front and rear for `R-SH106` and `R-SH204`. The
   [1999 parts book, printed p. 90 / PDF p. 95](https://www.campagnolo-sirer.cz/img/cms/Katalogy_nahradnich_dilu/Katalog%20nahradnich%20dilu%20Campagnolo%201999.pdf#page=95)
@@ -396,6 +397,44 @@ For restoration, use the before-image fields above and restore 1510 as brand 11,
 **Preparation validation.** The generator preview compared 25,264 spec rows from 119 local CSVs using the 926 live API crankset titles. No generated link changed, and neither silver specimen nor the photographed triples had generated links. All 14 test suites passed. The SQLite rehearsal exercised the SQL data guards, with six updates and one deletion on the initial pass and zero changes on replay. Existing links to 1510 or 1512 and changes to either reviewed row prevented the merge. A link to 1514 held its date and title update.
 
 **Live validation.** The preflight found 46 bike specs linked to 1496, 47 to 1509 and zero to the six other reviewed IDs. The transaction locked the indexed reference ranges for 1510, 1512 and 1514 and checked for unexpected links. Readback matched all six updates and confirmed retirement of 1510. The deployed API exposed the revised records and returned an empty result for 1510. All incoming bike-spec IDs matched the baseline. The full generator comparison of 24,866 specs across 118 loaded catalogues reproduced the same 15 pre-existing findings. Replay affected zero rows. The Campagnolo crankset audit found zero near pairs, the database quality report found zero errors, and all 14 test suites passed. The date gap on 1514 is intentional while the triple builds remain undated.
+
+### Early 151 mm arm patterns in dated catalogues — 2026-12-15 (read-only)
+
+Holdsworth's annual *Bike-Riders Aids* dates two of the three construction features behind **1501–1503**. The scans are the V-CC Library copies hosted by N. Kilgariff and enlarged on Ebykr; both covers print their year. The 1961 and 1962 passages and both maker axle tables were read from the page images, the other editions from Ebykr's transcriptions.
+
+| Source | Printed page | Evidence |
+| --- | --- | --- |
+| Holdsworthy trade list 1958; *Aids* 1959 | pp. 16, 18 in each | Campagnolo bracket fittings for cottered sets only. The cotterless sets listed are Stronglight 49D and Gnutti. No 1960 edition is held by either archive. |
+| *Aids* 1961 | p. 27 | First Campagnolo cotterless listing, citing titles won "during 1960". "A neat chrome plate covers the axle hole and a small plated disc covers the back of the pedal spindle thread". The photograph shows a heavy ring around both pedal eyes. |
+| *Aids* 1962 | p. 39 | Cites 1961 titles. "The latest pattern have a narrow 'flatter' section to cut down wind resistance and close down the 'tread' width". Only the axle-hole plate is still mentioned; the pedal disc sentence is gone. |
+| *Aids* 1962 | p. 33 | Cotterless bracket: "Double standard length for original cranks, marked 68 SL (or S) 120. Double standard length for new flat section cranks, marked 68 SS 120." |
+| *Aids* 1963, 1964–65, 1965–66 | pp. 37/44, 37/44, 35/42 | Same two axle types and the same "latest pattern" wording. |
+| *Aids* 1966–67 | pp. 36–37 | Only 68-, 70- and 74-SS-120 road axles; the original-crank axle is no longer offered. |
+| Campagnolo No. 14 (source 109) | pp. 22, 24 | Road axles 68-S-120, 70-S-120 and 74-S-120, "la lettera (S) indica Strada". The 68 mm axle's printed sections add up to 118 mm (19.5 + 3.5 + 68 + 3.5 + 23.5). Arms 751/752 come "completa di coperchietto n. 756"; no separate pedal-eye disc is numbered. |
+| Campagnolo No. 15, 1967 (source 3) | p. 24 | Road axles 68-SS-120 (112 mm), 70-SS-120 (113 mm) and 74-SS-120 (117 mm), "le lettere (SS) indicano Strada". |
+
+The maker tables confirm the dealer's account independently: the SS axle is about 6 mm shorter than the S axle, which is the narrower tread Holdsworth describes. The 1969–70 *Aids* transcription keeps `68 SL 120` as the cyclo-cross axle 744/2.
+
+[1961 p. 27](https://ebykr.com/library/holdsworth-1961-aids-catalog/#p29) · [scan](https://ebykr.com/wp-content/uploads/2026/11/ebykr-holdsworth-1961-aids-catalog-p29-scaled.webp) · [1962 p. 39](https://ebykr.com/library/holdsworth-1962-aids-catalog/#p40) · [scan](https://ebykr.com/wp-content/uploads/2026/11/ebykr-holdsworth-1962-aids-catalog-p40-scaled.webp) · [1962 p. 33](https://ebykr.com/library/holdsworth-1962-aids-catalog/#p34) · [scan](https://ebykr.com/wp-content/uploads/2026/11/ebykr-holdsworth-1962-aids-catalog-p34-scaled.webp) · [1959](https://ebykr.com/library/holdsworth-1959-aids-catalog/#p20) · [1958 trade list](https://ebykr.com/library/holdsworthy-trade-list-1958/#p20) · [1963](https://ebykr.com/library/holdsworth-1963-aids-catalog/#p46) · [1965–66](https://ebykr.com/library/holdsworth-1965-66-aids-catalog/#p37) · [1966–67](https://ebykr.com/library/holdsworth-1966-67-aids-catalog/#p20) · [1969–70](https://ebykr.com/library/holdsworth-1969-70-aids-catalog/#p18) · [No. 14 p. 24](https://ebykr.com/library/campagnolo-catalog-14/#p26) · [No. 15 p. 24](https://ebykr.com/library/campagnolo-catalog-15/#p26) · [Kilgariff PDFs](https://nkilgariff.com/Subdomain/cycling-aids-catalogs/).
+
+**What this dates.**
+
+- **Rear pedal-eye disc (1501).** Still described in the 1961 edition, in copy written after the 1960 season. VeloBase's `v1 (1958)` label ends the capped arm in 1958, which this contradicts. The 1501 rear photo shows the disc and a bare `170` stamp.
+- **Flat-section arm (1503).** New in the 1962 edition, with its own shorter SS axle. This supports the 1962 start carried by 1503 and replaces the 1964–65 edition as the earliest attestation of the flatter arm. The 1503 photos show open pedal eyes and a `170 STRADA` rear stamp but do not measure the arm section, so the row is tied to the flat pattern by its date label and open eyes.
+- **Raised lip with open eyes (1502).** No dated source describes this combination. It is known from the one side-view specimen and the reported 1961 Olmo take-off. The 1959–61 dates remain VeloBase's.
+- **End of the 151 mm arm.** No. 15 lists only SS axles in 1967. Neither it nor the *Aids* editions print a bolt-circle figure, so the 1966 end on 1503 is unchanged.
+
+No bike spec dated 1967 or earlier names a Campagnolo crank, so there is no link follow-through. The Ron Kitching 1960 extract and 1963 catalogue, *Cyclo-Pedia* 1961 and the Cupertino list of about 1966 give no arm detail.
+
+**Proposed, awaiting user approval.** Live readback: all three rows have brand 11, category 7, group 14, source_ref 1, NULL image and zero bike links. Their descriptions repeat the title plus `, Italy`.
+
+| ID | Current | Proposed |
+| --- | --- | --- |
+| 1501 | Title `Campagnolo 1049, Record Strada v1 (1958; BCD 151)`<br>1958–1958, source_ref 1 | Title `Campagnolo 1049, Record Strada v1 (BCD 151, capped pedal eyes)`<br>Description `First-pattern Record road double, 151 mm BCD. Raised lip around the pedal eyes; a plated disc closes the back of the pedal thread. Rear stamp gives length only. Holdsworth's 1961 list still describes the disc. Takes the longer 68-S-120 (or SL) axle.`<br>1958–**1961**, source_ref → new `Holdsworth Bike Riders Aids (1961)` |
+| 1502 | Title `Campagnolo 1049, Record Strada v2 (1959-1961; BCD 151)`<br>1959–1961, source_ref 1 | Title `Campagnolo 1049, Record Strada v2 (BCD 151, raised-lip open pedal eyes)`<br>Description `First-pattern Record road double, 151 mm BCD, with a raised lip around open pedal eyes and no rear disc. Known from one side-view specimen. No dated source separates it from the capped v1, so the 1959–61 dates are unverified.`<br>Dates and source unchanged |
+| 1503 | Title `Campagnolo 1049, Record Strada v3 (1962-1966; BCD 151)`<br>1962–1966, source_ref 1 | Title `Campagnolo 1049, Record Strada v3 (BCD 151, flat-section arms)`<br>Description `Later 151 mm BCD Record road double. Holdsworth's 1962 list introduces the narrower 'flatter' arm section with the shorter 68-SS-120 axle. The specimen has open pedal eyes and a 170 STRADA rear stamp.`<br>Dates unchanged, source_ref → new `Holdsworth Bike Riders Aids (1962)` |
+
+Search text keeps `Campagnolo 1049 Record Strada v1`–`v3`, and each row keeps its VeloBase specimen UUID. The one date change is 1501's end year. It makes 1501 and 1502 overlap in 1959–61, which the evidence cannot yet resolve. No database changes were made.
 
 ## Super Record 4061/4061/1 brake reach review — 2026-11-27
 
