@@ -2515,7 +2515,7 @@ also removed after application and validation.
   catalogue (source 279) names the Super Record braze-on on the
   [Guerciotti Jet, p. 3](https://ebykr.com/wp-content/uploads/2026/11/ebykr-ten-speed-drive-imports-catalog-1983-p03-scaled.webp)
   and [Cinelli Super Corsa VIP, p. 10](https://ebykr.com/wp-content/uploads/2026/11/ebykr-ten-speed-drive-imports-catalog-1983-p10-scaled.webp).
-  The c. 1983–84 [Palo Alto catalogue](https://velobase.com/CatalogScans/Palo%20Alto%20Shop%20Catalogs/palo_alto_1984.pdf)
+  The 1984/85 [Palo Alto catalogue](https://velobase.com/CatalogScans/Palo%20Alto%20Shop%20Catalogs/palo_alto_1984.pdf)
   (source 294), printed pp. 23 and 32, independently lists both Super Record
   mounts and labels the black-trim braze-on as retailer SKU 42-407 (91 g).
   This supersedes the earlier refusal to match Palo Alto's offering to 7012

@@ -5519,11 +5519,11 @@ that work has its own current action. No Mavic DB change followed this review.
   clinchers. Cyclone front and Cinelli 1/A variants remain held.
 
 
-## Palo Alto Bicycles catalogue — c. 1983-84 (VeloBase `palo_alto_1984.pdf`, 52-page scan with noisy OCR), 2026-10-30
+## Palo Alto Bicycles catalogue — 1984/85 (VeloBase `palo_alto_1984.pdf`, 52-page scan with noisy OCR), 2026-10-30
 
 - The cover prints **1984/85 Catalog**, as verified in the
   [Ambrosio follow-up](#ambrosio-off-road-durex-and-california-comparison--2026-12-08).
-  The [date correction](#palo-alto-198485-source-date-correction--2026-12-15-proposed-not-applied)
+  The [date correction](#palo-alto-198485-source-date-correction--applied-and-validated-2026-12-15)
   lists the rows affected.
   The original pass registered source **294** as "Palo Alto Bicycles catalogue
   (c. 1983-84)", country US. Its date estimate relied on the cycling books
@@ -7589,15 +7589,15 @@ The Collezione MTB Italia gallery identifies a red-rimmed 1988 Colnago Master as
 
 Rechecked the **1984/85** Palo Alto cover and printed p. 25. Stock **25-403** is the 495 g Ambrosio Durex. The different Palo Alto p. 41 archived under 1985 specifies Araya RM 20 on the Team Comp and lists a Mavic upgrade rim. It supplies no later Ambrosio listing or production end date. Live readback again found **9771** dated 1983–1983 under source **294** with zero bike links and **12686** dated 1986–1988 under **489** with five links. The Ambrosio near-duplicate report returned zero pairs. The evidence supports the catalogue citation and availability correction proposed above, with the component identity still open. The database review was read-only. [1984/85 cover](https://velobase.com/CatalogScans/Palo%20Alto%20Shop%20Catalogs/palo_alto_1984.pdf#page=1) · [1984/85 printed p. 25](https://velobase.com/CatalogScans/Palo%20Alto%20Shop%20Catalogs/palo_alto_1984.pdf#page=27) · [Separate Palo Alto scan, printed p. 41](https://ritchey.vintagebicycledatabase.com/catalogs/ritchey/1985/85paloalto1b.jpg).
 
-#### Palo Alto 1984/85 source date correction — 2026-12-15 (proposed, not applied)
+#### Palo Alto 1984/85 source date correction — applied and validated 2026-12-15
 
 Re-read the scan. The front cover prints `PALO ALTO BICYCLES 1984/85 CATALOG`, and the index on the inside cover matches the page map recorded at the original load. Printed p. 25 lists Ambrosio Durex 26 × 1.75 (495 g, 25-403), Specialized Saturne 26 × 1.5 (465 g, 25-405), Crossroads 26 × 2.125 (820 g, 25-407) and Street Stomper 26 × 1.75 (750 g, 25-408), and specifies `Ambrosio Durex H.T. rims` on the Ritchey Team Comp. The original load took the scan as undated, estimated c. 1983–84 and extended `year_to` only to 1983. [Cover](https://velobase.com/CatalogScans/Palo%20Alto%20Shop%20Catalogs/palo_alto_1984.pdf#page=1) · [Printed p. 25](https://velobase.com/CatalogScans/Palo%20Alto%20Shop%20Catalogs/palo_alto_1984.pdf#page=27).
 
 The earlier Palo Alto editions are dated by their first cover year: 1978 for the 1978-79 edition (source 292), 1979 for 1979-80 (source 293) and 1981 for 1981/82 (source 248). The same rule gives 1984 for this edition. This supersedes the 2026-12-08 proposal to extend **9771** to 1985.
 
-**Proposed change set, awaiting review.** Source **294** is cited by 28 components. Twenty-one of them end in 1983 and have zero bike-spec links. The prepared SQL is guarded on the current label and on `source_ref` 294 with `year_to` 1983, and expects one source update and 21 component updates.
+**Applied on approval.** Source **294** is cited by 28 components. Twenty-one of them ended in 1983 and had zero bike-spec links. The SQL was guarded on the old label and on `source_ref` 294 with `year_to` 1983. It updated one source row and 21 component rows.
 
 - Source **294**: label `Palo Alto Bicycles catalogue (c. 1983-84)` to `Palo Alto Bicycles catalogue (1984/85)`. The citation keeps its URL and page offset and replaces `no printed year found, it lists The Fabulous World of Cycling-1983 an` with `cover prints "1984/85 Catalog"`.
 - `year_to` 1983 to 1984 on **4, 1453, 1454, 2243, 2937, 3669, 3670, 3671, 5251, 5253, 6860, 6861, 6862, 6863, 6869, 8240, 9117, 9120, 9121, 9771** and **9901**. Starting years, titles and descriptions are unchanged.
 
-The four rows created from this catalogue, **9907, 9908, 9910** and **9911**, stay at 1983–1984. Their 1983 start came from the old estimate and has no source of its own, but the parts are not shown to be later than 1983 and the range already includes the catalogue year. Rows **3716, 1856** and **5258** already end after 1984. To reverse, restore the old label and citation and set `year_to` back to 1983 on the 21 listed rows where it is 1984 and `source_ref` is 294.
+The four rows created from this catalogue, **9907, 9908, 9910** and **9911**, stay at 1983–1984. Their 1983 start came from the old estimate and has no source of its own, but the parts are not shown to be later than 1983 and the range already includes the catalogue year. Rows **3716, 1856** and **5258** already end after 1984. Readback matched the new label and citation and showed all 21 rows ending in 1984. Replay changed zero rows. The link comparison across 127 catalogues and 25,939 specs matched the baseline, including the same 14 existing proposed link removals. The quality report was identical, with zero errors and 1,969 review findings. All 14 test suites passed. To reverse, restore the old label and citation and set `year_to` back to 1983 on the 21 listed rows where it is 1984 and `source_ref` is 294.
