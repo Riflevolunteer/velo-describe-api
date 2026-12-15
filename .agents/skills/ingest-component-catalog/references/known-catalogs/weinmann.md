@@ -31,7 +31,7 @@ and 1104 and three on 8339. No database or mapping changes.
 [1103 rear view](https://www.velobase.com/CompImages/Brakes/8D7E9BD8-A66E-41F4-AF1C-811EEF64B565.jpeg) ·
 [1104 rear view](https://www.velobase.com/CompImages/Brakes/2DFFC456-5F0D-466A-AC61-106819981766.jpeg).
 
-## Symetric label colours on stamped specimens — 2026-12-15 (read-only, merge proposed)
+## Symetric label colours on stamped specimens — merge applied 2026-12-15
 
 Label colour does not identify the reach version. Stamped calipers show
 both colours on **813**, so the black label of **1103** and the red label of
@@ -76,32 +76,40 @@ stored 1970–1970 years on both rows match neither page. In its front view
 733, 813 and 1023. The stamp is specimen evidence only, so 8339's title
 stays as it is.
 
-**Proposed, awaiting user approval.** Merge 1103 and 1104 into family row
-**8339**, following the [De Luxe colour-variant merge](#vainqueur-999-de-luxe-colour-variant-merge--2026-11-07).
+**Applied 2026-12-15 on user approval.** Merged 1103 and 1104 into family
+row **8339**, following the [De Luxe colour-variant merge](#vainqueur-999-de-luxe-colour-variant-merge--2026-11-07).
 
-- Delete 1103 and 1104. Both have zero bike links, NULL images, no group and
-  no generator override. All three rows share search text
+- Deleted 1103 and 1104. Both had zero bike links, NULL images, no group
+  and no generator override. All three rows shared search text
   `Weinmann AG Symetric`.
-- Update 8339's description to `Side-pull caliper in 733, 813 and 1023 reach
-  versions (733: 53-71mm), concealed gear mechanism for centre-pull-like
-  action, riveted pivot; No. 1680 Semi-Automatic adjuster optional; 144
-  levers (1979). Label red on earlier and black on later examples.` (250
-  characters). Title, years 1974–1983 and source_ref 129 unchanged.
-- Rollback values. 1103: UUID `64C7220F-3605-49BC-8630-A69B8ABBE6E4`, title
-  `Weinmann AG Symetric [black label]`, description `Weinmann AG Symetric
-  [black label], Switzerland`. 1104: UUID
-  `C7A5BFBD-24A3-42A3-AF2D-9B4F50442F66`, title `Weinmann AG Symetric [red
-  label]`, description `Weinmann AG Symetric [red label], Switzerland`. Both:
-  brand 105, category 3, 1970–1970, source_ref 1, search
-  `Weinmann AG Symetric`. 8339's current description is the 200-character
-  text ending `144 levers (1979).`
+- 8339's description now ends `Label red on earlier and black on later
+  examples.` (250 characters). Its end year moved from 1983 to **1987**.
+  Title, start year 1974 and source_ref 129 are unchanged.
+- The end year rests on two bike catalogues. The 1986 German Motobécane
+  EXD102 Super-Tour (source 465) names `WEINMANN Symetric`. The 1987 UK
+  Raleigh Zenith 10 and Granada 10 (source 224) name a `733 Symmetric` rear
+  on the Lady's builds. This is dated availability, not a manufacture end.
+- Brakes spec **25320** (bike 1452, source 465) now links to 8339 through a
+  scoped 1986 EXD102 Super-Tour override. Raleigh specs 8781 and 8804 stay
+  combined and NULL by the 2026-11-18 decision.
 
-**Later fitments, for the same review.** 8339 ends in 1983. The 1986 German
-Motobécane EXD102 Super-Tour (spec 25320, source 465) names `WEINMANN
-Symetric`, and the 1987 UK Raleigh Zenith 10 and Granada 10 (8781/8804,
-source 224) name a `733 Symmetric` rear on the Lady's builds. Extending
-8339's end year to 1987 would let 25320 be reviewed for a link. The Raleigh
-specs stay combined by the 2026-11-18 decision.
+**Validation.** The merge statements affected one updated and two deleted
+rows, and the link one spec. Replays affected zero. With the override
+alone, the generator comparison gained exactly 25320 → 8339. After the
+update it returned to the 14 previously recorded Huret differences, with
+none gained or changed. The quality report had zero errors and the same
+review counts before and after. The Weinmann duplicate report lost its
+three Symetric pairs and changed nowhere else. All 14 test files passed.
+
+**Rollback values.** 1103: UUID `64C7220F-3605-49BC-8630-A69B8ABBE6E4`,
+title `Weinmann AG Symetric [black label]`, description `Weinmann AG
+Symetric [black label], Switzerland`. 1104: UUID
+`C7A5BFBD-24A3-42A3-AF2D-9B4F50442F66`, title `Weinmann AG Symetric [red
+label]`, description `Weinmann AG Symetric [red label], Switzerland`. Both:
+brand 105, category 3, no group, 1970–1970, source_ref 1, search
+`Weinmann AG Symetric`, NULL image. 8339 previously ended in 1983 and its
+description was the same text without the final label sentence. Spec 25320
+was NULL.
 
 ## Vainqueur 999 intermediate specimen 1106 — 2026-12-06
 

@@ -304,3 +304,11 @@ test('Delta treatment and fitted chain length cannot select an ordinary Sedispor
   }
   assert.equal(matchComponent('Sedis Pro', rows, null, 'Chain', 1988, 'Other').component_id, 1401)
 })
+
+test('1986 EXD102 Super-Tour Symetric brakes link to the Weinmann family row only for that bike and year', () => {
+  const records = [{ component_id: 8339, title: 'Weinmann AG Symetric (733 / 813 / 1023)', category: 'Brakes' }]
+  const value = 'WEINMANN Symetric; Teflon-coated aluminium cable housing'
+  assert.equal(matchComponent(value, records, null, 'Brakes', 1986, 'EXD102 Super-Tour').component_id, 8339)
+  assert.equal(matchComponent(value, records, null, 'Brakes', 1986, 'Other'), null)
+  assert.equal(matchComponent(value, records, null, 'Brakes', 1987, 'EXD102 Super-Tour'), null)
+})

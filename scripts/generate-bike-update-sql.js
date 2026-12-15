@@ -2434,6 +2434,9 @@ const COMPONENT_OVERRIDES = {
     // than either colour-label variant. The bike catalogues attest it in 1974.
     'weinmann symetric side pull alloy': [{ from: 1974, to: 1976, id: 8339 }],
     'weinmann symmetric': [{ from: 1974, to: 1976, id: 8339 }],
+    // 1986 Motobecane (DE) EXD102 Super-Tour names "WEINMANN Symetric" -> family row 8339
+    // (label rows 1103/1104 merged into it 2026-12-15; weinmann.md).
+    'weinmann symetric; teflon coated aluminium cable housing': [{ bike: 'EXD102 Super-Tour', from: 1986, to: 1986, id: 8339 }],
     'shimano 600 ultegra 8 speed': 966, // 1992 Bianchi Virata: BR-6400 (user call 2026-11-04, as the 1990-91 Viratas; BR-6403 967 also fits)
     'shimano 105sc': [{ from: 1990, to: 1992, id: 960 }], // BR-1055 49/57 family; 1992 Bianchi Alfana.
     'shimano 105 sc super shimano linear response': [{ bike: 'Alfana', from: 1991, to: 1991, id: 960 }], // US Bianchi Alfana, same BR-1055 family as JP.
