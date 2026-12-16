@@ -3048,7 +3048,7 @@ year_to1999, CG9428 dates1983–1996 and Classic6908 dates1980–1990.
 
 ### Continental Competition tubulars — 2026-12-16
 
-**Date review for 10415.** The middle Competition entry on p. 158 supports changing only `year_from` from 1999 to 1996 for the 22 mm, 240 g tubular. This is a documented offering date. The production start remains unknown. Retain `year_to` 1999 and source 353 for the description. The 1999 guide supplies the 22 mm puncture-protection figure and the 26-inch slick option. Neither detail should be inferred for 1996. The Brügelmann scan is still needed to verify the possible 1990 date.
+**Applied and validated 2026-12-16.** Changed only `year_from` on 10415 from 1999 to 1996 using the middle Competition entry on p. 158 for the 22 mm, 240 g tubular. This is a documented offering date. The production start remains unknown. Retained `year_to` 1999 and source 353 for the description. The 1999 guide supplies the 22 mm puncture-protection figure and the 26-inch slick option. Neither detail should be inferred for 1996. The Brügelmann scan is still needed to verify the possible 1990 date.
 
 [La Bicicletta Guida ’96, p. 158, right column (357)](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_96_-_componenti_scan_55_main_image.jpg) lists three **Continental Competition** tubulars separately. [Guida ’99, p. 146, yellow box at left (353)](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_99_-_componenti_scan_53_main_image.jpg) combines two sizes in one entry.
 
@@ -3062,7 +3062,7 @@ year_to1999, CG9428 dates1983–1996 and Classic6908 dates1980–1990.
 
 A [Velosaloon specimen](https://www.velosaloon.com/collections/gallery-1/products/nos-continental-competition-gp-single-tubular-tire-in-26) carries [COMPETITION GP 26 x 3/4](https://www.velosaloon.com/cdn/shop/files/DSC_0101_10d16d08-a501-418a-86b1-7ec8ee7f8d21.jpg?v=1695487787) on its sidewall, consistent with a nominal 19 mm width. The [tread photo](https://www.velosaloon.com/cdn/shop/files/DSC_0102_98227489-b2ca-4593-87e5-be7e81cda61c.jpg?v=1695487788) shows a smooth centre. This verifies Continental used the GP suffix on a 26-inch tyre. The seller reports 214 g and gives no production date. Neither the 220 g dealer listing nor the 210 g guide entries can be assigned to this specimen by weight.
 
-**Read-only checks.** Live 10415 remains 1999–1999 with no linked specs. No bike spec contained both Conti and Comp in either order. Continental duplicate, near and parenthetical reports returned no candidates. Across 127 loaded catalogues and 25,939 specs, the generator comparison showed 14 unrelated losses and no other differences. The generator reads component ID, title and category without component dates. A date-only edit leaves these inputs unchanged. No database or generator changes.
+**Validation.** Continental duplicate, near and parenthetical reports returned no candidates. The guarded update affected one row and replay affected zero. Live readback confirmed 1996–1999, source 353, the unchanged description and zero linked specs. The generator comparisons before and after were identical across 127 loaded catalogues and 25,939 specs, including 14 pre-existing unrelated losses. To reverse, restore `year_from` to 1999 only if 10415 still has the verified 1996–1999 range, identity, description and source.
 
 ### Prior values
 
