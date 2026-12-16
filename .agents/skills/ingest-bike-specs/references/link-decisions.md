@@ -1079,6 +1079,10 @@ Time pedal text leaves the model unclear. [Team 92 evidence](known-catalogs/bott
 
 Use the group designation for each category the complete-bike panel lists. Keep Modolo T-Eit and QT-Exe under their printed categories. T-Eit on the bars cannot identify a particular stem. The plain Supercomp tyre entry omits the H.D. marking. Retain Blaze at the printed family level on the Giro d’Italia. [Model-by-model source and fitments](known-catalogs/bottecchia.md#italian-catalogue-march-1991--the-professional-bike).
 
+### Gazelle AE2 Zeus, 1971–73
+
+Keep the Zeus groupset text on 27661, 27820 and 27947. Gazelle’s spares identify parts it serviced, and team publicity describes sponsored bikes. Neither identifies individual parts installed on the retail AE2 Zeus. Handlebar shifters were optional. Require an edition-specific test, catalogue or advertisement identifying the build and the part before splitting out a component. [Dealer bulletins, catalogue checks and press leads](known-catalogs/gazelle.md#ae2-dealer-bulletins-and-period-press).
+
 ### Gazelle Champion Mondial, c.1982
 
 On AE2 front spec 27468 the clip and three-hole Record plate are visible, but both 2299 and 2300 fit the published code. The applied correction retains the family and clears the variant link. On track hub specs 27515/27529 only the front 1036/A is identifiable. Keep the rear open and the set-level component unlinked. On Crossfiets 27507 retain the Arius perforated saddle description. The [July 1982 fitment evidence](known-catalogs/gazelle.md#aero-super-record-front-derailleur) resolves the date question for Aero 27544 and supports the verified link to 7012. [Photos, source comparisons and review status](known-catalogs/gazelle.md#model-and-component-audit-12-december-2026).
