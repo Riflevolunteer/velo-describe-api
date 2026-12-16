@@ -108,6 +108,12 @@ Don Cook recalls seeing Panaracer’s 700C × 45 mm Smoke at the Anaheim Interbi
 
 Cook describes a 45 mm casing. Mark Chandler’s 1992 Overdrive Comp test reports 45 mm across the knobs and 41.5 mm across the casing. Both accounts place the outer knobs beyond the casing. Use Chandler’s two figures for the tested tyre and retain 700×45C as the nominal size. Search the Anaheim exhibitor material and contemporary trade listings for a Panaracer specification naming the tyre and size. A search of accessible show coverage found no such sheet. Live readback on 2026-12-13 confirmed the exact tyre wording and NULL component IDs on Bianchi Project 7 spec 1759 and Project 5 spec 1776. [Chandler’s 1992 test](https://groups.google.com/g/rec.bicycles/c/yHbDsKejObY).
 
+### Smoke 700×45C at the 1995 US cyclocross nationals — 2026-12-16
+
+The [January 2017 Leicester retrospective](https://www.cxmagazine.com/tbt-new-england-cyclocross-national-championships-1995-leicester-tire-choice-toe-spikes-gear-drama) in *Cyclocross Magazine* recalls Mark McCormack using a 700×45 Panaracer Smoke on his Hot Tubes bike in 1995. The author explicitly qualifies the identification from memory. The [April 2017 tyre width article](https://www.cxmagazine.com/700c-622-29er-tire-width-volume-measurements-relearning-abcs-numbers-units) links back to that account for the 45C Smoke. Treat these as one retrospective race account. Neither provides an independent product specification or parts offer. The April article lists the 45C Fire XC separately, so width alone cannot identify the Smoke.
+
+Live readback confirmed that Project 7 and 5 specs **1759/1776** still name the 700×45C Smoke and have NULL links. The 26×2.1 Smoke **11368** and Smoke Hardcore **12929** differ in size. No new component or fitment proposed.
+
 ## Panaracer USA tyre and rim brochure (1997) — applied and validated 2026-11-17
 
 - Source: [manufacturer brochure, two scan sheets](https://bikalog.org/api/view/Panaracer/1999/panaracer99.pdf). Archive path says 1999, but sheet 1 prints copyright **1997 National Tire Co.**, Panaracer USA / National Tire addresses and **For 1997** sponsorship copy. USA edition with a Polish distributor stamp. No printed model part numbers. Sheet/panel references below describe the scan layout, since individual folded panels have no page numbers.

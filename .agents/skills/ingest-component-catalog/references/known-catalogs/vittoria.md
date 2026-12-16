@@ -1,5 +1,18 @@
 # Vittoria catalogues
 
+## Olympic and Olimpionico tread comparison — 2026-12-16
+
+[Branford Bike, Spring/Summer 1990, pp. 22–23](https://timslife.com/brancat/Catalogs/bb1990-01.pdf#page=22) (471) lists **Olympic** `VI-CT-OL` for training on rough roads at 24 mm, 310 g and 110 psi maximum. The neighbouring **Mondiale** `VI-CT-MO` (6891) has the same width, pressure limit and two-ply cotton casing at 290 g. The Vittoria tyre pictured above the table is a Corsa CX. Neither the photo nor the shop codes identify the Olympic tread.
+
+[La Bicicletta Guida ’96, p. 159, centre column](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_96_-_componenti_scan_56_main_image.jpg) (357) gives the same tread description, *spigato-punta di diamante*, for both Olimpionico (23×28, 300–320 g) and Formula Uno (21×28, 380–400 g). Both are vulcanised cotton road training tubulars with a recommended 7–9 bar. The guide leaves the position of the diamonds unspecified. Two marked specimens show why that detail matters.
+
+| Velosaloon specimen | Visible distinction |
+| --- | --- |
+| [Olimpionico, listed at 290 g](https://www.velosaloon.com/products/nos-vittoria-olimpionico-single-tubular-tire-in-700c-28) | [Red OLIMPIONICO label and narrow central diamond strip between two herringbone bands](https://cdn.shopify.com/s/files/1/1041/1160/files/DSC_0032_612da179-1cf1-4725-a48f-25f4464bdc20.jpg?v=1689770526). [Red and green stripes on the base tape](https://cdn.shopify.com/s/files/1/1041/1160/files/DSC_0033_094736a2-4853-4465-ac26-e82921f95a15.jpg?v=1689770526). |
+| [Formula 1, listed at 302 g](https://www.velosaloon.com/products/nos-vittoria-formula-1-single-tubular-tire-in-700c-28) | [FORMULA 1 label](https://cdn.shopify.com/s/files/1/1041/1160/products/DSC_0070_a43c6b6a-f736-42a9-b3eb-f31a4722f2de.jpg?v=1625664162). [Herringbone through the centre with diamonds at the shoulders](https://cdn.shopify.com/s/files/1/1041/1160/products/DSC_0071_dc3371d1-6786-4736-b501-7dad6344b659.jpg?v=1625664162). |
+
+Neither specimen is dated or tied to Branford. Velosaloon gives the marked Olimpionico the same weight as Branford’s Mondiale (290 g), below the 1996 Olimpionico range. Weight alone cannot identify the model. Use the tread layout to compare a labelled Olympic, and check its packaging for a factory reference, width and casing. The 24 mm versus 23 mm discrepancy remains. Live readback confirmed **10562** as the 1996 Olimpionico with no bike links. No Olympic alias, date change or separate row is justified yet.
+
 <a id="fet-kyokuto-19851987--reconciliation-prepared-2026-11-20"></a>
 
 ## FET Kyokuto 1985/1987 — applied and validated 2026-11-20
@@ -207,6 +220,4 @@ SQL, downloaded scans, snapshots and throwaway scripts under
 zero-change rerun and mapping verification. No further review/application action
 remains for this reconciliation.
 
-The1982–93 maker/clincher source hunt and Olympic/Olimpionico crosswalk remain
-open only for the new evidence specified in TODO. No additional task follows
-from the deliberately unassigned Corsa CM offerings.
+See the [Olympic and Olimpionico comparison](#olympic-and-olimpionico-tread-comparison--2026-12-16) for the outstanding identification. The deliberately unassigned Corsa CM offerings need no further action.
