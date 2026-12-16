@@ -251,8 +251,11 @@ Keep these current NULL links until new distinguishing evidence appears:
   The 1980–85 Dia-Compe 730 specs lack a generation bridge to 1964 row 8929;
   Weinmann 8637 and steel 7300 in 8097 are unsuitable alternatives.
 - KKT **RT-E1** (ten 1979–82 Miyata specs) is not explicitly equated to
-  RT-E 3773. Panasonic prints RT-E and RT-E II separately; it supplies no
-  E1/E alias. The 1980 Miyata chart's OCR-normalized codes need original evidence.
+  RT-E 3773. Panasonic prints RT-E and RT-E II separately. Both
+  [comparison pedals](../../ingest-component-catalog/references/known-catalogs/kkt.md#rt-e-stamps-and-the-rt-e-ii-box--2026-12-16)
+  carry the same RT-E stamp, including the pair shown with an RT-E II box.
+  Keep the specs unlinked pending evidence specific to E1. The 1980 Miyata
+  chart's OCR-normalized codes need original evidence.
 - Sansin **3448/3468/3488 ET-QS** is not proven identical to Panasonic's
   ET-Q merely because both are sealed quick-release hubs.
 
