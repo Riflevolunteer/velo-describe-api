@@ -435,6 +435,13 @@ Leave the 1981 Rekord 748 stem and front/rear derailleurs (6525/6527/6528) and t
 
 ## Freewheels / cassettes
 
+- **1987 US Bianchi silver freewheels.** Leave X4 **1116** and Mondiale,
+  Super Leggera, Trofeo and Nuovo Alloro **1136/1196/1216/1236** unlinked
+  unless bike-specific evidence gives the sprocket count. The 13–23T range
+  alone cannot select six-speed CX or distinguish five- from six-speed
+  Synchro. Plain BX 2161 lacks the indexed designation.
+  [Catalogue wording and correction review](known-catalogs/bianchi.md#1987-bianchi-silver-freewheels--2026-12-16)
+
 - **1985 Bianchi Alloro (US), 27041.** Keep `Regina Corsa 14-24T, 6 speed` unlinked.
   Row eight of the US specification spread names the model and gearing. “Regina black”
   identifies the chain. The freewheel entry gives no finish or body identifier to

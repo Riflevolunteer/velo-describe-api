@@ -292,6 +292,19 @@ merge and near reports returned no candidates. No data or mappings changed.
 Original scans and comparison photos are in `bike_specs/_sources/regina/bx-synchro/`
 locally. VeloBase filenames use the first four characters of the photo ID.
 
+**Correction review, pending approval.** Use source **655** for **2196** and
+**2198**. Replace the VeloBase decade bounds on 2196 and the missing start
+on 2198 with 1987, leaving both end years open. Both descriptions currently
+repeat the title followed by `, Italy` (source 1). Use the construction and
+stack-specific weights above. No generator overrides refer to these IDs.
+
+The *Bike Tech* specification independently supports a **Regina BX Synchro
+(6 speed, silver)** record in Freewheels, separate from Oro, the five-speed
+and the later 90 family. The proposed UUID is
+`46420FA7-E3AA-41E8-9570-739081E371FE`. The proposed source is the
+February 1987 Newsline item, with Berto supplying the construction and weight.
+Keep plain BX 2161 and 2181 separate pending a body comparison.
+
 ### Sources to acquire
 
 The best mid-period lead is Brügelmann's German **Regina-Info** leaflet,

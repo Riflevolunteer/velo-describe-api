@@ -977,7 +977,17 @@ do not establish the sprocket counts. Berto's tables allow 13–23T for either
 Synchro count. Seek a build list or clear original stack before selecting a
 speed. X4's finish alone cannot confirm the six-speed **2168** link either.
 See the [Regina comparison](../../../ingest-component-catalog/references/known-catalogs/regina.md#bx-and-first-synchro--2026-12-16).
-No CSV, link or database changes in this source review.
+**Correction review, pending approval.** Restore the printed values above
+and clear the five links in place, preserving source 46, label 36 and the
+spec IDs. The proposed generator rules replace the general six-speed CX
+assumption with holds for the named 1987 bikes. The explicit six-speed
+1985 Japanese and c. 1986 German specifications remain separate evidence.
+The plain BX 14–24T entry is outside this correction.
+
+The preview used a read-only snapshot of 127 catalogues and 25,939 specs.
+With the new silver six-speed present, the simulated records and generator
+agreed on all 300 US 1987 Bianchi specs (155 links before, 150 projected).
+The same 14 unrelated differences remained across the full comparison.
 
 ## 1993 Bianchi — `1993_bianchi_spec.csv` (24 bikes, 408 specs, 174 linked)
 
