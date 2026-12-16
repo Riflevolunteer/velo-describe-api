@@ -1047,6 +1047,32 @@ Live readback confirmed separate order numbers for **1048** (1988–90,
 61999029/30 for the recessed short pair) and **12752** (1991–94,
 61999051/52), both with zero bike links. No change to either record.
 
+### Superbe Pro spring anchors and bearings — 2026-12-16
+
+The [SunTour cutaway and model table, scans 11–12](https://www.bikecatalogs.com/download/4372#page=11)
+show two coils with a thrust bearing at each end of the **BA-SB00**
+pivot (**1048**). Maeda documented several ways to conceal the springs.
+For **BA-SB01-S** (**12752**), a section through the pivot or a photo of
+the parts in order could distinguish them.
+
+| Maeda drawing | Spring anchors | Bearing positions |
+| --- | --- | --- |
+| [US 4,787,485, figs. 2–3](https://patentimages.storage.googleapis.com/74/2a/1c/85d160241bc58f/US4787485.pdf#page=3) | Coils 15 and 20 engage separate discs 17 and 22 between the arms. | Ball thrust bearings 13 and 25 sit at opposite ends, as in the SunTour cutaway. |
+| [US 4,787,485, figs. 6–7](https://patentimages.storage.googleapis.com/74/2a/1c/85d160241bc58f/US4787485.pdf#page=6) | Fig. 6 uses one central disc 30 for both coils. Fig. 7 uses a single spring 40. | Both drawings retain the end bearings. |
+| [EP 0 335 829 A1, fig. 2](https://patentimages.storage.googleapis.com/09/05/9c/ac6be65a608daf/EP0335829A1.pdf#page=7) | Coils 8 and 9 engage parts 14 and 15 at the outer ends. | A thrust washer 17 separates the arms. [Column 5](https://patentimages.storage.googleapis.com/09/05/9c/ac6be65a608daf/EP0335829A1.pdf#page=4) allows a ball thrust bearing there instead. |
+
+The BA-SB00 cutaway matches the two-spring layouts in US figures 3 and 6.
+It does not clearly resolve one versus two central discs. The European
+drawing lacks the two end bearings that SunTour specifies.
+Neither patent names a Superbe Pro model. The [US filing of 10 June 1987](https://patents.google.com/patent/US4787485A/en)
+dates the design only. The April 1987 [Bicisport advertisement, line below the parts](https://ebykr.com/library/suntour-bicisport-1987-04-advertisement/)
+specifies Modolo brakes for the Italian groups. Neither establishes a
+1987 BA-SB00 listing or identifies the later BA-SB01-S internals.
+
+Live readback confirmed **1048** (1988–90) and **12752** (1991–94)
+with no bike links. The SunTour brake near-duplicate report returned no
+pairs. Both records remain unchanged.
+
 ### Superbe Pro aero levers on 1987 bicycles
 
 **1987 fitment evidence, checked 2026-12-16.** The US Bridgestone catalogue,
