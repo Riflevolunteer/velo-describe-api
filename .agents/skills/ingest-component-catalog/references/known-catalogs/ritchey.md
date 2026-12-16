@@ -12,20 +12,26 @@ The mount separates two CompLite Road stems. The earlier comparison with
 | [Ritchey 1997, p. 21, bottom pair](https://ritchey.vintagebicycledatabase.com/catalogs/ritchey/1997/1997RitcheyComponents.pdf#page=22) (517) | CompLite Road and Mountain have a butted, heat-treated CrMo extension and welded steel reinforcement inside the quill for a shorter bolt. The separate threadless alloy stem above is a Mountain model. |
 | [Guida ’99, p. 94, third column](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_99_-_componenti_scan_06_main_image.jpg) (353) | `senza gambo` (without quill), 1 inch, silver, 90–140 mm, 80°, 210 g. This matches the description on **10154**. |
 
-**Proposed split, pending approval.** Keep the ID of the 210 g assembly.
+**Applied and validated on approval.** The 210 g assembly kept its ID.
 These dates record attestations. They do not establish the changeover year.
 
-| Record | Before | Proposed |
+| Record | Before | Applied |
 | --- | --- | --- |
 | **10154** | Ritchey CompLite Road, 1996–1999, source 357. `Ext 90-140, 1", 80 deg, stemless, silver; 210g` | Ritchey CompLite Road (threadless), 1999–1999, source 353. 1-inch threadless road stem, silver. 90-140 mm extension, 80 degrees, 210 g. |
-| New | No quill row | Ritchey CompLite Road (quill), 1996–1997, source 357. Heat-treated CrMo, silver. 1996: 22.2 mm quill, 90-140 mm extension, 80 degrees, 250 g. 1997: butted CrMo extension and welded steel quill insert for a shorter bolt. |
+| **13155** | No quill row | Ritchey CompLite Road (quill), 1996–1997, source 357. Heat-treated CrMo, silver. 1996: 22.2 mm quill, 90-140 mm extension, 80 degrees, 250 g. 1997: butted CrMo extension and welded steel quill insert for a shorter bolt. |
 
 Both use Ritchey 252, Stems 22, NULL group and search text `Ritchey CompLite Road`.
-The read-only insert check returned one candidate. No live spec names CompLite,
-no links use 10154 and no generator override references it. The comparison
-before the proposed change covered 127 catalogues and 25,939 specs with
-14 existing lost proposals. To reverse a split, check references and exact
-values, restore 10154 from the table and remove only the new quill row
+The transaction inserted one row and updated one. Replay changed zero rows.
+Readback confirmed both records and zero bike links. No live spec names
+CompLite and no generator override references either ID. The generator
+comparison was identical across 127 catalogues and 25,939 specs, including
+the same 14 existing lost proposals. The duplicate report treats these
+mounts as distinct configurations. Neither the near nor the parenthetical
+scan found another pair. The integrity report found zero errors and all
+14 test suites passed.
+
+To reverse the split, check references and exact values, restore 10154
+from the table and remove only the quill row 13155
 with source ID `1b9e9864-130e-4d29-b6b9-90a6812397a7`.
 
 ### Comparing FD Road and ForceLite Road

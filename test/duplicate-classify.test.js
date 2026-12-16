@@ -64,6 +64,12 @@ test('reviewed Powerglide cage configurations override weak legacy date gaps', (
   assert.strictEqual(relation(4369, 999999), 'generation')
 })
 
+test('CompLite Road mounts distinguish the reviewed stems despite disjoint dates', () => {
+  const quill = row('Ritchey CompLite Road (quill)', { component_id: 13155, year_from: 1996, year_to: 1997 })
+  const threadless = row('Ritchey CompLite Road (threadless)', { component_id: 10154, year_from: 1999, year_to: 1999 })
+  assert.strictEqual(buildGroups([quill, threadless])[0].pairs[0].relation, 'configuration')
+})
+
 test('casing density, wheel sizes and fractional inch fittings are configurations', () => {
   const pairs = [
     ['Schwalbe Blizzard Pro (37 Tpi)', 'Schwalbe Blizzard Pro (67 Tpi)'],

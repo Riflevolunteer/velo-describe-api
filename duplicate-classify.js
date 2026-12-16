@@ -404,10 +404,10 @@ const REVIEWED_NOT_DUPLICATES = [
 const reviewedKey = (a, b) => `${Math.min(a, b)}|${Math.max(a, b)}`
 const REVIEWED = new Set(REVIEWED_NOT_DUPLICATES.map(([a, b]) => reviewedKey(a, b)))
 
-// These explicitly different cage lengths coexist in the 1996 maker catalogue;
-// the legacy 1990 decade buckets do not establish separate generations.
 const REVIEWED_CONFIGURATIONS = new Set([
+  // Powerglide cage lengths coexist in 1996 despite the legacy 1990 decade buckets.
   [4369, 12261], [4369, 12262], [4370, 12261], [4370, 12262], [12261, 12262],
+  [10154, 13155], // Ritchey CompLite Road: 1-inch threadless (Guida '99 p. 94) and 22.2 mm quill (Guida '96 p. 107)
 ].map(([a, b]) => reviewedKey(a, b)))
 
 const words = (text) => fold(text).replace(/[^a-z0-9]+/g, ' ').trim().split(' ').filter(Boolean)
