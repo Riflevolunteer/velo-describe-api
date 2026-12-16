@@ -1083,6 +1083,43 @@ FANTAmtb lists a complete run of the Italian magazine *Tutto Mountain Bike* from
 
 On 2026-12-14, a public search for the Superlativ in 1991 Italian magazine coverage did not locate a review or coded build sheet; the FANTAmtb archive's public page does not expose the 1991 issue contents, so those issues have not been checked. A separate lead is the [2014 periodicals catalogue of Biblioteca Civica U. Pozzoli, Lecco](https://diazilla.com/doc/273202/catalogo-generale-periodici): its Bici da Montagna entry lists paper holdings from 1990–2002 with gaps, without identifying individual issues or their contents. Confirm current holdings and inspect available 1991 issues for an M11 review or advert. Neither the holding nor the search results establish fitment; retain the three NULL links pending qualifying evidence.
 
+#### Superlativ M11 magazine indexes and XT cage details — 2026-12-16
+
+Lecco’s [current serial record 450009](https://lecco.biblioteche.it/opac/detail/view/lc:catalog:450009)
+for *Bici da montagna* (Roma, La Cuba) identifies **issues 100 and 103**
+as containing the indexes to issues 1–100 (1990–99). Check both indexes
+for Colnago and Superlativ to locate a 1991 test. Check advertisements
+separately as the indexes may omit them. The record describes the run
+but gives no issue-level holdings. Neither the indexes nor the 1991
+issues were available to inspect online. A serial search for *Tutto
+Mountain Bike* in the same catalogue returned no match.
+
+[Lecco’s periodicals desk](https://www.comune.lecco.it/Servizi/Catalogo-bibliografico-e-area-personale)
+(periodici.biblioteca@comune.lecco.it) can be asked which issues survive.
+For copies, the [document delivery service](https://www.comune.lecco.it/Servizi/Servizio-di-Prestito-Interbibliotecario-Nazionale-ILL-e-fornitura-documenti-DD)
+directs non-members to apply through their own library.
+
+[Shimano drawing EV-RD-M735-1033A](https://gr33nonline.wordpress.com/wp-content/uploads/2018/08/ev-rd-m735-1033a.pdf)
+shows the same curved opening around the lower pulley on both outer
+plates (item 9). The main drawing shows an extra tab extending from the
+upper part of the SGS inner plate toward the cage interior. The SS inset
+lacks that tab. A clear inside view could distinguish the plates even
+without a scale. Measuring cage length in a side view needs both pulley centres.
+
+| Rear derailleur | Outer plate assembly (9) | Inner plate (14) |
+| --- | --- | --- |
+| RD-M735-SS **4494** | 53C 9802 | 53A 0400 |
+| RD-M735-SGS **4493** | 53C 9804 | 556 0900 |
+
+Rechecked the [1991 spread, scan 10](https://labibleduvelocataloguescolnago1.blogspot.com/p/colnago-1991.html?m=0)
+against [Shimano’s XT photo and table, PDF pp. 6 and 27](https://vintagecannondale.com/cannondale/shimano/Shimano91e.pdf#page=27).
+On the white M11 at right, the visible lower cage opening cannot identify
+the inner plate or establish pulley spacing. The brake arms and pedal
+bodies still lack distinguishing detail. Live bike **1184** retains
+`Shimano Deore XT STI` and NULL links on **20083**, **20086** and **20088**.
+Generated links matched the live database across all 354 specs in the 1991 Colnago CSV.
+The Shimano duplicate report returned no pair involving the candidates.
+
 ### 1991 catalogue-wide component link review — 2026-11-29
 
 Source **377**, bikes **1163–1184**. Live baseline was 157 links across 351
