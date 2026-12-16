@@ -6842,7 +6842,8 @@ const PEUGEOT_NAMED_FITMENTS = [
   [GAZELLE_TRADE_1971, 'Rear Derailleur', 'Simplex Prestige', 'Simplex Prestige', null, ['F.2']],
   [GAZELLE_TRADE_1971, 'Crankset', 'Zeus Pista', 'Zeus Pista', null, ['Baanfiets H']],
   // The same booklet lists the black 260 g Criterium separately from Seta (p. 7).
-  [GAZELLE_TRADE_1971, 'Tyres', 'Clement Criterium tubulars', 'Clement Criterium Cotone tubulars, black, 260 g', 8972, ['AE2 Campagnolo', 'AE2 Zeus']],
+  [GAZELLE_TRADE_1971, 'Tyres', 'Clement Criterium tubulars', 'Clement Criterium Cotone tubulars, black, 260 g', 8972, ['AE2 Campagnolo']],
+  [GAZELLE_TRADE_1971, 'Tyres', 'Clement Criterium tubulars; optional 28 × 1 5/8 × 1 1/8 in. sprint tyres', 'Clement Criterium Cotone tubulars, black, 260 g; optional 28 × 1 5/8 × 1 1/8 in. sprint tyres', 8972, ['AE2 Zeus']],
   // Retail pp. 2, 5 and 6. Both E models also have a separately priced steel build.
   [GAZELLE_RETAIL_1972, 'Brakes', 'Universal 51', 'Universal Extra Mod. 51', 1080, ['E.1', 'E.1 (steel crankset)', 'E.2', 'E.2 (steel crankset)', 'AE2 Campagnolo']],
   [GAZELLE_RETAIL_1972, 'Rims', 'Super Champion Professional', 'Super Champion 302 Professional', 9581, ['E.1', 'E.1 (steel crankset)', 'E.2', 'E.2 (steel crankset)']],
