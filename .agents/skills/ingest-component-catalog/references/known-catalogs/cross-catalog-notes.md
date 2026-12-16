@@ -2026,7 +2026,7 @@ Printed names and specifications are retained separately from the reconciled tit
 | B066 / 28 | Panaracer Panaracer Tourguard | Road clincher with Kevlar-lined tread and steel bead. 24 mm; 338 g; 66 TPI; 115 psi; training/fast riding | held → 6843 |
 | B067 / 28 | Continental Continental Super Sport | Road clincher; 3-ply polyamide; steel bead; described as bullet-proof. width options 20, 23, 25 mm; printed weight entry: 275–285–295 g; 3-ply polyamide; 110 psi; training/rough roads/all weather | update → 6788 |
 | B068 / 28 | Michelin Michelin Performer | Road clincher; comfortable and durable. width options 20, 23, 25 mm; printed weight entry: 280–290–300 g; 130 TPI; 100 psi; training/leisure riding | update → 10533 |
-| B069 / 28 | Continental Competition GP26/19 | Road tubular; 5-ply polyamide; fast, light, durable, responsive. model/width text as printed: GP26/19; width interpretation uncertain; 220 g; 170 psi; time trials/triathlons (26-inch) | held → 10415 |
+| B069 / 28 | Conti Comp GP26/19 | Road tubular, 5-ply polyamide, fast, light, durable, responsive. [26-inch, 19 mm wide](#continental-competition-tubulars--2026-12-16), 220 g, 170 psi, time trials/triathlons | held → 10415 |
 | B070 / 28 | Continental Competition 240 | Road tubular; 5-ply polyamide; extremely durable and puncture resistant. 22 mm as printed in model/width field; 240 g; 170 psi; racing/wet or rough roads | held → 10415 |
 | B071 / 28 | Continental Competition GP | Road tubular; 5-ply polyamide; low rolling resistance, puncture resistant. 19 mm as printed in model/width field; 225 g; 170 psi; top-level racing/triathlons | held → 10415 |
 | B072 / 28 | Panaracer TourGuard 200 | Road tubular; Kevlar belt; puncture resistant and light. 200 g; 150 psi; training/racing | held → 6843 |
@@ -2079,7 +2079,7 @@ The following held evidence remains documented rather than creating generic dupl
 | B072, B073, B074 | Named TourGuard tubular weight variants are attested, but bare Tour Guard 6843 has unresolved construction/variant identity; reconcile the family with maker evidence before inserting overlapping rows. |
 | B066 | Tourguard clincher cannot be safely reconciled to bare Tour Guard row 6843 (220g measured, construction unspecified); avoid guessing or adding a possible family duplicate. |
 | B063 | Techno Twin K retailer listing (about 130tpi) differs from Tecno Twin Tread 60tpi maker row; no code/crosswalk confirms equivalence. |
-| B069, B070, B071 | Competition GP26/19, Comp 240 and Comp GP lack a maker crosswalk to Competition 10415; preserve diameter versus width and do not invent or merge variants. |
+| B069, B070, B071 | Comp GP26/19, Comp 240 and Comp GP still lack a maker crosswalk to Competition 10415. The [guide and sidewall comparison](#continental-competition-tubulars--2026-12-16) resolves the GP26/19 dimensions. |
 | B076, B077 | Retailer reverses earlier CX-front/CG-rear recommendations and lacks precise Corsa generation code; existing cotton models remain, no role rewrite or family duplicate. |
 
 Specific transcription and ownership decisions:
@@ -3019,11 +3019,7 @@ year_to1999, CG9428 dates1983–1996 and Classic6908 dates1980–1990.
 
 ### Identity decisions and limits
 
-- The four Continental Comp entries may overlap1999 Competition10415, already
-  described with22mm/240g and19x26/210g. Abbreviated retailer names do not
-  establish a maker model/generation crosswalk. Do not create parallel rows or
-  backdate10415 on name/weight resemblance. Extracted configurations remain
-  evidence pending a maker crosswalk.
+- Keep Branford’s four Comp offers separate pending a crosswalk. The [1996 guide comparison](#continental-competition-tubulars--2026-12-16) independently dates 10415 and clarifies the GP26/19 size.
 - **Crosswalk lead, 2026-12-14 (read-only, OCR only).** The recognised text of the [archived 1990 Brügelmann record](https://web.archive.org/web/20260615024457/https://www.velopedia.online/Document/Show/2280), OCR page 99 (printed p. 101, *Bereifung; Schlauchreifen*), lists one Continental tubular: **Competition 22 mm, ca. 240 g**, stock **00726-01COCO**, 64.95 DM. It is described as the top tubular for leading riders, with five polyamide plies (three casing plies and two breaker plies), high puncture and wet resistance, and very low rolling resistance. A Continental Grand Prix advertisement in the same text (OCR page 70) calls five fabric plies "das Konstruktionsprinzip des Schlauchreifens 'Competition'". Branford's Comp 240 (22 mm, 240 g, 5-ply polyamide) and 10415 (22 × 28 in, 240 g) match the 1990 Competition on width, weight and construction. If a page image confirms the text, treat Comp 240 as 10415 and move its start from 1999 to 1990. Comp GP (19 mm, 225 g) and the 26- and 24-inch GP rows are not in the 1990 listing, so they remain held. The 1984 Brügelmann text has no Continental tubular. Searches of current retailer listings found no maker table for 1990s Competition variants.
 - Olympic24mm/310g/2-ply could be related to1996 Olimpionico10562
   (23mm,300–320g). English/Italian names alone do not establish the same
@@ -3049,6 +3045,24 @@ year_to1999, CG9428 dates1983–1996 and Classic6908 dates1980–1990.
  1990 280g/22mm. Classic6908 retains322g measured average alongside290g listed.
 - Generic and mismatched values stay unlinked. Existing unrelated Corsa-CG,
   Modiale and Pista-CS generator/live discrepancies are outside this change.
+
+### Continental Competition tubulars — 2026-12-16
+
+**Date proposal for 10415.** The 22 mm, 240 g Continental Competition is directly documented in 1996. Move `year_from` from 1999 to 1996 on review. Retain `year_to` 1999 and source 353 for the description, including its 26-inch slick option. This supersedes the assumption that the date must wait for the Brügelmann scan. The 1990 identification still needs confirmation.
+
+[La Bicicletta Guida ’96, p. 158, right column (357)](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_96_-_componenti_scan_55_main_image.jpg) lists three **Continental Competition** tubulars separately. [Guida ’99, p. 146, yellow box at left (353)](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_99_-_componenti_scan_53_main_image.jpg) combines two sizes in one entry.
+
+| 1996 printed size and weight | 1999 comparison | Identification |
+| --- | --- | --- |
+| 22×27, 240 g | 22×28, 240 g | Both specify polyamide, rubber, dotted tread and 140,000 lire. [Full-size tubular sizing](https://www.sheldonbrown.com/tire-sizing.html) explains the historical 27/28-inch labels. This supports 10415 independently of the retailer abbreviations. |
+| 19×27, 225 g | No equivalent listed | Dotted tread. The 1996 puncture-protection figure belongs to this entry. Its width and weight match Branford’s Comp GP, a separate offer from the 240. |
+| 19×26, 210 g | 19×26, 210 g | Dotted in 1996 and slick in 1999. Keep the two tread descriptions tied to their editions. |
+
+[Branford 1990, pp. 22–23 (471)](https://timslife.com/brancat/Catalogs/bb1990-01.pdf#page=22), [1994/95, p. 44 (474)](https://timslife.com/brancat/Catalogs/bb18-2_1994.pdf#page=44) and [1995/96, p. 28 (473)](https://timslife.com/brancat/Catalogs/bb19-2_1995.pdf#page=28) all abbreviate the model to **Comp**. The later tables print `Comp 240/22`, `Comp GP/19` and `Comp GP26/19` under Model/Width. The usage column identifies 26 inches as the wheel size for B069 and 19 mm as its width. All three editions give that version 220 g. The 1990 list also offers a 24-inch GP at 200 g. These remain retailer configurations pending a maker reference.
+
+A [Velosaloon specimen](https://www.velosaloon.com/collections/gallery-1/products/nos-continental-competition-gp-single-tubular-tire-in-26) carries [COMPETITION GP 26 x 3/4](https://www.velosaloon.com/cdn/shop/files/DSC_0101_10d16d08-a501-418a-86b1-7ec8ee7f8d21.jpg?v=1695487787) on its sidewall, consistent with a nominal 19 mm width. The [tread photo](https://www.velosaloon.com/cdn/shop/files/DSC_0102_98227489-b2ca-4593-87e5-be7e81cda61c.jpg?v=1695487788) shows a smooth centre. This verifies Continental used the GP suffix on a 26-inch tyre. The seller reports 214 g and gives no production date. Neither the 220 g dealer listing nor the 210 g guide entries can be assigned to this specimen by weight.
+
+**Read-only checks.** Live 10415 remains 1999–1999 with no linked specs. No bike spec contained both Conti and Comp in either order. Continental duplicate, near and parenthetical reports returned no candidates. No database or generator changes.
 
 ### Prior values
 
