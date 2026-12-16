@@ -960,8 +960,8 @@ leave the factory code of the pictured pair open.
 A photographed box marked **BA-SB01-S** accompanies calipers with
 Superbe Pro arm lettering and round SunTour quick-release caps. Its front
 view corroborates the 1992 catalogue photo but leaves the rear-facing
-spring and pivot parts out of view. Comparing the SB00 and SB01
-mechanisms still requires coded rear views or a parts drawing.
+spring and pivot parts out of view. See the later
+[rear-view comparison](#superbe-pro-ba-sb01-s-rear-view--2026-12-16) for the spring evidence.
 [BA-SB01-S box and calipers](https://i.ebayimg.com/images/g/JqAAAeSwH2Vn317h/s-l1600.jpg) ·
 [1992 catalogue](https://www.equusbicycle.com/bike/suntour/catalog92/pdf/Suntour1992%20-%200012.pdf#page=1).
 
@@ -994,7 +994,7 @@ The guarded update changed three rows. Exact database readback matched the appro
 
 **Box codes.** The SKU 15024 box is printed `Model: CB-3000`, `Arch Size: Small`, `Lever Size: Normal`, with `BROWN` stamped for hood colour, and it holds late-pattern calipers stamped 39–49 mm. The box model is a set code, and this example shows the CB-3000 box in use after the caliper revision. The VeloBase box photograph for 1050 is 440 × 332 pixels and has the same box design. Its model line cannot be resolved between `CB-2000` and `CB-3000` at that size. This supersedes the earlier statements that the box reads CB-2000. No CB-2000 brake set appears in the 1978, 1979, No. 59, No. 61, No. 62 or No. 63 catalogues or in the parts list. VeloBase's text says the sets were CB-3000 and CB-2000 `depending on lever and brake combinations`, which is an unverified contributor statement. The pictured calipers are identified by their construction, whichever code the box carries.
 
-**BA-SB00 pivot drawing.** Scan 11 of the c. 1987 Superbe Pro AccuShift leaflet (source 91) has a maker cutaway of the caliper pivot. Its text states that two coil springs are sealed into the pre-lubricated pivot assembly, with a stainless steel thrust bearing at each end, and that the shoe angle adjusts by plus or minus 3 degrees. Scan 12 lists the calipers as BA-SB00-S and BA-SB00-N at 362 g/pair. The Velowizard pair stamped `CK` shows a hexagonal centre nut with a black plug and no external spring. A matching BA-SB01 drawing or coded rear view is still needed for the SB00/SB01 comparison. The leaflet is undated. The archived p. 17 of the 1987 dealer catalogue (velo-pages item 12893, Wayback capture 20150929005226) is the A/T/B caliper table only, and its road caliper page was not archived. A dated 1987 listing for BA-SB00 is therefore still wanted, because **1048** starts in 1988. The same applies to 463, 7986 and 4011. See the [1987 aero lever comparison](#superbe-pro-aero-levers-on-1987-bicycles) for 7784. [Leaflet scan 11](https://www.disraeligears.co.uk/site/suntour_product_leaflets_-_1987_scan_11.html) · [Scan 12](https://www.disraeligears.co.uk/site/suntour_product_leaflets_-_1987_scan_12.html) · [CK-stamped pair, front](https://www.velowizard.com/wp-content/uploads/2023/05/IMG_5200.jpg).
+**BA-SB00 pivot drawing.** Scan 11 of the c. 1987 Superbe Pro AccuShift leaflet (source 91) has a maker cutaway of the caliper pivot. Its text states that two coil springs are sealed into the pre-lubricated pivot assembly, with a stainless steel thrust bearing at each end, and that the shoe angle adjusts by plus or minus 3 degrees. Scan 12 lists the calipers as BA-SB00-S and BA-SB00-N at 362 g/pair. The Velowizard pair stamped `CK` shows a hexagonal centre nut with a black plug and no external spring. The [BA-SB01-S rear view](#superbe-pro-ba-sb01-s-rear-view--2026-12-16) allows an external comparison. The pivot internals remain unverified. The leaflet is undated. The archived p. 17 of the 1987 dealer catalogue (velo-pages item 12893, Wayback capture 20150929005226) is the A/T/B caliper table only, and its road caliper page was not archived. A dated 1987 listing for BA-SB00 is therefore still wanted, because **1048** starts in 1988. The same applies to 463, 7986 and 4011. See the [1987 aero lever comparison](#superbe-pro-aero-levers-on-1987-bicycles) for 7784. [Leaflet scan 11](https://www.disraeligears.co.uk/site/suntour_product_leaflets_-_1987_scan_11.html) · [Scan 12](https://www.disraeligears.co.uk/site/suntour_product_leaflets_-_1987_scan_12.html) · [CK-stamped pair, front](https://www.velowizard.com/wp-content/uploads/2023/05/IMG_5200.jpg).
 
 **Other leads checked.** Yellow Jersey's Dia-Compe small-parts page sells an `Aluminum Pointy End Nut for centerbolt (Superbe #7)`, which agrees with item 7 of the parts drawing. Bike Forums post 21037033 in thread 665074 reportedly carries a Dia-Compe and Superbe parts diagram. The forum returned HTTP 403 and has no Wayback capture. [Yellow Jersey](https://www.yellowjersey.org/dcbitz.html).
 
@@ -1007,6 +1007,37 @@ The guarded update changed three rows. Exact database readback matched the appro
 | 1051 | Japanese forged, anodized alloy side-pulls with free-stop quick release and tyre guides. 47–57 mm reach, 346 g/pair, with an Allen-key mounting option. Introduced in 1979. CB-4000 pairs these with CB-3200 levers. Measured average 342 g. | Forged, anodized alloy side-pulls with quick release and tyre guides. 47–57 mm, 346 g/pair, nutted or recessed. Early: acorn centre nut, exposed twin-loop spring; specimens stamped 4700. 1984 catalogue: socket-head cone nut, shoe holders. CB-4000 set. |
 
 To reverse, guard on the applied descriptions, restore the previous text in the table and re-insert the retired row: **1046**, title `SunTour Superbe Pro (4700 marking, 47–57 mm)`, description `47–57 mm single-pivot Dia-Compe caliper. The photographed Superbe has a 4700 arm stamp and an exposed twin-loop return spring. Quick release, bump-and-divot adjuster, 5 mm Allen cable bolt and 325 g average. Exact caliper code unverified.`, search text `SunTour Superbe Pro 4700`, years 1979–1983, brand 56, category 3, group 67, source 1, UUID `07247D39-2114-4055-9F25-8131C4E22BBE`, NULL image.
+
+### Superbe Pro BA-SB01-S rear view — 2026-12-16
+
+In [今日の逸品25, 8 February 2015](https://butoboso0217.livedoor.blog/archives/581985.html),
+butoboso identifies the Superbe Pro as **BA-SB01-S** and describes an
+internal spring. [Photo 5](https://livedoor.blogimg.jp/butoboso0217/imgs/6/a/6a0e2a1b.jpg)
+shows the backs of two calipers. The black and gold Royal Gran Compe 400
+above has a wire spring looped around the pivot and extending along the
+arm. The silver Superbe Pro below has smooth arms and no exposed spring.
+The identification comes from the article. The small dark marking on the
+silver arm is illegible, and the box in [photo 3](https://livedoor.blogimg.jp/butoboso0217/imgs/5/6/56391466.jpg)
+is labelled for brake levers.
+
+The hexagonal centre nut with a black plug and the round SunTour
+quick-release cap in [photo 4](https://livedoor.blogimg.jp/butoboso0217/imgs/c/1/c15fd298.jpg)
+also appear on the [boxed BA-SB01-S pair](https://i.ebayimg.com/images/g/JqAAAeSwH2Vn317h/s-l1600.jpg)
+and the CK-stamped pair sold as BA-SB00-S
+([front](https://www.velowizard.com/wp-content/uploads/2023/05/IMG_5200.jpg),
+[rear](https://www.velowizard.com/wp-content/uploads/2023/05/IMG_5208.jpg)).
+These features and the concealed spring fit both versions. For BA-SB00,
+SunTour shows two coils and two thrust bearings in the
+[pivot cutaway and specification table, PDF pp. 11–12](https://www.bikecatalogs.com/download/4372#page=11).
+The rear view adds evidence for a concealed spring on BA-SB01-S but cannot
+establish the number of coils, bearing arrangement or interchangeability.
+
+The article's 39–49 mm and 362 g per pair agree with the
+[1992 BA-SB01-S listing, p. 12](https://www.equusbicycle.com/bike/suntour/catalog92/pdf/Suntour1992%20-%200012.pdf#page=1).
+It gives no measured endpoints for the [1994 SF/SR reach discrepancy](#1994-code-follow-up-and-earlier-attestations--2026-11-28).
+Live readback confirmed separate order numbers for **1048** (1988–90,
+61999029/30 for the recessed short pair) and **12752** (1991–94,
+61999051/52), both with zero bike links. No change to either record.
 
 ### Superbe Pro aero levers on 1987 bicycles
 
