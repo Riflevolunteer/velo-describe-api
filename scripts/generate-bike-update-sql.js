@@ -2350,6 +2350,7 @@ const COMPONENT_OVERRIDES = {
     'dia compe dc 980': [{ from: 1984, to: 1984, id: 660 }],
     'dia compe dc 981': [{ from: 1984, to: 1985, id: 661 }],
     'dia compe dc 981 cantilever': [{ from: 1984, to: 1985, id: 661 }],
+    'suntour xc cunningham front and rear rear is a chainstay mount and xc power mtn levers': [{ bike: 'Canyon Express', from: 1986, to: 1986, id: 1052 }], // Peugeot US pp. 9, 17: three holes between roller and pivot, SunTour No. 63 p. 9.
     // Selective front/rear CSV columns, 2026-11-15. Keep printed codes and
     // wording; explicit NULLs preserve unresolved identities after the split.
     'shimano at 50 front with at 50 levers': [{ bike: 'Orient Express', from: 1986, to: 1986, id: 1003 }],
