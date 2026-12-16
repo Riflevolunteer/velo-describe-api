@@ -5931,7 +5931,7 @@ const COMPONENT_OVERRIDES = {
     'raleigh sun tour perfect 5 speed 14 34t': 2245, // 1980 Gran Sport / Grand Prix / Super Record, as 1979
     'sun tour perfect 5 speed 14 32t': 2245, // 1980 Reliant
     // 1985 Bianchi Japan range sheet (Piaggio Japan).
-    'regina cx 13 21t 6 speed': 2168, // Centenario: Regina CX (6 speed), as the 1987 Bianchi 'regina cx 13 23t'
+    'regina cx 13 21t 6 speed': 2168, // Centenario explicitly specifies six speeds.
     'regina cx 13 23t 6 speed': 2168, // Super Leggera
     'suntour nw 13 21t 6 speed': 2238, // Campionissimo / Squadra: SunTour NW-6000, New Winner (6-speed)
     // 1983 Raleigh (UK "Racers" catalogue, Spring 1983).
@@ -5956,7 +5956,10 @@ const COMPONENT_OVERRIDES = {
     // c.1976 Motobecane does not state six speeds: do not inherit the older catalogue's pick.
     'regina oro 13 21': [{ bike: 'Team Champion', from: 1976, to: 1976, id: null }, { id: 2194 }], // Regina Oro (6 speed) — 1975 Motobecane
     // 1987 Bianchi.
-    'regina cx 13 23t': 2168, // Regina CX (6 speed)
+    // US table pp. 14-15 specifies finish and range but omits sprocket count.
+    'regina cx silver 13 23t': [{ bike: 'X4', from: 1987, to: 1987, id: null }],
+    'regina bx silver 13 23t synchro': ['Mondiale', 'Super Leggera', 'Trofeo', 'Nuovo Alloro']
+      .map(bike => ({ bike, from: 1987, to: 1987, id: null })),
     'shimano dura ace 13 23t': 2222, // Shimano MF-7400, Dura-Ace (7sp) — paired with SIS-7
     // 1985 Raleigh (Sheldon Brown scan).
     'suntour 13 24 7 speed new winner': 2239, // SunTour New Winner 7 speed (DB row dated 1990; only 7-sp New Winner row)

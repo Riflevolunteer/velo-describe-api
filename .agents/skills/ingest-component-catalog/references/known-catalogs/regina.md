@@ -197,8 +197,8 @@ repeat the title and country alone, and 20 rows have both years blank.
 
 ### Bike links and identity decisions
 
-- **2168 and 2169 are the main six-speed CX overlap.** All six existing
-  links are for CX wording. Four Bianchi specs point to 2168 and the
+- **2168 and 2169 are the main six-speed CX overlap.** The five remaining
+  links specify six speeds. Bianchi specs 5670/5686/18308 point to 2168 and the
   Pinarello and Cinelli specs 26005/2265 point to 2169. The specimen close-ups
   show `CX` versus `CX/CX-S` on removable outer sprockets. The joint
   sprocket marking does not identify the body. Compare lockring stamps or
@@ -257,10 +257,9 @@ weights for specific stacks. Neither weight applies directly to Bianchi's 13–2
 | Six-speed | The outer pair threads together | 455 g, 14-16-18-21-24-28 |
 
 - **2196** shows a gold six-speed with a Synchro label on an Oro BX box.
-  Its live 1970–1980 range conflicts with the dated introduction. The original
-  specimen index says 1970s–1980s. Use 1987 as the documented introduction
-  for the indexed version and leave withdrawal open. [Box and freewheel](https://www.velobase.com/CompImages/Freewheels/EAFDC337-9044-447B-A7B4-DFC4A266593E.jpeg) · [Specimen listing](https://www.velobase.com/Pages/ViewComponent.aspx?ID=C47109C1-47E6-44ED-B56C-1DF6C8059FEE)
-- **2198**, currently undated, shows five sprockets and a ring stamped
+  The original specimen index says 1970s–1980s. The dated introduction
+  supersedes those decade estimates. [Box and freewheel](https://www.velobase.com/CompImages/Freewheels/EAFDC337-9044-447B-A7B4-DFC4A266593E.jpeg) · [Specimen listing](https://www.velobase.com/Pages/ViewComponent.aspx?ID=C47109C1-47E6-44ED-B56C-1DF6C8059FEE)
+- **2198** shows five sprockets and a ring stamped
   `REGINA SYNCHRO`. The visible suffix is only `/8`. The period sources
   establish the configuration in 1987 independently of that suffix.
   [Stack](https://www.velobase.com/CompImages/Freewheels/4278C16B-C9FA-41D3-A73D-1CAB500BC876.jpeg) · [Ring](https://www.velobase.com/CompImages/Freewheels/07204409-68F3-4195-920A-E5ECE6105533.jpeg)
@@ -282,28 +281,27 @@ and 355 g for six at 13–21T. Separate rows offer Synchro 90 (five or six)
 and 90-S (six or seven) in Silver and Oro. The earlier replacement announcement
 cannot date BX withdrawal. The Italian table gives no silver BX body identifier.
 
-Live readback found no first-generation silver six-speed Synchro by name.
-**2196** is gold, **2198** has five sprockets and **2207** is Synchro 90.
-The [1987 Bianchi table](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#1987-bianchi-silver-freewheels--2026-12-16)
-requires review of four links to **2161**. Its other eight links use BX without
-Synchro. **2181**, **2196** and **2198** have no bike links. Regina freewheel
-merge and near reports returned no candidates. No data or mappings changed.
-
 Original scans and comparison photos are in `bike_specs/_sources/regina/bx-synchro/`
 locally. VeloBase filenames use the first four characters of the photo ID.
 
-**Correction review, pending approval.** Use source **655** for **2196** and
-**2198**. Replace the VeloBase decade bounds on 2196 and the missing start
-on 2198 with 1987, leaving both end years open. Both descriptions currently
-repeat the title followed by `, Italy` (source 1). Use the construction and
-stack-specific weights above. No generator overrides refer to these IDs.
+**Applied and verified on approval.** Corrected **2196** from 1970–1980
+and **2198** from undated to 1987 with open end years. Both descriptions
+previously repeated the title followed by `, Italy` (source 1). They now
+give the construction and stack-specific weights above (source **655**).
 
-The *Bike Tech* specification independently supports a **Regina BX Synchro
-(6 speed, silver)** record in Freewheels, separate from Oro, the five-speed
-and the later 90 family. The proposed UUID is
-`46420FA7-E3AA-41E8-9570-739081E371FE`. The proposed source is the
-February 1987 Newsline item, with Berto supplying the construction and weight.
-Keep plain BX 2161 and 2181 separate pending a body comparison.
+Added **13156 Regina BX Synchro (6 speed, silver)**, UUID
+`46420FA7-E3AA-41E8-9570-739081E371FE`, from 1987 with an open end year.
+The February 1987 *Bike Tech* Newsline item (new source **674**) identifies
+the offering. Berto supplies the construction and weight. The gold **2196**,
+five-speed **2198** and later Synchro 90 **2207** remain distinct.
+Plain BX **2161** and **2181** still need a body comparison.
+
+Readback verified the three records, sources and zero bike links to them.
+The [1987 Bianchi correction](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#1987-bianchi-silver-freewheels--2026-12-16)
+removed four Synchro links to plain BX **2161**. Replay affected zero rows.
+Regina freewheel merge, near and parenthetical reports returned no candidates.
+The integrity report found zero errors. For reversal, restore the previous
+fields above and check all references before removing 13156 and then 674.
 
 ### Sources to acquire
 

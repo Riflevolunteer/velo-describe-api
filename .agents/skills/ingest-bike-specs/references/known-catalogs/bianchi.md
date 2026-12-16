@@ -876,7 +876,7 @@ The guarded update affected one row and replay affected zero. Live readback conf
   Record Strada ("Record with SL chainrings" = 1049 with Super Leggero
   rings), 1687 Ofmega Competizione BIANCHI; pedals 'campagnolo
   superleggero' -> 3709 1037/a SL; freewheels Regina CX 13-21 / 13-23 ->
-  2168 (as 1987 Bianchi), 'suntour nw 13 21t 6 speed' -> 2238 NW-6000;
+  2168 (explicit six-speed entries), 'suntour nw 13 21t 6 speed' -> 2238 NW-6000;
   FD 'campagnolo 990 980' -> 2279 Campagnolo 980 (990 front exists only
   as the 1987+ century finish; rear matched 4088 990 itself); RD 'suntour
   arx' merged with the 1985 Raleigh entry into a ranged one: Randonneur
@@ -963,31 +963,31 @@ The guarded update affected one row and replay affected zero. Live readback conf
 ### 1987 Bianchi silver freewheels — 2026-12-16
 
 The [US specification spread, PDF pp. 14–15](https://velobase.com/CatalogScans/1987Bianchi.pdf#page=14)
-gives the freewheel finish separately from the chain finish. The local
-`1987_bianchi_spec.csv` and live specs omit the first `silver` in these rows.
+gives the freewheel finish separately from the chain finish. On approval,
+restored the omitted `silver` in `1987_bianchi_spec.csv` and the live specs.
 
-| Model and spec | Current freewheel text | Printed freewheel text |
+| Model and spec | Previous freewheel text | Corrected text as printed |
 | --- | --- | --- |
 | X4 **1116** | Regina CX 13-23T | Regina CX silver 13-23T |
 | Mondiale **1136**, Super Leggera **1196**, Trofeo **1216**, Nuovo Alloro **1236** | Regina BX 13-23T Synchro | Regina BX silver 13-23T Synchro |
 
-The four Synchro links currently point to plain BX **2161**. Campione d'Italia
-**1316** separately prints plain BX 14–24T. The portraits on PDF pp. 4, 6 and 8
+Cleared X4's link to **2168** and four Synchro links to plain BX **2161**.
+Campione d'Italia **1316** still links to **2161** for the separately printed
+plain BX 14–24T. The portraits on PDF pp. 4, 6 and 8
 do not establish the sprocket counts. Berto's tables allow 13–23T for either
 Synchro count. Seek a build list or clear original stack before selecting a
 speed. X4's finish alone cannot confirm the six-speed **2168** link either.
 See the [Regina comparison](../../../ingest-component-catalog/references/known-catalogs/regina.md#bx-and-first-synchro--2026-12-16).
-**Correction review, pending approval.** Restore the printed values above
-and clear the five links in place, preserving source 46, label 36 and the
-spec IDs. The proposed generator rules replace the general six-speed CX
-assumption with holds for the named 1987 bikes. The explicit six-speed
-1985 Japanese and c. 1986 German specifications remain separate evidence.
-The plain BX 14–24T entry is outside this correction.
 
-The preview used a read-only snapshot of 127 catalogues and 25,939 specs.
-With the new silver six-speed present, the simulated records and generator
-agreed on all 300 US 1987 Bianchi specs (155 links before, 150 projected).
-The same 14 unrelated differences remained across the full comparison.
+Readback verified all five corrected values and NULL links with the original
+spec IDs, source 46 and label 36. The generator now holds these five 1987
+fitments unlinked. The explicit six-speed 1985 Japanese and c. 1986 German
+CX links remain intact. To reverse, restore the previous text and links
+above in the database, restore the CSV values and revert the generator rules.
+
+Replay changed zero rows. All 300 US 1987 Bianchi specs agreed with the
+generator (155 links before, 150 after). Across 127 catalogues and 25,939
+specs the same 14 unrelated differences remained. All 14 tests passed.
 
 ## 1993 Bianchi — `1993_bianchi_spec.csv` (24 bikes, 408 specs, 174 linked)
 
