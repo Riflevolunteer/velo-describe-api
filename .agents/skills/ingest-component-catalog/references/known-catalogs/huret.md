@@ -1439,9 +1439,32 @@ Velopedia inventories **2772** (Gerd Böttcher, legacy record 2044) and **2150**
 | 26 | The Torpedo 3-Gang illustration shows a pull chain and brake reaction arm. The Pentasport illustration shows a Clickbox and brake reaction arm. |
 | 27 | Sachs lists coaster, drum and cantilever brake options in its geared-hub discussion. The page does not assign a weight or model code to each option. |
 
-The pages document the configurations pictured for Germany in 1995. Identifying Italian guide entries **10794** (Pentasport, 1,330 g) and **10795** (Super 7, 1,550 g) still requires a brake type and maker code tied to the guide specifications. De Oude Fiets lists Sachs installation manuals **180.1** for Pentasport and **188.81** for Torpedo Super 7, with estimated dates of 1994 and 1993 respectively. Only their catalogue descriptions were verified. [De Oude Fiets holdings](https://oudefiets.nl/merknamen/fichtel-sachs/page/3/).
+The pages document the configurations pictured for Germany in 1995. Identifying Italian guide entries **10794** (Pentasport, 1,330 g) and **10795** (Super 7, 1,550 g) still requires a brake type and maker code tied to the guide specifications. De Oude Fiets lists Sachs installation manuals **180.1** for Pentasport and **188.81** for Torpedo Super 7, with estimated dates of 1994 and 1993 respectively. The [first-page technical tables](#sachs-geared-hub-type-sheets-1801-and-18881--2026-12-16) now supply weights and brake codes. [De Oude Fiets holdings](https://oudefiets.nl/merknamen/fichtel-sachs/page/3/).
 
 The contents page directs readers to New Success Sport on p. 38, Sport 7000 on p. 40 and Sport 5000/3000 on p. 42. Both public preview sequences end with the back cover at image 40. The archive indexes further scan images, including road codes in the Fingerhut copy, but the road plates could not be visually verified. The missing English 1994 road and Torpedo sales pages remain separate acquisition targets.
+
+#### Sachs geared hub type sheets 180.1 and 188.81 — 2026-12-16
+
+De Oude Fiets publishes printed p. 1 of each German manual as a readable preview. Both pages include the model captions and technical tables (§§1.1 and 1.3). The archive estimates the dates, and neither page shows a print date. The full manuals require membership. The original JPEGs are in `bike_specs/_sources/sachs-hub-manuals-de/` as `180.1-p1.jpg` and `188.81-p1.jpg`.
+
+- [Pentasport 180.1, c. 1994](https://oudefiets.nl/documenten/fichtel-sachs-pentasport-montageaanwijzing-nr-180-1/) · [Page 1](https://oudefiets.nl/wp-content/uploads/2022/05/Fichtel-Sachs-Pentasport-montageaanwijzing-NR-180-1-pdf.jpg). Figures 1–3 identify three single-cable five-speed hubs with a 224% range.
+- [Torpedo Super 7 188.81, c. 1993](https://oudefiets.nl/documenten/fichtel-sachs-torpedo-super-7-montagehandleiding-nr-188-81/) · [Page 1](https://oudefiets.nl/wp-content/uploads/2022/05/Fichtel-Sachs-Torpedo-Super-7-montagehandleiding-Nr.-188.81-pdf.jpg). The heading identifies the 284% coaster-brake version only.
+
+All four hubs have 36 spoke holes of 3 mm diameter. Sachs specifies frame spacing separately from axle length and excludes accessories from hub weights.
+
+| Sheet | Type | Brake | Spacing | Axle | Hub weight |
+| --- | --- | --- | ---: | ---: | ---: |
+| 180.1 fig. 1 | H 5213 | Coaster | 122 mm | 175 mm | 1,480 g |
+| 180.1 fig. 2 | H 5203 | None | 122 mm | 175 mm | 1,320 g |
+| 180.1 fig. 3 | H 5220 | Drum | 126 mm | 179 mm | 1,450 g |
+| 188.81 | H 7213 | Coaster | 130 mm | 183.4 mm | 1,750 g |
+
+Rechecked [*La Bicicletta Guida ’96*, p. 139](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_96_-_componenti_scan_36_main_image.jpg) against live Sachs rows **10794** and **10795** (source **357**). The steel, 36-hole, single-sprocket entries give no brake, code or weighing convention.
+
+- **10794** (122 mm, 1,330 g). **H 5203** is the closest listed variant, 10 g lighter. Sachs now directly confirms the brakeless code. Sheet 180.1 gives no equivalence to Hartje’s 5200. H 5213 shares the spacing but weighs 150 g more than the guide entry. H 5220 requires a wider frame.
+- **10795** (130 mm, 1,550 g). **H 7213** matches the spacing but weighs 200 g more. Check a period **H 7203** specification before attributing the guide entry. The [VeloBase H7203 listing](https://velobase.com/Pages/ViewComponent.aspx?AbsPos=5&Enum=121&ID=C56E65A9-1209-4E86-AEF7-38513BC5B064) gives 122 mm and 1,500 g and describes a coaster brake, conflicting with the freewheel identification above.
+
+Neither comparison establishes the Italian variant. Both records have zero bike links and neither appeared in the Sachs duplicate candidates. No database changes.
 
 ### 1994 Sachs front hubs and disc hub order numbers
 
