@@ -788,6 +788,8 @@ Leave the 1981 Rekord 748 stem and front/rear derailleurs (6525/6527/6528) and t
 
 ## Brakes
 
+- Keep the 1986 US Miyata Ridge Runner rear brake **22585** unlinked. Both SunTour XC 1052 and XC Sport 1058 were available. The side view hides the spring and the holes between the roller and pivot. [Fitment and period comparison](known-catalogs/cross-catalog-notes.md#ridge-runner-rear-brake-and-1986-xc-availability--2026-12-16).
+
 - 1981 Kalkhoff Touring 05/55 S specs 873/890 retain the compound
   CLB/Weinmann 506 text with NULL links. Amateur 56 S spec 856 records the
   conflicting table and photo-caption evidence with a NULL link. [Kalkhoff catalogue review](known-catalogs/kalkhoff.md#1981-catalogue-wide-component-link-review--applied).

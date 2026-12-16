@@ -1371,6 +1371,12 @@ No DB, CSV or linking rule changes were applied in this hunt.
 
 Live readback confirmed NULL for the four brake specs and **17352 → 3550**, the existing HB-M730 front-hub link on the combined hubs spec. No database, CSV or generator changes were made.
 
+### Ridge Runner rear brake and 1986 XC availability — 2026-12-16
+
+The [1986 XC comparison](../../../ingest-component-catalog/references/known-catalogs/suntour.md#xc-and-xc-sport-in-1986--2026-12-16) answers the availability question from 14 December. The original XC and XC Sport were both offered that season. The previous 1985 end date for 1052 cannot rule out CB-6100 on the Ridge Runner.
+
+The US [Miyata table, p. 23](https://velobase.com/CatalogScans/Miyata1986_13-24.pdf#page=11) gives XC for the rear brake. The adjacent Terra Runner's XC-Sport designation belongs to its derailleurs. In the [300 dpi portrait, p. 11](https://velobase.com/CatalogScans/Miyata1986_01-12.pdf#page=11), the near arm appears edge-on below the chainstay and runs behind the chainring. Neither its spring nor the hole count between pivot and roller is readable. A face-on view from below could distinguish the three holes of the original XC from the two on XC Sport even if the spring is hidden. Live readback confirmed 22585 unlinked and the Orient Express rear 22583 linked to 1058.
+
 ### Orient Express CB-6600 application — 2026-11-15, user approved
 
 - Existing Rear Brake spec **22583**, bike **897**, label **52**, source

@@ -990,6 +990,12 @@ the standard, MC or MB version unidentified. [French brochure p. 10](https://lab
   491 / 1117 duplicate lead in TODO.
 - Regression: all other catalogues unchanged apart from the two bare-"Dural" seatpost drops above.
 
+### Canyon Express XC brakes — 2026-12-16
+
+The [US catalogue, p. 9](https://www.peugeotshow.com/1986us/1986us_09.jpg) shows three graduated holes between the roller and pivot on the front in “Canyon Brake” and on the near rear arm in “Canyon Brake and Crank”. [Page 17, Brakes row](https://www.peugeotshow.com/1986us/1986us_17.jpg) names XC Cunningham front and rear with XC power MTN levers, alongside the Orient Express's XC Sport rear. The [SunTour comparison](../../../ingest-component-catalog/references/known-catalogs/suntour.md#xc-and-xc-sport-in-1986--2026-12-16) identifies the CB-6100 arms and CB-6000 set (1052). The shared Brakes cell covers both positions. Preserve its lever wording.
+
+**Prepared for review, unapplied.** Extend 1052's year_to from 1985 to 1986 and change source_ref from 518 to 310. Keep year_from 1984 and the description. Link bike 896 spec 14946 from NULL to 1052 with an exact 1986 Canyon Express override. The SQL guard matched those two live records. A read-only preview across 127 loaded catalogues and 25,939 specs gained only 14946 and preserved all 14 pre-existing differences. Orient Express 22583 stays on 1058 and Miyata 22585 stays NULL.
+
 ## 1987 Peugeot — `1987_peugeot_spec.csv` (FR, data_source 311: 33 bikes, 651 specs, 152 linked) and `1987_peugeot_us_spec.csv` (US, data_source 312: 18 bikes, 340 specs, 108 linked)
 
 **Re-dated 2026-12-07:** the French W-suffix edition described in this section is the 1988 range. Source 311 is now `1988 Peugeot catalogue` and its CSV is `1988_peugeot_spec.csv`. Entries below written before that date call it 1987. The US edition is unaffected. [Dating evidence](#french-w-suffix-and-no-suffix-edition-dating--2026-12-07).

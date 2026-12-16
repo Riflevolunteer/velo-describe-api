@@ -637,6 +637,14 @@ source. [Full evidence and scan-page correction](cross-catalog-notes.md#palo-alt
   internal-coil construction/code. Keep 1052 CB-6100 versus 1058 open until a
   sharper original-bike view or parts code is available.
 
+## XC and XC Sport in 1986 — 2026-12-16
+
+SunTour [Edition No. 63, printed p. 9](https://cyclespeugeot.web.fc2.com/catalog/suntour85/1985suntour06l.jpg) (518) shows three graduated holes between each roller and its pivot on the XC CB-6100 arms (1052), sold with levers as CB-6000. [Inside Line, Fall 1985, p. 3](https://mombatbicycles.com/85XCSport3.jpg) shows two in that span on XC Sport CB-6600 (1058) and identifies the change from external bow to internal coil springs. Count only the holes above the pivot in the maker views. SunTour says the rollers, cams and pads interchange, so roller colour alone is unreliable.
+
+[Mountain Bike, September–October 1986](https://cbklunkers.com/pdf/septoct_1986.pdf#page=1), [“Framesets”, pp. 24–25](https://cbklunkers.com/pdf/septoct_1986.pdf#page=13), compares both brakes and selects XC for the Mantis build. The p. 24 “Suntour X-C Brakes” photo shows the three-hole pattern. The p. 25 photo shows WTB. Fuji’s 1986 US catalogue also distinguishes XC on the [Mt. Fuji Ltd.](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1986-fuji-catalog-p09.webp) from XC Sport on the [Sundance](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1986-fuji-catalog-p11.webp). Both versions were available in 1986. This dates a documented offering and leaves the last production year open.
+
+The [1986 US Peugeot Canyon Express close-ups](https://www.peugeotshow.com/1986us/1986us_09.jpg) identify 1052 at both ends. The [brake table](https://www.peugeotshow.com/1986us/1986us_17.jpg) names XC Cunningham beside the Orient Express XC Sport. See the [Peugeot review](../../../ingest-bike-specs/references/known-catalogs/peugeot.md#canyon-express-xc-brakes--2026-12-16) for spec 14946 and the [Miyata comparison](../../../ingest-bike-specs/references/known-catalogs/cross-catalog-notes.md#ridge-runner-rear-brake-and-1986-xc-availability--2026-12-16) for the limits on 22585.
+
 ## SunTour's reach-family review — 2026-11-27
 
 After the Carrera 400/600 correction, rechecked the SunTour merges against the printed [1988 maker catalogue](https://www.equusbicycle.com/bike/suntour/catalog88/pdf/suntour88%20-%200005.pdf): CB-7600/8600 are explicitly short/normal options under Sprint 9000, and CB-7100/8100 are short/normal options under Cyclone 7000. The short/normal descriptions provide stronger contemporaneous reach-pair evidence than shared branding alone, but do not prove identical hardware in all production years. The earlier 1985 Sprint start and 1986 Pro Miyata 18789 link are provisional, as documented below.
