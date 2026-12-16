@@ -1034,13 +1034,15 @@ The photos leave the caliper spring arrangement unclear. Bridgestone's
 to separate HB-SB00 from BH-1500 and PL-SB00 from PL-4000. Keep the dates
 on **1048**, **463**, **7986** and **4011** pending distinguishing evidence.
 
-**Prepared for review.** Change only the start year of 7784 from 1988
-to 1987. Live readback found one BL-SB10, no bike links or matching
-Superbe Pro brake-lever specs and no generator override. The SunTour
-duplicate report had no brake-lever group. The SQL guard matched one live
-row (1988–90, source 385). The baseline comparison across 25,939 specs
-had 14 existing losses, no gains and no changed links. The quality report
-had no errors and all 14 tests passed.
+**Applied and validated on user approval, 2026-12-16.** Only the start
+year of **7784** changed, from 1988 to 1987. Readback confirmed 1987–90,
+source 385 and no bike links. The SunTour duplicate report found no
+brake-lever group and no generator override referenced 7784. The guarded
+update affected one row and zero on replay. The before and after link
+reports were identical across 25,939 specs in 127 catalogues, including
+14 existing losses. The quality report still had zero errors and 1,969
+review findings. All 14 tests passed. To reverse, recheck the identity,
+dates and links, then restore the start year to 1988.
 
 ## XCT rear derailleur comparison — 2026-11-27
 
