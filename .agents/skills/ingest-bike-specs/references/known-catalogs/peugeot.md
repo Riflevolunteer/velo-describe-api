@@ -1341,6 +1341,28 @@ It does not match the Dutch Simplex/Lee Chi build.
 [Forum search](https://www.velovintageagogo.com/search?search_keywords=anjou+helicomatic) ·
 [P 80 Z thread, p. 1](https://www.velovintageagogo.com/t27763-peugeot-anjou-1989-p-80-z).
 
+**Rear spoke count, 2026-12-16.** The [page 8 photograph](https://www.peugeotshow.com/1989nl/1989nl_08.jpg)
+supports **36 rear spokes**. On the 1240 × 1741 scan, I marked 22 spoke
+positions clockwise along the rim from (683, 1007) through the bottom to
+(263, 657), measured from the top left. I skipped one position behind the
+lower chain run. Fitting equally spaced points on a circle under perspective
+gave about 1 pixel RMS error for 36 spokes, versus 6 for 32 and 3.5 for 40.
+As a separate check, the 36-spoke fit predicted four positions on the upper
+right at (630, 714), (658, 756), (679, 802) and (693, 852), each within
+about four pixels of a visible spoke end. This establishes the likely count
+on the pictured wheel without assuming the hub model.
+
+The [Velosaloon listing](https://www.velosaloon.com/products/maillard-700-helicomatic-rear-hub-with-36-holes-from-1989)
+also describes a 36-hole Helicomatic as a 700. Its
+[importer advert](https://www.velosaloon.com/cdn/shop/files/Helicomatic.jpg?v=1731167808)
+illustrates a 700 quick-release hub but gives no Anjou fitment. The
+[page 9 close-up](https://www.peugeotshow.com/1989nl/1989nl_09.jpg) shows
+the skewer nut and derailleur over the cluster, with no readable shell,
+body or sprocket code. The Dutch dealer and regional newspaper search
+found no matching build sheet or advert. [Het Fietsenstation 3697](https://fietsenstation.nl/fietsen/fiets/peugeot-anjou-damesfiets-3697)
+is a three-speed women's bike. Live specs **17265** and **17267** on
+bike **1017** still match the Dutch CSV and retain NULL links.
+
 ## 1989 Peugeot (FR) — `1989_peugeot_fr_spec.csv` (FR, data_source 321: 23 bikes, 435 specs, 81 linked)
 
 - **Dauphine brake transcription, 2026-12-08.** The PH 50 Z row gives Altenburger S3 alloy side-pull brakes with double-lever racing grips. Hand rests are printed for the adjacent P 80 Z Anjou. Removed the copied words from spec **17733** and the matching CSV cell. Readback verified the in-place correction, with the component link still NULL pending a qualifying S3 parts source. [French Randonneur table](https://www.peugeotshow.com/1989fr/1989fr_spec2.jpg) · [Altenburger reconciliation](../../../ingest-component-catalog/references/known-catalogs/altenburger.md#applied-changes-and-validation).

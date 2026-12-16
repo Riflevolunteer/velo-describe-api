@@ -12,7 +12,7 @@ Keep the 1988 Randonneur front derailleur **18061** and 1989 Royal rear hub **26
 
 ## 1989 Dutch Peugeot Anjou wheels
 
-Keep hubs **17265** and freewheel **17267** unlinked until a published fitment identifies the front hub, rear drilling and Helicomatic cluster body. [Evidence and applied corrections](known-catalogs/peugeot.md#1989-dutch-anjou-wheel-fitment-review--2026-12-11).
+The Dutch photo supports 36 rear spokes. Keep **17265** unlinked because neither hub model is identified and **3387** describes only a rear hub. Keep **17267** unlinked independently until published evidence distinguishes the six-speed 600 SH from the 700 SH. [Evidence and applied corrections](known-catalogs/peugeot.md#1989-dutch-anjou-wheel-fitment-review--2026-12-11).
 
 ## Colnago Competition Gold and Ibex Smeraldo
 

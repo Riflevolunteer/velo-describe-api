@@ -1997,7 +1997,7 @@ const COMPONENT_OVERRIDES = {
     'shimano exage sport': [{ from: 1988, to: 1989, id: 3575 }], // 1989 Peugeot (NL) Aspin / Chamonix: HB-A450-R / F, Exage Sport
     'shimano deore xt quick release': [{ from: 1987, to: 1989, id: 3550 }], // 1989 Peugeot (NL) Europe Express: HB-M730, Deore XT M730
     'helicomatic quick release': [
-      { bike: 'Anjou', from: 1989, to: 1989, id: null }, // The combined hubs entry does not identify the front or rear drilling.
+      { bike: 'Anjou', from: 1989, to: 1989, id: null }, // Dutch p. 8 supports 36 rear spokes. Neither hub model is identified.
       { from: 1980, to: 1989, id: 3387 },
     ],
     'campagnolo': null,
