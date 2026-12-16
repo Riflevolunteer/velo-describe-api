@@ -960,6 +960,25 @@ The guarded update affected one row and replay affected zero. Live readback conf
 - 2026-10-04: Premio "Dia Compe QS500N Balance Response System" -> 682
   (retitled QS500N by the Dia-Compe 1986 ingest) via override; 143 -> 144.
 
+### 1987 Bianchi silver freewheels — 2026-12-16
+
+The [US specification spread, PDF pp. 14–15](https://velobase.com/CatalogScans/1987Bianchi.pdf#page=14)
+gives the freewheel finish separately from the chain finish. The local
+`1987_bianchi_spec.csv` and live specs omit the first `silver` in these rows.
+
+| Model and spec | Current freewheel text | Printed freewheel text |
+| --- | --- | --- |
+| X4 **1116** | Regina CX 13-23T | Regina CX silver 13-23T |
+| Mondiale **1136**, Super Leggera **1196**, Trofeo **1216**, Nuovo Alloro **1236** | Regina BX 13-23T Synchro | Regina BX silver 13-23T Synchro |
+
+The four Synchro links currently point to plain BX **2161**. Campione d'Italia
+**1316** separately prints plain BX 14–24T. The portraits on PDF pp. 4, 6 and 8
+do not establish the sprocket counts. Berto's tables allow 13–23T for either
+Synchro count. Seek a build list or clear original stack before selecting a
+speed. X4's finish alone cannot confirm the six-speed **2168** link either.
+See the [Regina comparison](../../../ingest-component-catalog/references/known-catalogs/regina.md#bx-and-first-synchro--2026-12-16).
+No CSV, link or database changes in this source review.
+
 ## 1993 Bianchi — `1993_bianchi_spec.csv` (24 bikes, 408 specs, 174 linked)
 
 - Source (added 2026-10-21, PROBABLE, not confirmed against the spec pages): retrobike.co.uk archive "1993 Bianchi Catalogue" (https://www.retrobike.co.uk/archive/1993-bianchi-catalogue.1672/, file name "Catalogo Bianchi 1993.pdf"). Its cover is hand-marked "93" and the text says "28 different models of Road, Mountain and Cross-Terrain bicycles", weights in lbs, a Reparto Corse mountain bike with Genius Nivacrom tubing, "In 1993" and "108 years": an English, US-style catalogue consistent with this CSV. The download truncates on every attempt (1.4-2.6 MB, no PDF trailer), so only the cover, history, a blueprint spread and two further pages were recovered (images carved from the Flate/DCT streams); the product spec pages could not be read and the tables were not compared. Not the same as the Japanese-edition "Bianchi 1993" on labibleduvelocataloguesbianchi.blogspot.com/p/bianchi-1993.html (yen prices, Giro / MMX / EL models), which has not been ingested. Market stays US as stated by the user.

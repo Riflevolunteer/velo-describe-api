@@ -169,13 +169,8 @@ repeat the title and country alone, and 20 rows have both years blank.
   the first indexed Synchro as the BX successor, available in regular-spaced
   five- and six-speed configurations and in Oro and silver finishes, with
   bevelled teeth. This supplies a dated technical source for **2198** and
-  a test for **2196** and the existing 1987 Bianchi links that explicitly
-  say BX Synchro (1136/1196/1216/1236). The Bianchi catalogue uses both
-  BX and BX Synchro wording. Check whether the generic BX row **2161** also
-  overlaps **2181** on the earlier six-speed silver fitments, and establish
-  whether the first Synchro six-speed is represented before considering a
-  new row. Keep these comparisons distinct from the later Synchro 90 and
-  1992 ranges. [Bike Tech, p. 16](https://equusbicycle.com/bike/biketech/feb87/biketechfeb87whole.pdf#page=16) · [1987 Bianchi, PDF p. 15](https://velobase.com/CatalogScans/1987Bianchi.pdf#page=15)
+  a test for **2196**. The [specimen and parts comparison](#bx-and-first-synchro--2026-12-16)
+  identifies the gold six-speed and distinguishes the silver Bianchi fitments.
 - **Titall seven-speed.** Richard Jow's *Bicycling* review, p. 18, is
   reproduced in a scan attributed to September 1978. It identifies the
   commercially available seven-speed Titall, with a steel body, four larger
@@ -247,14 +242,66 @@ fitment evidence. The direct spec inventory includes low-frequency values,
 including Titall, outside the route's ranked list. This audit changed only
 notes and the worklist.
 
+### BX and first Synchro — 2026-12-16
+
+[Bike Tech, February 1987, p. 16](https://equusbicycle.com/bike/biketech/feb87/biketechfeb87whole.pdf#page=16)
+announces regular-spaced five- and six-speed Synchro freewheels in silver and Oro.
+Frank Berto dates the BX indexing redesign to 1987 and identifies uniform spacing
+and chisel-shaped teeth on the larger sprockets. His table gives the following
+weights for specific stacks. Neither weight applies directly to Bianchi's 13–23T.
+[Berto, 1988, source 655, pp. 96–99](https://notfine.com/bikes/books/Bicycling%20magazine%27s%20complete%20guide%20to%20upg%20-%20Berto%2C%20Frank%20J.pdf#page=110) · [Sprocket types, pp. 104–105](https://notfine.com/bikes/books/Bicycling%20magazine%27s%20complete%20guide%20to%20upg%20-%20Berto%2C%20Frank%20J.pdf#page=118) · [Regina, p. 109](https://notfine.com/bikes/books/Bicycling%20magazine%27s%20complete%20guide%20to%20upg%20-%20Berto%2C%20Frank%20J.pdf#page=123)
+
+| Extra/Oro Synchro | Construction | Berto's example |
+| --- | --- | --- |
+| Five-speed | One threaded outer sprocket with four splined sprockets on two spline sizes | 405 g, 14-17-20-24-28 |
+| Six-speed | The outer pair threads together | 455 g, 14-16-18-21-24-28 |
+
+- **2196** shows a gold six-speed with a Synchro label on an Oro BX box.
+  Its live 1970–1980 range conflicts with the dated introduction. The original
+  specimen index says 1970s–1980s. Use 1987 as the documented introduction
+  for the indexed version and leave withdrawal open. [Box and freewheel](https://www.velobase.com/CompImages/Freewheels/EAFDC337-9044-447B-A7B4-DFC4A266593E.jpeg) · [Specimen listing](https://www.velobase.com/Pages/ViewComponent.aspx?ID=C47109C1-47E6-44ED-B56C-1DF6C8059FEE)
+- **2198**, currently undated, shows five sprockets and a ring stamped
+  `REGINA SYNCHRO`. The visible suffix is only `/8`. The period sources
+  establish the configuration in 1987 independently of that suffix.
+  [Stack](https://www.velobase.com/CompImages/Freewheels/4278C16B-C9FA-41D3-A73D-1CAB500BC876.jpeg) · [Ring](https://www.velobase.com/CompImages/Freewheels/07204409-68F3-4195-920A-E5ECE6105533.jpeg)
+- **2161 and 2181** both represent silver six-speeds. On 2161 the ring reads
+  `REGINA-BX` and the small sprocket is plain. The 2181 gallery shows a
+  `REGINA EXTRA-BX` 14T outer sprocket and a green box labelled BX.
+  The two names appear on different parts. Compare the bearing rings and
+  dismantled bodies against a parts key before merging or assigning separate
+  generations. [2161 face](https://www.velobase.com/CompImages/Freewheels/1B79F2CD-1AFA-4FAC-A7CA-B000CDAE5386.jpeg) · [2181 sprocket](https://www.velobase.com/CompImages/Freewheels/D4F72865-80F7-4C70-BF33-43C27FEDB343.jpeg) · [2181 packaging](https://www.velobase.com/CompImages/Freewheels/1BCC70A0-85C1-4D6E-BF46-AE5DED1A3829.jpeg)
+
+The [Lucio-Bici gold six-speed](https://www.lucio-bici.com/shop/p/nos-vintage-1980s-regina-extra-oro-bx-13-21-cogs-6-speed-iso-freewheel-cassette)
+illustrates the risk of using the outer cog alone. The seller reports a Synchro
+`/87` stamp, but the photos verify only an Oro BX box marked 13-14-15-17-19-21
+ISO and an Extra-BX 13T cog. The ring inscription cannot be confirmed from those views.
+
+[La Bicicletta, February 1988, source 262, scan 39](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1988_february_-_i_componenti_da_corsa_scan_39_main_image.jpg)
+still lists steel BX in three through six speeds, including 323 g for five
+and 355 g for six at 13–21T. Separate rows offer Synchro 90 (five or six)
+and 90-S (six or seven) in Silver and Oro. The earlier replacement announcement
+cannot date BX withdrawal. The Italian table gives no silver BX body identifier.
+
+Live readback found no first-generation silver six-speed Synchro by name.
+**2196** is gold, **2198** has five sprockets and **2207** is Synchro 90.
+The [1987 Bianchi table](../../../ingest-bike-specs/references/known-catalogs/bianchi.md#1987-bianchi-silver-freewheels--2026-12-16)
+requires review of four links to **2161**. Its other eight links use BX without
+Synchro. **2181**, **2196** and **2198** have no bike links. Regina freewheel
+merge and near reports returned no candidates. No data or mappings changed.
+
+Original scans and comparison photos are in `bike_specs/_sources/regina/bx-synchro/`
+locally. VeloBase filenames use the first four characters of the photo ID.
+
 ### Sources to acquire
 
 The best mid-period lead is Brügelmann's German **Regina-Info** leaflet,
 shop code **26339-REIN**, advertised on printed p. 60 of the 1982 catalogue
 with a range overview, combination tables and two ratio tables. The exact
-title/code search found no separate scan. A legible parts sheet or identified
-lockring and spacer stack can resolve the CX overlap and the BX/Synchro
-transition. For the earlier Fulgur, Gran Sport and three-speed Extra
+title/code search found no separate scan. Berto distinguishes wide CX from
+narrow CX-S on p. 109. Original lockrings or measured spacing are still
+needed for 2168/2169. For the [silver BX comparison](#bx-and-first-synchro--2026-12-16),
+seek a parts key or comparable views of both bodies and bearing rings.
+For the earlier Fulgur, Gran Sport and three-speed Extra
 configurations, the other public archive entries checked yielded the
 already known C/7 109/E copies or retrospective specimens. The [1958 dealer plate](#holdsworthy-1958-gran-sport-dealer-plate--2026-12-12) now covers the multiple Gran Sport bodies. Fulgur, the chain, single-speed, six-speed Oro and the Extra remover variants still need identifying plates. [Brügelmann archive](https://www.rennrad-geschichten.de/google81f6dbe480740ded-html/alte-kataloge/br%C3%BCgelmann/) · [Ebykr Regina index](https://ebykr.com/catalog-archive/?em=regina) · [VeloBase scan index](https://velobase.com/Pages/Resources/CatalogScans.aspx)
 
