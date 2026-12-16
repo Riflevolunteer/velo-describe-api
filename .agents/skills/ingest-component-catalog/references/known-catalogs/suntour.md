@@ -994,7 +994,7 @@ The guarded update changed three rows. Exact database readback matched the appro
 
 **Box codes.** The SKU 15024 box is printed `Model: CB-3000`, `Arch Size: Small`, `Lever Size: Normal`, with `BROWN` stamped for hood colour, and it holds late-pattern calipers stamped 39–49 mm. The box model is a set code, and this example shows the CB-3000 box in use after the caliper revision. The VeloBase box photograph for 1050 is 440 × 332 pixels and has the same box design. Its model line cannot be resolved between `CB-2000` and `CB-3000` at that size. This supersedes the earlier statements that the box reads CB-2000. No CB-2000 brake set appears in the 1978, 1979, No. 59, No. 61, No. 62 or No. 63 catalogues or in the parts list. VeloBase's text says the sets were CB-3000 and CB-2000 `depending on lever and brake combinations`, which is an unverified contributor statement. The pictured calipers are identified by their construction, whichever code the box carries.
 
-**BA-SB00 pivot drawing.** Scan 11 of the c. 1987 Superbe Pro AccuShift leaflet (source 91) has a maker cutaway of the caliper pivot. Its text states that two coil springs are sealed into the pre-lubricated pivot assembly, with a stainless steel thrust bearing at each end, and that the shoe angle adjusts by plus or minus 3 degrees. Scan 12 lists the calipers as BA-SB00-S and BA-SB00-N at 362 g/pair. The Velowizard pair stamped `CK` shows a hexagonal centre nut with a black plug and no external spring. A matching BA-SB01 drawing or coded rear view is still needed for the SB00/SB01 comparison. The leaflet is undated. The archived p. 17 of the 1987 dealer catalogue (velo-pages item 12893, Wayback capture 20150929005226) is the A/T/B caliper table only, and its road caliper page was not archived. A dated 1987 listing for BA-SB00 is therefore still wanted, because **1048** starts in 1988. The same applies to the other leaflet-listed Superbe Pro rows that start in 1988: 463, 7784, 7986 and 4011. [Leaflet scan 11](https://www.disraeligears.co.uk/site/suntour_product_leaflets_-_1987_scan_11.html) · [Scan 12](https://www.disraeligears.co.uk/site/suntour_product_leaflets_-_1987_scan_12.html) · [CK-stamped pair, front](https://www.velowizard.com/wp-content/uploads/2023/05/IMG_5200.jpg).
+**BA-SB00 pivot drawing.** Scan 11 of the c. 1987 Superbe Pro AccuShift leaflet (source 91) has a maker cutaway of the caliper pivot. Its text states that two coil springs are sealed into the pre-lubricated pivot assembly, with a stainless steel thrust bearing at each end, and that the shoe angle adjusts by plus or minus 3 degrees. Scan 12 lists the calipers as BA-SB00-S and BA-SB00-N at 362 g/pair. The Velowizard pair stamped `CK` shows a hexagonal centre nut with a black plug and no external spring. A matching BA-SB01 drawing or coded rear view is still needed for the SB00/SB01 comparison. The leaflet is undated. The archived p. 17 of the 1987 dealer catalogue (velo-pages item 12893, Wayback capture 20150929005226) is the A/T/B caliper table only, and its road caliper page was not archived. A dated 1987 listing for BA-SB00 is therefore still wanted, because **1048** starts in 1988. The same applies to 463, 7986 and 4011. See the [1987 aero lever comparison](#superbe-pro-aero-levers-on-1987-bicycles) for 7784. [Leaflet scan 11](https://www.disraeligears.co.uk/site/suntour_product_leaflets_-_1987_scan_11.html) · [Scan 12](https://www.disraeligears.co.uk/site/suntour_product_leaflets_-_1987_scan_12.html) · [CK-stamped pair, front](https://www.velowizard.com/wp-content/uploads/2023/05/IMG_5200.jpg).
 
 **Other leads checked.** Yellow Jersey's Dia-Compe small-parts page sells an `Aluminum Pointy End Nut for centerbolt (Superbe #7)`, which agrees with item 7 of the parts drawing. Bike Forums post 21037033 in thread 665074 reportedly carries a Dia-Compe and Superbe parts diagram. The forum returned HTTP 403 and has no Wayback capture. [Yellow Jersey](https://www.yellowjersey.org/dcbitz.html).
 
@@ -1007,6 +1007,40 @@ The guarded update changed three rows. Exact database readback matched the appro
 | 1051 | Japanese forged, anodized alloy side-pulls with free-stop quick release and tyre guides. 47–57 mm reach, 346 g/pair, with an Allen-key mounting option. Introduced in 1979. CB-4000 pairs these with CB-3200 levers. Measured average 342 g. | Forged, anodized alloy side-pulls with quick release and tyre guides. 47–57 mm, 346 g/pair, nutted or recessed. Early: acorn centre nut, exposed twin-loop spring; specimens stamped 4700. 1984 catalogue: socket-head cone nut, shoe holders. CB-4000 set. |
 
 To reverse, guard on the applied descriptions, restore the previous text in the table and re-insert the retired row: **1046**, title `SunTour Superbe Pro (4700 marking, 47–57 mm)`, description `47–57 mm single-pivot Dia-Compe caliper. The photographed Superbe has a 4700 arm stamp and an exposed twin-loop return spring. Quick release, bump-and-divot adjuster, 5 mm Allen cable bolt and 325 g average. Exact caliper code unverified.`, search text `SunTour Superbe Pro 4700`, years 1979–1983, brand 56, category 3, group 67, source 1, UUID `07247D39-2114-4055-9F25-8131C4E22BBE`, NULL image.
+
+### Superbe Pro aero levers on 1987 bicycles
+
+**1987 fitment evidence, checked 2026-12-16.** The US Bridgestone catalogue,
+Vol. 7, shows the Grand-Vélo 3000 on printed pp. 5–6. The brake entry
+specifies a Superbe Pro aero lever. The dark hood has no cable emerging
+from its top and the housing leaves the bar near the stem.
+[Model and rear brake, p. 5](https://ebykr.com/library/bridgestone-bicycle-catalogue-1987/#p6) ·
+[Lever and technical data, p. 6](https://ebykr.com/library/bridgestone-bicycle-catalogue-1987/#p7).
+The [1987 Cannondale SR1000, PDF p. 9](https://www.bikecatalogs.com/download/2964#page=9)
+also specifies Superbe Pro aero levers and shows white hoods with the same
+routing. Neither bicycle catalogue prints a lever code.
+
+[SunTour AccuShift leaflet, scan 12](https://www.disraeligears.co.uk/site/suntour_product_leaflets_-_1987_scan_12.html)
+(source 91, undated) lists **BL-SB10** as the sole aerodynamic Superbe Pro
+lever, 236 g per pair with dark grey hoods. BL-SB00-N/S are standard and
+short reach, 232 g per pair. The [Through 1988 catalogue, printed p. 3](https://ebykr.com/library/suntour-catalog-1988/)
+confirms the three codes. The Bridgestone supports **1987** as the earliest
+documented model year for **7784**. This supersedes the open date question
+above for that lever. Cannondale corroborates the aero option but the
+leaflet does not list its white finish.
+
+The photos leave the caliper spring arrangement unclear. Bridgestone's
+32-hole sealed hubs and Cannondale's white pedals lack codes or features
+to separate HB-SB00 from BH-1500 and PL-SB00 from PL-4000. Keep the dates
+on **1048**, **463**, **7986** and **4011** pending distinguishing evidence.
+
+**Prepared for review.** Change only the start year of 7784 from 1988
+to 1987. Live readback found one BL-SB10, no bike links or matching
+Superbe Pro brake-lever specs and no generator override. The SunTour
+duplicate report had no brake-lever group. The SQL guard matched one live
+row (1988–90, source 385). The baseline comparison across 25,939 specs
+had 14 existing losses, no gains and no changed links. The quality report
+had no errors and all 14 tests passed.
 
 ## XCT rear derailleur comparison — 2026-11-27
 
