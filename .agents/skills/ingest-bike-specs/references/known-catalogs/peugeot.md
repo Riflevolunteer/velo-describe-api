@@ -288,7 +288,7 @@ Bike **433**, hub spec **7656**, previously linked to **3391**. The P 10 specifi
 
 The multilingual Peugeot dealer binder has a P 10 sheet with Altenburger brakes and a second sheet with Mafac S brakes. Both specify large flanges and hollow axles. On the Altenburger sheet, 94336 front and 94337 rear identify the quick releases on detail plate 15. The wheel assemblies are labelled **90544 front** and **90481 rear**. Neither sheet specifies a Normandy shell model. The binder covers additional frame sizes and its later inserts are undated. Its assembly numbers are leads for a dealer parts cross-reference to the Dutch build. The undated Dutch leaflet catalogued as 1974/75 lists PN 10 and PA 10 L on its racing panel. [Altenburger P 10 sheet](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Ed.%202-6/Peugeot%201974%20Master%20Catalog%20P10.jpg) · [Quick-release plate](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Ed.%202-6/Peugeot%201974%20Master%20Catalog%20Set%20Details/Peugeot%201974%20Master%20Catalog%20Ed2-6%20Set%20Details%20Pg15%20Ed2.jpg) · [Revised P 10 sheet](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Ed.%202-6/Peugeot%201974%20Master%20Catalog%20P10%202nd%20Ed.jpg) · [Dutch leaflet, PDF p. 4](https://www.bikecatalogs.com/download/5302#page=4).
 
-The earlier audit asked for a view of the flange cutouts. Both **3391 Normandy** and **3390 Normandy Sport** have oblong cutouts. The specimen for 3390 carries the shell marking *Normandy Sport Made In France*. Aperture shape alone cannot select 3391. The family identification stands and the link to 3391 remains provisional. A Dutch P 10 parts key identifying the shell in the wheel assemblies, or a published close-up of a legible shell marking on that build, would distinguish the fitment. [3391 specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=31C10CF5-C0D1-4D3F-A78D-AC48B38E61E1) · [3390 specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=D031D554-0643-4D78-AE2F-D6C8BC5BD4A0).
+The earlier audit asked for a view of the flange cutouts. Both **3391 Normandy** and **3390 Normandy Sport** have oblong cutouts. The specimen for 3390 carries the shell marking *Normandy Sport Made In France*. Aperture shape alone cannot select 3391. The [axle review below](#1974-dutch-normandy-axle-and-parts-key-review--2026-12-11) supersedes the provisional link to 3391. A Dutch P 10 parts key identifying the shell in the wheel assemblies, or a published close-up of a legible shell marking on that build, would distinguish the fitment. [3391 specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=31C10CF5-C0D1-4D3F-A78D-AC48B38E61E1) · [3390 specimen](https://www.velobase.com/Pages/ViewComponent.aspx?ID=D031D554-0643-4D78-AE2F-D6C8BC5BD4A0).
 
 ### 1974 Dutch Normandy axle and parts-key review — 2026-12-11
 
@@ -297,7 +297,7 @@ assembly numbers. Front wheel **90544** contains hub **18082** and rear
 wheel **90481** contains hub **18083**. The [1972 hub plate, p. 82](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201972/Peugeot%201972%20Master%20Catalog%20Pg.82.jpg)
 and [1974 hub table, pp. 25–27](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Assemblies%20Pg26.jpg)
 both key these to axle assemblies and cones **V 18082 A/C** and
-**V 18083 A/C**. The 1974 table keys revised rear hub **90548** to the
+**V 18083 A/C**. The 1974 table keys rear hub **90548** to the
 same **V 18083 A/C** service parts. The [PR 10 L dealer sheet](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20PR10L.jpg)
 uses the same front hub and wheel but rear **90548** in wheel **90547**.
 Peugeot's [1974 US PR 10 L page, p. 16](https://www.bikeboompeugeot.com/Brochures%20USA/Peugeot%201974%20USA%20Brochure/Peugeot%201974%20USA%20Brochure%20Page%2016.jpg)
@@ -355,6 +355,35 @@ The guarded update affected three rows and zero on replay. The
 generator/live comparison matched the baseline across 121 catalogues and
 25,397 specs, including the same 14 Huret findings. The live integrity
 report found zero errors, and all 14 test files passed.
+
+### Dutch 1974 hub numbers by model — 2026-12-16
+
+The two rear hub numbers occur **in the same parts catalogue**. The
+[1972 P 10, p. 26](https://bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201972/Peugeot%201972%20Master%20Catalog%20Pg.26.jpg) lists **18083** in wheel **90481**.
+The [PA 10, p. 23](https://bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201972/Peugeot%201972%20Master%20Catalog%20Pg.23.jpg) and [PR 10, p. 24](https://bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201972/Peugeot%201972%20Master%20Catalog%20Pg.24.jpg) both list
+**90548** in wheel **90547**. All three use front **18082** in **90544**.
+Peugeot labels the rear hub line *Moyeu*. The 1974 binder retains those
+pairings on the [P 10](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Ed.%202-6/Peugeot%201974%20Master%20Catalog%20P10.jpg), [PA 10 L](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20PA10L.jpg) and [PR 10 L](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20PR10L.jpg).
+The [second P 10 sheet](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Ed.%202-6/Peugeot%201974%20Master%20Catalog%20P10%202nd%20Ed.jpg) changes the release numbers from
+94336/94337 to 103943/103487 while retaining both hubs. The [service
+table, p. 26](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Assemblies%20Pg26.jpg) gives the same axle and cone for both rears.
+It provides no basis for treating 90548 as a replacement for 18083.
+
+The [Export 1972 PA 10 E, printed p. 33](https://bikeboompeugeot.com/Master%20Catalogs/Peugeot%201972%20Master%20Catalog%20UK/Peugeot%201972%20UK%20Master%20Catalog%20Pg26.jpg) also uses **18082/90548**.
+Its caption identifies Mavic Sport **rims**. The separate [German PA 10/E
+panel, scan 5](https://bikeboompeugeot.com/Brochures%20Germany/Peugeot%201972%20Germany%20Brochure/Peugeot%201972%20Germany%20Brochure%20Pg5.jpg) explicitly names Normandy Sport high-flange
+hubs with Simplex releases and compares them with the PX 8/E. The
+[export PX 8 E, printed p. 32](https://bikeboompeugeot.com/Master%20Catalogs/Peugeot%201972%20Master%20Catalog%20UK/Peugeot%201972%20UK%20Master%20Catalog%20Pg25.jpg) uses **18082/18083**.
+The [German 1976 PA 10/LE flyer](https://bikeboompeugeot.com/Brochures%20Germany/Peugeot%201976%20Germany%20Brochures/Peugeot%201976%20Germany%20Flyer%20PA10LE,%20PX10LE.jpg) again names Normandy Sport
+on a 45/52 build. Neither German description gives Peugeot hub numbers.
+
+For the Dutch [P 10 and PA 10 E, p. 12](https://peugeotshow.com/images/1974_2.jpg), the PA inherits the
+P 10 hub specification. The export PA plate gives a second rear code to
+check. The Dutch page does not confirm a substitution. The [PR 10, p. 13](https://peugeotshow.com/images/1974_3.jpg)
+also lacks a shell model. Without a Dutch parts key or a distinguishing
+published detail, these comparisons cannot select **3390** over **8138**.
+Live specs **7656/7669/7683** retain their text and NULL links under source
+**219**. All 86 mappings in `1974_peugeot_spec.csv` matched the live database.
 
 ### Peugeot quick-release hubs linked to 3391 — 2026-12-11
 
