@@ -1,5 +1,76 @@
 # Ritchey catalogs processed so far
 
+## CompLite Road quill and threadless stems — 2026-12-16
+
+The mount separates two CompLite Road stems. The earlier comparison with
+**10154** treated the 210 g description as representative of the whole
+1996–99 range. The 1996 source describes a different assembly.
+
+| Source | CompLite Road evidence |
+| --- | --- |
+| [Guida ’96, p. 107, right column](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_96_-_componenti_scan_04_main_image.jpg) (357) | `diametro gambo: 22.2 mm`, heat-treated CrMo, silver, 90–140 mm, 80°, 250 g. CompLite at L. 91,000 and ForceComp **8401** at L. 217,000 have separate entries with the same dimensions and weight. |
+| [Ritchey 1997, p. 21, bottom pair](https://ritchey.vintagebicycledatabase.com/catalogs/ritchey/1997/1997RitcheyComponents.pdf#page=22) (517) | CompLite Road and Mountain have a butted, heat-treated CrMo extension and welded steel reinforcement inside the quill for a shorter bolt. The separate threadless alloy stem above is a Mountain model. |
+| [Guida ’99, p. 94, third column](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_99_-_componenti_scan_06_main_image.jpg) (353) | `senza gambo` (without quill), 1 inch, silver, 90–140 mm, 80°, 210 g. This matches the description on **10154**. |
+
+**Proposed split, pending approval.** Keep the ID of the 210 g assembly.
+These dates record attestations. They do not establish the changeover year.
+
+| Record | Before | Proposed |
+| --- | --- | --- |
+| **10154** | Ritchey CompLite Road, 1996–1999, source 357. `Ext 90-140, 1", 80 deg, stemless, silver; 210g` | Ritchey CompLite Road (threadless), 1999–1999, source 353. 1-inch threadless road stem, silver. 90-140 mm extension, 80 degrees, 210 g. |
+| New | No quill row | Ritchey CompLite Road (quill), 1996–1997, source 357. Heat-treated CrMo, silver. 1996: 22.2 mm quill, 90-140 mm extension, 80 degrees, 250 g. 1997: butted CrMo extension and welded steel quill insert for a shorter bolt. |
+
+Both use Ritchey 252, Stems 22, NULL group and search text `Ritchey CompLite Road`.
+The read-only insert check returned one candidate. No live spec names CompLite,
+no links use 10154 and no generator override references it. The comparison
+before the proposed change covered 127 catalogues and 25,939 specs with
+14 existing lost proposals. To reverse a split, check references and exact
+values, restore 10154 from the table and remove only the new quill row
+with source ID `1b9e9864-130e-4d29-b6b9-90a6812397a7`.
+
+### Comparing FD Road and ForceLite Road
+
+In [Ritchey 1991–92, p. 9, lower photograph](https://www.equusbicycle.com/bike/ritchey/catalog1991/ritcheycat915.pdf),
+the FD **8402** has a sloping top with a recessed bolt. The Comp above
+has a raised cap. The sloping profile also appears on the
+[1994 ForceLite Road, p. 5](https://www.bikecatalogs.com/download/4032#page=5)
+and the [CompLite Road photographed by BikePro](https://web.archive.org/web/20150315185043id_/http://www.bikepro.com/products/stems/stems_jpg/t1t_complite_stem.jpg).
+That profile alone cannot identify the model.
+
+[BikePro’s Ritchey stems guide](https://web.archive.org/web/20150319064055id_/http://www.bikepro.com/products/stems/ritchey.html)
+gives two hardware comparisons for an intact specimen. The Nitto Force
+Comp Road has an aluminium cap and M6 × 1 expander, 130 mm long with a
+5 mm socket. The CompLite Road entry explicitly shares bolts and wedge
+with Hsin Lung’s ForceLite Mountain, whose expander is M7 × 1, 125 mm
+long with a 6 mm socket. BikePro weighs the 110 mm, −10° CompLite Road
+at 252 g. Its [price list](https://web.archive.org/web/20150315033410id_/http://www.bikepro.com/ad_copy/stem.html)
+uses Force Lite Road for a $29.99 offering. The price link goes to the
+whole list and gives no shared code. Verify the expander and maker marks
+on identified FD and ForceLite **road** examples before attributing
+either bolt pattern or a rename to them.
+
+### FD seatpost clamps and Vector markings
+
+[BikePro’s Ritchey seatposts](https://web.archive.org/web/20150321062143id_/http://www.bikepro.com/products/seatposts/ritch.html)
+describes a cast interlocking tab and a visible internal weld on the
+Kalloy assembly. Its Nitto mountain assembly lacks the tab and visible
+joint. The Nitto road entry specifies the same clamp, bolt and washer,
+2014 alloy, 240 mm nominal and 236 mm measured from the rail centre
+to the tube end with the clamp square. The headings and prose alternate
+between Expert, Comp and Pro. Use the features and measuring convention
+to compare **8407/8408** and **10638**. The tier names alone cannot
+resolve the 230 mm versus 240 mm listings.
+
+The [Vector specimen, photos 2–3 and 5–8](https://www.ebay.com/itm/156612191342)
+pairs a [tubular CrMo marking](https://i.ebayimg.com/images/g/S8oAAOSwNwZhVCcl/s-l1600.jpg)
+with the [Viscount inscription](https://i.ebayimg.com/images/g/TcMAAOSwBothVCcu/s-l1600.jpg)
+and [both rail anchors](https://i.ebayimg.com/images/g/ml0AAOSwzBRhVCcq/s-l1600.jpg).
+It corroborates the ProLite comparison below. [BikePro’s price list](https://web.archive.org/web/20150315033329id_/http://www.bikepro.com/ad_copy/saddles.html)
+quotes 316 g for a plain Vector without rail details. Its
+[Logic Racing entry](https://web.archive.org/web/20150321120113id_/http://www.bikepro.com/products/saddles/ritchey.html)
+also gives 316 g. Neither identifies the early 280 g steel Vector needed
+for **10649**.
+
 ## ForceLite, FD, SuperLogic and Vector follow-up — 2026-12-07
 
 - **ForceLite Road.** The [1991–92 maker catalogue, printed p. 9](https://www.equusbicycle.com/bike/ritchey/catalog1991/ritcheycat915.pdf)
@@ -490,7 +561,7 @@ specifications were transcribed before DB comparison.
 
 | Offering / page | Candidates | Required crosswalk |
 | --- | --- | --- |
-| ForceLite Road /5 |8401 Force Comp Road;8402 FD Road;10154 CompLite Road |260g quill identity vs older FD260/270g and later210g stem; same geometry alone cannot establish rename/generation. Retain named offering here; no speculative duplicate row. |
+| ForceLite Road /5 |8401 Force Comp Road, 8402 FD Road, CompLite Road quill | Compare the 260 g ForceLite with the 260/270 g FD and 250 g CompLite quill. The [mount comparison](#complite-road-quill-and-threadless-stems--2026-12-16) excludes the 210 g threadless configuration on 10154. Geometry alone cannot establish a rename. |
 | Comp Road seatpost /8 |8408 FD Road;10638 Comp;10169 Expert Road;2000 Comp Road offering |Maker240mm/220g vs old210/240mm210g,1996 Comp230mm210g and2000 Comp250mm250g. “Original FD design” does not uniquely identify the tier/version. |
 | Expert Mountain seatpost /8 |8407 untiered FD Mountain |Standard/OS diameter list and250g overlap; prior OS6061-T6 versus page-wide2014-T6 construction and competing Comp tier require an explicit tier/generation crosswalk. Do not repoint existing FD bike links. |
 | Expert Road seatpost /8 |8408;10169 Expert Road |240mm/220g versus later250mm/220g and differing alloy/diameters; confirm generation before broadening/duplicating. |
