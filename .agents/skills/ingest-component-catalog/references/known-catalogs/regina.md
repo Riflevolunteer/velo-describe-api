@@ -24,10 +24,10 @@ repeat the title and country alone, and 20 rows have both years blank.
 
 ### 1992 Regina USA catalogue gaps
 
-- **Group components, bottom brackets and speed variants.** Reconciled on
-  2026-12-17 against the live Regina, Ofmega, Sachs and Sachs Huret rows. The
-  change set is prepared and awaits review and application. See
-  [1992 group parts, bottom brackets and speed variants](#1992-group-parts-bottom-brackets-and-speed-variants--prepared-2026-12-17-not-applied).
+- **Group components, bottom brackets and speed variants.** Reconciled with
+  the live Regina, Ofmega, Sachs and Sachs Huret rows and loaded on
+  2026-12-17. See
+  [1992 group parts, bottom brackets and speed variants](#1992-group-parts-bottom-brackets-and-speed-variants--applied-and-validated-2026-12-17).
   The undated America hub 3490 still needs its own dealer or maker listing.
 - **America Superlight, 2203.** Regina calls it the America Superlight on
   PDF p. 3 and claims a 114 g saving over other freewheels. The alloy
@@ -92,14 +92,11 @@ repeat the title and country alone, and 20 rows have both years blank.
   chain generically. Existing 1390 already documents a hollow-pin 50 S.L.
   A maker model or stock code is needed to establish another chain.
 
-### 1992 group parts, bottom brackets and speed variants — prepared 2026-12-17, not applied
+### 1992 group parts, bottom brackets and speed variants — applied and validated 2026-12-17
 
 Read PDF pp. 3, 4, 6 and 7 of the [Regina USA scan](https://velobase.com/CatalogScans/1992ReginaExtra.pdf#page=7)
-at 300 dpi and compared them with the live rows through the API. The database
-was unreachable, so nothing was applied. The guarded SQL is at
-`/private/tmp/claude-501/s/388713044369/scratchpad/regina1992/sql/regina-1992-groups.sql`
-(25 statements) with its generator `gen.js` beside it. The titles and
-specifications below are enough to regenerate it if the scratchpad is cleared.
+at 300 dpi and compared them with the live rows. The change set was reviewed
+against the live database and applied with approval the same day.
 
 **P. 7 group table as printed.** The table is the component source for every
 row below. It names no maker. P. 3 says only that all components are
@@ -123,7 +120,7 @@ into any description. The p. 6 Enduro key prints `28-38 t. ovals, 40 t. round`
 for the crank-set where p. 7 prints 28-38-48. The descriptions follow the
 p. 7 table. The key also names 36-hole large-flange hubs, cantilever brakes
 with aluminium levers and a chrome-plated headset. The p. 7 table omits all
-three and the key gives no further specification, so no rows are proposed.
+three and the key gives no further specification, so no rows were added.
 
 **Sachs Huret and Ofmega comparison.** The three Sachs-attributed groups track
 the Sachs Huret Rival ARIS families figure for figure. The match supports the
@@ -146,26 +143,26 @@ and the Regina-branded parts stay separate rows.
 No Ofmega or Sachs bottom bracket matches the 340 / 350 g Regina units. The
 Ofmega Linea, Master and Vantage units are listed at 310 g.
 
-**Proposed rows**, all 1992–1992, source 190, PDF p. 7 unless stated:
+**Added rows**, all 1992–1992, source 190, PDF p. 7 unless stated:
 
-| Category | Title | Group | Identifying specification |
-| --- | --- | --- | --- |
-| Cranksets | Regina Stelvio 1992 | Stelvio 1992 | 32-42-52T, 170 mm, 770 g |
-| Cranksets | Regina Enduro 1992 | Enduro 1992 | 28-38-48T with oval 28 and 38T, low profile, 770 g |
-| Front Derailleurs | Regina Stelvio / Enduro 1992 | none | 26T, 150 g with clip; one row because both columns print the same specification |
-| Rear Derailleurs | Regina Stelvio 1992 | Stelvio 1992 | 295 g, 40T total, 32T maximum |
-| Shifters | Regina Strada 1992 | Strada 1992 | frame bosses, light alloy, metallised silver, 90 g; also the Stelvio frame-boss option |
-| Shifters | Regina Stelvio 1992 (handlebar) | Stelvio 1992 | 22 mm bar, resin and black-finish steel, 215 g |
-| Shifters | Regina Enduro 1992 | Enduro 1992 | 22 mm bar, resin and black-finish steel, 200 g |
-| Bottom Brackets | Regina America 1992 | America 1992 | Ni-Cr-Mo axle, ground races, 340 g |
-| Bottom Brackets | Regina Strada 1992 | Strada 1992 | black-finish steel cups and axle, 340 g |
-| Bottom Brackets | Regina Stelvio 1992 | Stelvio 1992 | black-finish steel cups and axle, 350 g |
-| Bottom Brackets | Regina Enduro 1992 | Enduro 1992 | Ni-Cr-Mo axle, ground races, 350 g |
-| Freewheels | Regina Extra America S 1992 (5 speed) and (6 speed) | none | pp. 3–4: America 1992 in 5, 6, 7 or 8 speed, 12–34T |
-| Freewheels | Regina Synchro 92 (5 speed), (6 speed) and (8 speed) | none | pp. 3–4: Synchro 1992 in 5, 6, 7 or 8 speed, 12–36T |
+| ID | Category | Title | Group | Identifying specification |
+| --- | --- | --- | --- | --- |
+| 13157 | Cranksets | Regina Stelvio 1992 | Stelvio 1992 | 32-42-52T, 170 mm, 770 g |
+| 13158 | Cranksets | Regina Enduro 1992 | Enduro 1992 | 28-38-48T with oval 28 and 38T, low profile, 770 g |
+| 13159 | Front Derailleurs | Regina Stelvio / Enduro 1992 | none | 26T, 150 g with clip; one row because both columns print the same specification |
+| 13160 | Rear Derailleurs | Regina Stelvio 1992 | Stelvio 1992 | 295 g, 40T total, 32T maximum |
+| 13161 | Shifters | Regina Strada 1992 | Strada 1992 | frame bosses, light alloy, metallised silver, 90 g; also the Stelvio frame-boss option |
+| 13162 | Shifters | Regina Stelvio 1992 (handlebar) | Stelvio 1992 | 22 mm bar, resin and black-finish steel, 215 g |
+| 13163 | Shifters | Regina Enduro 1992 | Enduro 1992 | 22 mm bar, resin and black-finish steel, 200 g |
+| 13164 | Bottom Brackets | Regina America 1992 | America 1992 | Ni-Cr-Mo axle, ground races, 340 g |
+| 13165 | Bottom Brackets | Regina Strada 1992 | Strada 1992 | black-finish steel cups and axle, 340 g |
+| 13166 | Bottom Brackets | Regina Stelvio 1992 | Stelvio 1992 | black-finish steel cups and axle, 350 g |
+| 13167 | Bottom Brackets | Regina Enduro 1992 | Enduro 1992 | Ni-Cr-Mo axle, ground races, 350 g; sealed races from the p. 6 key |
+| 13168, 13169 | Freewheels | Regina Extra America S 1992 (5 speed) and (6 speed) | none | pp. 3–4: America 1992 in 5, 6, 7 or 8 speed, 12–34T |
+| 13170–13172 | Freewheels | Regina Synchro 92 (5 speed), (6 speed) and (8 speed) | none | pp. 3–4: Synchro 1992 in 5, 6, 7 or 8 speed, 12–36T |
 
-The set also creates groups `Stelvio 1992` and `Enduro 1992` for brand 190 and
-adds Regina to Bottom Brackets in `category_brand`. The new freewheel titles
+The load also created groups 337 `Stelvio 1992` and 338 `Enduro 1992` for
+brand 190 and added Regina to Bottom Brackets in `category_brand`. The new freewheel titles
 follow existing siblings 2158, 2159 and 2200. The catalogue itself prints
 `America 1992` and `Synchro 1992`.
 
@@ -181,9 +178,9 @@ The p. 7 America column lists its freewheels only as `America 6 speeds` and
 `America 7 speeds`. The other three columns use the older Synchro 90 and 90S
 names, not Synchro 1992, so the table does not show which America generation
 it means. The 360 g and 415 g figures are therefore not attached to 2156,
-2157, 2158 or the proposed six-speed.
+2157, 2158 or the new six-speed 13169.
 
-**Proposed corrections to existing rows.** Previous values for restoration:
+**Corrections to existing rows.** Previous values for restoration:
 
 - **6098** drops `or 22mm handlebar`. The America column specifies frame
   bosses only. The handlebar mount belongs to Stelvio and Enduro. Previous
@@ -195,15 +192,46 @@ it means. The 360 g and 415 g figures are therefore not attached to 2156,
   2158 keeps its trailing ` 372 g measured.`
 - **2200** gains the 1.8 mm cog thickness. Previous description:
   `Synchro 1992: evenly spaced cogs with an improved tooth profile for index shifting; 12 to 36T in 5, 6, 7 or 8 speed, road and off-road; Campagnolo-designated freewheel.`
-- **4377** joins group 174 Strada 1992 and **4376** joins the new Enduro 1992
-  group. Both had no group.
+- **4377** joins group 174 Strada 1992 and **4376** joins group 338 Enduro
+  1992. Both had no group.
 
-None of the affected or proposed parts has a bike link. The 50 most common
+None of the corrected or added parts has a bike link. The 50 most common
 unlinked values per label in `/linkCoverage` name no Regina group part or
 bottom bracket. Rows 1716, 2423, 4376 and 6098 carry a 1990 start from the
 legacy crawl while their siblings start in 1992. The Sachs Huret equivalents
 are dated 1988–90, but no Regina-branded source earlier than this catalogue
 has been read, so those years are left alone.
+
+**Review before loading.** Read-only queries confirmed
+source 190, groups 173 and 174, and Regina's absence from Bottom Brackets in
+`category_brand`. No Regina group is titled Stelvio or Enduro. No existing
+Regina title collided with a new title in its category. Rows 6098, 2158,
+2159, 2200, 4376 and 4377 held the previous values recorded above.
+None of the 17 existing group-part and freewheel rows compared here has a
+bike link, and the bike generator and
+`link-decisions.js` hold no override for them. No bike spec names Stelvio, or
+Regina together with Enduro, Strada, America, Synchro 92 or 1992. The Regina
+freewheel specs on bikes from 1989 onward are either linked to 2205 or 12881
+or say only `Regina`.
+
+Each prepared statement was run as its read-only equivalent. All 16 row
+inserts, both group inserts and the `category_brand` insert would add exactly
+one row, and all six updates would change exactly one row. No description
+exceeds 247 characters. The review added the sealed races from the p. 6 key to
+the Enduro bottom bracket and changed nothing else. Before the change,
+`duplicate-report.js --brand=Regina` showed 12 groups with 29 configuration,
+11 generation, 2 review and 6 variant pairs, and no near or parenthetical
+pairs.
+
+**Load and validation.** The 25 statements affected 25 rows: two groups, one
+`category_brand` row, 16 components and six updates. The replay affected zero.
+Readback matched every title, description, group, year and source, and the
+API serves the four bottom brackets and both new groups. The quality report
+showed 0 errors and the same 1,971 review findings as before. The bike-link
+comparison was identical before and after across 127 catalogues and 25,939
+specs. The Regina duplicate report now shows 13 groups and 40 configuration
+pairs from the added speed variants, with the generation, review and variant
+pairs unchanged and no merge, near or parenthetical candidates.
 
 ### Five- and six-speed CX and other freewheel findings
 
@@ -826,9 +854,10 @@ after validation; user Downloads originals and maintained CSVs preserved.
 - Inserted (1992-1992, UUID source_id, group_id NULL): 8798 Regina Extra 51
   CX-Pista and 8799 Regina Extra 50 Silver (Chains). "Silver BX" 1386 is a
   different name and was left alone.
-- Not inserted: the Stelvio group parts, the Strada shifters, the Enduro crank,
-  front derailleur and shifters, Regina bottom brackets (there are no Regina BB
-  rows) and the Hollow Pin chain (no specification given).
+- Not inserted in this pass: the Stelvio group parts, the Strada shifters, the
+  Enduro crank, front derailleur and shifters and the Regina bottom brackets.
+  These were [added on 2026-12-17](#1992-group-parts-bottom-brackets-and-speed-variants--applied-and-validated-2026-12-17). The Hollow Pin chain remains
+  without a row (no specification given).
 - **Bianchi chain source-gap assumption superseded 2026-11-17:** the five 1987
   "Regina C Record" values were transcription/inference errors, not evidence of a
   Campagnolo-branded chain requiring a source hunt. Original Bianchi PDF p.15 prints
