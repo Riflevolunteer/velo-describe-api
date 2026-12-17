@@ -7559,6 +7559,129 @@ parenthetical pairs. All 14 tests pass with the override.
 
 **Specimen leads, 2026-12-05.** Two undated retailer listings name AVA Jade tubular rims: [Velosaloon's 28-hole pair](https://www.velosaloon.com/products/nos-ava-jade-tubular-rim-set-in-28-622mm-700c-with-28-holes) gives 700C/622 mm and dimensions, while [Studio Brisant's 32-hole pair](https://studiobrisant.com/fr/paire-de-jantes-tubulaires-nos-ava-jade-32h-700c-argent-poli-jantes-tubulaires-made-in-france-vintage) describes 700C rims made in France. These are seller identifications, not dated component catalogues; neither establishes a Rigida crosswalk or a relationship to Saphir. Their photographs and measurements have not been independently verified. Retain the search for period or maker evidence before changing 12914. No database changes.
 
+#### Guylaine handlebar and stem lists — applied and validated 2026-12-17
+
+Both Guylaine catalogues are 67-page PDFs with a text layer. The 3T and
+Cinelli handlebar and stem entries were read from the text and checked
+against the page scans. Printed page numbers are one higher than PDF page
+numbers. The 1995/96 edition is source **675**. The 1996/97 edition is now
+source **676**, `Guylaine Reise- und Trekkingräder catalogue 96/97 (1996/97)`,
+catalogue, DE. The 96/97 edition is dated 1996, as in the Pro Chrome
+reconciliation above.
+[1995/96 catalogue](https://www.rennrad-news.de/forum/attachments/guylaine-katalog-1995-1996-pdf.1005785/) ·
+[1996/97 catalogue](https://www.rennrad-news.de/forum/attachments/guylaine-katalog-1996-1997-pdf.1005793/)
+
+Handlebars, 1995/96 PDF pp. 39–40 and 1996/97 PDF pp. 42–43:
+
+| Entry | 1995/96 | 1996/97 | Row and outcome |
+| --- | --- | --- | --- |
+| Cinelli Model 64 | 6000-series aluminium, silver, brake cable groove, 42 or 44 cm, 330 g | Same | No change. See the Model 64 note below. |
+| 3T Competizione | 7075 T6, silver-grey, brake cable groove, 40/42/43/44/46 cm, 280 g | Same widths, 270 g | No change. No bend is named, so the entry does not select among 2750, 2752 and 2777, which end in 1991. |
+| 3T Ergopower 2 | Two cable grooves, 42/43/44 cm, 300 g | 265 g | **2742** start 1990 → 1995. |
+| 3T Forma SL | Eight bends, 42 and 44 cm, 255 g | 250 g | **8323**, 1989–1996. No change. |
+| 3T Forma SL Ergo | Two cable grooves, 42/43/44/46 cm, 255 g | 42/44/46 cm, 250 g | **2759** start 1996 → 1995. |
+| 3T Valencia | Sport bar, 5000 alloy, silver, 235 g | Same | Covered by the Sport family **8306**, 1989–1999. No change. |
+| 3T City | Sport bar, silver-anodised 6082 T6, swept back and up more than the Valencia, 235 g | Not listed | New row **13173**. |
+| 3T Procompe | MTB bar, 6° bend, 7075 T6, grey, 560 mm, 150 g | Same | **8331** end 1994 → 1996 and description. |
+| 3T Prolight | As Procompe with butted tube, 530 mm, 130 g | Same, not suitable for bar ends | New row **13174**. |
+| 3T Integral | Integrated bar ends, twist-grip shifters cannot be fitted, 260 g | Same | New row **13175**. |
+
+Stems, 1995/96 PDF p. 41 and 1996/97 PDF pp. 44 and 46:
+
+| Entry | 1995/96 | 1996/97 | Row and outcome |
+| --- | --- | --- | --- |
+| Cinelli Modell 1 | Forged 6000-series aluminium, silver, 70–110 mm, 258 g at 80 mm, for the Model 64 only | Same | **6489** end 1990 → 1996. |
+| Cinelli Modell X/A | As Modell 1, reinforced with hidden bar clamp, 80–120 mm, 260 g at 80 mm | Same | **6502**, 1980–2000. No change. |
+| 3T Record | Forged 6082 T6, silver, 60–100 mm, 240 g at 80 mm | Weight printed for 110 mm, a length the entry does not offer | **6404**, 1980–1999. No change. |
+| 3T Record 84 | Hidden bar clamp, 80–130 mm, 270 g at 80 mm | 280 g at 110 mm | **6424**, 1980–1996. No change. |
+| 3T model 2002 | Hinged forged stem, grey, 85/100/115/130 mm, 290 g at 85 mm | Replaced by 3T 2002 Evolution, same lengths, 280 g at 110 mm | **8309** end 1991 → 1995. **6395** `3ttt 2002 Evol` already starts in 1996. |
+| 3T Pro Chrome | See the reconciliation above | | **12892**. |
+| 3T Podium | Polished cast aluminium 3000, 60/80/100 mm, 300 g at 60 mm, for the sport bars | Not listed | **6401**, 1980–1999. No change. |
+| 3T Chromix + | Not listed | Welded MTB stem in steel and CrMo steel tube, 110 or 130 mm, 285 g at 110 mm, for the Valencia sport bar | New row **13176**. |
+| 3T Forge Ahead | Not listed | Aheadset stem in hot-forged 6082 T6, design by Ross Shafer, approved for downhill competition, only with the Off the Track frame, 110 or 130 mm, 200 g at 110 mm, for the MTB bars | New row **13177**. |
+
+3T Bull Horns (1995/96) and Shogun Zero Bar Ends (1996/97) are bar ends,
+and the Grab On, Cinelli Cork Ribbon and Shogun entries are grips and tape.
+These have no category.
+
+Decisions and limits:
+
+- **Cinelli Modell 1 is read as the 1A.** The catalogue does not print `1A`.
+  It describes a forged alloy road stem and calls the X/A its reinforced
+  version with a hidden clamp. The user approved extending 6489 on that
+  reading.
+- **Cinelli Model 64.** Guylaine fits it only with the two Cinelli stems
+  because of the differing bar diameters, which points away from the
+  26.0 mm specimen 2800. The Guida '96 pass left the 64 unassigned among
+  2800–2802, and 2802 is titled as the 1980s model. No row was changed.
+- **MTB and road stems stay separate**, as with Pro Chrome. Chromix Corsa
+  Plus **6397** is a 22.2 mm quill road stem in 90–130 mm, and Forge Ahead
+  Corsa **10159** is the openable road stem in 100–140 mm. Guylaine offers
+  its Chromix + and Forge Ahead in 110 and 130 mm for sport and MTB bars.
+  Neither entry prints a clamp or steerer diameter.
+- **Prolight starts in 1994** on the c. 1994 Cinelli Genius Machine and
+  Genius Soft Machine specifications, which print `3T Pro Light`
+  (specs 20117 and 20135, bike source 378). Both now link to 13174.
+- **Year-only changes keep their source.** 2742, 2759, 8309 and 6489 keep
+  the source that supplies their description. 8331 takes source 675 with
+  its new description.
+
+Applied changes, with previous values for restoration:
+
+- **8331** `3ttt CPRO, MTB Procompe`: end 1994 → 1996, source 378 → 675.
+  New description: `ATB bar, 25.4 mm centre. c. 1991: Al 7000 T6, 58 cm, 170 g. 1995–96: 7075 T6, 6° bend, grey anodised, 56 cm, 150 g.`
+  Previous description: `ATB bar. Al 7000 T6, 25.4mm centre, 58cm, 170 grams. Italy.`
+- **2742** `3ttt Ergopower Due Tour de France`: start 1990 → 1995. The 1990
+  start was a decade bucket. The c. 1991 Mathi range has no Ergopower bar
+  and the 1995/96 list is the earliest attestation.
+- **2759** `3ttt Forma SL-Ergopower due`: start 1996 → 1995.
+- **8309** `3ttt A2002, Attacco 2002`: end 1991 → 1995.
+- **6489** `Cinelli 1A (winged "C" logo)`: end 1990 → 1996.
+- **New rows**, brand 3ttt, group NULL:
+
+| ID | Category | Title | Years | Source | source_id | Description |
+| --- | --- | --- | --- | --- | --- | --- |
+| 13173 | Handlebars | 3ttt City | 1995–1995 | 675 | 118625b8-fa5c-11f1-a2df-02fea3763e8d | Sport bar in silver-anodised 6082 T6 aluminium, swept back slightly more than the Valencia and bent slightly upwards. 235 g. |
+| 13174 | Handlebars | 3ttt Prolight | 1994–1996 | 675 | 1188e7a4-fa5c-11f1-a2df-02fea3763e8d | Butted MTB handlebar in 7075 T6 aluminium, 6° bend, grey anodised; 53 cm, 130 g. Not suitable for bar ends. Named Pro Light in Cinelli’s c. 1994 Genius Machine and Soft Machine specifications. |
+| 13175 | Handlebars | 3ttt Integral | 1995–1996 | 675 | 118b526e-fa5c-11f1-a2df-02fea3763e8d | MTB handlebar in 7075 T6 aluminium with integrated bar ends; 260 g. Twist-grip shifters cannot be fitted. |
+| 13176 | Stems | 3ttt Chromix Plus MTB | 1996–1996 | 676 | 118dde0f-fa5c-11f1-a2df-02fea3763e8d | Welded mountain-bike stem in steel and CrMo steel tubing, listed as Chromix +. 110 or 130 mm extension; 285 g at 110 mm. |
+| 13177 | Stems | 3ttt Forge Ahead MTB | 1996–1996 | 676 | 1190673c-fa5c-11f1-a2df-02fea3763e8d | Aheadset mountain-bike stem in hot-forged 6082 T6 aluminium, designed by Ross Shafer and approved for downhill competition. 110 or 130 mm extension; 200 g at 110 mm. |
+
+- **Bike links:** specs 20117 and 20135 NULL → 13174.
+- **Generator:** Handlebars override `'3t pro light'`, scoped to the two
+  1994 Genius models.
+
+The twelve statements affected thirteen rows and the replay affected zero.
+Readback matched every row, both sources and both links. The quality
+report showed 0 errors and 1,971 review findings before and after. With
+the override, the bike-link comparison matched the baseline: 25,925
+unchanged and 14 lost of 25,939 specs. The 3ttt duplicate report stayed at
+8 groups, and the 3ttt and Cinelli near and parenthetical scans found no
+pairs. All 14 tests pass.
+
+Option lists still to reconcile, by PDF page:
+
+| List | 1995/96 | 1996/97 |
+| --- | --- | --- |
+| Headsets | 17 | 18–19 |
+| Bottom brackets | 21 | 24 |
+| Cranksets | 22 | 24–25 |
+| Rear and front derailleurs | 24 | 25–26 |
+| Shifters | 25 | 26 |
+| Shifting brake levers | 26 | 27 |
+| Chains | 26–27 | 28 |
+| Brakes | 28 | 31 |
+| Brake levers | 30 | 32 |
+| Hubs | 32–33 | 35–36 |
+| Cassettes and freewheels | 33, 35 | 36–37 |
+| Rims | 35–36 | 37–38 |
+| Tyres | 36–38 | 40–41 |
+| Pedals | 42–43 | 47 |
+| Saddles | 44, 46 | 48–49 |
+| Seat posts | 46 | 50 |
+
+Racks, lighting, mudguards, straps and locks have no category.
+
 #### San Marco Mountain Pro component listing — 2026-12-04
 
 *La Bicicletta Guida '88*, February 1988, lists **Mountain Pro** under **San Marco** in its standalone saddle table. The entry describes an anatomical mountain-bike saddle for climbing and clearing obstacles, gives **580 g** and an indicative price of **20,000 lire**. The same table lists the standard Concor at 340 g and Mountain Shock at 700 g as separate models. The guide is already registered as **source 262**. [Guide and edition attribution](https://www.disraeligears.co.uk/site/la_bicicletta_guida_88_-_i_componenti_da_corsa.html) · [Saddle table, scan 40](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1988_february_-_i_componenti_da_corsa_scan_40_main_image.jpg).

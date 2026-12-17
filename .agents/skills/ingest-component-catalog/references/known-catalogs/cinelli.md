@@ -1,5 +1,19 @@
 # Cinelli catalogs processed so far
 
+## Guylaine 1995/96 and 1996/97 stem and handlebar lists — applied 2026-12-17
+
+Both Guylaine catalogues (sources 675 and 676) list a forged alloy `Cinelli
+Modell 1` stem in 70–110 mm at 258 g for 80 mm, and describe the X/A as its
+reinforced version with a hidden clamp. This is read as the 1A, and 6489
+`Cinelli 1A (winged "C" logo)` now ends in 1996 instead of 1990, on user
+approval. The X/A entry (80–120 mm, 260 g at 80 mm) falls within 6502's
+years. Both editions also list the Model 64 bar with a brake cable groove in
+42 or 44 cm at 330 g, fitted only with the Cinelli stems because of its
+diameter. That points away from the 26.0 mm specimen 2800, but no row was
+changed: 2802 is titled as the 1980s model and the Guida '96 pass left the
+64 unassigned among 2800–2802.
+[Entries, decisions and previous values](cross-catalog-notes.md#guylaine-handlebar-and-stem-lists--applied-and-validated-2026-12-17).
+
 ## 1R stem date and fitment review — 2026-11-25 (applied and validated)
 
 Before the update, live readback showed 6491 `Cinelli 1R (1/Record)` as 1980–1985, source 259, source_id `CD2D895C-E2AB-4947-89B8-6B53A646C8C9`, description `Cinelli 1R (1/Record), Italy, 277.5 grams (avg) 1982 Cinelli brochure: 22 and 22.2 mm, 9.5 to 14.5 cm.` The [VeloBase specimen](https://velobase.com/Pages/ViewComponent.aspx?ID=CD2D895C-E2AB-4947-89B8-6B53A646C8C9) describes a winged-C front cover. 6492 is the early 1R, 1973–1979, source 549, with source_id `BD070DF6-9F75-4F81-98A7-F5420E1E49DF`. The two records are retained separately; generic model names alone do not establish which logo was fitted to each bike.

@@ -26,8 +26,9 @@ The maker mismatches are aliases (Concor is Selle San Marco, 3T is 3ttt).
   This follows the Velociraptor CS-HG50-C precedent; generator entries are in
   `CINELLI_NAMED_FITMENTS`.
 - **Left unlinked, no rows:** P.M.P. Titanio posts, Specialized Umma Gumma,
-  Selcof Alloy/Nero, Bontrager saddles, 3T Pro Light/Procrom, FiR MT 222 and
-  Mavic Ceramic.
+  Selcof Alloy/Nero, Bontrager saddles, 3T Procrom Ahead, FiR MT 222 and
+  Mavic Ceramic. The 3T Pro Light bars were linked to 3ttt Prolight 13174 on
+  2026-12-17.
 
 Validation: the guarded SQL changed 5 rows and its rerun changed 0. The
 regenerated 1986 and c. 1994 SQL reloaded with 0 changes. The 118-catalogue
@@ -253,6 +254,8 @@ See the [later suffix comparison](#giro-ditalia-suffix-comparison--2026-12-01) f
   them) -> 378; year_from kept (8307 1989, 8331 1991). No title or description changes.
 - Generator links 6440 -> 6442, only these two handlebar mappings. Guarded SQL rerun affects 0 rows.
 - Left: Genius Machine / Soft Machine "3T Pro Light" and Genius Strada "Cinelli Eubios 26" (no rows).
+  **Later change, 2026-12-17:** both "3T Pro Light" specs (20117/20135) link to the new 3ttt Prolight 13174; see
+  [link decisions](../link-decisions.md).
 
 ## Genius Strada Record front — 2026-11-15, user call
 

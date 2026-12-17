@@ -4033,6 +4033,8 @@ const COMPONENT_OVERRIDES = {
     // c. 1994 Cinelli MTBs (source 378): exact 3ttt ATB bar names, rows extended to 1994.
     '3t extreme': [{ bike: 'Velociraptor', from: 1994, to: 1994, id: 8307 }], // 3ttt CEXT, Extreme
     '3t procompe': [{ bike: 'Argento Vivo', from: 1994, to: 1994, id: 8331 }], // 3ttt CPRO, MTB Procompe
+    // Cinelli prints the butted Prolight MTB bar as Pro Light.
+    '3t pro light': [{ bike: 'Genius Soft Machine', from: 1994, to: 1994, id: 13174 }, { bike: 'Genius Machine', from: 1994, to: 1994, id: 13174 }], // 3ttt Prolight
     // 1990 Bianchi Signature 2 is a mountain bike: 'ITM Pro' is not the road ITALIA-Pro 2854 (cleared 2026-12-05).
     'itm pro': null,
     'itm pista': [{ from: 1985, to: 1990, id: 9194 }], // 1990 Bianchi Pista: the only ITM track bar (1985-88)

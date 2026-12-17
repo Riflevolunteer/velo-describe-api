@@ -1,5 +1,18 @@
 # 3ttt catalogs processed so far
 
+## Guylaine 1995/96 and 1996/97 handlebar and stem lists — applied 2026-12-17
+
+The two Guylaine catalogues (sources 675 and 676) list 3T bars and stems as
+dated component options. Applied changes: MTB Procompe 8331 now ends in 1996
+and carries its 1995–96 specification, Ergopower Due 2742 and Forma
+SL-Ergopower due 2759 start in 1995, and Attacco 2002 8309 ends in 1995,
+the year before the 2002 Evolution replaces it in the list. New rows are
+City 13173, Prolight 13174 and Integral 13175 (handlebars) and Chromix Plus
+MTB 13176 and Forge Ahead MTB 13177 (stems). Guylaine prints `2002
+Evolution` for 6395 `3ttt 2002 Evol` and `Chromix +` for 13176. The
+Competizione entry names no bend, so 2750, 2752 and 2777 still end in 1991.
+[Entries, decisions and previous values](cross-catalog-notes.md#guylaine-handlebar-and-stem-lists--applied-and-validated-2026-12-17).
+
 ## Title and description review — 2026-12-07
 
 Reviewed all 146 items under brand 61. Removed repeated model names from 90 descriptions, including shortened repeats on the Record Competizione bends, AR84N and Cobra 234. Preserved distinguishing bends, catalogue codes and edition-specific specifications. Reviewed titles for category wording that forms part of a catalogue name or distinguishes a variant. Bare name-and-country entries still need technical sources for enrichment.
