@@ -24,23 +24,11 @@ repeat the title and country alone, and 20 rows have both years blank.
 
 ### 1992 Regina USA catalogue gaps
 
-- **Group components.** The p. 7 table gives standalone specifications for
-  the Stelvio crankset, front and rear derailleurs and both shifter mounts,
-  the Strada shifters and the Enduro crankset, front derailleur and shifters.
-  Search across their component categories and possible Ofmega/Sachs records
-  before proposing new rows. The table gives all four bottom brackets by
-  group with 68/70 mm shell options. No Regina bottom-bracket row exists.
-  Compare thread variants and group sharing before assigning identities.
-  The Enduro illustration on p. 6 identifies a large-flange 36-hole hub
-  offering. The undated America hub 3490 still needs its own dealer or maker
-  listing. [Regina USA, PDF pp. 6–7](https://velobase.com/CatalogScans/1992ReginaExtra.pdf#page=6)
-- **Freewheel configurations.** PDF pp. 3–4 offer both America 1992 and
-  Synchro 1992 in five through eight speeds. Live records have America S
-  1992 seven and eight (2158/2159) and Synchro 92 seven (2200). The p. 7
-  America group also explicitly lists a six-speed 13–21T, 360 g freewheel.
-  Compare it with legacy America six-speed 2156 and compare the 1992
-  Synchro eight-speed offering with Synchro 90-S 2204 before adding rows.
-  [Regina USA, PDF pp. 3–4 and 7](https://velobase.com/CatalogScans/1992ReginaExtra.pdf#page=3)
+- **Group components, bottom brackets and speed variants.** Reconciled on
+  2026-12-17 against the live Regina, Ofmega, Sachs and Sachs Huret rows. The
+  change set is prepared and awaits review and application. See
+  [1992 group parts, bottom brackets and speed variants](#1992-group-parts-bottom-brackets-and-speed-variants--prepared-2026-12-17-not-applied).
+  The undated America hub 3490 still needs its own dealer or maker listing.
 - **America Superlight, 2203.** Regina calls it the America Superlight on
   PDF p. 3 and claims a 114 g saving over other freewheels. The alloy
   sprocket illustration on p. 4 identifies the new America body. The
@@ -103,6 +91,119 @@ repeat the title and country alone, and 20 rows have both years blank.
   retain earlier verified inside widths. PDF p. 3 describes the Hollow Pin
   chain generically. Existing 1390 already documents a hollow-pin 50 S.L.
   A maker model or stock code is needed to establish another chain.
+
+### 1992 group parts, bottom brackets and speed variants — prepared 2026-12-17, not applied
+
+Read PDF pp. 3, 4, 6 and 7 of the [Regina USA scan](https://velobase.com/CatalogScans/1992ReginaExtra.pdf#page=7)
+at 300 dpi and compared them with the live rows through the API. The database
+was unreachable, so nothing was applied. The guarded SQL is at
+`/private/tmp/claude-501/s/388713044369/scratchpad/regina1992/sql/regina-1992-groups.sql`
+(25 statements) with its generator `gen.js` beside it. The titles and
+specifications below are enough to regenerate it if the scratchpad is cleared.
+
+**P. 7 group table as printed.** The table is the component source for every
+row below. It names no maker. P. 3 says only that all components are
+European-produced.
+
+| Part | America | Strada | Stelvio | Enduro |
+| --- | --- | --- | --- | --- |
+| Rear derailleur | forged light alloy, anodised, 230 g, 28T total, 28T max, three-point chain control | light alloy, metallised silver, 285 g, 28T / 28T, cable saver, spoke-barrier cage | light alloy, metallised silver, 295 g, 40T / 32T, three-point chain control, cable saver | light alloy, metallised silver, 360 g, 40T / 32T, cable saver, balance wheel with chain protection |
+| Front derailleur | forged light alloy, anodised, 16T, 100 g with clip, 90 g brazed | light alloy, metallised silver, 16T, 130 g with clip | light alloy, metallised silver, 26T, 150 g with clip | as Stelvio |
+| Shifters | frame bosses (ISO), forged light alloy, anodised, 90 g | frame bosses (ISO), light alloy, metallised silver, 90 g | 22 mm handlebar, resin and black-finish steel, 215 g, or frame bosses, light alloy, metallised silver, 90 g; left lever for three rings | 22 mm handlebar, resin and black-finish steel, 200 g; left lever for three rings |
+| Freewheel | America 6-speed 13-14-15-17-19-21T, 360 g; America 7-speed 13–23T, 415 g; chromium-plated sprockets | Synchro 90 Silver 6-speed 13–21T, 350 g; Synchro 90S Silver 7-speed 13–23T, 410 g | Synchro 90 Silver 6-speed 14-16-19-23-28-32T, 500 g; Synchro 90S Silver 7-speed 14-16-18-21-24-28-32T, 510 g | as Stelvio |
+| Chain | America SL, 114 links, nickel-plated steel, 280 g | 50 Racing, 114 links, black-finish steel, 340 g | 50 Racing, 116 links, 340 g | as Stelvio |
+| Chainwheel and crank | one-piece low profile, hardened and anodised light alloy, 42-52T, 170 mm, 710 g | one piece, hardened light alloy, metallised silver, 42-52T, 170 mm, 710 g | one piece, hardened light alloy, metallised silver, 32-42-52T, 170 mm, 770 g | one-piece low profile, hardened light alloy, metallised silver, 28-38-48T with oval 28 and 38T, 170 mm, 770 g |
+| Bottom bracket | Ni-Cr-Mo axle, black-finish steel, ground ball races, 340 g | black-finish steel cups and axle, 340 g | black-finish steel cups and axle, 350 g | Ni-Cr-Mo axle, black-finish steel, ground ball races, 350 g |
+
+Every right shifter is indexed for 6 / 7 speed and every left is retro-friction.
+All cranks take 9/16″ × 20 or M14 × 1.25 pedals. All bottom brackets suit 68 or
+70 mm shells with 36 × 24F, 1.37″ × 24 or 35 × 1 threads. All four front
+derailleur columns print a `Ø 38 mm` standard clip. That figure is not carried
+into any description. The p. 6 Enduro key prints `28-38 t. ovals, 40 t. round`
+for the crank-set where p. 7 prints 28-38-48. The descriptions follow the
+p. 7 table. The key also names 36-hole large-flange hubs, cantilever brakes
+with aluminium levers and a chrome-plated headset. The p. 7 table omits all
+three and the key gives no further specification, so no rows are proposed.
+
+**Sachs Huret and Ofmega comparison.** The three Sachs-attributed groups track
+the Sachs Huret Rival ARIS families figure for figure. The match supports the
+legacy maker attributions in the existing titles. It is a specification
+comparison, not a maker statement, so the new titles carry no maker suffix
+and the Regina-branded parts stay separate rows.
+
+| Regina 1992 part | Sachs Huret or Ofmega row | Shared figures | Difference |
+| --- | --- | --- | --- |
+| Strada rear 4377 | 4420 AR 41.3 D, Rival Sport | 285 g, 28T total, Cable Saver, spoke-barrier cage | Sachs rates a 32T sprocket, Regina 28T |
+| Stelvio rear (new) | 12418 AR 41.3 T, Rival Touring ARIS | 295 g, 40T total, 32T sprocket, three-point pantograph, Cable Saver | none |
+| Enduro rear 4376 | 11704 AR41.4T, Rival ATB ARIS | 360 g, 40T total, Cable Saver | Sachs rates a 34T sprocket and names an anti-jam cage; Regina rates 32T and names a balance wheel with chain protection |
+| Strada front 2423 | 2445 AV 62.2D, Rival Sport | 16T, 130 g, profiled inner cage | none |
+| Stelvio / Enduro front (new) | 11705 AV 62.2 T, Rival Touring / ATB ARIS | 26T, 150 g, profiled inner cage | none |
+| Strada shifters (new) | 6113 MA 82.4 E / MA 82.3 E, Rival Sport ARIS | alloy, frame bosses, 6 / 7-speed index, friction left | Sachs lists 49 g + 38 g, Regina 90 g a pair |
+| Stelvio handlebar shifters (new) | 12429 MA 82.4 G / MA 82.3 G, Rival Touring ARIS | resin handlebar pair, 6 / 7-speed index | Sachs row has no weight |
+| Enduro shifters (new) | 11706 / 11707 / 12438, Rival ATB ARIS | steel and resin thumb shifters | Sachs rows have no weight |
+| Enduro crank (new) | 12439 Rival ATB triple; Ofmega Alpine LP 1686 | 28/38/48T with oval 28 and 38T (Sachs); oval or round 28/38/48T, 170 mm (Ofmega) | Ofmega lists 665 g, Regina 770 g |
+
+No Ofmega or Sachs bottom bracket matches the 340 / 350 g Regina units. The
+Ofmega Linea, Master and Vantage units are listed at 310 g.
+
+**Proposed rows**, all 1992–1992, source 190, PDF p. 7 unless stated:
+
+| Category | Title | Group | Identifying specification |
+| --- | --- | --- | --- |
+| Cranksets | Regina Stelvio 1992 | Stelvio 1992 | 32-42-52T, 170 mm, 770 g |
+| Cranksets | Regina Enduro 1992 | Enduro 1992 | 28-38-48T with oval 28 and 38T, low profile, 770 g |
+| Front Derailleurs | Regina Stelvio / Enduro 1992 | none | 26T, 150 g with clip; one row because both columns print the same specification |
+| Rear Derailleurs | Regina Stelvio 1992 | Stelvio 1992 | 295 g, 40T total, 32T maximum |
+| Shifters | Regina Strada 1992 | Strada 1992 | frame bosses, light alloy, metallised silver, 90 g; also the Stelvio frame-boss option |
+| Shifters | Regina Stelvio 1992 (handlebar) | Stelvio 1992 | 22 mm bar, resin and black-finish steel, 215 g |
+| Shifters | Regina Enduro 1992 | Enduro 1992 | 22 mm bar, resin and black-finish steel, 200 g |
+| Bottom Brackets | Regina America 1992 | America 1992 | Ni-Cr-Mo axle, ground races, 340 g |
+| Bottom Brackets | Regina Strada 1992 | Strada 1992 | black-finish steel cups and axle, 340 g |
+| Bottom Brackets | Regina Stelvio 1992 | Stelvio 1992 | black-finish steel cups and axle, 350 g |
+| Bottom Brackets | Regina Enduro 1992 | Enduro 1992 | Ni-Cr-Mo axle, ground races, 350 g |
+| Freewheels | Regina Extra America S 1992 (5 speed) and (6 speed) | none | pp. 3–4: America 1992 in 5, 6, 7 or 8 speed, 12–34T |
+| Freewheels | Regina Synchro 92 (5 speed), (6 speed) and (8 speed) | none | pp. 3–4: Synchro 1992 in 5, 6, 7 or 8 speed, 12–36T |
+
+The set also creates groups `Stelvio 1992` and `Enduro 1992` for brand 190 and
+adds Regina to Bottom Brackets in `category_brand`. The new freewheel titles
+follow existing siblings 2158, 2159 and 2200. The catalogue itself prints
+`America 1992` and `Synchro 1992`.
+
+**Freewheel comparison.** P. 3 says the America 1992 dropped the intermediate
+threaded sprockets, gained a chrome-plated body and ground race, and shares
+1.8 mm cogs (previously 2.0 mm) with the Synchro 1992. That separates a 1992
+six-speed from the earlier America six-speed 2156, and the 1992 five-speed
+from first-generation Synchro 2198. The Synchro 1992 eight-speed is a
+different series from Synchro 90-S 2204, which the same catalogue still lists
+by name in seven-speed form. 2156, 2198 and 2204 are unchanged.
+
+The p. 7 America column lists its freewheels only as `America 6 speeds` and
+`America 7 speeds`. The other three columns use the older Synchro 90 and 90S
+names, not Synchro 1992, so the table does not show which America generation
+it means. The 360 g and 415 g figures are therefore not attached to 2156,
+2157, 2158 or the proposed six-speed.
+
+**Proposed corrections to existing rows.** Previous values for restoration:
+
+- **6098** drops `or 22mm handlebar`. The America column specifies frame
+  bosses only. The handlebar mount belongs to Stelvio and Enduro. Previous
+  description: `America group shifters: forged light alloy, anodised aluminium, right shifter indexed for 6 / 7 speed, left retro-friction, 90g; braze-on bosses (ISO) or 22mm handlebar.`
+- **2158 and 2159** replace `plastic dirt seal`. P. 3 describes a protective
+  dirt seal and, separately, plastic and steel spacers. The new text also
+  records the eliminated intermediate threaded sprockets. Previous
+  description: `America 1992: premier freewheel with chrome-plated body, ground ball race and plastic dirt seal; 12 to 34T cogs, 1.8mm thick (2.0mm before); 5, 6, 7 or 8 speed.`
+  2158 keeps its trailing ` 372 g measured.`
+- **2200** gains the 1.8 mm cog thickness. Previous description:
+  `Synchro 1992: evenly spaced cogs with an improved tooth profile for index shifting; 12 to 36T in 5, 6, 7 or 8 speed, road and off-road; Campagnolo-designated freewheel.`
+- **4377** joins group 174 Strada 1992 and **4376** joins the new Enduro 1992
+  group. Both had no group.
+
+None of the affected or proposed parts has a bike link. The 50 most common
+unlinked values per label in `/linkCoverage` name no Regina group part or
+bottom bracket. Rows 1716, 2423, 4376 and 6098 carry a 1990 start from the
+legacy crawl while their siblings start in 1992. The Sachs Huret equivalents
+are dated 1988–90, but no Regina-branded source earlier than this catalogue
+has been read, so those years are left alone.
 
 ### Five- and six-speed CX and other freewheel findings
 
