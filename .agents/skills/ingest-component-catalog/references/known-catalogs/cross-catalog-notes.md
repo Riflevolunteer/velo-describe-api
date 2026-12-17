@@ -7663,13 +7663,6 @@ Option lists still to reconcile, by PDF page:
 
 | List | 1995/96 | 1996/97 |
 | --- | --- | --- |
-| Headsets | 17 | 18–19 |
-| Bottom brackets | 21 | 24 |
-| Cranksets | 22 | 24–25 |
-| Rear and front derailleurs | 24 | 25–26 |
-| Shifters | 25 | 26 |
-| Shifting brake levers | 26 | 27 |
-| Chains | 26–27 | 28 |
 | Brakes | 28 | 31 |
 | Brake levers | 30 | 32 |
 | Hubs | 32–33 | 35–36 |
@@ -7681,6 +7674,103 @@ Option lists still to reconcile, by PDF page:
 | Seat posts | 46 | 50 |
 
 Racks, lighting, mudguards, straps and locks have no category.
+
+#### Guylaine headset to chain lists — applied and validated 2026-12-17
+
+The headset, bottom bracket, crankset, derailleur, shifter, shifting brake
+lever and chain lists were read from the text layer of both editions, with
+the headset pages checked against the scans. On these pages the printed
+page number equals the PDF page: 1995/96 pp. 17, 21–22 and 24–27, and
+1996/97 pp. 18–19 and 24–28. Neither edition prints a maker code except
+where shown. No live spec names any of the new rows. The user approved the
+change set and the deletion of 55.
+
+**Year rule used.** A Guylaine listing extends an end year only where that
+end rests on dealer catalogues or a row has no deliberate end. Where the
+maker's own range catalogues dropped the part, the later Guylaine listing is
+recorded here as dealer stock and the row keeps its end. Entries the
+catalogue itself marks `nur solange Vorrat reicht` never extend a row.
+
+| Entry | 1995/96 | 1996/97 | Row and outcome |
+| --- | --- | --- | --- |
+| Stronglight X-13 headset | Anodised duralumin, O-ring seal, replaceable roller bearings on steel races, 97 g | Not listed | X12 **3126** is a separate needle-bearing headset. New row **13178** `Stronglight X13`. |
+| Timec Corsa headset | Not listed | Same wording and 97 g as the X-13 entry it replaces | New brand 781 and row **13179**. The shared wording does not establish that the two are one headset. |
+| Shimano Deore XT '96 headset | Not listed | Sealed, replaceable compact ball bearings, 116 g | **3094** HP-M740, 1994–1998, 116 g. No change. |
+| Campagnolo Contax headset | O-ring sealed anodised aluminium, 165 g | Same | **2960**, 1990–1993. Campagnolo dropped it from the 1994 range, so the end stays. Dealer stock. |
+| Campagnolo Record headset | As Contax with lubrication ports in both cups, 154 g | Same | **2965**, 1992–1996. No change. |
+| Tecora Aheadset Compact | Not listed | Aheadset with deep-groove ball bearing above and roller bearing below, 179 g, only for the Off the Track frame | New brand 782 and row **13180**. |
+| Nadax Favorit bottom bracket | Adjustable angular-contact bearings, fully enclosed waterproof cartridge, 270 g | Same, for the Deore XT cranks | **11153**, 1980–1988 from the Brügelmann editions. End → 1996 and description. See the duplicate note below. |
+| Edco Competition bottom bracket | Sealed alloy cartridge on three bearings, two on the drive side, 275 g | Not listed | Agrees with the 1994 Edco cartridge held in the [Edco notes](edco.md). No axle length is printed, so specimens **53**/**54** stay as they are. |
+| Shimano UN-71 / Deore XT '96 (UN-72) | UN-71, 286 g | UN-72, 272 g | **7706** 1993–1995 and **119** 1996–1999. No change. |
+| Campagnolo Athena Cartridge | For the Athena triple crank only | For the Racing Triple crank, 290 g | Uncoded. **10509** Racing Triple cartridge starts in 1996 at 280 g. No change. |
+| Campagnolo Icarus Cartridge | For the Icarus crank only | Not listed | No coded match. No change. |
+| Shimano Deore XT Biopace HP, XT / TA, XT Dual SIS cranks | 175 mm, 730 g; 28-38-48 or 26-36-46 Biopace, free choice of TA rings, or round 26-36-46 | TA and Biopace versions, marked no longer made | FC-M730 family **1810**/**7578**, both ending 1993 in Shimano's catalogues. Dealer stock. No change. |
+| Shimano Deore XT '96 crank | Not listed | Low-profile HyperDrive-C, 22-32-44, 165–180 mm, 694 g | **8669** FC-M737, 1994–1997, 694 g. No change. |
+| Campagnolo Athena triple crank | Forged aluminium, 170/175 mm, 32-42-52 or 30-40-50, 775 g | Renamed Racing Triple, same lengths and ring sets, TA rings optional, about 750 g | 1995: no Athena row between **7051** Athena TG (1992–1994) and **10099** Racing Triple (1996–2001). Uncoded here. No change. |
+| Campagnolo Icarus crank | Hot-forged, stainless small and middle rings, 24-34-48 or 26-36-48, 775 g | Not listed | Ring sets differ from Compact Drive **1493** (20–22/30–32/42–44, 1992–1993). No coded match. No change. |
+| Shimano Deore LX / XT rear | LX 300 g, XT 235 g with ceramic guide-pulley bushing, both 32T and 38T capacity | XT only, 250 g | Uncoded. The period rows are RD-M565 **8672**, RD-M737 **8668** and RD-M739 **9621**, and the entries select none of them. No change. |
+| Campagnolo Athena triple / Racing Triple rear | 32T largest, 36T capacity, 270 g | Same figures under the Racing Triple name | **10489** Racing Triple gives 28T and 37T from the Guida '96. The Guylaine figures repeat its Record OR entry. No change. |
+| Campagnolo Record OR rear | 8-speed, 32T largest, 36T capacity, 265 g | Same, only while stocks last | **4142** RD-12OR medium cage, 1992–1995. Description now carries the weight. |
+| Shimano Deore DX / XT front | DX 26T capacity, 130 g; XT 124 g | `Suntour XCD oder Shimano Deore DX`, 130 g | FD-M650 **2487** ends 1993 in Shimano's catalogues. Dealer stock. The XT and XCD entries are uncoded. No change. |
+| Shimano Deore LX '96 / XT '96 front | Not listed | Top-swing, 128 g each | **2495** FD-M567 and **2505** FD-M739. No change. |
+| Campagnolo Athena triple / Racing Triple and Record OR front | 22T capacity, 130 g and 128 g | Same, Record OR only while stocks last | **10093** Racing Triple, and Record OR **2308**/**2310**, which the entry does not tell apart. No change. |
+| Shimano 600 Ultegra SIS down-tube lever | 6/7-speed, grey, 78 g | 7-speed | **6144** SL-6400, 1988–1992 in Shimano's catalogues. Dealer stock. No change. |
+| Shimano 600 Ultegra SIS bar-end | 6/7-speed, 212 g with cable stops | 7-speed | **6146** SL-BS50, 1988–1997. No change. |
+| Shimano Deore XT SIS 7S thumb shifter | 224 g, no longer produced | Not listed | **6160** SL-M732, 1989–1993. No change. |
+| Shimano Deore XT '96 Rapidfire SL shifter | Not listed | 8-speed only, optical gear display, 242 g | **9618** SL-M739 starts in 1997 and has no display. The entry prints no code, so the 1997 start stays. |
+| Grip Shift SRT-600 | Twist shifter for 7-speed only, MTB bar with bar ends | For Shimano 7-speed, 175 g | New row **13181**. |
+| Campagnolo Record OR Thumbshifter | Ball-bearing 8-speed thumb shifter, 174 g | Not listed | **7063** SL-02TB, 1993–1994. Record OR is still in Campagnolo's 1995 range and the other OR rows end in 1995. End 1994 → 1995. |
+| Campagnolo bullet | Twist shifter for MTB bars, 420 g, no longer produced | Not listed | **5986** (1992–1993) or **12902** (1990–1991). No change. |
+| Campagnolo Record down-tube lever | 8-speed, sintered detent, built-in cable adjuster, 90 g | Same | **5998** SL-01RE, 1992–1996. No change. |
+| Shimano Deore XT Rapidfire M090 / M092 / M095 | Listed without weights | 590 g, 565 g and 460 g | **7577** and **6362**, ending 1993 in Shimano's catalogues. Dealer stock. Shimano's weight for M095 is 411 g. No change. |
+| Shimano Deore XT '96 Rapidfire SL | Not listed | 8-speed, optical display, for V-Brake only, 398 g | **9617** ST-M739, 1996–1998. No change. |
+| Shimano 105 triple | Not listed | Dual control for 8-speed, 495 g | **10887** ST-1055-T with **6357**. No change. |
+| Campagnolo Athena / Record Ergopower | Athena polymer body; Record carbon body with ball-bearing mechanism | 490 g and 445 g | **6338**, and **6346**/**6342**. No change. |
+| Sedis M50 chain | Silent Chain principle, 320 g | Same | New row **13182**. The Sachs Programma '95 siblings are SC-M55 **12056** and SC-M90 **12057**. |
+| Rohloff SLT-99 | For 7- and 8-speed only, 324 g | Chromium-carbide coated pins and rollers, 324 g | **1396**, 1986–1999. No change. |
+| Campagnolo Record OR chain | `identisch mit` the Rohloff SLT-99 | Not listed | Agrees with the Rohloff origin recorded on **1354**. No change. |
+
+**Duplicate merged.** `FAG Nadax Favorit` **55** (brand FAG, 1980–1984,
+source 261, source_id `662D06D2-0DAA-41D7-BDE2-65D9E6BD3515`) described the
+same sealed FAG cartridge as **11153**. It had no bike links and no
+generator override. Its 107–119 mm axle range and 251 g measured weight
+moved into the 11153 description and the row was deleted. Previous
+description of 55: `FAG Nadax Favorit, Switzerland, 251 grams (avg). Nadax Favorit sealed cartridge bottom bracket on FAG bearings, stainless hollow spindle, English / Italian / French thread, axles 107-119mm, 250g`
+
+Applied changes, with previous values for restoration:
+
+- **New brands** 781 Timec and 782 Tecora, both in Headsets.
+- **New rows**, group NULL:
+
+| ID | Category | Title | Years | Source | source_id | Description |
+| --- | --- | --- | --- | --- | --- | --- |
+| 13178 | Headsets | Stronglight X13 | 1995–1995 | 675 | 50103948-fa5e-11f1-a2df-02fea3763e8d | Light headset in anodised duralumin with O-ring seals and replaceable roller bearings running on steel races. 97 g. Listed as X-13. |
+| 13179 | Headsets | Timec Corsa | 1996–1996 | 676 | 501370ea-fa5e-11f1-a2df-02fea3763e8d | Light headset in anodised duralumin with O-ring seals and replaceable roller bearings running on steel races. 97 g. |
+| 13180 | Headsets | Tecora Aheadset Compact | 1996–1996 | 676 | 5015f9fa-fa5e-11f1-a2df-02fea3763e8d | Threadless Aheadset-type headset with a deep-groove ball bearing in the upper cup and a roller bearing in the lower. 179 g. |
+| 13181 | Shifters | Grip Shift SRT-600 | 1995–1996 | 675 | 5019115f-fa5e-11f1-a2df-02fea3763e8d | Indexed twist-grip shifters for Shimano seven-speed drivetrains, for flat mountain-bike handlebars. 175 g. |
+| 13182 | Chains | Sedis M50 | 1995–1996 | 675 | 501b934e-fa5e-11f1-a2df-02fea3763e8d | Derailleur chain built on the Silent Chain principle for low chain noise and clean shifting. 320 g. |
+
+- **11153** `Nadax Favorit`: end 1988 → 1996, source 395 → 675.
+  New description: `Sealed cartridge bottom bracket (FAG Kugelfischer group), adjustable angular-contact bearings, alloy shell, hollow stainless axle, 107–119 mm; French 35x1-68, Italian 36x24-70 or English 1.37x24. About 250 g (251 g measured); 270 g listed 1995–96.`
+  Previous description: `Sealed precision cartridge bottom bracket (FAG Kugelfischer group), alloy shell, stainless axle, approx 250 g; French 35x1-68, Italian 36x24-70 or English 1.37x24`
+- **7063** `Campagnolo SL-02TB CG, Record O.R. (thumb shifters)`: end 1994 → 1995. Source 20 stays.
+- **4142** `Campagnolo RD-12OR, Record OR (Medium Cage)`: source 1 → 675.
+  New description: `Record OR medium-cage rear derailleur for eight-speed; largest sprocket 32T, total capacity 36T. 265 g listed in 1995–96.`
+  Previous description: `Campagnolo RD-12OR, Record OR (Medium Cage), Italy 1993 Range: RD-12OR medium, max 32, cap 36.`
+- **55** `FAG Nadax Favorit`: deleted as a duplicate of 11153.
+
+The eleven statements affected twelve rows and the delete one. Both replays
+affected zero. Readback matched every row, both brands and their Headsets
+associations, and 55 is gone. The quality report showed 0 errors and 1,971
+review findings before and after. The bike-link comparison matched the
+baseline: 25,925 unchanged and 14 lost of 25,939 specs. The duplicate
+report found no group or near pair for the new rows, and Nadax has no
+remaining group. All 14 tests pass.
+
+**Lead.** The Retrobike archive lists a
+[1996 SRAM Grip Shift technical manual](https://www.retrobike.co.uk/archive/1996-sram-gripshift-technical-manual.620/download).
+It was not opened. A web search summary reports SRT-600 suffixes -71 and
+-81 for seven and eight speeds in the 1996 and 1997 manuals.
 
 #### San Marco Mountain Pro component listing — 2026-12-04
 

@@ -11,6 +11,8 @@ The two specimen listings report different adjustable-cup markings. The triple l
 
 Sutherland’s table lists a 116 mm double and a 120 mm triple for 68 mm shells. It gives no Edco order code for either. The 1994 brochure’s 114 mm offering and the handbook lengths remain separate from the two specimens. [Sutherland’s, PDF p. 97](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=97).
 
+The Guylaine 1995/96 catalogue, p. 21, offers an `EDCO Competition` bottom bracket as a sealed alloy cartridge on three bearings, two of them on the drive side, at 275 g. It prints no axle length or order code, so it supports the cartridge's sale in 1995 without identifying 53 or 54. [Guylaine lists](cross-catalog-notes.md#guylaine-headset-to-chain-lists--applied-and-validated-2026-12-17).
+
 Two guarded description updates applied. Replay affected zero rows. Live readback matched both replacements and confirmed the original titles, specimen source identifiers, source 1, open dates and zero bike links. To reverse, guard on the verified replacements and restore the previous descriptions above.
 
 ## Coded Competition headset configurations — applied and validated 2026-11-21
