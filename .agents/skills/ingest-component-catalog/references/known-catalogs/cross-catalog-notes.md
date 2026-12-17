@@ -7509,6 +7509,52 @@ changing either row. [1995/96 catalogue, PDF p. 41](https://www.rennrad-news.de/
 [1996/97 catalogue, PDF p. 46](https://www.rennrad-news.de/forum/attachments/guylaine-katalog-1996-1997-pdf.1005793/#page=46) ·
 [Forum catalogue index](https://www.rennrad-news.de/forum/threads/guylaine-reiser%C3%A4der-randonneure-infosammlung.177271/).
 
+**Pro Chrome reconciliation — applied and validated 2026-12-17, user approved.** Both
+Guylaine stem lists were read again from the scans and their text layer. The
+1995/96 list (printed p. 42, PDF p. 41) offers `3T Pro Chrome (nur für
+MTB-Lenker (h) bis (j))`, a welded MTB stem in Columbus THRON CrMo steel
+tube, 110 or 130 mm, 290 g at 130 mm. Bars (h) to (j) on the facing page are
+the 3T Procompe, Prolight and Integral MTB bars. The 1996/97 list (printed
+p. 47, PDF p. 46) repeats the entry with 260 g at 110 mm. It lists the 3T
+Forge Ahead separately as the Aheadset stem, available only on one frame
+type. A further fitment caption on 1995/96 PDF p. 22 pairs a Pro Chrome with
+a Procompe bar on the WL touring bicycle. Neither list gives a clamp or
+steerer diameter.
+
+The Guida '99 stem page prints the road model as `3T Pro Chrome Corsa`
+(90–130 mm, 22.2 mm, 72°, 260 g, welded, with quill), in line with Chromix
+Corsa and Forge Ahead Corsa on the same page. The maker name is therefore Pro
+Chrome for both, with Corsa marking the road quill stem. Procrome is
+Cinelli's spelling. The two rows stay separate: 6402 is the road stem with
+90–130 mm extensions, 12892 the mountain-bike stem in 110 and 130 mm.
+[Guida '99, p. 95](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_99_-_componenti_scan_07_main_image.jpg)
+
+Applied changes, with previous values for restoration:
+
+- **New source 675:** `Guylaine Reise- und Trekkingräder catalogue 95/96 (1995/96)`,
+  catalogue, DE, Schubert & Schefzyk KG, Ober-Ramstadt.
+- **12892:** title `3ttt Procrome MTB` → `3ttt Pro Chrome MTB`; search text
+  `3ttt Procrome Pro Chrome MTB` → `3ttt Pro Chrome MTB`; source 378 → 675. New description: `Welded mountain-bike stem in Columbus Thron CrMo steel tubing, for MTB handlebars. 110 or 130 mm extension; 260 g at 110 mm, 290 g at 130 mm. Named Procrome in Cinelli’s Velociraptor and Stratocaster specifications.`
+  Previous description: `Mountain-bike stem listed as Procrome in the c. 1994 Cinelli Velociraptor catalogue.`
+  The 1994–1996 bounds stay. The 96/97 catalogue is dated by its first year,
+  which the Stratocaster evidence already covers.
+- **6402:** title `3ttt Pro Chrome ( tig welded )` → `3ttt Pro Chrome Corsa`;
+  search text `3ttt Pro Chrome` → `3ttt Pro Chrome Corsa`; start year 1990 →
+  1996. The 1990 start was a legacy decade bucket. The c. 1991 Mathi stem
+  range and the 1990 Brügelmann text have no Pro Chrome, and the 1996 Guida is
+  the earliest attestation of the road model. 6402 has no bike links.
+- **Generator:** Stems override `'3ttt procrome': 12892`. Without it the
+  rename drops the generator's match for Velociraptor spec 20172. With it, a
+  simulation of both renames against all loaded CSVs changed no match.
+
+The three statements affected three rows and the replay affected zero.
+Readback matched both rows and source 675, and spec 20172 keeps its link to
+12892 with bike source 378. The quality report showed 0 errors and the same
+1,971 review findings before and after. The bike-link comparison was
+identical before and after: 25,925 unchanged and 14 lost of 25,939 specs. The
+3ttt stem duplicate report stayed at 5 groups with no review, near or
+parenthetical pairs. All 14 tests pass with the override.
+
 **Rigida / AVA Jade 12914.** Delpher newspaper searches for `rigida and jade`, `ava and jade and velg` and `rigida and saphir` returned no articles. English, French and German web searches for a Rigida or AVA Jade or Saphir tubular rim returned only general Rigida forum threads and modern Ryde rims. No database changes.
 
 **Specimen leads, 2026-12-05.** Two undated retailer listings name AVA Jade tubular rims: [Velosaloon's 28-hole pair](https://www.velosaloon.com/products/nos-ava-jade-tubular-rim-set-in-28-622mm-700c-with-28-holes) gives 700C/622 mm and dimensions, while [Studio Brisant's 32-hole pair](https://studiobrisant.com/fr/paire-de-jantes-tubulaires-nos-ava-jade-32h-700c-argent-poli-jantes-tubulaires-made-in-france-vintage) describes 700C rims made in France. These are seller identifications, not dated component catalogues; neither establishes a Rigida crosswalk or a relationship to Saphir. Their photographs and measurements have not been independently verified. Retain the search for period or maker evidence before changing 12914. No database changes.

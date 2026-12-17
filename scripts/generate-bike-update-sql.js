@@ -4200,6 +4200,8 @@ const COMPONENT_OVERRIDES = {
     'shimano 600 ax': 6674, // Shimano HS-6300, 600 AX
     // 1987 Bianchi.
     '3ttt ar84': 6424, // 3ttt AR84, Mod. 84 (Record 84)
+    // c. 1994 Cinelli Velociraptor: Cinelli spells the mountain-bike Pro Chrome as Procrome.
+    '3ttt procrome': 12892, // 3ttt Pro Chrome MTB
     // 1983-84 Bianchi: a maker-only TTT stem does not identify a particular model.
     '3ttt': [
       { bike: "Campione d'Italia", from: 1983, to: 1983, id: null },
