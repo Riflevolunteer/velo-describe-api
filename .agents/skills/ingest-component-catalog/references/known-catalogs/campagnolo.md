@@ -174,6 +174,27 @@ label. The WH00 production count remains unverified.
 [Silver pair and rim-bed photos](https://jp.mercari.com/item/m58140297042) ·
 [Campagnolo complete-wheel and rim codes, printed p. 75](https://bikalog.org/api/view/Campagnolo/2000/campagnolo-2000sp.pdf#page=81).
 
+### Shamal Pista inspection coupon and Branford spoke kits — 2026-12-18
+
+Campagnolo's 1999 wheel manual shows a detachable inspection coupon with
+fields for the registered number, date and approval. The facing text locates
+the wheel's registered number on a sticker in the tyre bed. A completed
+coupon whose number matches a photographed rim would date the inspection
+of that particular wheel. The form has no model-code field. For the WH00
+pair, check each wheel's track hub, rim identification and spoke count
+alongside any matching paperwork. No completed coupon for either wheel
+surfaced in this search. [Factory wheel manual, printed p. 109](https://ebykr.com/library/campagnolo-wheel-use-and-maintenance-manual-1999/#p109).
+
+Branford's February 2006 archive lists mini-kit `SP-97-60A` for both black
+Shamal tubular and clincher wheels, with 14 spokes front, 16 rear and
+283 mm in all three positions. Those lengths match the WH99 road Shamal
+on printed p. 69. The WH00 track plate on p. 75 specifies 278 mm front,
+282 mm rear right and 283 mm rear left. Branford's tubular listing can
+therefore be excluded as evidence for the track count. The WH00 hub
+drawings still suggest 16 per wheel. [Branford mini-kit table](https://www.timslife.com/brancat/wheels/wheel9.php) ·
+[Road plate](https://bikalog.org/api/view/Campagnolo/2000/campagnolo-2000sp.pdf#page=75) ·
+[Track plate](https://bikalog.org/api/view/Campagnolo/2000/campagnolo-2000sp.pdf#page=81).
+
 ## Barcelona and Montreal rim profiles — 2026-12-07
 
 The [1996 range, scans 28 and 30](https://ebykr.com/library/campagnolo-catalog-1996/#p28)
