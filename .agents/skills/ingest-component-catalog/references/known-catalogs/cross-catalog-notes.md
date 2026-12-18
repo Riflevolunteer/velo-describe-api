@@ -8110,7 +8110,7 @@ The four rows created from this catalogue, **9907, 9908, 9910** and **9911**, st
 
 ## Holdsworthy 1960 Williams chainsets
 
-On 18 December 2026, compared the Williams listings on printed p. 20 of *Cyclists’ Aids* (Flickr image titled “page 21”) with printed p. 28 of the 1961 edition (source 672), pp. 42–43 of the 1967–68 edition (source 561), and every live Williams component row. All Williams rows had zero bike-spec links. The 1960 scan is retained at `bike_specs/_sources/holdsworthy-1960/printed-p20.jpg`. [1960 p. 20](https://www.flickr.com/photos/stronglight/6762633811/) · [1961 p. 28](https://ebykr.com/wp-content/uploads/2026/11/ebykr-holdsworth-1961-aids-catalog-p30-scaled.webp) · [1967–68 pp. 42–43](https://ebykr.com/wp-content/uploads/2026/11/ebykr-holdsworth-1967-68-aids-catalog-p23-scaled.webp)
+On 18 December 2026, compared the Williams listings on printed p. 20 of *Cyclists’ Aids* (Flickr image titled “page 20”) with printed p. 28 of the 1961 edition (source 672), pp. 42–43 of the 1967–68 edition (source 561), and every live Williams component row. All Williams rows had zero bike-spec links. The 1960 scan is retained at `bike_specs/_sources/holdsworthy-1960/printed-p20.jpg`. [1960 p. 20](https://www.flickr.com/photos/stronglight/6762633811/) · [1961 p. 28](https://ebykr.com/wp-content/uploads/2026/11/ebykr-holdsworth-1961-aids-catalog-p30-scaled.webp) · [1967–68 pp. 42–43](https://ebykr.com/wp-content/uploads/2026/11/ebykr-holdsworth-1967-68-aids-catalog-p23-scaled.webp)
 
 | Williams listing | Reconciliation |
 |---|---|
