@@ -1989,6 +1989,8 @@ it does not distinguish HG50 from HG70. Live readback confirmed 1774 still
 links to 1195 and chain 1775 to 7574. [Price-sheet lead, post 7](https://www.bikeforums.net/classic-vintage/1085158-bianchi-usa-catalogs-1991-1995-a.html) ·
 [Project 5 discussion](https://www.bikeforums.net/classic-vintage/1076504-bianchi-project-5-a-printthread.html).
 
+**Specimen lead, 2026-12-18.** A [Project 5 sale listing](https://tarck.cc/t/sold-1993-ish-bianchi-project-5-med/24497) describes the year as approximately 1993 but says the rear wheel was replaced and the drivetrain is eight-speed. It cannot establish the original seven-speed cassette. An [earlier frame-only discussion](https://www.bikeforums.net/classic-vintage/782596-bianchi-project-5-any-owners-info.html) identifies Exage ES as the likely original group but gives no cassette code. Neither source resolves the fitment; the coded US sheet or a qualifying published close-up remains necessary.
+
 ## 1993 Europa / Nyala cassette links — 2026-11-09, user approved
 
 - Specs **1570** Europa `Shimano Hyperglide 13-28T 7-speed` and **1723** Nyala `Shimano Hyperglide black 13-30T 7-speed` -> **1195 Shimano CS-HG50**. Group-based identifications: Europa has Altus A10, Nyala C10, both list CN-HG50 chains; Shimano's 1993 p. 73 explicitly specifies CS-HG50 for both groups. The Bianchi spec text itself does not print CS-HG50. Added bike-specific 1993-only overrides; no CSV values/labels or component dates changed.

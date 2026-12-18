@@ -1085,6 +1085,8 @@ On 2026-12-14, a public search for the Superlativ in 1991 Italian magazine cover
 
 #### Superlativ M11 magazine indexes and XT cage details — 2026-12-16
 
+**Specimen lead, 2026-12-18.** An [eBay Superlativ listing, item 227332792981](https://www.ebay.com/itm/227332792981), identifies a used bike with Shimano XT and a Paioli suspension fork; the listing text does not state a model year or substantiate original component fitment. Its seller description and image files were inaccessible through the source reader. It is therefore not evidence for the 1991 rigid-fork M11's cage, brakes or pedals; inspect its photos and provenance if they become accessible. The Lecco serial record also could not be reopened through the source reader, so issue-level holdings remain unconfirmed.
+
 Lecco’s [current serial record 450009](https://lecco.biblioteche.it/opac/detail/view/lc:catalog:450009)
 for *Bici da montagna* (Roma, La Cuba) identifies **issues 100 and 103**
 as containing the indexes to issues 1–100 (1990–99). Check both indexes

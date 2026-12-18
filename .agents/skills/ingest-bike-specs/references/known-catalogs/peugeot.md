@@ -391,6 +391,8 @@ published detail, these comparisons cannot select **3390** over **8138**.
 Live specs **7656/7669/7683** retain their text and NULL links under source
 **219**. All 86 mappings in `1974_peugeot_spec.csv` matched the live database.
 
+**Specimen lead, 2026-12-18.** A search-indexed [PR 10 restoration discussion](https://forum.tontonvelo.com/viewtopic.php?f=30&start=0&t=20583) describes high-flange Normandy hubs with natural aluminium dust caps and compares them with the Sport hubs on pp. 12–13 of the 1978 Maillard catalogue. The forum page itself was inaccessible in this search; the indexed text does not establish the bicycle's Dutch market, exact 1974 model year or original wheel fitment, and gives no Peugeot hub number. It is a lead for comparison, not evidence to select a component link for these Dutch builds.
+
 ### Peugeot quick-release hubs linked to 3391 — 2026-12-11
 
 Live readback found the following specs still linked to **3391**. The

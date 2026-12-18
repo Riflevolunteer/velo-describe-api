@@ -441,6 +441,8 @@ To reverse, guard on the eight applied rows and their source. Remove front specs
 
 ### Team Champion Campagnolo variant check — 2026-12-11
 
+**Follow-up search, 2026-12-18.** [Ebykr's 1980 model page](https://ebykr.com/showroom/motobecane/1980/team-champion/) transcribes the same US catalogue and identifies its photograph as an enlargement of the Bulgier scan; it is not an independent build sheet. The [Bike Forums identification thread](https://www.bikeforums.net/classic-vintage/1218707-motobecane-team-champion-id-help.html) describes a bike with a 1980-dated rear derailleur, but its owner initially lacked a secure frame year; the [second page's search index](https://www.bikeforums.net/classic-vintage/1218707-motobecane-team-champion-id-help-2.html) reports a 1981 crank date and a contributor's 1981 model-year identification. Neither establishes original 1980 US fitment. A separately published [European C5](https://www.pedalroom.com/bike/motobecane-c5-team-champion-1979-44914) has Huret and Weinmann equipment, so is not a match to the US Campagnolo build. The requested Bike Forums thread 1090083 remained inaccessible in this search. No variant link is supported by these leads.
+
 Read back **24024 → 582**, **24026 → 2299** and **24027 → 4125**. The
 [original Bulgier portrait](http://bulgier.net/pics/bike/Catalogs/Motobecane/80/04_Grand_Sprint_%26_Grand_Record_%26_Le_Champion_%26_Team_Champion.jpg)
 is the same 848 × 1104 image embedded on PDF p. 5. [Ebykr's catalogue](https://ebykr.com/library/motobecane-1980-catalog/)

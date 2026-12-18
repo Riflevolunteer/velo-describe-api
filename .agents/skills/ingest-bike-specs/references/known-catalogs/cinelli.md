@@ -546,6 +546,8 @@ For restoration, clear the five links applied above, revert the three corrected 
 
 ## Velociraptor rear derailleur source hunt — 2026-12-11, read-only
 
+**Catalogue transcription check, 2026-12-18.** [Ebykr's transcription of the Italian booklet](https://ebykr.com/library/cinelli-il-grande-ciclismo-booklet-1992/#p12) offers another accessible reading of the equipment table: its two Velociraptor derailleur entries say Shimano Alivio without MC10 or MC11. Ebykr attributes the scan to La Bible du Vélo, so this is another presentation of the existing booklet, not an independent coded build sheet. It does not distinguish the two rear models.
+
 Spec **20177** (`Shimano Alivio`, source 378) stays NULL between **12321 RD-MC10** and **12322 RD-MC11**. Nothing was changed in the database, generator or CSV.
 
 - **Period specimen photo.** Cicloposse, a Tuscan tour operator, says it began in 1994 with "10 hybrid bikes Cinelli brand, Velociraptor and Stratocaster". The firm's [20-year anniversary post](https://cicloposse.com/blog/moving-to-tuscany/) has a full-size drive-side photo captioned "Cinelli Velociraptor – 1994": [velociraptor.jpg](https://www.cicloposse.com/blog2/wp-content/uploads/2014/06/velociraptor.jpg), 1122×769, a scanned print. The purple frame carries the `VELOCIRAPTOR` top-tube decal. A rear rack and kickstand were added for rental, so the build may not be exactly as shipped.
