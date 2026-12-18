@@ -7559,6 +7559,23 @@ parenthetical pairs. All 14 tests pass with the override.
 
 **Specimen leads, 2026-12-05.** Two undated retailer listings name AVA Jade tubular rims: [Velosaloon's 28-hole pair](https://www.velosaloon.com/products/nos-ava-jade-tubular-rim-set-in-28-622mm-700c-with-28-holes) gives 700C/622 mm and dimensions, while [Studio Brisant's 32-hole pair](https://studiobrisant.com/fr/paire-de-jantes-tubulaires-nos-ava-jade-32h-700c-argent-poli-jantes-tubulaires-made-in-france-vintage) describes 700C rims made in France. These are seller identifications, not dated component catalogues; neither establishes a Rigida crosswalk or a relationship to Saphir. Their photographs and measurements have not been independently verified. Retain the search for period or maker evidence before changing 12914. No database changes.
 
+**Maker website and fourth search pass, 2026-12-18.** Read-only, without
+database access. The archived maker site gives the July 1999 stem table,
+spare-part kits and handlebar range. It separates Forge Ahead MTB (25,4 mm
+clamp) from Forge Ahead Corsa (25,8 mm), lists a `PROCHROME` expander kit
+for a 22,2 mm quill only, and has no Pro Chrome, Chromix Plus or
+Competizione in the range.
+[Tables and limits](3ttt.md#maker-website-july-1999-range-wayback--source-assessment-2026-12-18).
+The site's 1998 and early 1999 captures are an empty frameset, and no
+earlier maker domain is archived (`3ttt.it` and `3t.it` have no captures
+through 2001; `ttt.it` is an unrelated tape firm). English, German and
+Japanese searches for a 1993–97 3ttt catalogue or a dealer page naming
+Forge Ahead, Chromix Plus or Pro Chrome MTB returned the c. 1991 Mathi scan
+(retrobike thread 404238, already source 137) and modern sellers. Wayback
+index probes of ten retailer and distributor domains, filtered on URLs
+naming 3T or stems before 2000, found no 3T page. A French and German search for a Rigida or AVA Jade tubular rim
+in a 1979–82 catalogue again returned only sellers and unrelated patents.
+
 #### Guylaine handlebar and stem lists — applied and validated 2026-12-17
 
 Both Guylaine catalogues are 67-page PDFs with a text layer. The 3T and

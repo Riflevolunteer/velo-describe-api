@@ -1,5 +1,112 @@
 # 3ttt catalogs processed so far
 
+## Maker website, July 1999 range (Wayback) — source assessment 2026-12-18
+
+The maker's own site, `www.3ttt.com`, is archived from 1998, and its
+product pages survive in captures from November 1999 onwards. Every product
+page read carries an original last-modified date of **20 July 1999**, so the
+pages document the 1999 range. This is a maker technical specification. It
+was read without database access: no source is registered and no row was
+compared or changed. Fetch the raw pages with the `id_` form,
+`https://web.archive.org/web/<timestamp>id_/http://www.3ttt.com:80<path>`.
+
+| Page | Capture | Content |
+| --- | --- | --- |
+| `/attacchi/attacchi_tecnica.htm` | 20000517060759 | Stem dimension table, below |
+| `/immagini/attacchi/attacchi_tecnica.gif` | 2003-04 | Key drawing: Ø testa is the bar clamp, Ø gambo the quill, Ø forcella the steerer on the Ahead drawing, altezza the quill height |
+| `/attacchi/tutte.htm`, `/english/stems/tutte.htm` | 20010410181834, 2000-07-09 | Stem model menu, identical in both languages |
+| `/ricambi&accessori/expander_kit.htm` | 20000512005220 | Expander kits with part codes |
+| `/ricambi&accessori/adattatori.htm` | 20000511233539 | Steerer and clamp adaptors |
+| `/english/handlebars/curve_tecnica.htm` | 20000411144754 | Bend dimension table and MTB bar table |
+| `/english/handlebars/tutte.htm` | 20000411195443 | Handlebar model menu |
+| `/curve/racing_team_service/forma_sl_ergopower.htm`, `prima_220_ergopower.htm`, `/Catalogo/morphe.htm`, `/english/mutant/racing_team_service/mutant.htm` | 2000-05-10, 2000-10-29, 1999-09-10, 2000-05-17 | The only per-model pages archived from this version of the site |
+
+The other per-model pages named in the menus were never captured, including
+both Forge Ahead MTB pages and Chromix Corsa. The 1998 and April 1999 home
+captures are an empty frameset.
+
+**Stem table** (clamp Ø, quill or steerer Ø, angle, quill height, all as printed):
+
+| Model | Clamp | Quill / steerer | Angle | Height |
+| --- | --- | --- | --- | --- |
+| Pro Titanium | 25,8 | 22,2 | 72 | 135 +5/−0 |
+| Forge Ahead Corsa 80° | 25,8 | 25,4 – 28,6 | 80 | – |
+| Forge Ahead Corsa 90° | 25,8 | 25,4 – 28,6 | 90 | – |
+| 2002 Evol | 25,8 | 22,2 | 72 | 140 +3/−0 |
+| Status | 25,8 | 22,2 | 72 | 140 +3/−0 |
+| Quid | 25,4 | 22,2 | 72 | 140 +3/−0 |
+| Record 84 | 25,8 | 22,2 | 72 | 140 +3/−0 |
+| Chromix Corsa | 25,8 | 22,2 | 72 | 140 +3/−0 |
+| Synthesis | 25,8 | 22,2 | 72 | 140 +3/−0 |
+| Record | 25,8 | 22,2 | 72 | 140 |
+| Podium | 25,4 | 22,2 | 72 | 170 +3/−0 |
+| Forge Ahead MTB 90° | 25,4 | 25,4 – 28,6 | 90 | – |
+| Forge Ahead MTB 100° | 25,4 | 25,4 – 28,6 | 100 | – |
+| Bono | 25,4 | 28,6 | 90 | – |
+| Mutant | `25,8x25,4` | `25,8x28,6` | 80 | – |
+| Motus | 25,8 | 22,2 | 72 | – |
+| Pro Titanium Ahead | 25,8 | 25,4 | 72 | – |
+
+The Mutant cells are printed that way. Its own page reads them as clamp ×
+steerer pairs, 25,8 × 25,4 and 25,8 × 28,6 mm. The menu groups the stems as Racing Team Service (Pro Titanium to Motus),
+Amateurs (Synthesis, Record), Touring Sport City (Chromix Corsa, Podium) and
+Pro MTB (both Forge Ahead MTB, Bono).
+
+**What this settles for the open stem questions.**
+
+- **Forge Ahead MTB 13177 against Forge Ahead Corsa 10159.** In the 1999
+  range the bar clamp separates them: 25,4 mm on MTB and 25,8 mm on Corsa.
+  Both fit 25,4 and 28,6 mm steerers. MTB comes at 90° and 100°, Corsa at 80°
+  and 90°. The adaptor page lists `LADXL 2825` (28,6 × 25,4) for Ahead stems
+  and `LAD802225` (25,4 × 22,2) for the Forge Ahead 80°. Guylaine's 1996/97
+  entry gives no diameter, so applying the 1999 clamp size to the 1996 row is
+  an inference from the unchanged model name and its listing for MTB bars.
+- **Pro Chrome.** The 1999 stem menu and table have no Pro Chrome. The
+  spare-parts page still lists expander kit `90KIT APCR` under `PROCHROME`:
+  aluminium cone `90co2`, 22,2 mm at 35°, steel expander `90vi23` M6 × 130
+  and aluminium cap `90apcrta02`, 22,2 mm. The only Pro Chrome expander the
+  maker supplied was therefore for a 22,2 mm quill. The page does not name
+  the MTB version, so it does not by itself give the steerer fitting or the
+  bar clamp of 12892.
+- **Chromix.** Only Chromix Corsa is listed, 25,8 mm clamp on a 22,2 mm
+  quill at 72°. There is no Chromix Plus or MTB version in the 1999 range,
+  so the clamp and quill of 13176 remain unsourced.
+
+**Other expander kits.** Forge Ahead `90KITHD` (aluminium wedge `90cun`, M6
+thread; washers `90ro04`; M6 × 20 screws `90vi32`). Pro Titanium `90KIT APTI`
+(cone `90co2t`, 22,2 mm at 35°; aluminium expander `90vial01` M8 × 135; cap
+`90aptita`). Record 84 and Synthesis `90KIT84SY` (cone `90co00`, 22,2 mm at
+11°; steel expander `90ex00` M8 × 120; washers `90ro00`). 2002 Evol and
+Status `90KITASTS` (aluminium expander `90vi29` M8 × 120; cone `90co10`,
+11°). The adaptor page also lists `LADXL 2522` (25,4 × 25,2),
+`90AN2422` (22 mm MTB bar to the 24 mm Tiramisù clamps) and `90AN2825`
+(28,6 to 25,4 reducer).
+
+**Handlebars.** The menu lists Prima 220 Ergopower, Forma SL Ergopower,
+Ergopower 2, Moscow, Pista and Morphe (Racing Team Service); Forma
+Ergopower, Grand Prix Forma Ergopower and Grand Prix Ergopower (Amateurs);
+Podium Forma Ergopower, Podium Ergopower and the Sport Parma, Inglese,
+Tirolo, Valencia, Condor, Promenade, Torino, Sans Soucis, Trial Alta/Bassa
+and Trial Piana (Touring Sport City); 02 Pro Bar, Mambo, Wave, Lex, Go Bar
+and Joe Bar (Pro MTB); and Tango (MTB). **Competizione is absent**, as are
+Procompe, Prolight, City and Integral. A missing name in 1999 does not date
+the end of a model, so it leaves the 1995–96 Competizione bends open.
+
+The bend table gives reach X, drop Y, D and R in mm: Anatomica `ANA` 65 / 50
+/ 170 / 170; Granfondo `AGF` 65 / 50 / 155 / 170; Tour de France `TDF` 60 /
+57 / 165 / 170; Merckx `MEX` 78 / 65 / 175 / 170; Pista 112,5 / 74 / 200 /
+170; Tour de France/Merckx `TDMX` 60 / 60 / 100 / 170. Cross-country bars 02
+Pro Bar (6°–11°), Mambo and Tango (6°) are 56 cm wide; downhill bars Wave
+(15°, 40 mm rise), Lex (30°, 60 mm), Go Bar (35°, 53 mm) and Joe Bar (45°,
+90 mm) are 62 cm. All seven are 22 mm with a 25,4 mm centre.
+
+Per-model pages: Forma SL Ergopower in Ana, TdF and Mex bends, 42–46 cm,
+7075 T6, 250 g at 42 cm, 25,8 mm, titanium-grey anodised with two grooves.
+Prima 220 Ergopower in the same bends and widths, 7000 Alutan T6, 220 g at
+42 cm. Morphe in Anatomica Granfondo, 42–46 cm, 7075 T6, 265 g at 42 cm,
+silver anodised with two grooves. Mutant Ahead stem, 9–14 cm, 6082 T6,
+200 g, 80°, silver or black anodised.
+
 ## Guylaine 1995/96 and 1996/97 handlebar and stem lists — applied 2026-12-17
 
 The two Guylaine catalogues (sources 675 and 676) list 3T bars and stems as
