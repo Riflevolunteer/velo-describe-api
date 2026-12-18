@@ -355,6 +355,44 @@ Sutherland’s sixth edition (1995, source **489**) gives the Weinmann 9013 its 
 
 For Britain, the January 1988 specification names a grey anodised Weinmann Aero alloy rim. The January 1989 edition names a grey anodised Alesa alloy rim. Neither table prints the number. The full Retrobike thread adds a specimen lead beyond the earlier search snippet. In posts 2–5 the contributor attributes the 9013 to its profile and reports seeing a Weinmann logo. The photographer’s separate front-wheel detail shows the shallow grey rim and describes the tyres as replacements and the rest of the bike as original. Neither inspected photograph yields a legible 9013 marking. The German catalogue verifies the German build. The UK fitment still needs a coded UK parts listing or an identifiable published wheel detail. [1988 UK catalogue](https://labibleduvelocataloguesraleigh.blogspot.com/p/raleigh-1988.html) · [1989 UK catalogue](https://labibleduvelocataloguesraleigh.blogspot.com/p/raleigh-1989.html) · [Retrobike thread](https://www.retrobike.co.uk/threads/record-ace-moderne-1989-rims.330749/) · [Photograph cited in post 3](https://www.flickr.com/photos/66126492@N07/6023122644/) · [Front-wheel detail and photographer’s caption](https://www.flickr.com/photos/66126492@N07/6023114138/).
 
+### Rim source search and dated rim codes — 2026-12-18 (read-only)
+
+**No maker or dealer rim list found.** Read-only, without database access; live rows were read through the API. No database, source or generator changes.
+
+- **Searches with no result.** The Internet Archive's full-text index has no page with `Alesa 716`, `Weinmann 716E`, `Weinmann 9013`, `Alesa 9013`, `Weinmann 425X`, `Alesa 913` or `Alesa 917`, and its title index has no Weinmann or Alesa cycle document, Bike Nashbar 1986, Euro-Asia Imports or Ochsner catalogue. English, German and Dutch web searches for a 1986–89 Weinmann or Alesa rim catalogue returned sellers and the forum threads already recorded. The rennrad-news thread [Weinmann Felgen](https://www.rennrad-news.de/forum/threads/weinmann-felgen.139431/) is a six-post sale query about 913 rims on a 1988 bicycle, with no document. Velo-Pages still returned HTTP 500 for the rim index 32690. The Weight Weenies rim list refused the request (HTTP 403). The Wayback URL index has no address containing Weinmann or Alesa under the Retrobike gallery; Velo-Pages addresses are numeric, so the same query says nothing there. The [Bikecatalogs and Bulgier check](../source-hunts.md#bikecatalogs-additions-and-the-bulgier-directory--2026-12-18) found no Weinmann or Alesa document and no 1984–90 dealer parts catalogue.
+- **Finding aid.** Ebykr's parts index is searchable (`https://ebykr.com/?s=<words>`, further pages at `/page/<n>/?s=`) and cites each printed value to a catalogue page. It is a secondary index: read the cited page before using an entry. It surfaced the fitments below.
+
+**Sutherland's section groups, read on the page image.** The 700C table (source **489**, PDF p. 303) draws one cross-section per group of Weinmann rims. The earlier notes used the text layer, which drops the drawings.
+
+| Section drawn | Entries, with old references in parentheses |
+|---|---|
+| Single wall | 2115 (716, 416, 116) at 16-622, plain, dimpled or single eyelets; (720) 20-622; (722, 122) 22-622 |
+| Hollow box | 2313 and 2313 (913 SQR), 13-622, double eyelets; (613), 13-622, single eyelets; (513S), 14-622, single eyelets; 571 S, 14-622, single eyelets; (917 SQR), 17-622, double eyelets; 2317 (617 SQR), 17-622, single eyelets |
+| Pointed hollow | 9013, 13-622 |
+| Concave | (514/A124) 14-622; (515X) 15-622; (516/A 129) 16-622; (419X) 19-622 |
+
+In the text layer, the 27-inch table (PDF p. 290) repeats 913 SQR, 613, 513 S and 917 SQR in 630 and gives 2215 (415X), and the 26-inch table (PDF p. 321) has 2421 (921), 20-559 with double eyelets, and no 421. `Alesa—see Weinmann (use old reference numbers)` heads the Alesa entries. The page image is saved as `bike_specs/_sources/weinmann-rims/sutherlands-6th-700c-weinmann-pdf-p303.pdf`. [700C table](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=303).
+
+**Dated fitments read on the scans.** Each is a bicycle catalogue naming the rim by number.
+
+| Catalogue and page | Printed | Bears on |
+|---|---|---|
+| Centurion 1987 (US, WSI), specification table, p. 12 | Accordo RS `Weinmann 913. 700 x 20c. Aluminum alloy. 36 hole.` Sport DLX and Cavaletto `Weinmann 116. 27 x 1¼. Aluminum alloy.` | 4879, 4877 |
+| Centurion 1988 (US), specification table, p. 11 | Accordo and Sport DLX `Weinmann 913. 700 × 20c. Aluminum alloy. 36 hole.` | 4879 |
+| Cannondale 1990, p. 23 | SR300 `Alesa Model 613, gun metal finish, 700c`, with Michelin Select 700 × 25c | No 613 row |
+| Cannondale 1990, pp. 42 and 43 | SH600 `Alesa model 617, gunmetal finish, 700c`; SH400 `Alesa model 617, 700c`; both with 700 × 35c tyres | No 617 row |
+| Cannondale 1990, p. 39 | SM400 `Alesa 421, black, 26"`, with 26 × 1.95 tyres | No 421 row; not in Sutherland's |
+
+Ebykr's transcription of the Cannondale catalogue has a second 613 fitment with Shimano RX100 hubs, and its transcription of the Fuji 1991 catalogue (pp. 37–38) prints `Weinmann #2121` on the Discovery, Tahoe, Thrill and Sand Blaster and `Weinmann #2115` on the Del Rey, Palisade and Saratoga. Those three readings were not checked on the scans. If the Fuji reading holds, the four-digit references were in print by 1991, one year after Cannondale's 716, 613 and 617, which agrees with the 1990 end on **12947**. The scans read are saved in `bike_specs/_sources/weinmann-rims/`. [Centurion 1987, p. 12](https://ebykr.com/wp-content/uploads/2026/11/ebykr-centurion-catalog-1987-p12.webp) · [Centurion 1988, p. 11](https://ebykr.com/wp-content/uploads/2026/11/ebykr-centurion-catalog-1988-p11.webp) · [Cannondale 1990](https://vintagecannondale.com/year/1990/1990.pdf#page=23) · [Fuji 1991 transcription](https://ebykr.com/library/fuji-1991-catalog/#page-38).
+
+**What this narrows for the UK Raleigh rims.** The Road Ace 12 carries `513E` in 1986 and `Weinmann hollow section 700C eyeletted, grey anodised`, with 700 × 20C tyres, in 1987. Sutherland's draws (513S) with the hollow box section and single eyelets, so the 1986 code is itself a hollow, eyeletted rim. That makes the 513 the first candidate for the 1987 hollow-section wording, ahead of 613, 913 and 571 S from the same group. It is an inference from the model's previous year. Raleigh prints `E` where Sutherland's prints `S`, and no 1987 page names the number, so the eleven 1987–88 specs stay unlinked. The 1988 `Weinmann Aero Alloy` wording still rests on the German 9013 fitment alone.
+
+**Prepared for review, not applied.** Both rows were read live on 2026-12-18.
+
+- **4877 `Alesa 116`** (1986–1986, source 1, description `Alesa 116, Belgium`). Proposed: `year_to` 1986 → 1987 on the Centurion fitment; `source_ref` 1 → 489; description `Alloy clincher rim, 16 mm inner width, sold as Alesa and Weinmann 116. Shares Sutherland's service entry with the 716 and 416; later reference 2115. Raleigh (1986) and Centurion (1987) fit it in 27 x 1-1/4.` It stays separate from 12947: the handbook gives 116 and 716 as different old references.
+- **4879 `Alesa 913`** (1985–1985, source 164). Proposed: `year_to` 1985 → 1988 on the Centurion 1987 and 1988 fitments and the linked 1988 MBK C757 Prolight (spec 25439). The description already names the 1988 MBK listing.
+- **Possible new rows, for the user's call.** 9013 (Sutherland's section and size, 1988 German Raleigh), 613 and 617 (Sutherland's, Cannondale 1990) meet the component evidence rule in the same way as 12947 and 12948. No loaded bike spec names any of them: the German 1988 Raleigh and the Cannondale catalogues are not loaded. The 421 has no technical source.
+
 ### Rim identity review — 2026-12-05 (applied and validated)
 
 Checked the three rim questions against the Motobécane, Raleigh and Peugeot scans and Sutherland's page images. The proposals below were applied on user approval the same day; the result follows the evidence.
