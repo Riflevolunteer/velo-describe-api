@@ -2,6 +2,37 @@
 
 What has been searched for missing catalogues and evidence, with dead ends, site methods and leads, moved from TODO.md on 2026-11-15. Check here before searching again: do not repeat a logged search without a new lead. Add new hunts here, or to the brand's `known-catalogs/<brand>.md` when they concern one brand; TODO.md keeps only what is still wanted and the next lead.
 
+## Stronglight Flickr albums and other finding-aid rechecks — 2026-12-18
+
+Rechecks of the finding aids behind the open Maillard, SR and Sansin wants, and an inventory of a Flickr account that a forum thread led to. Read-only. No database changes.
+
+### Rechecks
+
+- **Velo-Pages** is still down. The album pages 69457 and 32690 and the home page return HTTP 406 to a bare client and HTTP 500 to a request with browser headers. The [four unread albums](#velo-pages-maker-folders-unread-maillard-sanshin-and-sr-albums--2026-12-18) stay unread.
+- **Bikalog** (`GET https://bikalog.org/api/catalog`) still lists 161 brands and 531 files, as on [2026-11-20](#bikalog-index-recheck-and-gringineercom-catalogue-posts--2026-11-20). Each file's identifier begins with its upload time, and the newest is 27 September 2021. The index is static. Do not recheck it for new uploads.
+- **Internet Archive full-text search** returned nothing usable for the open SR codes. Queried as quoted phrases, alone and with bicycle terms: `SUC-310`, `SUC-T310`, `SAC-T310`, `SAC-100`, `FXC-T350`, `FXC-T301`, `AXC-T301`, `CRC-100`, `CXC-624`, `CTC-612`, `SRE-100`, `MTE-110`, `SC-713`, `SP-518`, `CPS-80`, `SR CR-E`, `SR CTR`, `Tall Cool One`, `Lowfat` and `SR Sakae` with catalogue terms. The hits were unrelated uses of the strings. `Sakae Ringyo` returns general books only, such as an edition of Sutherland's handbook and DeLong's Guide. Do not repeat for SR codes.
+- **Cycling UK forum** now answers a request with a browser user agent. Thread 128616 was read in full and has no period Maillard scan beyond page 1: [review and Wheelgoods parts table](known-catalogs/maillard.md#cycling-uk-normandy-thread-and-wheelgoods-parts-page--2026-12-18).
+
+### Stronglight Flickr account
+
+The account [`stronglight`](https://www.flickr.com/photos/stronglight/albums/) holds 90 albums. Two were already registered: `MOTOBECANE CATALOG (c.1976)` (72157602026900257, source 430) and the 1978 US catalogue (72157714839758201, source 431). A third, the dealer edition 72157714828276637, is cited in the Motobécane bike notes. The rest had not been inventoried.
+
+**Method.** The album list is at `/photos/stronglight/albums/` with `page2` to `page4`. An album page lists its first 25 photographs, and `/albums/<id>/page2` the next. Titles and photo numbers sit in the page source as JSON objects marked `photo-models`. A photo page, `/photos/stronglight/<photo id>/`, names its 1024 px image as `live.staticflickr.com/<n>/<photo id>_<hash>_b.jpg`. The account's search pages are built by script and list nothing in the static source.
+
+| Album | Images | Assessment |
+|---|---|---|
+| [`Holdsworthy Cyclists' Aids _ 1960 Catalogue`](https://www.flickr.com/photos/stronglight/albums/72157629031544947/) | 44 | **Unheld edition, ingestion candidate.** The cover prints `CYCLISTS' 'AIDS' 1960`, `The HOLDSWORTHY Co. Ltd., London, S.E.20` and `PRICE 3d.` The inside cover reads `INDEX ON PAGE 40`. Cover, inside cover and printed pp. 6, 11 and 20 were viewed and are fully legible at 1024 px. Pages 6 and 11 are clothing and shoes. [Page 20](https://www.flickr.com/photos/stronglight/6762633811/) prices Williams chainwheel sets B100, C34, C45, C1000, C1032, C1200, C1232 and tandem D34; Williams, Simplex, Stronglight and Chater chainrings; and Chater and Stronglight No. 55 Competition, 54, 45, 49D and 57 cranks. The uploader states that the scans were enlarged and retouched to remove stains and show-through, the text levelled and the page backgrounds recoloured. Read doubtful characters with that in mind. The held Aids editions are 1949, 1961, 1962, 1967–68, 1969–70, 1975, 1976 and 1981. The Kilgariff archive folder and the Ebykr library address for a 1960 edition both returned HTTP 403, so whether either holds this edition is unverified. |
+| [`Specialites TA Catalogue #2`](https://www.flickr.com/photos/stronglight/albums/72157605260080501/) | 30 | Probably the held source 206. The cover and `PAGE 2` were viewed: road and track pedals 4690 and P 4690 on the page backing the index, the cover, index and pedal order recorded for source 206 in [ta.md](known-catalogs/ta.md). The pages were not compared one by one. The uploader dates it to the mid-1970s and before 1978, as it has no Tevano, which agrees with the c.1975 estimate. |
+| [`Bikecology Catalog: Summer 1976`](https://www.flickr.com/photos/stronglight/albums/72177720304513497/) | 134 | The album text says it was published in April 1976, which is the held fifth edition, source 244 (116 page images). The 18 extra images were not compared with the held copy. |
+| [`Sturmey-Archer Master Catalogue (1956)`](https://www.flickr.com/photos/stronglight/albums/72177720297011552/) | 153 | Not opened. The notes already reconcile the 1950s loose-leaf Master Catalogue from a copy dated 9 April 1957 ([sturmey-archer.md](known-catalogs/sturmey-archer.md)). This may be an earlier issue of the same binder. |
+| `MOTOBECANE CATALOG (c.1974)` (72157602015920740) and `(c.1975)` (72157602014094812) | 13 and 17 | US bicycle catalogues, titles and album text read only. The c.1974 text places it after the 1973 Tour and notes no Team Champion specification. Sources 37 and 39 are VeloBase scans labelled 1974 and 1975 US catalogues with unconfirmed origin. Neither album was compared with them. |
+| `VISCOUNT CATALOG (c.1975)` (72157602036281577) and `Viscount Road Test Report` (72157602027807254) | 11 and 7 | Bicycle literature, not opened. No Viscount bike brand is loaded. |
+| `Bike World Magazine - August/September 1972` (72177720304014824) | 25 | Magazine issue, not opened. |
+| `Poutrait-Morin catalogue (1985)` (72157630330714620) | 30 | Not opened. The maker of Zéfal pumps and Christophe toe clips, which have no component category. |
+| `NERVEX (c.1958)` (72157601987782099) | 30 | Lug catalogue, out of scope. |
+
+**Specimen albums**, photographs of parts in hand, not opened unless stated: `Maillard "Helicomatic" hub` and `NORMANDY Rear Hub - 1960s` (titles read, see the Maillard review), `CLB Alpes brake levers`, `HURET Derailleurs`, `MAFAC Brake Levers`, `LYOTARD Pedals`, `Lyotard model 460D pedals`, `UNIVERSAL mod. Super 68`, `UNIVERSAL Brake Levers`, `Gran Compe brake levers`, `STRONGLIGHT Model 54 Crankset`, `STRONGLIGHT - SPIDEL #651 Bottom Bracket`, `Specialites TA "Randonneur" chainring set`, `TA Professional 3-vis`, `Sturmey-Archer _ Hub Brakes`, `Bayliss Wiley axles`, `Dura-Ace Seatposts`, `Dura-Ace Stem`, `Suntour Cyclone GT rear derailleur`, `Bar End Shifters`, `Campagnolo Brakes`, `Campagnolo Pedals`, `Campagnolo Derailleurs`, `HANDLEBARS`, `Steel rims & wheels`, `Wrights Swallow Saddle` and `WITTKOP Saddle`. Open one when a specimen question for that part arises.
+
 ## Bikecatalogs additions and the Bulgier directory — 2026-12-18
 
 Checked during the [Weinmann rim search](known-catalogs/weinmann.md#rim-source-search-and-dated-rim-codes--2026-12-18-read-only) for new accessible scans bearing on the open source wants. Read-only. No database changes.

@@ -328,6 +328,12 @@ does show that a generic Normandy shell marking alone may not identify a
 model. Seek a coded parts key or a published model-specific view showing a
 feature independently established to distinguish the candidate hubs.
 
+On 2026-12-18, a US distributor's parts page (Wheelgoods Corporation,
+Minneapolis, p. 53, undated) was read. It lists the same 3110 and 3162
+hollow axle sets under Atom, solid axle sets 3210 and 3262 and round-hole
+bodies 3201 and 3251 under Normandy, and no Peugeot number, so it adds no
+Peugeot-to-Maillard key. [Parts table](../../../ingest-component-catalog/references/known-catalogs/maillard.md#wheelgoods-corporation-parts-page).
+
 **Applied and validated on user approval.** The [1979 distributor's p. 12](https://www.icenicam.org.uk/library/Maillard/Cycle_fittings_from_R_J_Chicken_catalogue_1979-11-07.pdf#page=4)
 illustrates solid axles in the 460 g and 300 g listings used for
 **3391**. The original [3391 specimen](https://www.velobase.com/CompImages/Hubs/B5828397-23EF-4BC8-8D0F-EF4F3277379B.jpeg)

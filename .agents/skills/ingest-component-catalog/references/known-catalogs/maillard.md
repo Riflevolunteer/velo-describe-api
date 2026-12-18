@@ -96,11 +96,48 @@ Source search results:
 - **Velopedia document 1288, `Sachs Naben Katalog 1985`** (13 pages, printer mark `85 11 10`; [archived record](http://web.archive.org/web/20260609182611/https://www.velopedia.online/Document/Show/1288)). The recognised text covers Fichtel & Sachs's own Torpedo, Orbit and Galaxie hubs, drum-brake hubs and front hubs. It has no Maillard, Atom, Normandy or Helicomatic entry. No unlinked spec names Orbit, Galaxie or Torpedo. Do not re-check for Maillard.
 - **Velopedia document 1284, `Sachs Aris Kettenschaltungssystem Montagehinweise 1987`** ([archived record](http://web.archive.org/web/20260711120830/https://www.velopedia.online/Document/Show/1284)). The recognised text names the Sachs type sheets for the Sachs-Maillard parts: **900.1 DFE** New Success quick-release hub, **901.1 DFE** Rival hub and **902.1 DFE** Aris freewheel, with 508.1 and 509.1 DFE for the chainset and bottom bracket. The sheets themselves were not found. This is machine-recognised text and the page scan was not seen.
 - **Sutherland's sixth edition, source 489.** The text layer of the hub tables (PDF pp. 249–270) lists Maillard, Normandy and Atom hubs by flange size and fitting only, such as `Low Flange Q.R. sealed`, with no model names. The freewheel chart on PDF p. 141 names 600 SH, 700 SH (SHC body, six- and seven-speed narrow), Atom 77 B, 700 Course (MM body), 700 Compact (CC body) and Sachs-Huret Orbit, all of which have rows. Nothing new for hubs or pedals.
-- Secondary pages read, none with a period Maillard document: [Cycling UK thread 128616](https://forum.cyclinguk.org/viewtopic.php?t=128616) (page 1 of 8 only; date-stamp observations and a 1965 Sugino importer page already noted in [sugino.md](sugino.md)), the South Salem Cycleworks [Maillard hub](https://sscycleworks.com/components/hubs-maillard.html) and [Helicomatic](https://www.sscycleworks.com/components/hubs-maillard-helicomatic.html) pages, and [Classic Lightweights vol. 2 no. 42](https://www.classiclightweights.co.uk/vol-2-issue-42-november-december-2012/). The last names Diabolo and the 600 and 700 sealed series without dates from a period source.
+- Secondary pages read, none with a period Maillard document: [Cycling UK thread 128616](https://forum.cyclinguk.org/viewtopic.php?t=128616) (all eight pages since read, [review](#cycling-uk-normandy-thread-and-wheelgoods-parts-page--2026-12-18); date-stamp observations and a 1965 Sugino importer page already noted in [sugino.md](sugino.md)), the South Salem Cycleworks [Maillard hub](https://sscycleworks.com/components/hubs-maillard.html) and [Helicomatic](https://www.sscycleworks.com/components/hubs-maillard-helicomatic.html) pages, and [Classic Lightweights vol. 2 no. 42](https://www.classiclightweights.co.uk/vol-2-issue-42-november-december-2012/). The last names Diabolo and the 600 and 700 sealed series without dates from a period source.
 
 This agrees with the [earlier 1980s hunts](../source-hunts.md#log). No database changes.
 
-**Normandy thread access, 2026-12-06.** The forum returned HTTP 403 for pages 2–8, and the search index surfaced only a secondary reference to the thread. The remaining pages still need an accessible copy for a scan check. The first-page review above remains the limit of the thread evidence. [Cycling UK thread](https://forum.cyclinguk.org/viewtopic.php?t=128616).
+**Normandy thread access.** The forum returned HTTP 403 for pages 2–8 on 2026-12-06. It answered on 2026-12-18 and the whole thread was read: [review](#cycling-uk-normandy-thread-and-wheelgoods-parts-page--2026-12-18).
+
+## Cycling UK Normandy thread and Wheelgoods parts page — 2026-12-18
+
+Read-only. No database changes.
+
+[Cycling UK thread 128616](https://forum.cyclinguk.org/viewtopic.php?t=128616) now returns HTTP 200 to a request with a browser user agent. All eight pages were read (`&start=0` to `&start=105` in steps of 15; 109 posts, March 2019 to January 2025).
+
+**Pages 2–8 hold no period Maillard document.** Their attachments are photographs of specimens and repairs. The thread's period documents are all in two posts on page 1: the 1965 Sugino importer page already recorded, the Wheelgoods parts page below and a photograph of a Maillard spares packet. Do not re-read the thread for scans.
+
+### Wheelgoods Corporation parts page
+
+A [scan on Flickr](https://www.flickr.com/photos/stronglight/3676957505/) shows a page with the footer `WHEELGOODS CORPORATION Minneapolis, Minnesota 55408   PAGE 53`. The page prints no date. The uploader describes it as an old catalogue page from around 1970, and the five-digit ZIP code places it after 1963. The notes cite the 1969 *Handbook of Cycl-ology* of the same firm only through [VeloBase's Weinmann entries](weinmann.md); whether this page comes from that edition is unverified. The drawings carry French and English captions (`FRONT AVANT`, `REAR ARRIERE`), so they are the maker's own.
+
+| Heading | Listed numbers |
+|---|---|
+| Normandy front hub parts | **3201** hub body · 3002 cup · 3003 dust cap · 3004 cone · 3005 tongue washer · 3206 lock nut · 3007 bare axle · 3008 axle nut · **3210** axle set, complete |
+| Normandy rear hub spares | **3251** hub body · 3052 cup · 3053 dust cap · 3054 cone · 3055 tongue washer · 3256 lock nut · 3257 bare axle · 3058 axle nut · 3260 spacer · **3262** axle set, complete |
+| Atom front hollow axle spares | 3104 cone · 3105 tongue washer · 3106 lock nut · 3107 hollow axle · **3110** axle set, complete |
+| Atom rear hollow axle spares | 3154 cone · 3155 tongue washer · 3156 lock nut · 3157 hollow axle · 3160 spacer · **3162** axle set, complete |
+| Quick release axle spares | 3711 front axle · 3712 rear axle · 3713 cone nut · 3714 lever · 3715 cap · 3716 lock washer · 3717 acorn nut · 3718 spring |
+
+- **List and drawing disagree on four parts.** The hollow-axle drawings label the cones **3304** and **3354** and the rear spacer **3360**, where the lists print 3104, 3154 and 3160. The rear solid-axle drawing labels the bare axle 3057, where the list prints 3257. The drawing's cone numbers are the ones on Maillard's own plates in the cycle-fittings catalogue, source 49, so the drawing is the better reading for those.
+- **The numbers are Maillard references.** A [packet photograph](https://www.flickr.com/photos/stronglight/6054258434/) in the same account reads `ATOM-NORMANDY`, `REFERENCE 3053`, `QUANTITY 10`, `Made in France`, `Maillard-Incheville`, beside rear dust caps.
+- **Illustrated shell.** Both Normandy hub bodies are drawn large-flange with round flange holes, and the body numbers 3201 and 3251 are given only for that shell. The page lists hollow axle sets under Atom and solid axle sets under Normandy, and prints the quick-release parts as a separate list.
+- **Bearing on the 1974 Dutch Peugeot hubs.** Axle sets 3110 and 3162 and cones 3304 and 3354 were already known from Maillard's Sport pages. The page adds the solid-axle sets 3210 and 3262, the round-hole body numbers and the 3711–3718 quick-release parts. It has no Peugeot number, so it is no key from Peugeot 18082, 18083 or 90548 to a Maillard shell. [Peugeot axle review](../../../ingest-bike-specs/references/known-catalogs/peugeot.md#1974-dutch-normandy-axle-and-parts-key-review--2026-12-11).
+
+The page is the only one of that catalogue found. The account's two Maillard albums, [`NORMANDY Rear Hub - 1960s`](https://www.flickr.com/photos/stronglight/albums/72157627333118717/) and [`Maillard "Helicomatic" hub`](https://www.flickr.com/photos/stronglight/albums/72157604719497074/), hold specimen photographs. The second includes both faces of the Helicomatic removal tool's instruction card, which were not opened. The [account's other albums](../source-hunts.md#stronglight-flickr-albums-and-other-finding-aid-rechecks--2026-12-18) are listed in the source-hunt log.
+
+### Specimen observations in the thread
+
+These are one contributor's observations of hubs in hand, with a few dated photographs. They are secondary evidence and none cites a maker document.
+
+- **Date mark.** The barrel carries `ww yy`, week then year: `50 81` is week 50 of 1981. Slotted-flange hubs read `NORMANDY`, the date mark and `Made in France` in three rows. Hubs older than about 1970 have no date mark. Some marks carry an unexplained prefix letter, as in `P 20 78` on an Atom front hub and `K 15 87` on a small-flange Maillard hub.
+- **Shell generations of the large-flange Normandy type.** Round flange drillings in the 1960s, in more than one style. Oval slots from the late 1960s to about 1980. The same slotted shell with Sachs-Maillard branding from 1981. A revised casting with ribs cast in beneath the bearing cups followed, on a small-flange quick-release rear hub dated 1986 and an unused large-flange hub dated 1987, and lasted into the early 1990s.
+- **Branding change.** The latest date mark seen with Normandy branding is `02 81`. The slotted shell continued until at least 1984, marked with the Sachs ring logo and `Maillard`. A hub of week 13, 1983 carries Sachs-Maillard branding on the older casting.
+- **Axles and bearings.** Solid axles are 5/16 in × 26 tpi front and 3/8 in × 26 tpi rear. Quick-release axles are M9 × 1 front and M10 × 1 rear. The standard hubs run 3/16 in balls at the front and 1/4 in at the rear. Tandem and MTB front hubs of about 1990 use the 3/8 in axle and 1/4 in balls. Helicomatic rear hubs use 3/16 in balls.
+- **Milremo.** Ron Kitching sold the same hubs as Milremo. The thread reads the 1984 *Everything Cycling* p. 18, held as source 261, as Milremo Sport for the nutted hubs, Super Sport for the quick-release hubs and Professional for the top model, and reports the 1963 edition in the Veteran-Cycle Club library with drilled flanges on the Normandy type and slotted flanges on the top Competition model. The 1963 pages were not seen.
 
 ## Brügelmann dealer listings for 600 and 700 hubs and 700 freewheels — 2026-12-06
 
@@ -148,7 +185,7 @@ Page 1 of 510.8 D assigns hub sheet **900.1 DFE** to New Success and **901.1 DFE
 
 **600 CX leaflet lead, 2026-12-18.** Velo-Pages indexes a four-page trilingual leaflet, `Moyeux · Hubs · Naben Maillard 600 CX`, as album 69457 and dates it 1985. It is the first maker document located for the CX hubs. The host is offline and only a 150 px thumbnail is archived, so none of its text has been read. The same folder labels the held freewheels brochure, source 103, as November 1982. [Album details, archive checks and holder](../source-hunts.md#velo-pages-maker-folders-unread-maillard-sanshin-and-sr-albums--2026-12-18).
 
-The search found no standalone period sales listing naming either CX hub with an order number. A collector published a photograph of the 1987 *Freewheel* dealer catalogue. Its hub pages are a specific lead, with Maillard coverage unverified. Cycling UK’s second Normandy discussion page still returned HTTP 403. The Sachs type sheets, C441 drilling and front-hub identity, and the Trophy hub remain open. [1987 Freewheel catalogue lead](https://www.flickr.com/photos/sarkphoto/8292529756).
+The search found no standalone period sales listing naming either CX hub with an order number. A collector published a photograph of the 1987 *Freewheel* dealer catalogue. Its hub pages are a specific lead, with Maillard coverage unverified. The Cycling UK Normandy thread, since [read in full](#cycling-uk-normandy-thread-and-wheelgoods-parts-page--2026-12-18), has no CX listing. The Sachs type sheets, C441 drilling and front-hub identity, and the Trophy hub remain open. [1987 Freewheel catalogue lead](https://www.flickr.com/photos/sarkphoto/8292529756).
 
 ## 600 SH sprocket interchange in Sutherland’s handbook — 2026-12-03
 
