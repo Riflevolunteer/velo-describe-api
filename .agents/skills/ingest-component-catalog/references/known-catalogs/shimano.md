@@ -695,6 +695,26 @@ Bike Warehouse’s 1980 catalogue advertises the threaded and splined gold cogs 
 
 **2026-12-14, boxed 13–18T comparison.** The third photo in Bike Recyclery's gallery shows a Shimano Dura-Ace EX Freehub sprocket box stamped with the full six-speed sequence `13 / 14 / 15 / 16 / 17 / 18` and code `2-11865100`. This confirms a factory retail code for the 13–18T pack. The seller's `CS-7260` title has no corresponding stamp on the photographed label. The silver 13–23T eBay listing shows a loose cluster and supplies no packaging code. For record 1210, look for the same end-panel stamp with the `13 / 15 / 17 / 19 / 21 / 23` sequence or a period order sheet that keys that combination. [Bike Recyclery gallery](https://swooncycles.com/products/nib-nos-shimano-dura-ace-cs-7260-uniglide-cassette-6-speed-13-18t-gold) · [Box end photo](https://cdn.shopify.com/s/files/1/0785/5144/9740/files/rare_leroica_vintage_bike_parts_1950s_campagnolo_sram_x9_dura_ace_ax_ex_6081__46527.1628455792.1280.1280_c1540cd2-ee0e-42a3-9cb5-d81296ee2d7e.jpg?v=1792356547) · [Silver 13–23T listing](https://www.ebay.com/itm/391915319037).
 
+#### Proracer fitment and the seven-speed box label — 2026-12-18
+
+The Dutch 1981 Koga-Miyata catalogue, printed p. 19, names the Proracer (PR)
+cassette as Dura-Ace EX and gives all six sprockets, 13/15/17/19/21/23T.
+The adjacent Fullpro (FP) uses the same first six sizes plus a 25T seventh
+sprocket. The Proracer column lists 14T, 16T and 18T separately as extra
+sprockets supplied for changing the gearing. This verifies the six-speed
+configuration on a named bike. The table gives no Shimano retail set code.
+[1981 Koga-Miyata catalogue, Proracer and Fullpro columns, rows “Meervoudig freewheel” and “Inclusief”](https://www.koga.com/files/2/0/4/Koga_Brochure_1981.pdf#page=19).
+
+Bicycle Bin advertises six remaining Dura-Ace sprockets spanning 13–23T.
+Photo 5 shows a Shimano SIS seven-speed box with the end label
+13/15/17/19/21/23/26. Photo 3 shows the 23T sprocket stamped `23 INDEX`.
+The seller reports the 26T sprocket and a spacer missing. Exclude this box
+from the code search for **1210**. The Velosaloon gold EX set remains a
+specific lead for a photograph of the six-speed box end.
+[Box end, photo 5](https://bicyclebin.com/cdn/shop/files/4_cd39e038-7751-4c60-ab87-61593553f006.jpg?v=1755368478&width=2000) ·
+[Indexed sprocket, photo 3](https://bicyclebin.com/cdn/shop/files/2_600ad568-a8be-4542-a800-14e1d342b9d1.jpg?v=1755368478&width=2000) ·
+[Seller’s description](https://bicyclebin.com/products/nos-shimano-dura-ace-13-23t-6-speed-uniglide-cassette-missing-top-cog-vintage).
+
 ## Shimano "Bicycle System Components 1981" — printed 12.1980 (disraeligears.co.uk, 64 images)
 
 - `data_source` 69. Source:
