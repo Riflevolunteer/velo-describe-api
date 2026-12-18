@@ -8221,3 +8221,104 @@ None had a row under any title in its brand and category. Group is NULL througho
 - **Different part under the same name.** The Allez headset on p. 27 has 5/32 in inserted races and a serrated locking washer, unlike the 1981 row **12485**. Bayliss Wiley’s all-steel No. 51, No. 10 and No. 310 are described as general-use hubs, against the row titled Racing N° 10 (**3195**, 1930). Mansfield No. 42 Sprint (11½ × 4½ in) differs from No 42 Eclipse **5413**. The lapped Allez workshop stem with a scarlet cut-out (1959 p. 23) is not the cast-lug 1949 stem **12675**. Pirelli Leggero (9 oz) and Gran Premio (14½ oz) share names with the 1985–88 rows **9271** and **9273**.
 - **Not added.** Pirelli Leggerissimo (8 oz), Clement Super 10 (7¾ oz) and Enwell (15 oz), Dunlop Nos. 0, 1, 2, 3, 5, 8, 9 and 10 (6 to 17¾ oz), the Coppi Road bend, Dawes Compass and Certes bars, Brooks L.15 Swallow, Bristol CL3, and Mansfield Bath Road and Ace. Each is a name with a use or a weight and no construction detail, and no bike spec asks for one. Clement Elvezia (14 oz) stays with the open **6752** identity question.
 - **Already consistent.** Every other listing falls inside the dates of its row, including the Cinelli bars and stems, Campagnolo gears, headsets, pedals and seat pins, Stronglight cranks and headsets, the G.B. brakes, levers, bends and stems not named above, Benelux Mark 7 and Mark 8, the Benelux freewheels, Brooks B.15 and B.17, Fiamme sprint rims and Lyotard 15S, 45 CA, 462 and No. 23.
+
+## Holdsworth Bike-Riders’ Aids 1961 — applied and validated 2026-12-18
+
+Reconciled the component listings on printed pp. 23–62 of the 1961 edition (source 672) with the live rows of every maker named there. The change set in the tables below was applied on user approval the same day.
+
+**Sources.** Ebykr’s page transcription was read for every component page. It was checked against the scans of printed pp. 23, 24, 26, 29, 38, 39, 40, 41, 43, 47, 51, 52, 54, 55, 56, 57, 59 and 60, and agreed on each. Ebykr’s scan number is the printed page plus two, and those scans and the cover are held as `scan-NN.webp` in `bike_specs/_sources/holdsworthy-1961/`. Printed pp. 25, 27, 28, 30–37, 42, 44–46, 48, 50 and 61–63 were read from the transcription only and support no change. To test what is new, the 1960 scans of printed pp. 17, 25, 27, 31, 32, 34, 37 and 38 were read again. The 1962, 1963 and 1967–68 transcriptions were searched for the same names to see which listings continue, and support no change here. [1961 edition](https://ebykr.com/library/holdsworth-1961-aids-catalog/) · [scan of printed p. 23](https://ebykr.com/wp-content/uploads/2026/11/ebykr-holdsworth-1961-aids-catalog-p25-scaled.webp) (other pages follow the same address with the scan number)
+
+**New in 1961 against 1960.** Mafac Tiger (p. 26), Stronglight T 160 needle bracket (p. 23), Simplex Juy 61 (p. 38), Cinelli No. 17D and G.B. Ventoux (p. 39), T.D.C. Prima, Italia, Super K and Std. K (p. 43), Lyotard No. 460 Alloy (p. 51), Brampton B8 and the bronze Golden Boa (p. 52), Mavic Montlhery (p. 54), and a D’Alessandro range made at Nice (pp. 59–61) that brings in Criterium, Legere, Extra Legere and Specialissimo. **Dropped in 1961:** G.B. Grandtour, Riviera Rapide, Pelissier, R.H. Maes and the underslung Kromo stem, Simplex Juy 543, Bayliss Wiley Nos. 19–22, and the D’Alessandro names Light Road, Primo, Imperial and Vulcan.
+
+### Changes to existing rows
+
+Every row takes source 672. Page numbers are printed pages of the 1961 edition. None of the 34 rows has a bike-spec link or a generator override.
+
+| ID | Row | Change | Evidence |
+|---|---|---|---|
+| 13211 | Bayliss-Wiley No. 23 / No. 25 | End 1960 → 1961 (was source 678) | p. 47: No. 23 front, No. 25 gear and fixed rear |
+| 13212 | British Hubs Super Tandem | End 1960 → 1961 (was source 679) | p. 47: 4 in drums, gear sided only |
+| 5697 | Wrights Olympian 56L | End 1960 → 1961 (was source 679) | p. 57 |
+| 11529 | Stronglight Type 57 chainring | End 1960 → 1961 (was source 679) | p. 29: No. 57 dural rings, 44T to 54T |
+| 1898 | Stronglight Standard No. 54 (Single) | End 1960 → 1961 (was source 297) | p. 29: No. 54 Standard, 3 pin, 6¾ in only |
+| 6535 | GB Kromo (Toni Merken style) | End 1960 → 1961 (was source 679) | p. 41: Kromo Steel Merkens in three lengths |
+| 6538 | GB Girder section | End 1960 → 1961 (was source 316) | p. 41: 1¾ in extension, girder section |
+| 5313 | Brooks B17 Champion Sprinter | End 1960 → 1961 (was source 284) | p. 56: B17 Sprinter, 1 lb 7 oz |
+| 5318 | Brooks B17 Competition Standard | End 1960 → 1961 (was source 283) | p. 56: B17 Competition, no bag loops, dressed or polished top |
+| 9034 | Brooks B17 Competition (Campagnolo model) | End 1960 → 1961 (was source 297) | p. 56: ‘Campag’ Competition for seat pin No. 1045, 1 lb 3 oz |
+| 9924, 9925, 9926, 9929 | Cinelli 11 San Remo, 12 Gran Fondo, 13 Koblet, 17 Corsa Strada | End 1960 → 1961 (were source 297) | p. 39 lists Nos. 11, 12, 13 and 17 |
+| 6485 | Cinelli No. 1 Road | End 1960 → 1961 (was source 297) | p. 40: chromed stems with extra-wide clips, plain or badged |
+| 3725 | Constrictor Asp (pedal) | End 1960 → 1961, description (was source 678) | p. 52 |
+| 3726 | Constrictor Boa (adjustable) | End 1960 → 1961, description (was source 679) | p. 52: Golden Boa, width adjustable by ¼ in, in bronze. The 1960 page gives the chromed Boa the same 3¾ to 4 in adjustment |
+| 3728 | Constrictor Cobra (pedal) | End 1960 → 1961, description (was source 678) | p. 52 |
+| 13207 | Constrictor Viper (pedal) | End 1960 → 1961, description (was source 678) | p. 52 |
+| 13208, 13209 | Constrictor Cobra and Boaloy rims | End 1960 → 1961, description (were source 678) | p. 55 |
+| 12684 | Constrictor Conloy R.R.56 sprint rim | End 1960 → 1961, description (was source 679) | p. 54: Conloy, 12½ oz, 27 in |
+| 3892 | Phillips Credalux | End 1960 → 1961, description (was source 678) | p. 52 |
+| 2561 | Simplex Juy 56 | End 1960 → 1961, description (was source 679) | p. 38 |
+| 4594 | Simplex Juy 59 | End 1960 → 1961, description (was source 1) | p. 38. The 1959 edition (p. 22) calls it this year’s model |
+| 2833 | Dawes Concorde | End 1960 → 1961, description (was source 1) | p. 39: Dawes engraved alloy, Concorde, Compass and Certes |
+| 3681 | Brampton B8 | End 1950 → 1961, description (was source 1) | p. 52. The 1940 start stays |
+| 315 | GB Super Hood Rapide | Description only (was source 678) | p. 24: the Coureur 66 comes with the Super Rapide lever |
+| 48 | Chater Lea 1349 | No dates → 1961–1961, description (was source 1) | p. 23: `5/16″ Cups. No. 1349 right, No. 1350 fixed`, lock ring No. 380 |
+| 3158 | TDC Continental Prima | Start 1967 → 1961, description (was source 562) | p. 43: “the latest set to be introduced”. The 1960 page (p. 27) lists Continental S and J only |
+| 11137 | D’Alessandro Specialissimo | Start 1967 → 1961, description (was source 561) | p. 60: Specialissimo, 11 oz. Not in the 1960 range (pp. 37–38) |
+| 12570 | Stronglight T160 | Start 1967 → 1961, description (was source 562) | p. 23: T 160 needle bracket for 49D and 57 sets, illustrated. Absent from 1960 p. 17 |
+
+**`year_from` moved later.** Two velobase decade buckets give way to the first dated listing.
+
+| ID | Row | Change | Evidence |
+|---|---|---|---|
+| 846 | MAFAC Tiger | 1960–1960 → 1961–1961, description (was source 1) | p. 26: “a new model”. The 1960 page (p. 17) lists Racer, Criterium and Criterium Tandem only |
+| 2799 | Cinelli 17D | 1950–1960 → 1961–1961, description (was source 1) | p. 39: “latest No. 17D”. The 1960 page (p. 25) engraves Nos. 15, 16 and 17B only |
+
+**New descriptions and the text they replace.**
+
+- **3725:** `Platform pedal in Conloy alloy: a flat plate to take any size of shoe, with toe-clip and strap fittings and a curved pick-up extension; 16 oz. Made in England.` Replaces `Platform-type pedal. Made in England.`
+- **3726:** `Quill-pattern pedal on a solid barrel, the width adjustable from 3¾ to 4 inches. Chromed steel in 1960; sold in 1961 as the Golden Boa in rust-proof bronze with a Conloy dust cap. Made in England.` Replaces `Quill-pattern pedal made throughout of chromed steel, with the width adjustable from 3¾ to 4 inches. Made in England.`
+- **3728:** `Quill-pattern pedal in polished chrome, similar in design to the Boa; 15 oz. Made in England.` Replaces `Quill-pattern pedal. Made in England.`
+- **13207:** `Double-sided pedal; 14½ oz. Made in England.` Replaces `Double-sided pedal. Made in England.`
+- **13208:** `Wired-on rim in Conloy alloy, made like the Asp from hardened and tempered tube but with a half-round section; the lightest of the maker's range. 26 or 27 in, 16 oz.` Replaces `Wired-on rim in Conloy alloy, the lightest of the maker's range; 26 or 27 in, 16 oz.`
+- **13209:** `Wired-on rim in solid extruded Conloy alloy; 26 or 27 in, 24 oz.` Replaces `Wired-on rim in Conloy alloy; 26 or 27 in, 24 oz.`
+- **12684:** `Sprint rim for tubular racing tyres, offered in 26 or 27 in. Listed in 27 in at 12½ oz from 1959 to 1961.` Replaces the same text ending `in 1959 and 1960.`
+- **3892:** `Light chromed steel quill-pattern pedal with an alloy dust cap and narrow solid barrel; 3¼ in wide, 15 oz. Made in England.` Replaces `Chromed steel quill-pattern pedal. Made in England.`
+- **2561:** `Front changer controlled by twin levers; sold with the parts to adapt a single right lever.` Replaces `Simplex Juy 56, France`.
+- **4594:** `Rear derailleur brought out as the 1959 model: double rollers in an improved cage for extra chain wrap, carried on a steel arm.` Replaces `Simplex Juy 59, France`.
+- **2833:** `Engraved alloy handlebar bend. Made in England.` Replaces `Dawes Concorde, England`.
+- **3681:** `Chromed quill pedal with a frame of curved plates cut away to a B8 motif, on a solid barrel and sturdy spindle; 3½ in wide, 16 oz. Made in England.` Replaces `Brampton B8, England`.
+- **315:** the clause `standard on the Coureur 66 in 1962` becomes `standard on the Coureur 66 from 1961`. The rest is unchanged.
+- **48:** `Right-hand bottom bracket cup for 5/16-inch balls, listed beside fixed cup No. 1350 and lockring No. 380. Made in England.` Replaces `Chater Lea 1349, England`.
+- **3158:** `Cup-and-cone headset on the Continental 5/32-inch pattern, with wide chamfered outer faces and a knurled screwed race; called the latest T.D.C. set in 1961. 20-gauge in 1967, with 20- or 22-gauge options in 1969.` Replaces `Cup-and-cone headset with chamfered knurled races; 20-gauge in 1967, with 20- or 22-gauge options in 1969.`
+- **11137:** `Tubular with heavier protector and longitudinal-groove tread, 300 g in later maker evidence. Listed at 11 oz in 1961 and 1967; the 1961 listing calls it a light vulcanised circuit tyre with an Italian tread.` Replaces `Tubular with heavier protector and longitudinal-groove tread, 300 g in later maker evidence; listed at 11 oz in 1967.`
+- **12570:** `Cotterless needle-bearing bottom bracket set, listed for 49D and 57 cranks in 1961 and for 49D, 63 or 93 cranks later; 111 track, 114 single or 120 double axle options.` Replaces `Cotterless needle-bearing bottom bracket set for 49D, 63 or 93 cranks; 111 track, 114 single or 120 double axle options.`
+- **846:** `Centre-pull brake announced as a new model in 1961: the Racer design with stronger, wider stirrup arms for greater leverage and a more positive block clamp. Sold with hooded levers and cable adjusters.` Replaces `MAFAC Tiger, France`.
+- **2799:** `Chromed steel road bar with an engraved ferrule, engraved Giro d'Italia like the 17B but with a 5/8 in shorter forward throw. Called the latest model in 1961.` Replaces `Cinelli 17D, Italy`.
+
+No title changes, so no search text changes.
+
+### New rows
+
+Neither had a row under any title in the brand. Legere is **13217** (source ID `7ed8e55a-fafd-11f1-a2df-02fea3763e8d`) and Extra Legere is **13218** (`7edbcfc2-fafd-11f1-a2df-02fea3763e8d`). Group is NULL, as on the sibling rows, and each search text is the title.
+
+| Title | Category | Years | Description | Evidence |
+|---|---|---|---|---|
+| D’Alessandro Legere | Tyres | 1961–1961 | Lightweight tubular with a smooth-band, matt-impression tread on a narrow cotton pocket and a cotton base tape; 7¼ oz. For pursuits, general track work and fast 25-mile events. | p. 60, illustrated |
+| D’Alessandro Extra Legere | Tyres | 1961–1961 | Track tubular with a very light tube and light cotton fabric under a full-width matt tread with linen impression, on a cotton base tape; 5½ oz. | p. 60 |
+
+**Validation.** Before applying, each of the 34 guarded updates matched exactly one live row and neither insert guard matched any. The first run updated the 34 rows and inserted the two. Readback matched both tables, and the replay changed nothing. The quality report shows zero errors and no finding on any changed or new row; the missing dates on 48 cleared. The link comparison matches the result recorded after the 1960 change set: 25,939 specs compared, no gained or changed mappings and the same 14 recorded losses. No bike spec links to any row on source 672, and none of the 34 rows is named in a generator override. The duplicate report lists neither new row, and shows the changed rows only in version groups that already stood (Constrictor Boa 3726 with 3727, G.B. Kromo 6535 with 6534 and 6536, and Brooks B17 Competition 9034 with 5317). The deployed API returns 13217 and the new years on 846, and all 14 tests passed. The earliest bike catalogue loaded is dated 1970, so the new rows and the earlier starts on 3158, 11137 and 12570 meet no present link demand. To reverse, restore the earlier years, source and description named above on each existing row, guarded on source 672, and delete 13217 and 13218.
+
+### Listings left unchanged
+
+- **Maker-dated end years.** Sturmey-Archer AM **2721** and FC **2726** end in 1959, and AC **2718** and FM **2728** in 1960, all on source 522. Page 38 still prices all four. Campagnolo Gran Sport hubs **3256/3257** end in 1955 and are priced on pp. 44–45. They keep their maker dates, as in the 1960 reconciliation.
+- **Campagnolo without part numbers.** The gears, front changers, levers and hubs on pp. 34–35 and 44–45 are sold by name. The rows that end in 1960 (Sport **4144/4145**, Gran Sport front **2293**, twin lever **5981**, headset **2959** beside **2963**) are split by part number or version, so the listing cannot say which continued. The numbered pedals, seat pins, headsets and bracket parts fall inside their rows.
+- **Rows split by specimen version.** Simplex 303 Touriste against **4574/4584**, Tour de France de Luxe, Huret Tour de France and Champion du Monde Bobet, Weinmann 810 and the Mafac Racer, as in 1960.
+- **Chater Lea cranks.** Page 29 describes fluted rectangular steel cranks in 6½, 6¾ or 7 in. Rows **1523** and **1524** are both fluted and the listing gives no fitting, the same hold as in the 1967–68 review. Row 1524 stays 1960–1960.
+- **D’Alessandro renames.** The 1961 Criterium (p. 60) weighs 8½ oz and has an orange or black multi-ribbed tread, printed with the drawing the 1960 edition uses for Light Road (**13213**, 8½ oz, orange multi-ribbed). Cotton Criterium **12551** starts in 1967, also at 8½ oz. Legere reads like a lighter Primo (**13214**): both have a narrow matt tread and cotton base tape and are sold for pursuits. The three rows are unchanged because joining them needs a decision. The weights on the continuing rows changed with the new range: Silk Imperforabile 7¾ oz (**9329**), Imperforabile 9¼ oz (**9330**) and Giro d’Italia 9 oz (**12579**).
+- **Lyotard.** No. 45 (13 oz) and No. 45 CA repeat the 1960 entries, so the [45 and 54S question](#holdsworthy-cyclists-aids-1959-and-1960--applied-and-validated-2026-12-18) stands. `No. 460 Alloy` (p. 51, double-sided serrated plates, 3½ in, centre brace) is probably the dural 460D (**3815**, from 1970), but the page does not print the D.
+- **Mavic.** Page 54 adds “the new Montlhery type” beside the plain Mavic sprint rim. It gives no weight or section to choose between the undated early Montlhéry **5095** and Montlhéry Pro **5092**.
+- **T.D.C. Super K and Std. K.** Page 43 gives both 5/32 in inserted races, the Super K with an octagonal screwed race and locknut and the Std. K with a knurled screwed race. Super Set K **12482** (1976) has a decagon screwed race, so no row was matched or added.
+- **GB.** Ventoux **2848** already starts in 1960, a year before this first listing, and has three bike links; the start is not moved on a dealer’s word “latest”. The Sprite levers on p. 24 are sold as Racing or Touring without the numbers on rows **8478**, **8483** and **8477**.
+- **Clement.** No. 48 (diamond tread, 12 oz) stays apart from Tipo 20 **6730**, as decided for the 1967–68 edition. Nos. 9 and 10, Ennwell, the Dunlop tubulars, the Spanish Michelin tubular and the Constrictor wired-on tyres are names with a use or a weight, and no bike spec asks for one.
+- **Already consistent.** Every other listing falls inside the dates of its row, including the G.B. brakes, levers, bends and alloy stems, Weinmann brakes and levers, Benelux Super 60, Mark 7, Mark 8 and front changers, Simplex Juy 61 and LJ 23, Huret Allvit rear and front, Stronglight 49D, 57, 55 and 45 cranks and Nos. 12, 34 and 97, the Williams chainsets in the [Williams review](#holdsworthy-1960-williams-chainsets), British Hub Airlite, Solite, Racelite and tandem hubs, Lyotard 15S, 15 bis, 23, 460A and 462, Fiamme rims, Brooks B15 and B17, and the Cinelli bars and stems not named above.
+
+A Mafac advert noted in the [1979 poster album](mafac.md#mafac-poster-and-parts-chart-1979--velo-pagescom-mafac-poster-1979-via-wayback-data_source-id-187) prices the Tiger at 72/6 and the Racer at 65/-. Those are the prices on p. 26, which places the advert at about 1961.
