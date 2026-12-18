@@ -1,5 +1,47 @@
 # 3ttt catalogs processed so far
 
+## Forma SL Ergopower due specimen comparison — 2026-12-18
+
+The VeloBase entry behind 2758 shortens the title to `Forma SL Ergopower`,
+but its sleeve close-up reads `FORMA SL ERGOPOWER due`. The entry behind
+2759 shows the same model marking and Racing Team Service logo, plus
+`MOD. ANATOMICA` and `AL 7075 T6`. Both entries give a 25.8 mm clamp.
+The first specimen weighs 258 g at a reported 42 cm. The second is
+46 cm outside-to-outside (about 44 cm centre-to-centre). The specimens
+represent the same catalogue model in different sizes. [2758 sleeve close-up](https://www.velobase.com/CompImages/Handlebars/4E987CD3-8A26-4A66-BD9F-B0CC73F1D3E4.jpeg) · [2759 sleeve close-up](https://www.velobase.com/CompImages/Handlebars/8FFFAED6-40B0-4FBF-BAE3-C187DC748357.jpeg)
+
+*La Bicicletta Guida '96*, p. 130 (source 357), lists `Forma SL Ergopower
+2` in 42/43/44/46 cm, 250 g at 43 cm, with titanium anodising and two
+external cable grooves. It lists plain Forma SL and Ergopower 2 separately.
+The [July 1999 site](#maker-website-july-1999-range-wayback--source-677-applied-and-validated-2026-12-18)
+shortens the same model name and lists Anatomica, Tour de France and Merckx
+bends, a 25.8 mm clamp and 250 g at 42 cm. This comparison supersedes the
+November suggestion that 2758 and 2759 represent distinct models. [1996 guide, p. 130](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_96_-_componenti_scan_27_main_image.jpg)
+
+Merged 2758 into 2759 on 2026-12-18. The surviving row retains its
+1995–2002 range and source 357. The 1995 Guylaine listing supports the
+early date, and the existing 2002 bound comes from the second specimen's
+VeloBase entry. The description now includes the 25.8 mm clamp, the three
+1999 bends and the first specimen's observed 258 g weight at 42 cm.
+Live readback found zero bike links to either ID, and the generator
+contains no overrides for either ID.
+
+For restoration, 2758 was `3ttt Forma SL Ergopower` (identical title and
+search text), brand 61 and category 11, with no group or image. It had
+VeloBase UUID `19C7E135-2931-4B67-925F-555C5EE68EAA`, source 1, decade
+bounds 1990/1990 and description `258 grams (Actual), 42cm. Italy.`
+The previous 2759 description was `7075-T6 aluminium alloy anatomic-grip
+road handlebar, seamless drawn tubing, two external grooves for Ergopower
+cables, titanium anodised, 42-43-44-46 cm, 250 g (43 cm).`
+
+The guarded load updated one row and deleted one row. Readback found
+only 2759 with the expected description, and the replay affected zero rows.
+Removing 2758 in a read-only snapshot produced identical generator matches
+across 26,337 specs in 128 local CSVs. After the load, the comparison
+against 127 live catalogues matched the baseline, including its 14
+existing lost proposals. The quality report found zero errors, and the
+3ttt near and parenthetical duplicate checks found zero pairs.
+
 ## Maker website, July 1999 range (Wayback) — source 677, applied and validated 2026-12-18
 
 The maker's own site, `www.3ttt.com`, is archived from 1998, and its
@@ -282,7 +324,7 @@ To restore, verify the edited description and prepend the full title and a space
 
 ## Forma SL retrospective date evidence — applied 2026-11-25
 
-The history on printed pp. 6–7 (PDF p. 4) of the [3T 2024–2025 GBP catalogue](https://adaptivedcs.com/wp-content/uploads/2025/02/3T_Catalogue-2025-GBP_Web.pdf) dates the creation of the anatomic Forma SL to 1989. This is a retrospective manufacturer claim, not a contemporary listing, and it does not print the CFSL code or establish the specifications of the first edition. Matching it to 8323 `3ttt CFSL, Forma SL` is a model-name inference; 2758 Forma SL Ergopower and 2759 Forma SL Ergopower due remain distinct variants. Applied the approved update to 8323: year_from 1991 → 1989, source 357 → 580, with description and year_to unchanged. The record has no bike links or explicit generator override; no loaded bike spec names a 3ttt Forma. Readback confirmed the new values, and the guarded rerun affected zero rows. The quality report found zero errors, the brand-scoped near-duplicate report found zero pairs, and the 118-catalogue comparison found zero gained or changed mappings and the same 15 pre-existing lost proposals.
+The history on printed pp. 6–7 (PDF p. 4) of the [3T 2024–2025 GBP catalogue](https://adaptivedcs.com/wp-content/uploads/2025/02/3T_Catalogue-2025-GBP_Web.pdf) dates the creation of the anatomic Forma SL to 1989. This is a retrospective manufacturer claim, not a contemporary listing, and it does not print the CFSL code or establish the specifications of the first edition. Matching it to 8323 `3ttt CFSL, Forma SL` is a model-name inference. The [December specimen comparison](#forma-sl-ergopower-due-specimen-comparison--2026-12-18) identifies the two grooved specimens as a single model distinct from CFSL. Applied the approved update to 8323: year_from 1991 → 1989, source 357 → 580, with description and year_to unchanged. The record has no bike links or explicit generator override; no loaded bike spec names a 3ttt Forma. Readback confirmed the new values, and the guarded rerun affected zero rows. The quality report found zero errors, the brand-scoped near-duplicate report found zero pairs, and the 118-catalogue comparison found zero gained or changed mappings and the same 15 pre-existing lost proposals.
 
 ## 1986 product sheets, new copy — source lead 2026-11-25
 
