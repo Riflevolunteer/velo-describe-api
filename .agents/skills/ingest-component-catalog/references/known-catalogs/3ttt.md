@@ -1,13 +1,15 @@
 # 3ttt catalogs processed so far
 
-## Maker website, July 1999 range (Wayback) — source assessment 2026-12-18
+## Maker website, July 1999 range (Wayback) — source 677, applied and validated 2026-12-18
 
 The maker's own site, `www.3ttt.com`, is archived from 1998, and its
 product pages survive in captures from November 1999 onwards. Every product
 page read carries an original last-modified date of **20 July 1999**, so the
-pages document the 1999 range. This is a maker technical specification. It
-was read without database access: no source is registered and no row was
-compared or changed. Fetch the raw pages with the `id_` form,
+pages document the 1999 range. This is a maker technical specification,
+registered as source **677**, `3ttt maker website, 1999 range (pages dated
+20 July 1999)`, type `manufacturer`. It was first read without database
+access and reconciled the same day; the [applied changes](#applied-changes--2026-12-18)
+follow the page contents. Fetch the raw pages with the `id_` form,
 `https://web.archive.org/web/<timestamp>id_/http://www.3ttt.com:80<path>`.
 
 | Page | Capture | Content |
@@ -61,6 +63,8 @@ Pro MTB (both Forge Ahead MTB, Bono).
   and `LAD802225` (25,4 × 22,2) for the Forge Ahead 80°. Guylaine's 1996/97
   entry gives no diameter, so applying the 1999 clamp size to the 1996 row is
   an inference from the unchanged model name and its listing for MTB bars.
+  Both rows are kept, and each description gives its figures as the 1999
+  specification.
 - **Pro Chrome.** The 1999 stem menu and table have no Pro Chrome. The
   spare-parts page still lists expander kit `90KIT APCR` under `PROCHROME`:
   aluminium cone `90co2`, 22,2 mm at 35°, steel expander `90vi23` M6 × 130
@@ -106,6 +110,83 @@ Prima 220 Ergopower in the same bends and widths, 7000 Alutan T6, 220 g at
 42 cm. Morphe in Anatomica Granfondo, 42–46 cm, 7075 T6, 265 g at 42 cm,
 silver anodised with two grooves. Mutant Ahead stem, 9–14 cm, 6082 T6,
 200 g, 80°, silver or black anodised.
+
+### Applied changes — 2026-12-18
+
+All ten pages were fetched again before applying and every figure above
+was confirmed. Two details were added by that reading. The bend table has
+a `Moscow Strada` line: D 175 mm, W 42–44 cm, X 40 mm, Y 40 mm. The MTB
+table prints `O2 PRO BAR` and `WAVE` where the menu prints `02 Pro Bar` and
+`Wawe`. The Morphe page carries a last-modified date of 29 June 1999
+(capture 19990910155031).
+
+The user approved the set and made four calls: extend three rows on a
+name match alone (10703, 2742, 10715); date the two undated Velobase rows
+2766 and 2755 from the menu, as a name attestation and not a specimen
+date; add the eight rows that rest on the dimension tables alone; and
+retitle 6400.
+
+| Row | Change | Previous value |
+| --- | --- | --- |
+| **13177** Forge Ahead MTB | `year_to` 1996 → 1999, source 676 → 677; description gains `1999: 90 or 100 degree, 25.4 mm clamp, 25.4 or 28.6 mm steerer.` | 1996–1996; description ended `200 g at 110 mm.` |
+| **10159** Forge Ahead Corsa | Source 357 → 677; description rewritten with the 1996 and 1999 specifications | `Ext 100-140, 1 1/8", 90 deg, forged stemless, openable, grey anodised, 80 deg adapter available; mm 110; 195g` |
+| **10702** Chromix Corsa | `year_to` 1996 → 1999, source 357 → 677; `25.8 mm clamp` added | 1996–1996, no clamp given |
+| **6424** AR84, Mod. 84 | `year_to` 1996 → 1999, source 357 → 677; `26mm clamp (25.8mm listed in 1999)`; trailing `Italy.` dropped for length | 1980–1996, `26mm clamp` |
+| **6404** AR, Record | Source 134 → 677; `26mm clamp (25.8mm listed in 1999)` | `26mm clamp` |
+| **8316** ASIT, Synthesis | Source 353 → 677; `26mm clamp (25.8mm listed in 1999)` | `26mm clamp` |
+| **6427** Pro Titanium Ahead | Source 353 → 677; `Titanium threadless road stem for 25.4 mm (1 in) steerers, 25.8 mm bar clamp, 72 degree. 149 grams (Actual).` | `149 grams (Actual). Italy.` |
+| **6395** 2002 Evol, **6412** Status | Source 357 → 677; `25.8 mm clamp` added | No clamp given |
+| **10157** Quid | Source 353 → 677; `Quill road stem, silver anodised, 90-140 mm extension, 25.4 mm clamp, 22.2 mm quill, 72 degree; 280 g at 100 mm.` | `Ext 90-140, 22.2, 72 deg, quill, anodised silver; mm 100; 280g` |
+| **10158** Motus | Source 353 → 677; rewritten with `25.8 mm clamp` | `Alloy 6082-T6 hot-forged, ext 90-130, 22.2, 72 deg, quill, openable collar, grey-titanium anodised; 280g` |
+| **6400** Mutant | Title `3ttt Mutant (1" Threadless)` → `3ttt Mutant (threadless)`, `search_text` unchanged, source 353 → 677; description now gives the 25.8 mm clamp and both 25.4 and 28.6 mm steerers | `Hot-forged 6082-T6 aluminium threadless road stem, 1-inch steerer, openable bar clamp, 80 degree, 90-140 mm; silver or black anodised, red or yellow painted. Guide weight 200 g; VeloBase lists 25.8 mm bar clamp.` |
+| **6426** Mutant (quill) | Cross-reference now reads `The threadless version has a separate record.` | `The 1-inch threadless version has a separate record.` |
+| **10703** New Pro Titanium | `year_to` 1996 → 1999, source 357 → 677; `25.8 mm clamp` and `Listed as Pro Titanium in 1999.` added. Matched on name, quill, angle and material; no 1999 page was archived. | 1996–1996 |
+| **10716** Prima 220 | `year_to` 1996 → 1999, source 357 → 677; description gains the 1999 Prima 220 Ergopower bends, 25.8 mm centre, two grooves and the 42 cm weight basis | 1996–1996; `Anatomic-grip road handlebar in Alutan 7000-T6 aluminium alloy, seamless drawn tubing, titanium anodised, 42-43-44-46 cm, 220 g (44 cm); several bend shapes including Tour de France.` |
+| **2762** CMOS, Moscow | `year_to` 1996 → 1999, source 357 → 677; `Road shape in 1999: 40mm reach, 40mm drop.` replaces the trailing `Italy.` | 1988–1996 |
+| **8306** CS, Sport | Source 353 → 677; shape list gains `Promenade, Sans Soucis, Trial Alta/Bassa, Trial Piana by 1999`; trailing `Italy.` dropped | List ended `Trial-Inglese shapes.` |
+| **2742** Ergopower Due Tour de France | `year_to` 1996 → 1999, source 357 → 677, on the menu name `Ergopower 2` | 1995–1996 |
+| **10715** Podium Forma | `year_to` 1996 → 1999, source 357 → 677, on the menu name `Podium Forma Ergopower` | 1996–1996 |
+| **2766** Racing Team Service PISTA | Years NULL → 1999–1999, source 1 → 677; `Track handlebar of the Racing Team Service range. Pista bend: 112.5 mm reach, 74 mm drop.` | Undated; `3ttt Racing Team Service PISTA, Italy` |
+| **2755** Trial Alta/Bassa | Title `3ttt Curva Trail Alta/Bassa` → `3ttt Trial Alta/Bassa` with matching `search_text`; years NULL → 1999–1999, source 1 → 677; `Touring handlebar of the Sport range, listed in 1999 as Sport Trial Alta/Bassa.` | Undated; `3ttt Curva Trail Alta/Bassa, Italy`. `Trail` was a Velobase misspelling of `Trial`. |
+
+New rows, all 1999–1999, source 677, group NULL:
+
+| ID | Category | Title | source_id | Rests on |
+| --- | --- | --- | --- | --- |
+| 13197 | Handlebars | 3ttt Morphe | 8ff89c5a-fae8-11f1-a2df-02fea3763e8d | Its own page |
+| 13198 | Stems | 3ttt Bono | 90039cd4-fae8-11f1-a2df-02fea3763e8d | Stem table and menu |
+| 13199 | Handlebars | 3ttt O2 Pro Bar | 9006362b-fae8-11f1-a2df-02fea3763e8d | MTB bar table |
+| 13200 | Handlebars | 3ttt Mambo | 9008e3c6-fae8-11f1-a2df-02fea3763e8d | MTB bar table |
+| 13201 | Handlebars | 3ttt Tango | 900b88cc-fae8-11f1-a2df-02fea3763e8d | MTB bar table |
+| 13202 | Handlebars | 3ttt Wave | 900e1bcb-fae8-11f1-a2df-02fea3763e8d | MTB bar table |
+| 13203 | Handlebars | 3ttt Lex | 9010c597-fae8-11f1-a2df-02fea3763e8d | MTB bar table |
+| 13204 | Handlebars | 3ttt Go Bar | 90137cec-fae8-11f1-a2df-02fea3763e8d | MTB bar table |
+| 13205 | Handlebars | 3ttt Joe Bar | 9017c37d-fae8-11f1-a2df-02fea3763e8d | MTB bar table |
+
+The eight table-only rows carry the printed dimensions and no material,
+weight or picture: their per-model pages were never archived. The third
+column of the MTB table has no heading, so the downhill-bar descriptions
+say `listed angle`.
+
+**Left unchanged.** Synthesis 8316, Record 6404 and Podium 6401 already
+run to 1999. Forma SL-Ergopower due 2759 and Grand Prix 2769 agree with
+the site. Pro Chrome Corsa 6402 is absent from the July site but dated to
+1999 by the Guida '99, so its end stays. CPODS Podium 2743 and CFORMA
+Forma 8324 stay at 1996: the menu names `Podium Ergopower` and `Forma
+Ergopower` are not enough against descriptions that are c. 1991
+specifications. `Grand Prix Forma Ergopower` is a menu name with no
+figures and got no row. The dated per-shape Sport rows (2748, 2747, 2765,
+2772, 2775, 2776) are covered by 8306.
+
+**Validation.** The 32 statements registered the source, updated 22 rows
+and inserted nine; the replay affected zero and readback matched. No live
+bike spec names a 1999 model and no year-ranged generator override
+touches a row whose years moved. The bike-link comparison matched the
+baseline, 25,925 unchanged and 14 lost of 25,939 specs. The quality
+report shows 0 errors and 1,966 review findings, down two for the newly
+dated 2766 and 2755. The 3ttt duplicate report classes 6400 and 6426 as
+a configuration pair and shows no group or near pair for the
+new rows. All 14 tests pass.
 
 ## Guylaine 1995/96 and 1996/97 handlebar and stem lists — applied 2026-12-17
 
