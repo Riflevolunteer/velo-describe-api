@@ -3971,7 +3971,7 @@ originals and maintained CSVs are preserved.
 
 - `data_source` label "Bikecology catalogue, 5th edition (April 1976)", country US. Source:
   https://labibleduvelodivers.blogspot.com/p/doc-1976.html (116 page images at
-  1276 x 1650, "BICYCLE CATALOG 1976 (n)", legible; printed page = image number - 2).
+  1276 x 1650, "BICYCLE CATALOG 1976 (n)", legible, see the [page-number crosswalk](#bikecology-fifth-edition-scan-comparison)).
   Bikecology Mail Order, Santa Monica CA, (c) April 1976, "5th Edition, supersedes
   all previous editions and prices". A retailer: its own catalogue numbers (HPA,
   HDA, SU, HSI ...) beside the makers' numbers, AW / SW weights and 1976 USD prices.
@@ -4031,6 +4031,21 @@ originals and maintained CSVs are preserved.
   no catalogue mapping or integrity finding changes. The independent 1980 Bike Warehouse p.8
   instead calls a five-arm crank Maxy II; it is a different configuration and
   cannot extend the three-arm dates. [Exact evidence and applied fields](sugino.md#bikecology-maxy-type-ii-identity--2026-11-20-applied-and-validated).
+
+### Bikecology fifth edition scan comparison
+
+The [inside cover](https://www.flickr.com/photos/stronglight/52568070847/) dates the Stronglight copy to April 1976 and identifies the fifth edition. The index and page layout match [source 244 on Blogspot](https://labibleduvelodivers.blogspot.com/p/doc-1976.html). The two scans complement each other.
+
+| Blogspot image | Printed page or counterpart in the Flickr album |
+|---|---|
+| 1–2 | Front cover and contents (Flickr 000-a and 000-b) |
+| 3–74 | Printed pp. 1–72, including the full component section on pp. 1–55 |
+| Missing | Printed pp. 73–86. The Flickr scans show sleeping bags (73–76), camping supplies, tents, packs and bags (77–81), cookware, stoves, containers, food and knives (82–86). [First missing page](https://www.flickr.com/photos/stronglight/52568556966/) · [Last missing page](https://www.flickr.com/photos/stronglight/52568560101/) |
+| 75–110 | Printed pp. 87–122. Add 12 to the Blogspot image number to locate the printed page. |
+| 111–113 | One order form, the colour Lambertini clothing insert and ordering instructions. Flickr shows six order-form sides (123–128), the clothing insert (129), a blank side (130) and ordering instructions (131). [Order form](https://www.flickr.com/photos/stronglight/52568570716/) · [Clothing insert](https://www.flickr.com/photos/stronglight/52568849894/) |
+| 114–116 | Windsor track-bike offer, yellow August clearance sheet, back cover. The two offers appear only in the Blogspot scan. Flickr 132 is the [back cover](https://www.flickr.com/photos/stronglight/52568851544/). |
+
+The difference of 18 images reflects 14 camping pages, five additional order-form sides and one blank side in the Flickr copy, offset by the two Blogspot offers. For the Gran Compe 500, 610 and 750 brake sets or SunTour Winner gearing on the clearance sheet, cite Blogspot image 115 as the August offer. The April imprint belongs to the main catalogue.
 
 ## Bikecology catalogue — Summer 1981 (2velo.com, multi-brand US retailer)
 
