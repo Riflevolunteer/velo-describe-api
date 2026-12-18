@@ -46,7 +46,7 @@ On 18 December 2026 the album page supplied the first 25 images and its public A
 | 30–36 | Lighting on p. 30, pedals on pp. 31–32, pumps on p. 33, rims on p. 34, saddles and seatposts on p. 35, straps and clips on p. 36. |
 | 37–39 | D’Alessandro, Clement, Pirelli and Dunlop tubulars, followed by carriers and tyre sundries. |
 
-The earlier reviews cover the [Campagnolo double on p. 19](known-catalogs/campagnolo.md#capped-pedal-eyes-in-the-1960-holdsworthy-catalogue) and the [Williams listings on p. 20](known-catalogs/cross-catalog-notes.md#holdsworthy-1960-williams-chainsets).
+The earlier reviews cover the [Campagnolo double on p. 19](known-catalogs/campagnolo.md#capped-pedal-eyes-in-the-1960-holdsworthy-catalogue) and the [Williams listings on p. 20](known-catalogs/cross-catalog-notes.md#holdsworthy-1960-williams-chainsets). The [full reconciliation of pp. 17–39](known-catalogs/cross-catalog-notes.md#holdsworthy-cyclists-aids-1959-and-1960--applied-and-validated-2026-12-18) compares every listing with the 1959 edition and the live rows, and records the applied changes.
 
 ## Bikecatalogs additions and the Bulgier directory — 2026-12-18
 
