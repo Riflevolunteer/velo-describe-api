@@ -404,8 +404,9 @@ Holdsworth's annual *Bike-Riders Aids* dates two of the three construction featu
 
 | Source | Printed page | Evidence |
 | --- | --- | --- |
-| Holdsworthy trade list 1958; *Aids* 1959 | pp. 16, 18 in each | Campagnolo bracket fittings for cottered sets only. The cotterless sets listed are Stronglight 49D and Gnutti. No 1960 edition is held by either archive. |
-| *Aids* 1961 | p. 27 | First Campagnolo cotterless listing, citing titles won "during 1960". "A neat chrome plate covers the axle hole and a small plated disc covers the back of the pedal spindle thread". The photograph shows a heavy ring around both pedal eyes. |
+| Holdsworthy trade list 1958; *Aids* 1959 | pp. 16, 18 in each | Campagnolo bracket fittings for cottered sets only. The cotterless sets listed are Stronglight 49D and Gnutti. |
+| [*Cyclists’ Aids* 1960](https://www.flickr.com/photos/stronglight/6762633365/) | p. 19 | The Campagnolo double has a plated disc behind the pedal thread and a separate chrome cover over the axle hole. The dealer offers the cranks initially in 6¾ inches. |
+| *Aids* 1961 | p. 27 | Again describes the capped pattern, citing titles won "during 1960". "A neat chrome plate covers the axle hole and a small plated disc covers the back of the pedal spindle thread". The photograph shows a heavy ring around both pedal eyes. |
 | *Aids* 1962 | p. 39 | Cites 1961 titles. "The latest pattern have a narrow 'flatter' section to cut down wind resistance and close down the 'tread' width". Only the axle-hole plate is still mentioned; the pedal disc sentence is gone. |
 | *Aids* 1962 | p. 33 | Cotterless bracket: "Double standard length for original cranks, marked 68 SL (or S) 120. Double standard length for new flat section cranks, marked 68 SS 120." |
 | *Aids* 1963, 1964–65, 1965–66 | pp. 37/44, 37/44, 35/42 | Same two axle types and the same "latest pattern" wording. |
@@ -437,6 +438,14 @@ No bike spec dated 1967 or earlier names a Campagnolo crank, so there is no link
 Search text stays `Campagnolo 1049 Record Strada v1`–`v3`, and each row keeps its VeloBase specimen UUID, brand 11, category 7, group 14 and NULL image. The one date change is 1501's end year. It makes 1501 and 1502 overlap in 1959–61, which the evidence cannot yet resolve.
 
 **Validation.** The first run inserted two sources and updated three rows; readback matched the table and the replay affected zero rows. All three rows had zero bike links before and after, and the generator has no override naming them. The quality report was identical before and after, with zero errors. The link comparison was unchanged: no gained or changed mappings and the same 14 recorded losses. The Campagnolo crankset duplicate report lists none of the three rows, with zero near and parenthetical pairs. The deployed API returns the new titles, and all 14 test suites passed. To restore, set the Before values on the three rows, guarded on the Applied titles, then delete sources 672 and 673 if nothing else references them.
+
+### Capped pedal eyes in the 1960 Holdsworthy catalogue
+
+The 1960 edition places the capped Campagnolo double (1501) in Holdsworthy’s range a year before the previously documented 1961 listing. The front illustration shows the raised pedal lip. The accompanying text identifies the small plated disc on the back of the pedal thread. The dealer describes a year of prototype testing separately from the priced retail offering. The scan is retained at `bike_specs/_sources/holdsworthy-1960/printed-p19.jpg`. [1960 catalogue, printed p. 19](https://www.flickr.com/photos/stronglight/6762633365/)
+
+The Classic Factory Lightweights photographs show the same left arm from four angles. Its front pedal thread looks open while the rear view shows a disc with a small central hole. The 1502 specimen image shows the edges of two arms and gives no comparable view into either rear bore. In a 2023 side-by-side comparison, a collector identifies one raised-lip arm as having lost its cap. That identification comes from the caption. The attachment itself was unavailable for inspection. To identify an originally open arm, compare the rear machining around the pedal threads with a known capped arm that has lost its disc. To date it, the comparison still needs a period description or a traceably original installation. [Four views of the capped left arm](https://classiclightweights.net/wp-content/uploads/2015/07/Campagnolo_Cranks_1stGen-7.jpg) · [1502 specimen image](https://velobase.com/CompImages/Crankset/F220228E-25B7-40B7-9C10-9D0C370B45C9.jpeg) · [Collector comparison, post 5](https://thecabe.com/forum/threads/any-campagnolo-aficionados-can-date-this-crankset-1950s-ive-seen-early-ones-with-the-pedal-threading-stamped-below-but-never-with-both.220963/)
+
+Readback on 18 December 2026 confirmed 1501 spans 1958–61, 1502 spans 1959–61 and 1503 spans 1962–66. Each had zero bike-spec links. The new page falls inside the recorded range for 1501 and leaves the transition to 1502 undated.
 
 ## Super Record 4061/4061/1 brake reach review — 2026-11-27
 
