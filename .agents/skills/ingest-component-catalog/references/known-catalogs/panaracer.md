@@ -114,6 +114,12 @@ The [January 2017 Leicester retrospective](https://www.cxmagazine.com/tbt-new-en
 
 Live readback confirmed that Project 7 and 5 specs **1759/1776** still name the 700×45C Smoke and have NULL links. The 26×2.1 Smoke **11368** and Smoke Hardcore **12929** differ in size. No new component or fitment proposed.
 
+### Smoke 45 in the Guylaine tyre lists — 2026-12-18
+
+The German Guylaine catalogues of 1995/96 and 1996/97, sources **675** and **676**, list `Panaracer Smoke 45` among the tyre options for their 28-inch touring and trekking frames: a Flat Profile off-road tyre, about 40 mm wide, 650 g. The Trekking frame is specified for 28-inch wheels with tyres up to 45 mm and is pictured with the Smoke 45 on Mavic T 261 rims. The entry prints the width class and not `700×45C`. Its 40 mm casing width agrees with Chandler's 41.5 mm. This is the standalone dealer listing sought above, and it supersedes the 2026-12-16 conclusion that no component could be proposed. The same lists name the Ridgeline II, Tourguard, Pasela TG, Khartoum AR, Roadrunner and 38 Special AR. [1995/96 catalogue, PDF p. 38](https://www.rennrad-news.de/forum/attachments/guylaine-katalog-1995-1996-pdf.1005785/#page=38) · [1996/97 catalogue, PDF p. 41](https://www.rennrad-news.de/forum/attachments/guylaine-katalog-1996-1997-pdf.1005793/#page=41).
+
+A `Panaracer Smoke (700 x 45C)` row, links for specs **1759/1776** and the other tyre rows are prepared and await review. Nothing is applied. [Reconciliation and change set](cross-catalog-notes.md#guylaine-brake-to-seat-post-lists--reconciled-2026-12-18-changes-prepared-for-review).
+
 ## Panaracer USA tyre and rim brochure (1997) — applied and validated 2026-11-17
 
 - Source: [manufacturer brochure, two scan sheets](https://bikalog.org/api/view/Panaracer/1999/panaracer99.pdf). Archive path says 1999, but sheet 1 prints copyright **1997 National Tire Co.**, Panaracer USA / National Tire addresses and **For 1997** sponsorship copy. USA edition with a Polish distributor stamp. No printed model part numbers. Sheet/panel references below describe the scan layout, since individual folded panels have no page numbers.

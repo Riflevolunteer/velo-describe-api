@@ -7789,6 +7789,201 @@ remaining group. All 14 tests pass.
 It was not opened. A web search summary reports SRT-600 suffixes -71 and
 -81 for seven and eight speeds in the 1996 and 1997 manuals.
 
+#### Guylaine brake to seat post lists — reconciled 2026-12-18, changes prepared for review
+
+**Read-only pass. Nothing below is applied.** The database was not
+reachable, so existing rows were read through the live API
+(`/componentsbybrandcategory`, `/componentdetail`, `/linkCoverage`). The
+brake, brake lever, hub, sprocket, rim, tyre, pedal, saddle and seat post
+lists of both editions (sources **675** and **676**) were read from the
+text layer. The Deore XT M732 weight and the 1995/96 tyre entries were
+checked against the page scans. Neither edition prints a maker code on
+these pages. The [year rule above](#guylaine-headset-to-chain-lists--applied-and-validated-2026-12-17)
+is applied unchanged.
+
+Page map. The printed number equals the PDF page up to p. 33 and is one
+higher after the blank PDF p. 34.
+
+| List | 1995/96 PDF pp. | 1996/97 PDF pp. |
+| --- | --- | --- |
+| Brakes | 28, 30 | 31 |
+| Brake levers | 30–31 | 32 |
+| Hubs | 32–33 | 35–36 |
+| Sprockets | 33, 35 | 36–37 |
+| Rims | 35–36 | 37–38 |
+| Tyres (profile photograph) | 36–38 (37) | 40–41 (40) |
+| Pedals | 42–43 | 47 |
+| Saddles | 44, 46 | 48–50 |
+| Seat posts | 46 | 50 |
+
+**Panaracer Smoke 45: the standalone listing for the 700×45C Smoke.** Both
+editions list `Panaracer Smoke 45` as a tyre option: `Der ultimative
+Off-Road-Reifen im Flat Profile Design`, wide contact area and coarse
+knobs, `ca. 40 mm breit`, 650 g each (1995/96 PDF p. 38, 1996/97 PDF
+p. 41). The WL and Trekking frames are specified for 28-inch wheels, the
+Trekking frame `für 28"-Laufräder mit einer Bereifung bis 45 mm`, and the
+frame text names the Smoke 45 as the wide knobbed tyre that frame accepts. All
+rims offered are 622 mm, and the back-cover Trekking build pairs the
+Smoke 45 with the Mavic T 261. The profile photograph shows it beside the
+other 622 tyres. The roller dynamo is excluded with this tyre. The entry
+does not print `700×45C`; the size follows from the 28-inch frames and
+622 rims, and the 40 mm width agrees with the 41.5 mm casing Mark
+Chandler measured in 1992. With the sidewall marking and bicycle fitments
+in the [Panaracer notes](panaracer.md#smoke-700c-source-follow-up--2026-12-05),
+this is the dealer component listing the 1993 Bianchi Project 7 and 5
+specs **1759/1776** were waiting for.
+
+Reconciliation:
+
+| Entry | 1995/96 | 1996/97 | Row and outcome |
+| --- | --- | --- | --- |
+| Shimano Deore XT M732 brake | Cantilever for road levers, spring-tension adjustment | Same, `nicht das allerneueste Modell`, 360 g the pair | **983** BR-M732, 1989–1991 in Shimano's catalogues. Dealer stock. No change. |
+| Shimano Deore XT M734 brake | Low profile, M-System pads | 380 g the pair | **985**, 1991–1993 in Shimano's catalogues. Dealer stock. No change. |
+| Shimano Deore XT M737 brake | Not listed | Replaceable pads, 364 g | **986**, 1994–1997, 364 g. No change. |
+| Shimano Deore XT V-brake | Not listed | For Deore XT '96 levers only, 383 g | **9620** BR-M739, 1996–1998, 383 g. No change. |
+| Magura Hydro-Stop HS-66 / HS-22 | Hydraulic rim brakes for special brazed-on mounts, with drop-bar or MTB-bar levers | Same, 690 g the pair each | Magura has one brake row, HS 77 **848**. **Proposed new rows.** No live spec names either. |
+| Campagnolo Record OR brake | Narrow anodised cantilever, bronze bushing on hardened steel pivot, separately adjustable springs | Same, with Shogun straddle hanger, only while stocks last, 410 g | **580**, 1992–1995. **Proposed description**, years unchanged. |
+| Shimano 600 Ultegra SLR lever | Standard lever, drop bars only | 275 g | **7217** BL-6400, 1988–1990 in Shimano's catalogues. Dealer stock. No change. |
+| Shimano 600 Ultegra Aero SLR lever | Cables under the tape | 282 g | **416**, **417** or **418**. Uncoded. No change. |
+| Shimano Deore XT SLR lever | Two-finger, black | For M734 and M737 brakes, 298 g | **430** BL-M732/M733 ends 1993 and there is no later non-V-brake XT lever row. Uncoded. No change. |
+| Shimano Deore XT '96 lever | Not listed | For the V-brake only, 159 g | **9619** BL-M739, 1996–1999, 159 g. No change. |
+| Campagnolo Record OR `Thumb` and `Bullett` levers | Two-finger lever for the Icarus thumb shifters, and the lever for Bullet shifters | Not listed | **7064** BL-02OR / BL-02ORTB, 1993–1994. Record OR is in Campagnolo's 1995 range and thumb shifter **7063** already ends in 1995. **Proposed end 1994 → 1995.** |
+| Campagnolo Record brake lever | For down-tube Record shifters | Aero routing, black silicone hoods, 274 g | **7039** ends 1994 and **10507** starts 1996 at 267 g. Uncoded. No change. |
+| Shimano Deore XT Hyperglide hubs | 130 mm, 36 holes, six- or seven-speed, 704 g | Seven-speed only | **3551** / **12938** FH-M732 with front, 490 g and 213 g. Dealer stock. No change. |
+| Shimano Deore XT '96 hubs | Not listed | Parallax, eight-speed, alloy skewers, 654 g | **3552** and **8670**. No change. |
+| Maxi-Car Hochflansch 40 / Hochflansch | Forged duralumin, adjustable angular-contact bearings, labyrinth seals, ETG 100 steel rear axle, six- or seven-speed screw-on, 130 mm; 40-hole rear 722 g, 36-hole 724 g, keyhole slots optional | Same, seven-speed, keyhole slots on the 36-hole | **3419** Type 4 high flange, 1980–1999, bare Velobase text. **Proposed description.** |
+| Maxi-Car High Low | Rear high flange right, with or without keyhole slots, low left; front low flange; 638 g | Same | **3420** (slots) and **3421** (no slots), both undated with bare text. **Proposed descriptions and years 1995–1996.** |
+| Maxi-Car Niederflansch | Low flange front and rear, 570 g | Same, no keyhole slots | **3422**, 1980–1999, bare text. **Proposed description.** |
+| Edco Competition / Competition 40 hubs | Cassette hub for Hyperglide, grease nipples, 130 mm, 36 holes, 796 g; 40-hole rear version | Not listed | **3303**, 1980–1994, the end resting on the undated c. 1994 Edco brochure. **Proposed end 1994 → 1995** and the 40-hole rear in the description. |
+| DT-Hügi / DT-Hügi 40 / 40 C hubs | Not listed | Cold-forged 7075, four-bearing rear, face-ratchet steel freehub for Shimano seven- or eight-speed, 36 holes, 622 g; 40-hole tandem rear 676 g; alloy Campagnolo freehub 625 g | DT has one hub row, the 1999 Strada front **11936**. The list prints no model name. No row proposed. |
+| Campagnolo Icarus hubs | Eight-speed cassette, adjustable cone bearings, grease nipples, three pawls, 36 holes, 135 mm | 670 g | **7066**, 1993 only. Icarus is absent from Campagnolo's 1995 range. Dealer stock. No change. |
+| Campagnolo Record OR hubs | As Icarus, 664 g | Same | **3269**, 1992–1995. **Proposed description**, years unchanged. |
+| Shimano CS Hyperglide seven-speed | 14–32, 12–28, 13–30 or 13–34 | Same | CS-HG70 **7567**, CS-HG90 **1202** or CS-M732 **7641**. Uncoded. No change. |
+| Shimano Deore XT '96 cassette | Not listed | Eight-speed, alloy spider, 11–28, 256 g | **1203** CS-M737 or **9623** CS-M737-I, both 256 g. No change. |
+| Shimano CS Uniglide | Six- or seven-speed, free choice 12–34T | Seven-speed | Uncoded. No change. |
+| Sachs Aris freewheel | Well-sealed seven-speed screw-on, free choice 12–32T | Same | **2121** is a 1989 seven-speed specimen. The entry carries no order code or sprocket finish. No change. |
+| Shimano 600 MF Uniglide | Six-speed screw-on, 13–34T, special price | Not listed | **2218** MF-6208-6, 1986–1989. Dealer stock. No change. |
+| Campagnolo Veloce Exa-Drive | Eight-speed, fixed 13-14-15-17-19-21-24-28 | Fixed 13-14-16-18-20-22-25-28 | **10510**, 1996 only, from the Guida '96. Campagnolo's 1995 range catalogue puts Exa-Drive on every group. **Proposed start 1996 → 1995.** |
+| Campagnolo Record Exa-Drive | 13–26 or 14–30 | Same, Ni-Cr steel | **1186** CS-18RE, 1994–1996. No change. |
+| Campagnolo Record sprockets | Eight-speed, free choice 11–32T, Record OR hub only | Same | **1185** CS-8S / CS-8RE, 1991–1993. Uncoded. No change. |
+| Mavic M3D SBP / M3CD | Silver or grey hard-anodised, 22 mm, 22–32 mm tyres, 505 g, 36 or 40 holes | M3D SBP and M3CD 40 | **5085** and **5048**, both ending 1995 with Mavic's own catalogues. Dealer stock in 1996. No change. |
+| Mavic T 217 TIB | Welded joint, machined flanks, 470 g | Not listed | **12100**, 1994–1995, 470 g. No change. |
+| Mavic T 217 CD, CD Ceramic and Argent | Not listed | 470 g each, 40-hole rear for the Ceramic | **10185**, **10186** (480 g) and **10184**. No change. |
+| Mavic MA 40 / MA 2 | 20.5 mm, 460 g | Same | **5077** and **5074**, 460 g. No change. |
+| Mavic Open SUP CD Ceramic | 19 mm, 18–25 mm tyres, 480 g | Same | **10598**, 1994–1996, 480 g. No change. |
+| Mavic T 261 SBP | 26 mm, 28–45 mm tyres, 530 g | Same, also 40 holes | **10182** T 261 Argent, 1994–1999, 540 g. No change. |
+| Panaracer Ridgeline II | Moderate knobs, about 30 mm, 420 g | Same | No row. **Proposed new row.** |
+| Panaracer Tourguard | Aramid-belted touring clincher, 25/28/32-622, now all black, 340 g (28-622) | Not listed | **6843** `Tour Guard`, 1980–1990, is a bare Velobase row at 220 g that does not say tubular or clincher. No change and no row proposed. |
+| Panaracer Pasela TG | `neuer` tyre, tread raised 1.5 mm, TG aramid belt, 28-622 and 35-622, 360 g | Same, 35-622 about 31 mm | **12258** Pasela, from the 1998 Rivendell list, names no TG belt. **Proposed new row.** |
+| Panaracer Khartoum AR | Strong knobs, about 33 mm, aramid/polyester casing, 480 g | Same | No row. **Proposed new row.** |
+| Panaracer Roadrunner | Centre ridge, about 36 mm, aramid layer, skinwall, 595 g, no longer made | Same, without the stock note | No row. **Proposed new row.** |
+| Panaracer 38 Special AR | Coarse knobs, about 37 mm, 600 g | Same | No row. **Proposed new row.** |
+| Panaracer Smoke 45 | Flat Profile off-road tyre, about 40 mm, 650 g | Same | No 700C row. **Proposed new row and two links.** |
+| Michelin Hi-Lite Tour | Light folding 35-622, about 30 mm, 360 g | Same | No row. **Proposed new row.** |
+| Michelin Hi-Lite Super Comp HD | Folding slick 23-622, 248 threads per cm, 225 g | Same | **6837**, 1988–1995, the end resting on the Branford 1994/95 catalogue, 225 g at 23 mm. **Proposed end 1995 → 1996.** |
+| SR Sakae CTP 400 pedal | Alloy touring pedal, steel clips and straps, 320 g | Same | **9761**, 1989–1994, 320 g, the end being the last SR manual held. **Proposed end 1994 → 1996.** |
+| Campagnolo Icarus pedal | Alloy, leather-covered steel clips, 362 g | No longer made, only while stocks last | **3706** PD-02IC, 1990–1993. No change. |
+| Shimano Deore XT pedal | Parallelogram bear-trap, 412 g | Not listed | **3967** PD-M730, 1987–1994, 412 g. Dealer stock. No change. |
+| Shimano Deore LX SPD | Double-sided, adapter plate optional | 426 g | **7675** PD-M525 or **8682** PD-M535. Uncoded. No change. |
+| Shimano STX-RC SPD | Not listed | One side plain, one side SPD, 412 g | **8689** PD-M323, 1994–1999. No change. |
+| San Marco Fox Gel | Gel saddle, Clairbox cover, women's version available, 410 g | Same | No row. **Proposed new row.** |
+| San Marco Concor Confort | Grained calf leather, black, 330 g | Pictured only | **9293**, 1985 only, calf cover, 350 g. **Proposed end 1985 → 1995**, for the user to decide. |
+| Brooks Team Professional | Large copper rivets, black or chestnut, 540 g; honey on copper frame as `H` | Same; women's `S` version | **5303**, 1970–2000. No change. The `S` has no row. **Proposed new row.** |
+| Brooks Colt | Black or brown, 540 g; honey on copper frame as `H` | Same, black-coated steel frame | **5290**, 1979–1991. **Proposed end 1991 → 1996.** |
+| Brooks Swift | Titanium frame, black or honey, 360 g | Same | **5302**, 1991–1996, 370 g. No change. |
+| Brooks Conquest / Countess All Terrain | Sprung MTB saddles, 810 g | Same | **5292** and **5289**, 1988–1991. **Proposed end 1991 → 1996.** |
+| Brooks B 66 Champion | Sprung, women's version available, two-wire clip post only, 1050 g | Same | **9036** and women's **10058**, ending 1991. **Proposed end 1991 → 1996.** |
+| SR Sakae CLE 100 seat post | Alloy micro-adjust, 350 g | Same | **11308**, 1989–1994, 290 g at 220 mm. No length is printed. **Proposed end 1994 → 1996.** |
+| Campagnolo Icarus seat post | CrMoV steel tube, alloy head, 360 g | Same | **5747** SP-IC, 1992–1994, 350 g. Dealer stock. No change. |
+| Campagnolo Record seat post | Aluminium, 250 g | Same | **7037** SP-RE (1992–1995) or **5756** SP-10RE (1995–1997). Uncoded. No change. |
+| Kalloy seat pillar | Plain alloy pillar for two-wire saddles | Same | Uncoded. No row. |
+
+The Brooks 1991 ends come from the nominal date of source 345, `The
+Finishing Touch for Every Bicycle`, itself dated c. 1991–95. They are not
+a maker withdrawal, so the rule allows the extension.
+
+**Prepared change set.** IDs for new rows are assigned on insert. Each
+insert needs a `NOT EXISTS` guard on title, brand and category.
+
+New rows, group NULL:
+
+| Category | Brand | Title | Years | Source | Description |
+| --- | --- | --- | --- | --- | --- |
+| Tyres | 650 Panaracer | Panaracer Smoke (700 x 45C) | 1992–1996 | 675 | Knobby off-road tyre for 700C wheels, nominal 45 mm, sidewall marked SMOKE 700x45C. Flat-profile tread with coarse knobs. Listed as Smoke 45 at about 40 mm wide and 650 g in 1995–96. Diamond Back fitted it to the 1992 Overdrive. |
+| Brakes | 150 Magura | Magura Hydro-Stop HS-66 | 1995–1996 | 675 | Hydraulic rim brake set with levers for drop handlebars. Needs dedicated brazed-on frame and fork mounts and does not fit cantilever bosses. 690 g the pair as listed in 1996. |
+| Brakes | 150 Magura | Magura Hydro-Stop HS-22 | 1995–1996 | 675 | Hydraulic rim brake set with levers for flat mountain-bike handlebars. Needs dedicated brazed-on frame and fork mounts and does not fit cantilever bosses. 690 g the pair as listed in 1996. |
+| Tyres | 650 Panaracer | Panaracer Ridgeline II | 1995–1996 | 675 | Light 700C tyre with a moderate knobbed tread for poor roads and field and forest tracks, about 30 mm wide. 420 g. |
+| Tyres | 650 Panaracer | Panaracer Pasela TG | 1995–1996 | 675 | Fast-rolling 700C touring tyre with the tread raised 1.5 mm and a TG aramid puncture belt. 28-622 (about 25 mm wide, 360 g) and 35-622 (about 32 mm wide). Listed as new in 1995. |
+| Tyres | 650 Panaracer | Panaracer Khartoum AR | 1995–1996 | 675 | 700C trekking tyre with a strong knobbed tread for use off surfaced roads, about 33 mm wide, with an aramid and polyester casing protecting the tread area. 480 g. |
+| Tyres | 650 Panaracer | Panaracer Roadrunner | 1995–1996 | 675 | All-round 700C tyre with a centre ridge for easy rolling on roads and grip on poor tracks, about 36 mm wide, aramid puncture layer, light skinwall casing. 595 g. Pictured as Roadrunner 38 AR. The 1995 list calls it discontinued. |
+| Tyres | 650 Panaracer | Panaracer 38 Special AR | 1995–1996 | 675 | 700C trekking tyre with a coarse knobbed tread, about 37 mm wide, with an aramid and polyester casing protecting the tread area. 600 g. |
+| Tyres | 649 Michelin | Michelin Hi-Lite Tour | 1995–1996 | 675 | Light folding touring tyre, 35-622, about 30 mm wide. 360 g. |
+| Saddles | 572 Selle San Marco | Selle San Marco Fox Gel | 1995–1996 | 675 | Gel-padded saddle with a black Clairbox cover, also made in a women's version. 410 g. |
+| Saddles | 529 Brooks | Brooks Team Professional S | 1996–1996 | 676 | Women's version of the Team Professional butt-leather saddle with large copper rivets. Black on a chromed frame or honey brown on a copper-plated frame. |
+
+The Smoke row's 1992 start is the Diamond Back Overdrive catalogue
+fitment recorded in the Panaracer notes. Start it at 1993, the loaded
+Bianchi fitment, if a fitment in a catalogue that is not loaded should
+not date a row.
+
+Links and generator, after the Smoke row exists:
+
+- Specs **1759** (1993 Bianchi Project 7) and **1776** (Project 5), both
+  `Panaracer Smoke 700×45C`, NULL → the new row. The catalogue text names
+  the tyre and size.
+- In `scripts/generate-bike-update-sql.js`, replace the Tyres override
+  `'panaracer smoke 700×45c': null` with the new ID and its comment, then
+  run the bike-link comparison.
+
+Updates to existing rows, with current values for restoration:
+
+| Row | Change | Current value |
+| --- | --- | --- |
+| **7064** Campagnolo BL-02OR CG, Record O.R. (brake levers) | `year_to` 1994 → 1995 | 1993–1994, source 20 |
+| **10510** Campagnolo Veloce Exa-Drive cassette (8sp) | `year_from` 1996 → 1995 | 1996–1996, source 357 |
+| **6837** Michelin Hi-Lite Supercomp H.D. | `year_to` 1995 → 1996 | 1988–1995, source 474 |
+| **9761** SR CTP-400 | `year_to` 1994 → 1996 | 1989–1994, source 583 |
+| **11308** SR CLE-100 | `year_to` 1994 → 1996 | 1989–1994, source 583 |
+| **5290** Brooks Colt, **5292** Conquest, **5289** Countess, **9036** B66 Champion, **10058** B66 S Champion | `year_to` 1991 → 1996 | Each ends 1991, source 345 |
+| **3303** Edco Competition (cassette hubset) | `year_to` 1994 → 1995; append ` A 40-hole rear was listed in 1995.` to the description | 1980–1994, source 409 |
+| **9293** Selle San Marco Concor Confort | `year_to` 1985 → 1995, if approved | 1985–1985, source 259 |
+| **580** Campagnolo Record O.R. | Source 1 → 675 and description | `Campagnolo Record O.R., Italy 1993 Range: BR-02CLTDOR cantilever with spring-tension and axial free-play adjusters.` |
+| **3269** Campagnolo HB-00OR & HF-00OR, Record OR | Source 1 → 675 and description | `Campagnolo HB-00OR & HF-00OR, Record OR, Italy 1993 Range: HB-00OR / FH-00OR, 135 mm, chain line 43.5.` |
+| **3419** Maxi-car (Type 4, high flange) | Source 1 → 675 and description | `Maxi-car (Type 4, high flange), France` |
+| **3422** Maxi-car (Type 4, low flange) | Source 1 → 675 and description | `Maxi-car (Type 4, low flange), France` |
+| **3420** Maxi-car (Type 4, high-low flange in rear with spoke slots behind freewheel) | Years NULL → 1995–1996, source 1 → 675 and description | Title repeated with `, France` |
+| **3421** Maxi-car (Type 4, high-low flanges in rear with no spoke slots behind freewheel) | Years NULL → 1995–1996, source 1 → 675 and description | Title repeated with `, France` |
+
+New descriptions:
+
+- **580**: `Record OR cantilever brake, BR-02CLTDOR. Narrow-profile anodised aluminium arms on bronze bushings and hardened steel pivots, with spring-tension and axial free-play adjusters. 410 g the pair as listed in 1996.`
+- **3269**: `Record OR off-road hubs, HB-00OR front and FH-00OR eight-speed cassette rear, 135 mm, chain line 43.5 mm. Adjustable ground cone bearings with grease ports. 36 holes and 664 g the pair as listed in 1995–96.`
+- **3419**: `High-flange hubs in forged duralumin with adjustable angular-contact bearings and labyrinth seals. Rear for screw-on freewheels, 130 mm, 36 or 40 holes, keyhole spoke slots optional in the drive-side flange. About 722 g the pair in 1995–96.`
+- **3422**: `Low-flange hubs in forged duralumin with adjustable angular-contact bearings and labyrinth seals. Rear for screw-on freewheels, 130 mm, 36 holes. 570 g the pair in 1995–96.`
+- **3420**: `Rear hub with a high drive-side flange carrying keyhole spoke slots and a low left flange, sold with a low-flange front. Forged duralumin, adjustable angular-contact bearings, labyrinth seals, screw-on freewheel, 130 mm. 638 g the pair in 1995–96.`
+- **3421**: `Rear hub with a high drive-side flange without spoke slots and a low left flange, sold with a low-flange front. Forged duralumin, adjustable angular-contact bearings, labyrinth seals, screw-on freewheel, 130 mm. 638 g the pair in 1995–96.`
+
+**Calls for the user before applying.**
+
+- The Maxi-Car entries are matched to the Velobase `Type 4` rows on
+  flange layout and on the 1980–1999 range of **3419** and **3422**.
+  Guylaine prints no type number.
+- The nine new rows other than the Smoke and the two Magura brakes have no
+  live spec naming them. They follow the precedent of the Stronglight X13
+  and Sedis M50 rows added from these catalogues.
+- The Concor Confort entry is ten years later than **9293** and 20 g
+  lighter. The name and calf cover agree.
+- The Pasela TG row is kept apart from **12258** on the named TG belt.
+
+**After applying.** Read back every row, replay for zero changes, run the
+quality report, the Panaracer, Magura, Maxi-Car and Brooks duplicate
+reports and the bike-link comparison, and confirm that only specs 1759
+and 1776 gain a link.
+
+**Lead.** The 1996/97 DT-Hügi entries describe the face-ratchet freehub in
+36-hole, 40-hole tandem and Campagnolo-freehub versions without a model
+name. A 1996 DT Swiss or Hügi range sheet would name them.
+
 #### San Marco Mountain Pro component listing — 2026-12-04
 
 *La Bicicletta Guida '88*, February 1988, lists **Mountain Pro** under **San Marco** in its standalone saddle table. The entry describes an anatomical mountain-bike saddle for climbing and clearing obstacles, gives **580 g** and an indicative price of **20,000 lire**. The same table lists the standard Concor at 340 g and Mountain Shock at 700 g as separate models. The guide is already registered as **source 262**. [Guide and edition attribution](https://www.disraeligears.co.uk/site/la_bicicletta_guida_88_-_i_componenti_da_corsa.html) · [Saddle table, scan 40](https://www.disraeligears.co.uk/site/00_main_images/la_bicicletta_guida_1988_february_-_i_componenti_da_corsa_scan_40_main_image.jpg).
