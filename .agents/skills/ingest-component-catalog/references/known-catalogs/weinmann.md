@@ -379,19 +379,29 @@ In the text layer, the 27-inch table (PDF p. 290) repeats 913 SQR, 613, 513 S an
 |---|---|---|
 | Centurion 1987 (US, WSI), specification table, p. 12 | Accordo RS `Weinmann 913. 700 x 20c. Aluminum alloy. 36 hole.` Sport DLX and Cavaletto `Weinmann 116. 27 x 1¼. Aluminum alloy.` | 4879, 4877 |
 | Centurion 1988 (US), specification table, p. 11 | Accordo and Sport DLX `Weinmann 913. 700 × 20c. Aluminum alloy. 36 hole.` | 4879 |
-| Cannondale 1990, p. 23 | SR300 `Alesa Model 613, gun metal finish, 700c`, with Michelin Select 700 × 25c | No 613 row |
-| Cannondale 1990, pp. 42 and 43 | SH600 `Alesa model 617, gunmetal finish, 700c`; SH400 `Alesa model 617, 700c`; both with 700 × 35c tyres | No 617 row |
+| Cannondale 1990, p. 23 | SR300 `Alesa Model 613, gun metal finish, 700c`, with Michelin Select 700 × 25c | 13195 |
+| Cannondale 1990, pp. 42 and 43 | SH600 `Alesa model 617, gunmetal finish, 700c`; SH400 `Alesa model 617, 700c`; both with 700 × 35c tyres | 13196 |
 | Cannondale 1990, p. 39 | SM400 `Alesa 421, black, 26"`, with 26 × 1.95 tyres | No 421 row; not in Sutherland's |
 
 Ebykr's transcription of the Cannondale catalogue has a second 613 fitment with Shimano RX100 hubs, and its transcription of the Fuji 1991 catalogue (pp. 37–38) prints `Weinmann #2121` on the Discovery, Tahoe, Thrill and Sand Blaster and `Weinmann #2115` on the Del Rey, Palisade and Saratoga. Those three readings were not checked on the scans. If the Fuji reading holds, the four-digit references were in print by 1991, one year after Cannondale's 716, 613 and 617, which agrees with the 1990 end on **12947**. The scans read are saved in `bike_specs/_sources/weinmann-rims/`. [Centurion 1987, p. 12](https://ebykr.com/wp-content/uploads/2026/11/ebykr-centurion-catalog-1987-p12.webp) · [Centurion 1988, p. 11](https://ebykr.com/wp-content/uploads/2026/11/ebykr-centurion-catalog-1988-p11.webp) · [Cannondale 1990](https://vintagecannondale.com/year/1990/1990.pdf#page=23) · [Fuji 1991 transcription](https://ebykr.com/library/fuji-1991-catalog/#page-38).
 
 **What this narrows for the UK Raleigh rims.** The Road Ace 12 carries `513E` in 1986 and `Weinmann hollow section 700C eyeletted, grey anodised`, with 700 × 20C tyres, in 1987. Sutherland's draws (513S) with the hollow box section and single eyelets, so the 1986 code is itself a hollow, eyeletted rim. That makes the 513 the first candidate for the 1987 hollow-section wording, ahead of 613, 913 and 571 S from the same group. It is an inference from the model's previous year. Raleigh prints `E` where Sutherland's prints `S`, and no 1987 page names the number, so the eleven 1987–88 specs stay unlinked. The 1988 `Weinmann Aero Alloy` wording still rests on the German 9013 fitment alone.
 
-**Prepared for review, not applied.** Both rows were read live on 2026-12-18.
+#### Alesa 116 and 913 dates and new 9013, 613 and 617 rows — applied and validated 2026-12-18
 
-- **4877 `Alesa 116`** (1986–1986, source 1, description `Alesa 116, Belgium`). Proposed: `year_to` 1986 → 1987 on the Centurion fitment; `source_ref` 1 → 489; description `Alloy clincher rim, 16 mm inner width, sold as Alesa and Weinmann 116. Shares Sutherland's service entry with the 716 and 416; later reference 2115. Raleigh (1986) and Centurion (1987) fit it in 27 x 1-1/4.` It stays separate from 12947: the handbook gives 116 and 716 as different old references.
-- **4879 `Alesa 913`** (1985–1985, source 164). Proposed: `year_to` 1985 → 1988 on the Centurion 1987 and 1988 fitments and the linked 1988 MBK C757 Prolight (spec 25439). The description already names the 1988 MBK listing.
-- **Possible new rows, for the user's call.** 9013 (Sutherland's section and size, 1988 German Raleigh), 613 and 617 (Sutherland's, Cannondale 1990) meet the component evidence rule in the same way as 12947 and 12948. No loaded bike spec names any of them: the German 1988 Raleigh and the Cannondale catalogues are not loaded. The 421 has no technical source.
+Applied the same day, once the database was reachable. The user chose to add all three rows.
+
+| Row | Change | Previous value |
+|---|---|---|
+| **4877** `Alesa 116` | `year_to` 1986 → 1987 on the Centurion fitment, `source_ref` 1 → 489, description `Alloy clincher rim, 16 mm inner width, sold as Alesa and Weinmann 116. Shares Sutherland's service entry with the 716 and 416; later reference 2115. Raleigh (1986) and Centurion (1987) fit it in 27 x 1-1/4.` | 1986–1986, source 1, `Alesa 116, Belgium` |
+| **4879** `Alesa 913` | `year_to` 1985 → 1988 on the Centurion 1987 and 1988 fitments and the linked 1988 MBK C757 Prolight (spec 25439) | 1985–1985, source 164 |
+| New **13194** `Weinmann 9013` | Rims, brand 105 Weinmann AG, 1988–1988, source 489, source_id `ac926601-fae7-11f1-a2df-02fea3763e8d`. `Alloy clincher rim with a pointed hollow section, 13 mm inner width (13-622), 615 mm spoke-end diameter. Raleigh's 1988 German Record-Ace Moderne fits it anodised.` | No row |
+| New **13195** `Alesa 613` | Rims, brand 486 Alesa, 1990–1990, source 489, source_id `ac94d002-fae7-11f1-a2df-02fea3763e8d`. `Hollow box-section alloy clincher rim, 13 mm inner width, with single eyelets, listed in 700C and 27in. Sold as Alesa and Weinmann 613. Cannondale fits it in 700C with a gunmetal finish in 1990.` | No row |
+| New **13196** `Alesa 617` | Rims, brand 486 Alesa, 1990–1990, source 489, source_id `ac972f1b-fae7-11f1-a2df-02fea3763e8d`. `Hollow box-section alloy clincher rim, 17 mm inner width (17-622), with single eyelets, also printed 617 SQR. Later reference 2317. Cannondale fits it in 700C in 1990, plain or with a gunmetal finish.` | No row |
+
+4877 stays separate from 12947: the handbook gives 116 and 716 as different old references. 617 stays separate from Alesa 917 **8661**, which the handbook lists with double eyelets. The 613 and 617 rows sit under Alesa, as Cannondale prints them and as 913 and 917 already do. 9013 sits under Weinmann, as the German Raleigh catalogue prints it. The years on the three new rows are fitment attestations, not production dates. No loaded bike spec names any of them: the German 1988 Raleigh and the Cannondale 1990 catalogues are not loaded, and the bike-link comparison proposed no link to them. The 421 has no technical source and got no row.
+
+The five statements changed two rows and inserted three; the replay affected zero and readback matched. The quality report shows 0 errors, and the date conflict on spec 25439 is cleared by the new 913 end. The bike-link comparison matched the baseline and the Weinmann and Alesa duplicate and near-pair reports show no pair involving the new rows. All 14 tests pass. To reverse, restore the two rows' previous values and delete 13194–13196.
 
 ### Rim identity review — 2026-12-05 (applied and validated)
 
