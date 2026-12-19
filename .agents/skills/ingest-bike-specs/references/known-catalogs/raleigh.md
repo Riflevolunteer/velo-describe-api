@@ -1019,6 +1019,14 @@ The [Spring 1982 Raleigh Racers technical table, scan p. 7](https://ebykr.com/wp
   6 speed" vs Freewheel "14-30 - 6 speed" looks like a transcription slip;
   left, needs the scan.
 
+### 1985 US Teton rear derailleur — 2026-12-19
+
+The Teton (bike 157, source 44) has a 48/42/30 triple and a 14–30 five-speed freewheel. Raleigh calls the rear derailleur “SunTour HR”. The Teton is the third small bike down the right side of the Mountain Tour page. Its portrait shows too little detail to read the derailleur badge or distinguish its cage. [Teton specification](https://www.sheldonbrown.com/retroraleighs/catalogs/1985/images/18raleigh-teton.jpg) · [Mountain Tour portraits](https://www.sheldonbrown.com/retroraleighs/catalogs/1985/images/4.jpg).
+
+SunTour’s February 1985 catalogue names the Honor RD-1100 on printed p. 17. On p. 29 its total capacity is 30T in all three mounting columns, including those that allow a 30T rear sprocket. The Teton requires (48 − 30) + (30 − 14) = **34T** across its published ratios. The Seven-GT RD-2000 meets the 30T sprocket, 18T chainring difference and 34T capacity in the middle column, but Raleigh identifies only the **front** changer as Seven. Neither the gearing nor the portrait identifies the rear model. [SunTour No. 62, p. 17](https://sscycleworks.com/galleries/bike-museum/SunTour-1985-catalog.pdf#page=18) · [Capacity chart, p. 29](https://sscycleworks.com/galleries/bike-museum/SunTour-1985-catalog.pdf#page=30).
+
+Cleared the inferred Honor link (4702) from spec 3625 and retained `SunTour HR`. The Teton-specific matcher produces that result. A before/after comparison of 25,944 specs across 127 catalogues found 3625 was the only changed mapping. The other 1985 Raleigh HR links are Marathon 3491, Pursuit 3511, Record 3531 and Grand Mesa 3642. Live readback verified the Teton link was NULL and all four other links still pointed to 4702. The guarded update affected one row on application and zero on rerun. After application the full catalogue comparison reproduced the 14 pre-existing differences.
+
 ## Link-gap pass on the weakest categories — 2026-10-08
 
 Driven by the new `/linkCoverage` endpoint (Handlebars 9.5%, Tyres 12.8%,

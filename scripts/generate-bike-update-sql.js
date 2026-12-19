@@ -6962,6 +6962,8 @@ const RALEIGH_NAMED_FITMENTS = [
   ['1984 Raleigh catalogue', 'Rims', 'Weinmann Concave Section Eyeletted Alloy', 'Weinmann A124 Concave Section Eyeletted Alloy', 7776, ['Sirocco 12', 'Classic 15', 'Record Ace 12']],
   ['1984 Raleigh catalogue', 'Rims', 'Weinmann High Strength Narrow Section Eyeletted Alloy', 'Weinmann High Strength Narrow Section Eyeletted Alloy', null, ['Competition 12', 'Corsa 12']],
   ['1984 Raleigh catalogue', 'Seatpost', 'Campagnolo Strada', 'Campagnolo Record 1044 Strada', 5749, ['Team Replica 12']],
+  // Raleigh prints HR. The Teton needs 34T capacity, above the Honor's 30T rating (SunTour No. 62, p. 29).
+  ['1985 Raleigh catalogue', 'Rear Derailleur', 'SunTour HR', 'SunTour HR', null, ['Teton']],
   ['1985 Raleigh catalogue', 'Pedals', 'Nylon blend bear trap SR SP-518', 'Nylon blend bear trap SR SP-518', 13144, ['Teton']],
   ['1985 Raleigh catalogue', 'Brake Levers', 'Shimano Z-levers with gum hoods', 'Shimano BL-Z306 Z-levers with gum hoods', 410, ['Portage']],
   ['1985 Raleigh catalogue', 'Headset', 'Tange sealed headset', 'Tange Levin MTB-225 sealed headset', 3154, ['Portage']],

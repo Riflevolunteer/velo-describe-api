@@ -821,6 +821,8 @@ Leave the 1981 Rekord 748 stem and front/rear derailleurs (6525/6527/6528) and t
 
 ## Rear Derailleurs
 
+- Keep the 1985 US Raleigh Teton rear derailleur spec **3625** (`SunTour HR`) unlinked. Its 34T drivetrain exceeds the Honor RD-1100’s 30T capacity, and Raleigh’s portrait leaves the rear model unresolved. [Teton catalogue evidence](known-catalogs/raleigh.md#1985-us-teton-rear-derailleur--2026-12-19).
+
 - The 1990 Bianchi Nyala rear derailleur spec 7018 `SunTour XCT` stays unlinked. The catalogue photo shows direct mounting and a long cage. The seven-speed drivetrain does not distinguish RD-XT00-GXB from RD-XT10-GXB in the 1990 listings. Reopen with a marked original fitment or a period model crosswalk. [SunTour evidence](../../ingest-component-catalog/references/known-catalogs/suntour.md#xct-fitment-and-1991-technical-chart-follow-up--2026-11-28).
 
 - c.1979 Pinarello: the groupset expansion (applied/validated 2026-11-20) supersedes the initial

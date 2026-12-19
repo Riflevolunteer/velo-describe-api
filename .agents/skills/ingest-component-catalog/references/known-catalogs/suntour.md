@@ -2815,6 +2815,7 @@ To reverse, guard on the applied descriptions and restore the previous values.
   (1973-85, 28T, 14-30) fits the 14-30 5/6-speed freewheels and the mid tier.
   If a catalogue shows HR is a different model, repoint that entry. The
   "AccuShift Plus silver 12-30T 7-speed" freewheels stay unlinked.
+- The [1985 Teton follow-up](../../../ingest-bike-specs/references/known-catalogs/raleigh.md#1985-us-teton-rear-derailleur--2026-12-19) supersedes the gearing argument for spec 3625. Its triple and five-speed freewheel require 34T total capacity, above the Honor’s published 30T rating in No. 62, p. 29.
 
 ## Mel Pinto Imports parts catalog, 1970 to 1975 (disraeligears.co.uk, 61 scans), `data_source` 272
 
