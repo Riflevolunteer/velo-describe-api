@@ -421,6 +421,43 @@ Live readback showed **6425** as specimen-sourced, with zero bike links,
 **8849** as 200/6, and **8296** as AR84N. The database review was read-only.
 [Maker parts text, pp. 2–7](https://www.scribd.com/document/1065289415/3ttt-Catalog-1986).
 
+### Unused Criterium stems and sheet access — 2026-12-19
+
+Three unused stems sold as Criterium show the same clamp hardware as
+**6425**: a black hex-socket fitting seated against one clamp lug and a
+black cylindrical fitting projecting from the other. Two are silver
+(105 mm with a 26.0 mm clamp at 280 g, and 130 mm with a 25.8 mm clamp
+at 297 g) and one is gloss black (130 mm, 26.0 mm, 320 g), which the
+dealer describes as anodised. The hardware is therefore the factory
+pattern on both finishes and does not separate a painted ACRT from the
+polished stem. The black quill is stamped with a `MAX` insertion line
+and `ITALY`. No published view shows a model code.
+[Silver 130 mm, clamp views 3 and 6](https://www.velosaloon.com/products/nos-3ttt-criterium-stem-in-size-130mm-and-25-8mm-clamp-size-from-the-1980s) ·
+[Silver 105 mm](https://www.velosaloon.com/products/new-3ttt-criterium-stem-in-105-mm-length-and-26-0-clampsize-from-the-1980s-nos) ·
+[Black 130 mm, views 3 and 7](https://www.velosaloon.com/products/new-3ttt-criterium-stem-in-130-mm-length-and-26-0-clampsize-from-the-1980s-nos).
+
+Both silver stems are photographed with the maker's polythene bag. It is
+printed `tecno tubo torino`, `ITALY`, the 3ttt trademark and a general
+product panel (`MANUBRI`, `SELLE`, `REGGISELLA`, `in lega leggera`). It
+carries no model name, code or size label, so this packaging cannot
+supply the ACRT cross-reference.
+[Bag, 105 mm listing photo 8](https://cdn.shopify.com/s/files/1/1041/1160/products/DSC_0101_33c39c6f-a486-48ff-94ee-a0efff32b60c.JPG?v=1471010154) ·
+[Bag, 130 mm listing photo 1](https://cdn.shopify.com/s/files/1/1041/1160/files/DSC_0195_8a9789e9-303e-4f34-9f90-2af2409c7d80.jpg?v=1685707601).
+
+The ACRT and CBIKE sheet images were not recovered. Without a signed-in
+browser session the Scribd document returns its landing page only, with
+no page images, and the embedded reader returns a client challenge. The
+Velo-Pages host still answers 500. For album 6809 the Wayback index adds
+only 150-pixel thumbnails of positions 4, 19, 20 and 26 to the pages
+already read. The position 4 thumbnail shows an exploded stem drawing
+with two text blocks, all illegible. Bikecatalogs lists only the c. 1975
+and 1989 documents already registered as sources 135 and 136. Searches
+for ACRT, Attacco Criterium and CBIKE found no other copy and no
+labelled specimen. **6425** stays specimen-sourced with no ACRT code,
+and **8308** stays without a CBIKE code. This review was read-only.
+[Bikecatalogs 3ttt documents](https://www.bikecatalogs.com/brand/3-ttt) ·
+[Archived position 4 thumbnail](https://web.archive.org/web/20101223230834/http://velo-pages.com/main.php?g2_view=core.DownloadItem&g2_itemId=6722&g2_serialNumber=2).
+
 ## 3ttt Product Sheets catalogue (1986) — velo-pages.com album via Wayback, data_source id 134
 
 - Source: velo-pages.com Gallery2 album `g2_itemId=6809` ("3ttt catalog -
