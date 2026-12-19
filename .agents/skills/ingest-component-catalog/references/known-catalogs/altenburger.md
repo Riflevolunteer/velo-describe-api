@@ -147,7 +147,7 @@ Scan 8 (printed p. 6) was read at preview resolution, 567 px. It has Modell RI a
 
 ## Hörmann gear page and Altenburger parts plate — 2026-12-16
 
-The [Velopedia table](https://velopedia.online/veloTable) search for `Hörmann` returned one matching dealer catalogue, **1469**, inventory **2449**, `2449_1961_Hoermann_Katalog_1` (72 scans, Heinz Fingerhut). The [archived legacy record 1469](https://web.archive.org/web/20260721014535/https://velopedia.online/Document/Show/1469) is a 1935 Sigurd leaflet. Use the inventory number when requesting a copy.
+The [Velopedia](https://velopedia.online/) table search for `Hörmann` returned one matching dealer catalogue, **1469**, inventory **2449**, `2449_1961_Hoermann_Katalog_1` (72 scans, Heinz Fingerhut). The [archived legacy record 1469](https://web.archive.org/web/20260721014535/https://velopedia.online/Document/Show/1469) is a 1935 Sigurd leaflet. Use the inventory number when requesting a copy.
 
 **Locator.** Scan 48 is almost certainly printed p. 44. It falls between Huret Allvit (scan 47) and Campagnolo Sport (scan 49, p. 45), with stock numbers 4401–4403. The fifth public preview batch returned no images. The OCR identifies the 500 kit and 567 mechanism. It misses the S/O list around 514 and stops the first Weltmeister column at 510, before 643 in the earlier layout. The separate 643 hit on scan 54 is a pump nozzle. Neither shifter can be confirmed or ruled out from this text.
 
@@ -157,4 +157,4 @@ The [Velopedia table](https://velopedia.online/veloTable) search for `Hörmann` 
 
 **Readback.** 4061, 13129 and 13130 retain source 644 and NULL years, with no linked bike specs. The earlier drawings corroborate the existing descriptions. Hold the 1959 end years for a legible later plate.
 
-**Access check, 2026-12-19.** The archive operator describes the public preview and higher-quality member copies in its [Velopedia access guide](https://historische-fahrraeder.de/online-angebote/), which also gives the board contact. Ebykr credits Brian Hovey for its 68-page scan, so that source leads back to the earlier printing. A search for a public copy of the later plate found none. Request scan 48 by inventory number **2449** if a member copy is unavailable.
+**Access check, 2026-12-19.** The archive operator describes the public preview and higher-quality member copies in its [Velopedia access guide](https://historische-fahrraeder.de/online-angebote/), which also gives the board contact. Ebykr credits Brian Hovey for its 68-page scan, so that source leads back to the earlier printing. A search for a public copy of the later plate found none. For a copy or a reading of scan 48, the guide lists `vorstand@historische-fahrraeder.de`. Cite inventory **2449** and ask for the complete page, including both spare-parts columns. The credited contributor, Heinz Fingerhut, also publishes a [Velo-Classic contact address](https://velo-classic.de/impress.htm).
