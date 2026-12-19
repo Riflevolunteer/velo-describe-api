@@ -400,6 +400,7 @@ const REVIEWED_NOT_DUPLICATES = [
   [4751, 7827], // SunTour RD-6700 Le Pree: VeloBase three-pulley cage vs GT long cage, 2026-11-16
   [4149, 4151], // Super Record: textured first-generation PAT. 80 specimen vs signature-logo second generation, 2026-11-17
   [6028, 6029], // Favorit single levers: narrow lever with black grip vs broad dished bare alloy blade, 2026-11-17
+  [3457, 3459], // Pélissier steel racing hubs: CP initials vs Pelissier name on the shell, kept as shell-stamp versions (user decision 2026-12-19)
 ]
 const reviewedKey = (a, b) => `${Math.min(a, b)}|${Math.max(a, b)}`
 const REVIEWED = new Set(REVIEWED_NOT_DUPLICATES.map(([a, b]) => reviewedKey(a, b)))

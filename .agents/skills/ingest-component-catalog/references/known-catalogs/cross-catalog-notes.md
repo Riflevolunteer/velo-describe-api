@@ -3227,8 +3227,10 @@ candidates still require comparable measurements/model evidence.
 
 ## Pélissier maker marks, 1938–39 dealer listing and 2000 folder — 2026-12-19
 
-Read-only review for the **3457/3459** duplicate question. No database
-changes. The two records stay apart and unresolved.
+Review for the **3457/3459** duplicate question, followed the same day by
+the folder reconciliation and the decision to keep the two records as
+shell-stamp versions. Both are recorded under
+[Reconciliation applied](#reconciliation-applied--2026-12-19).
 
 **CP is the maker's mark.** A company notice reproduced from *La Machine
 moderne*, July 1936, names the firm `Claude Pelissier et ses fils`, maker
@@ -3280,8 +3282,7 @@ Pélissier entry. The spread is held as
 **Bikecatalogs document 5846** is a two-sheet folder for the later
 `Pélissier 2000` racing hub, issued by Ets Perrin, B.P. 05, 42130 Boën.
 It has no bearing on the early steel hubs. It is undated and prints patent
-and registered design number `76 05134`. Contents for a later
-reconciliation with **3464/3465**:
+and registered design number `76 05134`. Contents:
 
 - `Moyeux « Course » à roulements précontraints`: oblique-contact bearings
   with a slight preload, adjustable through lightened end pieces, and fully
@@ -3295,9 +3296,9 @@ reconciliation with **3464/3465**:
 - Releases: `1001` in heat-treated steel, polished and chromed, 190 g the
   pair. `2002` in heat-treated light alloy, chromed or gold, 135 g the pair.
 
-The folder uses 1001 for a quick release. Live records **3461** and
-**3463** carry `1001 Competition` as a hub name from their specimen
-listings. The copy is held as
+The folder uses 1001 for a quick release. Records **3461** and **3463**
+carried `1001 Competition` as a hub name from their specimen listings
+until the reconciliation below. The copy is held as
 `bike_specs/_sources/pelissier-2000-folder/pelissier-2000-folder.pdf`.
 [Document page](https://www.bikecatalogs.com/document/5846).
 
@@ -3307,6 +3308,69 @@ maker price list. Ebykr's site search for Pelissier returned only magazine
 covers of the Pélissier riders. The 1939–40 and c. 1952
 Comptoirs Cyclistes editions are photographed at 640 × 480 per spread and
 were not reopened.
+
+### Reconciliation applied — 2026-12-19
+
+Applied and verified on 2026-12-19. The folder is registered as catalogue
+source **681**, `Pélissier 2000 hub folder, Ets Perrin (undated, 1976 or
+later)`. Source **680** gained `Hubs p. 83: Pélissier and Primm-Hub
+oil-bath.` in its citation, ahead of the thread link. Before the change all
+Pélissier hubs used source 1 and none had a bike link.
+
+**Dating.** The folder is undated. Its registration number `76 05134`
+begins with the 1976 filing year, and the text calls the product `ce
+nouveau moyeu`. The registration itself was not found in a patent search,
+so 1976 is the earliest attestation and an upper bound on the start.
+
+**Specimen evidence.** The boxes photographed with **3464** and **3465**
+read `Moyeux de course français`, `Dural 2000 extra léger` and
+`pelissier`, and the instruction sheet is headed `Moyeux "Pelissier
+2000"`. Neither prints `Professional`. The quick-release lever
+photographed with **3463** is stamped `P 1001`, and its listing says the
+hub name was taken from the skewer as a guess. The levers on **3461** are
+stamped `PELISSIER` and its flanges have oval slots. Its listing carries
+an open report that the item exists twice.
+[3464](https://www.velobase.com/Pages/ViewComponent.aspx?ID=1EC73AFE-D6C4-41F6-AAA2-02880197A9F1) ·
+[3465](https://www.velobase.com/Pages/ViewComponent.aspx?ID=57E84CA3-DA68-44F8-91E2-90018D5D5F85) ·
+[3461](https://www.velobase.com/Pages/ViewComponent.aspx?ID=BB82D4DF-0112-445D-A82A-B6F866151588) ·
+[3463](https://www.velobase.com/Pages/ViewComponent.aspx?ID=A8DD8316-89C1-48C3-93D1-C48DE0D60033).
+
+| ID | Previous | Now |
+|---:|---|---|
+| 3464 | `Pelissier 2000 Professional (high flange)`, search text `Pelissier 2000 Professional`, 1970–1970, source 1. Description `Pelissier 2000 Professional (high flange), France, 184 grams (avg)`. | `Pelissier 2000 (large flange, GA)`, search text `Pelissier 2000`, 1976–open, source 681. Description gives the bearing design, blade-shaped cutouts, finishes, drillings and the folder weights of 215 g front and 265 g rear with the 2002 release, and keeps the 184 g average. |
+| 3465 | `Pelissier 2000 Professional (low flange)`, search text `Pelissier 2000 Professional`, 1970–1980, source 1. Description `Pelissier 2000 Professional (low flange), France, 462 grams, per pair`. | `Pelissier 2000 (small flange, PA)`, search text `Pelissier 2000`, 1976–1980, source 681. Description gives the same design details with 192 g front and 257 g rear, and keeps the specimen's 462 g pair. |
+| 3461 | `Pelissier 1001 Competition (high flange)`, search text `Pelissier 1001 Competition`, no years, source 1. Description `Pelissier 1001 Competition (high flange), France`. | `Pelissier (high flange, oval slots, quick release)`, search text `Pelissier`, no years, source 681. Description records the oval-slotted alloy flanges, the Pelissier-stamped releases, 36 holes, 120 mm rear spacing and the former title. |
+| 3463 | `Pelissier 1001 Competition (low flange, 3 piece hub shell)`, search text `Pelissier 1001 Competition`, no years, source 1. Description `Pelissier 1001 Competition (low flange, 3 piece hub shell), France`. | `Pelissier (low flange, 3 piece hub shell, Breveté)`, search text `Pelissier`, no years, source 681. Description records the `pelissier Breveté` shell engraving, the `P 1001` release and the former title. |
+| 3458 | Start 1909, source 1. Description ended `It dates the type from 1909 into the 1940s.` | No start, source 680. Description ends `A Paris dealer catalogue lists an oil-bath Pélissier hub in 1938-39.` |
+
+The 1970 values on **3464/3465** were decade buckets, and **3465** keeps
+its 1980 end from the same listing. The 1909 start on **3458** was the
+firm's founding year, as the 1955 advertisement states. The dealer page attests the oil-bath type without identifying this
+specimen, so the row has no start year. The folder names the 1001 release
+and does not show either hub of **3461/3463**. Source 681 on those two
+rows records the document that removed the name.
+
+**Validation.** The first run registered the source, extended the citation
+and updated the five rows. Readback matched every intended value and no
+description exceeds 243 characters. Two replays affected no rows. The
+bike-link comparison was identical before and after. The quality report
+stayed at no errors. Its one additional review finding is the open end on
+**3464**. The Pélissier duplicate, near-pair and parenthetical reports
+return nothing, and the 14 test suites pass. To restore a row, set the
+previous values from the table with a guard on the current title, or on
+`year_from IS NULL AND source_ref = 680` for **3458**.
+
+**3457/3459 kept apart.** The user decided on 2026-12-19 to keep the two as
+shell-stamp versions, as with the Simplex badge variants. The pair is
+listed in `REVIEWED_NOT_DUPLICATES`. The measurements and maker listing
+sought earlier are no longer required.
+
+**Unverified names and look-alikes.** The folder does not print `Dural
+1000`, `3003` or `Professionel`, which remain specimen-listing names on
+other rows. **3461** shares its oval-slot flange pattern with nutted
+steel-barrel **3453**. **3463** shares its three-piece construction and
+lowercase `pelissier` logo with **3467**, titled `Dural 1000`. No source
+ties either pair to one model, so all four stay separate.
 
 ## Belleri handlebar markings and Pélissier hub dates — 2026-12-07
 
