@@ -546,6 +546,10 @@ For restoration, clear the five links applied above, revert the three corrected 
 
 ## Velociraptor rear derailleur source hunt — 2026-12-11, read-only
 
+**MTB Timeline and museum record, 2026-12-19.** The indexed Cinelli page was readable. Its 1994 entry identifies a Deore LX RD-M560 on an Argentovivo. The linked Arnhem museum record confirms the model as Argentovivo, item 297, gives the year as tentative and leaves the rear derailleur field blank. The wiki’s 1994 catalogue link leads back to the Ben’s Cycle copy reviewed below. Neither lead identifies the Alivio derailleur on the Velociraptor. [MTB Timeline, 1994 Argentovivo](https://mtbtimeline.com/wiki/cinelli/start) · [Mountainbike Museum, item 297](https://mountainbikemuseum.nl/en/mountainbikes/cinelli-argentovivo-297).
+
+La Bible du Vélo’s image `78.jpg` and Saarf’s spread 20 both show the same 904 × 700 catalogue scan. The Velociraptor is on the right, with a seat-cluster detail beneath it. The crank detail on the left belongs to the Argentovivo. Ebykr’s 348 × 206 model portrait crops the same full-bike photograph. None shows the rear derailleur body clearly enough to distinguish RD-MC10 from RD-MC11 for spec **20177**. [La Bible du Vélo booklet](https://labibleduvelocataloguescinelli.blogspot.com/p/cinelli-1992.html) · [Saarf spread 20](https://saarf.london/wp-content/uploads/2012/08/20-8df3144fb4.jpg) · [Ebykr model portrait](https://ebykr.com/wp-content/uploads/showroom/cinelli/1992/velociraptor.jpg).
+
 **Catalogue transcription check, 2026-12-18.** [Ebykr's transcription of the Italian booklet](https://ebykr.com/library/cinelli-il-grande-ciclismo-booklet-1992/#p12) offers another accessible reading of the equipment table: its two Velociraptor derailleur entries say Shimano Alivio without MC10 or MC11. Ebykr attributes the scan to La Bible du Vélo, so this is another presentation of the existing booklet, not an independent coded build sheet. It does not distinguish the two rear models.
 
 Spec **20177** (`Shimano Alivio`, source 378) stays NULL between **12321 RD-MC10** and **12322 RD-MC11**. Nothing was changed in the database, generator or CSV.
