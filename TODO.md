@@ -32,6 +32,16 @@ Verify bike-spec links using text or identifiable visual evidence in a catalogue
 
 ### Standing bike-spec audit follow-ups
 
+Use the [19 December sample and catalogue pages](.agents/skills/ingest-bike-specs/references/known-catalogs/cross-catalog-notes.md#random-bike-spec-link-audit--2026-12-19) for these checks.
+
+- [ ] Qualify the 1983 Raleigh Winner front derailleur (5008) for the ten-speed build in the CSV, generator output and live spec.
+- [ ] Seek a Raleigh HR parts cross-reference or a published view identifying the 1985 Teton rear derailleur (3625).
+- [ ] Verify the 1971 US Raleigh International DL 170 hub flange, saddle rivets and seatpost version against a dealer sheet or identifiable published photo (9382/9384/9385).
+- [ ] Check a French PX 10 S equipment sheet or readable sleeve marking for the 1980 Peugeot Atax bar (10195).
+- [ ] Compare the c.1979 Pinarello Treviso front cage and post clamp with the contemporary Gran Sport group specification (25855/25857).
+- [ ] Reconcile Shimano’s FD-Z204 short and GS listings with the HS-titled component 2543 and the 1987 Miyata Trail Runner front spec (22329). Verify the nutted RE-60 rear axle option or qualify the QR hub link for the front wheel (22340).
+- [ ] Seek a c.1991 MBK C477 parts sheet or published details identifying the Athena rear hub interface and seatpost revision (26454/26458).
+
 - [ ] **1974 Dutch Peugeot hubs (7656, 7669, 7683).** Seek a Dutch parts key for front 18082 and both rear candidates, 18083 (P 10) and 90548 (PA 10 E and PR 10 comparison sheets). Check for Maillard Sport 331.01/334.01 or axles 3110/3162, or a published view identifying the shell on each Dutch build. [Model and market comparison](.agents/skills/ingest-bike-specs/references/known-catalogs/peugeot.md#dutch-1974-hub-numbers-by-model--2026-12-16).
 - [ ] **1989 Peugeot Anjou (Netherlands), wheels (17265/17267).** Check the next Dutch dealer sheet, advert or magazine test of the Simplex/Lee Chi 13–28T build for front and rear hub markings or part numbers and a Helicomatic body or sprocket code (SHF or MH). [Evidence](.agents/skills/ingest-bike-specs/references/known-catalogs/peugeot.md#1989-dutch-anjou-wheel-fitment-review--2026-12-11).
 - [ ] **1991 Colnago Superlativ 91 Oversize, Deore XT parts (20083/20086/20088).** Confirm availability of *Bici da montagna* issues 100 and 103 and the 1991 issues with Lecco’s periodicals desk. Check the indexes for a Colnago test and available 1991 issues of *Bici da montagna* and *Tutto Mountain Bike* for a white M11 advert. Seek a coded build sheet or published views of the inner cage tab or pulley spacing, cantilever arms or pedal bodies. [Magazine indexes and Shimano plate key](.agents/skills/ingest-bike-specs/references/known-catalogs/colnago.md#superlativ-m11-magazine-indexes-and-xt-cage-details--2026-12-16).
