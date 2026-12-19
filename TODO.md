@@ -34,7 +34,7 @@ Verify bike-spec links using text or identifiable visual evidence in a catalogue
 
 Use the [19 December sample and catalogue pages](.agents/skills/ingest-bike-specs/references/known-catalogs/cross-catalog-notes.md#random-bike-spec-link-audit--2026-12-19) for these checks.
 
-- [ ] Reconcile Shimano’s FD-Z204 short and GS listings with the HS-titled component 2543 and the 1987 Miyata Trail Runner front spec (22329). Verify the nutted RE-60 rear axle option or qualify the QR hub link for the front wheel (22340).
+- [ ] Review and apply the prepared FD-Z204 family title for 2543 and the front/rear hub split for 1987 Miyata specs 22296, 22318 and 22340. Validate live readback and generator mappings. SQL and generator patch await approval in `/tmp/miyata-1987-audit.G3jCAr/`. [Fitment evidence](.agents/skills/ingest-bike-specs/references/known-catalogs/miyata.md#1987-us-trail-runner-front-derailleur-and-hub-axles--2026-12-19).
 - [ ] Seek a c.1991 MBK C477 parts sheet or published details identifying the Athena rear hub interface and seatpost revision (26454/26458).
 
 - [ ] **1974 Dutch Peugeot hubs (7656, 7669, 7683).** Seek a Dutch parts key for front 18082 and both rear candidates, 18083 (P 10) and 90548 (PA 10 E and PR 10 comparison sheets). Check for Maillard Sport 331.01/334.01 or axles 3110/3162, or a published view identifying the shell on each Dutch build. [Model and market comparison](.agents/skills/ingest-bike-specs/references/known-catalogs/peugeot.md#dutch-1974-hub-numbers-by-model--2026-12-16).

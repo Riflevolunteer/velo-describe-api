@@ -1,5 +1,11 @@
 # Miyata catalogs processed so far
 
+## 1987 US Trail Runner front derailleur and hub axles — 2026-12-19
+
+The Trail Runner column explicitly pairs FD Z-204GS with a 48/38/28T Biopace crank. Shimano lists FD-Z204 short (18T capacity, 125 g) and FD-Z204-GS long (27T capacity, 135 g). The printed GS code identifies the long cage directly. The 20T difference between the outer and inner rings also exceeds the short cage rating. Live spec 22329 points to 2543. Its source 73 and description cover both cages, while its title names only the HS variant. Use the family title `Shimano FD-Z204 / FD-Z204-GS` and retain HS as a search term. Fifteen live specs use this record, including nine with explicit GS wording. [Miyata ATB table, PDF p. 28](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2087.pdf#page=28) · [Shimano, January 1986, scan 18, middle column](https://www.disraeligears.co.uk/site/00_main_images/complete_line_of_shimano_system_components_january_1986_scan_18_main_image.jpg).
+
+The same Miyata page specifies sealed RE-60 with front quick release and rear nuts on the Sky Runner (22296), Terra Runner (22318) and Trail Runner (22340). Sansin’s No. 11 table specifies a quick-release RE-60 with an M10 × 1 rear axle. Its separately listed small-flange nutted RX-60 has a 3/8 × 26 rear axle. The options chart distinguishes bearing seals from axle type. Miyata gives no RX code, and the seal wording alone cannot distinguish RE-60 from RE-60S. Link only the front to family 9003 and retain Miyata’s nutted rear wording with an unresolved component ID. Live readback found each pair stored as one Hubs row linked to 9003. [Sansin No. 11, model table p. 5](https://cyclotourist.web.fc2.com/catarogue/part108/images/05.jpg) · [Options chart p. 16](https://cyclotourist.web.fc2.com/catarogue/part108/images/16.jpg).
+
 ## 1986 US 1000 freewheel and saddle evidence — 2026-12-07
 
 The catalogue portrait shows a silver rear cluster and a black saddle
