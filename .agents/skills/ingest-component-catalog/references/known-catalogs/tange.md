@@ -135,6 +135,28 @@ were removed after validation; source URLs and pages above retain the evidence.
 
 ## Component description review, 19 December 2026
 
-Reviewed all 25 records under Tange (brand 57). The descriptions for 179–180, 3139–3146, 3148, 3150–3154 and 3155 repeat the title before the country and specifications. For 3152 and 3155 the prefix uses the older Seiki spelling documented in the brand merge above. The proposed edits retain Japan, distinguish measured, specified and average weights, and keep the JL-401S bearing exclusion, the Falcon FL250C weight qualifier, both Raleigh MA-60 aliases and the LV-11 finish and historical weight. Only the country follows the title on 3140, 3151, 3154 and 3155.
+Reviewed all 25 Tange components (brand 57) and removed repeated titles from 17 descriptions. The previous descriptions began with the component title followed by a comma and a space. Two used earlier title spellings, `Tange Seiki LV-11, Levin` (3152) and `Tange-Seiki Levin CD` (3155). The table preserves the rest of each original description.
 
-Keep the title of 179, which identifies an individual bottom bracket spindle. Unit Hanger (9558) is the name of the complete assembly in source 271. The edits require no change to either title. The reviewed SQL checks the existing title, description, brand and source on each row.
+| Component ID | Previous text starting at Japan | Applied description |
+| --- | --- | --- |
+| 179 | Japan, 176 grams | Japan. Weight 176 g. |
+| 180 | Japan, 113.4 grams (Actual), Minus bearings | Japan. Measured weight 113.4 g without bearings. |
+| 3139 | Japan, 95.5 grams (Spec) | Japan. Specified weight 95.5 g. |
+| 3140 | Japan | Japan. |
+| 3141 | Japan, 93 grams (Spec), for FL250C | Japan. Specified weight for FL250C is 93 g. |
+| 3142 | Japan, 145 grams (Spec) | Japan. Specified weight 145 g. |
+| 3143 | Japan, 126 grams (Actual) | Japan. Measured weight 126 g. |
+| 3144 | Japan. Listed as CMA60 / CMA 60 in the 1983-87 Raleigh catalogues. | Japan. Listed as CMA60 / CMA 60 in the 1983-87 Raleigh catalogues. |
+| 3145 | Japan, 150 grams (Actual) | Japan. Measured weight 150 g. |
+| 3146 | Japan, 104 grams (avg) | Japan. Average weight 104 g. |
+| 3148 | Japan, 163 grams (Actual). Variants: Black. | Japan. Measured weight 163 g. Black variant. |
+| 3150 | Japan, 115 grams | Japan. Weight 115 g. |
+| 3151 | Japan | Japan. |
+| 3152 | Japan. Chromium-plated, polished hardened-steel headset supplied with greased ball races; 155 grams (Spec), listed at 5 1/2oz in 1976. | Japan. Chromium-plated, polished hardened-steel headset supplied with greased ball races. Specified weight 155 g. Listed at 5 1/2 oz in 1976. |
+| 3153 | Japan, 121 grams (Actual) | Japan. Measured weight 121 g. |
+| 3154 | Japan | Japan. |
+| 3155 | Japan | Japan. |
+
+The title of 179 identifies an individual bottom bracket spindle. Unit Hanger (9558) names the complete assembly in source 271.
+
+The approved transaction updated 17 rows and its replay affected zero. Live readback matched the expected descriptions, titles, search text, sources, categories, brand IDs and linked-spec counts for all 25 records. The component search query for “Tange Falcon” returned 3141 with its FL250C weight. The generator report for 25,944 specs across 127 catalogues matched the baseline byte for byte. The whole-database quality report returned zero errors.
