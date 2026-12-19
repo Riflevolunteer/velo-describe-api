@@ -8482,4 +8482,97 @@ The 1966–67 edition rules out merging Cotton Criterium **12551** with the earl
 
 Printed p. 83 of 1964–65 and p. 81 of 1965–66 both offer the 8½ oz Criterium with black or orange ribs and rubber base tape. Neither names the casing fibre. The tread, weight and drawing support continuity with the 1961 Criterium. Light Road **13213** remains a plausible earlier name pending a maker or dealer cross-reference. Both pages and the 1966–67 listing identify Pista Cotone Legere **13217** by its 7¼ oz weight, narrow cotton casing, smooth matt tread and cotton base tape. The 8 oz Primo **13214** shares the pursuit use and tape, but the listings supply no name change or order number connecting them. [1964–65 scan](https://ebykr.com/wp-content/uploads/2026/11/ebykr-holdsworth-1964-65-aids-catalog-p85-scaled.webp) · [1965–66 scan](https://ebykr.com/wp-content/uploads/2026/11/ebykr-holdsworth-1965-66-aids-catalog-p83-scaled.webp).
 
-The four verified pages or spreads are retained in `bike_specs/_sources/dalessandro/`, named by edition. For the pending 1963 catalogue reconciliation, `bike_specs/_sources/holdsworthy-1963/kilgariff-1963.pdf` contains 67 PDF pages. Its index places tubulars on printed pp. 82–86. The scan jumps from printed p. 63 to the gear table and back cover. Database changes were outside this source review. [1963 index, PDF p. 4](https://nkilgariff.com/Aids%20Catalogs/Holdsworth%20Aids%20Catalogue%201963.PDF#page=4).
+The four verified pages or spreads are retained in `bike_specs/_sources/dalessandro/`, named by edition. For the [1963 catalogue reconciliation](#holdsworth-bike-riders-aids-1963-and-1962-pp-3356--applied-and-validated-2026-12-19), `bike_specs/_sources/holdsworthy-1963/kilgariff-1963.pdf` contains 67 PDF pages. Its index places tubulars on printed pp. 82–86. The scan jumps from printed p. 63 to the gear table and back cover. Database changes were outside this source review. [1963 index, PDF p. 4](https://nkilgariff.com/Aids%20Catalogs/Holdsworth%20Aids%20Catalogue%201963.PDF#page=4).
+
+## Holdsworth Bike-Riders’ Aids 1963 and 1962 pp. 33–56 — applied and validated 2026-12-19
+
+Reconciled the component listings in the held 1963 copy, printed pp. 37–63 (brackets to handlebar stems), with the live rows of every maker named there. The same sections of the 1962 edition (source 673), printed pp. 33–56, were read beside it, because the two editions together decide the dates. The 1963 edition is registered as catalogue source **682**, `Holdsworth Bike Riders Aids (1963)`. The change set below was applied on user approval the same day.
+
+**Sources.** Ebykr’s page transcriptions of both editions were read for every page in range. The 1963 copy has 67 scans: the covers and printed pp. 1–63 of 88. Its scan number is the printed page plus two, and it is the same copy as `bike_specs/_sources/holdsworthy-1963/kilgariff-1963.pdf`. The 1962 scan number is the printed page plus one. Every entry a change relies on was checked on the scan: 1963 printed pp. 37, 38, 40–43, 45–49, 52, 59, 61 and 63; 1962 printed pp. 34–37, 40–43, 53 and 56; and 1961 printed pp. 25 and 29. Part numbers and wording agreed on each. Some small fractions are not securely legible on the 1963 scans: the chain line of T.D.C. axle C16/9, the crank lengths of Stronglight No. 54 and Williams LC1200, and the Tourmalet and Cinelli 17D measurements. No change uses them. The 1962 scans are held as `scan-NN.webp` in `bike_specs/_sources/holdsworthy-1962/`, and 1961 scan 27 joins the 1961 folder. [1963 edition](https://ebykr.com/library/holdsworth-1963-aids-catalog/) · [1963 scan of printed p. 37](https://ebykr.com/wp-content/uploads/2026/11/ebykr-holdsworth-1963-aids-catalog-p39-scaled.webp) · [1962 edition](https://ebykr.com/library/holdsworth-1962-aids-catalog/) · [1962 scan of printed p. 34](https://ebykr.com/wp-content/uploads/2026/11/ebykr-holdsworth-1962-aids-catalog-p35-scaled.webp) (other pages follow the same addresses with the scan number)
+
+**New in 1963 against 1962.** Universal Sport quick-release side-pull (p. 39), G.B. New Continental quick-release and New Superhood levers (p. 41), Weinmann levers Nos. 161, 162 and 145 (p. 42), Mafac Top 63 and Driver (p. 43), Williams AB77 (p. 46), T.A. No. 1700 Professionnel with axles 314 and 344 (pp. 38, 48), Stronglight No. 63 (p. 49), T.D.C. C16 axles (p. 38), Benelux Star freewheel (p. 52), Benelux Sport P2 and Sport front changer (pp. 58–59), Simplex Prestige 532 and AV223 (p. 60), G.B. Tourmalet (p. 61) and the G.B. New Style forged stems (p. 63). **Dropped in 1963:** Mafac Tiger and the single Criterium, T.A. No. 1500, the Simplex Raidexport N32, Juy 61, LJ 23, Juy Record 60, T.D.F. de Luxe, Juy 59 and Juy 56, the Benelux Shif and Shifwin changers, the Cyclo 3 and 4 and T.D.C. 3 freewheels, and the G.B. Kromo Merkens and girder stems.
+
+### End years extended
+
+Rows listed in 1963 take source 682. Page numbers are printed pages of the 1963 edition unless an edition is named. None of these rows has a bike-spec link or a generator override.
+
+| ID | Row | Change | Evidence |
+|---|---|---|---|
+| 48 | Chater Lea 1349 | End 1961 → 1963 (was source 672) | p. 37: `5/16″ Cups. No. 1349 right, No. 1350 fixed` |
+| 8475 | GB Superhood Plus | End 1962 → 1963 (was source 316) | pp. 40–41: with the Coureur 66 and Coureur Plus, and singly |
+| 1898 | Stronglight Standard No. 54 (Single) | End 1961 → 1963 (was source 672) | p. 49: No. 54 Standard, 3 pin, chamfered arms, steel |
+| 11529 | Stronglight Type 57 chainring | End 1961 → 1963 (was source 672) | p. 49: No. 57 3/32 in dural rings for the 57P set or as replacements for the earlier No. 57 double |
+| 2845 | GB Maes (steel) | End 1962 → 1963 (was source 316) | p. 61: G.B. Engraved, Maes and Olympic patterns only, chrome finish |
+| 2799 | Cinelli 17D | End 1961 → 1963 (was source 672) | p. 61: No. 17D Special Giro d’Italia, engraved |
+| 9924, 9925, 9926, 9929 | Cinelli 11 San Remo, 12 Gran Fondo, 13 Koblet, 17 Corsa Strada | End 1961 → 1963 (were source 672) | p. 61: road pattern plain |
+| 6485 | Cinelli No. 1 Road | End 1961 → 1963 (was source 672) | p. 63: plain steel with extra-wide clips, or badged |
+| 12382, 12383, 12384 | Cyclo BEF, BEFA and BEFE freewheels | End 1962 → 1963 (were source 527) | p. 52: Benelux 3, Benelux 4 in 1/8 in and Benelux 4 in 3/32 in, with the tooth ranges on each row |
+| 12410 | Cyclo BEFOX six-speed freewheel | End 1962 → 1963 (was source 527) | p. 52: Benelux 6, with a 14/16, 14/15, 13/15 or 13/14 double cog |
+| 12409 | Cyclo SUSIX, Super 60 six-speed | End 1962 → 1963 (was source 527) | p. 59: Super 60 Six |
+
+Five rows are listed in 1962 and dropped in 1963. They take source 673.
+
+| ID | Row | Change | Evidence |
+|---|---|---|---|
+| 846 | MAFAC Tiger | End 1961 → 1962 (was source 672) | 1962 p. 36: still “a new model”. 1963 p. 43 calls it “last year’s Tiger” and offers only its blocks |
+| 2561 | Simplex Juy 56 | End 1961 → 1962 (was source 672) | 1962 p. 53 |
+| 4594 | Simplex Juy 59 | End 1961 → 1962 (was source 672) | 1962 p. 53 |
+| 6535 | GB Kromo (Toni Merken style) | End 1961 → 1962 (was source 672) | 1962 p. 56: Kromo Steel Merkens Pattern in three lengths |
+| 6538 | GB Girder section | End 1961 → 1962 (was source 672) | 1962 p. 56: 1¾ in extension, girder section |
+
+### Start years moved earlier
+
+Each row had taken its start from the 1967–68 or 1969–70 edition, or from a c. 1965 maker source. It now starts at its first numbered listing. All take source 682.
+
+| ID | Row | Change | Evidence |
+|---|---|---|---|
+| 7769 | Weinmann No. 144 / 144-1 | Start 1967 → 1961 (was source 561) | 1961 p. 25 and 1962 p. 35: `Lever No. 144 Racing`. 1963 p. 42. Six bike links, all later |
+| 12575 | Chater Lea 1689 adaptor | Start 1967 → 1961 (was source 562) | 1961 p. 29, 1962 p. 40 and 1963 p. 45: `No. 1689 alloy adaptor`. The 1959 and 1960 review found the adaptor listed without a number |
+| 12571 | Stronglight T260 | Start 1967 → 1962 (was source 562) | 1962 p. 34 and 1963 p. 38: T260/127 single, T260/132 double |
+| 12563 | Williams LC1200 | Start 1967 → 1962, description (was source 561) | 1962 p. 42: “the latest pattern to be introduced”. 1963 p. 47 |
+| 12565 | Williams LC1200 single chainring | Start 1967 → 1962 (was source 561) | 1962 p. 43 and 1963 p. 47 |
+| 12566, 12567 | Williams LC1232 outer and inner chainrings | Start 1967 → 1962 (were source 561) | 1962 pp. 42–43 and 1963 p. 47: sleeved outer, inner fixed to it by six pins |
+| 12568, 12162 | T.A. P 173 and P 175 single adapters | Start 1967 → 1962 (were source 562) | 1962 p. 41 and 1963 p. 48 |
+| 1301, 1302 | T.A. 104 and 106 adapter rings | Start 1967 → 1962 (were source 561) | 1962 p. 41 and 1963 p. 48 |
+| 12163 | T.A. P 209 single adapter ring | Start 1967 → 1962 (was source 562) | 1962 p. 41 and 1963 p. 48 |
+| 1306, 12160 | T.A. CR 203 outer and 204 inner Critérium rings | Start 1967 → 1962 (were sources 562 and 561) | 1962 p. 41 and 1963 p. 48 |
+| 8480 | GB Synchron | Start 1965 → 1962, description (was source 175) | 1962 p. 37: “this latest brake from G.B.”. 1963 p. 40 |
+| 8839, 144 | T.A. 314 and 344 axles | Start 1967 → 1963 (were source 561) | p. 38: `T.A. Cotterless splined axle No. 314 Single, No. 344 Double`. The 1962 page prints no axle numbers |
+| 12478 | TDC C16 axle | Start 1967 → 1963 (was source 561) | p. 38: C16/2, C16/4 and C16/9 |
+| 7932, 7933 | Weinmann Nos. 161 and 162 | Start 1967 → 1963 (were source 561) | p. 42. The 1962 page names only Nos. 144 and 136 |
+| 822 | MAFAC Driver | Start 1964 → 1963 (was source 562) | p. 43: “a brazed-on model taking the place of the earlier Criterium” |
+| 12477 | Williams C34 steel chainring | Start 1967 → 1963 (was source 561) | p. 47: C34 sleeve-fitting ring listed singly, non-flanged, 32–60T |
+| 8481 | GB Tourmalet | Start 1965 → 1963, description (was source 562) | p. 61: alloy bend with engraved ferrule, between Maes and Ventoux |
+
+### Other changes
+
+| ID | Row | Change | Evidence |
+|---|---|---|---|
+| 2091 | Cyclo Benelux Star | No dates → 1963–1963, description (was source 1) | p. 52: `'Star' five speed freewheel`, “this most recent introduction by Cyclo”. The specimen has five sprockets and came from a 1964 Carlton |
+| 2332 | Cyclo Benelux Sport front changer | Description only (was source 1) | p. 59: “a new cable controlled front changer”. The row already runs 1963–1969 |
+
+**New descriptions and the text they replace.**
+
+- **12563:** `Three-pin sleeve-fitting chainset with 6¾-inch fluted cranks: the C34-pattern crank with a wider claw to take the open-design rings of the C1200. Called the latest pattern in 1962.` Replaces `Three-pin sleeve-fitting chainset with 6¾-inch cranks.`
+- **8480:** `Centre-pull braking, side-pull fitting: stirrups on separate pivots on a common back plate, held off by one spring. In 1962–63 the spring slides on nylon rollers; in 1965 a stud on the L/H stirrup bears under the R/H. Sizes SR164, SI64, SII64, SIII64.` Replaces `Centre-pull braking, side-pull fitting: forged alloy stirrups on a common back plate, stud on the L/H stirrup bears under the R/H; single spring; depth 2-2¼". Sizes SR164, SI64, SII64, SIII64 (A 1.77-2.80", B 2.56-3.58"). Arret, Superhood or 124a levers.`
+- **8481:** `Reinforced alloy drop bar, 15/16-inch tube, listed from 1963 with an engraved ferrule. In 1965: engraved bulged centre, 5½-inch drop, 15-inch width, 4-inch reach. In 1967: engraved ferrule, 5¾-inch drop, 15½-inch width, 3½-inch reach.` Replaces the same text without the 1963 clause.
+- **2091:** `Five-speed freewheel for 3/32 in chain, called Cyclo's most recent introduction in 1963. A wide centre thread takes two sprockets, so the top sprocket has its own thread and no double cog is needed. Top 13–16T, middle pair 14–20T, low pair 16–28T.` Replaces `Cyclo Gear Company Benelux Star, England`.
+- **2332:** `Cable-operated front changer for two or three chainrings, announced as new in 1963. Deepened cage back plate for wide ratios and a square shaft to steady the cage. Sold with a left lever and double clip in Mark 7, P2 or Super 60 pattern.` Replaces `Cyclo Gear Company Benelux Sport, England`.
+
+No title changes, so no search text changes.
+
+**GB Synchron.** The 1967–68 review held **8480** at 1965 because the dealer describes a spring on nylon rollers and the c. 1965 maker catalogue describes a stud. The user decided on 2026-12-19 to extend the row to 1962 and describe both arrangements. The end stays at 1965. The 1963 page adds that the latest models have a cranked arm for extra cable movement.
+
+**Validation.** Before applying, each of the 46 guarded updates matched one live row and the source insert guard matched none. The first run registered source 682 and updated the 46 rows. Readback matched every intended year, source and description, the longest description being 251 characters, and the replay changed nothing. The link comparison is identical before and after apart from its timestamps: 25,947 specs compared, no gained or changed mappings and the same 14 recorded losses. The quality report stays at zero errors, with one review finding fewer because **2091** gained its dates. The merge and near-pair duplicate reports for the affected makers show no new pair, and all 14 tests passed. To reverse, restore the earlier years, source and description named above on each row, guarded on source 682 or 673, and delete source 682.
+
+### Listings left unchanged
+
+- **Rows split by specimen version.** G.B. Coureur 66 **756/757**: p. 40 shows “the new backplate” with two coil springs working independently on the stirrup arms, which agrees with 757 starting in 1963. Weinmann Vainqueur 999 **1105–1107** and **7929**, the Mafac Racer, Campagnolo Sport gear **4144/4145**, Gran Sport front **2293**, Sport front **2312** and twin lever **5981**, Huret T.D.F. **4282**, the Simplex Competition changer **2556/2557**, Prestige 532 **4577/4578** and the Regina freewheels, as in 1961.
+- **Maker-dated rows.** Sturmey-Archer FM **2728** ends in 1960 on source 522 and is still priced on p. 60. Mafac Top 63 **847** keeps its 1962 start: the 1962 edition lists the Tiger as new and no Top 63, and p. 43 calls the Top 63 the latest model, but the dealer’s range is not the maker’s.
+- **G.B. levers.** The New Continental quick release (p. 41) has a button that slides under the hood and is supplied with the Synchron. That is the action of 124a **8482** (1965–1969), but no page gives the number, so the row is unchanged. The New Superhood has neither adjuster nor quick release and matches neither **313** nor **314**.
+- **T.A. cranks.** No. 1700 Professionnel (p. 48) is a five-pin cotterless crank called the latest type. Row **1857** is a specimen version dated 1962 and **1859** is the three-arm 1693, so neither was changed and no row was added.
+- **Stronglight No. 63 rings.** Page 49 lists No. 63 double rings for the new crank. Ring **1317** is the later inner ring of that number for the 93 and 49 sets, so it stays undated.
+- **Simplex Grand Sport Tourist rings** (p. 49: five-pin, inner 28–40T, outer 44–50T) fall inside DP213 **7338**. Touriste **1298** keeps its 1960 end.
+- **Chater Lea cranks** (p. 45) repeat the 1961 wording, so **1523/1524** stay as they are.
+- **Williams screw-fitting sets.** C1000, C34 and C1200 are listed in screw and sleeve fittings on pp. 46–47 in 1963 and p. 42 in 1962. The rows were not split by fitting; the [Williams review](#holdsworthy-1960-williams-chainsets) still governs.
+- **Already consistent.** Campagnolo cotterless set with flat-section cranks **1503**, brackets, Gran Sport gear and Record changer; Stronglight T160, No. 97, No. 34, 49D, 55, 45, 57 and 63 cranks and Nos. 12 and 12 bis; T.A. 173, 175 and CR 205; Universal Mod. 61 and lever; G.B. Coureur Plus, Sport Mk 3, Sprite, Arret, Superhood Rapide, Nos. 575 and 126, the alloy bends, the forged and spearpoint stems; Weinmann 730, 500, 890 and lever 136; Williams AB 77, B100, C34 and C1000 cranks; Benelux Super 60, Mark 7, Mark 8 and Sport P2; Huret Allvit rear and front; Simplex AV 223; Sturmey-Archer AW and FW; Allez Maes; Cinelli Nos. 14, 15, 16, 17B and 18; and Il Primo stems.
