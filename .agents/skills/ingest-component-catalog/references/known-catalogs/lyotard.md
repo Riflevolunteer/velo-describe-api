@@ -58,3 +58,9 @@ Moved all nine Peugeot links from specimen 3801 to model 12956 and linked the tw
 The latest documented fitment on 12956 moved from 1982 to 1989. The nine Peugeot links supersede earlier Type 1 decisions. The two specimen rows now have no bike links. VeloBase dates 3801 only to the 1970s–1980s. Its stored 1970–89 interval includes an earlier extension based on Peugeot, and 1989 should no longer be cited as a Type 1 fitment. [Type 1 specimen](https://velobase.com/Pages/ViewComponent.aspx?id=61204437-f59e-4010-beaf-5d0b20a4a6e0)
 
 Live readback confirmed 22 links to 12956. The guarded replay changed zero rows. The comparison across 25,261 specs reproduced the 14 existing differences. All 14 test suites passed and the whole-database integrity report returned zero errors.
+
+## Pedal description review, 19 December 2026
+
+Of the 36 Lyotard pedal records, 25 descriptions start with the entire title followed by a comma and a space. The proposed edit removes precisely that prefix on 3796–3799, 3801–3802, 3804–3810, 3814, 3817–3818, 3820–3825, 9085, 10979 and 12486. For 16 records the remaining text is simply `France`. The other nine retain their original specifications, including the measured 436.6 g for Type 1 136R (3801), the separate 340 g and 310 g per pair figures for Type 65 (3818), and the 77R thread options (10979). Prepending the title and comma-space reconstructs each original description.
+
+The titles distinguish the Faucheux cage ends (3798/3799) and the two 136R types (3801/3802). The wording edit on 9085 preserves the comparison with the dural-cage 45CA. The possible identity of 45 and 54S is a separate question in the Holdsworthy review.
