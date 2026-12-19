@@ -78,6 +78,17 @@ and the generator/live comparison is unchanged from its baseline.
 - Other flagged values already name the part (Rigida 13/20, CTP6, SP100BL,
   Triomphe, Helico Sport, Campagnolo 4030) and were left as printed.
 
+## C477 Super Record Athena hubs and seatpost — 2026-12-19
+
+On bike 1527 (source 498), the C477 column identifies Athena quick-release hubs, a seven-speed 13–21T cluster and an Athena alloy seatpost with a saddle clamp. MBK uses the same row heading, *roue libre*, across the range. The model photograph shows the installed wheel and a silver post. The sprockets cover the hub interface, and the post marking is unreadable. The HPF geometry page gives a 406 mm chainstay length for the competition models. This measurement cannot establish rear hub spacing. [MBK C477 portrait](https://i.servimg.com/u/f19/16/02/76/63/catalo13.png) · [Equipment table, C477 column](https://i.servimg.com/u/f19/16/02/76/63/catalo21.png) · [HPF geometry page](https://i.servimg.com/u/f19/16/02/76/63/catalo12.png).
+
+- **Hubs, 26454 → 3236.** Component 3236 is the D300 set with D031 front and D032 threaded rear. The January 1991 Athena table offers both standard seven-speed hubs (126.5 or 130 mm rear) and seven-speed cassette hubs (130 or 135 mm). Neither gear count nor quick release identifies the set. The nearby FH-00AT record 3237 is an eight-speed rear. Spec 26453 already retains the printed gear range with a NULL link. [January 1991 Athena group and table, scan 3](https://ebykr.com/wp-content/uploads/2026/11/ebykr-campagnolo-catalog-1991-p03.webp).
+- **Seatpost, 26458 → 5736.** Campagnolo’s 1988 Athena group list specifies the 180 mm C0R2 with the 130 mm C0R2-S as an option. Its January 1991 table again gives 180 and 130 mm and pictures two posts without part numbers. The live ranges for the shared C0R2 record (5742) and SP-10AT v2 (5736) overlap in 1990–91. Neither the group name nor the exposed length on the MBK portrait distinguishes them. [April 1988 Athena parts list, scan 9](https://ebykr.com/wp-content/uploads/2026/12/ebykr-campagnolo-athena-brochure-april-1988-p09.webp) · [January 1991 Athena plate](https://ebykr.com/wp-content/uploads/2026/11/ebykr-campagnolo-catalog-1991-p03.webp).
+
+The Super Record name also appears on other builds. A restored Cromor example has Shimano wheels. A Columbus SL owner listing specifies Mavic 500 hubs with Wolber rims. The forum comparison reproduces the same MBK portrait and table. The search found no independent C477 dealer sheet, advert or magazine test identifying the interface or post revision. A C477 wheel assembly number, a published view of the rear mounting, or a legible seatpost code on that build would reopen the respective identification. [Cromor restoration](https://cyclodonia.wordpress.com/2015/09/02/un-mbk-super-record-pour-les-grands-deniveles/) · [Columbus SL specimen](https://www.pedalroom.com/bike/mbk-super-record-33560) · [Catalogue comparison](https://www.velovintageagogo.com/t14772-mbk-super-record-columbus-sl).
+
+Live readback confirmed both exact links. The proposed correction clears the two component IDs and scopes the corresponding NULL overrides to the C477. Both specs retain their existing labels, wording and source. This supersedes the earlier recommendation to retain these two links.
+
 ## MBK Course c.1991 — applied and validated, 2026-11-20
 
 Applied after user approval: source **498**, bikes **1517–1528**,

@@ -34,7 +34,7 @@ Verify bike-spec links using text or identifiable visual evidence in a catalogue
 
 Use the [19 December sample and catalogue pages](.agents/skills/ingest-bike-specs/references/known-catalogs/cross-catalog-notes.md#random-bike-spec-link-audit--2026-12-19) for these checks.
 
-- [ ] Seek a c.1991 MBK C477 parts sheet or published details identifying the Athena rear hub interface and seatpost revision (26454/26458).
+- [ ] Review and apply the scoped unlinks for C477 hub spec 26454 and seatpost spec 26458. Validate live readback and generator mappings. The guarded SQL, generator patch and baseline await approval in `/tmp/mbk-c477-audit.mtOK7l/`. [MBK and Campagnolo evidence](.agents/skills/ingest-bike-specs/references/known-catalogs/motobecane.md#c477-super-record-athena-hubs-and-seatpost--2026-12-19).
 
 - [ ] **1974 Dutch Peugeot hubs (7656, 7669, 7683).** Seek a Dutch parts key for front 18082 and both rear candidates, 18083 (P 10) and 90548 (PA 10 E and PR 10 comparison sheets). Check for Maillard Sport 331.01/334.01 or axles 3110/3162, or a published view identifying the shell on each Dutch build. [Model and market comparison](.agents/skills/ingest-bike-specs/references/known-catalogs/peugeot.md#dutch-1974-hub-numbers-by-model--2026-12-16).
 - [ ] **1989 Peugeot Anjou (Netherlands), wheels (17265/17267).** Check the next Dutch dealer sheet, advert or magazine test of the Simplex/Lee Chi 13–28T build for front and rear hub markings or part numbers and a Helicomatic body or sprocket code (SHF or MH). [Evidence](.agents/skills/ingest-bike-specs/references/known-catalogs/peugeot.md#1989-dutch-anjou-wheel-fitment-review--2026-12-11).
