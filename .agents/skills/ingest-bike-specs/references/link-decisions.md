@@ -604,6 +604,8 @@ Leave the 1981 Rekord 748 stem and front/rear derailleurs (6525/6527/6528) and t
 
 ## Handlebars
 
+- Keep the 1980 French Peugeot PX 10 S handlebar (10195) unlinked as `Atax course dural`. The equipment sheet identifies the maker and material but gives no bend name or number. [PX 10 S catalogue evidence](known-catalogs/peugeot.md#1980-french-px-10-s-handlebar--2026-12-19).
+
 - Keep 1983 Miyata 90 spec **22021** unlinked. Its combined specification names the SC-713 for the drop-bar build and a Northroad bend for the mixte. [Model 90 catalogue table, PDF p. 17](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2083.pdf#page=17).
 
 - Leave 1990 Bianchi Signature 2 spec **6890** unlinked as `ITM Pro`. It is a mountain-bike bar, and the only candidate, 2854 ITM ITALIA-Pro (black), is a road drop bar. [Evidence](known-catalogs/cross-catalog-notes.md#road-ace-and-signature-2-corrections--applied-2026-12-05).

@@ -698,6 +698,14 @@ files passed.
   levers, Maillard 700 hubs and pedals, Maillard Normandy 6-speed and wing-nut hubs, generic French cells.
 - Regression: all 49 other catalogues' link counts unchanged.
 
+### 1980 French PX 10 S handlebar — 2026-12-19
+
+The PX 10 S column specifies “Guidon course Atax, cintre dural” and then describes the forged, anodised stem and recessed expander. Those latter details describe the stem. Neither the text nor its brake photograph identifies the handlebar bend. The nearby bicycle portraits are captioned PY 10 S and PV 10. [PX 10 S equipment sheet](https://www.bikeboompeugeot.com/Brochures%20France/Peugeot%201980%20France%20Brochures/Peugeot_1980_French_Sport_Course_Brochure_PXPVPKText_BikeBoomPeugeot.JPG) · [1980 French brochure index and portraits](https://www.bikeboompeugeot.com/Brochures%20France/Peugeot%201980%20France%20Brochures/Peugeot%201980%20France%20Brochures.htm).
+
+The [Peugeot spare-parts index, p. 3](https://www.bikeboompeugeot.com/Master%20Catalogs/Master%20Catalogue%201974/Peugeot%201974%20Master%20Catalog%20Ed.%202-6/Peugeot%20Pieces%20Detachees%20Bicyclettes%20Editions%20Tables%20Des%20Matieres%20Spreadsheet.pdf#page=3) lists PX 10 and PX 10 L without a PX 10 S entry. The [Philippe catalogue review](../../../ingest-component-catalog/references/known-catalogs/atax.md) distinguishes the Franco Belge 354 and Franco Italia 352. It gives no Peugeot fitment. A [FrenchWheels specimen](https://www.frenchwheels.com/shop/velos-de-course/velos-de-course-peugeot/velo-de-course-peugeot-px10s-nacre/) describes a Professionnel bar, but also lists a Spidel crank and Maillard 700 hubs where Peugeot prints Stronglight 106 and Peugeot Trophy. That listing cannot identify the original bar on the catalogue build.
+
+Restored spec 10195 on bike 571 (source 249) from `Atax Philippe Franco Belge 354 course dural` (2901) to the CSV wording `Atax course dural`. Live readback confirmed one handlebar spec with that wording and a NULL component link. The approved update affected one row and zero on rerun. Across 25,944 specs in 127 catalogues, the generator comparison reproduced the 14 pre-existing differences.
+
 ## 1981 Peugeot — `1981_peugeot_spec.csv` (FR, data_source 251: 29 bikes, 428 specs, 69 linked) and `1981_peugeot_ch_spec.csv` (CH, data_source 252: 1 bike, 15 specs, 1 linked)
 
 - Source: https://labibleduvelocataloguespeugeot1.blogspot.com/p/peugeot-1981.html (38 images named
@@ -1472,7 +1480,7 @@ generator/live comparison is unchanged from its baseline.
   type`, `Dural course` and `Aluminium race bend` bar (55 specs) and the
   1974–76 PX 60 `Philippe Dural` (3, no model in any edition) are **unlinked**.
   The only basis for them was the assumption that Peugeot's unbranded French
-  bends are Philippe's.
+  bends are Philippe's. The [1980 French PX 10 S review](#1980-french-px-10-s-handlebar--2026-12-19) supersedes the 354 attribution for that bike.
 - **Unlinked, ambiguous:** 1979 `Maillard (dural) large flange quick
   release` hubs (3391 oblong-hole Normandy vs 8138 Normandy large-flange Q/R
   and 3393 700 Professional). Also `Super Champion … dural` rims (Competition

@@ -6813,7 +6813,7 @@ const PEUGEOT_NAMED_FITMENTS = [
   ['1980 Peugeot (NL) catalogue', 'Handlebars', 'Atax race bend, 420 mm', 'Atax Philippe Franco Belge 354 race bend, 420 mm', 2901, ['PX 18 MC']],
   ['1980 Peugeot (NL) catalogue', 'Handlebars', 'Atax race bend, 420 mm', 'Atax race bend, 420 mm', null, ['PL 8 M']],
   ['1980 Peugeot (NL) catalogue', 'Shifters', 'Simplex SLJ', 'Simplex SLJ', null, ['PY 10 LC']],
-  ['1980 Peugeot catalogue', 'Handlebars', 'Atax course dural', 'Atax Philippe Franco Belge 354 course dural', 2901, ['PX 10 S']],
+  ['1980 Peugeot catalogue', 'Handlebars', 'Atax course dural', 'Atax course dural', null, ['PX 10 S']],
   ['1980 Peugeot catalogue', 'Handlebars', 'Course', 'Course', null, ['PV 10', 'PK 10', 'PKN 13', 'PF 10', 'PBN 10']],
   ['1980 Peugeot catalogue', 'Handlebars', 'Course', 'Atax Franco Italia 352 course', 2897, ['PKN 10', 'PFN 10']],
   ['1980 Peugeot catalogue', 'Handlebars', 'Course dural', 'Course dural', null, ['P60M']],
