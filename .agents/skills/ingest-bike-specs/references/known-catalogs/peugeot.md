@@ -1379,6 +1379,10 @@ found no matching build sheet or advert. [Het Fietsenstation 3697](https://fiets
 is a three-speed women's bike. Live specs **17265** and **17267** on
 bike **1017** still match the Dutch CSV and retain NULL links.
 
+**Dutch dealer literature, 2026-12-19.** The Dutch catalogue names Vanderhulst Nederland B.V., Wageningselaan 10, Veenendaal, beneath the blank dealer stamp panel. This gives an imprint and address for identifying a Dutch dealer sheet. A search under the company name and address found no 1989 Anjou parts list. The separately indexed 36-page 1989 dealer catalogue is the US edition. Its last page gives the Cycles Peugeot USA warranty and Carlstadt, New Jersey headquarters. [Dutch back cover](https://www.peugeotshow.com/1989nl/1989nl_32.jpg) · [1989 dealer catalogue, PDF p. 36](https://www.bikecatalogs.com/download/3891#page=36).
+
+The Anjou row on Dutch p. 30 specifies quick-release Helicomatic hubs and a 13–15–17–21–24–28T freewheel. Page 9 names Maillard among suppliers for the sport range, but the Anjou photograph shows no legible hub or sprocket code. Live readback under source 320 confirmed the catalogue values and NULL component IDs for hubs 17265 and freewheel 17267. [Dutch wheels table](https://www.peugeotshow.com/1989nl/1989nl_30.jpg) · [Sport range text and Anjou drivetrain](https://www.peugeotshow.com/1989nl/1989nl_09.jpg).
+
 ## 1989 Peugeot (FR) — `1989_peugeot_fr_spec.csv` (FR, data_source 321: 23 bikes, 435 specs, 81 linked)
 
 - **Dauphine brake transcription, 2026-12-08.** The PH 50 Z row gives Altenburger S3 alloy side-pull brakes with double-lever racing grips. Hand rests are printed for the adjacent P 80 Z Anjou. Removed the copied words from spec **17733** and the matching CSV cell. Readback verified the in-place correction, with the component link still NULL pending a qualifying S3 parts source. [French Randonneur table](https://www.peugeotshow.com/1989fr/1989fr_spec2.jpg) · [Altenburger reconciliation](../../../ingest-component-catalog/references/known-catalogs/altenburger.md#applied-changes-and-validation).
