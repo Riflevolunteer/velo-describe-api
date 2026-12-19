@@ -130,6 +130,16 @@ its baseline.
   Atom pedals and hubs, Normandy hubs, Weinmann Tubular rims, Weinmann Center
   pull No. 144, tyres, Campagnolo 27.2mm seatpost, Huret Luxe as a front.
 
+### 1971 US International DL 170 hubs, saddle and seatpost — 2026-12-19
+
+Bike 524, source 231. The US Carlton folder (form 171 50M) names the three parts in the International column on p. 4. The archive identifies the cover pair as the Professional Mk III and International. The chartreuse bike on the right matches the International colour entry and shows its drivetrain side. [Cover photograph](https://www.kurtkaminer.com/1971raleighcarcat_us_01_lg.jpg) · [Archive caption](https://www.kurtkaminer.com/TH_raleigh_cat_us71carl.html) · [Model table](https://www.kurtkaminer.com/1971raleighcarcat_us_04_lg.jpg).
+
+- **Hubs 9382 → 3260.** The table specifies Record hubs. On the cover, the front wheel shows a broad flange around the axle where the spokes attach. The freewheel partly obscures the rear hub. Raleigh’s US dealer plate gives the corresponding large-flange road pair as 1035A/P and shows the smaller 1034A/P alongside. Retain the existing high-flange Record link. [Enlarged cover](https://ebykr.com/wp-content/uploads/2026/12/ebykr-raleigh-1971-carlton-folder-usa-p01-scaled.webp) · [Dealer plate XVI-8](https://ebykr.com/wp-content/uploads/2026/12/ebykr-raleigh-1971-parts-and-accessories-campagnolo-usa-p09-scaled.webp).
+- **Saddle 9384.** Retained `Brooks Professional` and cleared 5303 (Team Professional with large copper rivets). Raleigh gives the adjacent Professional Mk III a distinct Team Special designation. Rivet size is indistinct on the International cover photo. Reports of small rivets on surviving green and champagne bikes give a lead but cannot establish the factory specification. [Specimen accounts](https://www.sheldonbrown.com/retroraleighs/international.html).
+- **Seatpost 9385.** Restored `Campagnolo 27.2mm` from `Campagnolo Record 1044 27.2mm` and cleared 5749. Raleigh’s dealer plate lists 1044 under IBM 145895, but its diameters jump from 27 to 27.4 mm. The plate does not identify a post for the DL 170, and the cover does not resolve the clamp. Campagnolo also published the 1044/a Superlight in its November 1971 supplement. Neither catalogue establishes the fitted version. [Dealer plate XVI-11](https://ebykr.com/wp-content/uploads/2026/12/ebykr-raleigh-1971-parts-and-accessories-campagnolo-usa-p12-scaled.webp) · [Campagnolo supplement](https://ebykr.com/library/campagnolo-catalogue-16-supplement-1971/).
+
+The approved update affected two rows and zero on rerun. Live readback confirmed NULL links on 9384 and 9385 with the catalogue wording and the Record hub link on 9382. Across 25,944 specs in 127 catalogues, the post-application comparison reproduced the 14 pre-existing differences.
+
 ## 1972 Raleigh (US, inferred) — `1972_raleigh_spec.csv` (7 bikes, 133 specs, 35 linked)
 
 - Source: https://www.sheldonbrown.com/retroraleighs/catalogs/Raleigh-Catalog-1972.pdf

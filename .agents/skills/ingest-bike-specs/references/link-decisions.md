@@ -489,6 +489,8 @@ Leave the 1981 Rekord 748 stem and front/rear derailleurs (6525/6527/6528) and t
 
 ## Seatposts
 
+- The 1971 US Raleigh International DL 170 seatpost (9385) stays unlinked as `Campagnolo 27.2mm`. Raleigh gives no model code. [Catalogue evidence](known-catalogs/raleigh.md#1971-us-international-dl-170-hubs-saddle-and-seatpost--2026-12-19).
+
 - 1991 Bianchi US Axis, Volpe, Peregrine and Sika specs 26511, 26532, 26698 and 26718 retain `SR Tall Cool One` without a component link. The Bianchi catalogue gives the family name only. SR distinguishes TCO and TCO Sport, and the later MTE-315 listing has a specific set of diameters. [Catalogue comparison](../../ingest-component-catalog/references/known-catalogs/sakae-ringyo.md#1994-seatposts--catalogue-reconciliation-2026-11-28).
 
 - 1987 Bianchi Mondiale, corrected table value `Gipiemme Cronosprint anodized` (spec 1133):
@@ -562,6 +564,8 @@ Leave the 1981 Rekord 748 stem and front/rear derailleurs (6525/6527/6528) and t
   unresolved hub identification.
 
 ## Saddles
+
+- The 1971 US Raleigh International DL 170 saddle (9384) stays unlinked as `Brooks Professional`. The cover does not resolve the rivet size. [Catalogue evidence](known-catalogs/raleigh.md#1971-us-international-dl-170-hubs-saddle-and-seatpost--2026-12-19).
 
 - **Vetta Maxi Crosta:** the 1986–87 US Miyata 1000 and Ridge Runner
   saddle specs 18902, 18969, 22276 and 22422 retain their catalogue

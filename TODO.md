@@ -34,7 +34,6 @@ Verify bike-spec links using text or identifiable visual evidence in a catalogue
 
 Use the [19 December sample and catalogue pages](.agents/skills/ingest-bike-specs/references/known-catalogs/cross-catalog-notes.md#random-bike-spec-link-audit--2026-12-19) for these checks.
 
-- [ ] Verify the 1971 US Raleigh International DL 170 hub flange, saddle rivets and seatpost version against a dealer sheet or identifiable published photo (9382/9384/9385).
 - [ ] Check a French PX 10 S equipment sheet or readable sleeve marking for the 1980 Peugeot Atax bar (10195).
 - [ ] Compare the c.1979 Pinarello Treviso front cage and post clamp with the contemporary Gran Sport group specification (25855/25857).
 - [ ] Reconcile Shimano’s FD-Z204 short and GS listings with the HS-titled component 2543 and the 1987 Miyata Trail Runner front spec (22329). Verify the nutted RE-60 rear axle option or qualify the QR hub link for the front wheel (22340).
