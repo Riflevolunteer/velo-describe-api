@@ -7491,6 +7491,8 @@ At that check, three records had specimen corroboration and still needed an inde
 
 #### Procrome MTB and Jade source search — 2026-12-04
 
+**Chromix Plus specimen lead, 2026-12-19.** A modern seller lists [Chromix Corsa Plus](https://www.velosaloon.com/collections/3ttt/products/nos-3-ttt-chromix-corsa-plus-in-size-100mm-and-25-4mm-clampsize-from-the-1990s) with a 22.2 mm quill and 25.4 mm bar clamp; a [second listing from the same seller](https://www.velosaloon.com/collections/25-50/products/nos-3ttt-chromix-corsa-plus-stems-110-130-mm-25-4-mm-clampsize-from-the-1990s) repeats both measurements for three sizes. The indexed seller descriptions were available, but the photographs could not be opened in this check, and the 1990s date and Corsa Plus identification are seller claims. They raise the possibility that 25.4 mm alone does not distinguish MTB 13176 from Corsa Plus 6397; they do not establish the Guylaine stem's exact dimensions or prove the two rows identical. Seek a maker or dated dealer key and inspect marked specimens before merging or changing either row. No database changes.
+
 **3ttt Procrome MTB 12892.** The stem range in the [c. 1991 Mathi catalogue](3ttt.md#3ttt-catalogo--catalogue-mathi-c-1991--rennrad-newsde-forum-post-data_source-id-137), source 137, has no Procrome or Pro Chrome stem. Its `CPRO MTB Procompe` is a handlebar code, not this stem. The road Pro Chrome Corsa in the 1996 and 1999 *Guida* (sources 357 and 353) is the quill stem 6402. Web searches found only a [NOS MTB Pro Chrome listing](https://ebay.com/itm/304456224699) with a 25.4 mm bar clamp for a 1 1/8″ steerer. It gives no date and adds nothing to the specimen lead already recorded. The absence from the c. 1991 range is consistent with a later introduction, but it does not date the model.
 
 **Follow-up, 2026-12-05:** English and Italian searches for dated 1990s MTB Pro Chrome listings found modern sellers, including a [140 mm example](https://www.ebay.com/itm/304263242362) attributed to the 1990s, but no period component listing. Seller dating and materials have not been independently verified or assigned to the Cinelli fitment. Continue the maker or period dealer search; no database changes.
@@ -7652,7 +7654,9 @@ Decisions and limits:
   Plus **6397** is a 22.2 mm quill road stem in 90–130 mm, and Forge Ahead
   Corsa **10159** is the openable road stem in 100–140 mm. Guylaine offers
   its Chromix + and Forge Ahead in 110 and 130 mm for sport and MTB bars.
-  Neither entry prints a clamp or steerer diameter.
+  Neither entry prints a clamp or steerer diameter. The later [Chromix
+  specimen lead](#procrome-mtb-and-jade-source-search--2026-12-04) leaves
+  the Chromix distinction open pending a coded comparison.
 - **Prolight starts in 1994** on the c. 1994 Cinelli Genius Machine and
   Genius Soft Machine specifications, which print `3T Pro Light`
   (specs 20117 and 20135, bike source 378). Both now link to 13174.
