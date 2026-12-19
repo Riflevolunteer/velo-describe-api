@@ -109,10 +109,12 @@ freewheel 18892 or the Crosta saddle, and both stay as recorded above.
   brand that relabelled saddles, possibly made by Selle Italia, but they
   give no model codes. The VeloBase brand-filter URL returned the
   unfiltered list, and no Maxi row was identified.
-- **Leads that would justify another search.** Readable copies of the
-  blocked bikeforums threads, for example through a logged-in session or
-  an archive capture. A Miyata 1986 parts key or a Canadian edition. A
-  1985–87 Vetta or US distributor catalogue with saddle stock codes.
+
+### 1986 1000 owner’s album and rebuilt Pinkbike example — 2026-12-19
+
+The indexed text of Bike Forums thread 956589 preserves jiangshi’s account of a garage-sale bike identified by the owner as a stock 1986 Miyata. In posts 1 and 3 the owner describes a Vetta saddle faded on one side and says the bike matched the catalogue. Those posts give neither a saddle series marking nor a freewheel code. Post 5, dated 4 July 2014, links a photo album after the teardown and rebuild. The index preserves the link label only. The thread returned HTTP 403 on direct access, and Wayback reported no capture for that URL. The album photographs remain unexamined. [Owner’s posts 1, 3 and 5](https://www.bikeforums.net/classic-vintage/956589-1986-miyata-1000lt-questions.html).
+
+The seller in Pinkbike listing 2131673 describes a rebuilt 1986 Miyata 1000 with a Chris King rear hub and an 11–28T ten-speed Ultegra cassette. The parts list omits the saddle. This closes the listing as a lead for the original six-speed freewheel and Maxi Crosta saddle. The owner’s forum album, thread 1207597 and post 20812373 remain specimen leads. [Seller’s build list](https://www.pinkbike.com/buysell/2131673/).
 
 ## Linked/unlinked spec audit — applied 2026-11-30, user approved
 
