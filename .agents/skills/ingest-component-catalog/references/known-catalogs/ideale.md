@@ -81,6 +81,8 @@ The GEFFAC sheet (source 571) specifies foam on elastic cords for the **Idéale 
 
 Keep the steel-mat Elaedy distinct from 5596. Database readback on 18 December 2026 confirmed that 5596 already describes the GEFFAC elastic suspension and has open year bounds. The comparison establishes the catalogue configurations without dating either photographed saddle.
 
+**19 December 2026 insert review.** A live search across the saddle category found no Elaedy 14. On printed p. 9, the Elaedy column gives No. 14 as two-wire and separately lists No. 15 (12732) with coils. The Idéale column gives No. 13 (12730) with leather straps. Use the steel-mat description for the new Elaedy 14, source 570, with open year bounds. The bike-spec search found no Elaedy or Idéale 14 fitment to link and no references to 5596 or 12732.
+
 ### Heavy-duty bicycle saddles in the 1939 Mestre & Blatgé catalogue
 
 The cover dates the Paris dealer catalogue to 1939. Its index on p. 112 separates bicycle saddles (pp. 53–56) from motorcycle saddles (pp. 87–88). The bicycle saddle section runs through p. 55, which gives separate order numbers for the leather and Idéale-Dunlop versions. This resolves the bicycle-use question for the six configurations below. The catalogue establishes an offer for sale in 1939. It supplies neither factory production dates nor original equipment specifications for a particular bicycle. [Cover](https://forum.tontonvelo.com/download/file.php?id=124114&mode=view) · [Saddle listings, p. 55](https://forum.tontonvelo.com/download/file.php?id=124163&mode=view) · [Motorcycle section, p. 87](https://forum.tontonvelo.com/download/file.php?id=124308&mode=view) · [Index, p. 112](https://forum.tontonvelo.com/download/file.php?id=124391&mode=view).
