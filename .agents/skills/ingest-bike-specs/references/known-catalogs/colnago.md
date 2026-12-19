@@ -889,6 +889,12 @@ build sheet or price list, a period magazine test, or a drivetrain close-up
 of a Master MTB that has the Biopace FC-B124 crank and Ambrosio California
 rims and that its seller describes as original.
 
+### 1988 Master IFMA prototype and the TOUR test bike — 2026-12-19
+
+The indexed copy of MTB Timeline’s 1988 Master entry leads to Cult MTB’s gallery of the blue-green IFMA prototype. Direct access to the wiki still returned HTTP 403. The wiki identifies the group as Campagnolo Euclid. The contemporary test reproduced in the gallery gives a different identification for the photographed build. [MTB Timeline, 1988 Master section](https://mtbtimeline.com/wiki/colnago/start) · [Cult MTB gallery and September 1989 issue attribution](https://www.cultmtb.com/Bikes/Colnago-Master-Prototyp-1988/).
+
+In *Radmagazin TOUR*, printed p. 51, the editors say they received the prototype with saddle, Chorus seatpost, stem and handlebar. Its fork bosses took cantilevers, so they waited for the Campagnolo Centaur group to complete the bike. The next page describes the Centaur thumb levers and identifies the production Master Ibex separately. The drivetrain photographs document the magazine’s prototype build. The shifters and derailleurs on the 1988 catalogue’s Shimano AL 11 SIS version (**12817–12819**) still need evidence specific to that retail build. [TOUR p. 51, prototype assembly](https://www.cultmtb.com/.cm4all/uproc.php/0/Colnago%20Master%20Prototyp%201988/CultMTB%20Colnago%20Master%20Prototyp%201988%20_04.jpg) · [Following page, controls and Master Ibex](https://www.cultmtb.com/.cm4all/uproc.php/0/Colnago%20Master%20Prototyp%201988/CultMTB%20Colnago%20Master%20Prototyp%201988%20_05.jpg) · [Colnago retail catalogue, PDF p. 27](https://bikalog.org/api/view/Colnago/1988/colnago-1988.pdf#page=27).
+
 ## AL11 reconciliation — 2026-11-12 (no database changes)
 
 The figures and component dates below reflect the November 12 readback. See
