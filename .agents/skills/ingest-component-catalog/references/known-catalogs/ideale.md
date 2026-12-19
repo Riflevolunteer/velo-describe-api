@@ -81,7 +81,7 @@ The GEFFAC sheet (source 571) specifies foam on elastic cords for the **Idéale 
 
 Keep the steel-mat Elaedy distinct from 5596. Database readback on 18 December 2026 confirmed that 5596 already describes the GEFFAC elastic suspension and has open year bounds. The comparison establishes the catalogue configurations without dating either photographed saddle.
 
-**19 December 2026 insert review.** A live search across the saddle category found no Elaedy 14. On printed p. 9, the Elaedy column gives No. 14 as two-wire and separately lists No. 15 (12732) with coils. The Idéale column gives No. 13 (12730) with leather straps. Use the steel-mat description for the new Elaedy 14, source 570, with open year bounds. The bike-spec search found no Elaedy or Idéale 14 fitment to link and no references to 5596 or 12732.
+**Applied and verified on 19 December 2026.** Added **13220, Elaedy 14 (ladies, cushioned)**, under Tron & Berthet, Saddles, with source 570 and open production dates. On printed p. 9 the Elaedy column gives No. 14 as two-wire and separately lists No. 15 (12732) with coils. The Idéale column gives No. 13 (12730) with leather straps. Live readback confirmed the steel-mat description, search text `Tron Berthet Elaedy 14` and zero linked specs for 13220. The insert affected one row and its rerun affected zero. The generator comparison across 127 loaded catalogues and 25,944 specs matched the pre-insert report exactly. The database quality report returned zero errors. To reverse, check references before removing only 13220 (source UUID `f63157d8-dcb9-4337-9062-d3a4ff6e941d`).
 
 ### Heavy-duty bicycle saddles in the 1939 Mestre & Blatgé catalogue
 
