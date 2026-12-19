@@ -805,6 +805,25 @@ The specs below now link to **7012** `Campagnolo 0104011, Super Record
     derailleur mount for 1986. Live readback confirmed source 142, bike 302,
     spec 5530, `Campagnolo Super Record` linked to 2313. Its mount remains
     unverified. Source 285 independently supports 7012 on 1987 spec 13130.
+  - **Factory scan and Verdellese team bike, 2026-12-19.** The embedded images
+    around p. 9 on the La Bible du Vélo mirror still returned 404. Colnago’s
+    Master Krono archive supplies the correct 1986 p. 9 at **1685 × 1291**.
+    The page uses one photograph for the Super Record and C-Record 180 builds
+    and allows straight or shaped seat tubes. At the front changer the print
+    dots are visible, but neither the path of clip 7182025 around the tube nor
+    the fixing screw seated against a frame boss can be resolved. This scan
+    leaves the mount on **5530** unverified.
+    [La Bible du Vélo mirror](https://labibleduvelocataloguescolnago1.blogspot.com/p/colnago-1986.html) ·
+    [Colnago’s Master Krono catalogue scan](https://a.storyblok.com/f/263970/1685x1291/e78b3952d7/1986catalog10.jpg).
+
+    Cicli Corsa Classico’s sheet **BC109**, reproduced in 2015, identifies a
+    54 cm shaped-tube Master Krono as a 1986 bike with a Super Record front
+    derailleur. The seller describes it as a custom Verdellese team bike.
+    The sheet gives no mount type, and the drive-side photograph leaves
+    the attachment indistinct. This specimen cannot settle the retail fitment.
+    [Seller’s account](https://velofinds.wordpress.com/2015/06/10/its-raining-bici-cronos/) ·
+    [BC109 technical sheet](https://velofinds.wordpress.com/wp-content/uploads/2015/06/bc109_colnago_master_krono.jpg) ·
+    [Drive-side photograph](https://velofinds.wordpress.com/wp-content/uploads/2015/06/ctt_57.jpg).
 - The shared Super/Superissimo complete-bike portrait (1987 scan 17) is too
   small to show the mount. The frameset text settles it without the portrait.
 
