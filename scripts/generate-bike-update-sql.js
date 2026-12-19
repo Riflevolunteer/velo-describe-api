@@ -6671,6 +6671,10 @@ function isGeniusStrada(catalogue, bikeTitle) {
 // The CSV retains the catalogue cell. These scoped identifications add the
 // documented model to the stored spec without changing the printed source.
 const MAKER_SPEC_IDENTIFICATIONS = {
+  '1983 Raleigh catalogue': [
+    // Accept both CSV transcriptions and guard the original live row on import.
+    { bikeTitle: 'Winner 5 & 10', label: 'Front Derailleur', printed: 'Huret Eco', value: 'Huret Eco (10-speed only)', id: null, acceptQualifiedValue: true },
+  ],
   '1988 Bianchi catalogue': [
     // Both C-4 discs bear the marking. The specimen for 6951 documents the front wheel.
     { bikeTitle: 'C-4 Project', label: 'Wheelset', printed: 'Ambrosio disc wheels', value: 'Ambrosio by Logos front disc wheel with matching rear disc', id: 6951 },
@@ -7587,9 +7591,10 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
   const isLabel = (spec, names) => names.includes(spec.label.trim().toLowerCase());
   for (const spec of specs) {
     const identification = MAKER_SPEC_IDENTIFICATIONS[spec.catalogue]?.find((entry) =>
-      entry.bikeTitle === spec.bikeTitle && entry.label === spec.label && entry.printed === spec.valueText);
+      entry.bikeTitle === spec.bikeTitle && entry.label === spec.label &&
+      (entry.printed === spec.valueText || (entry.acceptQualifiedValue && entry.value === spec.valueText)));
     if (identification) {
-      spec.printedValueText = spec.valueText;
+      spec.printedValueText = identification.printed;
       spec.valueText = identification.value;
       spec.matched = identification.id === null ? null : { component_id: identification.id };
       continue;

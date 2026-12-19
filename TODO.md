@@ -34,7 +34,6 @@ Verify bike-spec links using text or identifiable visual evidence in a catalogue
 
 Use the [19 December sample and catalogue pages](.agents/skills/ingest-bike-specs/references/known-catalogs/cross-catalog-notes.md#random-bike-spec-link-audit--2026-12-19) for these checks.
 
-- [ ] Qualify the 1983 Raleigh Winner front derailleur (5008) for the ten-speed build in the CSV, generator output and live spec.
 - [ ] Seek a Raleigh HR parts cross-reference or a published view identifying the 1985 Teton rear derailleur (3625).
 - [ ] Verify the 1971 US Raleigh International DL 170 hub flange, saddle rivets and seatpost version against a dealer sheet or identifiable published photo (9382/9384/9385).
 - [ ] Check a French PX 10 S equipment sheet or readable sleeve marking for the 1980 Peugeot Atax bar (10195).

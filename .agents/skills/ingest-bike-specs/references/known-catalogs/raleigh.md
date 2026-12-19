@@ -1,6 +1,12 @@
 # Raleigh catalogs processed so far
 
 
+## 1983 Winner front derailleur — 2026-12-19
+
+The British *Racers* catalogue shows the Winner double on p. 14. The Winner column on p. 15 gives a 52/42T double for ten speeds, a 48T single for five speeds and a 46T single for the 47 cm five-speed. The photograph establishes a front changer on the double. The Custom A inset shows the outer cage from the drive side beside the chainring guard. Neither view identifies the inner spring push plate. Raleigh names the Eco gear family. Huret lists the regular Club II front (2379) and the S.P.P. version (8796). This qualifies the original audit finding for the ten-speed as well. [Raleigh, pp. 14–15](https://www.jordan-maynard.org/wp-content/uploads/2019/09/Raleigh-catalogue-1983-Racers-V-CC-Library.pdf#page=14) · [Huret, 1978, pp. H7–H8](https://www.disraeligears.co.uk/site/huret_accessoires_cycles_cyclomoteurs_motos_-_1978.html).
+
+**Applied and verified.** Spec **5008** on bike **263**, source **133**, changed from `Huret Eco` linked to **8796** to `Huret Eco (10-speed only)` with a NULL component ID. Readback found one front and one rear spec. Rear **5009** still links to **4399**, and both retain source **133**. The guarded update affected one row and zero on replay. The original and corrected CSVs generate the qualified front spec and guard both wordings against duplicate insertion. Across 25,944 compared specs, all 14 pre-existing generator differences matched the baseline. The integrity report returned zero errors and all 14 tests passed.
+
 ## 1987 Road Ace 12 cluster and chain — applied 2026-12-05
 
 Cluster spec **8718** moved from MF-6208-6 2218 to CS-6208-6 **7563**: p. 14 prints `Shimano 600EX Cassette`. Chain spec **8717** was cleared from CN-UG20 7450: the page prints `Black/Silver`, which fits CN-6208 7232 or CN-6120 7473. This supersedes the 2218 and 7450 picks in the 1987 section below. The 1983 Road Ace 12 chain spec 4660 keeps 7450 pending the same review. [Evidence, validation and reversal](cross-catalog-notes.md#road-ace-and-signature-2-corrections--applied-2026-12-05).
