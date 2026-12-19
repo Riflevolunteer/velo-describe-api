@@ -132,3 +132,9 @@ quality report: zero errors, 2,071 review findings (1,689 incomplete dates,
 328 linked date conflicts, 35 broad freewheel labels, 19 descriptions at limit),
 matching the prior recorded baseline. Task SQL, downloads, renders and snapshots
 were removed after validation; source URLs and pages above retain the evidence.
+
+## Component description review, 19 December 2026
+
+Reviewed all 25 records under Tange (brand 57). The descriptions for 179–180, 3139–3146, 3148, 3150–3154 and 3155 repeat the title before the country and specifications. For 3152 and 3155 the prefix uses the older Seiki spelling documented in the brand merge above. The proposed edits retain Japan, distinguish measured, specified and average weights, and keep the JL-401S bearing exclusion, the Falcon FL250C weight qualifier, both Raleigh MA-60 aliases and the LV-11 finish and historical weight. Only the country follows the title on 3140, 3151, 3154 and 3155.
+
+Keep the title of 179, which identifies an individual bottom bracket spindle. Unit Hanger (9558) is the name of the complete assembly in source 271. The edits require no change to either title. The reviewed SQL checks the existing title, description, brand and source on each row.
