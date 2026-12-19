@@ -170,6 +170,19 @@ The pages name no Elaedy saddle and no Idéale 80, 320 or 325. Before the change
 - **Italian copy of the spare-parts list.** The registrostoricocicli.com link given in [thread 21035](https://forum.tontonvelo.com/viewtopic.php?t=21035) returns 404. The forum PDF behind source 631 remains the copy.
 - **Gallica.** A scripted full-text query for Norex returned Gallica's browser challenge. The search was left there. *L'Officiel du cycle* can still be searched in a browser for Norex, Nortex and Franceix.
 
+### Norex and Franceix in the 1963 Anglo-Continental catalogue
+
+The Ron Kitching distributor catalogue dates itself to 1963. Printed pp. 19–20 (scans 21–22) distinguish the UK sports saddles by their side flaps and give dimensions for the two grades of No. 52. The inside cover names companion price lists AC/FAC (British wholesalers), AC/OE (British cycle makers) and AC/EXP (export). A numbered entry in one of these could identify the two unnumbered sports models. [Dated inside cover](https://ebykr.com/wp-content/uploads/2026/12/ebykr-1963-ron-kitching-catalogue-p02.webp) · [Sports range, p. 19](https://ebykr.com/wp-content/uploads/2026/12/ebykr-1963-ron-kitching-catalogue-p21.webp) · [Record and Professional, p. 20](https://ebykr.com/wp-content/uploads/2026/12/ebykr-1963-ron-kitching-catalogue-p22.webp).
+
+| Entry | What distinguishes the photographed specimens |
+| --- | --- |
+| Norex, 11¼ × 6⅜ in (about 286 × 162 mm), perforated flaps | The [plain-skirt Norex 38, 5672](https://velobase.com/CompImages/Saddles/1CE3459B-EA82-428C-9296-A8004F6492CB.jpeg) lacks the side perforations. The [drilled 38, 5673](https://velobase.com/CompImages/Saddles/D14BE8C7-1B21-40B2-9F51-74D97CF65AFF.jpeg) has them. Page 19 gives no Norex number. The [earlier maker table, p. 6](https://forum.tontonvelo.com/download/file.php?id=407170&mode=view) gives 270 × 150 mm for **Nortex** 38 with a No. 1 clamp. Neither source equates the two names. |
+| Franceix and Sport 41 | Franceix has plain tan flaps and no number in the table. Sport 41 has perforated flaps and its illustration carries the Idéale name. The [Franceix 41, 5584](https://velobase.com/CompImages/Saddles/62EF9337-B1BF-4A34-9B0F-563049FCAE50.jpeg) has a numbered Franceix stamp and plain flaps. The [Idéale 41 Sports, 5613](https://velobase.com/CompImages/Saddles/06A64264-C7AC-4CC4-8FCD-FFA0122CCF7A.jpeg) also has plain flaps. Its three holes run along the top. Neither specimen matches the stated Sport 41 flap treatment. The number of the 1963 Franceix and its relationship to the earlier Elaedy/Nortex 41 remain open. |
+| Course 44 | The illustration shows an Idéale 44 side stamp and perforations. The [5617 top](https://velobase.com/CompImages/Saddles/E56746EE-DE18-4766-A174-FC40DE4D924F.jpeg) has both and a separate Type Benelux stamp behind the three top holes. The [5585 side stamp](https://velobase.com/CompImages/Saddles/65A9D764-8ACB-477D-9F38-4DCD6F2E5E6F.jpeg) names Tron & Berthet. Page 19 gives no Benelux designation, so it supports a closer visual comparison with 5617 without establishing that model suffix or identifying the earlier 44. |
+| Record 52 and Professional 52 | Page 20 gives both the same 11¼ × 6 in size, plain flaps and removable steel spring with one rear attachment. The text identifies waterproofing as the Professional treatment. Its underside drawing leaves the top-hole patterns of 5625/5626 unresolved. This corroborates the postwar grade distinction. The earlier 290 mm 52 and 52 Spéciale still lack a maker reference connecting them to the later names. |
+
+Read-only comparison, 2026-12-19. Live readback confirmed the two Norex 38 rows and the separate Franceix, Idéale and Tron & Berthet records. No dates, identities or links changed.
+
 ## Undated Tron & Berthet / GEFFAC range sheet — review 2026-11-25
 
 [Range sheet](https://ebykr.com/library/ideale-range-sheet-series-cyclo-route-and-enfant-issued-through-geffac/), [original scan](https://ebykr.com/wp-content/uploads/2026/03/ebykr-1977-tron-berthet-ideale-saddles-geffac-1-2700px-scaled.webp), one French maker page. The sheet prints no year; Ebykr attributes it to the 1970s from context and postcode, while the image filename says 1977. Neither is a printed or established year. It lists cyclomotor 125/25/50 and child seat Tan-Sad; bicycle No.22 Souple, men's 4 and ladies' 6 (both also offered as Norex), ladies' TB 14, heavy-duty 301/303, and Maxi-Mousse 02/03/03 quilted; children's 28/30/27/130 and moped entries are outside this review. The maker's picture of No.4 bears a Franceix badge. Do not transfer standard-grade weights/material to Norex variants, infer year bounds, or equate early Nortex and later Norex by number.
@@ -178,7 +191,7 @@ The pages name no Elaedy saddle and no Idéale 80, 320 or 325. Before the change
 
 The specimen follow-up below covers Idéale 4 5610, Franceix 4 5583, Idéale 6 5638, Norex 4/6 5675/5676 and No. 27 5606. No.301/303 heavy-duty applications are not automatically assumed to be bicycle-only.
 
-The model guide refers to 1955 and 1963 Ron Kitching pages whose full scanned range remains unlocated.
+The model guide also cites a 1955 Ron Kitching page. For the recovered 1963 edition, see the [Anglo-Continental saddle comparison](#norex-and-franceix-in-the-1963-anglo-continental-catalogue).
 
 ### GEFFAC No. 27, No. 4 and No. 6 specimen follow-up — 2026-11-28
 
