@@ -1044,6 +1044,8 @@ See [validated catalogue evidence](known-catalogs/pinarello.md#circa-1990-catalo
 
 ### MBK Course c.1991 ingestion — applied 2026-11-20
 
+Keep the C477 Athena hub and seatpost specifications (26454 and 26458) unlinked until model-specific evidence identifies the rear hub interface or the seatpost revision, respectively. [C477 evidence and live readback](known-catalogs/motobecane.md#c477-super-record-athena-hubs-and-seatpost--2026-12-19).
+
 The [applied catalogue-wide review of 2026-11-29](known-catalogs/motobecane.md#mbk-course-c1991-catalogue-wide-link-review--2026-11-29)
 links the later-loaded RT00 derailleurs and the 300EX pedals, and records
 the applied provisional links and the corrected 190 BE transcription.

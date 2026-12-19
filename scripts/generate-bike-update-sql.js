@@ -1837,7 +1837,7 @@ const COMPONENT_OVERRIDES = {
     // c.1991 MBK Course: explicit table identities; no date expansion.
     "shimano 1055 quick release": [{ bike: "C387 Mirage Pro", from: 1991, to: 1991, id: 3527 }],
     "shimano rx 100 quick release": [{ bike: "C227 Mirage", from: 1991, to: 1991, id: 3579 }],
-    "campagnolo athena quick release": [{ bike: "C477 Super Record", from: 1991, to: 1991, id: 3236 }],
+    "campagnolo athena quick release": [{ bike: "C477 Super Record", from: 1991, to: 1991, id: null }], // Both standard and cassette hubs accept seven speeds.
     "campagnolo croce d'aune quick release": [{ bike: "C977 Record Max", from: 1991, to: 1991, id: 3251 }],
     'shimano new 105': [{ from: 1988, to: 1988, id: 3524 }], // MBK 1988 (FR) catalogue, spec table photo 9; see known-catalogs/motobecane.md. HB-1050 freewheel hubs (table lists a 6-speed freewheel).
     'aris new success': [{ from: 1988, to: 1988, id: 3509 }], // MBK 1988 (FR) catalogue, spec table photo 9; see known-catalogs/motobecane.md. Sachs-Maillard New Success, as the 1987/1989 Peugeot Savoie.
@@ -5205,7 +5205,7 @@ const COMPONENT_OVERRIDES = {
     ],
     'atax alloy': [{ bike: 'Cosmic', from: 1989, to: 1989, id: null }], // 1989 Peugeot (NL): maker and material only; 8528 is a specific 1982 pillar. See cross-catalog notes 2026-11-20.
     // c.1991 MBK Course: explicit table identities; no date expansion.
-    "campagnolo athena alloy with saddle clamp": [{ bike: "C477 Super Record", from: 1991, to: 1991, id: 5736 }],
+    "campagnolo athena alloy with saddle clamp": [{ bike: "C477 Super Record", from: 1991, to: 1991, id: null }], // The C477 table gives no seatpost revision.
     // 1985 Pinarello: printed 4000F group; Montello offers two alternative groups.
     'campagnolo super record 4000f pantograph': [{ bike: 'Super Record Special', from: 1985, to: 1985, id: 5761 }],
     'campagnolo super record 4000f or record pantograph': null,
