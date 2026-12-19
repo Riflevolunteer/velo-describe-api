@@ -979,6 +979,8 @@ Synchro count. Seek a build list or clear original stack before selecting a
 speed. X4's finish alone cannot confirm the six-speed **2168** link either.
 See the [Regina comparison](../../../ingest-component-catalog/references/known-catalogs/regina.md#bx-and-first-synchro--2026-12-16).
 
+**Source follow-up, 2026-12-19:** A [rider's account of a 1987 X4 team bike](https://velo-aficionado.squarespace.com/blog/1987-bianchi-columbus-slx-campagnolo-c-record) lists a silver Regina CX with six sprockets, 12–19T, and says sprockets were swapped for racing. A [related restoration account](https://veloaficionado.com/blog/when-the-new-dog-digs-up-the-old-dog-part-6) describes a seven-speed CXS for an X4 and discusses replacement parts; it is not a factory build sheet. The team equipment and changed sprockets do not establish the US retail X4's 13–23T stack, and neither source resolves the BX Synchro counts. Retain the existing holds and seek a US build sheet or original retail-bike rear-wheel detail. No database changes.
+
 Readback verified all five corrected values and NULL links with the original
 spec IDs, source 46 and label 36. The generator now holds these five 1987
 fitments unlinked. The explicit six-speed 1985 Japanese and c. 1986 German
