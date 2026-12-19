@@ -282,6 +282,10 @@ Champion Alpine 700C (12926) on a photographed decal match. The T430-marked rim 
 different decal. [Catalogue and maker evidence](known-catalogs/miyata.md#fitments-to-hold)
 · [Original-part photos and validated links](known-catalogs/miyata.md#912-original-part-photo-follow-up--2026-12-01).
 
+## 1987 Miyata nutted rear hubs
+
+For Sky Runner, Terra Runner and Trail Runner, retain the printed rear RE-60 wording with a NULL link. Sansin lists RE-60 as quick release and assigns the nutted hub a separate RX-60 code. Miyata specifies a rear nut without identifying the RX model. [Hub and axle evidence](known-catalogs/miyata.md#1987-us-trail-runner-front-derailleur-and-hub-axles--2026-12-19).
+
 ## Miyata Team hub, Model 90 lever and Sport 10 freewheel
 
 Leave the 1983 Team Miyata hub (21800) and Model 90 lever (22017) unlinked. A published view of the rear flange or a published identification of the main lever on the specific bar configuration would distinguish the variants. Retain the 1986 Sport 10 freewheel (19113) on the Perfect 6-Speed family (7813). Keep the PT-coded specs 21970, 21990, 22010 and 22310 unlinked pending a manufacturer or dealer cross-reference. [Fitment decisions and sources](known-catalogs/miyata.md#us-team-90-912-and-sport-10-fitment-decisions--2026-12-07).

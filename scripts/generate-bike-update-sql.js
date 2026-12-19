@@ -910,8 +910,8 @@ const COMPONENT_OVERRIDES = {
     ],
     'shimano deore xt gs': [{ from: 1986, to: 1986, id: 2497 }], // FD-M700 (printed "Deore XT-GS")
     'shimano z 202': [{ bike: '112', from: 1987, to: 1987, id: 2542 }, { bike: '100', from: 1987, to: 1987, id: 2542 }, { bike: '90', from: 1985, to: 1985, id: 2542 }, { bike: 'Street Runner', from: 1985, to: 1985, id: 2542 }, { from: 1986, to: 1986, id: 2542 }], // FD-Z202-HS
-    'shimano z 204': [{ bike: '312', from: 1987, to: 1987, id: 2543 }, { bike: '110', from: 1985, to: 1985, id: 2543 }, { from: 1986, to: 1986, id: 2543 }], // FD-Z204-HS
-    'shimano z 204 gs': [{ bike: 'Terra Runner OR', from: 1985, to: 1985, id: 2543 }, { bike: '210', from: 1985, to: 1985, id: 2543 }, { from: 1986, to: 1986, id: 2543 }], // FD-Z204-HS
+    'shimano z 204': [{ bike: '312', from: 1987, to: 1987, id: 2543 }, { bike: '110', from: 1985, to: 1985, id: 2543 }, { from: 1986, to: 1986, id: 2543 }], // FD-Z204 / FD-Z204-GS
+    'shimano z 204 gs': [{ bike: 'Terra Runner OR', from: 1985, to: 1985, id: 2543 }, { bike: '210', from: 1985, to: 1985, id: 2543 }, { from: 1986, to: 1986, id: 2543 }], // FD-Z204 / FD-Z204-GS
     'shimano z 206 gs': [{ bike: '610', from: 1985, to: 1985, id: 2544 }, { from: 1986, to: 1986, id: 2544 }], // FD-Z206-HS
     'suntour new cyclone': [{ bike: '710', from: 1985, to: 1985, id: 2629 }, { from: 1986, to: 1986, id: 2629 }], // FD-3300, the 1984-85 new Cyclone
     'suntour seven': [{"bike":"Nomade 2","from":1981,"to":1981,"id":2641},{ bike: 'Sport-10', from: 1984, to: 1984, id: 2641 }, { from: 1986, to: 1986, id: 2641 }], // FD-1400, Seven
@@ -1213,7 +1213,7 @@ const COMPONENT_OVERRIDES = {
     // 1985 Raleigh (Sheldon Brown scan).
     'suntour "seven"': 2641, // SunTour Seven
     'shimano model 105': 2466, // Shimano FD-A105, 105 Golden Arrow (1983-86)
-    'shimano z204': 2543, // Shimano FD-Z204-HS
+    'shimano z204': 2543, // Shimano FD-Z204 / FD-Z204-GS
     'shimano z206': 2544, // Shimano FD-Z206-HS, Z-Series
     'shimano deore xt': [{ from: 1994, to: 1994, id: 2503 }, { bike: "VTT 4 L 'Alpine Express'", id: 2499 }, { bike: "Europe Express", from: 1989, to: 1989, id: 2499 }, { to: 1989, id: 2497 }, { from: 1990, to: 1993, id: 2501 }], // FD-M700 (1983-86) / 1990 Bianchi: FD-M735
     'suntour cyclone mkiii': 2629, // SunTour FD-3300, Cyclone (No. 61 / 62)
@@ -1885,7 +1885,6 @@ const COMPONENT_OVERRIDES = {
       { bike: 'PX', from: 1986, to: 1986, id: 12933 },
       { bike: 'PX 10', from: 1987, to: 1987, id: 12933 },
     ],
-    'sansin re 60 sealed (f) qr (r) nut': [{ bike: 'Sky Runner', from: 1987, to: 1987, id: 9003 }, { bike: 'Terra Runner', from: 1987, to: 1987, id: 9003 }, { bike: 'Trail Runner', from: 1987, to: 1987, id: 9003 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano new deore xt qr': [{ bike: 'Ridge Runner', from: 1987, to: 1987, id: 3550 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'sansin re 60 sealed qr': [{ bike: '615 GT', from: 1987, to: 1987, id: 9003 }, { bike: '215 ST', from: 1987, to: 1987, id: 9003 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
     'sansin ce 60 sealed retention snap (f) qr (r) nut': [{ bike: 'Valley Runner', from: 1987, to: 1987, id: 9007 }], // 1987 Miyata: printed component; see known-catalogs/miyata.md.
@@ -7453,6 +7452,16 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
               rowSpecs.push(
                 { ...source, label: 'Front Brake', matched: { component_id: 983 } },
                 { ...source, label: 'Rear Brake', matched: null }
+              );
+              continue;
+            }
+            if (filename === '1987_miyata_spec.csv' && label === 'Hubs' &&
+              ['Sky Runner', 'Terra Runner', 'Trail Runner'].includes(title) &&
+              part.valueText === 'SANSIN RE-60 Sealed (F) Q.R. (R) NUT') {
+              // Miyata p. 28 specifies a nutted rear. Sansin lists the RE-60 as QR.
+              rowSpecs.push(
+                { label: 'Front Hub', rawLabel: labels[i], valueText: 'SANSIN RE-60 Sealed (F) Q.R.', matched: { component_id: 9003 } },
+                { label: 'Rear Hub', rawLabel: labels[i], valueText: 'SANSIN RE-60 Sealed (R) NUT', matched: null }
               );
               continue;
             }

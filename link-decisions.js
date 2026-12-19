@@ -26,6 +26,11 @@ const y = (year) => ({ from: year, to: year })
 const MBK88 = 'mbk-catalogue-1988-fr--applied-link-review-2026-11-20'
 const colnagoOem = { reason: 'User declined a catalogue-specific Colnago component record', ref: at('colnago-specific-oem-specs') }
 const REVIEWED_UNLINKED = [
+  ...['Sky Runner', 'Terra Runner', 'Trail Runner'].map(bike => ({
+    label: 'Rear Hub', value: 'SANSIN RE-60 Sealed (R) NUT', bike, ...y(1987),
+    reason: 'Sansin lists RE-60 as quick release and Miyata gives no RX code for the nutted rear',
+    ref: at('1987-miyata-nutted-rear-hubs'),
+  })),
   { label: 'Rear Hub', value: 'Shimano 105 Q/R', bike: 'Royal', ...y(1989), reason: 'both 105 freehubs take the printed six-speed cassette', ref: at('raleigh-uk-touring-bikes') },
   { label: 'Rear Brake', value: 'Shimano Deore XT Linear Response', bike: 'Signature 2', ...y(1990), reason: 'rear cantilever and U-II both support Linear Response', ref: at('bianchi-signature-2-brakes-headset-and-pedals') },
   { label: 'Brakes', value: 'Universal ART. 130/131', bike: 'Super Turismo', ...y(1981), reason: '130 and 131 identify alternative front calipers', ref: at('1981-bianchi-universal-brake-codes-reviewed-2026-11-17') },
