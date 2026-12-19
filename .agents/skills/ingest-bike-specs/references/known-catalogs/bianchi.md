@@ -1536,6 +1536,12 @@ Live readback confirmed `Campagnolo Super Record`, source 263, bike 721,
 spec 12484, with a NULL component link. [Wool Jersey PDF lead](https://www.bikeforums.net/classic-vintage/576336-bianchi-rekord-745-restoration.html) ·
 [Postimage repost lead](https://www.bikeforums.net/classic-vintage/945576-vintage-bianchi.html).
 
+#### Barcellona print catalogue and restoration comparison — 2026-12-19
+
+The seller of item **860169924003** identifies a 1978 Italian bicycle and moped catalogue published by Edoardo Bianchi S.p.A. in Treviglio. Its indexed description gives no model list, and no interior photograph was available to check. Confirm that the copy includes **00.4.02 Specialissima “Barcellona” con materiali al titanio** before seeking a scan of the drivetrain. The factory page’s text groups the front and rear derailleurs under Campagnolo Super Record. The available 960 px image does not resolve the outer cage holes. [Print catalogue listing](https://www.ebay.it/itm/860169924003) · [Factory catalogue, second image](https://labibleduvelocataloguesbianchi.blogspot.com/p/bianchi-1978.html).
+
+Troppe Bici’s drive-side photograph shows a silver front derailleur linkage and a continuous outer cage on a bike the author dates to 1976 and credits to a G.S. Modena restoration. It provides a comparison with the solid-cage candidate 2297. The gallery shows the restored bicycle and its details without reproducing the period catalogue cited in the text. A Rennrad-News post also links an Italian 1978 catalogue formerly hosted at `members.jcom.home.ne.jp/the-bianchi/1978%20catalog%20italian.htm`. The archive index returned no successful captures for that path prefix. Live readback confirmed bike **721**, source **263**, spec **12484** retains `Campagnolo Super Record` with a NULL component link. [Restoration account](https://www.troppebici.it/bianchi-corsa-mod-barcellona-1976/) · [Drive-side photograph](https://www.troppebici.it/wp-content/uploads/2024/05/de1bb8cd-53d9-44d4-9bce-130a927e5ff8.jpg) · [Archived catalogue lead](https://www.rennrad-news.de/forum/threads/der-bianchi-thread.132152/page-12).
+
 ## 1978 Regina chain identities — 2026-11-17, applied and validated
 
 Re-read the [original catalogue](https://labibleduvelocataloguesbianchi.blogspot.com/p/bianchi-1978.html):
