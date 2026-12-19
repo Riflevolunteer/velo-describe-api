@@ -3225,6 +3225,89 @@ and validated. Only 5145's physical/model evidence remains missing. Huret
 and is not a newly recovered scan. Manual Belleri/Pelissier/Weinmann
 candidates still require comparable measurements/model evidence.
 
+## Pélissier maker marks, 1938–39 dealer listing and 2000 folder — 2026-12-19
+
+Read-only review for the **3457/3459** duplicate question. No database
+changes. The two records stay apart and unresolved.
+
+**CP is the maker's mark.** A company notice reproduced from *La Machine
+moderne*, July 1936, names the firm `Claude Pelissier et ses fils`, maker
+of bicycle hubs and cycle parts at 10 rue Chomier, Saint-Étienne, with a
+capital of 400,000 francs. The Gallica original was not opened. The box
+photographed with **3459** is headed `MOYEU DE COURSE FRANÇAIS` and
+`MOYEUX PÉLISSIER`, with `TOUT ACIER` and `EXTRA LÉGER`. Its device shows
+the two birds carrying a hub lettered `CP`. The initials therefore belong
+to the trademark on a box that names Pélissier. They do not name a model
+on that box, and the CP box with a Pélissier-lettered shell is not a
+mismatch. The 1955 advertisement's `C.P.` product name remains a separate,
+later use.
+[1936 notice, forum reproduction](https://forum.tontonvelo.com/viewtopic.php?t=48356) ·
+[Notice image](https://forum.tontonvelo.com/download/file.php?id=216455&mode=view) ·
+[3459 box](https://www.velobase.com/CompImages/Hubs/A87E62C7-5418-4BFA-9C02-B27F612E95FC.jpeg).
+
+**Three shell stamps on steel hubs without oilers.** **3457** has the
+birds over large `C P` initials. **3459** has the birds over block
+capitals beginning `PEL`. A boxed pair on Classic Rendezvous has the birds
+carrying a hub over a script `Pélissier`, with a partly visible line
+reading `909 FRANC` beneath it. Its cone is stamped `PELISSIER`, its rear
+shell is threaded on both sides and its plain box reads `Moyeux PELISSIER`.
+The site attributes that pair to the early 1940s without a dated source.
+The stamps differ on all three. None of the photographs gives flange,
+shell or cone dimensions, a model name or a dated listing.
+[3457 stamp](https://www.velobase.com/CompImages/Hubs/292AA0C4-7AFC-488C-A26E-A9B2AEF6B5CB.jpeg) ·
+[3459 stamp](https://www.velobase.com/CompImages/Hubs/BD456869-8759-4B55-93BC-BF7368ED84EA.jpeg) ·
+[Classic Rendezvous page](https://classicrendezvous.com/country-of-origin/france/french-parts/pelissier/) ·
+[Script stamp](https://classicrendezvous.com/wp-content/uploads/2023/04/Peli_hb3.jpg) ·
+[Cone stamp](https://classicrendezvous.com/wp-content/uploads/2023/04/Peli_hb5.jpg) ·
+[Pair](https://classicrendezvous.com/wp-content/uploads/2023/04/Peli_hb2S.jpg).
+
+**1938–39 dealer listing.** The Comptoirs Cyclistes catalogue (source
+**680**), printed p. 83, heads its small-cone hubs `Les célèbres moyeux
+PRIMM-HUB, PÉLISSIER et RAVAT à bain d'huile`, sold with long axles for
+derailleurs on request. Fig. 2 shows a hub lettered `"PRIMM-HUB" DÉPOSÉ`
+with an oiler on the shell. The table lists `Primm-Hub (fig. 2) bain
+d'huile` under stock 2639–2641 and `Pélissier, bain d'huile` under
+2642–2644 (front, rear, pair), with a common supplement for chromed hubs.
+The page names no C.P. or Plume model and no Pélissier hub without an
+oiler. It dates an oil-bath Pélissier to 1938–39, the configuration of
+**3458**, and supplies no model key for **3457/3459**. Page 82 lists
+large-cone Saint-Étienne hubs (Réclame, Luxe, Mydland and Enfant) with no
+Pélissier entry. The spread is held as
+`bike_specs/_sources/comptoirs-cyclistes-1938-39/pp82-83.jpg`.
+[Pp. 82–83](https://forum.tontonvelo.com/download/file.php?id=12751&mode=view) ·
+[Catalogue thread](https://forum.tontonvelo.com/viewtopic.php?t=2957).
+
+**Bikecatalogs document 5846** is a two-sheet folder for the later
+`Pélissier 2000` racing hub, issued by Ets Perrin, B.P. 05, 42130 Boën.
+It has no bearing on the early steel hubs. It is undated and prints patent
+and registered design number `76 05134`. Contents for a later
+reconciliation with **3464/3465**:
+
+- `Moyeux « Course » à roulements précontraints`: oblique-contact bearings
+  with a slight preload, adjustable through lightened end pieces, and fully
+  dismantlable. The rear parts are axle, bearings, dust-cap nut, dust-cap
+  spacer and locknut.
+- Two versions: `PA`, small flanges, and `GA`, large flanges with
+  blade-shaped cutouts. Polished, black or gold. 24, 28, 32 or 36 holes.
+  SI or BSA thread. Front 100 mm, rear 123 mm.
+- Weights with the 2002 release: large flange 215 g front, 265 g rear,
+  480 g the pair. Small flange 192 g, 257 g and 445 g.
+- Releases: `1001` in heat-treated steel, polished and chromed, 190 g the
+  pair. `2002` in heat-treated light alloy, chromed or gold, 135 g the pair.
+
+The folder uses 1001 for a quick release. Live records **3461** and
+**3463** carry `1001 Competition` as a hub name from their specimen
+listings. The copy is held as
+`bike_specs/_sources/pelissier-2000-folder/pelissier-2000-folder.pdf`.
+[Document page](https://www.bikecatalogs.com/document/5846).
+
+**Searches.** Tonton Vélo title and post searches for Pélissier hubs found
+the 1936 notice, a Plume front hub and a 1930s Peugeot rear hub, with no
+maker price list. Ebykr's site search for Pelissier returned only magazine
+covers of the Pélissier riders. The 1939–40 and c. 1952
+Comptoirs Cyclistes editions are photographed at 640 × 480 per spread and
+were not reopened.
+
 ## Belleri handlebar markings and Pélissier hub dates — 2026-12-07
 
 The two silver Belleri bars share a shield in a wreath on one side. The BF monogram on the opposite side distinguishes the photographed stamps. The previous descriptions of all six specimens below consisted of the component title followed by “, France”.
