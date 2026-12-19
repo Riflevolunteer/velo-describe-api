@@ -125,8 +125,8 @@ the printed value `Sachs New Success` on all four specs below.
   Sachs-Maillard shells with sealed cartridge bearings and a 130 mm,
   32-hole threaded rear in the test pair. Sachs' 1993 100/130 mm eight-speed
   BSC pair `42 4500 400 221` is 36-hole, with 28-, 32- and 36-hole rear
-  hubs also separately listed. The Team 92 stock drilling and order code
-  remain open. The early 3509 rear is 126 mm for six or seven speeds,
+  hubs also separately listed. The Team 92 photograph establishes the
+  drilling (see the wheel count below). The early 3509 rear is 126 mm for six or seven speeds,
   12433 covers only a front hub, and 11427 is documented for 1996.
 
 **Applied on user approval, 2026-12-07.** The three specs originally read
@@ -138,6 +138,24 @@ and found no Team 92 drift. The database quality report returned zero errors
 and all 14 test files passed. To reverse, restore the original value and NULL
 link for the three IDs while guarding on the applied fields, and revert the
 generator entries.
+
+#### Team 92 wheel drilling — 2026-12-19
+
+The bottom photograph on p. 3 shows 36 spokes in each wheel on Team 92
+article `0516 500`. On the front rim, count clockwise from the first spoke
+nipple to the right of 12 o’clock to the nipple opposite it, just left of
+6 o’clock. On the rear, start just left of 12 o’clock and count
+counterclockwise to just right of 6 o’clock. Each half rim spans 18
+consecutive spoke intervals. [Factory photograph, p. 3](https://bhovey.com/Masi/Scans/Catalogs/Bottecchia/images/03.jpg).
+
+The pictured drilling matches the 36-hole pair `42 4500 400 221` and
+separate 36-hole rear `42 4500 403 427` in the March 1993 Sachs list. The
+Masi test bike had a 32-hole rear. The Team 92 photograph does not show
+legible hub markings, axle spacing or freewheel threading that would
+establish the exact hub order. Live readback confirmed that hub spec
+**27305**, front derailleur **27299**, brakes **27302** and freewheel
+**27304** each retain `Sachs New Success` with a NULL component ID under
+source **629**. [Sachs order table, printed p. 5](../../../ingest-component-catalog/references/known-catalogs/huret.md#march-1993-new-success-sport-orders--2026-12-11).
 
 ### Tour Chorus fitments — 2026-12-07
 
