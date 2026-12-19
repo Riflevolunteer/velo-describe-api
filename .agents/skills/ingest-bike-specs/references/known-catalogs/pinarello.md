@@ -360,6 +360,14 @@ has zero errors and the exact same review findings as before. All 14 test files
 pass. Temporary SQL, proposal patch/script, comparison downloads/crop and
 before/after validation files were removed; maintained source images remain.
 
+## Treviso Gran Sport front derailleur and seatpost — 2026-12-19
+
+The [Treviso panel](../../../../../bike_specs/sources/pinarello_1979/3.jpeg) specifies Campagnolo Nuovo Gran Sport on the yellow bike. Five chainring bolts are visible, together with a band-mounted front changer with a plain outer cage. The silver Pinarello-marked post has a setback head with a round side fitting just below the saddle. The brochure’s [detail collage](../../../../../bike_specs/sources/pinarello_1979/7-details.jpeg) shows a blue bike with a different drivetrain.
+
+The [Campagnolo group folder, scan 4](https://ebykr.com/wp-content/uploads/2026/12/ebykr-campagnolo-groups-folder-super-record-record-gran-sport-valentino-p04-scaled.webp), attributed to c.1978, pictures the Gran Sport group with the five-arm double, plain-cage front changer and setback post together. This distinguishes the pictured group from the earlier 2240 listing with its three-arm 3320 crank and 2050 front changer. [Olympic Resources Special Catalog, printed pp. 10–11](https://ebykr.com/library/campagnolo-special-catalog-olympic-resources/#p12).
+
+The [1982 Campagnolo road group, printed p. 6](https://www.campyonly.com/history/catalogs/1982_olympic_catalog.pdf#page=8), numbers the front changer **3600/NT** and the seatpost **3800**. The [seatpost plate, printed p. 34](https://www.campyonly.com/history/catalogs/1982_olympic_catalog.pdf#page=34), shows how closely the 3800 and Record 1044 heads resemble each other. The seatpost identification depends on Pinarello’s printed group as well as the visible head. Retain **25855 → 2276** and **25857 → 5734** at the period-group level. Neither a derailleur logo variant nor a post diameter can be read. Live readback confirmed both IDs and the original group wording on bike 1485. The catalogue date remains approximate.
+
 ## Groupset expansion — applied and validated, 2026-11-20
 
 User identified the Colnago/Cinelli precedent missed in the initial ingestion.

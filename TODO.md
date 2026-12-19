@@ -34,7 +34,6 @@ Verify bike-spec links using text or identifiable visual evidence in a catalogue
 
 Use the [19 December sample and catalogue pages](.agents/skills/ingest-bike-specs/references/known-catalogs/cross-catalog-notes.md#random-bike-spec-link-audit--2026-12-19) for these checks.
 
-- [ ] Compare the c.1979 Pinarello Treviso front cage and post clamp with the contemporary Gran Sport group specification (25855/25857).
 - [ ] Reconcile Shimano’s FD-Z204 short and GS listings with the HS-titled component 2543 and the 1987 Miyata Trail Runner front spec (22329). Verify the nutted RE-60 rear axle option or qualify the QR hub link for the front wheel (22340).
 - [ ] Seek a c.1991 MBK C477 parts sheet or published details identifying the Athena rear hub interface and seatpost revision (26454/26458).
 
