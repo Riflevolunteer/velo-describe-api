@@ -66,3 +66,7 @@ Of the 36 Lyotard pedal records, 25 descriptions repeated the entire title follo
 The titles distinguish the Faucheux cage ends (3798/3799) and the two 136R types (3801/3802). The wording edit on 9085 preserves the comparison with the dural-cage 45CA. The possible identity of 45 and 54S is a separate question in the Holdsworthy review.
 
 Readback across all 36 records verified the 25 exact prefix removals against the original descriptions. Titles, search text, source references, categories, brands and linked-spec counts matched the baseline. The component search query for Lyotard 136R returned the model record and both specimen types, including the 436.6 g measured weight on 3801. Replaying the transaction affected zero rows. The generator comparison across 127 loaded catalogues and 25,944 bike specs matched the baseline exactly. The whole-database quality report returned zero errors.
+
+## Holdsworthy 45 and 460 listings, 2026-12-20
+
+The dealer’s No. 45, 54S (a misprint), 45S and 45A are one all-steel quill pedal, now **9085** from 1959; duplicate **12547** `Lyotard 54S` was deleted. The dealer’s `No. 460 Alloy` of 1961–69 is the 460 D, so **3815** starts in 1961. Tonton Vélo holds no 1960s Lyotard catalogue. Evidence, old values and validation: [Holdsworthy 1959–61 follow-ups](cross-catalog-notes.md#holdsworthy-195961-follow-ups--applied-and-validated-2026-12-20).

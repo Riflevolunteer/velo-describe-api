@@ -171,3 +171,7 @@ All are catalogued for 1960 and assigned to British Cyclo's published range (bra
 ### Validation
 
 Live readback verified all six updates and 18 inserts against the approved fields, along with the source and new Cranksets, Hubs and Single Sprockets category associations. No new duplicate candidates appeared. The duplicate report still has four existing review groups and zero near pairs. No bike links changed across 118 loaded catalogues and 24,829 specifications. The comparison reproduced the same 15 discrepancies already present in the baseline. A full SQL rerun affected zero rows.
+
+## Benelux Mark 12 added, 2026-12-20
+
+The maker’s Mark 12 leaflet (source **684**) and the 1957 amended price list show a toggle-chain gear with automatic chain tension, distinct from the Super 60 **4207**. New row **13222**, 1957–1960. Evidence and validation: [Holdsworthy 1959–61 follow-ups](cross-catalog-notes.md#holdsworthy-195961-follow-ups--applied-and-validated-2026-12-20).

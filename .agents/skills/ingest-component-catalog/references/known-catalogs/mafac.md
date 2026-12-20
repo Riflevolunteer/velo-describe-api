@@ -310,3 +310,7 @@ Live link readback: 2934, 2946, 10523 and 10536 say only Mafac Course; 10611, 10
 
 - 345 "MAFAC Promotion (white plastic lever body)" (VeloBase C1CB0657-4E5B-4B9D-A2A2-DCA2819014A5) deleted into 344; 344's old title was
   "MAFAC Promotion (black plastic lever body)", now "MAFAC Promotion (plastic lever body)" with black / white as variants. Both bare velobase, no years, no specs.
+
+## Cyclo-Tandem 845 start moved to 1960 (2026-12-20)
+
+Holdsworthy’s `Criterium Tandem` of 1960–64 and `Tandem` of 1965–69 take the longer five-stud block and are the ref. H Cyclomoteur, so **845** starts in 1960 on source 679. The Bible du Vélo blog pages filed as 1957 and 1972 are single dealer adverts without a cantilever; the “1957” one carries 1961 prices. Evidence, old values and validation: [Holdsworthy 1959–61 follow-ups](cross-catalog-notes.md#holdsworthy-195961-follow-ups--applied-and-validated-2026-12-20).
