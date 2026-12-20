@@ -175,3 +175,7 @@ Live readback verified all six updates and 18 inserts against the approved field
 ## Benelux Mark 12 added, 2026-12-20
 
 The maker’s Mark 12 leaflet (source **684**) and the 1957 amended price list show a toggle-chain gear with automatic chain tension, distinct from the Super 60 **4207**. New row **13222**, 1957–1960. Evidence and validation: [Holdsworthy 1959–61 follow-ups](cross-catalog-notes.md#holdsworthy-195961-follow-ups--applied-and-validated-2026-12-20).
+
+## Benelux freewheel and Super 60 Six end years, 2026-12-20
+
+Holdsworthy lists the Benelux 3, 4, 6 and Star freewheels to the 1965–66 edition and the Cyclo Ace in their place in 1966–67, so **12382**, **12383**, **12384** and **2091** now end in 1965. The Super 60 Six **12409** and its six-speed freewheel **12410** end in 1966, the last edition that prices the gear complete with freewheel. The Ace has no row. Evidence and validation: [Holdsworthy 1964–65, brackets to stems](cross-catalog-notes.md#holdsworth-bike-riders-aids-196465-brackets-to-stems-and-latest-introductions--applied-and-validated-2026-12-20).

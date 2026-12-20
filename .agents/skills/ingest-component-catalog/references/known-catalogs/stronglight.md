@@ -765,3 +765,7 @@ The generator's overrides for 1880 and 1893 still start at 1970 but only resolve
 ### Competition No. 55 on the 1971 Gazelle F.2
 
 Component 1899 formerly ended in 1969. The March 1970 Evian catalogue pictures Type 55 crank arms on printed p. 37. The January 1971 Gazelle trade list specifies the steel No. 55 on the complete F.2 on printed p. 5. On 12 December 2026 the approved correction extended documented availability to 1971, retained the 1950 start and source 562, and linked F.2 spec 27690 to 1899. The production end remains unknown. [Gazelle evidence and live validation](../../../ingest-bike-specs/references/known-catalogs/gazelle.md#applied-corrections-for-the-1971-and-1982-builds).
+
+## No. 63P added and No. 54 extended — 2026-12-20
+
+Holdsworthy lists the No. 63P, the 63 crank for a single Piste ring, from the 1964–65 edition (p. 49) to 1969–70 (p. 43): new row **13229**, 1964–1969. It follows the 57P **1901**, which ends in 1963. Standard No. 54 **1898** now ends in 1966, its last listing (1966–67 p. 48). Evidence and validation: [Holdsworthy 1964–65, brackets to stems](cross-catalog-notes.md#holdsworth-bike-riders-aids-196465-brackets-to-stems-and-latest-introductions--applied-and-validated-2026-12-20).

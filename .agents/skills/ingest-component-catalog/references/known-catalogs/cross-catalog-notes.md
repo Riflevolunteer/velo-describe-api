@@ -7509,7 +7509,7 @@ The cover dates the edition 1969–70. The applied bound is 1969 as a conservati
 - Lyotard 54S (12547): 1967 p.71 prints 54S; 1969 p.69 prints 45S with the same drawing and specification. Superseded 2026-12-20: 54S is a misprint and 12547 was merged into 9085, see the [1959–61 follow-ups](#holdsworthy-195961-follow-ups--applied-and-validated-2026-12-20).
 - Kowalit Q.S. (12556): 1969 explicitly says the dog-leg tread replaced the earlier spiked tread. Preserve the distinction pending a version-level reconciliation.
 - GB Synchron (8480): the earlier model name does not alone establish the later mechanism.
-- TA P315/345 (12572): the 1969 listing lacks the P prefix; retain pending an exact crosswalk.
+- TA P315/345 (12572): the 1969 listing lacks the P prefix; retain pending an exact crosswalk. The 1964–65 and 1965–66 editions also print 315 without the prefix, and the row now starts in 1964: [1964–65 brackets to stems](#holdsworth-bike-riders-aids-196465-brackets-to-stems-and-latest-introductions--applied-and-validated-2026-12-20).
 - Clement tyres, D’Alessandro tyres, and other unnumbered or variant-sensitive listings need further individual comparisons before changes are proposed.
 - Williams B100 rings (12564) are offered while stocks last, so this establishes retail availability only.
 
@@ -8797,3 +8797,69 @@ All five new rows cite source 685, with NULL group and the title as search text.
 **User decisions, 2026-12-20.** Approved as proposed: the B17 Competition listing assigned to 5318 through 1967, the four Canetti rows added from the dealer listing, and B17 Professional left held.
 
 **Validation.** Before applying, each of the 13 guarded updates matched one live row and no insert guard matched. The first run inserted the two sources and five rows and updated the 13; readback matched every year, source and description (longest 232 characters) and the replay changed nothing. The link comparison is identical before and after, and the quality report stays at zero errors with the same review findings. Duplicate reports for Canetti, Brampton, Constrictor, Clement, Lyotard, Brooks and British Hubs show no new pair; 8970 with 6769 and 9034 with 5317 are title groups that already stood. The deployed API returns 13226 and all 14 tests pass. To reverse: restore the 1962 ends on source 673 and the 1967 starts on source 561 with the old descriptions quoted above, delete 13223–13227, then delete sources 685 and 686.
+
+## Holdsworth Bike-Riders’ Aids 1964–65, brackets to stems and Latest Introductions — applied and validated 2026-12-20
+
+Reconciled printed pp. 37–63 of the 1964–65 edition (source **685**: bracket fittings, brakes, chainsets, chains, freewheels, gears, bends, tape and stems) and the component entries on its “Latest Introductions” pages V–VIII with the live rows of every maker named there. The change set below was applied on user approval the same day. With the [head fittings to tyres](#holdsworth-bike-riders-aids-196465-head-fittings-to-tyres--applied-and-validated-2026-12-20) this completes the edition. Pages 35–36 (bag carriers, bottles and cages), 50 (kiddie cranks, chain tools, cotter pins) and I–IV (clothing and bags) hold nothing in scope.
+
+**Sources.** Ebykr’s page transcription was read for every page in range; its scan number is the printed page plus two, and the Latest Introductions pages I–VIII are scans 91–98. Rows that continue were followed through the 1965–66, 1966–67, 1967–68 and 1969–70 transcriptions to their last consecutive listing. Scans read, each agreeing with the transcription: 1964–65 pp. 38, 49, 61, VI, VII and VIII; 1965–66 pp. 50 and 61; 1966–67 pp. 40–43, 48–51, 58–59, 62–63 and 72–73; 1967–68 pp. 44–45 and 58–59; 1969–70 pp. 30–31, 42–43 and 60–61. The intermediate listings, the 1965–66 listings of the Sportman pedals (p. 70) and S19 axles (p. 36), and the absence of the Superhood Plus, Super 60 Six and Cinelli Nos. 11, 12, 13, 17 and 17D from 1967–68 rest on the transcription. The scans are kept in `bike_specs/_sources/holdsworthy-1964-65/`, `-1965-66/`, `-1966-67/`, `-1967-68/` and `-1969-70/` as `scan-NN.webp`. [1964–65 edition](https://ebykr.com/library/holdsworth-1964-65-aids-catalog/) · [1969–70 edition](https://ebykr.com/library/holdsworth-1969-70-aids-catalog/)
+
+**New in 1964–65 against 1963.** Stronglight No. 63P and the No. 63 Piste rings (p. 49), the T.A. Criterium axle Nos. 315 and 345 (p. 38) and, as Latest Introductions, the Huret Svelto 2000, Campagnolo Record rear gear, Sportman rear gear, front changer and pedals, T.A. No. W1500 Criterium, T.D. Cross S19 axles, a Renold 3/32 in chain and a Clement wired-on cover. **Dropped:** the Stronglight No. 57P crank and No. 57 rings, the Bayliss Wiley axles (cups only “while stocks last”), the G.B. bulged-centre alloy bends as a group and the Sturmey-Archer FM.
+
+### End years extended
+
+Each row ended in 1963 on source 682 unless stated. The new end is the last edition that lists it; a split-year edition counts as its first year.
+
+| ID | Row | Change | Evidence |
+|---|---|---|---|
+| 48 | Chater Lea 1349 | End 1963 → 1969, source 562 | Cups 1349 and 1350 on 1964–65 p. 37 and in every edition to 1969–70 p. 30 |
+| 6485 | Cinelli No. 1 Road | End 1963 → 1969, source 562 | Plain steel and badged stems on 1964–65 p. 63 and in every edition to 1969–70 p. 60 |
+| 8475 | GB Superhood Plus | End 1963 → 1966, source 683 | 1964–65 pp. 40–41; 1966–67 p. 41 (with the Coureur Plus) and p. 42 (singly, 10/6). Not named in 1967–68 |
+| 1898 | Stronglight Standard No. 54 (Single) | End 1963 → 1966, source 683 | 1964–65 p. 49; 1966–67 p. 48. Absent from 1967–68 p. 45 |
+| 9924, 9925, 9926, 9929 | Cinelli 11 San Remo, 12 Gran Fondo, 13 Koblet, 17 Corsa Strada | End 1963 → 1966, source 683 | 1964–65 p. 61, 1965–66 p. 61 and 1966–67 p. 63: road pattern plain. 1967–68 lists Nos. 14, 15, 16 and 18 only |
+| 2799 | Cinelli 17D | End 1963 → 1966, source 683 | The same pages: road pattern engraved, Special Giro d’Italia |
+| 12409 | Cyclo SUSIX, Benelux Super 60 6-speed | End 1963 → 1966, source 683 | 1964–65 p. 59; 1966–67 p. 58: Super 60 Six, complete with freewheel, 103/5. Absent in 1967–68 |
+| 12410 | Cyclo BEFOX, Benelux 6-speed Freewheel | End 1963 → 1966, source 683 | Listed singly to 1965–66 p. 50 (Benelux 6); 1966–67 p. 58 still prices the Super 60 Six complete with the six-speed freewheel made by Cyclo |
+| 12382, 12383, 12384 | Cyclo BEF, BEFA and BEFE freewheels | End 1963 → 1965, source 686 | 1964–65 p. 52 and 1965–66 p. 50: Benelux 3, Benelux 4 in 1/8 in and Benelux 4 in 3/32 in. 1966–67 pp. 50–51 lists the Cyclo Ace in their place |
+| 2091 | Cyclo Gear Company Benelux Star | End 1963 → 1965, source 686 | The same pages: Star five-speed |
+| 2845 | GB Maes (steel) | End 1963 → 1964, source 685 | 1964–65 p. 61: G.B. engraved steel, Maes and Olympic patterns only. 1965–66 p. 61 lists Cinelli steel bends only |
+| 8470 | GB Olympic | End 1965 → 1966, source 683 (was source 316) | Alloy with engraved ferrule on 1964–65 p. 61 and 1966–67 p. 62. Absent from 1967–68 p. 59 |
+| 4084 | Campagnolo Sportman (rear derailleur) | End 1961 → 1964, source 685, description (was source 1) | 1964–65 p. VI: Sportman rear gear, 49/-. Not in 1965–66 |
+
+The 1961 start on **4084** is the crawl’s year and was left; the dealer only calls the gear a latest introduction in 1964. The Benelux 5 (3/32 in, p. 52) has no row and none was added.
+
+### Start years moved earlier
+
+| ID | Row | Change | Evidence |
+|---|---|---|---|
+| 12572 | Spécialités TA P315 / 345, Critérium bottom bracket axles | Start 1967 → 1964, source 685, description (was source 562) | 1964–65 p. 38: `Criterium right angled axle. No. 315 Single, No. 345 Double`, 38/-. 1966–67 and 1967–68 print P315; 1969–70 p. 30 prints 315, 345 and 375 triple |
+| 12479 | TDC S19, Continental lightweight cottered bottom bracket axle | Start 1967 → 1964, source 685 (was source 561) | 1964–65 p. VIII: S19/2, S19/4 and S19/9, drilled, hardened and ground, 4/7. In every edition to 1969–70 p. 30 |
+
+**Description only.** **1862** Spécialités TA ref 1500 Criterium now cites source 685: the W1500 entry with the 4 mm side adjustment is on 1964–65 p. VIII, three years before the 1967–68 listing the old text named.
+
+Old descriptions: 4084 `Campagnolo Sportman, Italy`; 12572 `Cotterless right-angled Critérium axles: P315 for a single chainring and 345 for a double. Cups and lockring sold separately.`; 1862 `Critérium crankset for single, double or triple rings, 26–68T; crank lengths 150–185 mm. The 1967 W1500 listing describes splines allowing 4 mm lateral chainline adjustment.` (source 561).
+
+New descriptions: 4084 `Steel parallelogram rear derailleur: pressed-steel arms on bronze bushes with a traverse spring between, plain bronze rollers in a wide offset cage, for 13–32T. A sprung upper pivot lets it turn on the fixing plate. New to the dealer in 1964.`; 12572 `Cotterless right-angled Critérium axles for the W1500 crank: P315 (No. 315 in the 1964–65 and 1969 listings) for a single chainring and 345 for a double; 375 triple by 1969. Cups and lockring sold separately.`; 1862 `Critérium crankset for single, double or triple rings, 26–68T; crank lengths 150–185 mm. Listed as W1500 from 1964: horizontal right-angled splines allow 4 mm lateral chainline adjustment.`
+
+### New rows
+
+| ID | Title | Category | Years | Description | Evidence |
+|---|---|---|---|---|---|
+| 13228 | Campagnolo Sportman | Pedals | 1964–1966 | All-steel quill road pedal with a 3⅝-inch tread, a solid barrel and chrome plate. Toe-strap slots in the side plate and cross member. | 1964–65 p. VII, 49/-, drawn below the Sportman ensemble; 1965–66 p. 70 and 1966–67 p. 73, after Campagnolo Nos. 1037, 1038 and 1038/1. Absent in 1967–68 |
+| 13229 | Stronglight 63P Super Competition Piste | Cranksets | 1964–1969 | Track version of the 63 Super Competition cotterless alloy crank, made to take a single No. 63 Piste ring: ⅛-inch dural, 48–56T, clamped by Allen-key sleeves. Supplied with bracket fittings and tools. Still listed beside the No. 93 in 1969. | 1964–65 p. 49: `No. 63P. As above but designed to suit single ‘Piste’ rings`, 178/6; in every edition to 1969–70 p. 43. The 1963 edition lists the No. 57P instead |
+
+Both cite source 685, with NULL group and the title as search text. Source IDs: 13228 `2d689c6f-fc89-11f1-a2df-02fea3763e8d`, 13229 `2d6b7397-fc89-11f1-a2df-02fea3763e8d`. The Sportman title is shared with hub **3226** and rear derailleur **4084** in other categories. The 57P is **1901**, which ends in 1963.
+
+### Listings left unchanged
+
+- **T.A. Professionnel axle “No. 715 Single, No. 745 Double”** (1964–65 p. 38 and 1965–66 p. 36). The 1963, 1966–67, 1967–68 and 1969–70 editions print 314 and 344 for the same entry, so **8839** and **144** stand and no row was added for the odd numbers.
+- **T.A. No. 1700 Professional** (p. 48) is as in 1963; the 1967–68 and 1969–70 editions call the five-pin cotterless crank No. 1690. Rows **1857** and **1859** are unchanged. Single rings 203 and 205 (bolted direct to the crank) carry no row and were not added.
+- **Weinmann No. 145 lever** (hooded, built-in cable adjuster, 11/3) is listed in 1963, 1964–65 and 1965–66; 1966–67 p. 40 prints the same words against a No. 160. No row was added while the number is uncertain. The Vainqueur 999 is printed as model 610/750, with 610/610 for a shallow stirrup, from 1963; the version-split rows **1105–1107**, **7929** and **1136** are unchanged.
+- **G.B. levers.** The New Continental quick release and New Superhood are as in 1963. The 124A is first named in 1965–66 (p. 39), which agrees with **8482** starting in 1965. See the [G.B. notes](gb.md#superhood-plus-through-1966--2026-12-20) on Superhood Plus **8475** against **314**.
+- **Rows split by specimen version or maker-dated, as in 1963.** G.B. Coureur 66 **756/757** and Synchron **8480**; the Mafac Racer, Top 63 **847**, Driver **822** and Criterium Tandem **845**; Campagnolo Sport gear **4144/4145** and Sport front **2312**; Huret T.D.F. **4282**; Simplex Prestige 532 **4577/4578**, AV 223 **2583/2584** and the Competition changer; the Regina freewheels, now with a six-speed option; Campagnolo single (path) chainsets against **1506**; Stronglight No. 63 rings against **1317**; the Simplex ring sets; Chater Lea cranks **1523/1524**; the Williams screw-fitting sets.
+- **Not added.** The Sportman front changer and the Svelto front changer, sold only in ensembles; the Regina, Sedis Yellorex and Renold chains and the Clement wired-on cover, which carry no model identity beyond the maker; Universal blocks, G.B. hoods, tape and plugs.
+- **Already consistent.** Campagnolo brackets, the cotterless set **1503**, Gran Sport gear and front changer, Record changer and Record rear gear **4131**; Chater Lea axles **12573/12574** and adaptor **12575**; Stronglight T160, T260, Nos. 97 and 34, 63, 49D, 55, 45, 12 and 12 bis; T.D.C. C16; T.A. 173, 175, P173, P175, 104, 106, P209, CR203, CR205 and 204; Universal Mod. 61 and lever; G.B. Coureur Plus, Sport Mk 3, Sprite, Arret, Superhood Rapide, Nos. 575 and 126, Ventoux, Tourmalet, Road Champion, Touring, All Rounder and the forged and spearpoint stems; Weinmann 730, 500, 890 and levers 144, 161, 162 and 136; Mafac Professional lever; Williams AB 77, B100, C34, C1000, LC1200 and LC1232; Benelux Sport P2, Mark 8, Super 60, Mark 7 and Sport front; Huret Allvit rear and front and Svelto **4294**; Sturmey-Archer AW and FW; Allez Maes; Cinelli Nos. 14, 15, 16, 17B and 18; Il Primo stem **6550**; Solite Tandem and Defiance hubs.
+
+**User decisions, 2026-12-20.** Approved as proposed, including BEFOX **12410** ending in 1966 on the strength of the Super 60 Six package, the Sportman start left at 1961, and the two new rows.
+
+**Validation.** Before applying, each of the 21 guarded updates matched one live row and neither insert guard matched. The run updated 21 rows and inserted two; readback matched every year, source and description (longest 247 characters, on an unchanged description; longest written 242) and the replay changed nothing. The link comparison is identical before and after (25,947 specs compared, the same 14 recorded losses) and the quality report stays at zero errors with the same review findings. Merge and near-pair duplicate reports for Campagnolo, Stronglight, Cyclo, Cinelli, GB, Chater Lea, Spécialités TA and TDC show no pair involving a changed or new row. None of the changed rows has a bike link or a generator override. The deployed API returns 13229 and all 14 tests pass. To reverse: delete 13228 and 13229 by source ID, and restore on each updated row the earlier year, source and description named above, guarded on the new source.

@@ -248,3 +248,7 @@ restore 6533's `year_to` to 1975 with a 1976 guard and restore the previous
   here but Superhood with barrel adjuster in 155 (314) — renamed lever?;
   6532 / 6535 are probably one stem (Kromo or 531 tube) split by velobase;
   R.H. Maes in alloy not confirmed (only steel stated).
+
+## Superhood Plus through 1966 — 2026-12-20
+
+The Holdsworthy editions list the Superhood Plus (adjuster in the hood, no quick release) through 1966–67 pp. 41–42, so **8475** now ends in 1966 on source 683. The 1967–68 edition (p. 37, transcription) lists a “Superhood with barrel adjuster” beside a plain Superhood and no Plus. With the shared part numbers 595/596/597 this supports the reading above that the Plus was renamed and is the lever of **314** (1965–1976); the two rows overlap in 1965–66 and were not merged. Steel Maes **2845** now ends in 1964 and Olympic **8470** in 1966. Evidence and validation: [Holdsworthy 1964–65, brackets to stems](cross-catalog-notes.md#holdsworth-bike-riders-aids-196465-brackets-to-stems-and-latest-introductions--applied-and-validated-2026-12-20).
