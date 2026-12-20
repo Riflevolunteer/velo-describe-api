@@ -8576,3 +8576,94 @@ No title changes, so no search text changes.
 - **Chater Lea cranks** (p. 45) repeat the 1961 wording, so **1523/1524** stay as they are.
 - **Williams screw-fitting sets.** C1000, C34 and C1200 are listed in screw and sleeve fittings on pp. 46–47 in 1963 and p. 42 in 1962. The rows were not split by fitting; the [Williams review](#holdsworthy-1960-williams-chainsets) still governs.
 - **Already consistent.** Campagnolo cotterless set with flat-section cranks **1503**, brackets, Gran Sport gear and Record changer; Stronglight T160, No. 97, No. 34, 49D, 55, 45, 57 and 63 cranks and Nos. 12 and 12 bis; T.A. 173, 175 and CR 205; Universal Mod. 61 and lever; G.B. Coureur Plus, Sport Mk 3, Sprite, Arret, Superhood Rapide, Nos. 575 and 126, the alloy bends, the forged and spearpoint stems; Weinmann 730, 500, 890 and lever 136; Williams AB 77, B100, C34 and C1000 cranks; Benelux Super 60, Mark 7, Mark 8 and Sport P2; Huret Allvit rear and front; Simplex AV 223; Sturmey-Archer AW and FW; Allez Maes; Cinelli Nos. 14, 15, 16, 17B and 18; and Il Primo stems.
+
+## Holdsworth Bike-Riders’ Aids 1962 pp. 57–80 — applied and validated 2026-12-20
+
+Reconciled the rest of the 1962 edition (source 673), printed pp. 57–80 (head fittings to wired-on tyres), with the live rows of every maker named there. This completes the edition; pp. 33–56 are in the section above. The change set in the tables below was applied on user approval the same day.
+
+**Sources.** Ebykr’s page transcription was read for every page in range. Its scan number is the printed page plus one. Every entry a change relies on was checked on the scan: 1962 printed pp. 58, 62, 67, 69, 70, 71, 75, 76, 77 and 78, the 1961 scan of printed p. 62, and the held 1960 scans of printed pp. 38–39. Wording, numbers and weights agreed on each. Printed pp. 57, 59–61, 63–66, 68, 72–74, 79 and 80 were read from the transcription only and support no change. The 1961 transcription was read beside it to test what is new. The 1964–65 transcription was searched for the same names; it supports no change here. The checked scans join `bike_specs/_sources/holdsworthy-1962/` as `scan-NN.webp`, and 1961 scan 64 joins the 1961 folder. [1962 edition](https://ebykr.com/library/holdsworth-1962-aids-catalog/) · [1962 scan of printed p. 58](https://ebykr.com/wp-content/uploads/2026/11/ebykr-holdsworth-1962-aids-catalog-p59-scaled.webp) (other pages follow the same address with the scan number) · [1961 scan of printed p. 62](https://ebykr.com/wp-content/uploads/2026/11/ebykr-holdsworth-1961-aids-catalog-p64-scaled.webp)
+
+**New in 1962 against 1961.** Brampton Alatet Mk. II and Continental headsets (p. 58), Constrictor Brillani pedal (p. 67), Brillani rim (p. 70) and Brillani wired-on tyre (p. 80), the Unica nylon saddle (p. 71), Brooks B15 Perforated (p. 72), and D’Alessandro Cyclo Cross and a smaller-section Worthy (pp. 75 and 77). The plain Mavic sprint rim is now named Piste (p. 69). **Dropped in 1962:** the Allez headset, T.D.C. Std. K, Chater-Lea alloy hubs, Constrictor Golden Boa and Cobra pedals and Cobra rim, Phillips Credalux and Wrights Olympian 56L. Their rows already end in 1961.
+
+### End years extended
+
+Each row ends in 1961 on source 672 and is listed again in 1962. Each takes source 673. Page numbers are printed pages of the 1962 edition. None of the rows in this change set has a bike-spec link or a generator override.
+
+| ID | Row | Change | Evidence |
+|---|---|---|---|
+| 13212 | British Hubs Super Tandem | End 1961 → 1962 | p. 62: 4 in drums, gear sided only |
+| 3725 | Constrictor Asp (pedal) | End 1961 → 1962 | p. 67: Conloy platform pedal, 16 oz |
+| 13207 | Constrictor Viper (pedal) | End 1961 → 1962, description | p. 67: double-sided, solid centre barrel, chrome plate, 14½ oz |
+| 3681 | Brampton B8 | End 1961 → 1962 | p. 67 |
+| 12684 | Constrictor Conloy R.R.56 sprint rim | End 1961 → 1962, description | p. 69: Conloy, 12½ oz, 27 in only |
+| 13209 | Constrictor Boaloy | End 1961 → 1962 | p. 70: solid section, 24 oz |
+| 5313 | Brooks B17 Champion Sprinter | End 1961 → 1962 | p. 71: narrowest of the range, 1 lb 7 oz |
+| 5318 | Brooks B17 Competition Standard | End 1961 → 1962 | p. 71: no bag loops, polished or dressed top, 1 lb 7 oz |
+| 9034 | Brooks B17 Competition (Campagnolo model) | End 1961 → 1962 | p. 71: special frame for the 1045 seat pin, 1 lb 3 oz |
+| 13217 | D’Alessandro Legere | End 1961 → 1962, description | p. 76: 7¼ oz (195 g), illustrated |
+| 13218 | D’Alessandro Extra Legere | End 1961 → 1962, description | p. 76: 5½ oz (about 160 g) |
+
+### Start years moved earlier
+
+Each row took its start from the 1967–68 edition. It now starts at its first listing, and takes source 673.
+
+| ID | Row | Change | Evidence |
+|---|---|---|---|
+| 12550 | Constrictor Brillani (rim) | Start 1967 → 1962, description (was source 562) | p. 70: “A new rim introduced at a price between the Asp and Boaloy”, 17 oz, 26 or 27 in |
+| 12553 | D’Alessandro Cyclo Cross | Start 1967 → 1962 (was source 561) | p. 77: 12½ oz, a centre band of small diamonds flanked by bold knobs. Page 75 counts it among two models added for the 1962 season |
+| 12490 | Clement N. 9 | Start 1967 → 1961 (was source 561) | 1961 p. 62 and 1962 p. 78: `No. 9. Smooth banded track and short distance`, 7 oz. The 1960 list (p. 38) has Super 10, “50”, Elvezia and Enwell only |
+| 9259 | Clement N. 10 | Start 1967 → 1961 (was source 561) | 1961 p. 62 and 1962 p. 78: `No. 10. Matt impression tread, fast road tyre`, 8 oz |
+
+### Other changes
+
+| ID | Row | Change | Evidence |
+|---|---|---|---|
+| 13211 | Bayliss-Wiley No. 23 / No. 25 | Description only, end stays 1961 (was source 672) | p. 62: “no longer manufactured and supplies are available only as long as present stocks last” |
+| 2944 | Brampton Continental | End 1960 → 1962, description (was source 1) | p. 58: 20 or 22G, 5/32 in inserted frame races, shallow hexagonal top nut |
+| 2942 | Brampton Alatet | End 1950 → 1962, description (was source 1) | p. 58: `Alatet Mk. II`, decagon top nut and screwed race, serrated spacing collar |
+
+**Bayliss-Wiley.** The dealer still prices Nos. 23 and 25 but says the maker has stopped. The row keeps its 1961 end, in line with the maker-dated rows, and the description records the stock sale.
+
+**Brampton.** Both starts are VeloBase decade values and stay: the 1959–61 editions list no Brampton headset, but a dealer’s range is not the maker’s. VeloBase dates the Continental from the mid-1950s to the mid-1960s, gives a 30.2 mm insert race and notes that T. D. Cross made an identical Continental. The Alatet row is an unversioned VeloBase specimen dated to the 1950s. The Mk. II listing is recorded on it because nothing shows the specimen to be an earlier mark.
+
+**New descriptions and the text they replace.**
+
+- **13207:** `Double-sided pedal with a solid centre barrel, finished in chrome plate; 14½ oz. Made in England.` Replaces `Double-sided pedal; 14½ oz. Made in England.`
+- **12684:** `Sprint rim for tubular racing tyres, offered in 26 or 27 in. Listed in 27 in at 12½ oz from 1959 to 1962.` Replaces the same text ending `from 1959 to 1961.`
+- **13217:** the weight `7¼ oz` becomes `7¼ oz (195 g)`. The rest is unchanged.
+- **13218:** the weight `5½ oz` becomes `5½ oz (about 160 g)`. The rest is unchanged.
+- **13211:** the sentence `Out of production by 1962, sold from stock.` is added at the end. The rest is unchanged.
+- **12550:** `Hollow rim made like the Asp from hardened and tempered tube, but squarer in section and not so deeply welled; 26 or 27 in, 17 oz. Called a new rim in 1962. Later offered with 32, 36 or 40 holes.` Replaces `Wider, shallower-section rim, offered in 26 and 27 inches with 32, 36 or 40 holes.`
+- **2944:** `Headset for 20- or 22-gauge fitting, with 5/32-inch inserted frame races on the cup-and-cone pattern. The deep-knurled screwed race is counter-bored to seat the spacer under a shallow hexagonal top nut, so the stem sits low. Made in England.` Replaces `Brampton Continental, England`.
+- **2942:** `Headset with 20- or 22-gauge inserted cup-and-cone races. Listed in 1962 as the Alatet Mk. II: a deeply serrated spacing collar locks into the screwed race, and the top nut, screwed race and lower race are decagon-shaped for a spanner. Made in England.` Replaces `Brampton Alatet, England`.
+
+No title changes, so no search text changes.
+
+### New row
+
+Constrictor had no Brillani row in Pedals; the Brillani rim **12550** shares the name, as the Asp, Cobra and Viper rims do with their pedals. The new pedal is **13221** (source ID `8a20cca3-fc80-11f1-a2df-02fea3763e8d`). Group is NULL, as on the sibling rows, and the search text is the title.
+
+| Title | Category | Years | Description | Evidence |
+|---|---|---|---|---|
+| Constrictor Brillani | Pedals | 1962–1962 | Quill pedal with stainless steel side plates on a heavily chromed barrel; the bearings are greased through a nipple in the solid alloy dust cap. Called the latest of the Constrictor range in 1962. Made in England. | p. 67, illustrated: “The latest of the range” |
+
+**Bayliss-Wiley and Alatet decisions.** The user approved both on 2026-12-20: the 1961 end on **13211**, and the Mk. II listing recorded on **2942** without a second row.
+
+**Validation.** Before applying, each of the 18 guarded updates matched one live row and the insert guard matched none. The first run updated the 18 rows and inserted the one. Readback matched every intended year, source and description, the longest description being 252 characters, and the replay changed nothing. The link comparison is identical before and after apart from its timestamps: 25,947 specs compared, no gained or changed mappings and the same 14 recorded losses. The quality report stays at zero errors with the same review findings. The merge and near-pair duplicate reports for the affected makers show no new pair; **9034** appears only in the version group with 5317 that already stood. The deployed API returns 13221 and the 1961 start on 12490, and all 14 tests passed. To reverse, restore the earlier years, source and description named above on each existing row, guarded on source 673, and delete 13221.
+
+### Listings left unchanged
+
+- **Maker-dated rows.** The Campagnolo hubs on pp. 59–60 repeat the 1961 pages word for word, so Gran Sport **3256/3257** keep their 1955 end as before.
+- **Mavic.** Page 69 names the plain sprint rim Piste, drilled 28, 32, 36 or 40 holes in 27 in only, and calls the Montlhery the same rim at a lighter weight. Piste **5105** starts in 1974 on a maker source and the page gives no weight or section, so it is not tied to that row. The Montlhéry rows **5095** and **5092** stay as in 1961.
+- **Weinmann rims.** The sprint rims (hollow alloy, 13 oz; wood-lined, 11 oz) and the Alesa H.P. rims still carry no model number to tie them to **7926**, **7925**, **7928** or **5204**. Page 70 adds a 27 in H.P. rim without dimpled holes, in 36 holes only.
+- **Unica.** Page 71 is the first listing of the nylon saddle: a perforated top moulded to a two-wire frame, in orange, black or brown. It prints no model number, the same hold as in the 1967–68 review against **5679**, **5326** and **5337**.
+- **Brooks.** B15 Perforated (p. 72, narrow style only) is new, and stays apart from **5306** as in the 1967–68 review. The B66 is called Tourist in 1962 and Champion in 1961, both with the 8¼ in back, inside **5282**. L15, Bristol CL3 and the Mansfield saddles are as in 1960.
+- **T.D.C. and Stronglight headsets.** Super K (p. 57) gains a lock-nut and keyed spacing collar but keeps its octagonal screwed race, against the decagon of **12482**. The Stronglight Competition has a knurled lock nut locked by a serrated alloy collar, which does not choose between the specimen versions **3124** and **3125**.
+- **F.B. hubs.** Page 62 sells small-flange and double-drilled large-flange hubs without the numbers on **9958** and **9959**.
+- **Lyotard.** Page 66 and the quill pedals on p. 67 repeat 1961, so the [45 and 460 Alloy questions](#holdsworth-bike-riders-aids-1961--applied-and-validated-2026-12-18) stand. Faucheux Road stays apart from **3798/3799**.
+- **D’Alessandro.** The Criterium (p. 76) repeats 1961, so the [Light Road question](#dalessandro-criterium-and-legere-in-holdsworthy-catalogues) stands. Worthy returns on p. 77 at 15½ oz on a smaller, fully rubbered section, inside **9333**. Silk Imperforabile, Imperforabile, Giro d’Italia, Specialissimo and Sport fall inside their rows.
+- **Clement.** No. 48 stays apart from Tipo 20 **6730**. Elvezia (14 oz, ribbed) is unnumbered as in 1960 and stays with the **6752** identity question. No. 50 falls inside **6731**.
+- **Not added.** Clement Ennwell, the Dunlop tubulars, the Spanish Michelin tubular, the four Constrictor wired-on tyres, the Webb pedal and the Chater-Lea Standard pedal, as in 1960 and 1961.
+- **Already consistent.** Campagnolo headsets 1039 and 1040, Record and Record Track hubs, pedals 1037, 1038 and 1038/1 and seat pins 1044 and 1045; T.D.C. Prima, Italia, Continental S and J; Stronglight P3; the Chater-Lea head clip and Sprint pedal; British Hub Airlite, Airlite Continental, Solite, Racelite, the tandem hubs and Super Special; Sturmey-Archer GH6; Lyotard No. 23, 15S, 15 bis, 460A, 462 and 45CA; Phillips Apollo; Fiamme sprint and wired-on rims; Constrictor Asp rim; and Brooks B17 Swallow, Standard, Narrow and Flyer and the B15 range.
+
+The 1964–65 transcription continues the Brillani pedal, the Viper, the Conloy sprint rim and the Legere, and calls the Boaloy rim discontinued and the Brillani rim “introduced last year” in its place. Those lines have not been checked on its scans and change nothing here.
