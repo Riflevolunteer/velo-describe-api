@@ -74,3 +74,7 @@ The dealer’s No. 45, 54S (a misprint), 45S and 45A are one all-steel quill ped
 ## 45ter start moved to 1964 (2026-12-20)
 
 Holdsworthy 1964–65 p. 74 lists `No. 45TER` at 10 oz, so **3812** starts in 1964 (was 1967). Evidence and validation: [Holdsworthy 1964–65 reconciliation](cross-catalog-notes.md#holdsworth-bike-riders-aids-196465-head-fittings-to-tyres--applied-and-validated-2026-12-20).
+
+## 23TF start moved to 1965 (2026-12-20)
+
+Holdsworthy 1965–66 p. 71 lists `No. 23 T/F` with toe-clip fixing screws, so **3800** starts in 1965 (was 1967). Evidence and validation: [Holdsworthy 1965–66 and 1966–67](cross-catalog-notes.md#holdsworth-bike-riders-aids-196566-and-196667--applied-and-validated-2026-12-20).

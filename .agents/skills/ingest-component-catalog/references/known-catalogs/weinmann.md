@@ -1048,3 +1048,7 @@ To reverse this row, verify the current description and UUID `6a201557-c4ef-11f1
   deleted after successful readback and rerun, and its now-empty task directory
   removed. Downloaded HTML/scans had already been removed after recording the
   evidence here; old/new values and restoration details remain in these notes.
+
+## No. 160 lever start moved to 1966 (2026-12-20)
+
+Holdsworthy 1966–67 p. 40 lists `No 160 Hooded with built-in cable adjuster`, so **7931** starts in 1966 (was 1970, from the UK leaflet). The 1963 to 1965–66 editions print No. 145 against the same words; that number matches no Weinmann lever row and is unexplained. Evidence and validation: [Holdsworthy 1965–66 and 1966–67](cross-catalog-notes.md#holdsworth-bike-riders-aids-196566-and-196667--applied-and-validated-2026-12-20).

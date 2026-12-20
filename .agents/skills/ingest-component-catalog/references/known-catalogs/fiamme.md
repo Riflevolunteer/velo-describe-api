@@ -65,3 +65,7 @@ Holdsworthy offered the polished, deep square-section Ergal with 28 or 36 holes 
 - Not in this catalogue (no change): 9191 Blue Label, 5005 Type 22 Black Label, 4999 Professional (yellow label), 5004
   Strada (red label), 9423 Bussola, 5006 Sprint, 4998 Pista, 9700 / 9701, 9322 High Pressure, 9321 Maes bar, 6526 stem.
 - SQL: session scratchpad `fiamme-1985.sql` (18 idempotent statements); a re-run affected 0 rows.
+
+## Maes bar and alloy stem in the Holdsworthy 1965–67 editions (2026-12-20)
+
+Holdsworthy 1965–66 p. 60 introduces the Maes bend at the dimensions it keeps to 1975, so **9321** starts in 1965 (was 1967). The same edition (p. 62) and 1966–67 (p. 64) list a Fiamme alloy stem with an ‘F’ set into the expander top, 8–12 cm; placeholder **6526** now carries that description and the years 1965–1966 (was 1960–1960). The differently worded Fiamme stem of 1967–68 and 1969–70 is still unassigned between 6526 and Montreal **6527**. Evidence, old values and validation: [Holdsworthy 1965–66 and 1966–67](cross-catalog-notes.md#holdsworth-bike-riders-aids-196566-and-196667--applied-and-validated-2026-12-20).
