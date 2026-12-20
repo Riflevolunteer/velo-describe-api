@@ -48,6 +48,35 @@ On 18 December 2026 the album page supplied the first 25 images and its public A
 
 The earlier reviews cover the [Campagnolo double on p. 19](known-catalogs/campagnolo.md#capped-pedal-eyes-in-the-1960-holdsworthy-catalogue) and the [Williams listings on p. 20](known-catalogs/cross-catalog-notes.md#holdsworthy-1960-williams-chainsets). The [full reconciliation of pp. 17–39](known-catalogs/cross-catalog-notes.md#holdsworthy-cyclists-aids-1959-and-1960--applied-and-validated-2026-12-18) compares every listing with the 1959 edition and the live rows, and records the applied changes.
 
+## Holdsworthy 1963, printed pp. 64–88 — source search 2026-12-20
+
+No scan of printed pp. 64–88 of the 1963 *Bike-Riders’ Aids* (source 682) was found online. One complete physical copy is on sale, and its listing shows p. 88.
+
+**The held scan is the only digital copy.** `bike_specs/_sources/holdsworthy-1963/kilgariff-1963.pdf` (67 pages, 9,026,462 bytes, created 22 March 2007) is the file the [Kilgariff index](https://nkilgariff.com/cycling-aids-catalogs/) links, unchanged since August 2021, and the index holds no second 1963 file. The [V-CC Online Library catalogue as at 31 August 2026](https://v-cc.org.uk/library/) lists one `Holdsworth Aids Catalogue 1963 (8.8 MB)`, the same byte count, so the club’s scan stops at p. 63 too. The library itself is open to members only and was not entered. [Ebykr](https://ebykr.com/library/holdsworth-1963-aids-catalog/) enlarges the same file and marks it incomplete.
+
+**Checked without result.** The Stronglight Flickr account (1960 edition only); the Bulgier directory (Holdsworth 1976 and 1982 only); the Internet Archive item search (no hit; the Wayback index was offline, and its one known capture of the Kilgariff file dates from 2023); web searches for the edition by title. Not readable: the Retrobike thread `holdsworth-little-blue-book-of-cycle-parts.423349` (bot check) and Velo-Pages (HTTP 406).
+
+**Physical copies.**
+
+| Copy | State on 2026-12-20 |
+|---|---|
+| [eBay UK 158298323164](https://www.ebay.co.uk/itm/158298323164), `Vintage bicycle Holdsworth Aids catalogue/booklet 1963` | Fixed price £14, listed 16 September 2026. Dealer stamp of A. F. Mills of Welling Ltd inside the cover; “a few loose pages”. The seven photographs show the covers, the inside cover with p. 1, p. 7, pp. 42–43 and p. 88 facing the gear table, so the copy runs to the end |
+| Flickr, [Sludge G, photo 3882439398](https://www.flickr.com/photos/sludgeulper/3882439398) | Cover photograph of a copy the poster held; no inside pages |
+| Amazon UK ASIN B00BBF34Y2, `Bike-Riders ‘Aids’ 1963 and 1964/5` | A 176-page bound pair, currently unavailable |
+
+Other listings hold no 1963 copy: eBay UK lots 137468024721 (1954, 1961, 1966–7, 1969–70, 1975 and 1976) and 168304575798 (seven editions, 1964–76), and DVD 298636960777 (1961 and 1966 scans).
+
+**Printed p. 88, read from the listing photograph** (kept as `bike_specs/_sources/holdsworthy-1963/ebay-158298323164-p88.jpg`): Constrictor wired-on tyres Brillani (11 oz, fine rib tread, 27 in only, 38/-) and Supalatti (11 oz, fine file pattern, 27 in only, 36/-), the Constrictor Non Blister tube, Carlton tyresavers and the Terry watch clip. The Constrictor tyres carry no row in any edition, so the page changes nothing.
+
+**What the missing pages hold.** The 1963 index (scan p. 4) places head fittings on pp. 64–65, hub cogs and nuts on 65, hubs on 66–69, dynamo sets and lamps on 70–71, pedals on 72–74, pumps on 75, sprint rims on 76, wired-on rims on 77, saddles and seat pins on 78–79, tools on 80, toe clips and straps on 81, tubulars on 82–86 and tubular sundries on 87.
+
+**Rows the pages would decide.** The 1962 and 1964–65 editions bracket them, so only a 1962 end or a 1964 start can move, by one year:
+
+- End 1962 on source 673: Brampton Alatet **2942** and Continental **2944** headsets, Brampton B8 pedal **3681**, Constrictor Boaloy rim **13209**.
+- Start 1964: Lyotard 45ter **3812**, Brampton 101 **13223**, the four Canetti tubulars **13224–13227** and the Clement silk tubulars **6748**, **8971**, **8970** and **6771**. The pages would also date the first listing of the Brooks B17 Professional, which is held without a row.
+
+Canetti is in the list of imported makes in the 1963 foreword (scan p. 3) and nowhere in the 1962 edition, so the Canetti tubulars were probably first listed on the missing 1963 pages; the foreword names no model.
+
 ## Bikecatalogs additions and the Bulgier directory — 2026-12-18
 
 Checked during the [Weinmann rim search](known-catalogs/weinmann.md#rim-source-search-and-dated-rim-codes--2026-12-18-read-only) for new accessible scans bearing on the open source wants. Read-only. No database changes.
