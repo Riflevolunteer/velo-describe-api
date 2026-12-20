@@ -443,7 +443,7 @@ Readback confirmed all 14 records, descriptions, dates and source; all have zero
 - p.74 Weinmann Alesa high-pressure: 27-inch dimpled/undimpled and 26-inch listings do not supply number to choose among 7928, 5204 or other HP versions.
 - p.74 Rigida dimpled chrome high-pressure: 26/27-inch listing has no named model, so no unique existing variant.
 - p.75 Brooks B17 Professional: large copper rivets, 25 oz; 5297, 5303 and 10057 have multiple generation/rivet descriptions.
-- p.75 Brooks B17 Competition: standard clip, 23 oz; 5317 and 5318 are both plausible, 9034 is narrow-Campagnolo clip.
+- p.75 Brooks B17 Competition: standard clip, 23 oz; 5317 and 5318 are both plausible, 9034 is narrow-Campagnolo clip. Settled 2026-12-20: the entry runs unbroken from 1959 and is [5318](#holdsworth-bike-riders-aids-196465-head-fittings-to-tyres--applied-and-validated-2026-12-20).
 - p.75 Brooks B15 Perforated Narrow: separately named option; no reliable evidence whether generic narrow 5306 includes this exact configuration, so no duplicate insert.
 - p.75 Brooks B66 Champion: seller gives 10 × 8¼ × 3⅞ in, whereas specifically named 9036 B66 Champion gives 11 × 6½ × 2¼ in and later 172 × 275 mm. Its size resembles general 5282 B66. The 1967 text alone cannot settle whether seller used Champion generically or represented a different generation. Neither should be altered from name alone.
 - p.76 Unica-Nitor plain nylon saddle: no model number; Unica-Nitor 50 5679 and Cinelli Unicanitor 50 5326 among candidates, plus incomplete variants.
@@ -8666,7 +8666,7 @@ Constrictor had no Brillani row in Pedals; the Brillani rim **12550** shares the
 - **Not added.** Clement Ennwell, the Dunlop tubulars, the Spanish Michelin tubular, the four Constrictor wired-on tyres, the Webb pedal and the Chater-Lea Standard pedal, as in 1960 and 1961.
 - **Already consistent.** Campagnolo headsets 1039 and 1040, Record and Record Track hubs, pedals 1037, 1038 and 1038/1 and seat pins 1044 and 1045; T.D.C. Prima, Italia, Continental S and J; Stronglight P3; the Chater-Lea head clip and Sprint pedal; British Hub Airlite, Airlite Continental, Solite, Racelite, the tandem hubs and Super Special; Sturmey-Archer GH6; Lyotard No. 23, 15S, 15 bis, 460A, 462 and 45CA; Phillips Apollo; Fiamme sprint and wired-on rims; Constrictor Asp rim; and Brooks B17 Swallow, Standard, Narrow and Flyer and the B15 range.
 
-The 1964–65 transcription continues the Brillani pedal, the Viper, the Conloy sprint rim and the Legere, and calls the Boaloy rim discontinued and the Brillani rim “introduced last year” in its place. Those lines have not been checked on its scans and change nothing here.
+The 1964–65 transcription continues the Brillani pedal, the Viper, the Conloy sprint rim and the Legere, and calls the Boaloy rim discontinued and the Brillani rim “introduced last year” in its place. Those lines were checked on the scans on 2026-12-20 in the [1964–65 reconciliation](#holdsworth-bike-riders-aids-196465-head-fittings-to-tyres--applied-and-validated-2026-12-20).
 
 ## Holdsworthy 1959–61 follow-ups — applied and validated 2026-12-20
 
@@ -8732,3 +8732,68 @@ The 1969–70 `Criterium 8½ oz` (fine ribbed tread, cotton casing with linen th
 The 13 statements ran once: two sources and one row inserted, nine rows updated and one deleted. Readback matched and a replay affected no rows. The generator and live link comparison was identical before and after. The quality report stayed at zero errors with the same review findings. Duplicate reports for Lyotard, D’Alessandro, MAFAC and Cyclo Gear Company show no new pair other than the 9331 and 13213 title group. The API tests pass and the deployed API returns 13222 and no longer returns 12547.
 
 To reverse: restore the old years, sources and descriptions quoted above (12551 `Cotton racing tubular: herringbone file tread, 8¾ oz in 1967; fine ribbed tread and cotton casing with linen threads, 8½ oz in 1969.`; 11139 start 1967, source 561; 11138 start 1969, source 562; 13217 and 13218 end 1962, source 673). Reinsert 12547 as `Lyotard 54S`, Pedals, brand 417, 1967–1967, source 561, description `All-steel quill pedal with short solid barrel and steel frame; 3½ inches wide and 13 oz listed.` Delete 13222 and sources 683 and 684.
+
+## Holdsworth Bike-Riders’ Aids 1964–65, head fittings to tyres — applied and validated 2026-12-20
+
+Reconciled printed pp. 64–88 of the 1964–65 edition (head fittings, hubs, pedals, rims, saddles, seat pins, tubulars and wired-on tyres) with the live rows of every maker named there. The change set below was applied on user approval the same day. It registered the 1964–65 edition as source **685** and the 1965–66 edition as source **686**; rows whose last or first listing is in one of those editions cite it. Pages 70–71 (dynamo sets), 75 (pump fittings), 80–81 (saddle spares, tools, toe clips and straps) and 87 (tubular sundries) hold nothing in scope.
+
+**Sources.** Ebykr’s page transcription was read for every page in range; its scan number is the printed page plus two. Where a row continues in a later edition, that edition’s transcription was followed to the last listing, and the last listing was read on its scan. Scans read: 1964–65 printed pp. 69, 74, 76, 78, 85 and 86; 1965–66 pp. 72, 75 and 76; 1966–67 pp. 70, 78–79 and 86–87; 1967–68 pp. 74–75. Wording, weights and prices agreed with the transcription on each. The scans are kept in `bike_specs/_sources/holdsworthy-1964-65/`, `-1965-66/`, `-1966-67/` and `-1967-68/` as `scan-NN.webp`. [1964–65 edition](https://ebykr.com/library/holdsworth-1964-65-aids-catalog/) · [1965–66 edition](https://ebykr.com/library/holdsworth-1965-66-aids-catalog/)
+
+**New in 1964–65 against 1962.** Brooks B17 Professional (p. 78), Lyotard No. 45TER (p. 74), Brampton No. 101 pedal in place of the B8 (p. 74), the Constrictor platform pedal renamed Super Asp (p. 74), four Canetti tubulars “introduced into this country” (pp. 85–86) and the Clement silk tubulars No. 1, 1 bis, 3 and 6 with No. 12 bis (p. 86). **Dropped:** the Brampton headsets and B8 pedal and the Constrictor Boaloy rim, which p. 77 calls discontinued. Their rows already end in 1962. The 1963 edition’s pages for these sections are not held, so a 1964 start is the first listing seen, not a proven introduction.
+
+### End years extended
+
+Each row ended in 1962 on source 673. The new end is the last edition that lists it, under the convention that a split-year edition counts as its first year.
+
+| ID | Row | Change | Evidence |
+|---|---|---|---|
+| 13212 | British Hubs Super Tandem | End 1962 → 1966, source 683 | 1964–65 p. 69, 1965–66 p. 68 (transcription) and 1966–67 p. 70: 4 in drums, gear sided only. Absent in 1967–68 |
+| 3725 | Constrictor Asp (pedal) | End 1962 → 1965, description | 1964–65 p. 74 and 1965–66 p. 72: `Super Asp`, Conloy platform pedal, 16 oz, the 1962 text under a new name. Absent in 1966–67 |
+| 13221 | Constrictor Brillani (pedal) | End 1962 → 1964 | 1964–65 p. 74, illustrated. Absent in 1965–66 |
+| 13207 | Constrictor Viper (pedal) | End 1962 → 1964 | 1964–65 p. 74: 14½ oz. Absent in 1965–66 |
+| 12684 | Constrictor Conloy R.R.56 sprint rim | End 1962 → 1965, description | 1964–65 p. 76 and 1965–66 p. 75: 12½ oz, “probably the strongest hollow sprint rim made”, very deep well, 27 in only. Absent in 1966–67 |
+| 5313 | Brooks B17 Champion Sprinter | End 1962 → 1964 | 1964–65 p. 78: narrowest of the range, 11 × 4⅜ × 2½ in, 1 lb 7 oz. Absent in 1965–66 |
+| 9034 | Brooks B17 Competition (Campagnolo model) | End 1962 → 1964 | 1964–65 p. 78: special frame for the 1045 pin, 1 lb 3 oz. Absent in 1965–66 |
+| 5318 | Brooks B17 Competition Standard | End 1962 → 1967, source 561 | The same entry runs from 1959 through 1964–65 p. 78, 1965–66 p. 76, 1966–67 p. 79 and 1967–68 p. 75: curved trimmed back, no bag loops, 11 × 6¼ × 3⅛ in, 1 lb 7 oz (23 oz), chrome with a clip for a plain pin. Absent in 1969–70 |
+
+The unbroken text settles the 1967–68 hold on p. 75, which could not choose between **5317** and **5318**: the listing is 5318’s. Row 5317 keeps its 1970–1973 dates.
+
+Old descriptions: 3725 `Platform pedal in Conloy alloy: a flat plate to take any size of shoe, with toe-clip and strap fittings and a curved pick-up extension; 16 oz. Made in England.` (the sentence `Listed as the Super Asp from 1964.` is added); 12684 `Sprint rim for tubular racing tyres, offered in 26 or 27 in. Listed in 27 in at 12½ oz from 1959 to 1962.`
+
+### Start years moved earlier
+
+Each row took its start from the 1967–68 edition (source 561) and now starts at the 1964–65 listing.
+
+| ID | Row | Change | Evidence, 1964–65 |
+|---|---|---|---|
+| 3812 | Lyotard 45ter | Start 1967 → 1964, description | p. 74: `No. 45TER`, alloy frame on an alloy barrel, 10 oz. Not in 1962 |
+| 6771 | Clement Seta Extra | Start 1967 → 1964, description | p. 86: `No. 1. Silk Track`, narrow smooth band, 4 oz; the drawing is lettered Clement Seta Extra Tipo 1 |
+| 8971 | Clement Criterium Seta Extra | Start 1967 → 1964, description | p. 86: `No. 1 bis. Silk Road`, smooth tread band, 6–7 oz |
+| 8970 | Clement Seta (Tipo 3, track) | Start 1967 → 1964, description | p. 86: `No. 3. Silk Track`, smooth tread band, 5 oz |
+| 6748 | Clement Criterium Seta | Start 1967 → 1964, description | p. 86: `No. 6. Silk Road`, fast ribbed tread, 8 oz |
+
+The 1962 list (p. 78) uses No. 1 and No. 3 for heavier cotton tyres (8½ oz track; ribbed and file tread), so the silk numbering is not carried back before 1964. In the four Clement descriptions `1967:` becomes `1964–67:`; 8971 instead reads `6–7 oz, with a smooth tread in 1964 and a fine rib tread in 1967`. On 3812 `10 oz in 1967 and 1976` becomes `10 oz from 1964 to 1976`. The bike links on 6748 and 8970 date from 1970 on and their generator overrides are not bounded by the start year.
+
+### New rows
+
+| ID | Title | Category | Years | Description | Evidence |
+|---|---|---|---|---|---|
+| 13223 | Brampton 101 | Pedals | 1964–1964 | Light quill pedal with an alloy dust cap and a narrow solid barrel, in polished chrome; 3¼ in wide, 15 oz. Made in England. | 1964–65 p. 74: `BRAMPTON No. 101`, 16/6. Not the B8 **3681** (3½ in, 16 oz, cut-away curved plates). Absent in 1965–66 |
+| 13224 | Canetti Imperforabile | Tyres | 1964–1966 | Road tubular with an amber band of elastic rubber between the black tread and the canvas breaker strip, a top-quality pocket, a very light tube and rubberised base tape; 9½ oz. Marked Tipo Imperforabile Super Course. Made in France. | 1964–65 p. 85, illustrated; 1966–67 p. 86 |
+| 13225 | Canetti Sport Specialissimo | Tyres | 1964–1966 | Vulcanised tubular with a prominent centre band of fine parallel ribs, first-class fabric, a pure rubber tube and rubberised base tape; 11 oz. Made in France. | 1964–65 p. 85; 1966–67 p. 87 |
+| 13226 | Canetti Criterium | Tyres | 1964–1966 | Very light road tubular with a tread of fast narrow ribs and diamond side grip, for short time trials on good roads; 7¼ oz in 1964–65 and 7½ oz in 1966. Made in France. | 1964–65 p. 85, illustrated; 1966–67 p. 86 |
+| 13227 | Canetti Super Strada | Tyres | 1964–1966 | Vulcanised circuit tubular: a centre band of small raised diamonds flanked by two lines of arrow-head tread, on latex-covered fabric with a comparatively light tube and rubberised base tape; 12½ oz. Made in France. | 1964–65 p. 86, illustrated; 1966–67 p. 87 |
+
+All five new rows cite source 685, with NULL group and the title as search text. Source IDs: 13223 `aa10f7f4-fc86-11f1-a2df-02fea3763e8d`, 13224 `aa13c238-fc86-11f1-a2df-02fea3763e8d`, 13225 `aa16b112-fc86-11f1-a2df-02fea3763e8d`, 13226 `aa1939eb-fc86-11f1-a2df-02fea3763e8d`, 13227 `aa1bb05b-fc86-11f1-a2df-02fea3763e8d`. No Canetti row covered these four: the existing rows start in 1968 and name other models, and **9694** `Canetti 109, Criterium Tergal` (1973–1981) is a later coded tyre. The 1967–68 edition lists no Canetti tubular.
+
+### Listings left unchanged
+
+- **Brooks B17 Professional.** Page 78 is its first listing: butt leather, cambered back plate, large copper rivets, copper-plated nose, 10¼ × 6 × 3 in, 25 oz. The same choice as in the 1967–68 and 1976 reviews stands between Team Professional **5303** (from 1970), Professional **10057** and Professional Select **5297**; no row is redated.
+- **Maker-dated and unnumbered rows, as in 1962.** Campagnolo Gran Sport hubs **3256/3257**; Mavic Piste and Montlhery; the Weinmann sprint and Alesa rims; Unica; Brooks B15 Perforated, L15, Bristol CL3 and the Mansfield saddles; T.D.C. Super K; the Stronglight Competition against **3124/3125**; Lyotard Faucheux Road; Chater-Lea Standard pedal.
+- **Clement.** No. 12 bis (9 oz, cotton) is shared by **6775** and **8972** as in the 1967–68 review. No. 48, Elvezia and Enwell are as in 1962.
+- **Not added.** The Constrictor Brillani and Supalatti wired-on tyres, the Allez seat pin and the Constrictor quick-release conversion.
+- **Already consistent.** Campagnolo headsets, Record and Record Track hubs, pedals and seat pins; T.D.C. Prima, Italia, Continental S and J; Stronglight P3; the Chater-Lea head clip and Sprint pedal; British Hub Airlite, Airlite Continental, Solite, Racelite, the tandem hubs and Super Special; Lyotard No. 23, 15S, 15 bis, 460 Alloy, 460A, 462, 45 and 45CA; Phillips Apollo; Fiamme sprint and wired-on rims; Constrictor Asp and Brillani rims; Brooks B17 Swallow, Standard, Narrow and Flyer, the B15 range and B66 Champion; and all ten D’Alessandro tubulars.
+
+**User decisions, 2026-12-20.** Approved as proposed: the B17 Competition listing assigned to 5318 through 1967, the four Canetti rows added from the dealer listing, and B17 Professional left held.
+
+**Validation.** Before applying, each of the 13 guarded updates matched one live row and no insert guard matched. The first run inserted the two sources and five rows and updated the 13; readback matched every year, source and description (longest 232 characters) and the replay changed nothing. The link comparison is identical before and after, and the quality report stays at zero errors with the same review findings. Duplicate reports for Canetti, Brampton, Constrictor, Clement, Lyotard, Brooks and British Hubs show no new pair; 8970 with 6769 and 9034 with 5317 are title groups that already stood. The deployed API returns 13226 and all 14 tests pass. To reverse: restore the 1962 ends on source 673 and the 1967 starts on source 561 with the old descriptions quoted above, delete 13223–13227, then delete sources 685 and 686.

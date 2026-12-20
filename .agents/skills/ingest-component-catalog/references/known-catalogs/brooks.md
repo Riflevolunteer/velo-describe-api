@@ -304,3 +304,7 @@ Applied and verified on 2026-11-28. Two guarded updates changed two descriptions
   the 1991 B130 "double compression springs" may be a reissue of the 1938 girder saddle); B33 extended on 5276 (1970s
   version) not 5275 (1938-59); 5301 Swift (Steel Rail) not in the brochure, left undated; the 1970s "Brooks
   Professional" on Raleighs stays on 5303 Team Professional (Holdsworth 1975 "B17 Professional" has large rivets).
+
+## Holdsworthy 1964–65 saddle listings (2026-12-20)
+
+**5318** B17 Competition Standard now ends in 1967: the dealer’s B17 Competition entry is unchanged from 1959 to 1967–68, which settles the 1967–68 choice between 5317 and 5318. **5313** Sprinter and **9034** Competition (Campagnolo model) end in 1964. B17 Professional is first listed in 1964–65 and stays held between 5303, 10057 and 5297. Evidence and validation: [Holdsworthy 1964–65 reconciliation](cross-catalog-notes.md#holdsworth-bike-riders-aids-196465-head-fittings-to-tyres--applied-and-validated-2026-12-20).

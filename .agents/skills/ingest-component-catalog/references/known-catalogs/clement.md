@@ -150,3 +150,7 @@ Live 6735 is bare, undated, source 1 and has no bike links or explicit generator
 - UK importer list of 21 Clément tubulars by Tipo number with oz weights. Twelve rows moved
   year_from to 1970, 6774 Speciale Corsa dated, new 10068 Produzione (23) and 10069 Olimpic (21).
   Tipo 9 / 10 cotton track types were held against 6735 and 9259 in this pass. The December sidewall review identifies 6735 as silk Tipo 3.
+
+## Silk tubular starts moved to 1964 (2026-12-20)
+
+Holdsworthy 1964–65 p. 86 lists No. 1, 1 bis, 3 and 6 with the 1967 weights, so **6771**, **8971**, **8970** and **6748** start in 1964 (were 1967). The 1962 list uses No. 1 and No. 3 for heavier cotton tyres. Evidence and validation: [Holdsworthy 1964–65 reconciliation](cross-catalog-notes.md#holdsworth-bike-riders-aids-196465-head-fittings-to-tyres--applied-and-validated-2026-12-20).

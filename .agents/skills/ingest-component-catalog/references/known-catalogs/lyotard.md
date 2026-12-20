@@ -70,3 +70,7 @@ Readback across all 36 records verified the 25 exact prefix removals against the
 ## Holdsworthy 45 and 460 listings, 2026-12-20
 
 The dealer’s No. 45, 54S (a misprint), 45S and 45A are one all-steel quill pedal, now **9085** from 1959; duplicate **12547** `Lyotard 54S` was deleted. The dealer’s `No. 460 Alloy` of 1961–69 is the 460 D, so **3815** starts in 1961. Tonton Vélo holds no 1960s Lyotard catalogue. Evidence, old values and validation: [Holdsworthy 1959–61 follow-ups](cross-catalog-notes.md#holdsworthy-195961-follow-ups--applied-and-validated-2026-12-20).
+
+## 45ter start moved to 1964 (2026-12-20)
+
+Holdsworthy 1964–65 p. 74 lists `No. 45TER` at 10 oz, so **3812** starts in 1964 (was 1967). Evidence and validation: [Holdsworthy 1964–65 reconciliation](cross-catalog-notes.md#holdsworth-bike-riders-aids-196465-head-fittings-to-tyres--applied-and-validated-2026-12-20).
