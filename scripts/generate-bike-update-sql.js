@@ -113,6 +113,11 @@ const GAZELLE_TRADE_1971 = 'Gazelle/Locomotief racing trade price list (NL, 20 J
 const GAZELLE_RETAIL_1972 = 'Gazelle racing retail price list (NL, 20 May 1972)';
 const GAZELLE_RETAIL_1973 = 'Gazelle/Locomotief racing retail price list (NL, 24 February 1973)';
 const CATALOGUE_EDITIONS = new Map([
+  ['1974_gazelle_nl_spec_price_list_42.csv', {
+    label: 'Gazelle general price list No. 42 (NL, December 1974)',
+    citation: '1974_gazelle_nl_spec_price_list_42.csv; Gazelle Prijslijst, december 1974, No. 42. Sprinter-Race p. 1, Champion Mondial and brake-system key p. 2. https://pon.hosting.deventit.net/HttpHandler/icoon.ico?file=19609558',
+    country: 'NL',
+  }],
   ['1973_gazelle_nl_spec_retail.csv', {
     label: GAZELLE_RETAIL_1973,
     citation: '1973_gazelle_nl_spec_retail.csv; Gazelle/Locomotief retail price list, 24-2-1973, incl. BTW, printed pp. 1–3 and 5–6. https://ebykr.com/library/gazelle-racing-retail-prices-1973/',
