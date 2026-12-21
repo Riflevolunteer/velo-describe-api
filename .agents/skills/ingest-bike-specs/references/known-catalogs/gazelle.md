@@ -162,6 +162,10 @@ The Dutch catalogue with three cyclists on a wooden bridge includes illustrated 
 
 Page 9 separately illustrates the Tour de France trim model alongside Grand Tourist. Their captions apply only to those builds. The road captions give tooth counts without a freewheel maker or model. Keep the printed gearing as catalogue evidence. The source photographs are preserved in `bike_specs/sources/gazelle_1982/general-catalogue-*.jpg`.
 
+**Prepared on 21 December 2026.** The proposed load registers the illustrated catalogue as a separate Dutch source. For the five price-list bikes it expands the existing cranksets with the chainrings above, adds the five freewheel sequences, and records safety levers on the Tour Vitesse and drop bars on the Tour de France Race. The p. 7 Tour de l’Avenir also gains the VX group attribution on the hubs and pedals and the racing bend on its aluminium bars. Page 8 specifies black plastic mudguards and a cotterless crank on the Sprinter Race. The blue cross-frame illustrates one of the frame options already recorded. The Tour de France Race colour field retains the three price-list options under source 662. The two catalogue colours are recorded above.
+
+The live baseline was 55 specs, including five linked rear derailleurs. Nine proposed updates preserve their spec IDs, seven specs are new, and all 16 cite the illustrated catalogue. The generator reproduces these additions from the original price-list CSV and the catalogue transcription. Across 129 loaded inputs, the comparison found changes only on these five bikes, with identical component links. A local rehearsal against the live row values produced 62 specs, rejected a changed baseline and made zero persistent writes on replay. Live application and readback are pending.
+
 ## Catalogue dates, 1970–1990
 
 The dates below refer to issue dates. An equipment listing dates that configuration to the issue in which it appears. Multiple issues in a calendar year can carry different builds.

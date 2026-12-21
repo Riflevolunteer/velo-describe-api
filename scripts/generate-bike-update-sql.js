@@ -7381,6 +7381,43 @@ const GAZELLE_SUPPLEMENTARY_SOURCES = new Map([
   }],
 ]);
 
+// Bridge-cover general catalogue, pp. 7–8, photographed with price list 59.
+// Keep the price-list CSV independently reproducible. Each entry gives the
+// original price-list cell (null for absent), then the catalogue specification.
+const GAZELLE_BRIDGE_CATALOGUE = {
+  label: 'Gazelle Dutch general catalogue (bridge cover, c.1982)',
+  country: 'NL',
+  citation: 'Gazelle Rijwielfabriek, Dutch general catalogue, pp. 7–8. Bridge cover, paired with April 1982 price list No. 59. Marktplaats m2459023600, photos 2–4. https://link.marktplaats.nl/m2459023600',
+};
+const GAZELLE_BRIDGE_SPECS = new Map([
+  ['Tour de l’Avenir', [
+    ['Handlebars', 'Aluminium', 'Aluminium racing bars'],
+    ['Crankset', 'SunTour', 'SunTour VX group, 44/52T'],
+    ['Hubs', 'SunTour', 'SunTour VX group hubs'],
+    ['Pedals', 'SunTour with toe clips', 'SunTour VX group pedals with toe clips'],
+    ['Freewheel', null, '14-16-18-20-22T'],
+  ]],
+  ['Tour Vitesse', [
+    ['Crankset', 'Aluminium', 'Aluminium, 45/52T'],
+    ['Freewheel', null, '14-16-18-21-24T'],
+    ['Brake Levers', null, 'Safety levers'],
+  ]],
+  ['Sprinter Race', [
+    ['Crankset', 'Aluminium', 'Aluminium cotterless, 44/52T'],
+    ['Freewheel', null, '14-16-18-21-24T'],
+    ['Fenders', 'Plastic', 'Black plastic'],
+  ]],
+  ['Tour d’Italia', [
+    ['Crankset', 'Aluminium', 'Aluminium cotterless, 45/52T'],
+    ['Freewheel', null, '14-16-18-21-24T'],
+  ]],
+  ['Tour de France Race', [
+    ['Crankset', 'Cotterless', 'Cotterless, 45/52T'],
+    ['Freewheel', null, '14-16-18-21-24T'],
+    ['Handlebars', null, 'Drop bars'],
+  ]],
+]);
+
 // Shared by SQL generation and the read-only live-DB comparison.
 function buildCataloguePlan(files, componentRecords, brandNames) {
   const brands = new Set();
@@ -7577,6 +7614,17 @@ function buildCataloguePlan(files, componentRecords, brandNames) {
             }
             rowSpecs.push(spec);
           }
+        }
+      }
+
+      if (filename === '1982_gazelle_nl_spec_price_list_59.csv') {
+        for (const [label, original, valueText] of GAZELLE_BRIDGE_SPECS.get(title) || []) {
+          const spec = rowSpecs.find(s => s.label === label);
+          if ((spec?.valueText ?? null) !== original) continue;
+          catalogSources.set(GAZELLE_BRIDGE_CATALOGUE.label, GAZELLE_BRIDGE_CATALOGUE);
+          const fields = { valueText, sourceCatalogue: GAZELLE_BRIDGE_CATALOGUE.label, matched: null };
+          if (spec) Object.assign(spec, fields, { printedValueText: original });
+          else rowSpecs.push({ label, rawLabel: label, ...fields });
         }
       }
 
