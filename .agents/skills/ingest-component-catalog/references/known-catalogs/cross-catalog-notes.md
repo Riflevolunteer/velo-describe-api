@@ -8291,13 +8291,14 @@ The live inventory contained 16 Williams components. The uncoded cranksets are 2
 
 ### Williams C1032 and C1232 complete double chainsets
 
-| Crankset | Verified catalogue evidence | Proposed catalogue years |
+| Crankset | Verified catalogue evidence | Documented retail years |
 | --- | --- | --- |
 | Williams C1032 | The 1954 list prices the complete double on printed p. 14. Williams's undated leaflet identifies its 6½-inch Club Racer cranks and cold-forged rings, with gear tables for 46/49T and 47/50T. The 1961 dealer lists both combinations and identifies the screw-fitting 3/32-inch rings on p. 28 (source 672). | 1954–1961 |
 | Williams C1232 | The 1955 dealer lists both complete doubles on printed p. 17. The 1960 page above specifies 6¾-inch C1200 cranks and sleeve fittings. The 1961 issue offers spares only, but the complete C1232 is priced again in 1962 on p. 43 (source 673). Its 49–54T outer and 46–50T inner use the same replacement rings as the separately priced LC1232 on p. 42. The inner attaches to the outer with six screws. | 1955–1962 |
 
-These bounds cover verified retail offers. The 1963 list on p. 47 prices separate cranks, rings and sleeves. The live duplicate check found only the later LC1232 loose rings (12566/12567) under similar codes. The two proposals use Cranksets, the same category as 2017. [1954 dealer list, p. 14](https://ebykr.com/library/holdsworth-1954-aids-catalog/) · [1955 dealer list, p. 17](https://ebykr.com/library/holdsworth-1955-aids-catalog/) · [Williams leaflet, p. 2](https://ebykr.com/library/williams-3-32-leaflet/#p2) · [1961 dealer list, p. 28](https://ebykr.com/library/holdsworth-1961-aids-catalog/#p30) · [1962 dealer list, p. 43](https://ebykr.com/library/holdsworth-1962-aids-catalog/#p44) · [1963 dealer list, p. 47](https://ebykr.com/library/holdsworth-1963-aids-catalog/#p49)
+These bounds cover verified retail offers. The 1963 list on p. 47 prices separate cranks, rings and sleeves. The live duplicate check found only the later LC1232 loose rings (12566/12567) under similar codes. [1954 dealer list, p. 14](https://ebykr.com/library/holdsworth-1954-aids-catalog/) · [1955 dealer list, p. 17](https://ebykr.com/library/holdsworth-1955-aids-catalog/) · [Williams leaflet, p. 2](https://ebykr.com/library/williams-3-32-leaflet/#p2) · [1961 dealer list, p. 28](https://ebykr.com/library/holdsworth-1961-aids-catalog/#p30) · [1962 dealer list, p. 43](https://ebykr.com/library/holdsworth-1962-aids-catalog/#p44) · [1963 dealer list, p. 47](https://ebykr.com/library/holdsworth-1963-aids-catalog/#p49)
 
+**Applied and verified 21 December 2026.** Williams C1032 is component **13233** (source 672), and Williams C1232 is **13234** (source 673). Live readback confirmed both descriptions, year ranges, search titles and the Cranksets category. Neither component had a linked bike spec. The loader inserted two rows and affected zero on rerun. The Williams near-duplicate report found zero pairs. The generator comparison returned identical findings for all 26,015 specs across 129 catalogues, including the same 14 previously reported lost mappings. The database quality report found zero integrity errors.
 
 ## Holdsworthy Cyclists’ Aids 1959 and 1960 — applied and validated 2026-12-18
 
