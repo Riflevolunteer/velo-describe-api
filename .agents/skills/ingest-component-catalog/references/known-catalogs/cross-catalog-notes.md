@@ -8289,6 +8289,16 @@ The live inventory contained 16 Williams components. The uncoded cranksets are 2
 
 **Complete doubles.** Printed p. 20 of the 1960 dealer catalogue lists C1032 with the 6½-inch C1000 screw-fitting set and prices its screw-fitting inner and outer rings separately (46/47T inner, 49/50T outer). The same page explicitly gives C1232 sleeve fittings on the 6¾-inch C1200 crank. Neither double is represented by the uncoded singles above. The live C1000 (2017) describes sleeves. LC1200 (12563) has the later wide-claw crank, and 12566/12567 are individual LC1232 rings. The C34 specimen for 2018 is itself described as a double, so compare its ring pattern and fixing before proposing a separate C34D or C45D. The specimen comparisons used the published descriptions. The full-size specimen photographs could not be retrieved. No component or link changes were applied. [1960 dealer plate, p. 20](https://www.flickr.com/photos/stronglight/6762633811/) · [1959 dealer list, p. 18](https://ebykr.com/library/holdsworth-1959-aids-catalog/#p20) · [2018 specimen](https://velobase.com/Pages/ViewComponent.aspx?ID=35B21B38-8C67-4351-9729-A15564AA593B)
 
+### Williams C1032 and C1232 complete double chainsets
+
+| Crankset | Verified catalogue evidence | Proposed catalogue years |
+| --- | --- | --- |
+| Williams C1032 | The 1954 list prices the complete double on printed p. 14. Williams's undated leaflet identifies its 6½-inch Club Racer cranks and cold-forged rings, with gear tables for 46/49T and 47/50T. The 1961 dealer lists both combinations and identifies the screw-fitting 3/32-inch rings on p. 28 (source 672). | 1954–1961 |
+| Williams C1232 | The 1955 dealer lists both complete doubles on printed p. 17. The 1960 page above specifies 6¾-inch C1200 cranks and sleeve fittings. The 1961 issue offers spares only, but the complete C1232 is priced again in 1962 on p. 43 (source 673). Its 49–54T outer and 46–50T inner use the same replacement rings as the separately priced LC1232 on p. 42. The inner attaches to the outer with six screws. | 1955–1962 |
+
+These bounds cover verified retail offers. The 1963 list on p. 47 prices separate cranks, rings and sleeves. The live duplicate check found only the later LC1232 loose rings (12566/12567) under similar codes. The two proposals use Cranksets, the same category as 2017. [1954 dealer list, p. 14](https://ebykr.com/library/holdsworth-1954-aids-catalog/) · [1955 dealer list, p. 17](https://ebykr.com/library/holdsworth-1955-aids-catalog/) · [Williams leaflet, p. 2](https://ebykr.com/library/williams-3-32-leaflet/#p2) · [1961 dealer list, p. 28](https://ebykr.com/library/holdsworth-1961-aids-catalog/#p30) · [1962 dealer list, p. 43](https://ebykr.com/library/holdsworth-1962-aids-catalog/#p44) · [1963 dealer list, p. 47](https://ebykr.com/library/holdsworth-1963-aids-catalog/#p49)
+
+
 ## Holdsworthy Cyclists’ Aids 1959 and 1960 — applied and validated 2026-12-18
 
 Reconciled the component listings on printed pp. 17–39 of the 1960 edition with the live rows of every maker named there. Checked each start year against the 1959 edition, which carries most of the same listings a year earlier. The change set in the tables below was applied on user approval the same day.
