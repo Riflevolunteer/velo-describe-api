@@ -113,6 +113,11 @@ const GAZELLE_TRADE_1971 = 'Gazelle/Locomotief racing trade price list (NL, 20 J
 const GAZELLE_RETAIL_1972 = 'Gazelle racing retail price list (NL, 20 May 1972)';
 const GAZELLE_RETAIL_1973 = 'Gazelle/Locomotief racing retail price list (NL, 24 February 1973)';
 const CATALOGUE_EDITIONS = new Map([
+  ['1975_gazelle_nl_spec.csv', {
+    label: 'Gazelle general catalogue (NL, 1975)',
+    citation: 'Gazelle 1975, pp. 2, 6, 10–11, 15. https://pon.hosting.deventit.net/HttpHandler/icoon.ico?file=19614579 ; market configurations and equipment: April 1975 price list 43, pp. 1–2. https://pon.hosting.deventit.net/HttpHandler/icoon.ico?file=19614316',
+    country: 'NL',
+  }],
   ['1974_gazelle_nl_spec_price_list_42.csv', {
     label: 'Gazelle general price list No. 42 (NL, December 1974)',
     citation: '1974_gazelle_nl_spec_price_list_42.csv; Gazelle Prijslijst, december 1974, No. 42. Sprinter-Race p. 1, Champion Mondial and brake-system key p. 2. https://pon.hosting.deventit.net/HttpHandler/icoon.ico?file=19609558',
@@ -6842,6 +6847,8 @@ const PEUGEOT_NAMED_FITMENTS = [
   ['1981 Peugeot catalogue', 'Seatpost', 'Spidel fluted', 'Spidel SLJ 4164 fluted', 5905, ['PRO 10', 'PY 10 S']],
   // Standard equipment on printed pp. 3–5 and 12–13. The priced upgrades on
   // pp. 3–6 distinguish Record from Nuovo Record and Prestige from Criterium.
+  // The 1975 T3 price-list key gives the hub maker and gear count only.
+  ['Gazelle general catalogue (NL, 1975)', 'Hubs', 'Sturmey-Archer three-speed rear hub', 'Sturmey-Archer three-speed rear hub', null, ['Tandem (T3)']],
   [GAZELLE_TRADE_1971, 'Brakes', 'Universal 51', 'Universal Extra Mod. 51', 1080, ['E.1', 'E.2', 'AE2 Campagnolo']],
   [GAZELLE_TRADE_1971, 'Rims', 'Super Champion Professional', 'Super Champion 302 Professional', 9581, ['E.1', 'E.2']],
   [GAZELLE_TRADE_1971, 'Crankset', 'Stronglight 49D', 'Stronglight 49D', 1895, ['E.2']],

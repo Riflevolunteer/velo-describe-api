@@ -1122,3 +1122,7 @@ Campagnolo's January 1991 Record page offers the Triple Bearing toe-clip
 pedal 7023 and clipless SGR-1 3694, and the 305/501 3693 was still fitted
 c. 1990. Keep the text unlinked. This does not create a source-hunt task.
 [Evidence](known-catalogs/colnago.md#group-only-c-record-seatposts-and-1991-8v-pedals--applied-and-validated-2026-12-15).
+
+### Gazelle 1975 Dutch general catalogue
+
+The Tandem T3 key gives a Sturmey-Archer three-speed rear hub without a model. Keep the value unlinked, including the generic Sturmey Archer hub 3593. The Sprinter Race gives no identifying Belleri bar marking, Normandy hub label or flange drilling, or Simplex Prestige model code. Retain the maker and family wording. The brake wording supports Altenburger Centrepull 510. [Gazelle model and page evidence](known-catalogs/gazelle.md#1975-dutch-general-catalogue-import)

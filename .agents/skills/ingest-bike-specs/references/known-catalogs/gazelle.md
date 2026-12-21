@@ -185,6 +185,18 @@ The four scans are in `bike_specs/sources/gazelle_1974/`. The import uses `bike_
 
 The April and October 1975 price lists identify the three semi-racer codes on p. 2. Both offer the G4 in women’s and men’s versions and the G8 and G10 in men’s versions. October list 44, p. 1, explicitly assigns Reynolds 531 tubing and toe clips to the Sprinter-Race. Keep that equipment attribution scoped to the October sheet. [April list 43](https://pon.hosting.deventit.net/HttpHandler/icoon.ico?file=19614316#page=2) · [October list 44](https://pon.hosting.deventit.net/HttpHandler/icoon.ico?file=19614445#page=1)
 
+### 1975 Dutch general catalogue import
+
+Catalogue source **688** covers seven complete builds. The cover dates the catalogue. April price list 43 supplies the Dutch market codes, wheel dimensions, standard accessories and size-specific colour restriction. The CSV is `bike_specs/1975_gazelle_nl_spec.csv`. The three original scans are in `bike_specs/sources/gazelle_1975/`. [General catalogue](https://pon.hosting.deventit.net/HttpHandler/icoon.ico?file=19614579) · [April price list](https://pon.hosting.deventit.net/HttpHandler/icoon.ico?file=19614316)
+
+- **Tandem T (1623) and T3 (1624).** Catalogue pp. 2 and 6 and April p. 2 identify the bronze-green tandem with Gazelle rod-operated drum brakes. The T has a single-speed freewheel. The T3 has a Sturmey-Archer three-speed rear hub. The sheet gives no hub model.
+- **Sprinter Race (1625).** Catalogue p. 11 refers directly to p. 10 for the ten-speed build. It substitutes Belleri racing bars and retains the Altenburger centre-pull brakes (**510**), Normandy high-flange quick-release hubs, Simplex Prestige rear derailleur, 47/52T chainrings and 14/17/19/21/24T freewheel. The photograph shows the down-tube control, rear rack, lighting, stand and spoke protector. April p. 1 supplies the frame and fork descriptions, tyre size and the two colours available in 25½ inches. October’s Reynolds 531 and toe clips belong to that later sheet.
+- **Champion Mondial G4 men’s (1626), G4 women’s (1627), G8 men’s (1628) and G10 men’s (1629).** Catalogue p. 15 gives the Reynolds 531 frame, sizes, colours and three gearing options. April p. 2 identifies the available frame styles and standard lamp and stand. The photograph has no gearing caption. The made-to-order racer beneath it has no standard build.
+
+The Impala, Cheetah, Trim Sport, Sport Speciaal, Grand Tourist, upright Sprinter and Superlicht are town or upright sports models. Maxinette, Clipper, Kwikstep and Mini are family or compact models. The children’s range includes Top 20 Race. These pages supplied no further qualifying complete build.
+
+Live readback on 21 December 2026 confirmed all seven bike IDs, 44 distinct specifications, source 688 on every bike and spec, and one component link. Replaying all 134 statements affected zero rows. The database integrity report returned zero errors.
+
 ## Gazelle/Locomotief trade price list, 20 January 1971
 
 The [Erik Boelen scan](https://drive.google.com/file/d/0B32pci5b781hdUNjb1ZpOTVkSE0/view) contains the green trade cover and the effective date on printed p. 1 (PDF p. 2). The imprint names N.V. Gazelle Rijwielfabriek, Dieren. The edition identifies both marques throughout and lists each configuration once. The NL catalogue uses the existing Gazelle brand and credits both marques in the source label. The live pre-load check found 14 Gazelle bikes, all from 1982.
