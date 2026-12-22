@@ -439,6 +439,8 @@ Leave the 1981 Rekord 748 stem and front/rear derailleurs (6525/6527/6528) and t
 
 ## Freewheels / cassettes
 
+- **1982 Battaglin `Regina Oro`**, specs **12893/12912/12931/12950/12969/20112**. Leave unlinked. The sheets, portraits and 1981–82 price list give no sprocket count, and five-speed Extra Oro 2182 and six-speed Oro 2194 both cover the year. The links to 2194, including the earlier user selection on the Vuelta, were cleared on 2026-12-22. Reopen with a published sprocket count or ratio for a named model. [Evidence](known-catalogs/battaglin.md#arena-crank-special-seatposts-and-regina-oro-freewheels--2026-12-22).
+
 - **1987 US Bianchi silver freewheels.** Leave X4 **1116** and Mondiale,
   Super Leggera, Trofeo and Nuovo Alloro **1136/1196/1216/1236** unlinked
   unless bike-specific evidence gives the sprocket count. The 13–23T range

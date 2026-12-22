@@ -3386,8 +3386,10 @@ const COMPONENT_OVERRIDES = {
     'sugino tpx 46 36t 26t alloy 170mm cranks with suntour sealed cassette bottom bracket': 1957, // Sugino PX
     // 1987 Colnago Junior 105 / Junior SIS 600 (Catalogo generale 1987): 1050-series 105.
     'shimano 105': [{ bike: 'Junior 105', from: 1987, to: 1987, id: 1778 }], // FC-1050, 105 (1987-89)
-    // 1982 Battaglin (Italian sheets): Gipiemme prints "Cronospecial" / "Cronosprint" as one word. The 1982 rows are the 100 AA and 100 CC.
-    'gipiemme cronospecial': [{ from: 1982, to: 1982, id: 1587 }], // Crono Special 100 AA
+    // 1982 Battaglin (Italian sheets): Gipiemme prints "Cronospecial" / "Cronosprint" as one word.
+    // Arena: the portrait shows a fluted arm and slotted spider and rings, the fully milled Crono Special (1586),
+    // not the plain-arm 100 AA (1587) of the October 1984 catalogue. The Cronosprint row is the 100 CC.
+    'gipiemme cronospecial': [{ bike: 'Arena', from: 1982, to: 1982, id: 1586 }],
     'gipiemme cronosprint': [{ from: 1982, to: 1982, id: 1589 }], // Crono Sprint 100 CC
     'gipiemme minisprint': 9126, // 1982 Alessandro names Minisprint and pictures the slotted chainring and recessed arm of 100DM.
     'gipiemme pista special': [{ from: 1982, to: 1982, id: 1588 }], // Crono Special 100A1 (Pista), 1982-88
@@ -6008,7 +6010,7 @@ const COMPONENT_OVERRIDES = {
     // Perfect was SunTour's touring line (New Winner was the racing block).
     'sun tour wide ratio 14 18 23 30 34t': 2245, // SunTour 1100-1106 / PT-5000, Perfect (5-speed)
     // Freewheel link pass 2026-10-26 (from /linkCoverage).
-    'regina oro': [{ bike: 'Vuelta', from: 1982, to: 1982, id: 2194 }, { id: 2194 }], // Vuelta: user selected six-speed Oro; catalogue does not state speed or variant.
+    'regina oro': null, // 1982 Battaglin (six bikes): no sprocket count on the sheets, portraits or price list; five-speed 2182 and six-speed 2194 both fit.
     // 2194's description is "the Extra 6-speed in Oro quality"; 2182 is the 5-speed Extra Oro.
     'regina extra oro 6 speed': 2194, // 1978 Bianchi Specialissima Super-Leggera / Campione del Mondo CX
     'regina extra oro 6 speed or alloy 6 speed on request': 2194, // 1978 Bianchi Specialissima Barcellona: the standard fit

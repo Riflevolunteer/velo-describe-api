@@ -1,5 +1,25 @@
 # Battaglin catalogs processed so far
 
+## Arena crank, Special seatposts and Regina Oro freewheels — 2026-12-22
+
+**Applied and validated, 2026-12-22.** Follow-up to the [random link audit](cross-catalog-notes.md#arena-crankset-seatpost-and-freewheel) of source 268. Printed values and source 268 are unchanged.
+
+| Fitment | Previous link | Result | Evidence |
+|---|---|---|---|
+| Arena crankset 12919, `Gipiemme Cronospecial` | 1587 (100AA) | Relinked to **1586** Crono Special (fully milled spider) | Scan 7 prints `Gipiemme Cronospecial`. Scan 6 shows a fluted crank arm, a long slot pierced through each of the five spider arms and slotted chainrings. The 100AA plate in the October 1984 G2 has a plain arm and unslotted spider. The 1586 specimen has the pictured arm, spider and ring slots and sits in a `cronospecial gruppo centrale/crankset` box with the flag emblem of the 1984 catalogue. |
+| Giro d’Italia 12901, Arena 12920 and Super Pista 12975 seatposts, `Gipiemme Special` | 5791 (700116/2) | Retained | Scans 5, 7 and 15 print `Gipiemme Special`. Portraits 4, 6 and 14 show a silver shaft with two long dark flutes, `BATTAGLIN` pantographed between them, under a dark clamp. Binder Scan10071 is headed `reggisella in lega leggera «special»`, Art. 700116/2, and pictures two long flutes below the Gipiemme emblem on a silver shaft with a black rocker clamp. |
+| Campagnolo 12893, Giro d’Italia 12912, Arena 12931, Alessandro 12950, Marostica 12969 and Vuelta 20112 freewheels, `Regina Oro` | 2194 (six-speed) | Cleared | Sheets 3, 5, 7, 9, 11 and 13 print `Regina Oro` and no sprocket count or ratio. Portraits 2, 4, 6, 8, 10 and 12 are side-on, so the sprockets overlap and cannot be counted. The 1981–82 price list gives only model names and prices. Five-speed Extra Oro 2182 covers the same years. |
+
+**Crank detail.** The Arena’s chainrings also carry a cluster of four drilled holes at each bolt tab, which the 1586 specimen and the binder’s pantographed 600100/M plate (Scan10047) lack. The Super Pista ring in scan 14 has the same clusters with `BATTAGLIN` lettering, so the drilling is Battaglin’s own ring finish. The Giro d’Italia, printed `Gipiemme Special`, shows in scan 4 the fluted arm, recessed but unpierced spider arms and plain rings of the binder’s standard 600100 plate (Scan10049), as its link to 1595 requires. This catalogue therefore uses Cronospecial for the pierced, slotted crank. Component 1586 was dated 1970–1980 and the Arena is filed under 1982; on user approval its end year moved to 1982 the same day. Rows 1594 and 1596 show the same construction under Special names: see the [Gipiemme notes](../../../ingest-component-catalog/references/known-catalogs/gipiemme.md#milled-crankset-rows-and-the-7001162-seat-post-plate--2026-12-22).
+
+**Seatpost alternative.** The 600BB post (5786) in the October 1984 G2 has the same fluted silver shaft and a black head. The portraits do not resolve the clamp. The printed name and the binder numbering, still used in the 1983 SRC list, select 5791.
+
+**Freewheel decision.** This supersedes the user-selected Vuelta link 20112 → 2194 recorded [below](#1982-vuelta--added-2026-11-12-bike-1185-existing-source-268); chain 20111 → 1381 is unchanged. The generator’s Freewheels entry `regina oro` is now `null`, and Cranksets `gipiemme cronospecial` maps the 1982 Arena to 1586.
+
+Validation: the guarded updates affected one crank spec and six freewheel specs, readback confirmed the table above, and replay affected zero rows. Before the load the 129-catalogue comparison showed exactly these seven differences beside the 14 pre-existing Huret ones, and afterwards only those 14. All 14 test suites passed and the quality report found zero errors. To reverse, set 12919 back to 1587 guarded by 1586, set the six freewheels to 2194 guarded by NULL, and restore the two generator entries.
+
+[Battaglin scans](https://ebykr.com/library/battaglin-catalog-about-1981/) · [Price list 1981–82](https://ebykr.com/library/battaglin-price-list-1981-82/) · [Binder download](https://www.velobase.com/Pages/Resources/DownloadFile.aspx?FileName=Gipiemme.zip&Path=%2FCatalogScans%2FGipiemme%2FGipiemme.zip) · [1984 G2](https://www.disraeligears.co.uk/site/00_main_images/gipiemme_catalogue_1984_-_page_g2_main_image.jpg) · [1586 specimen](https://velobase.com/ViewComponent.aspx?ID=3B492AD9-CC26-4929-9EB1-237974A4CC58).
+
 ## Cronospecial headsets, Arena hubs and Alessandro Minisprint — 2026-12-08
 
 **Applied and validated on user approval, 2026-12-08.** Reviewed source 268, filed under 1982 from the catalogue’s 1981–82 price list. Its model sheets name the parts and omit order codes.
@@ -124,7 +144,7 @@ evidence remains open. Temporary SQL removed after validation.
 
 ## 1982 Vuelta — added 2026-11-12 (bike 1185, existing source 268)
 
-**Regina follow-up:** User selected Extra 50 Record chain 1381 for spec 20111 and six-speed Oro freewheel 2194 for spec 20112, both NULL → selected ID. The catalogue prints only `Regina Record` and `Regina Oro`; neither the chain variant nor freewheel speed is stated, so these are judgment calls. Scoped generator mappings added; readback confirmed both links and source 268, guarded SQL replay changed zero rows, 118-catalogue comparison retained the 15 unrelated Huret losses and no gains or changes, and link-decision test passed. Restore each to NULL guarded by its new ID and restore its scoped NULL override if superseded.
+**Regina follow-up:** User selected Extra 50 Record chain 1381 for spec 20111 and six-speed Oro freewheel 2194 for spec 20112, both NULL → selected ID. The freewheel link was [cleared on 2026-12-22](#arena-crank-special-seatposts-and-regina-oro-freewheels--2026-12-22). The catalogue prints only `Regina Record` and `Regina Oro`; neither the chain variant nor freewheel speed is stated, so these are judgment calls. Scoped generator mappings added; readback confirmed both links and source 268, guarded SQL replay changed zero rows, 118-catalogue comparison retained the 15 unrelated Huret losses and no gains or changes, and link-decision test passed. Restore each to NULL guarded by its new ID and restore its scoped NULL override if superseded.
 
 - User explicitly requested loading the Vuelta. A fuller 17-page copy of the
   same catalogue supplies its photo (PDF page 12) and written spec sheet

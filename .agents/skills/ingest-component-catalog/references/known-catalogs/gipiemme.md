@@ -351,6 +351,25 @@ Previous descriptions for restoration:
 - **10966** `Gipiemme Special 300BB, Italy. Light alloy road pedal set, quill type with black cage, of the Special BB group (Oct 1984); sold as Cronospecial 300BB in the Cronospecial AA group in c. 1986-87.`
 - **10967** `Gipiemme Cronosprint 300CA, Italy. Light alloy road and track pedal set, monoblock body, toe clips and straps, of the Cronosprint Aero CA group (Oct 1984); still listed in c. 1986-87.`
 
+## Milled crankset rows and the 700116/2 seat-post plate — 2026-12-22
+
+Compared for the [1982 Battaglin Arena, Giro d’Italia and Super Pista links](../../../ingest-bike-specs/references/known-catalogs/battaglin.md#arena-crank-special-seatposts-and-regina-oro-freewheels--2026-12-22). On user approval, 1586’s end year and 5791’s description were then updated as recorded below.
+
+| Row | Evidence | Construction |
+| --- | --- | --- |
+| **1595** Special 600100 (Strada) | Binder Scan10049, source 202 | Arm with two flutes and the emblem between them, recessed but unpierced spider arms, plain rings. |
+| **1596** Special 600100/M (Strada) | Binder Scan10047, source 202 | The same arm, a slot pierced through each spider arm and rings with punched slots (`ausgestanztes Design`). |
+| **1594** Crono Special Mexico Finish | VeloBase specimen | The 600100/M construction in a box printed `Gruppo Centrale 'Special' Strada`. VeloBase records the back marking `CR. Special`. |
+| **1586** Crono Special (fully milled spider) | VeloBase specimen | The 600100/M construction in a box printed `cronospecial gruppo centrale/crankset` with the flag emblem of the October 1984 catalogue, photographed with boxed Cronospecial brakes and pedals. |
+
+The 1982 Battaglin sheet prints `Gipiemme Cronospecial` for the Arena and its portrait shows the pierced spider and slotted rings, so spec 12919 now links to 1586 in place of 100AA (1587). No maker catalogue on file prints a code for the pierced crank under the Cronospecial name: the 1983 SRC list has 600100 and 800100, and October 1984 has the plain-arm 100AA. The three pierced rows stay apart for now. 1594 and 1596 share construction and the Special name on the box, and are an open duplicate candidate. 1586 was dated 1970–1980. The Battaglin fitment under a 1981–82 price list is later than that bound, so `year_to` moved from 1980 to 1982; the title, VeloBase provenance and weight are unchanged.
+
+**Seat post 5791 (700116/2).** Binder Scan10071 is headed `reggisella in lega leggera «special»` and pictures two long flutes on the front of a silver shaft below the Gipiemme emblem, with a black rocker and u-clamp. The description previously read `pressed alloy body with rocker, u-clamp and cross element` and now reads `pressed alloy body with two long flutes on the shaft, black rocker and u-clamp, cross element`, with the length and diameters unchanged. The 600BB post (5786) in October 1984 G2 has the same fluted silver shaft and a black head with a side bolt. The three Battaglin `Gipiemme Special` seatposts remain on 5791.
+
+Both guarded updates affected one row each, readback confirmed the new values with titles and `search_text` unchanged, and replay affected zero rows. The 129-catalogue comparison stayed at the 14 pre-existing Huret differences and the quality report found zero errors. To reverse, set 1586 `year_to` back to 1980 guarded by 1982 and restore the quoted 5791 wording guarded by the new text.
+
+[Binder download](https://www.velobase.com/Pages/Resources/DownloadFile.aspx?FileName=Gipiemme.zip&Path=%2FCatalogScans%2FGipiemme%2FGipiemme.zip) · [1586 specimen](https://velobase.com/ViewComponent.aspx?ID=3B492AD9-CC26-4929-9EB1-237974A4CC58) · [1594 specimen](https://velobase.com/ViewComponent.aspx?ID=CE85D5DC-7062-4C0D-AB19-697B0D0543AE) · [1984 G2](https://www.disraeligears.co.uk/site/00_main_images/gipiemme_catalogue_1984_-_page_g2_main_image.jpg).
+
 ## Battaglin Sprint model cross-reference — 2026-12-03
 
 Gipiemme's October 1984 catalogue G5 pictures the deep-fluted 600DD seatpost. Printed p. 11 of the 1988 catalogue calls the same configuration DD 600 Sprint and shows the deep rounded flutes, short black neck and black clamp. The c. 1986–87 seatpost plate distinguishes the smooth 600SS Sprint. The 1988 BA 600 and the earlier shallow-fluted 600BA also give comparison shapes. This distinguishes the catalogue portraits of the three 1982 Battaglin bikes that print `Gipiemme Sprint` by name. The three seatpost specs are now linked to the existing **5788** row. [1984 G5](https://www.disraeligears.co.uk/site/00_main_images/gipiemme_catalogue_1984_-_page_g5_main_image.jpg) · [1988 p. 11](https://www.disraeligears.co.uk/site/00_main_images/gipiemme_catalogue_1988_-_page_011_main_image.jpg) · [c. 1986–87 scan 7](https://www.disraeligears.co.uk/site/00_main_images/catalogo_gipiemme_-_8_times_world_champions_scan_007_main_image.jpg).

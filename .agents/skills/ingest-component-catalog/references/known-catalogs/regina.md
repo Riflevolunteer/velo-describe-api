@@ -553,6 +553,11 @@ and the Gazzetta notices above.
   marking, and the sheets give no chain width or variant. Before correction, both specs linked to Record Super Star **1383** (1970–80), source 268.
   The user selected Extra 50 Record **1381** for Vuelta **20111** alone.
   [Campagnolo sheet](https://saarf.london/wp-content/uploads/2014/02/02a1.jpg) · [Campagnolo photo](https://saarf.london/wp-content/uploads/2014/02/0211.jpg) · [Super Pista sheet](https://saarf.london/wp-content/uploads/2014/02/08a1.jpg) · [Super Pista photo](https://saarf.london/wp-content/uploads/2014/02/0813.jpg)
+- **Freewheel fitment review, 2026-12-22.** Six 1982 Battaglin sheets print
+  `Regina Oro` in the Ruota libera row (specs **12893/12912/12931/12950/12969/20112**).
+  No sheet, portrait or price list gives a sprocket count, so the links to
+  six-speed Oro **2194** were cleared; five-speed Extra Oro **2182** covers the same year.
+  [Evidence](../../../ingest-bike-specs/references/known-catalogs/battaglin.md#arena-crank-special-seatposts-and-regina-oro-freewheels--2026-12-22)
 - The undated German Bianchi Rekord 920 sheet (catalogued c. 1986,
   source 324, image `1986 bianchi.jpg`) gives `Regina „Silver”` under
   Kette. Only the six-speed freewheel entry specifies Bx. The chain photo
