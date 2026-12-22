@@ -77,7 +77,7 @@ The [original Alessandro specification sheet](https://saarf.london/wp-content/up
   'gipiemme pista special' -> 3351; Rims 'nisi corsa stretto' -> 9228 and 'nisi ekip' -> 9227; Stems 'cinelli 1 r'
   -> ranged 6492 (1976-79) / 6491 (1980-85). `CATALOGUE_COUNTRY` has `1982|battaglin` = IT.
 - Auto-linked, worth a second look: Nisi Corsa -> 5131 "Corsa Toro (no eyelets)" (the catalogue names no variant;
-  the DB's only 1970-88 Corsa row); Regina Record chain -> 1383 "Record Super Star" (years end 1980); Vittoria
+  the DB's only 1970-88 Corsa row); Regina Record chain initially linked to 1383 "Record Super Star" (Campagnolo and Super Pista links cleared after the [Regina chain review](../../../ingest-component-catalog/references/known-catalogs/regina.md#bike-links-and-identity-decisions)); Vittoria
   C.G. -> 6877 Corsa CG Seta (as the 1987 Bianchi).
 - Initially left unlinked: Giro d'Italia crankset "Gipiemme Special" (600100 and 600100/M), Alessandro "Minisprint"
   ([now linked to 100DM](#cronospecial-headsets-arena-hubs-and-alessandro-minisprint--2026-12-08)), Super Pista "Pista Special" crankset (1588 and 1593), Cronosprint front (2368 / 2369) and rear

@@ -5503,8 +5503,13 @@ const COMPONENT_OVERRIDES = {
     'suntour z gold black': [{ bike: '710', from: 1985, to: 1985, id: 7821 }, { bike: 'Ridge Runner', from: 1985, to: 1985, id: 7821 }, { bike: 'Pro Miyata', from: 1985, to: 1985, id: 7821 }], // 1985 Miyata: printed component; see known-catalogs/miyata.md.
     'shimano dura ace ug nickel finished': [{ bike: 'Team Miyata', from: 1984, to: 1984, id: 7472 }], // 1984 Miyata: printed component; see known-catalogs/miyata.md.
     // 1982 Battaglin Vuelta: user selected Extra 50 Record; the catalogue does not specify the variant.
-    // The final entry preserves the existing matcher result for other bikes.
-    'regina record': [{ bike: 'Vuelta', from: 1982, to: 1982, id: 1381 }, { id: 1383 }],
+    // The Campagnolo and Super Pista sheets identify only the Record family.
+    'regina record': [
+      { bike: 'Campagnolo', from: 1982, to: 1982, id: null },
+      { bike: 'Super Pista', from: 1982, to: 1982, id: null },
+      { bike: 'Vuelta', from: 1982, to: 1982, id: 1381 },
+      { id: 1383 },
+    ],
     // 1987 Bianchi, original table PDF p.15: X4 = CX silver; Mondiale / Super Leggera /
     // Trofeo / Nuovo Alloro = Corsa silver. Supersedes the inferred "Regina C Record" transcription.
     'regina cx silver': [{ bike: 'X4', from: 1987, to: 1987, id: 1384 }],
@@ -5521,8 +5526,11 @@ const COMPONENT_OVERRIDES = {
     'shimano 600 ug silver black': [{ bike: 'Ridge Runner', from: 1987, to: 1987, id: 7232 }, { bike: 'Carbon Tech 1000', from: 1987, to: 1987, id: 7232 }, { bike: 'Omnium', from: 1987, to: 1987, id: 7232 }, { bike: '912', from: 1987, to: 1987, id: 7232 }, { bike: '712', from: 1987, to: 1987, id: 7232 }, { bike: 'Sky Runner', from: 1987, to: 1987, id: 7232 }, { bike: '615 GT', from: 1987, to: 1987, id: 7232 }, { bike: '1000', from: 1987, to: 1987, id: 7232 }, { from: 1986, to: 1986, id: 7232 }, { from: 1980, to: 1985, id: 7473 }], // CN-6208 (UG); 1980-85 = CN-6120 (silver pin plates)
     'shimano 600 ug gold black': [{ from: 1986, to: 1986, id: 7232 }, { from: 1980, to: 1985, id: 7451 }], // CN-6208 (UG); 1980-85 = CN-6110 (gold pin plates)
     'did track': [{ bike: 'Pista', from: 1985, to: 1985, id: 1355 }, { from: 1986, to: 1986, id: 1355 }], // D.I.D maker row; no model rows
-    // 1986 Bianchi (DE catalogue pages): Specialissima X4 (C Record) and Rekord 920 (Victory).
-    'regina silver': [{ from: 1985, to: 1987, id: 1386 }], // Rekord 920: Regina Extra "Silver BX", paired with the BX Silver freewheel
+    // The German Rekord 920 sheet specifies BX only for the freewheel.
+    'regina silver': [
+      { bike: 'Rekord 920', from: 1986, to: 1986, id: null },
+      { from: 1985, to: 1987, id: 1386 },
+    ],
     'suntour ap 12 chain': 9727, // 1993 Bianchi: SunTour CH-AP12 (SunTour linking pass 2026-10-30)
     // 1993 Bianchi Ocelot: no CN-HG20 in any Shimano manual; the Jul 1992 '93 manual (p. 73 Dual SIS chart) specs
     // CN-HG50 for every Exage / Altus group, even with MF-HG20. Likely an OEM chain or a misprint.

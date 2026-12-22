@@ -384,15 +384,27 @@ price list carrying the codes would test the four dates. [Enduro specimen, ref. 
   C-78 and the 1980 Bikecology offers support comparing it with nickel
   Record S **8334**. Verify the plate pattern/marking before a merge.
   [2183 specimen entry](https://www.velobase.com/Pages/ViewComponent.aspx?ID=8DF2968C-3B4F-449C-95F7-CA70CFF395E5) · [1383 specimen entry](https://velobase.com/Pages/ViewComponent.aspx?ID=40877813-bf28-4ae9-9940-eb2d17329137)
-- **Three linked date flags.** The 1982 Battaglin Campagnolo and Super Pista
-  chain specs **12892/12984** print only `Regina Record` and link to
-  **1383** (ends 1980). The separate user-approved 1982 Vuelta fitment
-  **20111 → 1381** supplies no variant evidence for these two bikes.
-  The c. 1986 German Bianchi Rekord 920 chain **18328** says `Regina Silver`
-  and links to **1386** (1985 only). The paired BX Silver freewheel does
-  not identify the chain as Silver BX versus **8799** or a different
-  silver-finish Regina chain. Review identifying evidence or the existing
-  links before extending dates. [Battaglin catalogue notes](../../../ingest-bike-specs/references/known-catalogs/battaglin.md#1982-battaglin--1982_battaglin_speccsv-6-bikes-110-specs-50-linked) · [German Bianchi specifications](https://labibleduvelocataloguesbianchi.blogspot.com/p/bianchi-1986.html)
+- **Chain fitment review, 2026-12-22.** The 1982 Battaglin Campagnolo
+  (spec **12892**) and Super Pista (**12984**) sheets both print
+  `Regina Record` in the Catena row. The model photos show a derailleur
+  drivetrain and a track drivetrain respectively. Neither resolves a plate
+  marking, and the sheets give no chain width or variant. Before correction, both specs linked to Record Super Star **1383** (1970–80), source 268.
+  The user selected Extra 50 Record **1381** for Vuelta **20111** alone.
+  [Campagnolo sheet](https://saarf.london/wp-content/uploads/2014/02/02a1.jpg) · [Campagnolo photo](https://saarf.london/wp-content/uploads/2014/02/0211.jpg) · [Super Pista sheet](https://saarf.london/wp-content/uploads/2014/02/08a1.jpg) · [Super Pista photo](https://saarf.london/wp-content/uploads/2014/02/0813.jpg)
+- The undated German Bianchi Rekord 920 sheet (catalogued c. 1986,
+  source 324, image `1986 bianchi.jpg`) gives `Regina „Silver”` under
+  Kette. Only the six-speed freewheel entry specifies Bx. The chain photo
+  has no legible model marking. Spec **18328** previously linked to Silver
+  BX **1386** (1985 only). The sheet also lacks a code or dimensions to
+  establish 50 Silver **8799**. [German Rekord 920 sheet](https://labibleduvelocataloguesbianchi.blogspot.com/p/bianchi-1986.html)
+- **Applied and validated, 2026-12-22.** With user approval, cleared
+  12892 and 12984 (1383 → NULL) and 18328 (1386 → NULL). Model- and
+  year-specific generator overrides suppress the three matches. Readback
+  confirmed the printed values and source IDs above, plus Vuelta 20111 →
+  1381 (source 268). Component dates were preserved. The guarded update
+  affected three rows and zero on replay. Across 129 loaded catalogues
+  the only generator differences were the 14 pre-existing Huret links.
+  The database integrity check reported zero errors.
 
 The duplicate report returned 47 same-name pair comparisons with zero
 classified merge candidates. Its two `review` pairs compare the splined
