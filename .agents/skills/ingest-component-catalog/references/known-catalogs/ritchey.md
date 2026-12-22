@@ -445,8 +445,6 @@ Primary scans were visually inspected; the1997 PDF has no useful text layer.
 The Vector and ProLite holds in the earlier table below are superseded by the
 more specific evidence questions here. Other Ritchey holds remain untouched;
 the headset page was not used to assign10402 to a later Pro/Comp tier.
-TODO now retains only the specific missing construction evidence for these
-two researched identities, alongside the other existing Ritchey questions.
 Task-created downloads/renders were removed after preserving URLs and page
 references. No matcher tests or DB write validation were needed for this
 documentation-only research.

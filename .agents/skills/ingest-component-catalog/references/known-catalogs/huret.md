@@ -2493,7 +2493,7 @@ if a candidate becomes unique. The existing `bike-update.sql` was preserved.
 Regression tests cover both tempting generations, scope boundaries and the
 unaffected front/coded rear decisions; `npm test` passed. Fresh live Rear
 Derailleur coverage is **875 / 1,074 (81.5%)**, with **942** category components.
-The PXR 80 identification and other 16 generic links remain in TODO. Temporary
+The PXR 80 identification and the other 16 generic links remain unresolved. Temporary
 SQL, snapshots, comparison scripts and original review downloads/crops were
 removed after readback and idempotency validation.
 

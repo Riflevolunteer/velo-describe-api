@@ -443,7 +443,7 @@ needed for 2168/2169. For the [silver BX comparison](#bx-and-first-synchro--2026
 seek a parts key or comparable views of both bodies and bearing rings.
 For the earlier Fulgur, Gran Sport and three-speed Extra
 configurations, the other public archive entries checked yielded the
-already known C/7 109/E copies or retrospective specimens. The [1958 dealer plate](#holdsworthy-1958-gran-sport-dealer-plate--2026-12-12) now covers the multiple Gran Sport bodies. Fulgur, the chain, single-speed, six-speed Oro and the Extra remover variants still need identifying plates. [Brügelmann archive](https://www.rennrad-geschichten.de/google81f6dbe480740ded-html/alte-kataloge/br%C3%BCgelmann/) · [Ebykr Regina index](https://ebykr.com/catalog-archive/?em=regina) · [VeloBase scan index](https://velobase.com/Pages/Resources/CatalogScans.aspx)
+already known C/7 109/E copies or retrospective specimens. The [1958 dealer plate](#holdsworthy-1958-gran-sport-dealer-plate--2026-12-12) now covers the multiple Gran Sport bodies. Fulgur 2185, chain 1378, single-speed 2187, six-speed Oro 2193 and the Extra remover fittings on 2171–2173 still need identifying plates. [Brügelmann archive](https://www.rennrad-geschichten.de/google81f6dbe480740ded-html/alte-kataloge/br%C3%BCgelmann/) · [Ebykr Regina index](https://ebykr.com/catalog-archive/?em=regina) · [VeloBase scan index](https://velobase.com/Pages/Resources/CatalogScans.aspx)
 
 ### Holdsworthy 1958 Gran Sport dealer plate — 2026-12-12
 

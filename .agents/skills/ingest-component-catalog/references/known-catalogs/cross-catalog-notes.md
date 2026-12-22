@@ -3436,8 +3436,7 @@ Live `duplicate-report.js --brand=<brand> --merge --json` retains four cosmetic
 candidate comparisons:2791/2793,2792/2793,3457/3459 and1103/1104. These labels
 remain candidates, not proof of identity. **No defensible merge or date revision
 established; no DB, source, generator, registry or bike-link changes made.**
-The existing TODO now names the precise measurements/coded evidence still needed;
-no extra rematching task was added. Task HTML,22 photos, comparison sheets,
+Task HTML, 22 photos, comparison sheets,
 advertisement copies, reports, helpers and temporary image dependencies were
 removed after recording the source URLs and findings.
 
