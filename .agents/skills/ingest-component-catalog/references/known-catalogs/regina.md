@@ -199,8 +199,8 @@ None of the corrected or added parts has a bike link. The 50 most common
 unlinked values per label in `/linkCoverage` name no Regina group part or
 bottom bracket. Rows 1716, 2423, 4376 and 6098 carry a 1990 start from the
 legacy crawl while their siblings start in 1992. The Sachs Huret equivalents
-are dated 1988–90, but no Regina-branded source earlier than this catalogue
-has been read, so those years are left alone.
+are dated 1988–90. The earlier freewheel listings below do not date those
+four Regina-branded group parts.
 
 **Review before loading.** Read-only queries confirmed
 source 190, groups 173 and 174, and Regina's absence from Bottom Brackets in
@@ -232,6 +232,40 @@ comparison was identical before and after across 127 catalogues and 25,939
 specs. The Regina duplicate report now shows 13 groups and 40 configuration
 pairs from the added speed variants, with the generation, review and variant
 pairs unchanged and no merge, near or parenthetical candidates.
+
+### America freewheel codes and dated fittings — 2026-12-22
+
+Regina’s fitting leaflet for the America, Strada, Stelvio and Enduro groups
+identifies both freewheel configurations in its **Components Description**
+table. The cover and fitting instructions call the groups “1992”. The
+photographed pages show no separate issue date. [Leaflet cover](https://i.ebayimg.com/images/g/C5EAAOSw15Jm~nXF/s-l1600.webp) · [Parts table and fitting instructions](https://i.ebayimg.com/images/g/pucAAOSwES5m~nXG/s-l1600.webp) · [Group case and leaflet photographs, item 146075307777](https://www.ebay.com/itm/146075307777)
+
+| America group fitting | Maker code | Right shift lever | Corresponding Regina USA group specification, p. 7 |
+| --- | --- | --- | --- |
+| America, six-speed, 13–21T | `1345791/N41` | A 01, six-speed indexed | 13–14–15–17–19–21T, 360 g |
+| America S, seven-speed, 13–23T (optional) | `13457913/P41` | A 03, seven-speed indexed (optional) | 13–14–15–17–19–21–23T, 415 g |
+
+The leaflet supplies the codes, the **S** on the seven-speed name and the
+separate right-lever options. The full tooth sequences and weights come from
+the US brochure. Neither table specifies intermediate sprocket mounting or
+cog thickness for these codes, so the weights still belong to the listed
+configurations. Mapping them to 2156, 2157, 13169 or 2158 requires a code
+on identifiable packaging or a parts key showing the body design.
+[Regina USA group table, PDF p. 7](https://velobase.com/CatalogScans/1992ReginaExtra.pdf#page=7)
+
+Earlier sources establish when the freewheels were advertised and fitted:
+
+- Regina’s Italian advertisement carries the printed date *novità 1986* and shows America freewheels in branded tins. It gives no group parts list. The separate Superleggera advertisement filed under 1985 mentions Moreno Argentin’s 1986 world championship in the past tense, making the archive’s 1985 attribution untenable. [1986 America advertisement](https://www.frameteller.it/wordpress/wp-content/uploads/2017/06/regina-america-86.jpg) · [Superleggera advertisement](https://www.frameteller.it/wordpress/wp-content/uploads/2017/06/regina-america.jpg) · [Archive year index](https://www.frameteller.it/category/pubblicita-e-cataloghi/)
+- Ten Speed Drive Imports’ Masi specification sheet, printed **1988**, names the America six-speed in four Campagnolo packages (Record C, Croce d’Aune, Chorus and Super Record). It gives no tooth counts or freewheel codes. [Masi, scan 6](https://ebykr.com/wp-content/uploads/2026/10/ebykr-1988-masi-catalog-ten-speed-drive-p06.jpg)
+- Cannondale’s **1989 SR900** used a seven-sprocket America with 13–14–15–16–17–19–21T and a Campagnolo Syncro II seven-speed lever. Its 16T sprocket and 21T largest sprocket distinguish this fitting from Regina’s 13–23T group option. [Cannondale racing specifications, PDF p. 22, SR900 column](https://vintagecannondale.com/year/1989/1989.pdf#page=22)
+
+The leaflet gives identifiers for checking the legacy 1990 starts. These are A 30
+(America crank, 1716), B 21 (Strada clip-on front derailleur, compare 2423),
+D 12 (Enduro rear derailleur, 4376) and A 01/A 02 or optional A 03
+(America levers, 6098). Disraeli Gears identifies a Regina-branded Enduro
+specimen but gives its date as unknown and marks the proposed 1989
+introduction with a question mark. A dated Regina group order sheet or
+price list carrying the codes would test the four dates. [Enduro specimen, ref. 671](https://www.disraeligears.co.uk/site/regina_enduro_1992_derailleur.html)
 
 ### Five- and six-speed CX and other freewheel findings
 
