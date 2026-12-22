@@ -423,6 +423,18 @@ To reverse, guard on the eight applied rows and their source. Remove front specs
 - Maintained CSV and source URLs/pages preserve transcription/evidence. Temporary PDF, renders/crops, transcription helpers, duplicate reports, SQL and validation files removed after successful readback and zero-change rerun.
 
 
+### Super Mirage cluster reading — unresolved, 2026-12-22
+
+Spec **24348** (1982) and **24707** (1983) store the Super Mirage cluster as `14/17/20/23/26/32`. The fifth sprocket could be 26 or 28, and the available scans do not settle it. Both specs and both CSVs are unchanged. The link to SunTour Perfect six-speed **7813** rests on the printed name and sprocket count, not on the tooth sizes.
+
+- **One scan behind every copy.** The 1982 table is a 1,124 × 772 image and the 1983 table is 1,181 × 717. The bikecatalogs PDFs embed the Bulgier files unchanged ([1982 table](http://bulgier.net/pics/bike/Catalogs/Motobecane/82/14_specs_pg2.jpg), [1983 table](http://bulgier.net/pics/bike/Catalogs/Motobecane/83/14_spec_pg2.jpg)). Ebykr's 2,560-pixel pages credit the same Bulgier scans, enlarged. VeloBase has no 1982 or 1983 Motobécane PDF.
+- **Digits about 4.6 pixels wide.** At this size 6 and 8 cannot be told apart by eye. Crops of the known Mirage Sport `26/28` pair and a known `16/18` pair from the same table each looked like a repeated digit. A pixel correlation against known 6 and 8 glyphs from the same table classed two of three known 8s as 6, so its result for the Super Mirage digit is not evidence. The audit's reading of 28 on 2026-12-22 was no better founded than the stored 26.
+- **Ebykr's transcriptions differ by year.** The [1982 page](https://ebykr.com/library/motobecane-1982-catalog/) gives `14/17/20/23/28/32`, and the [1983 page](https://ebykr.com/library/motobecane-1983-catalog/) gives `14/17/20/23/26/32 [?]`. Both are readings of the same Bulgier pixels.
+- **Other pages give no sizes.** The 1982 Super Mirage portrait (PDF p.4) prints no gearing. The 1980 and 1981 tables give `6 cogs, 14 to 32`, and the 1984 GB edition gives a different freewheel.
+- **Web search found nothing printed.** Searches for a second scan of either edition or a period test giving the cluster returned owner threads and one owner's blog post, none of which lists the sprockets.
+
+A sharper scan or paper copy of the 1982 or 1983 US catalogue, or a period road test or dealer sheet that prints the Super Mirage cluster, would settle it.
+
 ## 1981 US — loaded and validated 2026-11-18
 
 - Source **457**, `1981 Motobecane (US) catalogue`, country US. [16-page scan](https://www.bikecatalogs.com/download/3788), originals identified in PDF metadata at `https://bulgier.net/pics/bike/Catalogs/Motobecane/81/`. Printed copyright 1981 and warranty effective January 1, 1981 on PDF p.2 establish the date; American audience, CPSC and Motobecane America, Hackensack NJ establish the market. Specifications pp.14–15 checked against portraits pp.3–13. No existing 1981 bikes or matching source at preflight.

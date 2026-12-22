@@ -62,7 +62,7 @@ The Dutch Aspin (bike 1011) has the same wording two rows above and the same fou
 
 ### Transcription check
 
-Super Mirage freewheel 24348 is stored as `14/17/20/23/26/32`. The 1,124-pixel scan reads closer to `14/17/20/23/28/32`. The original on bulgier.net has the same resolution. The link does not depend on the reading.
+Super Mirage freewheel 24348 is stored as `14/17/20/23/26/32`. The audit first read the fifth sprocket as 28. A follow-up the same day found that the 1,124-pixel scan cannot distinguish 6 from 8, so the stored text stands. The link does not depend on the reading. [Scans compared and what would settle it](motobecane.md#super-mirage-cluster-reading--unresolved-2026-12-22).
 
 ## Random bike-spec link audit — 2026-12-19
 
