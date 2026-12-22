@@ -181,6 +181,32 @@ The seller lists 126 mm spacing and 36 holes for each hub and describes the thre
 
 The Schweinfurt city archive’s cycle exhibition credits ZF Friedrichshafen AG’s **Sachs-Archiv** for historical bicycle-hub publicity, including Torpedo poster A 196/2117. This identifies a collection to check for the 1987 DFE series. Its holdings of sheets 900.1, 901.1 and 902.1 remain unverified. [City archive exhibition credits](https://www.stadtarchiv-schweinfurt.de/media/www.stadtarchiv-schweinfurt.de/org/med_5441/52370_flyer_fahrradausstellung.pdf)
 
+### Archive access and online search for sheets 900.1, 901.1 and 902.1 DFE, 22 December 2026 (read-only)
+
+No copy of the three sheets was found online. No hub order number was recovered and no database change follows.
+
+**ZF Sachs-Archiv.** The archive is at ZF’s Schweinfurt site, Ernst-Sachs-Straße 62. It publishes no finding aid, so its holdings of the 1987 DFE series can only be established by written enquiry. A July 2012 trade report describes documents, photographs and products being catalogued there and names archive head Daniel Schmitz as the contact, with an address and telephone number. That contact is fourteen years old and unconfirmed. ZF’s current exhibition page routes bookings and enquiries through the Schweinfurt tourist office and gives no archive contact. Archivportal-D indexes the repository as *Unternehmensarchiv der ZF Sachs AG*; its page sits behind a browser check and was not read. [2012 report](https://www.gummibereifung.de/zf-friedrichshafen-ag-plant-sachs-archiv) · [ZF exhibition page](https://www.zf.com/germany/de/company/exhibition/sachs.html) · [Archivportal-D entry](https://www.archivportal-d.de/organization/TACXGLBJI6SHL7RFREXEDQEAGXDIHHVD)
+
+**Warwick, National Cycle Archive.** The Modern Records Centre catalogues several open files of Sachs trade literature. None has a digital copy or attachment, and none is itemised to sheet level. The catalogue API method is in the [Kitching and Freewheel holdings note](../source-hunts.md#kitching-and-freewheel-holdings-verified--2026-11-19-acquisition-only).
+
+| Reference | Catalogue description | What to check |
+| --- | --- | --- |
+| [MSS.328/N3/1/S/1, Sachs - Huret](https://mrc-catalogue.warwick.ac.uk/records/NCA/4/5/1/232) | Catalogue *Product Line (1) Bicycle-Components 1989*; *Product Line Catalog Sachs ’94*; *Product News ’95*; brochures *Component Groups for Mountain Bikes* and *Component Groups for Racing/Sport Bicycles* with German versions; a folder dated [1990] for Aris holding “numerous leaflets concerning Aris Index System, Aris Touring and Sport, wheels and Sedis chains”. | The Aris folder for sheets 900.1, 901.1 and 902.1 DFE or later revisions. The 1989 catalogue for New Success and Rival hub and freewheel order numbers. The racing/sport group brochure for [Rival 6000 Sport](huret.md#rival-6000-and-the-later-sachs-6000). |
+| [MSS.328/N40 Box 4/1](https://mrc-catalogue.warwick.ac.uk/records/NCA/1/30/4/1) | “Large loose bundle of literature relating to Sachs products and components”, 1990s. | Unlisted contents. |
+| [MSS.328/N3/1/C/3, Chicken and Sons](https://mrc-catalogue.warwick.ac.uk/records/NCA/4/5/1/42) | Includes an RJC folder of supplier leaflets naming Sachs-Huret Aris. | British importer’s Aris leaflets and any order codes. |
+| [MSS.328/C/3/4/84, Hubs](https://mrc-catalogue.warwick.ac.uk/records/CTC/5/11/13) | CTC file of company literature, largely Sturmey-Archer, with Sachs and Shimano material, 1930s–1990s. | Unlisted Sachs contents. |
+| [MSS.328/M/621](https://mrc-catalogue.warwick.ac.uk/records/NCM/1/628) | Manufacturers’ leaflets L–Z, including Maillard *Super-Plus 700*, dated “1990s?” by the cataloguer. | Maker leaflet for the [Super Plus Série 700 name](#brügelmann-dealer-listings-for-600-and-700-hubs-and-700-freewheels--2026-12-06) used by Brügelmann in 1988. |
+| [MSS.328/C/12/4/609a-l](https://mrc-catalogue.warwick.ac.uk/records/CTC/9/4/543) | CTC photographs: Sachs-Huret on a Peugeot Savoie, 1988; close-up of its block, 1988; New Success Aris, 1989. | Standalone photographs. They can guide a search for the published CTC test. |
+
+The file MSS.328/N3/1/F, catalogued as “Fitchel & Sachs”, holds only a Torpedo Duomatic brochure. The Williams pattern book [MSS.328/N70/1](cross-catalog-notes.md#williams-ring-fixings-and-tandem-photographs-22-december-2026) is in the same reading room.
+
+**Online routes that returned nothing.**
+
+- Exact-number searches for the three sheets return only the two Velopedia records that cite them. Searches for the `66 4690` order prefix and for 1987–88 Sachs-Huret dealer catalogues or price lists returned retailer listings.
+- Velopedia’s old Fichtel & Sachs batch runs alphabetically through records 1276–1292: Torpedo three-speed manuals, *3 x 7*, *Aris Montagehinweise* (1284), *ATB Komponenten*, *Commander-Orbit* 1980, *Elysee*, *Naben Katalog 1985* (1288), *Programmprospekt 1995*, *Trommelbremsnaben* 1986, the New Success sheet (1291) and a Dutch coaster-hub handbook. It has no Sachs-Maillard hub or freewheel sheet. The titles were read from archived record pages. The Wayback index went offline during the pass, so preview paths were not swept.
+- [Disraeli Gears’ Sachs-Huret document index](https://www.disraeligears.co.uk/site/documents_-_sachs-huret.html) holds derailleur literature only for 1986–89. [Scheunenfun’s hub library](http://scheunenfun.de/explosionszeichnung.htm) lists 147 PDFs for the Schweinfurt-built range (Torpedo, Orbit, drum-brake and front hubs, some dated 1986–88) and none for New Success, Rival or ARIS freewheels.
+- A [dealer listing for a 12–21T seven-speed ARIS](https://www.greenwich-market-trader.co.uk/en/item.php?ITM=9744) quotes `66.4600.410.210`. Its sprockets carry later `LY` stamps, read as 95 and 99 on 640 px photographs, and no label is shown. The number’s source is unverified and the specimen postdates the 501.1 DFE table.
+
 ## CX hubs and 700 dealer comparisons — 2026-12-11
 
 | Source | What the listing establishes |

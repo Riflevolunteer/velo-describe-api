@@ -1052,6 +1052,8 @@ The previously blocked Warwick pages are readable via their own public API:
 `/api/catalogues/mrc/search/public/records/default/all?q=Freewheel&limit=30`.
 Endpoints were identified in the page's public client, not guessed private APIs.
 This supersedes earlier notes that record1403 exposes only an unread session shell.
+Warwick's Sachs-Huret, Sachs and Maillard files found with the same search on
+2026-12-22 are listed in the [Maillard notes](known-catalogs/maillard.md#archive-access-and-online-search-for-sheets-9001-9011-and-9021-dfe-22-december-2026-read-only).
 
 **Otley:** [library inventory](https://www.otleycycleclub.co.uk/images/cms/sI_Nm4Di3tLc.pdf)
 has a working text layer; all7 pages were read with pdftotext. This supersedes
