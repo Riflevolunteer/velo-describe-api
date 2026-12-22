@@ -291,7 +291,7 @@ The [1994 SR SunTour Sales Manual](https://www.bikecatalogs.com/download/2243#pa
 | FXS-100 | Enriched 9746 and extended it to 1989–94. The 1994 photo gives FXS-100 and the table gives 22.2 mm quill, 150 mm height, extensions 60–130 mm in 10 mm steps, 70°, 330 g, HF, Japan. The title retains HP-FXS-100DM from 1993. |
 | CKS-60 Hinged | Added 12851 for 1994. 22.2 mm quill, 180 mm height, 60 mm extension, 70°, 360 g, BL, Japan. |
 | CTS-320 Hinged | Enriched 9745 and extended it through 1994. 22.2 mm quill, 150 mm height, 80/100/120 mm extension, 90°, 390 g, BL, Japan. |
-| CTS Road | Hold the component identity. The photo caption reads `CTS-Custum` and the table gives 22.2 mm quill, 150 mm height, 60/80/100/120 mm extensions, 70°, 330 g, AB/BL, Taiwan. Seek a numbered crosswalk to CTS-100 11310 and the older CT Custom 8234 before assigning it. |
+| CTS Road | The photo caption reads `CTS-Custum` and the table gives 22.2 mm quill, 150 mm height, 60/80/100/120 mm extensions, 70°, 330 g, AB/BL, Taiwan. The original hold pending a numbered crosswalk was superseded on 22 December 2026, when these specifications were [recorded on CTS 11310](#cts-extensions-on-the-1995-panasonic-pr-3000-and-schwinn-caliente--2026-12-22). The relation to the older CT Custom 8234 remains open. |
 
 The [Duo 10 feature on printed p. 4](https://www.bikecatalogs.com/download/2243#page=6) explains the threadless clamp and distinguishes inner and outer steerer dimensions. The COS-300 pair is 22.2/25.4 mm. The COS-350 pair prints 25.4/26.8 mm. The initial COS-350 description recorded the listed inner figure. The [follow-up](#cts-road-and-cos-350-follow-up--2026-11-28) compares the printed outer figure with the paired fork.
 
@@ -359,6 +359,8 @@ Giant’s German 1994 catalogue labels the **silver COS-350** on the deep-purple
 The American 1994 Cadex table lists a Giant/Marzocchi EGS suspension fork and a Dia-Compe Aheadset on the CFM-3. The spring 1994 *Mountain Bike Action* EGS listing gives both 1-inch and 1⅛-inch steerers. The US model name and fork therefore leave the diameter open. Direct confirmation for 12845 still requires a size and COS-350 code on the same specimen or original label, a measurement on a documented original build, or an SR correction to its printed 26.8 mm figure. [American Cadex specification table](https://i.ebayimg.com/images/g/Nx8AAOSwCHpnR0BY/s-l1600.jpg) · [*Mountain Bike Action* EGS listing](https://retroforksbike.pl/wp-content/uploads/2022/01/giant-egs.jpg)
 
 ### 1988 Nashbar CTS component listing — 2026-12-03
+
+The CTS-100 title, dates and description recorded in this section were superseded on 22 December 2026, when 11310 [became the single CTS row](#cts-extensions-on-the-1995-panasonic-pr-3000-and-schwinn-caliente--2026-12-22).
 
 [Bike Nashbar Spring 1988, p. 52 item N](https://drive.google.com/file/d/1a93988JbJO2Sn9v8pOBZB5U4Z4plTAdh/view#page=52),
 source 422, lists and pictures the standalone Sakae CTS quill stem. The
@@ -429,7 +431,21 @@ Panasonic’s German-market 1995 catalogue specifies **SR CTS, Alloy** on the PR
 | Schwinn 1995, Caliente | CTS-60 | Number only |
 | Panasonic 1995, PR 3000 | CTS | 100 mm and 120 mm by frame size |
 
-Every number printed after CTS by a bike maker (60, 100, 120) is an extension offered in SR’s 1994 CTS Road table, and Panasonic documents one CTS fitted in both 100 and 120 mm. This supports reading Miyata’s CTS 120 as the 120 mm version of the same stem and CTS-100 (11310) as its 100 mm version. That reading is an inference from the six listings. No catalogue here gives a quill length, diameter, country or factory marking beside a numbered designation, and none relates CTS to CT Custom (8234). Component 11310 retains its CTS-100 title and 1988–89 dates pending the TODO review. None of the Miyata 1993, Schwinn 1995 or Panasonic 1995 ranges is loaded, so no bike spec is affected.
+Every number printed after CTS by a bike maker (60, 100, 120) is an extension offered in SR’s 1994 CTS Road table, and Panasonic documents one CTS fitted in both 100 and 120 mm. This supports reading Miyata’s CTS 120 as the 120 mm version of the same stem and CTS-100 (11310) as its 100 mm version. That reading is an inference from the six listings. No catalogue here gives a quill length, diameter, country or factory marking beside a numbered designation, and none relates CTS to CT Custom (8234). None of the Miyata 1993, Schwinn 1995 or Panasonic 1995 ranges is loaded, so no bike spec is affected.
+
+**Applied and validated on user approval, 22 December 2026.** The user decided that 11310 should become one CTS row. The guarded update changed one row. It supersedes the earlier decisions to keep the CTS-100 title and to hold the 1994 CTS Road entry. CT Custom 8234 is unchanged and stays a separate row.
+
+| Field of 11310 | Before | After |
+| --- | --- | --- |
+| Title | `Sakae/Ringyo (SR) CTS-100` | `Sakae/Ringyo (SR) CTS` |
+| Search text | `Sakae/Ringyo CTS-100` | `Sakae/Ringyo CTS` |
+| Years | 1988–1989 | 1988–1995 |
+| Source | 422, Bike Nashbar Spring 1988 | 583, SR SunTour Sales Manual 1994, printed p. 27 |
+| Description | `Light-alloy quill stem with hex-bolt hardware and 100 mm extension. Nashbar lists the 22.2 mm version at 150 mm long. Black finish documented on the 1989 Fuji Ace.` | `Alloy road quill stem, hex-bolt hardware, captioned CTS-Custom in 1994: 22.2 mm quill, 150 mm height, 60/80/100/120 mm extension, 70°, 330 g, silver or black, Taiwan. 1988: 40/80/100 mm, 22.2 mm or 0.833 in. Bike makers print CTS-60, CTS 100, CTS 120.` |
+
+The 1988 start comes from the Nashbar listing (source 422) and the 1995 end from the Panasonic and Schwinn fitments. The row keeps UUID `986ef9dd-0c41-4c5c-b39a-5959f6e22ac3`, brand 49, Stems category 22 and no group. To reverse the change, restore the Before column.
+
+Readback confirmed the 251-character description and zero bike links for 11310. Replaying the SQL affected zero rows. No loaded bike spec names a CTS stem apart from the two held `SR CTSD` handlebar values. The generator comparison across 129 catalogues and 26,022 specs was identical before and after, including the same 14 previously reported lost mappings. Sakae stem group, near and parenthetical duplicate reports found zero pairs, the quality report returned zero errors, all tests passed and live search returns the new title.
 
 The search that found these entries is recorded under [the six crank codes](#bike-catalogue-search-for-the-six-crank-codes-and-cts-designations--2026-12-22).
 
