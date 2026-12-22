@@ -373,6 +373,12 @@ The reported extension exceeds both the 100 mm on CTS-100 **11310** and the 60�
 
 A separate archived sale describes a bagged CTS with a 120 mm extension, 150 mm quill length and 22.2 mm diameter. Those dimensions match one 1994 CTS Road option. The seller reports Japan and a 1992 retail sticker, while the 1994 table lists Taiwan. The archive preserves the description without a label photograph. A factory code and country mark on a 120 mm specimen or its packaging would allow this comparison to go further. [Archived 120 mm CTS listing](https://neloscycles.com/Vintage-Bicycle-Parts-Sakae-Stem/#:~:text=Sakae%20Stem%20CTS%20120%20x%20150).
 
+### CTS 120 on the 1993 Miyata Seven 21
+
+Miyata’s North American *1993 Cyclist’s Catalog*, printed p. 25 (PDF p. 27), specifies **SR CTS 120** in the Seven 21’s Handle Stem row. The adjacent Five 12 column specifies Live Chin LCH-760. The Seven 21 entry covers frame sizes 48–60 cm and gives a single designation without an extension unit, quill length, diameter or country mark. The same catalogue identifies the 1000 LT stem separately as **SR CTS320 Hinge**. The original 32-page scan is saved at `bike_specs/_sources/miyata-1993/miyata-1993.pdf`. [Seven 21 specification](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2093.pdf#page=27) · [1000 LT specification](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2093.pdf#page=29)
+
+The Seven 21 supplies a dated fitment for the exact CTS 120 wording. Connecting it to the 120 × 150 mm Taiwan-made option in the 1994 SR table still requires an SR parts sheet or labelled specimen pairing the designation with the dimensions and origin. The archived seller’s description above gives Japan. Neither source establishes equivalence to CTS-100 (11310) or CT Custom (8234). [1994 SR road stem table, printed p. 27](https://www.bikecatalogs.com/download/2243#page=29)
+
 ## 1994 seatposts — catalogue reconciliation, 2026-11-28
 
 The [1994 SR SunTour Sales Manual](https://www.bikecatalogs.com/download/2243#page=32), source 583, gives length, diameter, weight, finish and factory on printed p. 30 (PDF p. 32). The [lineup on p. 35](https://www.bikecatalogs.com/download/2243#page=37) adds the `SP-` prefixed codes `SP-MTE-330`, `SP-MTE-335`, `SP-MTE340` and `SP-MTE345`. The [1993 SR catalogue p. 18](https://www.mtb-kataloge.de/Bikekataloge/PDF/SunTour/SunTour93.pdf#page=18), source 278, pictures SP-MTE-315HG2 TCO, SP-MTE-325 TCO Sport, SP-MTE-335, SP-FXE-100DM and CTE-100.
