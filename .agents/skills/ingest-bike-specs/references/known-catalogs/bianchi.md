@@ -660,6 +660,37 @@ Downloaded every original-size image linked from La Bible du Vélo's two pages a
 
 Original photos needed for the remaining transcription are kept under the local, gitignored `bike_specs/_sources/bianchi-1997-1999/`, with exact originals mapped in `sources.tsv`. Live source readback found no 1997 or 1999 Bianchi catalogue entry. This was a sourcing pass.
 
+### 1997 Japanese and Austrian road inventory
+
+**Japan · NBS, Sakai, Osaka.** The turquoise 1997 edition has nine named adult road and time-trial builds on PDF pp. 5–14. The table pairs the full model headings in the archive with the larger photographs of the same layouts. Page numbers refer to the PDF. Photo numbers refer to the originals in `bike_specs/_sources/bianchi-1997-1999/sources.tsv`. Prices and weights below are catalogue figures. [Japanese distributor imprint, photo 3](https://static.mercdn.net/item/detail/orig/photos/m27785290942_3.jpg) · [1997 archive composite](https://www.bikecatalogs.com/download/2805#page=5)
+
+| PDF page | Japanese model heading | Identifiable build details |
+| --- | --- | --- |
+| 5 | Ciclo Crono Berzin | Time-trial bike with aero extensions, straight carbon fork, Campagnolo Record derailleurs and Shamal wheels. The large caption below the bike reads BERZIN. [Photo 5](https://static.mercdn.net/item/detail/orig/photos/m27785290942_5.jpg) |
+| 6–7 | Ti-Megatube Special | Campagnolo Reparto Corse competition build. The two illustrations carry “World Champion Ship” and “Tour de France” legends. The geometry caption on the yellow bike identifies the same Ti-Megatube Special. [Photo 5](https://static.mercdn.net/item/detail/orig/photos/m27785290942_5.jpg) · [Photo 4](https://static.mercdn.net/item/detail/orig/photos/m27785290942_4.jpg) |
+| 8 | Ti-Megatube | Captioned TI-MEGA. Campagnolo Record 18-speed with a straight carbon fork, 8.7 kg. New Celeste, 49/51/53/55/57 cm. [Photo 6, upper](https://static.mercdn.net/item/detail/orig/photos/m27785290942_6.jpg) |
+| 9 | Neuron Chorus | Neuron frame, aero-profile chromoly fork and Campagnolo Chorus 18-speed. New Celeste, 49/51/53/55/57 cm, 9.0 kg, ¥398,000. [Photo 6, lower](https://static.mercdn.net/item/detail/orig/photos/m27785290942_6.jpg) |
+| 10 | Giro | Road Competition build with Shimano equipment. The full heading is visible in the archive. The photograph shows the assembled drop-bar bike, lower component strip and an alternate colour inset. [PDF p. 10](https://www.bikecatalogs.com/download/2805#page=10) · [Photo 7, upper](https://static.mercdn.net/item/detail/orig/photos/m27785290942_7.jpg) |
+| 11 | Alloro | Campagnolo 16-speed with ErgoPower. New Celeste, 49/51/53/55/57 cm, 9.9 kg, ¥208,000. The photograph cuts off the component table. [Photo 7, lower](https://static.mercdn.net/item/detail/orig/photos/m27785290942_7.jpg) |
+| 12 | Wing Mirage | Chromoly frame, Campagnolo Mirage 16-speed. New Celeste or Sky Blue, 49/51/53/55/57 cm, 10.3 kg, ¥168,000. The archive supplies the heading cropped from the photograph. [PDF p. 12](https://www.bikecatalogs.com/download/2805#page=12) · [Photo 8, upper](https://static.mercdn.net/item/detail/orig/photos/m27785290942_8.jpg) |
+| 13 | Virata | Road Performance triple with Shimano 105 STI shifting, 24 speeds. New Celeste or Forest Green, 49/52/55/58 cm, 10.5 kg, ¥149,000. The photograph cuts off the component table. [Photo 8, lower](https://static.mercdn.net/item/detail/orig/photos/m27785290942_8.jpg) |
+| 14 | Trofeo | Road Performance drop-bar bike with a Campagnolo logo and an alternate colour inset. The low-resolution archive page leaves individual component models unresolved. [PDF p. 14](https://www.bikecatalogs.com/download/2805#page=14) |
+
+PDF p. 15 shows **Corsa Junior**, a separate junior racing build outside the adult inventory. P. 16 lists four framesets (Ti-Megatube, Neuron, Deda Zero and TSX). Pp. 17–19 cover accessories and the back cover. Gallery photos 9–12 show mountain bikes, beginning with the Mountain section and Ti Martini XC. The English-language fragments on PDF pp. 20–24 and the undated Japanese booklet in gallery photos 13–17 have separate provenance. [Junior and frameset pages](https://www.bikecatalogs.com/download/2805#page=15) · [Mountain section, photo 9](https://static.mercdn.net/item/detail/orig/photos/m27785290942_9.jpg)
+
+**Austria · Thalinger GmbH, Wels.** The orange cover reads 19(97). The retained Corsa photos show seven road-bike depictions. Only one has a fully legible model heading, and the crops leave the number of distinct builds uncertain. [Dated cover](https://cache.willhaben.at/mmo/4/171/560/6894_617960246.jpg) · [Distributor imprint](https://cache.willhaben.at/mmo/4/171/560/6894_800599657.jpg)
+
+| Austrian photo | Road-build evidence |
+| --- | --- |
+| 7 | One celeste drop-bar bike with a black fork and rim brakes. The model column falls outside the photograph. [Photo 7](https://cache.willhaben.at/mmo/4/171/560/6894_-1578050570.jpg) |
+| 8, upper right | **Reparto Corse Alluminio 105 SC Triple**. The heading, aluminium frame entry, Shimano 105 group entry and illustrated triple crank identify the build. [Photo 8](https://cache.willhaben.at/mmo/4/171/560/6894_1469544805.jpg) |
+| 8, lower right and left page | A second red Reparto Corse build has a heading ending in **Wing 105 SC**. A hand covers its beginning and part of the equipment column. Two more road bikes, yellow and blue, appear on the left with their headings outside the crop. [Photo 8](https://cache.willhaben.at/mmo/4/171/560/6894_1469544805.jpg) |
+| 9 | Celeste and blue road bikes on the left, Evgeni Berzin feature on the right. The riders’ equipment and the bikes’ colours do not establish a catalogue model name. [Photo 9](https://cache.willhaben.at/mmo/4/171/560/6894_-528387224.jpg) |
+
+Photo 12 (Corsa pp. 20–21) shows five road framesets. Photos 11 and 13 cover MTB and City Bike respectively. The seller’s separate 1995 booklet and the 1996 Austrian price insert supply no fitments for these 1997 entries. [Road framesets](https://cache.willhaben.at/mmo/4/171/560/6894_-1859549448.jpg) · [MTB](https://cache.willhaben.at/mmo/4/171/560/6894_1128548853.jpg) · [City Bike](https://cache.willhaben.at/mmo/4/171/560/6894_-1879794752.jpg)
+
+The 2026-12-22 live check found no 1997 Bianchi catalogue source or Bianchi bike with that start year. This inventory introduced no bike or component records.
+
 ### 1974 factory catalogue search — 2026-12-04
 
 The eight-page Italian factory brochure uses the cover caption for Felice Gimondi's 1973 world title. The caption dates the achievement, while the cover gives no separate catalogue edition year. The Treviglio imprint and the Rekord 74 model code **00.5.67** on PDF p. 3 match the edition already loaded as source **35** under 1973. The digitized copy names `Bianchi1973_ital.pdf` as its source. In the forum thread that initially offered a 1974 copy, the contributor corrected the year to 1973 and linked that same filename. The 1976–77 brochure below reuses the same Gimondi photograph with a separate printed edition date. [Italian factory scan](https://www.bikecatalogs.com/download/5651#page=1) · [Forum correction and attachment](https://www.bdc-mag.com/forum/t/produzione-bianchi-anni-70.173498/?amp=1).
