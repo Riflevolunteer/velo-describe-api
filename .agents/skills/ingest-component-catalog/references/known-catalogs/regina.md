@@ -238,7 +238,8 @@ pairs unchanged and no merge, near or parenthetical candidates.
 Regina’s fitting leaflet for the America, Strada, Stelvio and Enduro groups
 identifies both freewheel configurations in its **Components Description**
 table. The cover and fitting instructions call the groups “1992”. The
-photographed pages show no separate issue date. [Leaflet cover](https://i.ebayimg.com/images/g/C5EAAOSw15Jm~nXF/s-l1600.webp) · [Parts table and fitting instructions](https://i.ebayimg.com/images/g/pucAAOSwES5m~nXG/s-l1600.webp) · [Group case and leaflet photographs, item 146075307777](https://www.ebay.com/itm/146075307777)
+photographed pages show no separate issue date. A second copy’s back page
+names the publisher as Regina Ciclo s.r.l. of Pompiano ([publisher and company notices](#browse-api-listing-photographs-and-regina-ciclo-notices--2026-12-22-read-only)). [Leaflet cover](https://i.ebayimg.com/images/g/C5EAAOSw15Jm~nXF/s-l1600.webp) · [Parts table and fitting instructions](https://i.ebayimg.com/images/g/pucAAOSwES5m~nXG/s-l1600.webp) · [Group case and leaflet photographs, item 146075307777](https://www.ebay.com/itm/146075307777)
 
 | America group fitting | Maker code | Right shift lever | Corresponding Regina USA group specification, p. 7 |
 | --- | --- | --- | --- |
@@ -335,12 +336,98 @@ the 1990 starts on 1716, 2423, 4376 and 6098 remain untested.
 - BikeForums post 4692496 and thread 956421 on the four groups answered
   HTTP 403 to scripted requests and have no Wayback copy. eBay items
   273100977641 (America six-speed 13-14-15-17-19-21, described as new) and
-  306488912663 (America 1992 eight-speed) also answered 403, so their
-  photographs were not seen.
+  306488912663 (America 1992 eight-speed) also answered 403. The first was
+  later read through the Browse API and the second is no longer retrievable
+  ([listing photographs](#browse-api-listing-photographs-and-regina-ciclo-notices--2026-12-22-read-only)).
 - Web searches in English, Italian, German and French for the group names
   with 1989–91, and an archive.org full-text search, returned no period
   catalogue, magazine or bicycle specification. The Google Books API was
   over its daily quota.
+
+#### Browse API listing photographs and Regina Ciclo notices — 2026-12-22, read-only
+
+**Method.** eBay item pages answer HTTP 403 to scripted requests. The Browse
+API call `get_item_by_legacy_id`, made with the app’s own client-credentials
+token, returns the title, description and full-size photograph URLs of a
+listing. A keyword search (`item_summary/search`) on the US, UK, German,
+French and Italian marketplaces found the listings below. Item 306488912663
+answered error 11003 (not found) and can no longer be read.
+
+**Freewheels and tins.**
+
+| Listing | Sprockets | Body, cap and packaging | Photographs |
+| --- | --- | --- | --- |
+| [273100977641](https://www.ebay.com/itm/273100977641), described as new | Six-speed 13-14-15-17-19-21 | Black body and black `REGINA EXTRA AMERICA` cap. The 19T and 21T sprockets are stamped A1. Dark-blue `AMERICA by Regina` tin without a year. Base label `REGINA EXTRA inspected by:` with a handwritten initial. No side label is photographed and no cone stamp is legible. | [Tin and cap](https://i.ebayimg.com/images/g/JvMAAOSwKX9aoUsz/s-l1600.jpg) · [Sprocket stamps](https://i.ebayimg.com/images/g/i2AAAOSwpixaoUr~/s-l1600.jpg) · [Body](https://i.ebayimg.com/images/g/3MQAAOSwHcpaoUsG/s-l1600.jpg) · [Base label](https://i.ebayimg.com/images/g/63oAAOSwpcBaoUtJ/s-l1600.jpg) |
+| [147643150670](https://www.ebay.com/itm/147643150670), new old stock | Seven-speed 13-14-15-17-19-21-23, seller’s weight 342 g | Black body and black `REGINA EXTRA AMERICA` cap. Dark-blue tin without a year. Side label `13-14-15-17-19-21-23 I.S.O. thread`. The cone stamp is not legible. | [Tin label and cap](https://i.ebayimg.com/images/g/CiMAAeSw0wFq1oQZ/s-l1600.jpg) · [Body](https://i.ebayimg.com/images/g/BHcAAeSwJmZq1oQX/s-l1600.jpg) · [In the tin](https://i.ebayimg.com/images/g/sdcAAeSwSVlq1oQY/s-l1600.jpg) |
+| [226586826704](https://www.ebay.it/itm/226586826704), tin only | Label 14-15-16-18-20-22-24 | Dark-blue tin printed `REGINA s.p.a. - V.le F. Testi 188 20092 Cinisello Balsamo - ITALY Telex 330016 REGINA I`. | [Address panel](https://i.ebayimg.com/images/g/eNIAAeSwzahnpkf2/s-l1600.jpg) · [Side label](https://i.ebayimg.com/images/g/kEUAAeSwCU1npkf-/s-l1600.jpg) |
+| [306488959003](https://www.ebay.co.uk/itm/306488959003), tin only | Label begins 12-13-14-15-16 | Green `AMERICA 1992 by Regina` lid on a white and red body lettered `…ICA 92` and `…LEGGERA`. The lid and body may not belong together. | [Lid](https://i.ebayimg.com/images/g/8O4AAeSwcpZovua1/s-l1600.jpg) · [Body and label](https://i.ebayimg.com/images/g/t8gAAeSwN~tovugy/s-l1600.jpg) |
+| [166459871879](https://www.ebay.co.uk/itm/166459871879), new old stock | Seven-speed 13–21T according to the seller | Silver cap lettered `AMERICA 1992` in red. Green 1992 tin with a tooth-sequence side label. Only the first two of nine photographs were opened. | [Tin and freewheel](https://i.ebayimg.com/images/g/hHsAAOSwtCdlYfVU/s-l1600.jpg) · [Cap](https://i.ebayimg.com/images/g/y9gAAOSw1BhlYfVV/s-l1600.jpg) |
+
+- No tin, label, cap or legible stamp prints `N41`, `P41` or either digit
+  string. With Velowizard’s tin, five side labels have now been read and
+  each prints only the tooth sequence and thread.
+- Both leaflet tooth sequences were sold on the earlier black body in the
+  tin without a year. A tooth sequence therefore does not identify the body
+  generation, and the leaflet codes cannot be assigned to 2156, 2157, 13169
+  or 2158 from the teeth. Velowizard’s `AMERICA-S-1992` specimen is still
+  the only 13–23T seven-speed seen on the plated body.
+
+**Group cases and loose group parts.** A second America 1992 case
+([198732221575](https://www.ebay.com/itm/198732221575), described as new old
+stock) and an Enduro 1992 case
+([227506394560](https://www.ebay.it/itm/227506394560)) hold the same leaflet
+as item 146075307777. The seller of the America case lists a 14–21T
+freewheel with a seven-speed indexed lever. The leaflet table gives no such
+pairing, and the freewheel is bagged and unlabelled in the eight of fourteen
+photographs opened. This listing photographs the leaflet’s back page, which
+closes with the publisher line `REGINA CICLO s.r.l. Via per Meano, 2 25030
+Pompiano (Bs) Italia`, telephone (030) 9457361-2-3-4, telex 330016 REGINA I
+and fax (030) 9460083. It prints no date. An `ENDURO 6 by Regina` thumb
+shifter without the 1992 legend
+([146899211804](https://www.ebay.co.uk/itm/146899211804)) is also undated.
+The photographs opened for America levers 146127068763 and Enduro brakes
+146491003252, both titled “new in box”, show loose parts and no carton.
+[America case](https://i.ebayimg.com/images/g/lfUAAeSwLf5q18DH/s-l1600.jpg) · [Parts table](https://i.ebayimg.com/images/g/KHoAAeSwTxJq18DG/s-l1600.jpg) · [Back page with publisher line](https://i.ebayimg.com/images/g/F3kAAeSwj8pq18GY/s-l1600.jpg) · [Enduro case and leaflet](https://i.ebayimg.com/images/g/5sQAAeSw6o5qmz5Q/s-l1600.jpg) · [Enduro shifter](https://i.ebayimg.com/images/g/iSoAAeSw9zdo34Fz/s-l1600.jpg)
+
+**Regina Ciclo in the Gazzetta Ufficiale.** The leaflet’s publisher was a
+separate company from Regina s.p.a. of Cinisello Balsamo, whose name is on
+the dark-blue tin.
+
+- A ministerial decree of 23 January 1992 granted special wage support to
+  Regina Ciclo S.r.l., registered at Olginate with its plant and offices at
+  Pompiano (Brescia), for 19 August 1991 to 6 February 1992. The reason given
+  is company crisis and the first grant ran from 19 August 1991. A decree of
+  26 June 1992 covers 7 February to 2 August 1992. A Google Books snippet
+  of a 1993 issue gives a further period, 7 August 1992 to 6 February 1993;
+  that notice was not read in full. [GU no. 54, 5 March 1992, entry 47](https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.dataPubblicazioneGazzetta=1992-03-05&atto.codiceRedazionale=092A0996&tipoSerie=serie_generale&tipoVigenza=originario) · [GU, 19 August 1992, entry 14](https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticoloDefault/originario?atto.dataPubblicazioneGazzetta=1992-08-19&atto.codiceRedazionale=092A3875&atto.tipoProvvedimento=COMUNICATO) · [1993 snippet](https://books.google.com/books?id=p6UGvtWdFbEC&q=%22Regina+Ciclo%22)
+- The merger plan dated 31 March 1995 describes Regina Ciclo S.r.l., of via
+  C. Cantù 32, Olginate, as a maker of bicycle chains and multi-speed
+  freewheels that stopped production in June 1993 (*ha cessato la propria
+  attività produttiva a far tempo dal giugno 1993*) and was selling its
+  remaining stock. Its machinery was to go to a foreign joint venture, and
+  the company was to be absorbed by its sole shareholder, Società Italiana
+  Catene Calibrate Regina S.p.a. It gives fiscal code 00229820139 and Lecco
+  company register no. 2164. [GU Parte Seconda no. 110, 13 May 1995](https://www.gazzettaufficiale.it/eli/id/1995/05/13/M-4570/p2)
+- The leaflet was therefore issued no later than mid-1993. The notices do
+  not say when Regina Ciclo was formed or when it occupied Pompiano, so they
+  set no earliest date and do not test the 1990 starts on 1716, 2423, 4376
+  and 6098. The address panel of a green 1992 tin was not photographed. A
+  historical company-register extract for the fiscal code would date the
+  company, not the groups.
+- June 1993 is an upper limit for Regina’s own bicycle chain and freewheel
+  production. A read-only API check of brand 190 in categories 1–60 found
+  no row dated after 1993.
+
+**Sutherland’s fifth edition.** Open Library lists the 1990 fifth edition as
+ISBN 0-914578-07-3 with no scan. The one archive.org item attached to the
+work, `sutherlandshandb00suth`, is the 1995 sixth edition and is withdrawn
+from view. The fifth edition’s derailleur tables remain unread. [Open Library editions](https://openlibrary.org/works/OL3738669W) · [Fifth edition record](https://openlibrary.org/books/OL1881185M)
+
+**Google Books.** The Books API was again over its daily quota. The older
+volumes feed (`https://www.google.com/books/feeds/volumes?q=`) answers
+without a key. Searches there for the group names with Regina returned no
+magazine issue or catalogue, only the Regina Ciclo address in a 1992 book
+and the Gazzetta notices above.
 
 ### Five- and six-speed CX and other freewheel findings
 
