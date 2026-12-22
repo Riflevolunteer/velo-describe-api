@@ -1268,7 +1268,7 @@ The US brochure's [Triathlon p. 6](https://www.bikeboompeugeot.com/Brochures%20U
 - CSV notes: Cosmic saddle maker blurred ("Blue (maker name blurred)"); Hudson tyre printed "26x200" (kept with a note);
   Hudson rear printed "R-552-0s"; Cosmic Helicomatic freewheel lists seven sprockets for a 12-speed bike.
 - Overrides: Exage Sport LX -> A450 series (FD-A451-B 2526, RD-A450 4516, BR-A450 7211, FC-A450 1835, HP-A450 3106, PD-A450
-  3976, hubs HB-A450 3575); Exage Mountain -> M450 / M451 (FD 7625, RD 7182, BR 7212, FC 1833, PD 7199); Europe Express Deore
+  3976, hubs HB-A450 3575; the crank, derailleur and hub entries were [superseded on 2026-12-22](#aspin-and-chamonix-sport-lx-links--applied-2026-12-22)); Exage Mountain -> M450 / M451 (FD 7625, RD 7182, BR 7212, FC 1833, PD 7199); Europe Express Deore
   XT -> M730 (FD 2499 / RD 4491 bike-keyed, FC 1810, HB 3550, HP 7227, PD 3967, BR 981; the HP / PD ranges were merged into
   the existing 1990+ keys, a duplicate key would silently win); Sachs Rival -> ARIS Rival (FD 2440, RD 4417 dated 1990);
   Suntour XCM -> FD-XM02 2665 / RD-XM02 4793 (matcher had 4795, dated 1980); AX-55 -> 2459; R-552 -> 7605; Galibier bare
@@ -1279,6 +1279,19 @@ The US brochure's [Triathlon p. 6](https://www.bikeboompeugeot.com/Brochures%20U
 - Left unlinked at ingestion (later resolutions recorded separately): Mavic 190 NE, Maillard CX 550, Lyotard 136 (two variants), CLB GL 47-60 (three specimen variants; Cosmic later linked to family 612), Simplex SX 640,
   Sachs-Huret Rider rear, Nervar white crank, Maillard Normandie hubs, generic Weinmann / Rigida / Lee Chi / San Marco cells.
 - Regression: all 70 other catalogues' link counts unchanged.
+
+### Aspin and Chamonix Sport LX links — applied 2026-12-22
+
+The [22 December audit](cross-catalog-notes.md#chamonix-sport-lx-drivetrain-and-hubs) found the Dutch Aspin (bike 1011) and Chamonix (bike 1013) linked to Exage Sport parts where the table prints Sport LX, 14 speeds and a seven-sprocket cluster. Shimano's August 1988 line-up lists FC-A452, FD-A452, RD-A452 and FH-A450-6/7 for Sport LX. The user approved the correction, including the hubs.
+
+| Spec (Aspin, Chamonix) | Printed value | Old link | New link |
+| --- | --- | --- | --- |
+| 17157, 17192 | `Shimano Exage Sport LX Biopace 42x52` | 1835 FC-A450 | 1842 FC-A452 |
+| 17158, 17193 | `Shimano Exage Sport LX` (front) | 2526 FD-A451-B | 2534 FD-A452-B |
+| 17159, 17194 | `Shimano Exage Sport LX` (rear) | 4516 RD-A450 | 4536 RD-A452 |
+| 17155, 17190 | `Shimano Exage Sport` (hubs) | 3575 HB-A450-R / HB-A450-F | 3573 FH-A450-6/7 |
+
+The guarded updates checked the spec, bike, source 320, printed value and old link. Readback confirmed the eight new links with values, labels and source unchanged, and a replay affected zero rows. The four generator overrides for these values now give the Sport LX records. Before the load the comparison across 129 catalogues proposed exactly these eight changes. After it the comparison returned to the 14 existing Huret Rival differences with zero changed. All 14 tests passed and the quality report found zero errors with its review findings unchanged. 3575 now has no bike links. The headset, brake and pedal links stay on the shared A450 records, and the French Aspin keeps the links for its printed codes. To reverse, restore each spec's old link guarded by the new one and revert the four overrides.
 
 ### Cosmic Helicomatic specification — 2026-11-22
 

@@ -953,7 +953,7 @@ const COMPONENT_OVERRIDES = {
     'simplex sxa 32 white': [{ from: 1989, to: 1989, id: 2578 }], // 1989 Peugeot (FR) SX A32
     'simplex sxa 33': [{ from: 1989, to: 1989, id: 7312 }], // 1989 Peugeot (FR) SX A33
     'simplex sxa 33 white': [{ from: 1989, to: 1989, id: 7312 }], // 1989 Peugeot (FR) SX A33
-    'shimano exage sport lx': [{ from: 1988, to: 1989, id: 2526 }], // 1989 Peugeot (NL) Aspin / Chamonix: FD-A451-B, Exage Sport (front SIS)
+    'shimano exage sport lx': [{ from: 1988, to: 1989, id: 2534 }], // 1989 Peugeot (NL) Aspin / Chamonix: FD-A452-B, Sport LX (Shimano Aug 1988 line-up; was 2526 FD-A451-B)
     'shimano exage mountain': [{ from: 1989, to: 1989, id: 7625 }], // 1989 Peugeot (NL) Alpine Express (SIS): FD-M451
     'sachs rival': [{ from: 1989, to: 1989, id: 2440 }], // 1989 Peugeot (NL) Mont Blanc "Sachs Rival Aris Index": Sachs Huret ARIS Rival (1989)
     'sachs huret': [{ from: 1989, to: 1989, id: null }], // 1989 Peugeot (NL) Avoriaz: bare brand; the matcher hit the 1980 brand row
@@ -1459,7 +1459,7 @@ const COMPONENT_OVERRIDES = {
     'simplex foret': [{ from: 1989, to: 1989, id: 4565 }], // 1989 Peugeot (FR) Vanoise (18-speed) / Cyclo (21-speed): SX Foret GT (1989-90)
     'simplex "foret"': [{ from: 1989, to: 1989, id: 4565 }], // 1989 Peugeot (FR) Cyclo: as above
     'simplex so 01 t': [{ from: 1989, to: 1989, id: 4647 }], // 1989 Peugeot (FR) Dauphine: S001 T, as the 1988 PH 50 S "S00 IT"
-    'shimano exage sport lx': [{ from: 1988, to: 1989, id: 4516 }], // 1989 Peugeot (NL) Aspin / Chamonix: RD-A450, Exage Sport
+    'shimano exage sport lx': [{ from: 1988, to: 1989, id: 4536 }], // 1989 Peugeot (NL) Aspin / Chamonix: RD-A452, Sport LX (seven sprockets; was 4516 RD-A450)
     'shimano exage mountain': [{ from: 1988, to: 1989, id: 7182 }], // 1989 Peugeot (NL) Alpine Express: RD-M450-GS / SGS
     'sachs rival': [{ from: 1989, to: 1990, id: 4417 }], // 1989 Peugeot (NL) Mont Blanc: Sachs Huret ARIS Rival (1989-90)
     'shimano r 552 0s': [{ from: 1989, to: 1990, id: 7605 }], // 1989 Peugeot (NL) Hudson, printed "R-552-0s": RD-R552-GS / SS
@@ -2003,7 +2003,7 @@ const COMPONENT_OVERRIDES = {
     'shimano 6400 ultegra': [{ from: 1989, to: 1989, id: 3534 }], // 1989 Peugeot (FR) Galibier: FH-6400 / HB-6400-F
     'shimano sport lx a 450': [{ from: 1989, to: 1989, id: 3573 }], // 1989 Peugeot (FR) Aspin: FH-A450, Exage Sport / Sport LX
     'campagnolo athena rl': [{ from: 1989, to: 1989, id: 3236 }], // 1989 Peugeot (FR) Dolomites: D300, Athena
-    'shimano exage sport': [{ from: 1988, to: 1989, id: 3575 }], // 1989 Peugeot (NL) Aspin / Chamonix: HB-A450-R / F, Exage Sport
+    'shimano exage sport': [{ from: 1988, to: 1989, id: 3573 }], // 1989 Peugeot (NL) Aspin / Chamonix: FH-A450-6/7, Exage Sport / Sport LX (seven sprockets; was 3575 HB-A450-R / F)
     'shimano deore xt quick release': [{ from: 1987, to: 1989, id: 3550 }], // 1989 Peugeot (NL) Europe Express: HB-M730, Deore XT M730
     'helicomatic quick release': [
       { bike: 'Anjou', from: 1989, to: 1989, id: null }, // Dutch p. 8 supports 36 rear spokes. Neither hub model is identified.
@@ -3346,7 +3346,7 @@ const COMPONENT_OVERRIDES = {
     'shimano 6400 ultegra high performance 42x52': [{ from: 1989, to: 1989, id: 1790 }], // 1989 Peugeot (FR) Galibier: FC-6400, as the 1988 New 600 pick
     'shimano sport lx a 452 42x52': [{ from: 1989, to: 1989, id: 1842 }], // 1989 Peugeot (FR) Aspin: printed A 452 = FC-A452, Sport LX (Shimano Aug 1988 Exage manual)
     'mavic 630 42x52': [{ from: 1989, to: 1989, id: 1641 }], // 1989 Peugeot (FR) Racing Team: Mavic 630 (narrow font, 1984-89)
-    'shimano exage sport lx biopace 42x52': [{ from: 1988, to: 1989, id: 1835 }], // 1989 Peugeot (NL): FC-A450, Exage Sport
+    'shimano exage sport lx biopace 42x52': [{ from: 1988, to: 1989, id: 1842 }], // 1989 Peugeot (NL): FC-A452, Sport LX (was 1835 FC-A450)
     'shimano exage mountain biopace sis 28x38x48': [{ from: 1987, to: 1989, id: 1833 }], // 1989 Peugeot (NL) Alpine Express: FC-M450
     'shimano deore xt biopace 28x38x48': [{ from: 1987, to: 1989, id: 1810 }], // 1989 Peugeot (NL) Europe Express: FC-M730
     // 1987 Peugeot (FR), no-suffix edition.
