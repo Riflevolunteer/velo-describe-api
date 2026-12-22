@@ -118,6 +118,19 @@ The [1994 SR SunTour sales manual](https://www.bikecatalogs.com/download/2243), 
 
 The [1993 SR catalogue, printed p. 19](https://www.mtb-kataloge.de/Bikekataloge/PDF/SunTour/SunTour93.pdf#page=19), source 278, pictures a single-ring timing crank and a triple drive crank together under CW-CSC-Tandem. Corrected the description of 9766 and retained its 1993 attestation. The page separately pictures SW-SES-631-BL2 (9765), with no exact 1994 match. The 1994 compatibility chart names SEC-626, CBC-631, SEC-631, CFC-404, SZC-T344/CW-XS00 and CIC-T405/CW-XS01 without giving complete product specifications. In particular, the 1993 SES-631 and the two 1994 -631 codes need coded evidence before any identification. The only loaded crank specs mentioning Ninja use the broader Powering Ninja wording on existing 1991 Bianchi crank links. They give no exact replacement-ring code.
 
+**Six crank listings checked against the scan, 22 December 2026.** The 1994 SR SunTour *Sales Manual* (source 583) identifies all six in the crank and bottom-bracket table on printed p. 37. The axle lengths below are the values printed beside each crank. The guard column describes the guard configuration. The worksheet gives neither chainring tooth counts nor arm lengths for these six. The original 44-page scan is saved at `bike_specs/_sources/sr-suntour-1994/sales-manual.pdf`. [Factory table and finish key, PDF p. 39](https://www.bikecatalogs.com/download/2243#page=39)
+
+| SunTour code | SR code | Finish code | Standard axle (mm) | Guard and bolt circle |
+| --- | --- | --- | --- | --- |
+| CW-SEC-626 | SEC-626 | BL | N-3U (124.5) | STD guard |
+| CW-CBC-631 | CBC-631 | BL2 | N-3M (130.5) | Double guard |
+| CW-SEC-631 | SEC-631 | BL | N-3M (130.5) | Double guard |
+| CW-CFC-404 | CFC-404 | AB | N-3A (117.5) | Both cells blank. Shimano BB column gives XL-118. |
+| CW-XS00 | SZC-T344 | AB | N-3T (126.0) | CPG-615, 110/74 mm |
+| CW-XS01 | CIC-T405 | AB | N-3T (126.0) | CPG-617, bolt circle blank |
+
+The key defines AB as barrel-polished silver and BL as black paint. BL2 has no entry in the key. Both XS rows also list the BB-CB10 cartridge at 126.0 mm. Printed p. 36 rates the TS-XS00-L twist shifter as “Best Choice” for both cranks in separate columns. The 1993 illustration labels the similar-looking code SW-SES-631-BL2. The shared BL2 suffix alone cannot identify it as CBC-631. A numbered product or dealer sheet giving tooth counts and arm lengths would complete the comparison. [1994 shifter chart, PDF p. 38](https://www.bikecatalogs.com/download/2243#page=38) · [1993 illustrated crank entry, p. 19](https://www.mtb-kataloge.de/Bikekataloge/PDF/SunTour/SunTour93.pdf#page=19)
+
 | Replacement chainring series | Records and exact 1994 options |
 | --- | --- |
 | Ninja | Extended 9767 through 1994. Sandblasted stainless steel 300T inner, 74 mm BCD, 24/26/28T. |
