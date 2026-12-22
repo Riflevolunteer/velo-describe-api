@@ -267,6 +267,81 @@ specimen but gives its date as unknown and marks the proposed 1989
 introduction with a question mark. A dated Regina group order sheet or
 price list carrying the codes would test the four dates. [Enduro specimen, ref. 671](https://www.disraeligears.co.uk/site/regina_enduro_1992_derailleur.html)
 
+#### Specimen stamps, tin label and group-date search — 2026-12-22, read-only
+
+**Reading of the two codes.** The digits before the slash spell the tooth
+sequence: the first sprocket in full, then the last digit of each following
+sprocket. `1345791` is 13-14-15-17-19-21 and `13457913` adds 23. This is an
+inference from the two leaflet entries, not a maker statement. On that
+reading only the suffixes `N41` and `P41` could carry the speed count or
+body, and no source found explains them. Exact searches for both digit
+strings and both suffixes with Regina returned no parts key, listing or
+label.
+
+**Velowizard specimens.** Four America listings photograph the stamped cone
+ring, the stripped body or the tin. None shows either code.
+
+| Specimen | Sprockets, listed weight | Body and stamps | Photographs |
+| --- | --- | --- | --- |
+| America S 1992, seven-speed | 13-14-15-17-19-21-23, 404 g | Plated silver body with one plain barrel, four drive slots and a thread at the outer end only. Cone stamped `REGINA AMERICA-S-1992` and `MADE IN ITALY/90`. Grey cap. | [Listing](https://www.velowizard.com/shop/parts/freewheel/regina/regina-extra-america-s-1992-freewheel-7-sp-13-23-404g/) · [Cone](https://www.velowizard.com/wp-content/uploads/2022/09/IMG_1203.jpg) · [Body](https://www.velowizard.com/wp-content/uploads/2022/09/IMG_1202.jpg) · [Sprockets](https://www.velowizard.com/wp-content/uploads/2022/09/IMG_1204.jpg) |
+| America S, seven-speed | 13-14-15-16-17-19-21, 397 g | Black body with stepped, threaded sections. Cone stamped `REGINA AMERICA-S` and `MADE IN ITALY/` with a two-digit suffix that the photographs do not resolve. The seller transcribes it as 90. Black `REGINA EXTRA AMERICA` cap. The 13T is stamped C1 and the 14T D2. | [Listing](https://www.velowizard.com/shop/parts/freewheel/regina/regina-extra-america-s-freewheel-7-sp-13-21-397g/) · [Body and cone](https://www.velowizard.com/wp-content/uploads/2022/09/IMG_1990.jpg) · [Body side](https://www.velowizard.com/wp-content/uploads/2022/09/IMG_1993.jpg) · [C1 and D2 stamps](https://www.velowizard.com/wp-content/uploads/2022/09/IMG_1989.jpg) |
+| America, six-speed | 12-13-14-15-16-18, 304 g | Black body. Cone stamped `REGINA AMERICA` and `MADE IN ITALY/8`, with no second digit legible. Black cap. The 16T is stamped A1. | [Listing](https://www.velowizard.com/shop/parts/freewheel/regina/regina-extra-america-freewheel-6-sp-12-18-304g/) · [Cone](https://www.velowizard.com/wp-content/uploads/2021/10/IMG_5588.jpg) · [16T](https://www.velowizard.com/wp-content/uploads/2021/10/IMG_5590.jpg) |
+| America 1992, eight-speed, in its tin | 13-14-15-16-17-18-19-21 | Turquoise `AMERICA 1992 by Regina` tin. Its side label prints only the tooth sequence and `I.S.O. thread`. The base label reads `REGINA EXTRA inspected by:` with the maintenance note. A second small sticker on the side is not legible in any view. | [Listing](https://www.velowizard.com/shop/parts/freewheel/regina/regina-extra-america-1992-13-21-nos/) · [Side label](https://www.velowizard.com/wp-content/uploads/2026/06/FEFF6B7F-48ED-4F54-9547-C04102C0E957_1_201_a.jpeg) · [Base label](https://www.velowizard.com/wp-content/uploads/2026/06/3D5C422C-F5D9-44CB-B82B-B732AED0BACC_1_201_a.jpeg) |
+
+- The first specimen has the tooth sequence of the leaflet's optional
+  America S and of the US 13–23T group option, on the redesigned body. Its
+  stamp confirms the name carried by **2158**. Its 404 g compares with the
+  415 g printed on p. 7. The specimen still carries no `P41`, so the code is
+  matched to this configuration by tooth sequence and name only.
+- The second specimen has the Cannondale 1989 SR900 sequence on the earlier
+  body. Its C1 and D2 stamps match two of the three recorded on **2157**.
+  That is a comparable specimen and not 2157 itself, and cogs can be
+  replaced, so 2157's body generation stays unconfirmed.
+- The suffix after `MADE IN ITALY/` reads as a year of manufacture. The same
+  seller transcribes 83 and 84 from two CX-S cones and 89 from a
+  Synchro 90-S. Those three listings were not opened beyond their
+  descriptions. On that reading the America-S-1992 body was in production in
+  1990, which agrees with the 1990 start on 2158 and 2159.
+- A tin's main label does not print the maker code. The route left for the
+  six-speed `N41` is a carton, a group case insert or a parts key.
+
+**Bikepro buyer's guide.** The retailer's archived Regina page says America
+bodies of "90 and before" are black and the 1992 series silver, with both
+body parts chromium treated. On the 1992 series only the first sprocket of a
+seven-speed, and the first two of an eight-speed, thread on. The cogs are
+1.8 mm with 3.0 mm spacers. It gives cogset type letters, including R7 for
+13/21 and S7 for 13/23 in seven-speed, and B8, C8 and L8 in eight-speed.
+These letters are a different scheme from the leaflet codes. It also says the
+`1992` name "coincides with the bicycle model season that they introduced"
+and that the previous dated name was `90`. The black-body cut-off and the
+`/90` stamp on a plated body are compatible only if the change came during
+1990. [Bikepro, archived copy](https://web.archive.org/web/20210518235155/http://www.bikepro.com/arch_products/freewheels/aregina.html)
+
+**Group dates: checked without result.** No dated order sheet, price list or
+advertisement for the America, Strada or Enduro group parts was found, so
+the 1990 starts on 1716, 2423, 4376 and 6098 remain untested.
+
+- Disraeli Gears dates all three Regina derailleurs `1989 ?` without citing
+  a document. Its Regina document index stops at the 1985–86 *La Bicicletta*
+  guide. Its *La Bicicletta* and *Bicisport* items of 1988–92 are indexed to
+  other makers. [Regina derailleurs](https://www.disraeligears.co.uk/site/regina_derailleurs.html) · [Regina documents](https://www.disraeligears.co.uk/site/documents_-_regina.html)
+- The America derailleur page cites Sutherland's fifth edition for a 26T
+  maximum sprocket and 28T capacity. The sixth edition's copyright line dates
+  the fifth to 1990. The sixth edition text names no Regina derailleur, and
+  the only Sutherland scan on archive.org is the third edition. The fifth
+  edition was not seen. [America specimen, ref. 243](https://www.disraeligears.co.uk/site/regina_america_1992_derailleur.html) · [Sixth edition, PDF p. 3](https://paulinoposada.github.io/bike/documents/epdf.pub_sutherlands-handbook-for-bicycle-mechanics.pdf#page=3)
+- Le Cycleur's New Success history has only a reader's comment that Sachs
+  made the America 1992 and Strada 1992 parts. [New Success history](https://lecycleur.com/parts/history-of-sachs-new-success/)
+- BikeForums post 4692496 and thread 956421 on the four groups answered
+  HTTP 403 to scripted requests and have no Wayback copy. eBay items
+  273100977641 (America six-speed 13-14-15-17-19-21, described as new) and
+  306488912663 (America 1992 eight-speed) also answered 403, so their
+  photographs were not seen.
+- Web searches in English, Italian, German and French for the group names
+  with 1989–91, and an archive.org full-text search, returned no period
+  catalogue, magazine or bicycle specification. The Google Books API was
+  over its daily quota.
+
 ### Five- and six-speed CX and other freewheel findings
 
 - **CX five and six are documented in 1982.** Brügelmann source 389, printed
