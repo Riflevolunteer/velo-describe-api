@@ -411,6 +411,41 @@ Added **12466**, `Sachs Huret ARIS Classic 3000 Sport (short cage)`, in group 29
 
 Readback verified both rows and the separate ATB 12437. The SQL rerun affected zero rows. The Sachs Huret rear duplicate checks found no Classic 3000 candidates. The integrity report flagged only the incomplete date bounds on the three Classic 3000 rears. All three have zero live bike links. The full before/after generator comparison was identical across 118 loaded catalogues and 24,829 specs, including the 15 existing findings and the 6108 shifter mappings. To reverse, restore 4406's prior fields above and check bike links and generator references before removing 12466.
 
+### Classic 3000 and Rival ATB code search — 2026-12-22, read-only
+
+Searched for a maker code for the Classic 3000 Sport rear **12466** and the Rival ATB seven-speed thumb shifter **12438**. Neither code was found. No database changes.
+
+**Box label.** The Bicyclist box is printed `ARR CLASSIC 3000`, `Lange Kettenführung / Grande Chape / Long Cage`, order `N° 41 1100 413 201`. Its type line reads `AR 41.?1 T`: the digit after the point is smudged in the 516 px photograph and looks most like a 3. The order number places the long-cage Classic 3000 in Sachs-Huret's 41 family with Rival ARIS 41.3 and Rival ATB AR 41.4T **11704**. A short-cage label would be expected to carry a 41-family `D` type, which is the code still wanted for 12466. [Box label](https://bicyclist.cc/wp-content/uploads/2021/08/Sachs-Huret-Aris-Classic-3000-rear-mech-2.jpg)
+
+**Order-number prefix.** In the March 1993 *Zubehör-Preisliste* 100.52/8 D the first two digits of an order number repeat the type family. Printed p. 19 (`18.jpg`) lists AR 30.3D as `30 1100 408 401`, AV 69.1 D as `69 1100 408 401` and MA 80.3 C as `80 1100 417 402`. The scans are 620 px wide, so type digits below were checked against the order prefix. [Archived scans](https://web.archive.org/web/20151011012357id_/http://www.karstilo.net/hpvs-fahrrad/fichtel-sachs-sram/naben-uebersicht.html?file=files/karstilo/hpv/sachs_sram/sachs_93/sachs_93.zip)
+
+**1993 Classic rears.** The contents page (`02.jpg`) names Classic 2500 and 1500 in Sport and ATB versions and no Classic 3000 or Rival ATB. No 41-family order appears on the pages read (pp. 9, 12, 14–16 and 19–21).
+
+| Printed page (scan) | Group | Rear derailleur | Orders |
+|---|---|---|---|
+| 9 (`08.jpg`) | Classic 2500 Sport | AR 51.01D | short cage `51 1100 402 401`, medium cage `51 1100 405 401` |
+| 9 (`08.jpg`) | Classic 1500 Sport | AR 50.01D, short cage | `50 1100 402 401` |
+| 15 (`14.jpg`) | Classic 2500 ATB | AR 51.01T, long cage | `51 1100 403 401` |
+| 16 (`15.jpg`) | Classic 1500 ATB | AR 50.01T, long cage | `50 1100 403 401` |
+
+**1993 thumb shifters.** Printed p. 21 (`20.jpg`) lists *Daumenschalter* pairs by group with order numbers only, each with cables, housings and a 22 mm clamp. It prints no MA type code.
+
+| Group | Right / left | Order |
+|---|---|---|
+| New Success | 8-, 7- and 6-speed indexed / friction | `85 1100 423 201`, `85 1100 424 201`, `85 1100 425 201` |
+| Rival 7000 | 8-speed indexed / friction | `82 1100 466 201` |
+| Rival 7000 | 7-speed indexed / friction | `82 1100 453 201` |
+| Rival 7000 | 7-speed indexed / Orbit | `82 1100 453 202` |
+| Sachs 5000 | 8-speed indexed / friction | `81 1100 466 201` as printed |
+| Sachs 5000 and Classic | 7-speed indexed / friction | `82 1100 456 401` |
+| Sachs 5000 and Classic | 6-speed indexed / friction | `82 1100 457 401` |
+| Sachs 5000 and Classic | 6-speed indexed / Orbit | `82 1100 459 401` |
+| Sachs 5000 and Classic | 7-speed indexed / Orbit | `82 1100 458 401` |
+
+The seven-speed pairs sit in the 82 family with the Rival ATB shifters MA82.8G–MA82.10G (**11706–11708**). The list does not name Rival ATB, so none of these orders can be assigned to 12438. Footnotes on pp. 19 and 21 refer single shifters and grips to a separate *Ersatzteile-Preisliste* (also called *Einzelteile-Preisliste*), which is the parts key to look for. The January 1991 and April 1992 editions cited in the [patent file](#rival-6000-and-the-later-sachs-6000) are the likeliest group lists to name Classic 3000 and Rival ATB.
+
+**Checked without result.** Disraeli Gears' Sachs and Sachs-Huret indexes have no Classic 3000 derailleur page; the December 1990 *La Bicicletta* advertisement is indexed to New Success ARIS alone. Searches by model name, `AR 41`, `41 1100`, `MA 82` and `82 1100` found no labelled short-cage rear or Rival ATB shifter. Retrobike thread 117117 (boxed Classic 3000 ATB six-speed shifters) sits behind a browser check and has no Wayback copy. eBay items 114938465550 (NOS 3 × 7 thumb shifters) and 304407352486 returned HTTP 403 to automated fetches; their photographs may show packaging and need a browser.
+
 ## Trilingual ARIS brochure — applied and validated 2026-11-23
 
 Reviewed the [14 scans](https://www.rennrad-news.de/forum/threads/sachs-new-success-chronologie.138753/#post-3669349)
