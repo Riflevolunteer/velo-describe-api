@@ -194,6 +194,30 @@ For restoration, check current fields and references before removing the inserte
 | 9769 | 1993–1993 | 278 | Replacement chainrings, Round Tech: 300T inner, 300C centre, 310 outer, 200 outer and inner fittings |
 | 9766 | 1993–1993 | 278 | Tandem crankset set, triple chainrings on both sides |
 
+### Bike-catalogue search for the six crank codes and CTS designations — 2026-12-22
+
+No bike catalogue searched prints SEC-626, CBC-631, SEC-631, CFC-404, SZC-T344 or CIC-T405, or the SunTour codes CW-XS00 and CW-XS01. The tooth counts and arm lengths of all six remain undocumented.
+
+**Scope.** Text recognition was run over every page image and each match was then read on the scan. Do not repeat these without a new lead.
+
+- **Bikecatalogs.com**, every document dated 1992–96 for Barracuda, Batavus, Bridgestone, Claud Butler, Concorde, Dawes, Diamondback, Gary Fisher, Gazelle, Giant, GT, Haro, KHS, Koga, Kona, Marin, Miyata, Mongoose, Mt. Shasta, Norco, Panasonic, Peugeot, Raleigh, Saracen, Schwinn, Scott, Specialized and Trek (212 documents), plus the Bianchi USA catalogues of 1994, 1995 and 1996. The site lists no 1992–96 documents for Fuji, Univega, Nishiki or Jamis.
+- **Mtb-kataloge.de**, 22 German-market files of 1993–95 for Cannondale, Centurion, Giant, GT, Heavy Tools, Marin, Mongoose, Rocky Mountain, Schwinn, Specialized and Trek. Several are scans of about 100 dpi where small specification type is not reliably legible.
+- **Ragandbone Miyata catalogues**, 1987–94.
+- **Internet Archive full-text search** returned nothing for SZC-T344, CIC-T405 or CW-XS00 and unrelated books for CBC-631. The service returned errors for SEC-626, SEC-631, CFC-404 and CW-XS01, so those four are untested there.
+- **Web searches** by SR code and by SunTour code returned parts retailers and forum threads with none of the codes. The SunTour section of mtb-kataloge.de holds only the 1993 catalogue, and bikecatalogs.com has no SR SunTour edition between 1994 and 1997.
+
+**Nearest entries.** These name an SR triple without one of the six full codes.
+
+| Catalogue | Entry | Limit |
+| --- | --- | --- |
+| Schwinn 1994 specification sheets, © 1993 on p. 8 | `SR T405, Alloy, 170mm, 28/38/48T` on the Sidewinder. `SR T405, Alloy, 155mm, 28/38/48T` on the 24-inch Sidewinder SS and Sidewinder 24. | No prefix. SR lists both CFC-T405 (12865, CW-HN00) and CIC-T405 (CW-XS01). The 170 and 155 mm arms belong to whichever Schwinn fitted. |
+| Bridgestone 1993, XO-4 | `SR SZC; 50x40x28` | Series prefix without a number. |
+| Miyata 1993, Pavéa 55 | `SR SZC-T2044HF`, 52 × 42 × 32 Round | A different SZC road triple. HF is high-finish silver in SR’s 1994 key. |
+
+[Schwinn Sidewinder, PDF p. 8](https://www.bikecatalogs.com/download/4185#page=8) · [Schwinn Sidewinder SS and 24, PDF p. 6](https://www.bikecatalogs.com/download/4185#page=6) · [Bridgestone XO-4, PDF p. 65](https://www.bikecatalogs.com/download/2856#page=65) · [Miyata Pavéa 55, PDF p. 28](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2093.pdf#page=28)
+
+Few makers print an SR crank code at all. Specialized 1994 (CFC-405, CFC-T405 and CW-XR00) and Miyata 1993 are the exceptions found, and most others write `SR alloy` with tooth counts. A bike catalogue is therefore an unlikely route to the single-ring SEC and CBC codes. An SR or SR SunTour dealer catalogue of 1992, 1993 or 1995 with a crank specification table remains the source to find. The same search produced the [CTS entries](#cts-extensions-on-the-1995-panasonic-pr-3000-and-schwinn-caliente--2026-12-22).
+
 ## 1994 pedals — catalogue reconciliation, 2026-11-28
 
 The [1994 SR SunTour Sales Manual](https://www.bikecatalogs.com/download/2243#page=31), source 583, lists 21 Sakae pedals on printed p. 29 (PDF p. 31). The [product lineup on printed p. 35](https://www.bikecatalogs.com/download/2243#page=37) confirms the `PL-` prefix for the listed Lowfat pedals and selected City models. Its separate SunTour PL-XP02 matches 4019. The table below gives the 1994 finish, listed weight, dimensions, body, cage and factory. A dash marks an empty cage specification. The finish legend defines AL as silver, BL as black, BLA as all black, FB/FW as black/white plastic, GC as grey paint, and HG as hard grey anodized. For SP-550 the material column and earlier maker sheets identify black and white rubber blocks. The axle suffixes in the general legend have no model assignments in this table.
@@ -391,6 +415,23 @@ A separate archived sale describes a bagged CTS with a 120 mm extension, 150 mm 
 Miyata’s North American *1993 Cyclist’s Catalog*, printed p. 25 (PDF p. 27), specifies **SR CTS 120** in the Seven 21’s Handle Stem row. The adjacent Five 12 column specifies Live Chin LCH-760. The Seven 21 entry covers frame sizes 48–60 cm and gives a single designation without an extension unit, quill length, diameter or country mark. The same catalogue identifies the 1000 LT stem separately as **SR CTS320 Hinge**. The original 32-page scan is saved at `bike_specs/_sources/miyata-1993/miyata-1993.pdf`. [Seven 21 specification](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2093.pdf#page=27) · [1000 LT specification](https://www.ragandbone.ca/PDFs/Miyata%20Catalogue%20PDFs/Miyata%20Catalogue%2093.pdf#page=29)
 
 The Seven 21 supplies a dated fitment for the exact CTS 120 wording. Connecting it to the 120 × 150 mm Taiwan-made option in the 1994 SR table still requires an SR parts sheet or labelled specimen pairing the designation with the dimensions and origin. The archived seller’s description above gives Japan. Neither source establishes equivalence to CTS-100 (11310) or CT Custom (8234). [1994 SR road stem table, printed p. 27](https://www.bikecatalogs.com/download/2243#page=29)
+
+### CTS extensions on the 1995 Panasonic PR 3000 and Schwinn Caliente — 2026-12-22
+
+Panasonic’s German-market 1995 catalogue specifies **SR CTS, Alloy** on the PR 3000 and assigns **100 mm** to the 53 and 56 cm frames and **120 mm** to the 58 and 60 cm frames. The adjacent PR 4000 column gives the same two extensions for its Nitto NY-3. Schwinn’s 1995 catalogue specifies **SR CTS-60, Alloy** in the Stem row of the Caliente, a 27-inch road model with a DR-3S steel handlebar. Its cover is dated Volume 1, 1994 and the text presents the 1995 range. [Panasonic 1995, *Technische Daten*, PDF p. 12](https://www.bikecatalogs.com/download/3856#page=12) · [Schwinn 1995, Road Specifications, PDF p. 6](https://www.bikecatalogs.com/download/4186#page=6)
+
+| Source | Designation | Extension evidence |
+| --- | --- | --- |
+| Nashbar Spring 1988 (source 422) | `SR-CTS` with size suffixes | 40, 80 and 100 mm |
+| Fuji 1989 | CTS 100 | Number only |
+| Miyata 1993, Seven 21 | CTS 120 | Number only, one entry for 48–60 cm frames |
+| SR 1994 manual, CTS Road | Caption `CTS-Custum`, no number | 60/80/100/120 mm, 150 mm quill, Taiwan |
+| Schwinn 1995, Caliente | CTS-60 | Number only |
+| Panasonic 1995, PR 3000 | CTS | 100 mm and 120 mm by frame size |
+
+Every number printed after CTS by a bike maker (60, 100, 120) is an extension offered in SR’s 1994 CTS Road table, and Panasonic documents one CTS fitted in both 100 and 120 mm. This supports reading Miyata’s CTS 120 as the 120 mm version of the same stem and CTS-100 (11310) as its 100 mm version. That reading is an inference from the six listings. No catalogue here gives a quill length, diameter, country or factory marking beside a numbered designation, and none relates CTS to CT Custom (8234). Component 11310 retains its CTS-100 title and 1988–89 dates pending the TODO review. None of the Miyata 1993, Schwinn 1995 or Panasonic 1995 ranges is loaded, so no bike spec is affected.
+
+The search that found these entries is recorded under [the six crank codes](#bike-catalogue-search-for-the-six-crank-codes-and-cts-designations--2026-12-22).
 
 ## 1994 seatposts — catalogue reconciliation, 2026-11-28
 
