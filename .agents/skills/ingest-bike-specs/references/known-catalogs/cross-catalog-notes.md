@@ -58,7 +58,7 @@ The Dutch Aspin (bike 1011) has the same wording two rows above and the same fou
 
 Resolved on 2026-12-22: [evidence and validation](battaglin.md#arena-crank-special-seatposts-and-regina-oro-freewheels--2026-12-22).
 
-- **Crankset 12919.** Relinked from 1587 to 1586. The sheet prints `Gipiemme Cronospecial` and the portrait shows the fluted arm and slotted spider and rings of the fully milled crank. The 100AA plate in Gipiemme’s October 1984 catalogue has a plain arm and unslotted spider.
+- **Crankset 12919.** Relinked from 1587 to 1586, and later the same day to 1596 when 1586 was [merged into it](../../../ingest-component-catalog/references/known-catalogs/gipiemme.md#600100m-under-both-names-and-the-three-row-merge--2026-12-22). The sheet prints `Gipiemme Cronospecial` and the portrait shows the fluted arm and slotted spider and rings of the fully milled crank. The 100AA plate in Gipiemme’s October 1984 catalogue has a plain arm and unslotted spider.
 - **Seatpost 12920.** Link to 5791 retained, with Giro d’Italia 12901 and Super Pista 12975. The binder’s 700116/2 plate is headed «special» and pictures the fluted silver shaft and black clamp seen in the portraits.
 - **Freewheel 12931.** Cleared with 12893, 12912, 12950, 12969 and 20112. Neither the sheets, the portraits nor the price list give a sprocket count for `Regina Oro`.
 

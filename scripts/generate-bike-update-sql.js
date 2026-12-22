@@ -3387,9 +3387,9 @@ const COMPONENT_OVERRIDES = {
     // 1987 Colnago Junior 105 / Junior SIS 600 (Catalogo generale 1987): 1050-series 105.
     'shimano 105': [{ bike: 'Junior 105', from: 1987, to: 1987, id: 1778 }], // FC-1050, 105 (1987-89)
     // 1982 Battaglin (Italian sheets): Gipiemme prints "Cronospecial" / "Cronosprint" as one word.
-    // Arena: the portrait shows a fluted arm and slotted spider and rings, the fully milled Crono Special (1586),
-    // not the plain-arm 100 AA (1587) of the October 1984 catalogue. The Cronosprint row is the 100 CC.
-    'gipiemme cronospecial': [{ bike: 'Arena', from: 1982, to: 1982, id: 1586 }],
+    // Arena: the portrait shows a fluted arm and slotted spider and rings, the pantographed 600100/M (1596, sold as
+    // Special and later Cronospecial), not the plain-arm 100 AA (1587) of the October 1984 catalogue. The Cronosprint row is the 100 CC.
+    'gipiemme cronospecial': [{ bike: 'Arena', from: 1982, to: 1982, id: 1596 }],
     'gipiemme cronosprint': [{ from: 1982, to: 1982, id: 1589 }], // Crono Sprint 100 CC
     'gipiemme minisprint': 9126, // 1982 Alessandro names Minisprint and pictures the slotted chainring and recessed arm of 100DM.
     'gipiemme pista special': [{ from: 1982, to: 1982, id: 1588 }], // Crono Special 100A1 (Pista), 1982-88

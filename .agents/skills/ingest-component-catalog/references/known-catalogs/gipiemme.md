@@ -362,13 +362,45 @@ Compared for the [1982 Battaglin Arena, Giro d’Italia and Super Pista links](.
 | **1594** Crono Special Mexico Finish | VeloBase specimen | The 600100/M construction in a box printed `Gruppo Centrale 'Special' Strada`. VeloBase records the back marking `CR. Special`. |
 | **1586** Crono Special (fully milled spider) | VeloBase specimen | The 600100/M construction in a box printed `cronospecial gruppo centrale/crankset` with the flag emblem of the October 1984 catalogue, photographed with boxed Cronospecial brakes and pedals. |
 
-The 1982 Battaglin sheet prints `Gipiemme Cronospecial` for the Arena and its portrait shows the pierced spider and slotted rings, so spec 12919 now links to 1586 in place of 100AA (1587). No maker catalogue on file prints a code for the pierced crank under the Cronospecial name: the 1983 SRC list has 600100 and 800100, and October 1984 has the plain-arm 100AA. The three pierced rows stay apart for now. 1594 and 1596 share construction and the Special name on the box, and are an open duplicate candidate. 1586 was dated 1970–1980. The Battaglin fitment under a 1981–82 price list is later than that bound, so `year_to` moved from 1980 to 1982; the title, VeloBase provenance and weight are unchanged.
+The 1982 Battaglin sheet prints `Gipiemme Cronospecial` for the Arena and its portrait shows the pierced spider and slotted rings, so spec 12919 now links to 1586 in place of 100AA (1587). No maker catalogue on file prints a code for the pierced crank under the Cronospecial name: the 1983 SRC list has 600100 and 800100, and October 1984 has the plain-arm 100AA. The three pierced rows were kept apart at this point, with 1594 and 1596 an open duplicate candidate; the [600100/M comparison below](#600100m-under-both-names-and-the-three-row-merge--2026-12-22) supersedes that. 1586 was dated 1970–1980. The Battaglin fitment under a 1981–82 price list is later than that bound, so `year_to` moved from 1980 to 1982; the title, VeloBase provenance and weight are unchanged.
 
 **Seat post 5791 (700116/2).** Binder Scan10071 is headed `reggisella in lega leggera «special»` and pictures two long flutes on the front of a silver shaft below the Gipiemme emblem, with a black rocker and u-clamp. The description previously read `pressed alloy body with rocker, u-clamp and cross element` and now reads `pressed alloy body with two long flutes on the shaft, black rocker and u-clamp, cross element`, with the length and diameters unchanged. The 600BB post (5786) in October 1984 G2 has the same fluted silver shaft and a black head with a side bolt. The three Battaglin `Gipiemme Special` seatposts remain on 5791.
 
 Both guarded updates affected one row each, readback confirmed the new values with titles and `search_text` unchanged, and replay affected zero rows. The 129-catalogue comparison stayed at the 14 pre-existing Huret differences and the quality report found zero errors. To reverse, set 1586 `year_to` back to 1980 guarded by 1982 and restore the quoted 5791 wording guarded by the new text.
 
 [Binder download](https://www.velobase.com/Pages/Resources/DownloadFile.aspx?FileName=Gipiemme.zip&Path=%2FCatalogScans%2FGipiemme%2FGipiemme.zip) · [1586 specimen](https://velobase.com/ViewComponent.aspx?ID=3B492AD9-CC26-4929-9EB1-237974A4CC58) · [1594 specimen](https://velobase.com/ViewComponent.aspx?ID=CE85D5DC-7062-4C0D-AB19-697B0D0543AE) · [1984 G2](https://www.disraeligears.co.uk/site/00_main_images/gipiemme_catalogue_1984_-_page_g2_main_image.jpg).
+
+### 600100/M under both names and the three-row merge — 2026-12-22
+
+**Applied on user approval.**
+
+A later edition of the binder prints the same article under the newer name. The 1586 VeloBase entry includes a [photograph of a spiral-bound Italian/English/French catalogue, p. 11](https://velobase.com/CompImages/Crankset/B00E23D0-8653-4F9E-906A-34E77BFF0F3E.jpeg), headed `gruppo centrale strada «cronospecial» (completo di guarnitura e movimento) ART. 600100/M`, `road crankset «cronospecial» REF. 600100/M` and `ensemble de pédalier route ajouré à la fraise «cronospécial» CODE: 600100/M`. It reuses the binder's Scan10047 photograph, 600120 bottom bracket and specification: Z 42/52 pantographed rings, 170 mm cranks with pantographed spokes, 9/16 × 20F, 36 × 24F cups, 70 mm spindle, with 43/44/53T, M14 × 1.25, M35 × 1 or 1.370 × 24 BSC and 68 mm on order. Scan10047 prints the same article as `«special»`. The [600161 hub page](https://www.rennrad-news.de/forum/attachments/930982/) cited in the 1980–83 hunt has the same spiral binding, three languages and `CODE:` heading, so it is another page of this edition. The edition is undated and not held beyond these two photographs.
+
+| Row | What the photographs show | Marking and box |
+| --- | --- | --- |
+| **1596** Special 600100/M (Strada) | Fluted arm with the emblem between the flutes, a slot through each spider arm, slotted rings. | Back of the arm stamped [`STRADA 170-14x1.25`](https://velobase.com/CompImages/Crankset/DF40F77A-F4DE-49CA-A8F6-282AE8D68B77.jpeg). No box pictured. |
+| **1594** Crono Special Mexico Finish | The same crank, [boxed with its bottom bracket](https://velobase.com/CompImages/Crankset/98DEABD4-B43E-45DD-B9CD-F3294A506E0A.jpeg). | [Orange box](https://velobase.com/CompImages/Crankset/8B2C4F82-7D0A-47A0-BDB8-3C0F777FFD91.jpeg) printed `Gruppo Centrale 'Special' Strada`. VeloBase text gives the back marking `CR. Special, 046095, 172.5`; no photograph of it. |
+| **1586** Crono Special (fully milled spider) | The same crank, boxed with its bottom bracket. | Grey `cronospecial gruppo centrale/crankset` box, and the catalogue page above. |
+
+- Two photographs are byte-identical on the 1594 and 1596 VeloBase entries (`38D55630…` = `596784C2…`, the emblem between the flutes; `D226F86C…` = `AAABD737…`, the pierced spider), so the two entries already share one specimen.
+- `CR. Special` is the Cronospecial stamp. A plain-arm crank sold by Cicli Berlinetta as Crono Special carries [`CR. SPECIAL 172.5`](https://cicli-berlinetta.com/wp-content/uploads/2023/12/Gipiemme.Crono_.Special.Cranks.172.5mm.53teeth.42teeth.5-scaled.jpg) on the back of the arm. The 1594 specimen therefore pairs the later stamp with the earlier `Special` box.
+- No maker source prints `Mexico` for a Gipiemme crank. The name is VeloBase's only.
+- The earlier statement that no maker catalogue prints a code for the pierced crank under the Cronospecial name is corrected by the p. 11 photograph. Under the same-number rule the three rows are one article, as with hub 600160 (3352), which the binder calls Special and SRC 1983 calls Cronospecial.
+
+**Change.** 1596 survives with its title, `search_text`, group 29, `source_ref` 202 and `year_from` 1979. `year_to` moves 1979 → 1982 for the Battaglin Arena fitment that 1586 carried. Its description changes from `Pantographed road crankset with BB (600100/M): double chainring Z 42/52 with pantographed spokes, 170mm crank, 9/16x20F pedal thread, 70mm casing; sprocket-wheels Z 43-44-53 on order. 580 g.` to `Pantographed road crankset with BB (600100/M), named Special and later Cronospecial: fluted 170mm arms, a slot milled through each spider arm, slotted Z 42/52 rings (43, 44, 53 on order), 9/16x20F pedal thread, 70mm casing. 580 g measured, another 635 g.` The 580 g is the 1596 contributor's itemised weight without dust caps and the 635 g is 1586's VeloBase `(Actual)` figure. Spec 12919 (1982 Battaglin Arena, `Gipiemme Cronospecial`) moves 1586 → 1596, and the generator's `gipiemme cronospecial` Arena override moves with it.
+
+Deleted rows, with their values for reversal (brand 21, category 7, image NULL, `source_ref` 1 on both):
+
+| Row | `source_id` | Title | Description | Years | Group | `search_text` |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1594 | CE85D5DC-7062-4C0D-AB19-697B0D0543AE | Gipiemme Crono Special Mexico Finish | `Gipiemme Crono Special Mexico Finish, Italy` | 1980–1980 | 29 | Gipiemme Crono Special Mexico Finish |
+| 1586 | 3B492AD9-CC26-4929-9EB1-237974A4CC58 | Gipiemme Crono Special (fully milled spider) | `635 g measured.` | 1970–1982 | 27 | Gipiemme Crono Special |
+
+The plain-arm 100AA (1587), the unpierced 600100 (1595) and the other Special and Crono Special cranksets are separate articles and are not part of this merge.
+
+Validation: the load moved one spec, updated one component and deleted two; readback shows 1596 at 1979–1982 with the new 254-character description and unchanged title and `search_text`, spec 12919 on 1596, and no remaining spec or generator reference to 1586 or 1594. Replay affected zero rows. The 129-catalogue comparison stayed at the 14 pre-existing Huret differences and the quality report found zero errors. To reverse, re-insert the two rows from the table, point 12919 and the override back to 1586, and restore 1596's quoted description and `year_to` 1979.
+
+[1596 specimen](https://velobase.com/ViewComponent.aspx?ID=2D6B7107-DAC8-472B-A274-06CED61CC544) · [Cicli Berlinetta listing](https://cicli-berlinetta.com/product/gipiemme-crono-special-cranks-172-5mm).
 
 ## Battaglin Sprint model cross-reference — 2026-12-03
 
