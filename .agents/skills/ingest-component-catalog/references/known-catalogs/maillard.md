@@ -173,6 +173,14 @@ Live Peugeot specs **14995** and **17440** specify seven speeds and 13–21T. Sp
 
 Page 1 of 510.8 D assigns hub sheet **900.1 DFE** to New Success and **901.1 DFE** to Rival. Both groups cite **902.1 DFE** for the freewheel. Page 2 §2.6 allows conventional threaded or Helicomatic hubs in these families. The instructions give no individual hub order number. The three standalone sheets remain acquisition targets. A search of the public Helicomatic holdings surfaced the instructions and complete-bike catalogues.
 
+### New Success rear hub specimens and archive lead, 22 December 2026
+
+Two Velosaloon close-ups show the same Sachs-Maillard New Success sealed-bearing marking on different rear shells. DSC_0018 shows a conventional external freewheel thread. DSC_0030 shows the long helical splines and short lockring thread of a Helicomatic. The accompanying photograph shows the loose lockring and tool. This confirms both mountings on marked New Success specimens, narrowing the family-level description in §2.6 of the 1987 instructions. The original 1800 × 1197 close-ups are saved in `bike_specs/_sources/sachs-aris-1987/` as `velosaloon-new-success-threaded.jpg` and `velosaloon-new-success-helicomatic.jpg`. [Threaded shell](https://www.velosaloon.com/cdn/shop/products/DSC_0018_79153136-066a-44a8-a57b-dcfc5b8d17e2.JPG) · [Helicomatic shell](https://www.velosaloon.com/cdn/shop/products/DSC_0030_51239314-f78c-4223-9219-42781e8a89ef.JPG) · [Lockring and tool](https://www.velosaloon.com/cdn/shop/products/DSC_0028_7cbe2737-c0ed-4b1f-a29f-a9baee3327bd.JPG)
+
+The seller lists 126 mm spacing and 36 holes for each hub and describes the threaded specimen as seven-speed. Neither gallery shows a box label or factory order number. The thread standard, the production year of either specimen and the tooth counts of any fitted freewheel remain unknown. [Threaded hub listing](https://www.velosaloon.com/collections/sachs-maillard/products/new-sachs-new-success-7-speed-rear-hub-incl-skewers-from-the-1980s-nos) · [Helicomatic listing](https://www.velosaloon.com/products/new-sachs-maillard-new-success-helicomatic-rear-hub-incl-tool-from-the-1980s-nos)
+
+The Schweinfurt city archive’s cycle exhibition credits ZF Friedrichshafen AG’s **Sachs-Archiv** for historical bicycle-hub publicity, including Torpedo poster A 196/2117. This identifies a collection to check for the 1987 DFE series. Its holdings of sheets 900.1, 901.1 and 902.1 remain unverified. [City archive exhibition credits](https://www.stadtarchiv-schweinfurt.de/media/www.stadtarchiv-schweinfurt.de/org/med_5441/52370_flyer_fahrradausstellung.pdf)
+
 ## CX hubs and 700 dealer comparisons — 2026-12-11
 
 | Source | What the listing establishes |
