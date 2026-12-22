@@ -126,6 +126,8 @@ The live source registry has no SRAM or Grip Shift maker catalogue. SRAM brand 7
 
 Disraeli Gears hosts the August 1998 [Dealer Technical Manual 1999](https://www.disraeligears.co.uk/site/sram_-_dealer_technical_manual_1999.html) and the separate [Spare Parts List 1999](https://www.disraeligears.co.uk/site/sram_-_spare_parts_list_1999.html). The manual's index includes ESP 9.0/9.0SL, Centera, Neos, Plasma and Quarz. The parts list indexes the rear derailleur range at scans 8–19 and includes models from the Sachs range. The user deprioritised SRAM catalogue work. The live check found zero bike specs linked to SRAM or Grip Shift brand records and zero naming SRAM or Grip Shift in their spec text.
 
+The karstilo copy of the Spare Parts List was [reconciled on 22 December 2026](known-catalogs/huret.md#reconciliation-with-the-sachs-and-sram-rows-22-december-2026) and registered as source 691. The Dealer Technical Manual remains unread.
+
 ## Rear-derailleur source triage — 2026-11-26, read-only
 
 Live database baseline: label `Rear Derailleur`, 1,296 specs, 289 NULL links. Text-based buckets, not component identities: Simplex 107, Huret/Sachs 56, Shimano 42, SunTour 31, Campagnolo 25, other/no maker 28; mixed-maker alternatives are counted once by first matching bucket. These include 75 bare `Simplex` and 18 values explicitly indicating none, fixed gear or not applicable. Counts are spec rows, not distinct bicycles or promised links. Existing decisions in `ingest-bike-specs/references/link-decisions.md#rear-derailleurs` hold generic values, variant ambiguities and conflicting original descriptions; do not infer a model from a maker name.

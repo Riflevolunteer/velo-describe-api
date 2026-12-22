@@ -25,7 +25,6 @@ Verify bike-spec links using text or identifiable visual evidence in a catalogue
 
 - **Standing bike-spec audit.** For each round, randomly select 10 bikes with linked specs and verify every component link against qualifying text or identifiable visual evidence for the exact model and version. Record the sample, sources and findings in the catalogue notes, add follow-ups for unsupported or incorrect links, and keep this item for the next round. [Previous audit and model pages](.agents/skills/ingest-bike-specs/references/known-catalogs/cross-catalog-notes.md#random-bike-spec-link-audit--2026-12-09) · [Bike-spec link evidence](.agents/skills/audit-data-quality/SKILL.md#evidence-required-to-verify-a-bike-spec-link).
 - **Component title and description cleanup.** Choose the next brand and remove redundant category wording in titles and repeated titles in descriptions. Preserve documented names, model codes, variant distinctions and specifications. Check uncertain wording against catalogues, use guarded updates, and verify search results and bike-spec mappings.
-- Reconcile SRAM’s 1999 *Einzelteile-Liste* with the Sachs and SRAM rows of 1994–99. Compare the hub, geared-hub and cassette sections (§4, §6.12 and §7) with existing type codes and the open 3 × 7, Super 7 and CS-50 questions before adding rows. [Contents and saved copy](.agents/skills/ingest-component-catalog/references/known-catalogs/huret.md#sram-einzelteile-liste-1999-located-22-december-2026).
 
 ## Source acquisition
 
