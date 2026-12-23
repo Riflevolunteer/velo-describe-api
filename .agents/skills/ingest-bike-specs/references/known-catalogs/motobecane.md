@@ -1404,7 +1404,7 @@ Michelin Hi-Lite Competition (6835). No DB, CSV or generator change was made.
 | C662CA 25389, 25390, 25392–25395 | **585** Triomphe 915/000 brakes, **2314** Triomphe front, **1515** 0365 crankset, **3719** 905/000 pedals, **5764** Victory/Triomphe seatpost, **3277** 922/000 hubs | German C662E names Triomphe on the brakes, crankset, pedals and hubs. The matching drilled-pattern double and the visually small-flange hub support the comparison. Campagnolo Cat. 18 bis gives the front derailleur and seatpost crosswalk for that group. MBK C662CA lists the makers only. The front bracket version and seatpost dimensions are unconfirmed. |
 | C662CA 25398, freewheel | **2114** Maillard 700 Course 6-speed | German C662E explicitly pairs Maillard 700 and six sprockets, 13/14/16/18/20/22, with its Triomphe hubs. The earlier French Spécial Pro names 700 Course. Neither establishes the MBK C662CA's ratio or rules out all other 700 versions, so keep the bare value. |
 | JO392 25403, crankset | **11312** standard Stronglight 200 (ST200D) | The September 1986 maker catalogue distinguishes it from 200 LX (1889). MBK prints plain 200 and the portrait has a double, but the finish and Luxe marking are unresolved. The German C502 is a contemporary example, and the 1986 US Peugeot Triathlon shows why a bare 200 should remain provisional. |
-| Tri-Delta 1456, rear derailleur pictured | **4655** Simplex SLJ6600 T/SP | The catalogue photo shows the short cage, cutout and external cable loop also visible on the Pro Race and consistent with the Simplex illustration. The Tri-Delta text names no derailleur and the stamp is unreadable. |
+| Tri-Delta 1456, rear derailleur pictured | **4655** Simplex SLJ6600 T/SP | Identified from the photograph's construction and kept after the [2026-12-23 review](#tri-delta-pictured-rear-derailleur--link-kept-2026-12-23). The Tri-Delta text names no derailleur and the stamp is unreadable. |
 
 [Earlier French Course-Training brochure, p.10](https://ebykr.com/library/mbk-motobecane-catalog-course-training/),
 [Weinmann parts catalogue, 400 and 600](https://labibleduvelocataloguesweinmann.blogspot.com/p/weinmann-1981.html),
@@ -1471,6 +1471,57 @@ The integrity report cleared the unmapped-label finding and reported zero
 errors. The before/after comparison across 118 loaded catalogues found the
 same 15 existing Huret differences and no mapping changes. All 14 test suites
 passed.
+
+### Tri-Delta pictured rear derailleur — link kept 2026-12-23
+
+Spec **26878 → 4655** stays as loaded. The 22 December audit questioned it
+because the Tri-Delta text names no derailleur and the link rested on
+resemblance to the Pro Race. The photograph on spread 1 was enlarged and
+compared with Simplex's own illustrations. It shows four features together:
+
+- two round pivot caps, each a black ring with a pale centre;
+- a pale rectangular plate carrying a line of lettering, set below the upper
+  cap and running forward to the lower one, so the body drops before the
+  parallelogram starts;
+- a short cage whose outer plate is an open hoop around the lower pulley;
+- an all-silver body.
+
+Simplex's 1984 catalogue draws the SLJ 6600 T/SP with exactly this
+arrangement. The SLJ 5500 T/SP and CP/SP and the LJ 4000 CP/SP on the same
+page have the same caps and hoop cage, but their plate runs straight from one
+cap to the other. The SX 610 and SX 630 have the dropped body, but their caps
+are plain metal with a hexagon recess. The 440 and 640 announced for 1986
+have a concealed rear pivot and a different outline. The Pro Race portrait
+beside it shows the same arrangement at about half the size, and its text
+prints `dérailleur Simplex 6 600 Aéro`. The cage length gives T rather than
+GT.
+
+**Limits.** The derailleur occupies about 50 × 70 pixels of the 1600 × 1200
+photograph. The lettering on the plate and the `Aérodynamic` script on the
+upper body cannot be read. The comparison covers the Simplex models in the
+1984 catalogue, the SX 610 specimen and the 1985 announcement. A later
+variant outside those sources has not been excluded. No DB, CSV or matching
+change was made. The generator comment for the Tri-Delta override now cites
+the construction.
+
+**Sources searched for a named fitment.** *Le Cycle*, October 1985, p. 12
+lists the Pro-Race and Spécial Pro as the made-to-measure models and does not
+mention the Tri-Delta. A Tonton Vélo forum search for `tri-delta` returned no
+MBK post. Web searches for a French test or catalogue naming the model
+found only a classified advertisement for a frame kit, and the Vélo Vintage
+à Gogo threads t26292 and t3344 and Mélivélo thread t13874 on the 1985–87
+range do not mention it. The Wayback Machine
+was offline, so the PDF host's other *Le Cycle* extracts could not be listed.
+A period test would still upgrade the basis from construction to print, but
+none is being sought.
+
+[MBK spread 1](https://www.rennrad-news.de/forum/attachments/1986-87-s1-jpg.867796/)
+· [Simplex 1984, p. 14: LJ 4000, SLJ 5500 and SLJ 6600](https://www.disraeligears.co.uk/site/simplex_-_loisirs_detente_1984_page_14.html)
+· [p. 12: SX 630](https://www.disraeligears.co.uk/site/simplex_-_loisirs_detente_1984_page_12.html)
+· [SLJ6600 T/SP specimen](https://www.disraeligears.co.uk/site/simplex_slj6600_tsp_derailleur.html)
+· [SX610 specimen](https://www.disraeligears.co.uk/site/simplex_sx610_gtsp_derailleur.html)
+· [*Cycling*, 21 November 1985: 440 and 640](https://www.disraeligears.co.uk/site/cycling_21st_november_1985_-_simplex_go_for_new_smoother_profile.html)
+· [*Le Cycle*, October 1985, p. 12](https://img1.wsimg.com/blobby/go/008b0b29-a35a-400f-b4a0-6bc53e2d3076/downloads/nouveaut%C3%A9s%20v%C3%A9lo%20course%20Le%20Cycle%2010-85.pdf?ver=1698322479952#page=5).
 
 ## 1970–1990 gap source leads — 2026-11-18
 

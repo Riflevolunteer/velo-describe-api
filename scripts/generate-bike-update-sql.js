@@ -1257,7 +1257,7 @@ const COMPONENT_OVERRIDES = {
     'aris new success': [...mbk1988Links(['C659 Super Record'], 4412), { id: undefined }], // Catalogue portrait and six-speed indexed road double
     'simplex 6 600 aéro': [
       { bike: 'Pro Race', from: 1986, to: 1987, id: 4655 }, // Printed 6600 Aéro and pictured short cage.
-      { bike: 'Tri-Delta', from: 1986, to: 1987, id: 4655 }, // Provisional, pictured short cage only.
+      { bike: 'Tri-Delta', from: 1986, to: 1987, id: 4655 }, // Pictured: black-ringed pivot caps, dropped body, short hoop cage. Stamp unreadable.
       { id: undefined },
     ],
     'campagnolo': [{ bike: 'C662CA Super Record', from: 1986, to: 1987, id: null }], // First-style Triomphe or S3.
