@@ -371,6 +371,14 @@ Applied the approved links from NULL for front 26610 to 2491, rear 26611 to 4483
 
 The Eros/year-scoped generator override uses the exact stored wording. Readback confirmed 3579 and source 508. The guarded update affected one row and replay affected zero. The 118-catalogue comparison proposed only this link before application and agreed with it after application, with the 15 pre-existing Huret losses. The integrity report found zero errors and no flag on this spec. All 14 tests passed. To reverse, restore spec 26615 to NULL guarded by 3579 and remove the scoped override.
 
+#### Eros cassette — link kept 2026-12-23
+
+The 22 December audit queried cassette 26617 → 7567 because the US Shimano table has no RX100 column for the freehub. Shimano's 1991 European dealer manual (source 82, printed August 1990) has one. Its [RX100 table, p. 40](https://www.disraeligears.co.uk/site/shimano_bicycle_system_component_-_91_page_40.html) lists FH-A550 as a seven-speed UG/HG freehub and CS-HG70 as the group's only cassette, in silver, with six combinations: J, I, H, M, L and E. E is 12-14-16-18-21-24-28T, the only one spanning 12–28T. M is 13–28T.
+
+Two other seven-speed Hyperglide cassettes are printed with the same E group: chrome-plated CS-HG90 under [600 Ultegra, p. 31](https://www.disraeligears.co.uk/site/shimano_bicycle_system_component_-_91_page_31.html) and brown CS-HG50 under [Exage 500EX, p. 42](https://www.disraeligears.co.uk/site/shimano_bicycle_system_component_-_91_page_42.html). Neither group appears on the Eros. Both groups Bianchi prints for this bike take CS-HG70: RX100 for the hubs and Deore LX for the drivetrain. The [Deore DX page, p. 61](https://www.disraeligears.co.uk/site/shimano_bicycle_system_component_-_91_page_61.html) gives the mountain CS-HG70 the same E sequence.
+
+The link stands as a group-and-gearing fitment. Bianchi prints `Shimano Hyperglide 12–28T 7-speed cassette` without a code, and the manual is the European edition, not the US one. Live readback on 2026-12-23 showed 26617 on 7567. No database or generator change was made.
+
 ### Equinox Crystal 65 seatpost — applied 2026-11-28
 
 The [US catalogue, PDF p. 14](https://www.bikecatalogs.com/download/2798#page=14) names `Nitto Crystal 65 micro-adjust`. The name and model number match the S65 Crystal Pillar in [Nitto catalogue No. 11](../../../ingest-component-catalog/references/known-catalogs/nitto.md#nitto-handle-works-catalogue-no-11-1989--cyclespeugeotwebfc2com-data_source-id-159). The Bianchi text identifies the model family and gives no length or diameter. The component's stored bounds are both 1989, the year of the Nitto source. The Bianchi fitment attests availability in 1991 and the quality report flags the difference for review.
