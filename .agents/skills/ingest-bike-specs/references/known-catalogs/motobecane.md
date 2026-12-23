@@ -423,17 +423,31 @@ To reverse, guard on the eight applied rows and their source. Remove front specs
 - Maintained CSV and source URLs/pages preserve transcription/evidence. Temporary PDF, renders/crops, transcription helpers, duplicate reports, SQL and validation files removed after successful readback and zero-change rerun.
 
 
-### Super Mirage cluster reading — unresolved, 2026-12-22
+### Super Mirage cluster reading — 2026-12-23
 
-Spec **24348** (1982) and **24707** (1983) store the Super Mirage cluster as `14/17/20/23/26/32`. The fifth sprocket could be 26 or 28, and the available scans do not settle it. Both specs and both CSVs are unchanged. The link to SunTour Perfect six-speed **7813** rests on the printed name and sprocket count, not on the tooth sizes.
+Spec **24348** (1982) now reads `SunTour Perfect, 6 cogs, 14/17/20/23/28/32`. Spec **24707** (1983) stays at `14/17/20/23/26/32`. Both keep the link to SunTour Perfect six-speed **7813**, which rests on the printed name and sprocket count. This supersedes the entry of 2026-12-22, which left both specs at 26 because the digit could not be read.
 
-- **One scan behind every copy.** The 1982 table is a 1,124 × 772 image and the 1983 table is 1,181 × 717. The bikecatalogs PDFs embed the Bulgier files unchanged ([1982 table](http://bulgier.net/pics/bike/Catalogs/Motobecane/82/14_specs_pg2.jpg), [1983 table](http://bulgier.net/pics/bike/Catalogs/Motobecane/83/14_spec_pg2.jpg)). Ebykr's 2,560-pixel pages credit the same Bulgier scans, enlarged. VeloBase has no 1982 or 1983 Motobécane PDF.
-- **Digits about 4.6 pixels wide.** At this size 6 and 8 cannot be told apart by eye. Crops of the known Mirage Sport `26/28` pair and a known `16/18` pair from the same table each looked like a repeated digit. A pixel correlation against known 6 and 8 glyphs from the same table classed two of three known 8s as 6, so its result for the Super Mirage digit is not evidence. The audit's reading of 28 on 2026-12-22 was no better founded than the stored 26.
-- **Ebykr's transcriptions differ by year.** The [1982 page](https://ebykr.com/library/motobecane-1982-catalog/) gives `14/17/20/23/28/32`, and the [1983 page](https://ebykr.com/library/motobecane-1983-catalog/) gives `14/17/20/23/26/32 [?]`. Both are readings of the same Bulgier pixels.
+**Why the finding changed.** The earlier check compared the digit with three known 8s by pixel correlation and got two of them wrong. This pass measured every 6 and 8 in both tables whose value is fixed by context, proved the method on those, and only then scored the Super Mirage digit.
+
+- **Known digits: 30 sixes and 15 eights.** The 1982 table supplies 14 and 9, the 1983 table 16 and 6. The sixes come from `6 cogs`, `610`, `6000`, `506` and the 16 or 26 in strictly rising runs. The eights come from the 18 or 28 in the same runs (`16/17/18`, `16/18/20`, `23/26/28`), the `1-1/8` tyre widths and the Prolight weight `19.8 lbs.`, which Ebykr's transcription of the portrait prose also gives. Digits that context leaves open were left out, including the Nomade `26`, Randonnee `16` and Grand Touring `28`.
+- **Method.** Each glyph was located from the string layout and aligned to a common template in quarter-pixel steps. The 1983 glyphs were rescaled by 8.47 / 8.13 to the 1982 size. Ink inside a window of ±2 × ±3.5 pixels was normalised, and the score is its projection on the difference between the mean known 8 and the mean known 6. A known glyph is left out of the means when it is scored. The peak score is the highest value over alignment shifts of ±0.75 pixel across and ±0.5 pixel down.
+- **The method separates known digits.** With both scans pooled, 44 or 45 of the 45 known digits fall on the correct side at three window widths (±1.5, ±2 and ±2.5 pixels). A classifier built from one scan alone gets 19 to 22 of the other scan's 22 or 23 digits right. Peak scores are −0.4 ± 2.5 for known 6s (highest +4.8) and +8.2 ± 2.3 for known 8s (lowest +5.1). Averaging the aligned known glyphs produces a legible 6 and a legible 8.
+- **1982 digit reads 8.** Its peak score is +10.5 (+8.4 and +12.2 at the other widths), above all 30 known 6s at every width and inside the range of the 8s. A second measure that needs no training, ink at the upper-right closure minus ink at the left stem, gives +0.16, again above all 30 known 6s.
+- **1983 digit reads 6, less firmly.** Its peak score is +0.9 (+0.4 and +3.9 at the other widths), below all 15 known 8s at every width and inside the range of the 6s. The untrained measure gives −0.34, where the two classes overlap: 5 of 30 known 6s score higher and 1 of 15 known 8s scores lower.
+- **Neighbouring characters do not explain it.** The known 6s in `23/26/28`, which share the Super Mirage digit's neighbours, peak at −2.7 to −4.4. The known 8s followed by a slash in `16/18/20` peak at +6.6 to +12.3.
+- **Other readings agree year by year.** Ebykr's [1982 page](https://ebykr.com/library/motobecane-1982-catalog/) gives `14/17/20/23/28/32` and its [1983 page](https://ebykr.com/library/motobecane-1983-catalog/) gives `14/17/20/23/26/32 [?]`. The audit of 2026-12-22 also read 28 on the 1982 table.
+
+**The two editions differ at this sprocket.** The rest of the Super Mirage row is identical in both tables. The catalogues do not show whether Motobécane changed the cluster for 1983 or corrected a misprint, so each spec follows its own table.
+
+**Sources.**
+
+- **One scan behind every copy.** The 1982 table is a 1,124 × 772 image and the 1983 table is 1,181 × 717, with digits about 4.6 pixels wide. The bikecatalogs PDFs embed the Bulgier files unchanged ([1982 table](http://bulgier.net/pics/bike/Catalogs/Motobecane/82/14_specs_pg2.jpg), [1983 table](http://bulgier.net/pics/bike/Catalogs/Motobecane/83/14_spec_pg2.jpg)). Ebykr's 2,560-pixel pages credit the same Bulgier scans, enlarged. VeloBase has no 1982 or 1983 Motobécane PDF.
 - **Other pages give no sizes.** The 1982 Super Mirage portrait (PDF p.4) prints no gearing. The 1980 and 1981 tables give `6 cogs, 14 to 32`, and the 1984 GB edition gives a different freewheel.
-- **Web search found nothing printed.** Searches for a second scan of either edition or a period test giving the cluster returned owner threads and one owner's blog post, none of which lists the sprockets.
+- **Web search found nothing printed.** Searches on 2026-12-22 and 2026-12-23 for the two tooth sequences, a second scan of either edition and a period test returned owner threads and retail listings, none of which lists the sprockets.
 
-A sharper scan or paper copy of the 1982 or 1983 US catalogue, or a period road test or dealer sheet that prints the Super Mirage cluster, would settle it.
+**Applied and validated.** A guarded update changed `value_text` on 24348 from `SunTour Perfect, 6 cogs, 14/17/20/23/26/32` and kept `updated_at`, component 7813 and source 458. The 1982 CSV has the same change. The generator override is now one key per year: `…23 28 32` for the 1982 Super Mirage and `…23 26 32` for 1983. Readback matches, and a second run changed no rows. The generator and live database agree on all 516 specs of the two catalogues. The all-catalogue comparison is otherwise as before, and the tests pass. To reverse, restore the old value on 24348 and in the CSV and return the override to a single `…23 26 32` key covering both years.
+
+A sharper scan or paper copy of either US catalogue would confirm or overturn these readings. The 1983 reading is the weaker of the two.
 
 ## 1981 US — loaded and validated 2026-11-18
 

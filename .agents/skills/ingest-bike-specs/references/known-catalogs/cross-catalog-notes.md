@@ -64,7 +64,7 @@ Resolved on 2026-12-22: [evidence and validation](battaglin.md#arena-crank-speci
 
 ### Transcription check
 
-Super Mirage freewheel 24348 is stored as `14/17/20/23/26/32`. The audit first read the fifth sprocket as 28. A follow-up the same day found that the 1,124-pixel scan cannot distinguish 6 from 8, so the stored text stands. The link does not depend on the reading. [Scans compared and what would settle it](motobecane.md#super-mirage-cluster-reading--unresolved-2026-12-22).
+Super Mirage freewheel 24348 was stored as `14/17/20/23/26/32`. The audit read the fifth sprocket as 28. A measured comparison with the known 6s and 8s in the table confirmed 28 on 2026-12-23, and the spec was corrected. The 1983 spec 24707 reads 26 on its own table and is unchanged. The link does not depend on the reading. [Method, results and validation](motobecane.md#super-mirage-cluster-reading--2026-12-23).
 
 ## Random bike-spec link audit — 2026-12-19
 

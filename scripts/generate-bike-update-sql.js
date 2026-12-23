@@ -5765,7 +5765,8 @@ const COMPONENT_OVERRIDES = {
     'maillard 700 sh 7 speeds 13 23': [{ from: 1988, to: 1988, id: 8133 }], // MBK 1988 (FR) catalogue, spec table photo 9; see known-catalogs/motobecane.md. Pro Racer: 700 SH 7-speed compact (Helicomatic).
     "maillard helicomatic 700sh 6 cogs 13 14 16 18 20 22": [{"bike":"Jubilee Sport","from":1983,"to":1983,"id":8132}], // 1983 Motobecane US Volume2, pp.14-15; brand notes.
     "suntour perfect 5 cogs 14 17 22 27 32": [{"bike":"Interclub","from":1983,"to":1983,"id":2245},{"bike":"Interclub","from":1982,"to":1982,"id":2245}], // 1982 Motobecane US, pp.14-15; brand notes.
-    "suntour perfect 6 cogs 14 17 20 23 26 32": [{"bike":"Super Mirage","from":1983,"to":1983,"id":7813},{"bike":"Super Mirage","from":1982,"to":1982,"id":7813}], // 1982 Motobecane US, pp.14-15; brand notes.
+    "suntour perfect 6 cogs 14 17 20 23 28 32": [{"bike":"Super Mirage","from":1982,"to":1982,"id":7813}], // 1982 Motobecane US, pp.14-15; fifth sprocket re-read as 28 on the 1982 table, brand notes.
+    "suntour perfect 6 cogs 14 17 20 23 26 32": [{"bike":"Super Mirage","from":1983,"to":1983,"id":7813}], // 1983 Motobecane US, pp.14-15; the 1983 table reads 26, brand notes.
     "maillard 700 course racing 6 cogs 13 14 15 16 17 18": [{"bike":"Team Champion","from":1983,"to":1983,"id":2114},{"bike":"Team Champion","from":1982,"to":1982,"id":2114}], // 1982 Motobecane US, pp.14-15; brand notes.
     "suntour perfect": [{"bike":"Interclub","from":1981,"to":1981,"id":null}], // 1981 Motobecane US, pp.14-15; brand notes.
     "atom 14x26": [{"bike":"Le Champion","from":1977,"to":1977,"id":2044}], // c.1977 Motobecane US, specifications pp.10-11.
